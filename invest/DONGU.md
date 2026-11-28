@@ -818,3 +818,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 21:39 (28.11) AUTO (UZUN): - (D) - TUR-2811-2136 UZUN 1/2 (Enes 'bir tane hemen şimdi at'); kaynak Yahoo/Zacks, TipRanks, Investing, cryptobriefing; fiyat kendi Yahoo hesabı Buffer 6b0b1fd1c2c05b6cf491a22f. Son 3 duzen: N, E, D.
 - 22:00 (28.11) AUTO (AKIS): - (G) - kural 121 ilk AKIS Buffer 6b0b21d11a50ad40505b2242. Son 3 duzen: E, D, G.
 - 22:15 (28.11) AUTO (UZUN): - (E) - TUR-2811-2205 UZUN 2/2, Buffer kapalı -> Enes'e gönderildi Buffer ENES-ELLE. Son 3 duzen: D, G, E.
+- 22:30 (28.11) AUTO (TA-STIL): g/20261128_2230_msft_200g.png (stil) - Enes 22:17 TA istedi; bugünün TA tweeti arama motorunda yok, spluscollective 18.11 tezi + kendi tarama Buffer ENES-ELLE. Son 3 duzen: G, E, stil.
