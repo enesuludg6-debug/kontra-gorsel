@@ -819,3 +819,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 22:00 (28.11) AUTO (AKIS): - (G) - kural 121 ilk AKIS Buffer 6b0b21d11a50ad40505b2242. Son 3 duzen: E, D, G.
 - 22:15 (28.11) AUTO (UZUN): - (E) - TUR-2811-2205 UZUN 2/2, Buffer kapalı -> Enes'e gönderildi Buffer ENES-ELLE. Son 3 duzen: D, G, E.
 - 22:30 (28.11) AUTO (TA-STIL): g/20261128_2230_msft_200g.png (stil) - Enes 22:17 TA istedi; bugünün TA tweeti arama motorunda yok, spluscollective 18.11 tezi + kendi tarama Buffer ENES-ELLE. Son 3 duzen: G, E, stil.
+- 01:05 (29.11) AUTO (K111-HABER): g/20261129_0105_23saat.jpg (ozel) - Enes 00:56 istedi; 5x bulunamadı, en yüksek mutlak patlama 2x Buffer ENES-ELLE. Son 3 duzen: E, stil, ozel.

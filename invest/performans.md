@@ -326,3 +326,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 28.11 | 22:00 | AKIS | AKIS SPY 694P 27.11 ~470K$ ask, vadede 0,01 (FL0WG0D, Yahoo doğrulama) | G | 6b0b21d11a50ad40505b2242 |
 | 28.11 | 22:15 | UZUN | UZUN Fed 9 Aralık artışı ~%94-99 fiyatlı, NDX hafta +%6,8; PCE 3,8/çekirdek 3,3, GSYH 4,3 | E | ENES-ELLE |
 | 28.11 | 22:30 | TA-STIL | TA-STİL MSFT 200G hiç vermedi (spluscollective 18.11 '200ma en önemli, çizgisini tutanı izle' tezi), NVDA -%39 | stil | ENES-ELLE |
+| 29.11 | 01:05 | K111-HABER | K111 ORAN:2x insiderwave 797,6B/399,3B: ABD borsası 6 Aralık'tan 23 saat (TSİ seans saatleri) | ozel | ENES-ELLE |
