@@ -324,3 +324,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 28.11 | 21:29 | EGITICI | EGITICI 13F bildirimi nedir (45 gün, 30 Eylül fotoğrafı) | E | 6b0b14775e276ead9fc0133f |
 | 28.11 | 21:39 | UZUN | UZUN MRVL bilanço öncesi: %42 düşüş vs rehber artışı, beklenti 3,15B/1,10 | D | 6b0b1fd1c2c05b6cf491a22f |
 | 28.11 | 22:00 | AKIS | AKIS SPY 694P 27.11 ~470K$ ask, vadede 0,01 (FL0WG0D, Yahoo doğrulama) | G | 6b0b21d11a50ad40505b2242 |
+| 28.11 | 22:15 | UZUN | UZUN Fed 9 Aralık artışı ~%94-99 fiyatlı, NDX hafta +%6,8; PCE 3,8/çekirdek 3,3, GSYH 4,3 | E | ENES-ELLE |
