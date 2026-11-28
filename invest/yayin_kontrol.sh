@@ -1,4 +1,5 @@
 #!/bin/bash
+if [ -f "$(dirname "$0")/BUFFER_KAPALI.md" ]; then echo "BUFFER KAPALI (Enes 28.11 22:05): Buffer YOK. Metni kontrol için aşağıdaki çıktıya bak, sonra görsel + metni Enes e SendUserFile/SendUserMessage ile gönder."; BUFKAP=1; fi
 # YAYIN KAPISI (kural 99, Claude Academy 'kaliteyi hook/test zorlasın'): yasak + kalite + 20 dk + günlük üst sınır.
 # Kullanım: bash invest/yayin_kontrol.sh <TUR> <KALIP> < metin.txt   -> son satır GEÇTİ ya da DUR
 cd "$(dirname "$0")" || exit 1
@@ -11,3 +12,5 @@ O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
 echo "$O" | grep -q "ÜST SINIR DOLDU" && { echo "  günlük üst sınır doldu"; HATA=1; }
 echo "$O" | grep -q "BEKLE / customScheduled" && echo "  UYARI: 20 dk dolmadı -> Buffer customScheduled en erken saatle"
 [ $HATA = 0 ] && python3 buffer_kapi.py onayla < "$T" >/dev/null; rm -f "$T"; [ $HATA = 0 ] && echo "GEÇTİ" || echo "DUR"
+
+[ -n "$BUFKAP" ] && echo "DUR: Buffer kapalı -> Enes e gönder (BUFFER_KAPALI.md)"

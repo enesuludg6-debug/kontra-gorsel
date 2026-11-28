@@ -1,4 +1,5 @@
 
+> GEÇİCİ: invest/BUFFER_KAPALI.md varsa Buffer YOK; her tweet görseliyle Enes'e SendUserFile + SendUserMessage ile gönderilir (Enes 28.11 22:05).
 
 > **KURALLAR (23.11 20:50, kredi tasarrufu):** Bu dosyanın başındaki "!!!" kural blokları kelimesi kelimesine `invest/KURALLAR_TAM.md`'ye taşındı (hiçbiri silinmedi). Güncel kısa liste `invest/KURAL_DIZINI.md` (tur_basi.sh basar). Ayrıntı gerekince ilgili kural grep ile açılır.
 
