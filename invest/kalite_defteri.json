@@ -1,24 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "yön bence doğru çünkü",
-"rekor": 0,
-"k89": [
-"fark"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-o-rakam",
-"kalip": "A",
-"tur": "HABER",
-"zaman": "26.11 11:19",
-"gun": "26.11",
-"uzunluk": 558
-},
-{
 "jargon": {
 "fiyatlama": 1
 },
@@ -1247,5 +1228,27 @@
 "gun": "28.11",
 "uzunluk": 611,
 "metin": "Bu düşüşte 200 günlüğünü hiç vermeyen büyük isim $MSFT oldu.\n\n$NVDA son 10 günde 200 günlüğünün %39 altına indi. $MSFT'nin en zayıf günü 25 Kasım'dı ve fiyat o gün bile ortalamanın %7 üstündeydi. Grafikteki mavi çizgi 200 günlük, 445 dolardan geçiyor.\n\nPiyasa bu satışta bütün yapay zekâ grubunu aynı sepette fiyatladı, ben ayrışmayı daha önemli buluyorum. Son iki haftada güç zayıfladı, fiyat 50 günlüğün altında ve RSI ağustostan beri düşen bir çizginin altında. Ama 445'in altında günlük kapanış gelmedikçe trendde bir bozulma yok ve fiyat o eşiğe %10 uzakta. Bu düşüşün en sağlam büyük ismi bana göre $MSFT."
+},
+{
+"jargon": {
+"fiyatlama": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "bizim için en büyük",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-rakam",
+"kalip": "G",
+"tur": "K111-HABER",
+"zaman": "29.11 00:57",
+"gun": "28.11",
+"uzunluk": 629,
+"metin": "6 Aralık'tan itibaren ABD borsası günde 23 saat açık olacak.\n\nNasdaq ve NYSE Arca pazar akşamından cuma akşamına kadar kesintisiz işlem açıyor, her gün sadece 1 saatlik bakım arası var. Türkiye saatiyle hafta pazartesi 05:00'te başlıyor, cumartesi 04:00'te bitiyor. Normal seans aynı kalıyor, 17:30-00:00.\n\nBizim için en büyük değişiklik şu, gece gelen bilanço ya da Fed haberi artık sabah 05:00'ten itibaren fiyata yansıyacak. Bunu iyi buluyorum ama gece seansında hacim düşük olacak, yani alış ile satış fiyatı arasındaki fark açılacak. O yüzden ilk haftalarda gece gelen sert hareketlerin bir kısmı normal seansta geri alınır."
 }
 ]
