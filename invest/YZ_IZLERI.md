@@ -70,3 +70,12 @@ Enes 21:08 ASML tweetinin kapanışına baktı: "Sipariş defteri gerilerse fikr
 - Kelime seçimi Enes'in ağzından: "değişebilir", "gözükmüyor", "mantıksız buluyorum", "o yüzden". "haksız/yersiz bulmak", "şimdilik" yazı dili.
 - Her tweette aynı kalıp tekrar edilmez (114-C): parçaların sırası ve kelimeleri değişir, ör. "Talep zayıflarsa görüşüm değişebilir ama sipariş tarafında öyle bir işaret yok, o yüzden bu kadar ucuz kalmasını anlamıyorum."
 - Bu kural "olabilir/değişebilir" yasağına (113-B hedge) istisnadır: koşullu tetikleyici cümlesinde "değişebilir" serbest; hüküm kısmı yine kesin.
+
+## KURAL 118-B — "FİKRİM/GÖRÜŞÜM DEĞİŞEBİLİR" AİLESİ YASAK (Enes 28.11 22:23: "sürekli görüşüm değişir ifadesini kullanıyorsun, bunu düzenle")
+- 118'deki örnek kalıp ("... gerilerse fikrim değişebilir ama ...") her tweette tekrarlanınca yapay durdu. "fikrim/görüşüm/bakışım değişebilir", "görüşümü değiştiririm" ve türevleri artık YASAK (yasak.py 118-B).
+- Tetikleyici yine yazılır ama düz ve her seferinde farklı:
+  - "445'in altında günlük kapanış gelmedikçe trendde bir bozulma yok."
+  - "Sipariş defteri gerilemedikçe bu iskontoyu mantıksız buluyorum."
+  - "Rehber düşmedikçe bu düşüşün temelde bir karşılığı yok."
+  - "Çekirdek enflasyon %3,3'ün üstüne çıkarsa iş değişir, şu an orada değiliz."
+- 118'in tek akış kuralı (kesik kapanış yok, gerekçe zinciri görünür) aynen geçerli; sadece "fikrim değişir" ifadesi çıkarıldı. Tetikleyici her tweette zorunlu değil; kısa tweetlerde hüküm tek başına yeterli.

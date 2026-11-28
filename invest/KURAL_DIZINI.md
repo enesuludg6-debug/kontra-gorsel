@@ -83,3 +83,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 119 (28.11 21:36): günde 2 UZUN tweet (1500-4000 kr, ≥5 paragraf), tur UZUN, kalite.py + gun_ozet sayaç.
 - 120 (28.11 21:42): TEZ ÇÖZÜMÜ formatı (oyuncunun tezini sayıyla çöz, örtük varsayım + karşı veri + pozisyon), günde 1 kaynak varsa, tur TEZ.
 - 121 (28.11 21:45): günde ≥1 opsiyon akışı tweeti (tur AKIS), skill enes-opsiyon-akisi, doğrulama akis_tara.py (Yahoo v8 opsiyon sembolü).
+- 118-B (28.11 22:23): 'fikrim/görüşüm değişebilir' ailesi yasak; tetikleyici '-medikçe' ya da düz koşul cümlesiyle.

@@ -605,3 +605,12 @@ Neden işe yarıyor: büyük bir oyuncunun (fon mektubu, analist notu, CEO çağ
 - Fikir alınır cümle alınmaz (kural 102): örnek tweetteki kalıplar ("Yani özünde", "temelde ... bahis oynuyorlar", "bir sonraki AI kâr dalgası") 114 yasaklarına girer, kullanılmaz. Rakamlar 2 kaynak (birincil belge tercih: mektup, 10-Q, çağrı metni), tek kaynaksa "civarı".
 - Aynı oyuncu/belge günde en çok 2 tweet; farklı açı zorunlu (ör. Leopold: bellek → ASML → neocloud değerlemesi).
 - Sayaç gun_ozet.py "TEZ n/1".
+
+## KURAL 118-B — "FİKRİM/GÖRÜŞÜM DEĞİŞEBİLİR" AİLESİ YASAK (Enes 28.11 22:23: "sürekli görüşüm değişir ifadesini kullanıyorsun, bunu düzenle")
+- 118'deki örnek kalıp ("... gerilerse fikrim değişebilir ama ...") her tweette tekrarlanınca yapay durdu. "fikrim/görüşüm/bakışım değişebilir", "görüşümü değiştiririm" ve türevleri artık YASAK (yasak.py 118-B).
+- Tetikleyici yine yazılır ama düz ve her seferinde farklı:
+  - "445'in altında günlük kapanış gelmedikçe trendde bir bozulma yok."
+  - "Sipariş defteri gerilemedikçe bu iskontoyu mantıksız buluyorum."
+  - "Rehber düşmedikçe bu düşüşün temelde bir karşılığı yok."
+  - "Çekirdek enflasyon %3,3'ün üstüne çıkarsa iş değişir, şu an orada değiliz."
+- 118'in tek akış kuralı (kesik kapanış yok, gerekçe zinciri görünür) aynen geçerli; sadece "fikrim değişir" ifadesi çıkarıldı. Tetikleyici her tweette zorunlu değil; kısa tweetlerde hüküm tek başına yeterli.

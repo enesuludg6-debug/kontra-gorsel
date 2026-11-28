@@ -178,6 +178,9 @@ for r_, ad in YZ114:
 _baglac = re.findall(r"\b(dolayısıyla|bu nedenle|bu yüzden|öte yandan|buna karşın|ayrıca|üstelik|bununla birlikte)\b", low)
 if len(_baglac) > 1: hata.append(f"114-B: bağlaç fazla {_baglac}: tweet başına en çok 1")
 if len(re.findall(r"\byani\b", low)) > 1: hata.append("114-B: 'yani' en çok 1 kez (terim açıklamasında)")
+# KURAL 118-B (Enes 28.11 22:23): "sürekli görüşüm değişir ifadesini kullanıyorsun" -> bu aile YASAK
+if re.search(r"(fikrim|görüşüm|görüşümü|bakışım|kanaatim|düşüncem)\s+(de\s+)?değiş|görüşümü değiştir|fikrimi değiştir", low):
+    hata.append("118-B: 'fikrim/görüşüm değişebilir' ailesi yasak (Enes 28.11 22:23). Tetikleyiciyi düz söyle: '445'in altında kapanış gelmedikçe trendde bozulma yok', 'sipariş defteri gerilemedikçe bu iskontoyu mantıksız buluyorum', 'rehber düşmedikçe bu düşüşün temelde karşılığı yok'")
 # KURAL 118 (Enes 28.11 21:12): kesik kesik tetikleyici + hüküm kapanışı yasak; konuşur gibi bağla
 if re.search(r"(değişir|değiştiririm|değiştirir)\.\s*(şimdilik|şu an|şu anda|bugün için)\b", low):
     hata.append("118: kapanış kesik ('...fikrim değişir. Şimdilik...'). Enes böyle konuşmaz: '<tetikleyici> olursa fikrim değişebilir ama şu an böyle bir şey gözükmüyor, o yüzden bu fiyatlamayı mantıksız buluyorum' gibi tek akışta bağla")

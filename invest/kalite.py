@@ -379,7 +379,7 @@ def main():
                   r'oynaklık|vix', r'akış', r'değerleme', r'ortalama', r'eşik|seviye', r'trend', r'genişli', r'geri alım', r'kredi']
         n_pro = sum(1 for r_ in PRO113 if re.search(r_, _l))
         _deger = re.search(r'konsens|beklenti|f/k|çarpan|katı|iskonto|prim|değerleme|revizyon|marj|nakit akış|fiyatl', _l)
-        _risk = re.search(r'bozar|bozulur|eşik|seviye|destek|direnç|kapanış|risk|asimetri|stop|geçersiz|görüşümü değiştir|aşağı dönerse|düşürülürse|gerilerse|indirirse|kesilirse|daralırsa|altında kalırsa', _l)
+        _risk = re.search(r'bozar|bozulur|eşik|seviye|destek|direnç|kapanış|risk|asimetri|stop|geçersiz|m[ae]d[ıiuü]kç[ae]|görüşümü değiştir|aşağı dönerse|düşürülürse|gerilerse|indirirse|kesilirse|daralırsa|altında kalırsa', _l)
         if not _deger: hata.append('kural 113-C: değerleme/beklenti çapası yok (çarpan, konsensüs, revizyon, iskonto, marj, fiyatlanan).')
         if not _risk: hata.append('kural 113-C: risk/eşik çapası yok (tezi bozan seviye, kapanış teyidi, destek/direnç).')
         # KURAL 113-D (Enes 19:33 'olmaz, daha da prof'): kıyas çapası + farklı görüş + amatör dil yasağı
