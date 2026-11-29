@@ -820,3 +820,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 22:15 (28.11) AUTO (UZUN): - (E) - TUR-2811-2205 UZUN 2/2, Buffer kapalı -> Enes'e gönderildi Buffer ENES-ELLE. Son 3 duzen: D, G, E.
 - 22:30 (28.11) AUTO (TA-STIL): g/20261128_2230_msft_200g.png (stil) - Enes 22:17 TA istedi; bugünün TA tweeti arama motorunda yok, spluscollective 18.11 tezi + kendi tarama Buffer ENES-ELLE. Son 3 duzen: G, E, stil.
 - 01:05 (29.11) AUTO (K111-HABER): g/20261129_0105_23saat.jpg (ozel) - Enes 00:56 istedi; 5x bulunamadı, en yüksek mutlak patlama 2x Buffer ENES-ELLE. Son 3 duzen: E, stil, ozel.
+- 09:01 (29.11) SABAH KONTROLÜ: zincirler mevcut (tur 09:30, sabah 30.11 kuruldu), Pazar: borsa kapalı -> tarama/kağıt bot/AV/bigdata atlandı; Buffer kapalı (Enes elle atıyor), performans ölçümü 10:15 perfogren'de.
