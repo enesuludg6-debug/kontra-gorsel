@@ -2,28 +2,6 @@
 {
 "jargon": {},
 "tarih": [],
-"terim": [
-"sipariş defteri"
-],
-"acilis": "iddia",
-"kapanis": "rklb neutron a daha",
-"rekor": 0,
-"k89": [
-"fark",
-"asimetri"
-],
-"k89_son": "asimetri",
-"k89_hazir": [],
-"imza": "2p-duz-o-cerceve",
-"kalip": "L",
-"tur": "PORTFOY",
-"zaman": "26.11 14:56",
-"gun": "26.11",
-"uzunluk": 669
-},
-{
-"jargon": {},
-"tarih": [],
 "terim": [],
 "acilis": "iddia",
 "kapanis": "neocloud nvidia gpu larını",
@@ -1254,5 +1232,25 @@
 "gun": "29.11",
 "uzunluk": 597,
 "metin": "$MRVL bilançosu Salı gecesi. Opsiyon tarafında yön belli olmaya başladı.\n\nCuma'nın yarım seansında 4 Aralık vadeli 160 dolarlık call'da 2.002 kontrat döndü, kontrat fiyatı 1,66'dan 3,00'a çıktı. Aynı vadede 130 ve 120 dolarlık put'larda toplam hacim 1.198'de kaldı.\n\n140 dolarlık call ve put'u birlikte almak 20 dolar civarı tutuyor. Yani bilanço haftası için %14 civarı bir hareket bekleniyor.\n\nKasım'da %28 düşmüş bir hisse için bu kadar yukarı yönlü pozisyon az görülür. Bizim FY28 için 18 milyar dolarlık gelir beklentimiz duruyor, rehber bu yolu bozmadıkça yukarı tarafı daha güçlü görüyorum."
+},
+{
+"jargon": {
+"çarpan": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "bu düşüşün büyük kısmı",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "2p-duz-k-rakam",
+"kalip": "DERIN",
+"tur": "DERIN",
+"zaman": "29.11 12:01",
+"gun": "29.11",
+"uzunluk": 174,
+"metin": "$NVDA zirvesinden %37 aşağıda, 239 dolardan 150 dolara geldi.\n\nBu düşüşün büyük kısmı çarpandan geldi. Kazanç tahminleri aynı hızla inmedikçe bu seviyeleri pahalı görmüyorum."
 }
 ]
