@@ -834,3 +834,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 15:40 (29.11) AUTO (SONDAKIKA): - (kartsiz) - TUR-2911-1200 toplu planlama Buffer 6b0be9ca26fc92a50f104d02. Son 3 duzen: kartsiz, kartsiz, kartsiz.
 - 16:30 (29.11) AUTO (KISA): - (kartsiz) - TUR-2911-1200 toplu planlama Buffer 6b0be9ca247644ad4c41d354. Son 3 duzen: kartsiz, kartsiz, kartsiz.
 - 17:20 (29.11) AUTO (BAGLAM): - (kartsiz) - TUR-2911-1200 toplu planlama Buffer 6b0be9ca26fc92a50f104d96. Son 3 duzen: kartsiz, kartsiz, kartsiz.
+- 18:10 (29.11) AUTO (UZUN): - (kartsiz) - TUR-2911-1200 toplu planlama Buffer 6b0be9cbc7ca1e95efbad80e. Son 3 duzen: kartsiz, kartsiz, kartsiz.
