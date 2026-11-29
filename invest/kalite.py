@@ -398,7 +398,7 @@ def main():
         if re.search(r'f/k|ileri çarpan|konsensüs|revizyon|asimetri|ima edilen|pozisyonlanma|baz puan|rehber', _l) and not re.search(r'\byani\b|demek|\(|anlamına|diye bilinen|olarak bilinen', _l):
             hata.append('kural 113-F: profesyonel terim var ama açıklaması yok: en ağır terimi aynı cümlede "yani ..." ile sade Türkçe aç (ör. ileri F/K, yani fiyatın gelecek yıl beklenen kâra oranı).')
         # KURAL 116 (Enes 28.11 20:36): seviyede 'eklerim/çıkarırım' gibi işlem fiili yok; teknik yalnız TA tweetinde
-        if re.search(r'\b(eklerim|eklerdim|çıkarım|çıkarırım|alırım|satarım|alıcı olurum|satıcı olurum|kenarda kalırım|kenara çekilirim|pozisyonu? (büyütürüm|küçültürüm|azaltırım|artırırım)|kâr alırım|stop olurum)\b', _l):
+        if re.search(r'\b(eklerim|eklerdim|çıkarırım|alırım|satarım|alıcı olurum|satıcı olurum|kenarda kalırım|kenara çekilirim|pozisyonu? (büyütürüm|küçültürüm|azaltırım|artırırım)|kâr alırım|stop olurum)\b', _l):
             hata.append('kural 116: işlem fiili (eklerim, çıkarırım, alıcı olurum, kenara çekilirim...) yok; görüşü ve koşulu söyle, işlem bildirme.')
         if tur not in {'TEKNIK', 'TA-STIL', 'AKIS'}:
             _tek = re.findall(r'(\d+\s*günlük ortalama|hareketli ortalama|\bdestek\b|\bdirenç\b|kırılırsa|kırılım|trend çizgisi|haftalık kapanış|\bkapanış(ı)? (gelirse|gelmezse)|\büstü kapanış|\brsi\b|\bmacd\b|\bfibonacci\b|\bdip(in)? (altı|kırıl)|üstüne çıkarsa|altına inerse)', _l)
