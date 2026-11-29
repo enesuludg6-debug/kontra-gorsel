@@ -827,3 +827,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:5x (29.11) KURAL 124: Enes hesabın yönetimini tamamen Claude'a verdi (sınırsız yetki). BUFFER_KAPALI kaldırıldı.
 - 11:17 (29.11) AUTO (SONDAKIKA): - (kartsiz) - TUR-2911-1120 Enes 'çalışmaya başla' (kural 124) Buffer 6b0bdf8e26fc92a50f0c800d. Son 3 duzen: 2), k4_kiyas, kartsiz.
 - 12:00 (29.11) AUTO (TEKNIK): - (kartsiz) - TUR-2911-1120 planlı 12:00 Buffer 6b0bdfc816ff01c0e50c26f6. Son 3 duzen: k4_kiyas, kartsiz, kartsiz.
+- 12:40 (29.11) AUTO (TABLO): - (kartsiz) - TUR-2911-1120 planlı 12:40; 11:40 turu bu saatlere çakıştırmasın, sonraki boşluk 13:20+ Buffer 6b0bdfc85d138ae0a84db38f. Son 3 duzen: kartsiz, kartsiz, kartsiz.

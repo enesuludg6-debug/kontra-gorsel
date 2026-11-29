@@ -33,7 +33,7 @@ Son güncelleme: 29.11.2026 11:18 TSİ (C2). Turlar şunu okur: tur_basi.sh çı
 
 ## Kart
 - 25.11 11:38 KART3 VARSAYILAN (kural 84): Enes 6 örneğin hepsini beğendi (cizgi_olay, esleme, siralama, isi, bilanco, goreli); grafikler ham veriyle birebir, 'son veri' damgası, kart3.dogrula. Ölçüm: 2 hafta kart3 vs eski kart göreli görüntülenme (perfogren).
-- Son 3 düzen: k4_kiyas (EGITICI GPU ile ASIC), kartsiz (Kasım SOX -%14 civar), kartsiz (SPX 200G altında (72).11 ).
+- Son 3 düzen: kartsiz (Kasım SOX -%14 civar), kartsiz (SPX 200G altında (72), kartsiz (Zirveden uzaklık tab).11 ).
 - LOGO_BUYUT 1.8, küçültme YOK; bento ve skor kare logoyu taşımıyor (bilanço rakamı = uclu); dortlu/isi kartında logolu ticker rakama biniyor (logosuz isim).
 
 ## 13F serisi (Q3 2026)

@@ -4,25 +4,6 @@
 "tarih": [],
 "terim": [],
 "acilis": "iddia",
-"kapanis": "bridge data centres ın",
-"rekor": 0,
-"k89": [
-"fark"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "2p-satir-o-cerceve",
-"kalip": "I",
-"tur": "HABER",
-"zaman": "26.11 13:28",
-"gun": "26.11",
-"uzunluk": 496
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
 "kapanis": "alım geniş tabana yayılmadı",
 "rekor": 0,
 "k89": [
@@ -1258,5 +1239,23 @@
 "gun": "29.11",
 "uzunluk": 413,
 "metin": "Kasım bitmeden yarı iletkenlerdeki hasar netleşti.\n\n$SOX ay başından beri %14 civarı aşağıda. $NVDA, $MU ve $MRVL'de kayıp %26-28 bandında.\n\n$GOOGL ise ayı neredeyse düz geçiriyor. Satış yapay zekanın tamamına değil, çip tarafına yüklendi.\n\nPiyasa bunu talep zirvesi diye fiyatlıyor. Ben aynı fikirde değilim.\n\nHiper ölçekleyiciler capex rehberini kesmedikçe çip tarafında risk/ödül bizim lehimize dönmüş durumda."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "ama 200 günlüğün altı",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "TEKNIK",
+"tur": "TEKNIK",
+"zaman": "29.11 11:18",
+"gun": "29.11",
+"uzunluk": 328,
+"metin": "$SPX cuma günü 7.297'de kapattı. 200 günlük ortalama 7.354'te, yani endeks haftayı bu çizginin %1 altında bitirdi.\n\nZirveden uzaklık %6,7. Düzeltme bile sayılmaz.\n\nAma 200 günlüğün altı fonların risk azalttığı bölge. 7.354 üstünde kapanış gelmedikçe toparlanmayı teyitli görmüyorum, yukarıda ilk direnç 50 günlük ortalama 7.596."
 }
 ]
