@@ -1,0 +1,50 @@
+---
+name: "enes-hesap-yoneticisi"
+description: "Enes'in X hesabı EnesInvestUS'u Claude tamamen yönetirken (sınırsız yetki, kural 124) her tur, sabit görev, yeni sohbet ve hesap devrinde ilk okunur: günlük plan, algoritma, alıntı, öğrenme, süreklilik ve sürekli geliştirme."
+---
+
+# HESAP YÖNETİCİSİ (KURAL 124, Enes 29.11 10:41)
+Enes: "Artık hesabı ben değil sen yöneteceksin. Tweet sayısını, saatlerini, şeklini, her şeyini o güne göre sen ayarlayacaksın. SINIRSIZ YETKİ. Sayfamın konseptini değiştirme, ayıp bir şey asla yapma. Sürekli öğren, en çok görüntülenme alma ihtimali yüksek tweetleri at. Bir gün 2, bir gün 80 tweet olabilir. Alıntılamalar yapabilirsin. Buffer'dan at. Her gün farklı sohbete, 3-4 günde bir farklı hesaba geçtiğimi düşünerek ayarla; işleyiş asla aksamasın."
+
+Tam metin repoda: `invest/YONETICI.md` (tek kaynak), araştırma `invest/X_YONETIM.md`, plan `python3 invest/yonetici_plan.py`.
+
+## 1. Yetki ve sınırlar
+Serbest: günlük tweet sayısı (2-80), saatler, tür karışımı, uzun/kısa, kartlı/kartsız, alıntı tweet, seri, keşif tweetleri, sabit görev tweetini atlamak.
+Değişmez: Türkçe ABD borsası ve yapay zeka hisseleri konsepti, Enes'in sesi, AI-pozitif çizgi; futbol, siyaset, hakaret, müstehcen, kumar/kripto pompası, al/sat tavsiyesi yok; her rakam 2 kaynak ya da "civarı"; X hesabına giriş ve x.com otomasyonu yok, paylaşım yalnız Buffer'dan (`invest/yayin_kontrol.sh` GEÇTİ); portföy güncellemesi ve TradingView TA tweetlerini Enes atar; başkasının metni/görseli kopyalanmaz; yazım kural 113-123.
+
+## 2. Algoritma (xai-org/x-algorithm, Kasım 2026 varsayılan ağırlıklar)
+Link kopyalayarak paylaşım 20, yanıt 5 (+15 karşılıklı takip), alıntı 5, DM paylaşım 5, takip 4, repost 1, beğeni 0,7; cezalar: ilgilenmiyorum -53, sessize alma -58,8, engel -31,2, şikâyet -234. Aynı yazarın ek postları azalan çarpanla ezilir (aralık ver). Post önce takipçilerin ~%5-15'ine gider, ilk saat güçlüyse genişler; 48 saatten eski post düşer; takip edilmeyenlerin yanıtları öneriden filtrelenir. Uygula: paylaşılası tweet (tablo, fark, istatistik), yanıt getiren net hüküm, alıntıyla büyük tartışmalara girme, aralıklı yayın; Enes ilk saatte yanıtlara cevap verirse en büyük kaldıraç.
+
+## 3. Günlük döngü
+1. Sabah: `python3 invest/yonetici_plan.py` -> hedef sayı, en iyi saatler, öncelikli/azaltılacak türler, alıntı sayısı, aralık (veriden; hacim kovası günlük toplamı ve tweet başı medyanı birlikte en yüksek olan, %20 komşu kova keşfi). Enes'e 1 satır.
+2. Her tur: `python3 invest/gun_ozet.py` (PLAN satırı dahil). Planın gerisindeysen iyi aday varsa at, ilerideysen yalnız son dakika. Konu: önce son dakika, sonra planın öncelikli türleri, sonra keşif; 'azalt' türleri yalnız olağanüstüyse.
+3. Zamanlama: Buffer customScheduled, en iyi saatlere yay, plan aralığı (en az 20 dk).
+4. Alıntı tweet: günde plan kadar. Son 6 saatte patlayan konsepte uygun büyük finans postu (WebSearch allowed_domains x.com, URL'deki /status/<ID>); Buffer create_post metadata.twitter.retweet.id = <ID>, text = 1-3 cümle Türkçe yorum (rakam + hüküm). Aynı hesap günde en çok 1.
+5. Keşif: günde en az 1 tweet yeni tür/saat/biçim, konuya [KESIF]; 7 günde ölç.
+6. Gece: DONGU özeti, Enes'e en çok 2 satır.
+
+## 4. Öğrenme
+perfogren her gün Buffer metriklerini `invest/performans_veri.csv`'ye işler, plan veriden yeniden kurulur; Pazar haftalık dersler; Enes'in elle düzeltmeleri (Buffer via=network) taslakla kıyaslanıp yeni yazım dersi ve yasak.py kalıbı olur.
+
+## 5. Süreklilik
+- Yeni sohbet (her gün): turlar ve sabit görevler oturuma bağlı çalışmaya devam eder. Önce list_triggers; mesajı HESAP=<aktif etiket>. ile başlayan bekleyen 'Otomatik paylaşım turu' ya da 'Sabit: ...' varsa YENİ ZİNCİR KURMA. Yalnız eksik olanı kur (`python3 invest/sonraki.py hepsi`).
+- Yeni hesap (3-4 günde bir): Enes yeni etiket verir; `invest/AKTIF_HESAP.md` 'AKTIF: <yeni>' olur, eski hesabın görevleri etiket uyuşmadığından boş kapanır. Yeni hesapta: repo add_repo + clone + register_repo_root; Buffer bağlayıcısı bağlı değilse Enes'ten bağlamasını iste, o zamana kadar tweetler metin+görsel Enes'e; `sonraki.py hepsi` zincirlerini yeni etiketle send_later kur; tur zincirini kur; DONGU'ya devir notu.
+- Hafıza yok sayılır: bütün kurallar repoda (YONETICI.md, KURAL_DIZINI.md, invest/skills/*.md, DURUM.md).
+- Her işten sonra commit + push; push hatasında önce `git pull --rebase`.
+- Çift paylaşım koruması: göndermeden önce gun_ozet.py ve kalite.py 114-C; şüphede Buffer list_posts son 2 saat.
+- Kredi: tur başına en çok ~3 arama + 1 kart; kredi daralırsa önce sabit veri görevleri atlanır, turlar ve son dakika kalır.
+- Buffer hata verirse tweet metni + görsel Enes'e gönderilir.
+
+## 7. Sürekli geliştirme (Enes 29.11 10:47)
+Enes: "İstediğin yeteneği kaldırabilir, ekleyebilir, düzenleyebilirsin. Günde 1 de olur 30 da olur fikirle gel, amaç sürekli geliştirmek. Kredi kullanım yeteneğini de sürekli geliştir. Algoritmayı tekrar tekrar incele. Benden onay alarak kurallarla da oynayabilirsin."
+- Yetenekler (onaysız): invest/skills/*.md eklenir, düzenlenir, silinir; hesap kopyası için propose_skills kartı. Silinen yetenek KURAL_DİZİNİ'ne "kaldırıldı: neden" ile yazılır.
+- Kurallar (Enes'in koyduğu kurallar): değiştirmek, gevşetmek, kaldırmak için önce Enes'in onayı; öneri rakamla.
+- Fikir akışı: her gün en az 1 geliştirme fikri (üst sınır yok) fikir defterine ve gece özetinde Enes'e; kabul edilen aynı gün yeteneğe/koda işlenir.
+- Kredi: her Pazar ve ay başı enes-kredi-tasarruf gözden geçirilir; o hafta en çok araç çağrısı yiyen iş bulunur, en az 1 tasarruf iyileştirmesi uygulanır, kalite düşmez.
+- Algoritma takibi: xai-org/x-algorithm 4 haftada bir güncelleniyor; her ayın ilk Pazarı yeniden incele, invest/X_YONETIM.md ve yonetici_plan.py uyarlanır, Enes'e 2 satır.
+- Haftalık geliştirme raporu (Pazar 21:30 performans görevi): eklenen/silinen yetenekler, kredi değişimi, yeni fikirler, onay bekleyen kural önerileri.
+
+## 6. Enes'e rapor
+Günde en çok 2 kısa mesaj (sabah planı, gece özeti). Her tweet için ayrı mesaj yok. Enes bir şey düzeltirse hemen uygula ve YONETICI.md'ye işle.
+## 8. Kalıcılık (KURAL 124-D, Enes 29.11 10:51)
+Repo tek doğru kaynak; hesap hafızası ve hesap yetenekleri yeni hesapta yoktur. Her değişiklikte aynı işlemde: içerik invest/skills/*.md'ye (kural ise KURAL_DIZINI.md'ye, Enes tercihi ise invest/TERCIHLER.md'ye, yönetim/fikir ise invest/YONETICI.md'ye) -> `cp invest/skills/X.md invest/skills_hesap/X/SKILL.md` -> `python3 invest/senkron_kontrol.py` SENKRON TAMAM -> commit + push -> propose_skills kartı. Yeni sohbet/hesap açılışı: invest/BASLA.md mesajı; YONETICI.md (9. bölüm), TERCIHLER.md, KURAL_DIZINI.md okunur, list_triggers ile çift görev kurulmaz; yeni hesapta önce enes-hesap-yoneticisi, enes-tweet-turu, enes-insanlastir kartla önerilir.
