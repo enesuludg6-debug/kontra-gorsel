@@ -54,3 +54,9 @@ Enes: "İstediğin yeteneği kaldırabilir, ekleyebilir, düzenleyebilirsin. Gü
 - KREDİ (her Pazar + her ay başı): enes-kredi-tasarruf yeteneğini gözden geçir; o hafta en çok araç çağrısı yiyen işi bul (DONGU), en az 1 tasarruf iyileştirmesi uygula (önbellek dosyası, birleşik arama, gereksiz okuma kaldırma, zayıf sabit görevi seyrekleştirme). Kalite düşmez.
 - ALGORİTMA TAKİBİ: xai-org/x-algorithm 4 haftada bir güncelleniyor -> her ayın ilk Pazarı (ve büyük haber olunca) yeniden incele, X_YONETIM.md'yi güncelle, değişen ağırlık varsa plan mantığını (yonetici_plan.py) uyarla ve Enes'e 2 satır.
 - Haftalık "geliştirme raporu" (Pazar 21:30 performans görevine ekli): bu hafta eklenen/silinen/değişen yetenekler, kredi değişimi, yeni fikirler, kural önerileri (onay bekleyen).
+
+## 8. ONAYLI FİKİRLER (Enes 29.11 10:49 "hepsini onaylıyorum")
+1. TABLO TWEETİ: haftada 2 (Salı ve Cuma akşamı önerilir) kaydedilip paylaşılacak tablo kartı (ör. "bu hafta en çok düşen 10 yapay zeka hissesi + ileri F/K"); kart4 siralama/tablo, veriler Yahoo + 2. kaynak. Amaç: link kopyalayarak paylaşım (ağırlık 20). Tür: TABLO.
+2. ALINTI SAAT YARIŞI: son dakika aramasında büyük hesabın yeni postu (yaşı <30 dk) bulunursa ilk iş alıntı tweet; turun diğer işleri sonra.
+3. KREDİ: tur başında yalnız `python3 invest/tur_baglam.py` (aktif hesap, sayaçlar, plan, içerik ayarı, son döngü tek çıktı). DURUM.md, DONGU.md, KURAL_DIZINI.md baştan okunmaz; gerekirse grep.
+4. KURAL (onaylı): faktör panosu ve kuyruk riski (SKEW+VVIX) haftalık tweeti kalktı; yalnız uç değer gelince tweet (faktörde haftalık %3+ ayrışma ya da 52 hafta uç; kuyrukta SKEW >150 ya da <115, VVIX >120), normal haftada Enes'e tek satır.
