@@ -28,3 +28,10 @@ Mobilden yazılırken Chrome bağlı değilse adım 2 atlanır; tweet yalnız Cl
 - Siteye yalnız tweet metni gider; Enes'in kişisel bilgisi, hesap bilgisi, portföy tutarları gitmez.
 - Site metne link/emoji/hashtag eklerse temizlenir.
 - 7 gün sonra ölç: insanlaştırılmış tweetlerin medyan görüntülenmesi diğerlerinden iyi değilse Enes'e rakamla raporla.
+
+## KURAL 123-B — TARAYICISIZ İÇ İNSANLAŞTIRMA (Enes 29.11 10:32: "pc'de açamam, buna bir çözüm bul")
+Bu ortamdan insanlaştırıcı sitelere bağlantı yok (ağ engeli), Enes telefondan yazıyor ve bilgisayar açamıyor. Bu yüzden insanlaştırma içeride yapılır:
+- `python3 invest/insan_puan.py < metin`: taslağı Enes'in gerçek tweetlerinin (SES_ORNEKLERI.md) biçem ölçüleriyle kıyaslar (ortalama cümle boyu, boy çeşitliliği, 22+ kelimelik cümle, '-ması/-mesi' yoğunluğu, parantez, noktalı virgül, iki nokta sunumu, okurla bağ). 70 altı = YENİDEN YAZ. yayin_kontrol.sh içinde zorunlu adım.
+- Yeniden yazarken kural 122 dersleri: kısa cümle, bir kısa vurucu cümle, fiille kur, 'biz/gördük/bence', parantez en çok 1-2.
+- İlk ölçüm (29.11): eski GPU taslağı 66 (Enes düzeltmesine benzer hali 100), Fed uzun tweeti 68. Ölçü Enes'in elle yaptığı düzeltmelerle aynı yönde çalışıyor.
+- Tarayıcı bağlıysa (bilgisayarda Chrome açık) dış site adımı (123) bunun üstüne eklenir.
