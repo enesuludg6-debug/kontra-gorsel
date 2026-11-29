@@ -829,3 +829,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12:00 (29.11) AUTO (TEKNIK): - (kartsiz) - TUR-2911-1120 planlı 12:00 Buffer 6b0bdfc816ff01c0e50c26f6. Son 3 duzen: k4_kiyas, kartsiz, kartsiz.
 - 12:40 (29.11) AUTO (TABLO): - (kartsiz) - TUR-2911-1120 planlı 12:40; 11:40 turu bu saatlere çakıştırmasın, sonraki boşluk 13:20+ Buffer 6b0bdfc85d138ae0a84db38f. Son 3 duzen: kartsiz, kartsiz, kartsiz.
 - 13:20 (29.11) AUTO (AKIS): - (kartsiz) - TUR-2911-1140 planlı 13:20; planlı kuyruk 12:00,12:40,13:20 Buffer 6b0be5525d138ae0a84fb9cc. Son 3 duzen: kartsiz, kartsiz, kartsiz.
+- 14:00 (29.11) AUTO (DERIN): - (kartsiz) - TUR-2911-1200 toplu planlama Buffer 6b0be9c95d138ae0a851a045. Son 3 duzen: kartsiz, kartsiz, kartsiz.

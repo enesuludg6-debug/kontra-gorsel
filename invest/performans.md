@@ -333,3 +333,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 29.11 | 12:00 | TEKNIK | SPX 200G altında (7297 vs 7354), zirveden %6.7, direnç 50G 7596 (planlı) | kartsiz | 6b0bdfc816ff01c0e50c26f6 |
 | 29.11 | 12:40 | TABLO | Zirveden uzaklık tablosu MU47 NVDA37 AMD35 TSLA18 SPX7, MRVL Salı sınav (planlı; haftalık tablo 1/2) | kartsiz | 6b0bdfc85d138ae0a84db38f |
 | 29.11 | 13:20 | AKIS | MRVL 4 Ara 160C 2002 kontrat 1.66->3.00, put 130/120 1198; straddle 140 ~20$ ~%14; FY28 18B (planlı) | kartsiz | 6b0be5525d138ae0a84fb9cc |
+| 29.11 | 14:00 | DERIN | planlı Q05 (Enes: hak Pzt 08:00 yenilenir, önceden kur) | kartsiz | 6b0be9c95d138ae0a851a045 |

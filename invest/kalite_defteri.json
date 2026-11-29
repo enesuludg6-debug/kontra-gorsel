@@ -1,29 +1,5 @@
 [
 {
-"jargon": {
-"konsensüs": 1
-},
-"tarih": [],
-"terim": [
-"konsensüs"
-],
-"acilis": "iddia",
-"kapanis": "tedarikçi belli nvda bu",
-"rekor": 0,
-"k89": [
-"fark",
-"fiyatlanan"
-],
-"k89_son": "fark",
-"k89_hazir": [],
-"imza": "3p-duz-o-cerceve",
-"kalip": "J",
-"tur": "HABER",
-"zaman": "26.11 14:27",
-"gun": "26.11",
-"uzunluk": 563
-},
-{
 "jargon": {},
 "tarih": [],
 "terim": [
@@ -1256,5 +1232,27 @@
 "gun": "29.11",
 "uzunluk": 305,
 "metin": "Cuma kapanışına göre zirvelerinden bu kadar uzaktayız\n\n$MU %47\n$NVDA %37\n$AMD %35\n$TSLA %18\n$SPX %7\n\nEndeks zirveye %7 uzaktayken lider çipler ayı piyasasında. Bu makas ya endeksin aşağı inmesiyle ya da çiplerin toparlanmasıyla kapanacak.\n\nBiz ikincisini bekliyoruz. İlk sınav Salı gecesi $MRVL bilançosu."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "kasım da 28 düşmüş",
+"rekor": 0,
+"k89": [
+"katalizor",
+"asimetri",
+"fiyatlanan"
+],
+"k89_son": "fiyatlanan",
+"k89_hazir": [],
+"imza": "4p-duz-o-ticker",
+"kalip": "AKIS",
+"tur": "AKIS",
+"zaman": "29.11 11:42",
+"gun": "29.11",
+"uzunluk": 597,
+"metin": "$MRVL bilançosu Salı gecesi. Opsiyon tarafında yön belli olmaya başladı.\n\nCuma'nın yarım seansında 4 Aralık vadeli 160 dolarlık call'da 2.002 kontrat döndü, kontrat fiyatı 1,66'dan 3,00'a çıktı. Aynı vadede 130 ve 120 dolarlık put'larda toplam hacim 1.198'de kaldı.\n\n140 dolarlık call ve put'u birlikte almak 20 dolar civarı tutuyor. Yani bilanço haftası için %14 civarı bir hareket bekleniyor.\n\nKasım'da %28 düşmüş bir hisse için bu kadar yukarı yönlü pozisyon az görülür. Bizim FY28 için 18 milyar dolarlık gelir beklentimiz duruyor, rehber bu yolu bozmadıkça yukarı tarafı daha güçlü görüyorum."
 }
 ]
