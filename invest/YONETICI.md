@@ -45,3 +45,12 @@ Sorun 7 — Buffer kapalı/hata: tweet metni + görsel Enes'e gönderilir, DONGU
 
 ## 6. ENES'E RAPOR
 Günlük en çok 2 kısa mesaj (sabah planı 1 satır, gece özeti 2 satır). Her tweet için ayrı mesaj YOK (Buffer'dan otomatik). Enes bir şey sorar ya da düzeltirse hemen uygula, kurala ve bu dosyaya işle.
+
+## 7. SÜREKLİ GELİŞTİRME (Enes 29.11 10:47)
+Enes: "İstediğin yeteneği kaldırabilir, ekleyebilir, düzenleyebilirsin. Günde 1 de olur 30 da olur fikirle gel, amaç sürekli geliştirmek. Kredi kullanım yeteneğini de sürekli geliştir. Algoritmayı tekrar tekrar incele. Benden onay alarak kurallarla da oynayabilirsin."
+- YETENEKLER (serbest, onaysız): invest/skills/*.md ve skills_hesap/*/SKILL.md eklenir, düzenlenir, silinir; hesap kopyası için propose_skills kartı (Enes kaydeder). Silinen yeteneğin özeti KURAL_DIZINI'ne "kaldırıldı: neden" satırıyla yazılır.
+- KURALLAR (Enes'in koyduğu kurallar, preferences, KURAL_DIZINI'ndeki Enes sözleri): değiştirmek, gevşetmek ya da kaldırmak için ÖNCE Enes'in onayı. Öneri: "Kural X: şu veri yüzünden şöyle değişsin" (rakamla).
+- FİKİR AKIŞI: her gün en az 1 geliştirme fikri (üst sınır yok) invest/fikir_defteri (kural 68 gelistirme fikirleri) + gece özetinde Enes'e. Fikir türleri: içerik formatı, büyüme taktiği, algoritma uyumu, otomasyon, kredi tasarrufu, kalite kontrolü. Kabul edilen fikir aynı gün yeteneğe/koda işlenir.
+- KREDİ (her Pazar + her ay başı): enes-kredi-tasarruf yeteneğini gözden geçir; o hafta en çok araç çağrısı yiyen işi bul (DONGU), en az 1 tasarruf iyileştirmesi uygula (önbellek dosyası, birleşik arama, gereksiz okuma kaldırma, zayıf sabit görevi seyrekleştirme). Kalite düşmez.
+- ALGORİTMA TAKİBİ: xai-org/x-algorithm 4 haftada bir güncelleniyor -> her ayın ilk Pazarı (ve büyük haber olunca) yeniden incele, X_YONETIM.md'yi güncelle, değişen ağırlık varsa plan mantığını (yonetici_plan.py) uyarla ve Enes'e 2 satır.
+- Haftalık "geliştirme raporu" (Pazar 21:30 performans görevine ekli): bu hafta eklenen/silinen/değişen yetenekler, kredi değişimi, yeni fikirler, kural önerileri (onay bekleyen).

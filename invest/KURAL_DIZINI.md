@@ -88,3 +88,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 123 (29.11 10:29): insanlaştırma hattı (skill enes-insanlastir, insan_kontrol.py).
 - 123-B (29.11 10:32): tarayıcısız iç insanlaştırma insan_puan.py (yayin_kontrol zorunlu, 70 altı yeniden yaz).
 - 124 (29.11 10:41): HESAP YÖNETİCİSİ, sınırsız yetki; tek kaynak YONETICI.md, plan yonetici_plan.py, araştırma X_YONETIM.md; Buffer yeniden açık; alıntı tweet serbest.
+- 124-B (29.11 10:47): yetenekler serbest, kurallar onaylı; günde ≥1 fikir; haftalık kredi iyileştirmesi; aylık algoritma takibi (YONETICI.md 7).
