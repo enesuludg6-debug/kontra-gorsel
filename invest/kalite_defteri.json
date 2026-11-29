@@ -1,24 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "neocloud nvidia gpu larını",
-"rekor": 0,
-"k89": [
-"fark"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "2p-satir-o-cerceve",
-"kalip": "A",
-"tur": "DERIN-ANALIZ",
-"zaman": "26.11 15:22",
-"gun": "26.11",
-"uzunluk": 599
-},
-{
 "jargon": {
 "pozisyonlanma": 1
 },
@@ -1252,5 +1233,25 @@
 "gun": "29.11",
 "uzunluk": 174,
 "metin": "$NVDA zirvesinden %37 aşağıda, 239 dolardan 150 dolara geldi.\n\nBu düşüşün büyük kısmı çarpandan geldi. Kazanç tahminleri aynı hızla inmedikçe bu seviyeleri pahalı görmüyorum."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [
+"f/k"
+],
+"acilis": "iddia",
+"kapanis": "çiplerde bu ay konuşulan",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "4p-duz-k-cerceve",
+"kalip": "EGITICI",
+"tur": "EGITICI",
+"zaman": "29.11 12:01",
+"gun": "29.11",
+"uzunluk": 429,
+"metin": "Cari F/K ile ileri F/K arasındaki fark, büyüyen şirkette her şeyi değiştiriyor.\n\nCari F/K hisse fiyatını son 12 ayın kârına böler. İleri F/K ise önümüzdeki 12 ayın beklenen kârına.\n\nKârı yılda %50 büyüyen bir şirket cari bazda 45 kat görünürken ileri bazda 30 kata iner. Aynı hisse, aynı fiyat.\n\nÇiplerde bu ay konuşulan pahalılık tartışmasında önce hangi F/K'nın kullanıldığına bakmak lazım. Biz hep ileri F/K'yı takip ediyoruz."
 }
 ]
