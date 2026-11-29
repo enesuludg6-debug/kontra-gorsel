@@ -780,3 +780,12 @@ Veri (351 tweet): sistem ort. 2,3 beğeni, Enes 5,8, portföy 12,7, eğitici 5,8
 - Yazım 54-F: soyut 'X'in yansıması / genel kaçış' YOK; somut yaz: hangi hisseler, ne kadar, faiz kaç bp.
 - Rakam tek kaynaksa 'civarı' (kural 78) ya da 2. kaynak (CNBC/Investing).
 - Kart: haber_dosya (Nasdaq 100 + 10Y/2Y vadeli mini grafik, bugün 5 dk). ve TA-FARK tekrarları (O-xxx dersi), skill kopyası ile DEVIR_TAM kural numarası uyumu; Enes'e 3-5 madde.
+
+
+## KURAL 122-B (Enes 29.11 11:21: "1000 kere mi söyleyeceğim sana böyle ibareler kullanma")
+YASAK: "Piyasa bunu X diye fiyatlıyor. Ben aynı fikirde değilim." ve aynı ailenin her biçimi: "ben aynı fikirde değilim", "farklı düşünüyorum", "benim ayrıştığım yer", "piyasa/konsensüs şöyle diyor. ben değil" iki cümlelik karşıtlık kurgusu.
+Neden: okura yapay, ezber bir karşıtlık gibi geliyor; 113-D farklı görüş uyarısını kapatmak için kurulan kalıp buydu.
+Yerine: görüşü gerekçesiyle TEK düz cümlede söyle. Örnek: "Hiper ölçekleyiciler capex rehberini kesmedikçe bu düşüşün temelde bir karşılığı yok." / "Tahminlerde indirim yok ama hisse %26 düştü, bu bana pozisyon boşaltması gibi geliyor."
+113-D/113 bölümlerindeki "Piyasa ... fiyatlıyor, konsensüs ..., benim ayrıştığım yer" örnekleri bu kuralla GEÇERSİZ; içerik (rakam, kıyas, tetik) sürer, kalıp kullanılmaz.
+Kontrol: yasak.py 122-B satırları engeller; kalite.py uyarısı bu kalıpla kapatılamaz.
+DERS (süreç): kalite uyarısını kapatmak için metne kalıp cümle EKLEME; uyarı olgu ya da gerekçeyle karşılanmıyorsa uyarıyı bırak, tweet yine GEÇTİ ise atılır.

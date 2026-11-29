@@ -92,3 +92,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 124-C (29.11 10:49 Enes onay): tablo tweeti haftada 2, alıntı ilk 30 dk önceliği, tur_baglam.py ile kredi tasarrufu, faktör/kuyruk yalnız uç değerde.
 - 124-D (29.11 10:51): KALICILIK — repo tek kaynak; her değişiklik skills + skills_hesap + KURAL_DIZINI/TERCIHLER/YONETICI'ye; senkron_kontrol.py (YONETICI.md 9).
 - 124-E (29.11 10:56): geliştirmeyi geliştirme — gelistirme.py defteri, ölçütsüz değişiklik yok, haftalık isabet raporu süreci ayarlar, aylık süreç retrosu (YONETICI.md 10).
+- 122-B (29.11 11:21): "Piyasa bunu X diye fiyatlıyor. Ben aynı fikirde değilim." karşıtlık kurgusu ailesi YASAK; görüş gerekçesiyle tek düz cümle. yasak.py engeller. Yer: enes-tweet-turu, enes-fon-yoneticisi-dili, YZ_IZLERI.

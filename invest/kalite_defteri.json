@@ -1,24 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "alım geniş tabana yayılmadı",
-"rekor": 0,
-"k89": [
-"pozisyon"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-satir-o-cerceve",
-"kalip": "E",
-"tur": "HABER",
-"zaman": "26.11 13:54",
-"gun": "26.11",
-"uzunluk": 520
-},
-{
 "jargon": {
 "konsensüs": 1
 },
@@ -1257,5 +1238,23 @@
 "gun": "29.11",
 "uzunluk": 328,
 "metin": "$SPX cuma günü 7.297'de kapattı. 200 günlük ortalama 7.354'te, yani endeks haftayı bu çizginin %1 altında bitirdi.\n\nZirveden uzaklık %6,7. Düzeltme bile sayılmaz.\n\nAma 200 günlüğün altı fonların risk azalttığı bölge. 7.354 üstünde kapanış gelmedikçe toparlanmayı teyitli görmüyorum, yukarıda ilk direnç 50 günlük ortalama 7.596."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "biz ikincisini bekliyoruz i",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "4p-satir-k-cerceve",
+"kalip": "TABLO",
+"tur": "TABLO",
+"zaman": "29.11 11:18",
+"gun": "29.11",
+"uzunluk": 305,
+"metin": "Cuma kapanışına göre zirvelerinden bu kadar uzaktayız\n\n$MU %47\n$NVDA %37\n$AMD %35\n$TSLA %18\n$SPX %7\n\nEndeks zirveye %7 uzaktayken lider çipler ayı piyasasında. Bu makas ya endeksin aşağı inmesiyle ya da çiplerin toparlanmasıyla kapanacak.\n\nBiz ikincisini bekliyoruz. İlk sınav Salı gecesi $MRVL bilançosu."
 }
 ]

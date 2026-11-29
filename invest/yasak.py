@@ -183,6 +183,12 @@ for _p, _m in [(r"\b(en büyük |asıl |önemli )?(değişiklik|nokta|mesele|far
                (r"\b(veriler?|rakamlar?|veri seti) (geldi|söylüyor|gösteriyor ki|anlatıyor)", "122: veriyi özne yapma ('veriler geldi'); Enes: 'verileri bu hafta görmüştük'"),
                (r"aynı sepet", "122: 'aynı sepette fiyatladı' kitabi; Enes: 'temelinden bağımsız şekilde'")]:
     if re.search(_p, low): hata.append(_m)
+# KURAL 122-B (Enes 29.11 11:21 "1000 kere mi söyleyeceğim"): "Piyasa bunu X diye fiyatlıyor. Ben aynı fikirde değilim." kurgulu karşıtlık kalıbı YASAK
+for _p, _m in [(r"piyasa\s+(bunu|bunları|şunu|bu düşüşü|bu satışı|bu hareketi)?\s*[^.\n]{0,40}\bdiye\s+fiyatl", "122-B: 'Piyasa bunu X diye fiyatlıyor' kurgu kalıbı yasak; olguyu düz yaz ('tahminlerde indirim yok ama hisse %26 düştü')"),
+               (r"\b(ben\s+)?(aynı fikirde değilim|bu fikre katılmıyorum|farklı düşünüyorum|öyle düşünmüyorum)", "122-B: 'ben aynı fikirde değilim' yapay karşıtlık yasak; görüşü gerekçesiyle tek cümlede düz söyle"),
+               (r"\b(benim )?ayrıştığım (yer|nokta)", "122-B: 'ayrıştığım yer' yasak (113 notu)"),
+               (r"(konsensüs|piyasa|herkes)[^.\n]{0,60}\.\s*(ben|bense|biz)\b[^.\n]{0,15}(değil|farklı|katılm)", "122-B: 'piyasa şöyle diyor. ben değil' iki cümlelik karşıtlık kurgusu yasak")]:
+    if re.search(_p, low): hata.append(_m)
 # KURAL 118-B (Enes 28.11 22:23): "sürekli görüşüm değişir ifadesini kullanıyorsun" -> bu aile YASAK
 if re.search(r"(fikrim|görüşüm|görüşümü|bakışım|kanaatim|düşüncem)\s+(de\s+)?değiş|görüşümü değiştir|fikrimi değiştir", low):
     hata.append("118-B: 'fikrim/görüşüm değişebilir' ailesi yasak (Enes 28.11 22:23). Tetikleyiciyi düz söyle: '445'in altında kapanış gelmedikçe trendde bozulma yok', 'sipariş defteri gerilemedikçe bu iskontoyu mantıksız buluyorum', 'rehber düşmedikçe bu düşüşün temelde karşılığı yok'")

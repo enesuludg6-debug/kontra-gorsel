@@ -388,7 +388,7 @@ def main():
         _amator = re.findall(r'\b(güzel|harika|müthiş|uçtu|uçuyor|çakıldı|patladı|roket|fırsat|kaçırma|bomba|efsane|gerçek alım|alım gerçek|süper|inanılmaz|resmen)\b', _l)
         if _amator: hata.append(f'kural 113-D: amatör ifade {sorted(set(_amator))}: kurumsal karşılığını yaz (ör. fırsat -> asimetrik risk/ödül, uçtu -> %X prim, alım gerçek -> hacim teyitli).')
         if not re.search(r'piyasa|fiyatl|konsensüs|beklenti|herkes|ortak görüş|pozisyonlanma', _l) or not re.search(r'\bben\b|benim|bence', _l):
-            hata.append('kural 113-D: farklı görüş (variant perception) yok: piyasanın/konsensüsün ne düşündüğünü ve benim nerede ayrıştığımı birlikte yaz.')
+            hata.append('kural 113-D (122-B ile): görüşünü gerekçesiyle düz yaz (ör. "capex rehberi kesilmedikçe bu düşüşün temelde karşılığı yok"). "Piyasa bunu X diye fiyatlıyor, ben aynı fikirde değilim" kurgusu YASAK, bu uyarıyı o kalıpla kapatma.')
         # KURAL 113-E (Enes 19:35 'daha da prof'): kurumsal veri derinliği (fiyat dışı, rakamlı metrik) + senaryo
         if not re.search(r'\d[\d,\.]*\s*(kat\b|katı|x\b|baz puan)|(marj|f/k|konsensüs|revizyon|nakit akış|rehber|beklenti|ima edilen|eps|hisse başı)[^.\n]{0,50}\d', _l):
             hata.append('kural 113-E: fiyat dışı kurumsal metrik yok: rakamıyla çarpan (x kat), marj, konsensüs/beklenti, revizyon, rehber, EPS ya da opsiyon ima edilen hareket ekle.')

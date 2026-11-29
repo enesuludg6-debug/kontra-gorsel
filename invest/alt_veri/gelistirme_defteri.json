@@ -94,5 +94,17 @@
   "olcum": "2026-12-06",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 9,
+  "tarih": "2026-11-29",
+  "ad": "122-B karşıtlık kurgusu yasağı + kalite uyarısını kalıpla kapatmama",
+  "tur": "hata",
+  "olcut": "Enes'in kalıp düzeltmesi tekrar gelir mi",
+  "beklenen": "7 günde aynı aile 0 kez",
+  "kaynak": "enes-duzeltme",
+  "olcum": "2026-12-06",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]
