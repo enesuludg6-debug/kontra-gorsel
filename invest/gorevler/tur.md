@@ -1,4 +1,5 @@
 # Otomatik paylaşım turu (kural 42 + 95 + 96 + 97 + 98 + 99) — SABİT TALİMAT
+> İNSANLAŞTIRMA (kural 123, skill enes-insanlastir): GEÇTİ alan her metin tarayıcı bağlıysa insanlaştırıcı siteden geçer, insan_kontrol.py + yayin_kontrol.sh ile Claude onayı, sonra Enes'e.
 > GEÇİCİ: invest/BUFFER_KAPALI.md varsa Buffer YOK; tweet + görsel Enes'e gönderilir.
 > Her turda konu seçmeden önce DURUM.md "İÇERİK AYARI" bloğunu oku (perfogren dersleri, öncelik sırası).
 Kural 99 (27.11, Claude Academy: "tekrar eden talimat prompta değil skill/dosyaya; durum hesaplanır"): tur mesajı KISADIR, sayaçlar `gun_ozet.py`'den gelir, kurallar bu dosyadan.

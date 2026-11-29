@@ -85,3 +85,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 121 (28.11 21:45): günde ≥1 opsiyon akışı tweeti (tur AKIS), skill enes-opsiyon-akisi, doğrulama akis_tara.py (Yahoo v8 opsiyon sembolü).
 - 118-B (28.11 22:23): 'fikrim/görüşüm değişebilir' ailesi yasak; tetikleyici '-medikçe' ya da düz koşul cümlesiyle.
 - 122 (29.11 10:24): Enes'in elle düzeltmeleri: okurla 'biz', veri özne değil, sunum kalıbı yok, görseli tekrar etme, kısa paragraf, 'yapay zeka'.
+- 123 (29.11 10:29): insanlaştırma hattı (skill enes-insanlastir, insan_kontrol.py).
