@@ -1,27 +1,5 @@
 [
 {
-"jargon": {
-"fiyatlama": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "beklenti 37 nin üstünde",
-"rekor": 0,
-"k89": [
-"katalizor",
-"fiyatlanan"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-o-rakam",
-"kalip": "H",
-"tur": "HABER",
-"zaman": "26.11 21:03",
-"gun": "26.11",
-"uzunluk": 495
-},
-{
 "jargon": {},
 "tarih": [],
 "terim": [],
@@ -1248,5 +1226,23 @@
 "gun": "29.11",
 "uzunluk": 311,
 "metin": "Sabah neocloud tezini konuşmuştuk, Kasım bu tarafa çok sert geçti.\n\n$NBIS ayı %42 civarı, $CRWV %20 civarı kayıpla kapatıyor.\n\nBu iki şirket kapasiteyi önce kurup sonra kiralıyor, yani finansman maliyetini en çok taşıyan grup. 10 yıllık tahvil faizi %4,94'te durdukça bu baskının kolay kalkacağını düşünmüyorum."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "çip tarafından çıkan paranın",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "BAGLAM",
+"tur": "BAGLAM",
+"zaman": "29.11 12:01",
+"gun": "29.11",
+"uzunluk": 322,
+"metin": "$PLTR haftayı %12 yükselişle kapattı, Kasım kaybını %6,5 civarına indirdi.\n\nAynı hafta $AVGO %10 civarı düştü.\n\nÇip tarafından çıkan paranın bir kısmı yazılıma geçiyor. Yazılım şirketleri donanım siparişine bağlı değil, gelirleri abonelikten geliyor, bu tür bir satış dalgasında yatırımcının sığındığı yer de orası oluyor."
 }
 ]
