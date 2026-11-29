@@ -329,3 +329,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 29.11 | 01:05 | K111-HABER | K111 ORAN:2x insiderwave 797,6B/399,3B: ABD borsası 6 Aralık'tan 23 saat (TSİ seans saatleri) | ozel | ENES-ELLE |
 | 29.11 | 09:40 | TEZ | TEZ neocloud 1,0-1,2x kapasite (Leopold Q3) + NBIS 25 mn$/MW, peşin ödeme >%100 capex; spot %75 vs %15 | haber | ENES-ELLE |
 | 29.11 | 10:30 | EGITICI | EGITICI GPU ile ASIC farkı (DRAM/NAND kalıbı, perf dersi 29.11), MRVL salı | k4_kiyas | ENES-ELLE |
+| 29.11 | 11:17 | SONDAKIKA | Kasım SOX -%14 civarı, NVDA/MU/MRVL -26-28, GOOGL düz; capex kesilmedikçe risk/ödül lehimize | kartsiz | 6b0bdf8e26fc92a50f0c800d |
