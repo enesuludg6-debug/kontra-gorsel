@@ -1,24 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [
-"brüt marj"
-],
-"acilis": "iddia",
-"kapanis": "brüt marj yüzde 70",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-satir-o-cerceve",
-"kalip": "N",
-"tur": "PORTFOY",
-"zaman": "26.11 20:12",
-"gun": "26.11",
-"uzunluk": 524
-},
-{
 "jargon": {
 "fiyatlama": 1
 },
@@ -1249,5 +1230,23 @@
 "gun": "29.11",
 "uzunluk": 1446,
 "metin": "Kasım bitiyor ve bu ay yapay zeka yatırımcısı için yılın en zor aylarından biri oldu. Rakamlarla nerede olduğumuzu ve benim nasıl baktığımı uzun uzun yazayım.\n\n$SOX ayı %14 civarı kayıpla kapatmaya gidiyor. $NVDA %26, $MU %27, $MRVL %28 civarı düştü. Aynı dönemde $SPX'teki kayıp %4 civarında kaldı. Yani hasar endekste değil, liderlerde.\n\nSatışın bir de ikinci halkası var. Borçla kapasite kuran neocloud tarafı en ağır darbeyi aldı, $NBIS %42, $CRWV %20 civarı geriledi. $ORCL da %18 civarı düştü. Ortak noktaları yapay zeka altyapısına yatırımı borçla finanse etmeleri. 10 yıllık tahvil faizinin %4,94'te durması bu grubun en büyük derdi.\n\nBuna karşılık $AMZN, $AAPL ve $META ayı artıda kapatıyor. $PLTR son haftada %12 toparlandı. Para yapay zekadan çıkmadı. Donanım riski taşıyan taraftan nakit akışı güçlü tarafa geçti.\n\nBenim için şu an tek soru kâr tahminlerinin nereye gittiği. Bu ay hiper ölçekleyicilerden capex kesintisi duymadık, çip şirketlerinin rehberlerinde de bir geri adım görmedik. Fiyatlar %25-40 düşerken tahminler aynı hızla inmediyse, düşüşün büyük kısmı çarpandan geliyor demektir.\n\nÖnümüzdeki iki haftanın takvimi bu yüzden önemli. Salı gecesi $MRVL bilançosu, Cuma istihdam verisi, 9 Aralık'ta da Fed kararı var. Petrolün Kasım'da %20 civarı düşmesi enflasyon tarafında Fed'in elini rahatlatıyor.\n\nCapex rehberleri kesilmedikçe ve çip şirketlerinin sipariş defterleri gerilemedikçe bu düşüşün temelde bir karşılığı yok."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "bu iki şirket kapasiteyi",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-cerceve",
+"kalip": "TEZ",
+"tur": "TEZ",
+"zaman": "29.11 12:01",
+"gun": "29.11",
+"uzunluk": 311,
+"metin": "Sabah neocloud tezini konuşmuştuk, Kasım bu tarafa çok sert geçti.\n\n$NBIS ayı %42 civarı, $CRWV %20 civarı kayıpla kapatıyor.\n\nBu iki şirket kapasiteyi önce kurup sonra kiralıyor, yani finansman maliyetini en çok taşıyan grup. 10 yıllık tahvil faizi %4,94'te durdukça bu baskının kolay kalkacağını düşünmüyorum."
 }
 ]
