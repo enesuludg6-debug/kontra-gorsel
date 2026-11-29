@@ -103,3 +103,4 @@ O-012 (24.11 20:30) Tekrar kontrolü yalnız DONGU'ya değil performans_veri.csv
 - 498 / 5 beğeni: 'terimler sözlüğü, bookmark yapın' notu (en zayıf).
 - Beğeni/görüntülenme %0,8-1,6; bizim ~%1,1 (4,5/411). Fark kalitede değil ERİŞİMDE: o topluluk dili, yanıtlar, alıntılar ve ağ (@ulkser = Serkan Ülker, @BSZRESEARCH, @TradersPub) ile büyüyor.
 - Ders: (1) TEZ/sayılı dengeli hüküm tweeti tutuyor, sürdür; (2) sabah açılış notu kişisel/samimi bir tweet dene (emoji yine yasak); (3) sözlük/kaydet tweetleri zayıf.
+- 29.11 (perf-öğren) Buffer vs elle (28.11 akşamı, aynı ölçüm anı 00:42): UZUN $MRVL Buffer 892 / UZUN Fed elle 509; AKIS $SPY Buffer 316 / TA $MSFT elle 328 (+111 ikinci kopya). Elle atmak tek başına erişimi artırmadı. Son 7 gün: medyan 431, enes 486 vs sistem 415; en iyiler 'sondakika' 776, 'vadeli' 740, 'sonuc' 596, 'tarihsel' 559; 23.11 eğitici 'DRAM ve NAND ayrımı' 4.008 rekor.

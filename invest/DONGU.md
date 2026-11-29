@@ -822,3 +822,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 01:05 (29.11) AUTO (K111-HABER): g/20261129_0105_23saat.jpg (ozel) - Enes 00:56 istedi; 5x bulunamadı, en yüksek mutlak patlama 2x Buffer ENES-ELLE. Son 3 duzen: E, stil, ozel.
 - 09:01 (29.11) SABAH KONTROLÜ: zincirler mevcut (tur 09:30, sabah 30.11 kuruldu), Pazar: borsa kapalı -> tarama/kağıt bot/AV/bigdata atlandı; Buffer kapalı (Enes elle atıyor), performans ölçümü 10:15 perfogren'de.
 - 09:40 (29.11) AUTO (TEZ): g/20261129_0940_tez_neocloud.jpg (haber) - TUR-2911-0930 Buffer ENES-ELLE. Son 3 duzen: stil, ozel, haber.
+- PERF-OGREN 29.11: 48 olgun güncellendi, medyan 431; Buffer vs elle farkı yok (MRVL 892 Buffer > Fed 509 elle).
