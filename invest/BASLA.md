@@ -1,0 +1,5 @@
+# YENİ SOHBET / YENİ HESAP BAŞLANGIÇ MESAJI (Enes 29.11 10:50)
+## Aynı hesapta yeni sohbet
+HESAP=D. EnesInvestUS hesabını yönetmeye devam et. enesuludg6-debug/kontra-gorsel reposunu ekle ve klonla, sonra invest/YONETICI.md dosyasını oku ve harfiyen uygula (kural 124, sınırsız yetki). Önce list_triggers ile mevcut zamanlanmış görevlere bak; "Otomatik paylaşım turu" ve "Sabit: ..." görevleri varsa yenisini KURMA, yalnız eksik olanı kur (python3 invest/sonraki.py hepsi). Bütün mesajlar bu sohbete.
+## Yeni hesaba geçince (etiketi bir harf ilerlet: D -> E)
+HESAP=E. Yeni hesaba geçtim. enesuludg6-debug/kontra-gorsel reposunu ekle ve klonla, invest/YONETICI.md 5. bölümdeki "Yeni hesap" adımlarını uygula: invest/AKTIF_HESAP.md dosyasını "AKTIF: E" yap ve pushla, Buffer bağlı mı kontrol et (değilse bana söyle), sonra python3 invest/sonraki.py hepsi çıktısındaki bütün zincirleri ve "Otomatik paylaşım turu"nu mesajlarda HESAP=E yazarak kur. Sonra invest/YONETICI.md'ye göre hesabı yönetmeye devam et. Bütün mesajlar bu sohbete.
