@@ -327,3 +327,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 28.11 | 22:15 | UZUN | UZUN Fed 9 Aralık artışı ~%94-99 fiyatlı, NDX hafta +%6,8; PCE 3,8/çekirdek 3,3, GSYH 4,3 | E | ENES-ELLE |
 | 28.11 | 22:30 | TA-STIL | TA-STİL MSFT 200G hiç vermedi (spluscollective 18.11 '200ma en önemli, çizgisini tutanı izle' tezi), NVDA -%39 | stil | ENES-ELLE |
 | 29.11 | 01:05 | K111-HABER | K111 ORAN:2x insiderwave 797,6B/399,3B: ABD borsası 6 Aralık'tan 23 saat (TSİ seans saatleri) | ozel | ENES-ELLE |
+| 29.11 | 09:40 | TEZ | TEZ neocloud 1,0-1,2x kapasite (Leopold Q3) + NBIS 25 mn$/MW, peşin ödeme >%100 capex; spot %75 vs %15 | haber | ENES-ELLE |
