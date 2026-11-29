@@ -328,3 +328,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 28.11 | 22:30 | TA-STIL | TA-STİL MSFT 200G hiç vermedi (spluscollective 18.11 '200ma en önemli, çizgisini tutanı izle' tezi), NVDA -%39 | stil | ENES-ELLE |
 | 29.11 | 01:05 | K111-HABER | K111 ORAN:2x insiderwave 797,6B/399,3B: ABD borsası 6 Aralık'tan 23 saat (TSİ seans saatleri) | ozel | ENES-ELLE |
 | 29.11 | 09:40 | TEZ | TEZ neocloud 1,0-1,2x kapasite (Leopold Q3) + NBIS 25 mn$/MW, peşin ödeme >%100 capex; spot %75 vs %15 | haber | ENES-ELLE |
+| 29.11 | 10:30 | EGITICI | EGITICI GPU ile ASIC farkı (DRAM/NAND kalıbı, perf dersi 29.11), MRVL salı | k4_kiyas | ENES-ELLE |
