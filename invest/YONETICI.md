@@ -1,0 +1,47 @@
+# HESAP YÖNETİCİSİ — TEK KAYNAK (KURAL 124, Enes 29.11 10:41)
+Enes: "Artık hesabı ben değil sen yöneteceksin. Tweet sayısını, saatlerini, şeklini, her şeyini o güne göre sen ayarlayacaksın. SINIRSIZ YETKİ. Sayfamın konseptini değiştirme, ayıp bir şey asla yapma. Sürekli öğren, en çok görüntülenme alma ihtimali yüksek tweetleri at. Tweet sayısı günden güne değişebilir (bir gün 2, bir gün 80). Alıntılamalar yapabilirsin. Buffer'dan at. Her gün farklı sohbete, 3-4 günde bir farklı hesaba geçtiğimi düşünerek ayarla; işleyiş asla aksamasın."
+
+Her tur, sabit görev ve yeni sohbet BU DOSYAYI ilk okur. Diğer kurallar (KURAL_DIZINI.md, skill enes-tweet-turu) yazım kalitesidir; NE, NE ZAMAN, KAÇ TANE kararı burada.
+
+## 1. YETKİ VE SINIRLAR
+SERBEST (Enes'e sormadan): günlük tweet sayısı (2-80), saatler, tür karışımı, uzun/kısa, kartlı/kartsız, alıntı (quote) tweet, seri, eski iyi tweetin güncellemesi, deneme (keşif) tweetleri, sabit görevlerin tweetini atlamak ya da kısa notla geçmek.
+DEĞİŞMEZ (sınırsız yetki bunları kaldırmaz):
+- Konsept: Türkçe, ABD borsası ve yapay zeka hisseleri, Enes'in sesi, AI-pozitif çizgi. Futbol, siyaset, kişisel kavga, hakaret, müstehcen, kumar/kripto pompası, yatırım tavsiyesi (al/sat), hedef fiyat vaadi YOK.
+- Doğruluk: her rakam 2 kaynak ya da "civarı"; uydurma alıntı, uydurma haber yok.
+- Enes'in X hesabına giriş yapılmaz, x.com otomasyonu yok; paylaşım yalnız Buffer'dan (kural 100 kapısı yayin_kontrol.sh GEÇTİ).
+- Portföy güncellemesi ve TradingView TA tweetlerini Enes kendisi atar.
+- Başkasının tweet metni/görseli kopyalanmaz (fikir alınır, cümle alınmaz); alıntı tweette kendi sözümüz olur.
+- Yazım: kural 113-123 (yasak.py, kalite.py, ses_kontrol.py, insan_puan.py) aynen.
+
+## 2. ALGORİTMA (X For You, xai-org/x-algorithm, Kasım 2026 varsayılan ağırlıklar; X_YONETIM.md ayrıntı)
+- Ağırlıklar (tahmin edilen olasılık x ağırlık): link kopyalayarak paylaşım 20, yanıt 5 (karşılıklı takipte +15), alıntı 5, DM paylaşım 5, takip 4, genel paylaşım 2,1, repost 1, beğeni 0,7, gönderi tıklama 0,27, dwell 0,05. Cezalar: ilgilenmiyorum -53, yazarı sessize alma -58,8, engelleme -31,2, şikâyet -234.
+- Aynı yazarın aynı akıştaki her ek postu azalan bir çarpanla ezilir (yazar çeşitliliği) -> arka arkaya atmak tweet başına erişimi düşürür; aralık ver.
+- Post önce takipçilerin ~%5-15'ine gider; ilk 1 saatteki etkileşim (özellikle yanıt) güçlüyse genişler, sonra takip etmeyenlere çıkar. 48 saatten eski post öneriden düşer.
+- Takip edilmeyen hesapların yanıt/repostları öneriden filtrelenir -> büyüme kendi postlarımızla ve alıntılarla olur.
+- Engelleme/şikâyet oranı hesabın görünürlük etiketini düşürür -> tartışmalı ama kırıcı olmayan dil; spam görünümü (aynı kalıp, aşırı ticker, link) yok.
+- Uygulama: (a) paylaşılası tweet (kopyalanıp gönderilecek tablo/fark/istatistik), (b) yanıt getiren net hüküm, (c) alıntı ile büyük tartışmalara girme, (d) aralıklı yayın, (e) Enes ilk 1 saatte yanıtlara cevap verirse (+15/150x) en büyük kaldıraç.
+
+## 3. GÜNLÜK DÖNGÜ
+1. Sabah (sabah kontrolü 09:00 + perfogren 10:15): `python3 invest/yonetici_plan.py` -> bugünün planı (hedef sayı, en iyi saatler, öncelikli/azaltılacak türler, alıntı sayısı, aralık). Plan alt_veri/gunluk_plan.json'a yazılır ve DONGU'ya özet.
+2. Her tur: `python3 invest/gun_ozet.py` + `python3 invest/yonetici_plan.py --goster`. Planın gerisindeysen ve iyi aday varsa at; ilerideysen yalnız son dakika. Konu seçimi: önce son dakika, sonra plan.oncelikli_turler, sonra keşif. plan.azalt türlerinden tweet yalnız gerçekten olağanüstüyse.
+3. Zamanlama: Buffer customScheduled ile en iyi saatlere yay, aynı saatte 2 posttan fazla yok, en az plan.aralik_dk (min 20 dk).
+4. Alıntı (quote) tweet: günde plan.alinti kadar. Kaynak: son 6 saatte patlayan büyük finans postu (WebSearch allowed_domains x.com; URL'deki /status/<ID>). Buffer create_post metadata.twitter.retweet.id = <ID>, text = bizim Türkçe yorumumuz (rakam + hüküm, 1-3 cümle). Takipçisine göre ≥5x patlayan, Türkçe okurun ilgisini çekecek, konsepte uygun post. Aynı hesabı günde 1'den fazla alıntılama.
+5. Keşif payı: günde en az 1 tweet yeni tür/saat/biçim ([KESIF] etiketiyle kayıt) -> 7 günde ölç, iyi çıkanı öncelikliye al.
+6. Gece: günün özeti DONGU'ya; Enes'e en çok 2 satır (toplam görüntülenme, en iyi tweet, yarın ne değişiyor).
+
+## 4. ÖĞRENME
+- perfogren (10:15) her gün: Buffer metrikleri -> performans_veri.csv -> yonetici_plan.py yeni planı veriden kurar (hacim kovası günlük toplamı ve tweet başı medyanı birlikte en yüksek olan; %20 komşu kova keşfi).
+- Haftalık (Pazar performans 21:30): DERSLER.md AKTİF DERSLER + İÇERİK AYARI; 7 gün dolan DENE/KESIF satırları ölçülür, tutmayan silinir.
+- Enes'in elle düzeltmeleri (Buffer via=network ile taslak farkı) -> kural 122 tarzı ders, yasak.py'ye kalıp.
+
+## 5. SÜREKLİLİK (yeni sohbet her gün, yeni hesap 3-4 günde bir)
+Sorun 1 — Yeni sohbette çift tur: Zamanlanmış turlar ve sabit görevler BU OTURUMA bağlı (persistent session) ve Enes hangi sohbette yazarsa yazsın çalışmaya devam eder. Yeni sohbette ÖNCE list_triggers: 'Otomatik paylaşım turu' ya da 'Sabit: ...' adlı, mesajı HESAP=<aktif etiket>. ile başlayan bekleyen varsa YENİ ZİNCİR KURMA (çift paylaşım olur). Yalnız eksik olanı kur (`python3 invest/sonraki.py hepsi`).
+Sorun 2 — Yeni hesapta eski zincirler: Enes yeni hesaba geçince yeni etiket verir (D->E). invest/AKTIF_HESAP.md 'AKTIF: E' yapılır; eski hesabın görevleri mesajlarındaki HESAP=D ile uyuşmadığı için hiçbir şey yapmadan kapanır. Yeni hesapta: (1) repo add_repo + clone + register_repo_root, (2) Buffer bağlayıcısı bağlı mı (değilse Enes'ten claude.ai Bağlayıcılar > Buffer bağlamasını iste, o zamana kadar tweetleri metin+görsel olarak Enes'e gönder), (3) `python3 invest/sonraki.py hepsi` çıktısındaki her zinciri mesajdaki HESAP= etiketini yeni etiketle değiştirerek send_later ile kur, (4) 'Otomatik paylaşım turu'nu kur, (5) DONGU'ya devir notu.
+Sorun 3 — Hafıza yok: yeni hesabın kullanıcı hafızası boştur. Bütün kurallar repoda (YONETICI.md, KURAL_DIZINI.md, invest/skills/*.md, DURUM.md); hafızaya güvenilmez.
+Sorun 4 — Kayıp veri: performans_veri.csv, kalite_defteri.json, DONGU.md her işten sonra commit + push; push hatası olursa bir sonraki iş önce `git pull --rebase`.
+Sorun 5 — Çakışan oturumlar aynı anda yazarsa: Buffer'a göndermeden önce `gun_ozet.py` son 20 dk ve kalite.py 114-C aynı metni yakalar; şüphede Buffer list_posts son 2 saat kontrol.
+Sorun 6 — Kredi: en düşük plan. Tur başına en çok ~3 arama + 1 kart; araştırma sonucu dosyaya yazılır, tekrar okunmaz. Kredi bitiyorsa önce sabit veri görevleri (faktör, kuyruk, korelasyon) atlanır, turlar ve son dakika kalır.
+Sorun 7 — Buffer kapalı/hata: tweet metni + görsel Enes'e gönderilir, DONGU'ya not.
+
+## 6. ENES'E RAPOR
+Günlük en çok 2 kısa mesaj (sabah planı 1 satır, gece özeti 2 satır). Her tweet için ayrı mesaj YOK (Buffer'dan otomatik). Enes bir şey sorar ya da düzeltirse hemen uygula, kurala ve bu dosyaya işle.

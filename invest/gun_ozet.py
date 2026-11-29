@@ -47,3 +47,8 @@ sira = len(R) + 1
 print(f"  sıradaki tweet {sira}. -> kural 79 {'iddia açılışı' if sira % 2 == 0 else 'normal açılış'}")
 print("  bugün işlenen konular (tekrar etme):")
 for r in R: print(f"    {r['saat']} {r['tur']:<12} {r['konu'][:70]}")
+
+try:
+    import json as _j; _p=_j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"alt_veri","gunluk_plan.json")))
+    print(f"  PLAN (kural 124): hedef {_p.get('hedef')} | aralık {_p.get('aralik_dk')} dk | alıntı {_p.get('alinti')} | öncelik {','.join(_p.get('oncelikli_turler',[]))} | azalt {','.join(_p.get('azalt',[]))} | plan tarihi {_p.get('tarih')}")
+except Exception as _e: print("  PLAN yok: python3 invest/yonetici_plan.py")

@@ -1,5 +1,5 @@
 
-> GEÇİCİ: invest/BUFFER_KAPALI.md varsa Buffer YOK; her tweet görseliyle Enes'e SendUserFile + SendUserMessage ile gönderilir (Enes 28.11 22:05).
+> KURAL 124 (29.11): her görev önce invest/YONETICI.md okur; sabit görevin tweeti veriye göre zayıf türse (yonetici_plan.py 'azalt') tweet atılmaz, Enes'e tek satır özet yeter. Paylaşım Buffer'dan.
 
 > **KURALLAR (23.11 20:50, kredi tasarrufu):** Bu dosyanın başındaki "!!!" kural blokları kelimesi kelimesine `invest/KURALLAR_TAM.md`'ye taşındı (hiçbiri silinmedi). Güncel kısa liste `invest/KURAL_DIZINI.md` (tur_basi.sh basar). Ayrıntı gerekince ilgili kural grep ile açılır.
 

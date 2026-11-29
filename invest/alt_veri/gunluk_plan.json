@@ -1,0 +1,83 @@
+{
+ "tarih": "2026-11-29",
+ "hedef": 26,
+ "kova": "21-35",
+ "kova_veri": {
+  "36+": {
+   "tweet_basi_medyan": 352,
+   "gunluk_toplam_medyan": 26309,
+   "gun": 5
+  },
+  "13-20": {
+   "tweet_basi_medyan": 374,
+   "gunluk_toplam_medyan": 6707,
+   "gun": 2
+  },
+  "7-12": {
+   "tweet_basi_medyan": 332,
+   "gunluk_toplam_medyan": 4530,
+   "gun": 1
+  },
+  "21-35": {
+   "tweet_basi_medyan": 434,
+   "gunluk_toplam_medyan": 17016,
+   "gun": 4
+  },
+  "2-6": {
+   "tweet_basi_medyan": 516,
+   "gunluk_toplam_medyan": 1912,
+   "gun": 1
+  }
+ },
+ "en_iyi_saatler": [
+  [
+   "06-09",
+   584,
+   7
+  ],
+  [
+   "21-24",
+   408,
+   79
+  ],
+  [
+   "12-15",
+   373,
+   85
+  ],
+  [
+   "18-21",
+   369,
+   95
+  ]
+ ],
+ "en_zayif_saatler": [
+  [
+   "09-12",
+   346,
+   53
+  ],
+  [
+   "15-18",
+   345,
+   86
+  ]
+ ],
+ "oncelikli_turler": [
+  "VADELI",
+  "DERIN",
+  "SONDAKIKA",
+  "TEKNIK",
+  "PORTFOY",
+  "EGITICI"
+ ],
+ "azalt": [
+  "BEKLENTI",
+  "VERI",
+  "CAGRI",
+  "DETAY"
+ ],
+ "alinti": 4,
+ "aralik_dk": 40,
+ "kesif_payi": "%20: her gün en az 1 tweet yeni tür/saat/biçim dener ve konuya [KESIF] yazılır"
+}

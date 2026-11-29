@@ -1,3 +1,4 @@
+> KURAL 124 (29.11 10:41): HESABI CLAUDE YÖNETİYOR, SINIRSIZ YETKİ. İlk oku: invest/YONETICI.md. Günlük plan: yonetici_plan.py.
 # DURUM — tek sayfa GÜNCEL DURUM (kural 18; 23.11 20:50'den beri yalnız durum, kurallar KURAL_DIZINI.md)
 Son güncelleme: 29.11.2026 10:22 TSİ (C2). Turlar şunu okur: tur_basi.sh çıktısı (KURAL_DIZINI.md + bu dosya + DONGU son 30 + dersler + defter). Kuralların tam metni KURALLAR_TAM.md ve skills/*.md: yalnız gerektiğinde grep ile.
 

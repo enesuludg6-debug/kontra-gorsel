@@ -824,3 +824,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 09:40 (29.11) AUTO (TEZ): g/20261129_0940_tez_neocloud.jpg (haber) - TUR-2911-0930 Buffer ENES-ELLE. Son 3 duzen: stil, ozel, haber.
 - PERF-OGREN 29.11: 48 olgun güncellendi, medyan 431; Buffer vs elle farkı yok (MRVL 892 Buffer > Fed 509 elle).
 - 10:30 (29.11) AUTO (EGITICI): g/20261129_1030_gpu_asic.jpg (k4_kiyas) - Enes 10:20 patlama ihtimali yüksek tweet istedi Buffer ENES-ELLE. Son 3 duzen: 0-1, 2), k4_kiyas.
+- 10:5x (29.11) KURAL 124: Enes hesabın yönetimini tamamen Claude'a verdi (sınırsız yetki). BUFFER_KAPALI kaldırıldı.

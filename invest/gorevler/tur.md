@@ -1,6 +1,6 @@
 # Otomatik paylaşım turu (kural 42 + 95 + 96 + 97 + 98 + 99) — SABİT TALİMAT
 > İNSANLAŞTIRMA (kural 123, skill enes-insanlastir): GEÇTİ alan her metin tarayıcı bağlıysa insanlaştırıcı siteden geçer, insan_kontrol.py + yayin_kontrol.sh ile Claude onayı, sonra Enes'e.
-> GEÇİCİ: invest/BUFFER_KAPALI.md varsa Buffer YOK; tweet + görsel Enes'e gönderilir.
+> KURAL 124 (Enes 29.11 10:41, SINIRSIZ YETKİ): ÖNCE invest/YONETICI.md oku. Kaç tweet, hangi saat, hangi tür kararını `python3 invest/yonetici_plan.py --goster` planı verir; aşağıdaki tür alt sınırları (açıklayıcı, TA-STİL, UZUN, AKIS, K111 vb.) artık VARSAYILANDIR, plan ve veri bunları değiştirebilir. Paylaşım Buffer'dan (Buffer kapatma kaldırıldı 29.11). Alıntı tweet serbest (YONETICI.md 3.4).
 > Her turda konu seçmeden önce DURUM.md "İÇERİK AYARI" bloğunu oku (perfogren dersleri, öncelik sırası).
 Kural 99 (27.11, Claude Academy: "tekrar eden talimat prompta değil skill/dosyaya; durum hesaplanır"): tur mesajı KISADIR, sayaçlar `gun_ozet.py`'den gelir, kurallar bu dosyadan.
 
