@@ -178,6 +178,11 @@ for r_, ad in YZ114:
 _baglac = re.findall(r"\b(dolayısıyla|bu nedenle|bu yüzden|öte yandan|buna karşın|ayrıca|üstelik|bununla birlikte)\b", low)
 if len(_baglac) > 1: hata.append(f"114-B: bağlaç fazla {_baglac}: tweet başına en çok 1")
 if len(re.findall(r"\byani\b", low)) > 1: hata.append("114-B: 'yani' en çok 1 kez (terim açıklamasında)")
+# KURAL 122 (Enes 29.11 10:24, elle düzelttiği tweetlerden): sunum kalıbı, kişileştirilmiş veri, kitabi mecaz
+for _p, _m in [(r"\b(en büyük |asıl |önemli )?(değişiklik|nokta|mesele|fark|sorun|konu) şu,", "122: 'en büyük değişiklik şu,' sunum kalıbı; Enes: 'Bizi ilgilendiren en büyük ...' gibi düz başlar"),
+               (r"\b(veriler?|rakamlar?|veri seti) (geldi|söylüyor|gösteriyor ki|anlatıyor)", "122: veriyi özne yapma ('veriler geldi'); Enes: 'verileri bu hafta görmüştük'"),
+               (r"aynı sepet", "122: 'aynı sepette fiyatladı' kitabi; Enes: 'temelinden bağımsız şekilde'")]:
+    if re.search(_p, low): hata.append(_m)
 # KURAL 118-B (Enes 28.11 22:23): "sürekli görüşüm değişir ifadesini kullanıyorsun" -> bu aile YASAK
 if re.search(r"(fikrim|görüşüm|görüşümü|bakışım|kanaatim|düşüncem)\s+(de\s+)?değiş|görüşümü değiştir|fikrimi değiştir", low):
     hata.append("118-B: 'fikrim/görüşüm değişebilir' ailesi yasak (Enes 28.11 22:23). Tetikleyiciyi düz söyle: '445'in altında kapanış gelmedikçe trendde bozulma yok', 'sipariş defteri gerilemedikçe bu iskontoyu mantıksız buluyorum', 'rehber düşmedikçe bu düşüşün temelde karşılığı yok'")

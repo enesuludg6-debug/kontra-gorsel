@@ -79,3 +79,21 @@ Enes 21:08 ASML tweetinin kapanışına baktı: "Sipariş defteri gerilerse fikr
   - "Rehber düşmedikçe bu düşüşün temelde bir karşılığı yok."
   - "Çekirdek enflasyon %3,3'ün üstüne çıkarsa iş değişir, şu an orada değiliz."
 - 118'in tek akış kuralı (kesik kapanış yok, gerekçe zinciri görünür) aynen geçerli; sadece "fikrim değişir" ifadesi çıkarıldı. Tetikleyici her tweette zorunlu değil; kısa tweetlerde hüküm tek başına yeterli.
+
+## KURAL 122 — ENES'İN ELLE DÜZELTMELERİNDEN KONUŞMA DİLİ (Enes 29.11 10:24: "yapay zeka gibi geldi, bazı kelimeleri çıkarttım, yerine ekledim, konuşma dilini analiz et")
+Taslak -> Enes'in attığı:
+- "Bu beklentiyi doğuran veriler hafta içinde geldi." -> "Bu beklentiyi doğuran verileri bu hafta içinde görmüştük."
+- "Bizim için en büyük değişiklik şu, ..." -> "Bizi ilgilendiren en büyük ..."
+- "Piyasa bu satışta bütün yapay zekâ grubunu aynı sepette fiyatladı, ben ayrışmayı daha önemli buluyorum." -> "Bu seferki düşüşte tüm yapay zeka hisselerini temelinden bağımsız şekilde ..."
+- "$NVDA son 10 günde 200 günlüğünün %39 altına indi." -> SİLDİ (ikinci kıyas rakamı, odağı dağıtıyor).
+- "6 Aralık'tan itibaren ABD borsası günde 23 saat açık olacak." -> SİLDİ (görselin başlığı zaten söylüyor; metin görseli tekrar etmez).
+- Paragraflar: neredeyse her cümle ayrı paragraf (kısa nefes).
+Çıkarımlar (her tweette uygula):
+1. Okurla ortak "biz": "görmüştük", "bizi ilgilendiren", "bu hafta gördük". Veri/piyasa özne olmaz ("veriler geldi", "piyasa söylüyor" YOK); özne insan (biz/ben/yatırımcılar).
+2. Sunum kalıbı yok: "X şu," / "mesele şu" / "en büyük değişiklik şu". Doğrudan söyle.
+3. Kitabi mecaz yerine düz kelime: "aynı sepette fiyatladı" -> "temelinden bağımsız şekilde sattı". "Bu seferki", "tüm", "şekilde" gibi gündelik kelimeler serbest.
+4. Tek fikir, tek kıyas rakamı: ikinci kıyas rakamı odağı dağıtıyorsa at.
+5. Görsel varsa metin görselin başlığını tekrar etmez; metin görselin söylemediğini söyler.
+6. Kısa paragraf: 1-2 cümle; uzun bloklar yok.
+7. "yapay zeka" düz yazılır (şapkasız), Enes böyle yazıyor.
+(yasak.py 122: sunum kalıbı, veriyi özne yapma, 'aynı sepet'.)
