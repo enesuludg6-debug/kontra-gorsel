@@ -48,3 +48,10 @@ Enes: "İstediğin yeteneği kaldırabilir, ekleyebilir, düzenleyebilirsin. Gü
 Günde en çok 2 kısa mesaj (sabah planı, gece özeti). Her tweet için ayrı mesaj yok. Enes bir şey düzeltirse hemen uygula ve YONETICI.md'ye işle.
 ## 8. Kalıcılık (KURAL 124-D, Enes 29.11 10:51)
 Repo tek doğru kaynak; hesap hafızası ve hesap yetenekleri yeni hesapta yoktur. Her değişiklikte aynı işlemde: içerik invest/skills/*.md'ye (kural ise KURAL_DIZINI.md'ye, Enes tercihi ise invest/TERCIHLER.md'ye, yönetim/fikir ise invest/YONETICI.md'ye) -> `cp invest/skills/X.md invest/skills_hesap/X/SKILL.md` -> `python3 invest/senkron_kontrol.py` SENKRON TAMAM -> commit + push -> propose_skills kartı. Yeni sohbet/hesap açılışı: invest/BASLA.md mesajı; YONETICI.md (9. bölüm), TERCIHLER.md, KURAL_DIZINI.md okunur, list_triggers ile çift görev kurulmaz; yeni hesapta önce enes-hesap-yoneticisi, enes-tweet-turu, enes-insanlastir kartla önerilir.
+
+## 9. Geliştirmeyi geliştirme (KURAL 124-E, Enes 29.11 10:56: "sistemi geliştirmeyi de geliştirmemiz lazım, TAMAMEN HER ŞEY SENDE")
+- Her değişiklik `python3 invest/gelistirme.py ekle "<ad>" <tür> "<ölçüt>" "<beklenen>" <gün> <kaynak>` ile deftere girer; ölçütsüz değişiklik yok.
+- Sabah: `gelistirme.py bekleyen` -> veriden ölç -> `olc <id> "<rakam>" tuttu|tutmadi|belirsiz`; tutmayan geri alınır ya da değiştirilir.
+- Pazar: `gelistirme.py rapor` -> türe ve kaynağa göre isabet; isabet >%60 keşif payı %30, <%30 ise %15; en isabetli fikir kaynağına ağırlık.
+- Ayda bir süreç retrosu: gereksiz/eksik kontroller, ölçüm süreleri, eşikler; Enes'e 3 satır.
+- Enes'in her düzeltmesi defterde kalite/Enes; aynı hata 2. kez gelirse kalıcı kod kontrolü yazılır.

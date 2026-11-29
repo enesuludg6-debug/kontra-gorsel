@@ -1,0 +1,98 @@
+[
+ {
+  "id": 1,
+  "tarih": "2026-11-29",
+  "ad": "İçerik ayarı öncelik sırası (sondakika>vadeli>...)",
+  "tur": "içerik",
+  "olcut": "7 gün sistem tweeti medyan görüntülenme",
+  "beklenen": "431 -> 480+",
+  "kaynak": "veri",
+  "olcum": "2026-12-06",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 2,
+  "tarih": "2026-11-29",
+  "ad": "Eğitici 'X ile Y farkı' biçimi",
+  "tur": "içerik",
+  "olcut": "EGITICI medyan görüntülenme",
+  "beklenen": "380 -> 600+",
+  "kaynak": "veri",
+  "olcum": "2026-12-06",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 3,
+  "tarih": "2026-11-29",
+  "ad": "Faktör/kuyruk yalnız uç değer",
+  "tur": "kredi",
+  "olcut": "haftalık araç çağrısı ve sistem medyanı",
+  "beklenen": "çağrı -%10, medyan düşmez",
+  "kaynak": "veri",
+  "olcum": "2026-12-06",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 4,
+  "tarih": "2026-11-29",
+  "ad": "Tur başı tur_baglam.py",
+  "tur": "kredi",
+  "olcut": "tur başına okunan karakter",
+  "beklenen": "-%50",
+  "kaynak": "deneme",
+  "olcum": "2026-12-06",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 5,
+  "tarih": "2026-11-29",
+  "ad": "Alıntı tweet ilk 30 dk",
+  "tur": "algoritma",
+  "olcut": "alıntı tweet medyan görüntülenme vs sistem medyanı",
+  "beklenen": "+%30",
+  "kaynak": "araştırma",
+  "olcum": "2026-12-06",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 6,
+  "tarih": "2026-11-29",
+  "ad": "Haftada 2 tablo tweeti",
+  "tur": "algoritma",
+  "olcut": "tablo tweeti görüntülenme ve repost",
+  "beklenen": "sistem medyanının 2x",
+  "kaynak": "araştırma",
+  "olcum": "2026-12-13",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 7,
+  "tarih": "2026-11-29",
+  "ad": "yonetici_plan hacim kovası",
+  "tur": "süreç",
+  "olcut": "günlük toplam görüntülenme",
+  "beklenen": "17.016 -> 20.000+",
+  "kaynak": "veri",
+  "olcum": "2026-12-06",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 8,
+  "tarih": "2026-11-29",
+  "ad": "insan_puan.py 70 eşiği",
+  "tur": "kalite",
+  "olcut": "Enes elle düzeltme sayısı (via=network farkı)",
+  "beklenen": "azalır",
+  "kaynak": "Enes",
+  "olcum": "2026-12-06",
+  "sonuc": null,
+  "durum": "bekliyor"
+ }
+]

@@ -31,3 +31,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 ## Öğrenme
 - Görüntülenmelerden sürekli öğren, içerik karışımını ayarla (perfogren her gün, yönetici planı).
 - Yeni sohbette var olan zamanlanmış görevler çoğaltılmaz, yalnız eksik olan kurulur.
+- 124-E: 'tamamen her şey sende' (Enes 29.11 10:56) — geliştirme süreci de Claude'da.

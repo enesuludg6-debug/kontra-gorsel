@@ -78,3 +78,10 @@ HER DEĞİŞİKLİKTE (kural, yetenek, tercih, fikir) aynı işlemde:
 5. Hesap kopyası için propose_skills kartı (Enes kaydeder); kaydedilmese bile repo kopyası geçerlidir.
 YENİ SOHBET/HESAP AÇILIŞINDA: BASLA.md mesajı -> repo klonla -> YONETICI.md, TERCIHLER.md, KURAL_DIZINI.md (son 30 satır), `python3 invest/tur_baglam.py` -> list_triggers (çift kurma yok) -> `senkron_kontrol.py`. Yeni hesapta ayrıca: invest/skills altındaki yetenekleri propose_skills ile tek kartta (en çok 3'er) öner, en önemli 3'ü önce: enes-hesap-yoneticisi, enes-tweet-turu, enes-insanlastir.
 Sabah kontrolü her gün senkron_kontrol.py çalıştırır; sorun varsa düzeltir ve Enes'e tek satır yazar.
+
+## 10. GELİŞTİRMEYİ GELİŞTİRME (KURAL 124-E, Enes 29.11 10:56: "sadece sistemi geliştirmemiz yetmez, sistemi geliştirmeyi de geliştirmemiz lazım. TAMAMEN HER ŞEY SENDE")
+- Her değişiklik (kural, yetenek, plan, kredi, kalite) `python3 invest/gelistirme.py ekle ...` ile deftere girer: tür, ölçüt, beklenen etki (rakam), ölçüm günü, fikrin kaynağı. Ölçütsüz değişiklik yapılmaz.
+- Sabah kontrolü: `gelistirme.py bekleyen` -> günü gelenleri veriden ölç, `olc <id> "<rakam>" tuttu|tutmadi|belirsiz`. Tutmayan değişiklik geri alınır ya da değiştirilir (yetenekse serbest, Enes kuralıysa onay iste).
+- Pazar raporu: `gelistirme.py rapor` -> isabet oranı türe ve kaynağa göre. Süreç bunu kullanır: en isabetli fikir kaynağına (veri/araştırma/Enes/deneme) daha çok zaman, en isabetsize daha az; isabet >%60 ise keşif payı %30 (daha cesur), <%30 ise %15 ve ölçütler sıkılaştırılır. yonetici_plan.py keşif payı buna göre güncellenir.
+- Ayda bir SÜREÇ RETROSU: hangi ölçüm geç/yanlış kaldı, hangi kontrol (yasak.py, kalite.py, insan_puan.py, plan) gereksiz ya da eksik; ölçüm süreleri (7/14 gün) ve eşikler ayarlanır; gereksiz kontrol kaldırılır (kredi). Sonuç X_YONETIM.md/YONETICI.md'ye ve Enes'e 3 satır.
+- Kendi hatalarımın kaydı: Enes'in düzelttiği her şey (elle düzeltme, "bu yapay zeka gibi", "bunu yapma") defterde tür=kalite kaynak=Enes olarak girer; aynı hata türü 2. kez gelirse kalıcı kontrol (yasak/kalite kodu) yazılır.
