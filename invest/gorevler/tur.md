@@ -1,5 +1,6 @@
 # Otomatik paylaşım turu (kural 42 + 95 + 96 + 97 + 98 + 99) — SABİT TALİMAT
 > GEÇİCİ: invest/BUFFER_KAPALI.md varsa Buffer YOK; tweet + görsel Enes'e gönderilir.
+> Her turda konu seçmeden önce DURUM.md "İÇERİK AYARI" bloğunu oku (perfogren dersleri, öncelik sırası).
 Kural 99 (27.11, Claude Academy: "tekrar eden talimat prompta değil skill/dosyaya; durum hesaplanır"): tur mesajı KISADIR, sayaçlar `gun_ozet.py`'den gelir, kurallar bu dosyadan.
 
 0. KURAL 115 KREDİ TASARRUFU (skills/enes-kredi-tasarruf.md): grep ile oku, komutları tek Bash'te birleştir, çıktıyı kırp, arama standard ve tur başına ≤3, veri turda 1 kez, Enes'e tek kısa mesaj. Doğrulama, kapı, kilit, kayıt, zincir ve alt sınırlar AYNEN.

@@ -5,7 +5,12 @@ Son güncelleme: 29.11.2026 09:31 TSİ (C2). Turlar şunu okur: tur_basi.sh çı
 - Takipçi (Enes 26.11 15:05): 2.070. Kural 95 ölçümü: medyan görüntülenme/takipçi (26.11: sistem %17, Enes %26).
 - AKTIF: D (26.11 11:27 hesap devri C3 → D; görev mesajları HESAP=D; tur_basi.sh D). Bigdata.com bu hesapta bağlı değil. Chrome bağlı değil (fikir taramasının Chrome adımı atlanır).
 
-## İÇERİK AYARI (kural 57; perfogren görevi günceller — son: 25.11 10:18, veri 7 gün, 221 olgun tweet, medyan 343)
+## İÇERİK AYARI (kural 57; perfogren görevi günceller — son: 29.11 10:20, veri 7 gün, 140 olgun tweet, medyan 431; Enes 29.11 10:18 "buna göre öğren")
+- DENE (29.11, 06.12 ölç) ÖNCELİK SIRASI (7 gün medyan): sondakika 776 > vadeli 740 > sonuç/"ne oldu" 596 > tarihsel 559 > keylevels 516 > teknik 490 > bağlam-görüş 488 > haber 446. Her turda önce bu türlerden aday ara; tur boşsa bunlardan biri.
+- DENE (29.11): tek kavramı somut ayrımla anlatan eğitici (23.11 'DRAM ve NAND ayrımı' 4.008, hafta rekoru) -> eğitici konusu "X ile Y arasındaki fark" biçiminde, günün hissesine bağlı.
+- DENE (29.11): zayıf türleri azalt: veri-faktör 292, veri-kuyruk 300, AAII 314, bilanço-analiz 315, bilanço-detay (en kötü 5'in 2'si), 13F. Sabit veri görevleri (faktör, kuyruk) tweet yerine yalnız eşik/uç değerde tweet atar; normal haftada Enes'e tek satır özet.
+- DENE (29.11): sistem tweeti hacmi kaliteye göre; günlük alt sınırı doldurmak için zayıf türden tweet atılmaz.
+- GÖZLEM (29.11): Buffer vs elle farkı yok (MRVL UZUN Buffer 892 > Fed UZUN elle 509; AKIS Buffer 316 ~ MSFT TA elle 328). Erişim yolu değil içerik türü ve saat belirleyici.
 - BILANCO DAGILIM (kural 67/70, 24.11): toplam en fazla 6 — BEKLENTI 1 (+opsiyon cümlesi, + kural 71 belirleyici kalem), RAKAM 1, ANALIZ 1 (kural 66 testiyle açılır), DETAY en çok 2, CAGRI/HAREKET 1. bilanco_perf.py 30 gün: BEKLENTI 0,99 ANALIZ 0,99 HAREKET 0,92 CAGRI 0,90 RAKAM 0,86 DETAY 0,80 (en zayıf) -> sonraki bilançolarda DETAY 1, ANALIZ 2 (25.11 perfogren teyit: DETAY 0,80 n=19 en zayıf; BEKLENTI/ANALIZ ~0,98-0,99 eşit, fazladan hak ANALIZ'de kalır). 28.11 perfogren: DETAY hâlâ en zayıf (0,80 n=19), dağılım aynen; DETAY 1 kalıyor.
 - DENE (25.11 güncel): görüşlü analiz ve yorum tweetlerini ağırlıkla 18:00-24:00 arasına koy (7 gün: 18-21 med 443, 21-24 380; 00-03 293 en zayıf, 12-18 ~330). 00-02 arası yalnız zamanlı işler/kapanış.
 - DENE: portföy hisselerinde grafik/teknik ve bilanço sonrası görüş en iyi gidiyor (RKLB grafik 2.243, RKLB 1.475, NBIS 1.466) → portföy hissesinde haber varsa öncelik ver; teknik tweetleri Enes atar (kural 38), sistem onun için taslak + seviye hazırlar.
