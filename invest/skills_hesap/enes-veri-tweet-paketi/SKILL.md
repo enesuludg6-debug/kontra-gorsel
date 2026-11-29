@@ -1,7 +1,3 @@
----
-name: "enes-veri-tweet-paketi"
-description: "Enes'in X hesabında haftalık kısa veri tweetleri (VIX vade yapısı, kredi primi, Nasdaq genişliği, put/call, açığa satış, Fed likidite, yönetici alımları, faiz eğrisi) hazırlanırken kullanılır (kural 92)."
----
 
 # KURAL 92 — Veri tweet paketi (Enes 26.11.2026 08:49: "1-2-3-4-5-6-7-8 hepsi okey")
 

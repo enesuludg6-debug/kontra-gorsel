@@ -1,8 +1,7 @@
 ---
-name: "enes-egitici"
-description: "Enes'in X hesabında akşam 20-23 arası günde 1 atılan eğitici 'X nedir, neden önemli, bugün nerede' tweeti hazırlanırken kullanılır (kural 86-d)."
+name: enes-egitici
+description: Enes'in X hesabında akşam 20-23 arası günde 1 atılan eğitici 'X nedir, neden önemli, bugün nerede' tweeti hazırlanırken kullanılır (kural 86-d).
 ---
-
 # Akşam eğitici tweet (kural 86-d)
 
 Veri: EGITICI tweetler ort. 5,8 beğeni (sistem ort. 2,3); "DRAM ve NAND ayrımı" 3.986 gösterim. Okur öğrenince kaydeder ve beğenir.

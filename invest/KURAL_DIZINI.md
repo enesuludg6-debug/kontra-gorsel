@@ -90,3 +90,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 124 (29.11 10:41): HESAP YÖNETİCİSİ, sınırsız yetki; tek kaynak YONETICI.md, plan yonetici_plan.py, araştırma X_YONETIM.md; Buffer yeniden açık; alıntı tweet serbest.
 - 124-B (29.11 10:47): yetenekler serbest, kurallar onaylı; günde ≥1 fikir; haftalık kredi iyileştirmesi; aylık algoritma takibi (YONETICI.md 7).
 - 124-C (29.11 10:49 Enes onay): tablo tweeti haftada 2, alıntı ilk 30 dk önceliği, tur_baglam.py ile kredi tasarrufu, faktör/kuyruk yalnız uç değerde.
+- 124-D (29.11 10:51): KALICILIK — repo tek kaynak; her değişiklik skills + skills_hesap + KURAL_DIZINI/TERCIHLER/YONETICI'ye; senkron_kontrol.py (YONETICI.md 9).

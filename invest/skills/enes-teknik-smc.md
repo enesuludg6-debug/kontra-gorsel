@@ -151,3 +151,54 @@ WebFetch ile çalışan, test edilmiş (26.11) ücretsiz kaynaklar; değerler `i
 - chartexchange (opsiyon, karanlık havuz, ödünç) ve tapeboard: alt_veri.py bölümüne bak.
 - ÇALIŞMAYAN (deneme): finviz, openinsider, SEC EDGAR (robots), quiverquant ve NAAIM (JS), Nasdaq API (robots), Polymarket etiket filtresi.
 - Kullanım: endeks dip/tepe analizinde ve "piyasa nasıl" sorularında `nabiz.py oku` satırlarını ekle; karşıt gösterge tek başına sinyal değil, fiyat onayıyla birlikte bağlamdır.
+
+## Hesap kopyasından birleştirilen satırlar (29.11 senkron; repo esas)
+5. Mobil: 2 ekranı geçme; başlıklar + kısa maddeler. --png ile çizilen grafiği SendUserFile ile gönder.
+  1. SEVİYE TESTİ: Enes seviye verdiğinde `teknik_ek.py seviye_test <T> --seviyeler …` çalıştır — her seviyenin son 2 yılda kaç kez temas aldığı, kaçında ≥1 ATR tepki verdiği, kaçında kırıldığı. Tepki oranı ≥%50 ve ≥3 temas = "işe yarayan seviye"; düşük oranlı seviyeleri Enes'e açıkça söyle.
+  3. ÖN KONTROL LİSTESİ (her plandan önce): üst zaman dilimi yönüyle uyumlu mu (MTF), seviye çakışma puanı ≥3 mü, seviye testi tepki oranı ≥%50 mi, R:R ≥2 mi, stop ≥0,5 x 4h ATR mi, beklenen hareket (VIX/VXN) hedefe izin veriyor mu, takvim riski (veri/Fed/bilanço/tatil) var mı. Eksik olanı tek satırda uyar.
+  4. SENARYO OLASILIĞI: iki senaryoya kabaca olasılık ver (ör. %60/%40) ve dayanağını yaz (MTF puanı, istatistik modülü, seviye testi). Belirsizse "eşit" de.
+## GÖRSEL İMZA KURALI (Enes 25.11 23:04)
+- Grafik ya da kartın İÇİNDE hiçbir yerde "Enes" yazmaz: Enes'in verdiği çizgiler "Seviye 26.980", çakışma kaynağı olarak "yatay seviye" diye etiketlenir.
+- İsim yalnız sağ altta "ENES ULUDAĞ" imzası olarak, grafik alanının dışında durur.
+- BENZER GÜNLER: bugünün parmak izine (20g/5g getiri, RSI, 200G'den ATR uzaklığı, zirveden düşüş, oynaklık yüzdeliği) en yakın 12 geçmiş gün (aralarında ≥30 gün) ve 5/20/60 gün sonrası: medyan, yukarıda biten oran, en kötü. Yalnız BAĞLAM olarak ver, tahmin dayanağı yapma: ileriye dönük testte (AVGO, NDX) taban orandan farkı çıkmadı.
+- Tüm araçlar `veri_kalite.temiz()` üzerinden veri çeker: temettü/bölünme düzeltmeli OHLC, çift/boş mum atma, tepe/dip tutarsızlığı düzeltme, ertesi gün geri dönen bozuk sıçramaları ayıklama.
+- KANIT KURALI: "%X tuttu" asla tek başına yazılmaz; yanına TABAN ORAN (rastgele bir günden aynı süre sonra yukarıda olma oranı) ve %95 güven aralığı (Wilson) gelir. Alt sınır > taban = GÜÇLÜ; fark ≥8 = zayıf; ±8 içinde = fark yok; ≤−8 = TERS; <10 olay = kanıt yok.
+- YÖNTEM DOĞRULAMASI: `veri_kalite.py <T> --dogrula` benzer-gün yöntemini ve dip sinyallerini ileriye dönük (o günün verisiyle) test eder. Doğrulamada farkı çıkmayan aracı hükmün dayanağı yapma.
+- Her SMC/ICT analizinde smc_analiz.py ve teknik_pro.py'den sonra çalıştır (1d ve 4h ayrı).
+- GEÇMİŞ TESTİ (kanıt kuralı, bu enstrüman ve bu zaman dilimi): süpürme, süpürme+MSS, FVG'ye ilk dönüş (itkili/hacimli/doğru bölge) sonrası 10 mum; taban oran + Wilson. Sonuçlar `invest/smc_karne.json`'a yazılır; analizde yalnız GÜÇLÜ/zayıf kanıtlı araçları dayanak yap, TERS çıkanı Enes'e açıkça söyle.
+## İSVİÇRE ÇAKISI KATMANI (Enes 26.11 07:55 "TrendSpider'ın tüm özelliklerine bak, eksikleri bul, daha iyisini yap")
+Ortak motor `invest/gosterge.py` (70+ gösterge adı, `python3 invest/gosterge.py` listeler); Türkçe kural dili: "rsi<35 ve kapanis>ema200 ve h_trend=1" (ve / veya / değil); h_ önekli adlar HAFTALIK (son tamamlanan hafta) = çoklu zaman dilimi.
+| "tara dip" / "tara rsi<30 ve h_trend=1" | `tarama.py <hazır|ifade> [--evren portfoy|ndx|hepsi|A,B] [--sirala rs20]` (122 hisse; kalite puanı, 1 hafta bandı, kaç gündür, GEÇMİŞ KANIT) |
+| "hazır taramalar" | `tarama.py hazir` (13 hazır, yanında ÜSTÜN/FARKSIZ/TERS) |
+| "izleme listesi" | `tarama.py liste` (her sabah `tarama.py izle` günceller; 30 günde kapanır -> tarama karnesi) |
+| "backtest …" | `backtest.py <T|portfoy|ndx|hepsi> --giris "<ifade>" [--cikis] [--stop 2] [--hedef 4] [--sure 20] [--yon kisa] [--png]` |
+| "alarm: portföyde dip süpürmesi olursa" | `tarama.py alarm ekle <T|evren> "<ifade>" "<not>"`; her tur başında kontrol (yanlıştan doğruya geçişte bir kez) |
+- BACKTEST: sinyal kapanışta, giriş ertesi gün açılışta; stop ve hedef aynı gün = stop; maliyet %0,1. TABAN = rastgele girişler AYNI stop/hedef/süreyle; Wilson, örnek dışı (%70/%30), eşik duyarlılığı, Monte Carlo 2000, çok hisselide işlem başı sermayenin 1/5'i. HÜKÜM SAĞLAM / UMUT VERİCİ / ZAYIF; tabanı geçmeyen en fazla ZAYIF.
+- NDX listesi bugünkü bileşenler (hayatta kalanlar): geçmiş testler iyimser, bunu söyle; tek hisse yerine evren testi tercih et.
+- 26.11 KANIT (122 hisse, 10 yıl): ÜSTÜN yalnız dip_avcisi ve derin_dip; diğer taramalar FARKSIZ, birikim TERS; ML (portföy) AUC 0,46 = işe yaramıyor. FARKSIZ taramayı "fırsat" değil "izleme" diye sun.
+- FORMASYON: ikili dip/tepe, OBO ve ters OBO, üçgenler, kamalar, bayrak; kırılım, ölçülen hedef, geçersizlik, ONAY ve bu hissede geçmiş başarısı. Trend çizgileri ≥3 pivot dokunma, ihlalsiz, doğru tarafta, ≤6 ATR; --mtf haftalık. Doldurulmamış boşluklar, otomatik Fibonacci.
+- TrendSpider'da olup bizde olmayan: gerçek zamanlı veri, opsiyon zinciri ve karanlık havuz verisi, aracı kurum botu.
+Shell yalnız Yahoo'ya çıkar; Yahoo'dan alınabilen her şey betikte, geri kalan WebFetch + kaydedici betik, işlem/anlık kurum verisi bağlayıcıyla.
+1. ANLIK VERİ — `python3 invest/canli.py <T> [T2…]`: Yahoo 1 dk (seans öncesi/sonrası dahil; Nasdaq hisseleri ve NQ/ES pratikte anlık, 'son veri' saatini her zaman yaz). VWAP üstü/altı, ilk 30 dk açılış aralığı kırılımı, aynı saate kadar göreli hacim. Seviye takibi `canli.py izle <T> <seviye> yukari|asagi --dk 5 --sure 120`; Enes isterse send_later ile 10-15 dk'lık kontrol zinciri (yalnız seans saatleri).
+2. OPSİYON — WebFetch `https://chartexchange.com/symbol/nasdaq-<t>/optionchain/summary/` (NYSE: nyse-<t>), istem "CSV: expiration,call_open_interest,put_open_interest,call_volume,put_volume,put_call_ratio,max_pain; yorum yok" -> `alt_veri.py opsiyon <T> <fiyat> < csv`. Analiz: toplam put/call açık pozisyon, en yakın ve aylık vade max pain, en büyük açık pozisyon vadesi, önceki kayda göre korunma değişimi. Max pain yön sinyali değil.
+3. KARANLIK HAVUZ / BORSA DIŞI — WebFetch chartexchange `/stats/` (borsa dışı hacim % ve 30 gün ort.), `/short-volume/` (FINRA kısa satış payı), `/borrow-fee/`, `https://tapeboard.com/dark-pool/<T>` (FINRA haftalık ATS) -> `alt_veri.py karanlik <T> --offex --offex30 --kisa --ats_degisim --odunc`; `alt_veri.py analiz <T>`. Kayıtlar `invest/alt_veri/` altında birikir; 30+ kayıt olunca taban oranlı kanıt ölç, o güne kadar "kanıt birikiyor" de.
+4. BOT — `python3 invest/kagit_bot.py calis|durum`: SANAL işlem botu (gerçek emir yok), backtest ile aynı kurallar, stratejiler = tarama_kanit.json'da ÜSTÜN olanlar, 100.000 sanal $. Her sabah 09:00 çalışır; canlı sonuç backtest ve rastgele girişle kıyaslanır (30 işlemden önce hüküm yok).
+5. GERÇEK ARACI KURUM — yalnız Enes kendi hesabını bağlarsa (Interactive Brokers bağlayıcısı). Hiçbir gerçek emir Enes'in o emir için ayrı ve açık onayı olmadan gönderilmez; otomatik emir YOK; emirler tweete yazılmaz.
+6. EK VERİ BAĞLAYICILARI: Financial Datasets (bağlanırsa fiyat yedek kaynağı, içeriden alım/satım, kurumsal sahiplik); Alpha Vantage ve Bigdata.com aşağıda.
+- Sınır: günde 25 istek, saniyede 1 → çağrıları SIRAYLA yap, her çağrıdan sonra `python3 invest/alt_veri.py av 1` (sayaç). Sabah görevi ~18 istek kullanır, ~7 Enes'in gün içi isteklerine kalır.
+- ÇALIŞAN: REALTIME_PUT_CALL_RATIO, HISTORICAL_PUT_CALL_RATIO (2008'den), INSIDER_TRANSACTIONS, temel veri ve teknik gösterge uçları.
+- ÜCRETLİ (ÇALIŞMIYOR): REALTIME_OPTIONS, HISTORICAL_OPTIONS (Yunan harfleri, IV), NEWS_SENTIMENT. REALTIME_OPTIONS "ARTIFICIAL" uyarılı örnek veri döndürür: ASLA gerçek veri sanma.
+- Akış: put/call JSON → `alt_veri.py pc <T>` (stdin; JSON'a gerçek "date" ekle); içeriden işlem JSON → `alt_veri.py iceriden <T>`; geçmiş doldurma planı `alt_veri.py plan 10`.
+- İki put/call türünü karıştırma: chartexchange = AÇIK POZİSYON oranı; Alpha Vantage = İŞLEM HACMİ oranı.
+- Maliyet: `bigdata_search` ~7 kredi, portfolio/history tearsheet ~3, `find_securities` ~0. Günlük üst sınır ~30 kredi; bakiye `bigdata_help`. `max_chunks` 6-8 yeter.
+- Portföy ID'leri `invest/alt_veri/bigdata_id.json` (AVGO 09DE1F, DOCN 5B1011, RKLB 8BBCDA, SITM 96A2D3, AXON D2AC74, CBRS BD0A16, VRT 96D34D, NBIS B45FD2). Yeni hisse için `find_securities` ve dosyaya ekle.
+  1. `bigdata_portfolio_tearsheet`: seans öncesi/sonrası fiyat, haber duygu skoru (−1..+1), analist hedef dağılımı, son EPS sürprizi. Fiyata %100+ uzak hedefi "güncellenmemiş" say.
+  2. `bigdata_history_tearsheet` (en çok 5 hisse, weekly, close+short_interest+days_to_cover+cost_to_borrow): ORTEX açığa satış → CSV'yi `python3 invest/alt_veri.py si` ile kaydet; `alt_veri.py analiz <T>` okuması: düşüşe ekleme = baskı + sıkışma yakıtı; düşüşte azalma = satıcı yorgunluğu.
+  3. `bigdata_search` (smart): "neden hareket etti" haberleri, bilanço görüşmesi, SEC belgeleri, analist notları; kaynak + tarih + bağlantıyla.
+  4. `bigdata_events_calendar`: bilanço ve makro takvim (takvim riski kontrolü).
+- Kaynak adı "Bigdata.com". Tweete girecekse kural 23 (iki kaynak) geçerli.
+- CNN Korku-Açgözlülük: `https://production.dataviz.cnn.io/index/fearandgreed/graphdata`.
+- FRED (her seri): `https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERİ>` — BAMLH0A0HYM2 (yüksek getirili tahvil primi), T10Y2Y, VIXCLS, DFII10 (reel faiz), WALCL (Fed bilançosu), RRPONTSYD (ters repo). İstem: "son 10 satırı CSV olarak ver".
+- stockanalysis.com: `https://stockanalysis.com/stocks/<t>/statistics/` — RESMİ (2 haftalık) açığa satış %, kapatma günü, sahiplik, değerleme. ORTEX (Bigdata.com) günlük TAHMİNDİR; farklıysa ikisini de yaz.
+- ÇALIŞMAYAN: finviz, openinsider, SEC EDGAR (robots), quiverquant ve NAAIM (JS), Nasdaq API (robots).
+- Endeks dip/tepe analizinde ve "piyasa nasıl" sorularında `nabiz.py oku` satırlarını ekle; karşıt gösterge tek başına sinyal değil, fiyat onayıyla bağlamdır.

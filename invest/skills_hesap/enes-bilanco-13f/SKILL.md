@@ -1,19 +1,24 @@
 ---
 name: "enes-bilanco-13f"
-description: "Enes'in X hesabı için bilanço önizleme, bilanço rakam tweeti, 15 dk sonraki bilanço analizi, bilanço detay ve görüşme tweetleri ve çeyreklik 13F yatırımcı serisi hazırlanırken kullanılır."
+description: "Enes'in X hesabı için bilanço önizleme, bilanço rakam tweeti, 15 dk sonraki bilanço analizi ve çeyreklik 13F yatırımcı serisi hazırlanırken kullanılır."
 ---
 
-# Bilanço ve 13F tweetleri
+> **KURALLAR (23.11 20:50, kredi tasarrufu):** Bu dosyanın başındaki "!!!" kural blokları kelimesi kelimesine `invest/KURALLAR_TAM.md`'ye taşındı (hiçbiri silinmedi). Güncel kısa liste `invest/KURAL_DIZINI.md` (tur_basi.sh basar). Ayrıntı gerekince ilgili kural grep ile açılır.
 
-> **23.11.2026 GÜNCELLEMESİ (ÖNCE BUNU UYGULA):** Bu skill ile yazılan her içerik `enes-analiz-kalitesi` skill'ine (kural 61-65) ve `invest/KURAL_DIZINI.md`'ye uyar. Bilanço için uygun kalıplar: G beklenti farkı (beklenen ve gelen rakam yan yana; hisse rakama değil beklentiye tepki verir), I nakit ve sermaye izi (serbest nakit, yatırım harcaması/gelir, seyrelme), M sonraki tarih, D/K değer hesabı ve tersine hesap; birleşme/satın almada D birleşme farkı (teklif oranı × alıcının fiyatı ile hedefin fiyatı arasındaki fark). Bilanço RAKAM tweeti (BILANCO-RAKAM) kalıp zorunluluğundan muaftır ve hızlı moddadır; derinlik 15 dk sonraki BILANCO-ANALIZ tweetine (tavan 1.200 karakter, en az bir ikinci katman veri, kural 65). Kapanış "bilançoda ilk bakacağım satır" gibi rapor diliyle ya da her seferinde "takip edeceğim" ile kurulmaz (64, 64-B); verinin vardığı sonuçla biter. Bir turda 2 bilanço tweeti varsa ikincisi Buffer'da ~12 dk sonraya zamanlanır.
+> **KURAL 61 (23.11, ÖNCE BUNU UYGULA):** Bu skill ile yazılan her içerik ayrıca `enes-analiz-kalitesi` skill'ine (yoksa `invest/skills/enes-analiz-kalitesi.md`) uyar: konuya özgü mercek, veri kartı, tarihsel karşılaştırma ve senaryo disiplini, zorla bağlantı ve terim yığını yok, uzunluk tavanı. Yayından önce `python3 invest/kalite.py kontrol --tur <TUR>` (1 = atma), atınca `kalite.py kaydet --tur <TUR>`. Bu dosyadaki daha uzun/esnek uzunluk ifadeleri kural 61 tavanlarıyla sınırlıdır.
+
+# Bilanço ve 13F tweetleri
 
 Genel tur kuralları (kontrol, kaynak, yazım, kart, paylaşım, kayıt) için `enes-tweet-turu` skill'i geçerlidir; bu skill onun üstüne bilanço ve 13F'e özel kuralları ekler. Repo `/home/claude/kontra-gorsel/invest`; ayrıntı `DEVIR_TAM.md` (bölüm 4, kesin kural 7 ve 10), kalıplar `ORNEKLER.md`.
 
 ## A. Bilanço döngüsü
 
-- KONU FİLTRESİ (kesin kural 46, Enes 18.11 17:12): bilanço önizleme, rakam, analiz, detay ve görüşme tweetleri yalnız yapay zekâ, uzay ve Nasdaq/büyük teknoloji şirketleri için. Perakende/tüketim, banka, sanayi, ilaç bilançoları için görev kurulmaz, tweet atılmaz.
+- KONU FİLTRESİ (kural 46): yalnız yapay zekâ, uzay, Nasdaq/büyük teknoloji şirketleri. Perakende/tüketim/banka/sanayi bilançoları için görev kurulmaz, tweet atılmaz.
 
 Portföy (DOCN RKLB SITM AXON CBRS VRT AVGO) ve ilgi listesi (ON AAOI HOOD TEM CRDO PLTR ISRG ASTS MU + büyük yapay zekâ/yarı iletken/bulut/uzay: NVDA AMD AVGO TSM MSFT GOOGL AMZN META ORCL CRWV SNOW vb.) şirketlerinde öncesi ve sonrası KESİN atılır.
+
+### 0. Konsensüs beklenti tweeti (kural 49)
+KURAL 49 (Enes 18.11 22:16: 'bizim yatırımcılık tarzımıza uyan tüm hisseler için bilanço açıklanmadan önce konsensüs beklentilerini tweet at bu şekilde kısaca'): kural 46 alanındaki (yapay zekâ / uzay / Nasdaq teknoloji + portföy, ilgi listesi, büyük takip; WMT 19.11 istisnası dahil) HER bilançodan önce AYRI, KISA bir konsensüs tweeti. Zaman: HAZIRLIK görevi içinde, açıklamadan 30-60 dk önce (önizleme tweeti olsa da ayrıca atılır; 3 saat ticker kuralına takılmaz, Enes'in açık isteği). Kart: kart2.beklenti(ticker, şirket adı, 'Mali YYYY • N. çeyrek', 'GG Ay, açılış öncesi/kapanış sonrası (TSİ ~SS:DD)', [(metrik, konsensüs, alt not)], kaynak, out) — büyük logo + Metrik/Konsensüs tablosu; satırlar gelir + hisse başı kâr (+ şirkete özgü 1-2 KPI ya da şirket rehberi). Metin 2-4 kısa satır, yorumsuz: '$T bu gece/yarın sabah ... bilançosunu açıklıyor. Piyasa beklentisi gelirde X, hisse başı kârda Y.' + varsa şirket rehberi ve opsiyon hareketi tek cümle. Her rakam 2 kaynak. DONGU '- BEKLENTI: T'.
 
 ### 1. Önizleme (1 gün önce akşam ya da bilanço günü sabah)
 Enes'in 17.11 NVDA isteği bu formatın örneğidir: "çok profesyonel, bilanço tahmincisi gibi, benim aklıma gelmeyen metrikleri de araştır". Tek uzun tweet (Enes flood istemezse). İçerik sırası, başlıksız akan paragraflar:
@@ -50,7 +55,6 @@ $TICKER 3. ÇEYREK BİLANÇOSU
 ### 3. Kapsamlı analiz (rakam tweetinden 15 dk sonra)
 - Sayfanın stiline uyan hisselerde (portföy, ilgi listesi, yapay zekâ/yarı iletken/bulut/uzay/büyük teknoloji) rakam tweetinin hemen ardından `send_later` ile 15 dk sonrasına tek seferlik tur kur; bu otomatik zinciri değiştirmez.
 - İçerik: ne iyi, ne kötü, rehber neden önemli, okuyucunun aklındaki soruya cevap ("organik mi, tek seferlik mi, düzeltince ne kalıyor": ne kadar olduğunu 2 kaynakla bul), önizlemedeki tahminlerle kıyas, hisse tepkisi, net görüş. Kart: bento/uclu/panel.
-- DERİNLİK VE KAYNAK: analiz kesin kural 45'e göre ÇOK DETAYLI ve ÇOK KAYNAKLI yazılır (10-15 paragraf, en az 6 kaynak / 4 tür, 13 maddelik sıra); ayrıntı bu skill'in sonundaki "Detaylı analiz yazısı" bölümünde. Veri toplanamadıysa analiz en geç 45 dk'ya kayar.
 - Bilanço açıklayan portföy hissesinin temel karnesi aynı gün yenilenir (`enes-portfoy-analiz`).
 
 ### 4. Takvim ve HIZ PROTOKOLÜ (kesin kural 16, 17.11; Enes: "bulamadın, sonra açıklandı, sonraki tur 5 dk sonra, geç paylaşırız, tweetin değeri kaybolur, bizden önce başkaları paylaşır")
@@ -62,22 +66,25 @@ $TICKER 3. ÇEYREK BİLANÇOSU
 - Bilanço ve saati belli veri başlıklarında `enes-tweet-turu` bölüm 9'daki "+3 dk tek seferlik tur" yerine bu protokol uygulanır.
 - Konferans görüşmesinde rehber değişikliği ya da önemli söz çıkarsa ayrı kısa tweet.
 
-## KURAL 67 — Bilanço başına tweet tavanı (Enes 24.11 09:47: "bilanço başına en fazla 6 twit hakkın olsun")
-- Bir bilanço için toplam EN FAZLA 6 tweet: beklenti, opsiyon, rakam, analiz, detay, görüşme (çağrı), beklenen hareket hepsi bu 6'ya dahil. Eski "en çok 2 tweet + beklenti" sınırı geçersiz.
-- 6 tavandır, hedef değil: detay ve çağrı tweetleri yalnız gerçekten yeni bilgi varsa atılır. Sayaç: DONGU'daki o tickerın bilanço satırları.
-
 ## KURAL 70 — Bilanço hak dağılımı veriyle (F-002, Enes 24.11 09:53 kabul)
 - Bilanço tweetleri performans_veri.csv `tur` alanına şu etiketlerle yazılır: BILANCO-BEKLENTI, BILANCO-RAKAM, BILANCO-ANALIZ, BILANCO-DETAY, BILANCO-CAGRI, BILANCO-HAREKET (kayit.py --tur ile).
-- perfogren her gün `python3 invest/bilanco_perf.py --gun 30` çalıştırır; her türde en az 3 olgun tweet olunca zayıf türün 1 hakkı güçlü türe kaydırılır. BEKLENTI, RAKAM, ANALIZ en az 1 kalır; kaydırılan hak güçlü türün ikinci tweeti olur. Dağılım DURUM.md İÇERİK AYARI 'BILANCO DAGILIM' satırında; bilanço görevleri oradan okur. Toplam yine en fazla 6.
+- perfogren her gün `python3 invest/bilanco_perf.py --gun 30` çalıştırır; her türde en az 3 olgun tweet olunca zayıf türün 1 hakkı güçlü türe kaydırılır. BEKLENTI, RAKAM, ANALIZ en az 1 kalır; kaydırılan hak güçlü türün ikinci tweeti olur (ör. ikinci analiz). Dağılım DURUM.md İÇERİK AYARI 'BILANCO DAGILIM' satırında; bilanço görevleri oradan okur. Toplam yine en fazla 6 (kural 67).
 
 ## KURAL 71 — Beklenti tweetinde belirleyici kalem (F-003, Enes 24.11 09:53 kabul)
 - Kural 49 beklenti tweeti rakamlardan sonra TEK cümleyle o çeyreği belirleyecek kalemi ve eşiğini ya da iki dalını yazar. Örnek: "Bu çeyrekte belirleyici kalem brüt marj: gelir beklentiyi geçip marj gerilerse sipariş defteri kâra aynı oranda dönmüyor demektir."
 - Kalem 2 kaynaklı veriye ve şirket rehberine dayanır; mecaz yok, yasak.py temiz. Beklenti tweetinin geri kalanı yorumsuz kalır.
-- Aynı anda kural 66 kaydı (skill enes-sonuc-takibi): `isler.py ekle TEST-<T>-<GGAA> ... --tur sonuctakip` ve o bilançonun ANALİZ görevine test eklenir; analiz tweeti bu testle açılır.
+- Aynı anda kural 66 kaydı: `isler.py ekle TEST-<T>-<GGAA> ... --tur sonuctakip` ve o bilançonun ANALİZ görevine test eklenir; analiz tweeti bu testle açılır.
+
+## KURAL 67 — Bilanço başına tweet tavanı (Enes 24.11 09:47: "bilanço başına en fazla 6 twit hakkın olsun")
+- Bir bilanço için toplam EN FAZLA 6 tweet: beklenti, opsiyon, rakam, analiz, detay, görüşme (çağrı), beklenen hareket hepsi bu 6'ya dahil. Eski "en çok 2 tweet + beklenti" sınırı geçersiz.
+- 6 tavandır, hedef değil: detay ve çağrı tweetleri yalnız gerçekten yeni bilgi varsa atılır (kural 57 performans verisi). Sayaç: DONGU'daki o tickerın bilanço satırları.
+
+## KURAL 66 — Sonuç takibi (Enes 24.11 09:44)
+- Olaydan önce ölçülebilir yorum içeren tweet atıldığı an `isler.py ekle TEST-<T>-<GGAA> ... --tur sonuctakip`; olay açıklanınca o yorumu sınayan analiz tweeti. Bilançoda ANALİZ tweeti testin kalemleriyle açılır (ayrı tweet değil). Ayrıntı: `invest/skills/enes-sonuc-takibi.md` (skill enes-sonuc-takibi).
 
 ## B. 13F serisi (kesin kural 10)
 
-- KURAL 46: 13F tweetinde yalnız fonun yapay zekâ / uzay / teknoloji hamleleri anlatılır; bu alanda anlamlı hamlesi olmayan fon (ör. Baupost, Pabrai, Icahn) atlanır.
+- KURAL 46 (Enes 18.11 17:12): 13F tweetinde yalnız fonun yapay zekâ / uzay / teknoloji hamleleri; bu alanda anlamlı hamlesi olmayan fon atlanır. Bilanço önizleme/rakam/analiz de yalnız bu alandaki şirketler için (perakende, banka, sanayi vb. yok).
 
 - Ne zaman: her çeyreğin 13F son gününden sonraki ilk turlarda Enes'e SORMADAN başlar: yaklaşık 14-17 Şubat, 15-18 Mayıs, 14-17 Ağustos, 14-17 Kasım (tatil/hafta sonu ise sonraki iş günü).
 - Her otomatik turda 1 kişi, her kişi ayrı tweet; seri o günlerde öncelikli konu, son dakika ve bilanço araya girer.
@@ -90,55 +97,61 @@ $TICKER 3. ÇEYREK BİLANÇOSU
 - Enes'in portföy hisselerinde büyük yatırımcı hareketi varsa (tek kaynaklı bile olsa) Enes'e ayrıca not: ne oldu, doğrulandı mı, "ben olsam" etkisi.
 - DONGU: `- 13F SERİSİ: <isim> atıldı / sıradaki: <isim>`. Seri bitince Enes'e kısa özet: kim ne yaptı, ortak temalar.
 - `ORNEKLER.md` bölüm 19 kalıbı: [fon + çeyrek] → [en dikkat çekici hareket, rakamla] → [diğer 1-3 hareket] → [görüş: tarz ve piyasayla bağ] → [gerekirse 13F sınırı].
+## Kural 22 eklemeleri (17.11 14:35)
 
-## C. Kural 22 eklemeleri (17.11 14:35)
-
-- Önizleme tweetine opsiyon piyasasının beklediği hareket (±%X; Barchart / Market Chameleon / OptionCharts + haber, 2 kaynak). Ertesi gün açılıştan sonraki ilk turda "beklenen ±%X, gerçekleşen %Y" (BEKLENEN-HAREKET, `invest/sablonlar.md` şablon 5).
+- Önizleme tweetine opsiyon piyasasının beklediği hareket (±%X; Barchart / Market Chameleon / OptionCharts + haber, 2 kaynak). Ertesi gün açılıştan sonraki ilk turda "beklenen ±%X, gerçekleşen %Y" (BEKLENEN-HAREKET, şablon 5).
 - Portföy ve ilgi listesi bilançolarında analiz tweeti ya da sonraki tur en yakın rakiple panel/dortlu kart (RAKIP, şablon 6; büyüme, brüt marj, ileri F/K, tahmin).
 - Bilanço sezonu karnesi: Pazar 14:25 sabit görev; raporlayan oran ilk kez %50 ve %90'ı geçince (SEZON-KARNESI, şablon 19).
 - 13F serisi bitince sonraki turda 13F-OZET (şablon 20): en az 3 yatırımcının ortak aldığı/sattığı hisseler.
 - Yalnız doğru çıkanlar (kural 23); yanlış rakamda kural 21 düzeltme.
-- PERİYOT DEFTERİ (kural 24): 13F çeyrek özeti ve bilanço sezonu %50/%90 eşik tweetleri `python3 invest/periyot.py kontrol 13f_ozet|sezon_karnesi_50|sezon_karnesi_90` ile kontrol edilir; yapılınca `yap`.
 
-## Bilanço sonrası seri: zamanlama (kural 40-41, Enes 18.11 00:57 + 01:05)
-- DETAY TWEETLERİ (belgeden: bülten tabloları, CFO yorumu, 10-Q, sunum): BEKLEME YOK. Bilanço ne zaman açıklanırsa açıklansın, belgeler ulaşılabilir olduğu anda analiz tweetinden sonra başlar; gece bilançolarında 01:00-09:00 paylaşım yasağı bu tweetlere uygulanmaz. En az 2, en çok 7; her detay ayrı tweet; arası 15-25 dk. Taslaklar tek dosyada (invest/taslak/<ticker>_detay_<tarih>.md) hazırlanır, "Detay: <T>" zinciri atılmamış ilk bölümü atar. CFO yorumu SEC'de: sec.gov/Archives/edgar/data/0001045810/<accession>/q3fy27cfocommentary.htm gibi; arama sonuçlarında "CFO commentary" ile bulunur.
-- Tür örnekleri: taahhütler/sipariş defteri; serbest nakit ve geri alım; müşteri/segment kırılımı; garantiler ve koşullu anlaşmalar; alacak/stok/tahsil süresi; Çin/coğrafya; marj köprüsü ve gider rehberi; rehberdeki takvim etkisi; seyrelme; şirkete özgü KPI. Her tweet kendi kartımızla (slayt kopyalanmaz) + kural 25 yorum. Şirket belgesinden doğrudan okunan rakam tek başına yeterli.
-- GÖRÜŞME TWEETLERİ (yönetimin sözleri, transkript): açılış öncesi bilançoda AYNI GÜN görüşmeden sonra; kapanış sonrası (TSİ gece) bilançoda o gecenin SABAHI 09:30-12:00 (ör. Nvidia 00:20 açıkladı, görüşme 01:00 → aynı sabah). Her önemli konu ayrı tweet, 2-4 tane, detay tweetleriyle aynı konu tekrar edilmez.
+- PERİYOT DEFTERİ (kural 24): 13F çeyrek özeti, sezon karnesi eşikleri `python3 periyot.py kontrol 13f_ozet|sezon_karnesi_50|sezon_karnesi_90`; yapılınca `yap`.
 
-## Bilanço detay tweetleri (kesin kural 41, Enes 18.11 00:57)
-- Her bilançodan sonra rakam tweeti ve analizin ÖTESİNDE, bilançonun içinden çıkan ve çoğu kişinin bakmadığı somut detaylar: EN AZ 2, EN ÇOK 7, sayıyı önem belirler; HER DETAY AYRI TWEET.
-- Kaynak belgeler: bülten tabloları, CFO yorumu, 10-Q/10-K, yatırımcı sunumu, segment/nakit akış/bilanço tabloları, taahhütler dipnotu, müşteri yoğunlaşması notu.
-- Tür örnekleri (hep aynıları değil, şirkete göre): taahhütler/sipariş defteri değişimi; serbest nakit akışı sıçraması; müşteri grubu/segment kırılımı ve yıllık değişim; koşullu/riskli anlaşmalar; yeni ürün geçiş hızı; marj köprüsü ve gider rehberi; alacak/stok; geri alım ve nakit/borç; coğrafya/Çin; %10 üstü müşteriler; rehberdeki takvim etkisi (ekstra hafta); aşım geçmişi; seyrelme; şirkete özgü KPI tablosu.
-- Her tweet kendi kartıyla (sayfa/slayt kopyalanmaz, kendi grafiğimiz) + kural 25 yorum (ne demek, neden önemli, zincire/hisselere etkisi, net düşünce). İlk satır durdurmalı; etiketli giriş, deyim, emoji yok; X'teki tweetler kopyalanmaz, kendi açımızla yazılır.
-- Kaynak: şirketin kendi resmi belgesinden doğrudan okunan rakam tek başına yeterli (belge adı kartın kaynak satırında); yalnız ikinci elden gelen rakam 2 bağımsız kaynakla. Analist tahmin serileri "tahmin" diye ve 2 kaynakla.
-- Zaman: gece bilançolarında ertesi sabah 09:30'dan, gün içinde analizden 30 dk sonra; tweetler arası 20-30 dk; 18-21 dilimine düşen 21:00 sonrasına kayar; görüşme tweetleriyle (kural 40) aynı konu tekrar edilmez.
-- Kurulum: yayın ya da 10:30 görevi "Detay: <T>" send_later görevini kurar; ilk tweet atılır, kalanlar "Detay: <T> (2)"... zinciriyle. DONGU'ya "- DETAY: <T> <konu>"; `tur_basi.sh` "EKSİK DETAY" uyarır. Bu tweetler günlük tweet sınırına takılmaz.
+## Kural 25 ve 36 eklemeleri (17.11)
+- Rakam tweeti yorumsuz kalır; 15 dk sonraki ANALİZ kural 25'e göre şu soruları cevaplar: ne demek (sade), büyük resim (sektör/yapay zekâ zinciri), faiz/Fed bağlamı gerekiyorsa, piyasaya ve ilgili hisselere etkisi, net düşüncemiz. Etiketli giriş ve paragraf başında "X şu:" yok.
+- YAYIN ÖNCELİĞİ (kural 36d): tek oturum sırayla çalışır; bilanço/veri yayını 60 dk içindeyse ağır görevler (teknik analiz, karne, uzun yazı) yayından 15 dk önce bitecek şekilde kısaltılır. Hazırlık/yayın/analiz görevleri bu sohbette send_later (kural 29).
+- Bugünlük adet kuralı varsa kayit.py `--hak ayrilan` ile sayaç düşer; blok yalnız kendi tarihinde geçerli (paylaşım günü 01:00'de biter).
 
-## Bilanço görüşmesi tweetleri (kesin kural 40, Enes 18.11 00:31)
-- Açılış öncesi açıklanan bilançoda AYNI GÜN (görüşmeden 1-3 saat sonra), kapanış sonrası açıklananda ERTESİ GÜN (11:00-12:30) kazanç çağrısı transkripti (Motley Fool, Seeking Alpha, Investing, Yahoo, Quartr, şirket IR) + en az 1 haber okunur.
-- Rakam tweetinde olmayan önemli yerler (rehberin dayanağı, talep/backlog, marj, yeni ürün takvimi, müşteri yoğunlaşması, Çin, sermaye dağıtımı, yönetim, analist sorularında öne çıkan konu) HER KONU AYRI TWEET (2-4; en önemlisi ilk, kalanlar 20-30 dk arayla send_later). Tek tweete hepsi konmaz.
-- Her tweet kural 25 (ne dendi kendi cümlemizle, ne demek, etkisi, net düşünce), 2 kaynak, doğrudan alıntı en çok 1 kısa ifade, etiketli giriş ve deyim yok.
-- Yayın görevi ya da 10:30 görevi "Çağrı: <T>" görevini kurar; DONGU'ya "- CAGRI: <T> <konu>"; `tur_basi.sh` "EKSİK CAGRI" uyarır.
+## Opsiyon beklenen hareket güvencesi (kesin kural 39)
+OPSİYON BEKLENEN HAREKET GÜVENCESİ (kural 22n eki, Enes 17.11 23:47: "opsiyon piyasası tahminleri vardı, Nvidia için paylaştın mı, paylaşmadıysan neden, sistemdeki sıkıntıyı çöz").
+- Sorun: 22n kuralı 14:35'te geldi, NVDA önizlemesi 12:22'de çıkmıştı; opsiyon verisi ancak 21:07 bağlam tweetinde girdi. Kural "önizlemeye ekle" diyordu ama önizleme zaten çıktıysa ne olacağı ve kontrol eden bir adım yoktu; ertesi gün kıyas görevi de yalnız yayın görevinin içinde kurulacaktı (yayın aksarsa kaybolur).
+- Çözüm: (a) Takvimdeki her bilanço (portföy, ilgi listesi, büyük isimler, piyasayı oynatan TGT/WMT/HD vb.) için açıklamadan ÖNCE en az bir tweette opsiyonların fiyatladığı hareket (±% ve mümkünse dolar karşılığı, 2 kaynak) yer alır: önizleme varsa onda; önizleme önceden çıktıysa ya da yoksa günün başlıkları (10:30) / bağlam tweeti / ayrı kısa tweette. Atılınca DONGU'ya "- OPSIYON: <T> ±%X (kaynaklar)" satırı. (b) `tur_basi.sh` bugün ve yarın bilançosu olup DONGU'da OPSIYON satırı olmayanları "EKSİK OPSİYON" diye yazar; ilk uygun tur onu tamamlar. (c) Hazırlık görevi (T-60) OPSIYON satırını kontrol eder; yoksa veriyi bulur, Enes'e yazar ve yayından önce kalan tur/tweet ile atılmasını sağlar. (d) Ertesi gün "Beklenen hareket: <T>" kıyas görevi HAZIRLIK görevinde kurulur (yayın görevine bırakılmaz); kıyasta yalnız gerçek hareket ile opsiyon fiyatlaması karşılaştırılır (kural 23: kendi tutmayan tahminlerimiz anılmaz).
 
-## Rakam tweeti formatı (O-011, Enes 18.11 00:24)
-- Bilanço rakam tweeti CRWV formatından asla eksik çıkmaz (gelir, HBK, şirkete özgü 2-3 metrik, "X. ÇEYREK TAHMİNİ"). Bülten açılamazsa ilk bakılacak yer Yahoo Finance canlı blogu ve CNBC; tek kaynakta kalan satır 2-3 dk içinde teyit edilip tam format atılır, yerine başka satır konmaz.
+## Bilanço görüşmesi tweetleri (kesin kural 40)
+BİLANÇO GÖRÜŞMESİ (KAZANÇ ÇAĞRISI) TWEETLERİ (kesin kural 40, Enes 18.11 00:31: "bilanço açılış öncesi açıklandıysa aynı gün, kapanışta açıklandıysa bir sonraki gün bilançonun kazanç çağrılarını dinleyeceksin ya da transkriptine ulaşacaksın ve onunla alakalı önemli yerleri tweet atacaksın; birkaç önemli yer varsa hepsini ayrı ayrı tweetlere böl, tek tweete hepsini atma").
+- Kapsam: bilanço döngüsündeki bütün şirketler (portföy, ilgi listesi, büyük yapay zekâ/yarı iletken/bulut/uzay/teknoloji, piyasayı oynatan perakende/banka vb.).
+- Zaman: açılış öncesi açıklanan bilançoda AYNI GÜN (görüşme bitip transkript çıkınca, genelde görüşmeden 1-3 saat sonra); kapanış sonrası açıklananda ERTESİ GÜN (sabah 11:00-12:30 arası, transkript hazır olur).
+- Kaynak: transkript (şirket IR webcast/transkript, Motley Fool, Seeking Alpha, Investing, Yahoo, Quartr) + en az 1 haber (Reuters, CNBC, Bloomberg, Barron's). Her rakam ve iddia 2 kaynak; tek kaynaktaki söz tweete girmez, Enes'e not.
+- İçerik: görüşmenin rakam tweetinde OLMAYAN önemli yerleri: rehberin dayanağı, talep/sipariş/backlog yorumu, marj açıklaması, yeni ürün/geçiş takvimi, müşteri yoğunlaşması, Çin/ihracat, sermaye harcaması ve geri alım, yönetim değişikliği, analist sorularında öne çıkan konu. Her önemli konu AYRI TWEET (2-4 tweet; tek konu varsa tek tweet). Her tweet: ne dendi (yönetimin sözünü kendi cümlemizle aktar; doğrudan alıntı en çok 1 kısa ifade, 15 kelimeden az) + ne demek + etkisi + net düşüncemiz (kural 25). Etiketli giriş, "X şu:", deyim yok.
+- Sıra ve aralık: en önemli konu ilk; tweetler arasında 20-30 dk (send_later zinciri, aynı görev adı + sıra no). Bu tweetler Enes isteğidir, günlük tweet sınırına takılmaz.
+- NETLEŞTİRME (Enes 18.11 01:05): "ertesi gün" = TSİ ile bilançonun açıklandığı gecenin SABAHI. Ör. Nvidia 00:10-00:20 TSİ açıkladı, görüşme 01:00 → görüşme tweetleri aynı sabah (09:30-12:00 arası; transkript hazır olunca). Açılış öncesi bilançoda görüşme tweetleri aynı gün, görüşmeden sonra.
+- Kurulum: bilançonun YAYIN görevi (rakam tweetinden sonra) ya da 10:30 günün başlıkları görevi "Çağrı: <T>" send_later görevini kurar (aynı ad varsa kurma). DONGU'ya her tweet için "- CAGRI: <T> <konu>"; `tur_basi.sh` dün/bugün bilançosu olup CAGRI satırı olmayanları "EKSİK CAGRI" diye yazar.
 
-## Opsiyon beklenen hareket güvencesi (kesin kural 39, Enes 17.11 23:47)
-- Takvimdeki her bilanço için açıklamadan ÖNCE en az bir tweette opsiyonların fiyatladığı hareket (±%, mümkünse dolar karşılığı, 2 kaynak) yer alır: önizlemede; önizleme önceden çıktıysa ya da yoksa günün başlıkları (10:30), bağlam tweeti ya da ayrı kısa tweet. Atılınca DONGU'ya "- OPSIYON: <T> ±%X (kaynaklar)".
-- `tur_basi.sh` bugün/yarın bilançosu olup OPSIYON satırı olmayanları "EKSİK OPSİYON" diye yazar; ilk uygun tur tamamlar.
-- HAZIRLIK görevi (T-60) OPSIYON satırını kontrol eder ve ertesi gün 17:45 "Beklenen hareket: <T>" kıyas görevini kurar (yayın görevine bırakılmaz; aynı ad varsa kurulmaz). Kıyasta gerçek hareket opsiyon fiyatlamasıyla karşılaştırılır; kendi tutmayan tahminlerimiz anılmaz (kural 23).
+## Bilanço detay tweetleri (kesin kural 41)
+BİLANÇO DETAY TWEETLERİ (kesin kural 41, Enes 18.11 00:57: "insanlar bilançolardan sonra bilançonun detaylarıyla ilgili böyle şeyler paylaşıyor, senin de benzerlerini her bilançodan sonra paylaşmanı istiyorum; en az iki, en fazla yedi, ne kadar önemli şey bulursan o kadar; illa bu örnekler gibi olmak zorunda değil, farklı şeyler bulup farklı şekillerde de yapabilirsin").
+- NE: rakam tweetinin (yorumsuz) ve 15 dk sonraki analizin ÖTESİNDE, bilançonun içinden çıkan, çoğu kişinin bakmadığı somut detaylar. Kaynak belgeler: basın bülteninin tabloları, CFO yorumu (CFO commentary), 10-Q/10-K, yatırımcı sunumu slaytları, segment tabloları, nakit akış tablosu, bilanço (varlık/borç), taahhütler dipnotu, müşteri yoğunlaşması notu, rehber dipnotları.
+- ÖRNEK TÜRLER (17.11 Nvidia örnekleri + daha fazlası; her bilançoda şirkete göre seç, hep aynı türleri kullanma): (1) taahhütler/sipariş defteri değişimi (Nvidia: tedarik taahhütleri 279 → 390 Mr $, toplam 366 → 518 Mr $, çoğu çok yıllık bellek alımı); (2) serbest nakit akışı ve nakit dönüşümü (çeyreklik sıçrama, analist yıllık tahmin serisi); (3) müşteri grubu/segment kırılımı ve yıllık değişim (Nvidia slaytı: büyük bulut 35,1 → 60,1; yapay zekâ bulutları, sanayi ve kurumsal 16,1 → 47,5 Mr $); (4) koşullu/riskli anlaşmalar (Nvidia: neo-bulut koşullu anlaşmaları 36 → 32 Mr $); (5) yeni ürün geçiş hızı ve yönetimin yazılı ifadesi; (6) marj köprüsü (neden düştü/arttı), faaliyet gideri rehberi; (7) alacak, stok, tedarik günleri; (8) geri alım, temettü, nakit/borç; (9) coğrafya/Çin payı; (10) en büyük müşteri payları (%10 üstü müşteriler); (11) rehberin içindeki takvim etkisi (ekstra hafta gibi); (12) önceki çeyrek rehberine göre aşım geçmişi; (13) hisse bazlı ödeme ve seyrelme; (14) şirkete özgü KPI tablosu (backlog, RPO, ARR, NRR, aynı mağaza satışı, sepet, trafik vb.).
+- KAÇ TANE: en az 2, en çok 7; sayıyı önem belirler (az ama güçlü olan iyi). Her detay AYRI TWEET. Kural 40 görüşme tweetleriyle aynı konuyu tekrar etme (detaylar belgeden, görüşme tweetleri yönetimin sözlerinden).
+- NASIL: her tweet kendi kartıyla (rakamı gösteren grafik: iki dönem çubuk, seri, kırılım; slayt/tablo görüntüsü KOPYALANMAZ, kendi kartımız çizilir) + kural 25 (ne demek, neden önemli, büyük resim, hisselere/zincire etkisi, net düşünce). İlk satır durdurmalı (rakam ya da tezat). Etiketli giriş, "X şu:", deyim, emoji, hashtag yok; X'teki başka hesapların tweeti kopyalanmaz/çevrilmez, kendi cümlemizle ve kendi açımızla.
+- KAYNAK: şirketin kendi resmi belgesinden (bülten, CFO yorumu, 10-Q, sunum, SEC) doğrudan okunan rakam tek başına yeterli (kural 16 gibi; belge adı kartın kaynak satırında). Belgeye ulaşılamaz ve rakam yalnız ikinci elden (X görüntüsü, haber) geliyorsa en az 2 bağımsız kaynak. Enes'in ilettiği belge görüntüsü belge sayılır ama yine bir haber/ikinci platformla teyit edilir. Analist tahmini serileri (ör. Fiscal.ai FCF tahminleri) tahmin olduğu açıkça yazılarak ve 2 kaynakla.
+- ZAMAN: rakam ve analiz tweetlerinden hemen sonra, belgeler ulaşılabilir olduğu anda (gece de dahil, bekleme yok).
+- NETLEŞTİRME (Enes 18.11 01:05): detay tweetleri için BEKLEME YOK. Bilanço ne zaman açıklanırsa açıklansın, belgeler (bülten, CFO yorumu, sunum, 10-Q) ulaşılabilir olduğu anda analiz tweetinden sonra başlar; gece bilançolarında da 01:00-09:00 paylaşım yasağı bu tweetler için UYGULANMAZ (kural 16 gece istisnası gibi). Tweetler arası aralık serbest (kural 42). Ertesi sabaha bırakılmaz. Tweetler arası aralık serbest (kural 42); 18:00-21:00 dilimine düşen 21:00 sonrasına kayar; görüşme tweetleriyle (kural 40) sırayla ve iç içe değil.
+- KURULUM: bilançonun YAYIN görevi (ya da 10:30 günün başlıkları görevi) "Detay: <T>" send_later görevini kurar (aynı ad varsa kurma); görev ilk tweeti atar, kalanları "Detay: <T> (2)" ... zinciriyle kurar ve her mesaja taslak + kaynak yazar. DONGU'ya her tweet için "- DETAY: <T> <konu>"; `tur_basi.sh` dün/bugün bilançosu olup DETAY satırı 2'den az olanları "EKSİK DETAY" diye yazar. Bu tweetler Enes isteğidir; günlük tweet sınırına takılmaz.
 
-## Kural 25, 29 ve 36 eklemeleri (17.11)
-- Rakam tweeti yorumsuz kalır; 15 dk sonraki ANALİZ kural 25'e göre şu soruları cevaplar: ne demek (sade), büyük resim (sektör/yapay zekâ zinciri), faiz/Fed bağlamı gerekiyorsa, piyasaya ve ilgili hisselere etkisi, net düşüncemiz. Etiketli giriş, paragraf başında "X şu:" ve deyim yok.
-- Hazırlık, yayın, analiz ve beklenen hareket görevleri bu sohbette send_later (kural 29); mesaj "HESAP=A ..." ile başlar.
-- YAYIN ÖNCELİĞİ (kural 36): tek oturum sırayla çalışır; yayın 60 dk içindeyse ağır görevler yayından 15 dk önce bitecek şekilde kısaltılır.
-- Kayıt `CS=<oturum> python3 invest/kayit.py ... --hak ayrilan`; bugünlük adet bloğu yalnız kendi tarihinde geçerli (paylaşım günü 01:00'de biter).
+## İş defteri ve sohbet devri (kesin kural 43)
+İŞ DEFTERİ VE SOHBET DEVRİ GÜVENCESİ (kesin kural 43, Enes 18.11 01:29: "başka sohbete geçince bazı şeyler o tarafa geçmedi çünkü o sohbette hiç NVDA bilançosunu konuşmamıştık; sorunu tamamen anla ve çöz, bundan sonraki sohbet değişikliklerinde de hallolsun").
+- SORUNUN KÖKÜ (18.11 tespiti): (1) devam eden işlerin durumu (ne yapıldı, ne bekliyor, ne iptal) yalnız sohbet geçmişinde ve görev mesajlarındaydı; yeni sohbet bunları göremez. (2) Elle yazılmış "bekleyen görevler" listesi eksik/yanlış kaldı. (3) Enes'in bir cümlesi fazla geniş yorumlandı ("bu bilanço için atman gereken bir şey kalmadı" = yalnız DETAY tweetleri; görüşme tweetleri de yanlışlıkla iptal edildi) ve bu yanlış karar kayda geçtiği için yeni sohbet de aynen uyguladı.
+- ÇÖZÜM 1 — İŞ DEFTERİ: zamanı belli her tek seferlik iş invest/is_defteri.json'da durur (python3 invest/isler.py). Bilanço takvime girer girmez `python3 invest/isler.py bilanco <T> <YYYY-MM-DDTHH:MM> <acilis_oncesi|kapanis_sonrasi> [görüşme HH:MM]` ile 7 adım eklenir: opsiyon (39), hazırlık, yayın, analiz, detay (41), çağrı (40), beklenen hareket (22n). Veri yayınları ve Enes'in istediği zamanlı işler `isler.py ekle` ile. send_later kurulunca `isler.py durum <id> kuruldu --trigger <trig>`, iş bitince `durum <id> yapildi --not "saat, Buffer id"`.
+- ÇÖZÜM 2 — İPTAL KURALI: Enes bir şeyi iptal ettiğinde YALNIZ açıkça söylediği kapsam iptal edilir; birden fazla işi kapsayabilecek cümlede EN DAR yorum alınır. İptal `isler.py durum <id> iptal --soz "Enes'in aynen sözü"` ile yazılır (söz olmadan iptal kaydı reddedilir). İptal edilen her iş Enes'e tek satırda adıyla söylenir; emin olunmayan kısım iptal edilmez ve "X devam ediyor" denir.
+- ÇÖZÜM 3 — DEVİR: yeni sohbet (HESAP_DEVRI.md "SOHBET DEVRİ") açık işleri hafızadan değil `python3 invest/isler.py devir` çıktısından kurar; list_triggers ile karşılaştırır, eksikleri kurar; sonra Enes'e açık işleri tek tek (saat + ad) listeler. Eski sohbet "dur" denince görevlerini kapatır ama defter aynen kalır.
+- ÇÖZÜM 4 — GÜNLÜK KONTROL: tur_basi.sh her turda `isler.py kontrol` çalıştırır; zamanı geçip yapılmamış iş "EKSIK IS" diye çıkar ve o tur önce onu tamamlar ya da Enes'e yazar. Sabah 09:00 kontrolü `isler.py devir` ile list_triggers'ı karşılaştırır.
+- ÇÖZÜM 5 — KONUŞMADAKİ KARARLAR: Enes'in sohbette verdiği her karar (tek bilanço, tek hisse, tek gün için olanlar dahil) ilgili defter satırının "not" alanına ve DONGU'ya aynen yazılır; kalıcı kural ise DEVIR_TAM'a. "Bu sohbette konuşuldu, kayda gerek yok" diye bir şey yoktur.
 
 ## Detaylı analiz yazısı (kesin kural 45, Enes 18.11 07:40: "hisse analizi veya bilanço sonrası analiz yazılarımız çok çok daha detaylı olmalı ... çok detaylı çok kaynaklı")
 KAPSAM: bilanço sonrası ANALİZ tweeti ve bir hisse üzerine her analiz/uzun görüş yazısı. (Yorumsuz rakam tweeti, detay ve görüşme tweetleri kendi kurallarıyla kalır.)
 - UZUNLUK: tek uzun tweet, 10-15 kısa paragraf (yaklaşık 2000-4000 karakter). Kısa, yüzeysel analiz atılmaz; veri toplanamadıysa analiz 15 dk yerine en geç 45 dk'ya kayar, aceleye getirilmez.
-- KAYNAK: en az 6 bağımsız kaynak, en az 4 farklı türden: (1) şirket belgesi (bülten tabloları, 8-K/10-Q, yatırımcı sunumu, CFO yorumu), (2) görüşme transkripti ya da canlı özeti (görüşme bitmediyse atlanır), (3) en az 2 haber kuruluşu (Reuters, CNBC, Bloomberg, AP, WSJ, FT, Barron's), (4) analist tepkisi (en az 2 kurumun not/hedef değişikliği: TheFly, StreetInsider, MarketBeat, Benzinga, TipRanks), (5) konsensüs/veri sitesi (LSEG, Zacks, FactSet, StockAnalysis, Yahoo), (6) gerekiyorsa sektör/rakip kaynağı. Her rakam yine 2 kaynak; tek kaynak tweete girmez. DONGU satırına kaynakların tamamı yazılır; Enes'e mesajda kaynak listesi (link) verilir.
-- İÇERİK SIRASI (etiketsiz, düz paragraflar; veri yoksa o paragraf atlanır, uydurma yok):
+- KAYNAK: en az 6 bağımsız kaynak, en az 4 farklı türden: (1) şirket belgesi (bülten tabloları, 8-K/10-Q, yatırımcı sunumu, CFO yorumu), (2) görüşme transkripti ya da canlı özeti (görüşme bitmediyse atlanır), (3) en az 2 haber kuruluşu (Reuters, CNBC, Bloomberg, AP, WSJ, FT, Barron's), (4) analist tepkisi (en az 2 kurumun not/hedef değişikliği: TheFly, StreetInsider, MarketBeat, Benzinga, TipRanks), (5) konsensüs/veri sitesi (LSEG, Zacks, FactSet, StockAnalysis, Yahoo), (6) gerekiyorsa sektör/rakip kaynağı. Her rakam yine 2 kaynak (kural 3); tek kaynak tweete girmez. DONGU satırına kaynakların tamamı yazılır; Enes'e mesajda kaynak listesi (link) verilir.
+- İÇERİK (KONTROL LİSTESİ, SABİT SIRA DEĞİL; Enes 18.11 07:44: "yapısını sürekli kopyalama"): her analiz kendi konusuna göre farklı akışla kurulur; tek ana tezle aç, rakamları düşüncenin kanıtı olarak cümlelere yerleştir, olayları rakiplere/zincire bağla, iki tarafı dürüstçe tart, akılda kalan net bir hükümle kapat (ruh örneği ORNEKLER.md 22). Aşağıdaki başlıklar yazıda bulunmalı ama sırası, paragraf sayısı, açılış ve kapanış her seferinde değişir (etiketsiz düz paragraflar; veri yoksa atlanır, uydurma yok):
   1. Açılış: tek cümlelik net tespit (rakam ya da tezat).
   2. Beklenti ve gerçek: gelir, hisse başı kâr ve şirkete özgü 2-3 ana KPI; önceki çeyrek ve geçen yılın aynı çeyreğiyle.
   3. Büyümenin kaynağı: segment/ürün/coğrafya kırılımı, organik ve satın alma payı, fiyat ve hacim, tek seferlik kalemler, düzeltilmiş ile GAAP farkı.
@@ -152,6 +165,50 @@ KAPSAM: bilanço sonrası ANALİZ tweeti ve bir hisse üzerine her analiz/uzun g
   11. Rakip ve zincir etkisi: rakipler, tedarikçiler, müşteriler, sektör için ne söylüyor.
   12. Riskler ve izlenecekler: sonraki çeyrekte bakılacak 2-3 somut KPI/eşik.
   13. Net görüş (kural 25): ne demek, büyük resim, gerekiyorsa faiz/Fed, piyasaya etkisi, bizim düşüncemiz.
-- BİLANÇO DIŞI HİSSE ANALİZİ: aynı derinlik; 2-3. maddelerin yerine iş modeli + son 4-8 çeyrek trendi, ayrıca içeriden alım/satım, kurumsal sahiplik (13F) ve katalizör takvimi.
+- BİLANÇO DIŞI HİSSE ANALİZİ: aynı derinlik; 2-3. maddelerin yerine iş modeli + son 4-8 çeyrek trendi, ayrıca içeriden alım/satım ve kurumsal sahiplik (13F) ve katalizör takvimi.
+- GÖNDERMEDEN ÖNCE `python3 invest/yasak.py` (kural 11-B, Enes 18.11 14:55; 'Benim görüşüm:' ve 'Not:' yasak).
 - GÖNDERMEDEN ÖNCE KONTROL: 13 maddeden en az 10'u var mı, kaynak ≥6 ve tür ≥4 mü, her rakam 2 kaynaklı mı, yasak kalıp (etiketli giriş, al/sat, emoji, soru ile bitiş) var mı. Eksikse tamamla, sonra at.
 - Kart: panel/bento/uclu (son 3 düzen kuralı); kartta en önemli 3-4 rakam.
+
+## Hesap kopyasından birleştirilen satırlar (29.11 senkron; repo esas)
+> **23.11.2026 GÜNCELLEMESİ (ÖNCE BUNU UYGULA):** Bu skill ile yazılan her içerik `enes-analiz-kalitesi` skill'ine (kural 61-65) ve `invest/KURAL_DIZINI.md`'ye uyar. Bilanço için uygun kalıplar: G beklenti farkı (beklenen ve gelen rakam yan yana; hisse rakama değil beklentiye tepki verir), I nakit ve sermaye izi (serbest nakit, yatırım harcaması/gelir, seyrelme), M sonraki tarih, D/K değer hesabı ve tersine hesap; birleşme/satın almada D birleşme farkı (teklif oranı × alıcının fiyatı ile hedefin fiyatı arasındaki fark). Bilanço RAKAM tweeti (BILANCO-RAKAM) kalıp zorunluluğundan muaftır ve hızlı moddadır; derinlik 15 dk sonraki BILANCO-ANALIZ tweetine (tavan 1.200 karakter, en az bir ikinci katman veri, kural 65). Kapanış "bilançoda ilk bakacağım satır" gibi rapor diliyle ya da her seferinde "takip edeceğim" ile kurulmaz (64, 64-B); verinin vardığı sonuçla biter. Bir turda 2 bilanço tweeti varsa ikincisi Buffer'da ~12 dk sonraya zamanlanır.
+- KONU FİLTRESİ (kesin kural 46, Enes 18.11 17:12): bilanço önizleme, rakam, analiz, detay ve görüşme tweetleri yalnız yapay zekâ, uzay ve Nasdaq/büyük teknoloji şirketleri için. Perakende/tüketim, banka, sanayi, ilaç bilançoları için görev kurulmaz, tweet atılmaz.
+- DERİNLİK VE KAYNAK: analiz kesin kural 45'e göre ÇOK DETAYLI ve ÇOK KAYNAKLI yazılır (10-15 paragraf, en az 6 kaynak / 4 tür, 13 maddelik sıra); ayrıntı bu skill'in sonundaki "Detaylı analiz yazısı" bölümünde. Veri toplanamadıysa analiz en geç 45 dk'ya kayar.
+- 6 tavandır, hedef değil: detay ve çağrı tweetleri yalnız gerçekten yeni bilgi varsa atılır. Sayaç: DONGU'daki o tickerın bilanço satırları.
+- perfogren her gün `python3 invest/bilanco_perf.py --gun 30` çalıştırır; her türde en az 3 olgun tweet olunca zayıf türün 1 hakkı güçlü türe kaydırılır. BEKLENTI, RAKAM, ANALIZ en az 1 kalır; kaydırılan hak güçlü türün ikinci tweeti olur. Dağılım DURUM.md İÇERİK AYARI 'BILANCO DAGILIM' satırında; bilanço görevleri oradan okur. Toplam yine en fazla 6.
+- Aynı anda kural 66 kaydı (skill enes-sonuc-takibi): `isler.py ekle TEST-<T>-<GGAA> ... --tur sonuctakip` ve o bilançonun ANALİZ görevine test eklenir; analiz tweeti bu testle açılır.
+- KURAL 46: 13F tweetinde yalnız fonun yapay zekâ / uzay / teknoloji hamleleri anlatılır; bu alanda anlamlı hamlesi olmayan fon (ör. Baupost, Pabrai, Icahn) atlanır.
+## C. Kural 22 eklemeleri (17.11 14:35)
+- Önizleme tweetine opsiyon piyasasının beklediği hareket (±%X; Barchart / Market Chameleon / OptionCharts + haber, 2 kaynak). Ertesi gün açılıştan sonraki ilk turda "beklenen ±%X, gerçekleşen %Y" (BEKLENEN-HAREKET, `invest/sablonlar.md` şablon 5).
+- PERİYOT DEFTERİ (kural 24): 13F çeyrek özeti ve bilanço sezonu %50/%90 eşik tweetleri `python3 invest/periyot.py kontrol 13f_ozet|sezon_karnesi_50|sezon_karnesi_90` ile kontrol edilir; yapılınca `yap`.
+## Bilanço sonrası seri: zamanlama (kural 40-41, Enes 18.11 00:57 + 01:05)
+- DETAY TWEETLERİ (belgeden: bülten tabloları, CFO yorumu, 10-Q, sunum): BEKLEME YOK. Bilanço ne zaman açıklanırsa açıklansın, belgeler ulaşılabilir olduğu anda analiz tweetinden sonra başlar; gece bilançolarında 01:00-09:00 paylaşım yasağı bu tweetlere uygulanmaz. En az 2, en çok 7; her detay ayrı tweet; arası 15-25 dk. Taslaklar tek dosyada (invest/taslak/<ticker>_detay_<tarih>.md) hazırlanır, "Detay: <T>" zinciri atılmamış ilk bölümü atar. CFO yorumu SEC'de: sec.gov/Archives/edgar/data/0001045810/<accession>/q3fy27cfocommentary.htm gibi; arama sonuçlarında "CFO commentary" ile bulunur.
+- Tür örnekleri: taahhütler/sipariş defteri; serbest nakit ve geri alım; müşteri/segment kırılımı; garantiler ve koşullu anlaşmalar; alacak/stok/tahsil süresi; Çin/coğrafya; marj köprüsü ve gider rehberi; rehberdeki takvim etkisi; seyrelme; şirkete özgü KPI. Her tweet kendi kartımızla (slayt kopyalanmaz) + kural 25 yorum. Şirket belgesinden doğrudan okunan rakam tek başına yeterli.
+- GÖRÜŞME TWEETLERİ (yönetimin sözleri, transkript): açılış öncesi bilançoda AYNI GÜN görüşmeden sonra; kapanış sonrası (TSİ gece) bilançoda o gecenin SABAHI 09:30-12:00 (ör. Nvidia 00:20 açıkladı, görüşme 01:00 → aynı sabah). Her önemli konu ayrı tweet, 2-4 tane, detay tweetleriyle aynı konu tekrar edilmez.
+## Bilanço detay tweetleri (kesin kural 41, Enes 18.11 00:57)
+- Her bilançodan sonra rakam tweeti ve analizin ÖTESİNDE, bilançonun içinden çıkan ve çoğu kişinin bakmadığı somut detaylar: EN AZ 2, EN ÇOK 7, sayıyı önem belirler; HER DETAY AYRI TWEET.
+- Kaynak belgeler: bülten tabloları, CFO yorumu, 10-Q/10-K, yatırımcı sunumu, segment/nakit akış/bilanço tabloları, taahhütler dipnotu, müşteri yoğunlaşması notu.
+- Tür örnekleri (hep aynıları değil, şirkete göre): taahhütler/sipariş defteri değişimi; serbest nakit akışı sıçraması; müşteri grubu/segment kırılımı ve yıllık değişim; koşullu/riskli anlaşmalar; yeni ürün geçiş hızı; marj köprüsü ve gider rehberi; alacak/stok; geri alım ve nakit/borç; coğrafya/Çin; %10 üstü müşteriler; rehberdeki takvim etkisi (ekstra hafta); aşım geçmişi; seyrelme; şirkete özgü KPI tablosu.
+- Her tweet kendi kartıyla (sayfa/slayt kopyalanmaz, kendi grafiğimiz) + kural 25 yorum (ne demek, neden önemli, zincire/hisselere etkisi, net düşünce). İlk satır durdurmalı; etiketli giriş, deyim, emoji yok; X'teki tweetler kopyalanmaz, kendi açımızla yazılır.
+- Kaynak: şirketin kendi resmi belgesinden doğrudan okunan rakam tek başına yeterli (belge adı kartın kaynak satırında); yalnız ikinci elden gelen rakam 2 bağımsız kaynakla. Analist tahmin serileri "tahmin" diye ve 2 kaynakla.
+- Zaman: gece bilançolarında ertesi sabah 09:30'dan, gün içinde analizden 30 dk sonra; tweetler arası 20-30 dk; 18-21 dilimine düşen 21:00 sonrasına kayar; görüşme tweetleriyle (kural 40) aynı konu tekrar edilmez.
+- Kurulum: yayın ya da 10:30 görevi "Detay: <T>" send_later görevini kurar; ilk tweet atılır, kalanlar "Detay: <T> (2)"... zinciriyle. DONGU'ya "- DETAY: <T> <konu>"; `tur_basi.sh` "EKSİK DETAY" uyarır. Bu tweetler günlük tweet sınırına takılmaz.
+## Bilanço görüşmesi tweetleri (kesin kural 40, Enes 18.11 00:31)
+- Açılış öncesi açıklanan bilançoda AYNI GÜN (görüşmeden 1-3 saat sonra), kapanış sonrası açıklananda ERTESİ GÜN (11:00-12:30) kazanç çağrısı transkripti (Motley Fool, Seeking Alpha, Investing, Yahoo, Quartr, şirket IR) + en az 1 haber okunur.
+- Rakam tweetinde olmayan önemli yerler (rehberin dayanağı, talep/backlog, marj, yeni ürün takvimi, müşteri yoğunlaşması, Çin, sermaye dağıtımı, yönetim, analist sorularında öne çıkan konu) HER KONU AYRI TWEET (2-4; en önemlisi ilk, kalanlar 20-30 dk arayla send_later). Tek tweete hepsi konmaz.
+- Her tweet kural 25 (ne dendi kendi cümlemizle, ne demek, etkisi, net düşünce), 2 kaynak, doğrudan alıntı en çok 1 kısa ifade, etiketli giriş ve deyim yok.
+- Yayın görevi ya da 10:30 görevi "Çağrı: <T>" görevini kurar; DONGU'ya "- CAGRI: <T> <konu>"; `tur_basi.sh` "EKSİK CAGRI" uyarır.
+## Rakam tweeti formatı (O-011, Enes 18.11 00:24)
+- Bilanço rakam tweeti CRWV formatından asla eksik çıkmaz (gelir, HBK, şirkete özgü 2-3 metrik, "X. ÇEYREK TAHMİNİ"). Bülten açılamazsa ilk bakılacak yer Yahoo Finance canlı blogu ve CNBC; tek kaynakta kalan satır 2-3 dk içinde teyit edilip tam format atılır, yerine başka satır konmaz.
+## Opsiyon beklenen hareket güvencesi (kesin kural 39, Enes 17.11 23:47)
+- Takvimdeki her bilanço için açıklamadan ÖNCE en az bir tweette opsiyonların fiyatladığı hareket (±%, mümkünse dolar karşılığı, 2 kaynak) yer alır: önizlemede; önizleme önceden çıktıysa ya da yoksa günün başlıkları (10:30), bağlam tweeti ya da ayrı kısa tweet. Atılınca DONGU'ya "- OPSIYON: <T> ±%X (kaynaklar)".
+- `tur_basi.sh` bugün/yarın bilançosu olup OPSIYON satırı olmayanları "EKSİK OPSİYON" diye yazar; ilk uygun tur tamamlar.
+- HAZIRLIK görevi (T-60) OPSIYON satırını kontrol eder ve ertesi gün 17:45 "Beklenen hareket: <T>" kıyas görevini kurar (yayın görevine bırakılmaz; aynı ad varsa kurulmaz). Kıyasta gerçek hareket opsiyon fiyatlamasıyla karşılaştırılır; kendi tutmayan tahminlerimiz anılmaz (kural 23).
+## Kural 25, 29 ve 36 eklemeleri (17.11)
+- Rakam tweeti yorumsuz kalır; 15 dk sonraki ANALİZ kural 25'e göre şu soruları cevaplar: ne demek (sade), büyük resim (sektör/yapay zekâ zinciri), faiz/Fed bağlamı gerekiyorsa, piyasaya ve ilgili hisselere etkisi, net düşüncemiz. Etiketli giriş, paragraf başında "X şu:" ve deyim yok.
+- Hazırlık, yayın, analiz ve beklenen hareket görevleri bu sohbette send_later (kural 29); mesaj "HESAP=A ..." ile başlar.
+- YAYIN ÖNCELİĞİ (kural 36): tek oturum sırayla çalışır; yayın 60 dk içindeyse ağır görevler yayından 15 dk önce bitecek şekilde kısaltılır.
+- Kayıt `CS=<oturum> python3 invest/kayit.py ... --hak ayrilan`; bugünlük adet bloğu yalnız kendi tarihinde geçerli (paylaşım günü 01:00'de biter).
+- KAYNAK: en az 6 bağımsız kaynak, en az 4 farklı türden: (1) şirket belgesi (bülten tabloları, 8-K/10-Q, yatırımcı sunumu, CFO yorumu), (2) görüşme transkripti ya da canlı özeti (görüşme bitmediyse atlanır), (3) en az 2 haber kuruluşu (Reuters, CNBC, Bloomberg, AP, WSJ, FT, Barron's), (4) analist tepkisi (en az 2 kurumun not/hedef değişikliği: TheFly, StreetInsider, MarketBeat, Benzinga, TipRanks), (5) konsensüs/veri sitesi (LSEG, Zacks, FactSet, StockAnalysis, Yahoo), (6) gerekiyorsa sektör/rakip kaynağı. Her rakam yine 2 kaynak; tek kaynak tweete girmez. DONGU satırına kaynakların tamamı yazılır; Enes'e mesajda kaynak listesi (link) verilir.
+- İÇERİK SIRASI (etiketsiz, düz paragraflar; veri yoksa o paragraf atlanır, uydurma yok):
+- BİLANÇO DIŞI HİSSE ANALİZİ: aynı derinlik; 2-3. maddelerin yerine iş modeli + son 4-8 çeyrek trendi, ayrıca içeriden alım/satım, kurumsal sahiplik (13F) ve katalizör takvimi.

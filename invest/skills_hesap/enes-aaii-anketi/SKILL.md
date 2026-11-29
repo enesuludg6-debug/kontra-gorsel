@@ -1,7 +1,3 @@
----
-name: "enes-aaii-anketi"
-description: "Enes'in X hesabında AAII bireysel yatırımcı duygu anketiyle ilgili haftada 2 kısa tweet (Perşembe 18:40 yeni hafta, Salı 12:40 perspektif) hazırlanırken kullanılır (kural 91)."
----
 
 # KURAL 91 — AAII anketi haftada 2 tweet (Enes 26.11.2026 08:45)
 

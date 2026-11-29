@@ -1,8 +1,7 @@
 ---
-name: "enes-ilk-satir"
-description: "Enes'in X hesabındaki her sistem tweetinin ilk satırı (kanca) Enes'in birinci tekil, iddialı ve somut sesinde yazılırken kullanılır (kural 79 + 86-b/f)."
+name: enes-ilk-satir
+description: Enes'in X hesabındaki her sistem tweetinin ilk satırı (kanca) Enes'in birinci tekil, iddialı ve somut sesinde yazılırken kullanılır (kural 79 + 86-b/f).
 ---
-
 # İlk satır: Enes sesi (kural 79, 86-b, 86-f)
 
 Veri: en çok beğenilen 10 tweetin 5'i Enes'in kişisel/iddialı tonunda ("Hani çok iyiydiniz?", "Beni aşağı çekmeye çalışmaya devam edin.", "Bir ara 130$ seviyesindeydi, hikaye bu kadar."). Sistem tweetleri ise rapor gibi başlıyor.
@@ -15,7 +14,7 @@ Veri: en çok beğenilen 10 tweetin 5'i Enes'in kişisel/iddialı tonunda ("Hani
 - Çift sıralı tweetlerde iddia açılışı (kural 79); tek sıralı tweetlerde de düz olgu ama Enes sesiyle.
 
 ## Kalıp aileleri (döndürerek kullan, aynı aile son 4 tweette yok)
-1. Takip: "MU'yu üç haftadır yazıyorum, bugün −%11."
+1. Takip: "MU'yu üç haftadır yazıyorum, bugün −%11." 
 2. Ters görüş: "Bugünkü düşüşü faize bağlayanlara katılmıyorum."
 3. Kendi hesabım: "Hesapladım: NVDA zirveden 1,4 trilyon dolar sildi."
 4. Tarih çapası: "22 Ocak'ta tepede olan hisse bugün yarı fiyatına indi."
@@ -27,6 +26,7 @@ Veri: en çok beğenilen 10 tweetin 5'i Enes'in kişisel/iddialı tonunda ("Hani
 
 ## Kontrol
 `python3 invest/yasak.py` + `python3 invest/kalite.py kontrol` (ilk satır 12 kelime denetimi kural 86). İlk satır, kart başlığıyla aynı cümle olmaz.
+
 ## 54-G YASAK KALIPLAR (Enes 26.11 11:50: "'bunu talep sorunu saymam' çok ai gibi, bu ifadeleri kullanma")
 - Yasak: "X sorunu saymam", "saymam / sayarım", "X olarak görmem / görüyorum / değerlendiririm", "aynı gözle / bu gözle değerlendiririm", "X'e değil Y'ye bağlıyorum", "fiyatlanan şey X değil, Y", "kırılma noktam / benim eşiğim".
 - Yerine düz, somut cümle: seviye + ne olursa ne demek. Kötü: "O kapanışın altı gelmedikçe bunu talep sorunu saymam." İyi: "Hynix 1,03 milyon wonun altında kapanırsa satış derinleşir; üstünde kaldıkça bu düşüş bir düzeltme."

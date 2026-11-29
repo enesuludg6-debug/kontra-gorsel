@@ -39,3 +39,14 @@ Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Bu kural enes-anal
 - Yazmadan önce: bu tweetin U1-U6'dan hangi ikisini taşıdığını DONGU kaydına yaz ("uzman: U1+U3").
 - `python3 invest/kalite.py kontrol` mevcut kuralları denetler; uzmanlık izini sen denetlersin. İki iz yoksa tweet atılmaz, ölçü eklenir.
 - Haftalık performans raporu (Pazar 21:30) U izlerine göre medyan görüntülenmeyi ölçer (DONGU "uzman:" etiketinden); işe yarayan izler öne çıkarılır.
+
+## Hesap kopyasından birleştirilen satırlar (29.11 senkron; repo esas)
+Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Bu kural enes-analiz-kalitesi (61-65), yasak.py (54-C/D/E) ve iki kaynak kuralının ÜSTÜNE eklenir; onların yerine geçmez. Uzmanlık, uzun yazmak ya da terim yığmak değildir: doğru ölçüyü seçmek ve onu doğru okumaktır. Repodaki `invest/skills/enes-uzman-dil.md` kopyasıyla çelişirse kopya geçerli.
+- **U4 Kesin emsal.** "Geçmişte de oldu" değil, tarih ve rakamla tek emsal (örnek kalıp: "En son Nisan 2025'te S&P 500 bir günde %9,5 yükselmişti; ertesi gün %3,5 geri verdi."; rakamlar tweette yine 2 kaynakla). Benzerlik ve fark tek cümle (kural 54-C: benzetme değil veri).
+- **YZ çip / GPU (NVDA, AMD, AVGO, MRVL):** veri merkezi geliri ve payı, brüt marj, ağ geliri, özel çip (ASIC) müşteri sayısı, stok günleri, tedarik taahhütleri.
+- **Sunucu / donanım (DELL, HPE, SMCI):** YZ sunucu siparişleri ve sipariş defteri, defter/faturalama oranı, YZ sunucu brüt marjı, bellek maliyetinin geçişi, işletme sermayesi (stok + tedarikçi borcu).
+- **Ağ / optik (ANET, CRDO, ALAB, AAOI, COHR, LITE):** 800G/1.6T geçişi, hiperölçekli müşteri yoğunlaşması, sipariş/satış, kapasite artışı.
+- **Bulut / neocloud (DOCN, NBIS, CRWV, ORCL, IREN):** devreye alınan ve sözleşmeli MW, GPU kira fiyatı, kullanım oranı, kalan performans yükümlülüğü (RPO), borç/FAVÖK, capex finansmanı, müşteri yoğunlaşması.
+- **YZ yazılımı / siber güvenlik (CRWD, NET, DDOG, PLTR):** net yeni ARR, net gelir tutma (NRR), RPO, serbest nakit marjı, 40 kuralı.
+- Tek net hüküm, rakamla gerekçelendirilmiş. Belirsizlik varsa koşulla söylenir, "belki/sanki" yok.
+- Terim doğru ve yerinde kullanılır; tweette en çok iki terim, gerekirse yanına 3-5 kelimelik açıklama. Uzun açıklama "Ne anlama geliyor?" mesajına gider.

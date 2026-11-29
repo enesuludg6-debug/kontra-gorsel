@@ -7,13 +7,13 @@ description: "Enes'in X hesabı için her paylaşım turunda ve görevde sistemi
 
 Enes: "tweetleri atarken bir yandan nasıl geliştirebiliriz diye sürekli sürekli düşüneceksin bana fikirler vereceksin ben de kabul edersem yetenek olarak yapacağız onu."
 
-Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Fikir defteri: `invest/gelistirme_fikirleri.md` (tek kaynak). Repodaki `invest/skills/enes-gelistirme-fikirleri.md` kopyasıyla çelişirse kopya geçerli.
+Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Fikir defteri: `invest/gelistirme_fikirleri.md` (tek kaynak).
 
 ## 0. KURAL 68-B — FİKİRLERİN YÖNÜ (Enes 24.11 20:24, ÖNCE BUNU UYGULA)
 Enes: "bundan sonra istediğim fikirler daha çok tweet'leri geliştirme yönünden, insanların daha çok beğenmesi, daha çok etkileşim ve daha çok takipçi kazanması yönünden olsun. Amacımız insanların daha çok beğenmesi, daha çok öğrenmesi, bizim daha bilgili ve daha profesyonel gözükmemiz, daha çok etkileşim alması."
-- Fikirlerin ANA hedefi (hepsi birlikte): (1) daha çok beğeni ve etkileşim (yanıt, repost, alıntı, kaydetme), (2) daha çok takipçi, (3) okurun daha çok ÖĞRENMESİ, (4) hesabın daha BİLGİLİ ve PROFESYONEL görünmesi.
+- Fikirlerin ANA hedefi (öncelik sırası yok, hepsi birlikte): (1) daha çok beğeni ve etkileşim (yanıt, repost, alıntı, kaydetme), (2) daha çok takipçi, (3) okurun daha çok ÖĞRENMESİ, (4) hesabın daha BİLGİLİ ve PROFESYONEL görünmesi.
 - Fikirlerin EN AZ 5'te 4'ü bu hedeflere dönük olur: içerik türü, açılış cümlesi/kanca, kart tasarımı, seri/format (ör. haftalık sabit seri), saat, uzunluk, kavram öğretme biçimi, veri sunumu, uzmanlık izi, gündem yakalama hızı, okuru konuşmaya çeken (ama soruyla bitmeyen) yapı, takip etme sebebi yaratan tekrar eden formatlar.
-- İç işleyiş/hata önleme fikirleri (betiği, defter, logo gibi) yalnız bir hata tweet kalitesini ya da güveni doğrudan tehdit ediyorsa önerilir; en çok 5'te 1.
+- İç işleyiş/hata önleme fikirleri (betik, defter, logo gibi) yalnız bir hata tweet kalitesini ya da güveni doğrudan tehdit ediyorsa önerilir; en çok 5'te 1.
 - Her fikirde "hangi hedefe hizmet ediyor" (beğeni/etkileşim, takipçi, öğrenme, profesyonel görünüm) açıkça yazılır ve KANIT olarak mümkünse performans verisi (performans_veri.csv, ders_analiz.py, bilanco_perf.py: görüntülenme, beğeni, yanıt, repost; tür/saat/düzen/uzunluk kırılımı) kullanılır.
 - Ölçüm her zaman etkileşim metriğiyle: görüntülenme, beğeni oranı, yanıt+repost, takipçi değişimi (2 hafta, göreli skor).
 - Kesin kurallar değişmez: 2 kaynak, al/sat yok, Anthropic yasağı, x.com'a girmeme, kural 46/73 konu alanı, soruyla bitmeme, emoji/hashtag yok. Etkileşim için abartı, tık tuzağı ya da doğrulanmamış iddia ÖNERİLMEZ.
@@ -40,7 +40,7 @@ Enes: "bundan sonra istediğim fikirler daha çok tweet'leri geliştirme yönün
 
 ## 4. Enes'e gönderme
 - Fikir "gonderildi" olunca SendUserMessage ile, tweet mesajlarından AYRI, kısa: "Geliştirme fikri F-NNN: <başlık>" + 2-4 satır (ne, neden, nasıl ölçeriz) + "Kabul edersen yetenek olarak eklerim."
-- Sıklık: tur başına en çok 1 fikir; günde en çok 6 (Enes 24.11 16:41: "sınırı dört yapma altı yap"); aynı anda en çok 3 cevapsız fikir (fazlası defterde 'oneri' bekler). Zayıf fikirle kota doldurulmaz; fikir yoksa hiçbir şey gönderilmez.
+- Sıklık: tur başına en çok 1 fikir; günde en çok 6 (Enes 24.11 16:41); aynı anda en çok 3 cevapsız fikir (fazlası defterde 'oneri' bekler). Zayıf fikirle kota doldurulmaz; fikir yoksa hiçbir şey gönderilmez.
 - Gece 02:00-09:00 arası gönderilmez; bekleyen fikir sabah kontrolünden sonra gider.
 - Pazar 21:30 performans raporu haftanın en iyi 1-2 bekleyen fikrini de özetler.
 
@@ -53,3 +53,9 @@ Enes: "bundan sonra istediğim fikirler daha çok tweet'leri geliştirme yönün
 - Fikir önermek tweet işini geciktirmez: önce tur/görev biter, sonra fikir.
 - Fikir kabul edilmeden sistem davranışı değişmez (Enes'in açık isteği dışında).
 - Kişisel alım-satım tavsiyesi fikir olarak sunulmaz.
+
+## Hesap kopyasından birleştirilen satırlar (29.11 senkron; repo esas)
+Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Fikir defteri: `invest/gelistirme_fikirleri.md` (tek kaynak). Repodaki `invest/skills/enes-gelistirme-fikirleri.md` kopyasıyla çelişirse kopya geçerli.
+- Fikirlerin ANA hedefi (hepsi birlikte): (1) daha çok beğeni ve etkileşim (yanıt, repost, alıntı, kaydetme), (2) daha çok takipçi, (3) okurun daha çok ÖĞRENMESİ, (4) hesabın daha BİLGİLİ ve PROFESYONEL görünmesi.
+- İç işleyiş/hata önleme fikirleri (betiği, defter, logo gibi) yalnız bir hata tweet kalitesini ya da güveni doğrudan tehdit ediyorsa önerilir; en çok 5'te 1.
+- Sıklık: tur başına en çok 1 fikir; günde en çok 6 (Enes 24.11 16:41: "sınırı dört yapma altı yap"); aynı anda en çok 3 cevapsız fikir (fazlası defterde 'oneri' bekler). Zayıf fikirle kota doldurulmaz; fikir yoksa hiçbir şey gönderilmez.

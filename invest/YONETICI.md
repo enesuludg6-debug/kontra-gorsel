@@ -46,7 +46,7 @@ Sorun 7 — Buffer kapalı/hata: tweet metni + görsel Enes'e gönderilir, DONGU
 ## 6. ENES'E RAPOR
 Günlük en çok 2 kısa mesaj (sabah planı 1 satır, gece özeti 2 satır). Her tweet için ayrı mesaj YOK (Buffer'dan otomatik). Enes bir şey sorar ya da düzeltirse hemen uygula, kurala ve bu dosyaya işle.
 
-## 7. SÜREKLİ GELİŞTİRME (Enes 29.11 10:47)
+## 7. SÜREKLİ GELİŞTİRME (KURAL 124-B, Enes 29.11 10:47)
 Enes: "İstediğin yeteneği kaldırabilir, ekleyebilir, düzenleyebilirsin. Günde 1 de olur 30 da olur fikirle gel, amaç sürekli geliştirmek. Kredi kullanım yeteneğini de sürekli geliştir. Algoritmayı tekrar tekrar incele. Benden onay alarak kurallarla da oynayabilirsin."
 - YETENEKLER (serbest, onaysız): invest/skills/*.md ve skills_hesap/*/SKILL.md eklenir, düzenlenir, silinir; hesap kopyası için propose_skills kartı (Enes kaydeder). Silinen yeteneğin özeti KURAL_DIZINI'ne "kaldırıldı: neden" satırıyla yazılır.
 - KURALLAR (Enes'in koyduğu kurallar, preferences, KURAL_DIZINI'ndeki Enes sözleri): değiştirmek, gevşetmek ya da kaldırmak için ÖNCE Enes'in onayı. Öneri: "Kural X: şu veri yüzünden şöyle değişsin" (rakamla).
@@ -55,8 +55,26 @@ Enes: "İstediğin yeteneği kaldırabilir, ekleyebilir, düzenleyebilirsin. Gü
 - ALGORİTMA TAKİBİ: xai-org/x-algorithm 4 haftada bir güncelleniyor -> her ayın ilk Pazarı (ve büyük haber olunca) yeniden incele, X_YONETIM.md'yi güncelle, değişen ağırlık varsa plan mantığını (yonetici_plan.py) uyarla ve Enes'e 2 satır.
 - Haftalık "geliştirme raporu" (Pazar 21:30 performans görevine ekli): bu hafta eklenen/silinen/değişen yetenekler, kredi değişimi, yeni fikirler, kural önerileri (onay bekleyen).
 
-## 8. ONAYLI FİKİRLER (Enes 29.11 10:49 "hepsini onaylıyorum")
+## 8. ONAYLI FİKİRLER (KURAL 124-C) (Enes 29.11 10:49 "hepsini onaylıyorum")
 1. TABLO TWEETİ: haftada 2 (Salı ve Cuma akşamı önerilir) kaydedilip paylaşılacak tablo kartı (ör. "bu hafta en çok düşen 10 yapay zeka hissesi + ileri F/K"); kart4 siralama/tablo, veriler Yahoo + 2. kaynak. Amaç: link kopyalayarak paylaşım (ağırlık 20). Tür: TABLO.
 2. ALINTI SAAT YARIŞI: son dakika aramasında büyük hesabın yeni postu (yaşı <30 dk) bulunursa ilk iş alıntı tweet; turun diğer işleri sonra.
 3. KREDİ: tur başında yalnız `python3 invest/tur_baglam.py` (aktif hesap, sayaçlar, plan, içerik ayarı, son döngü tek çıktı). DURUM.md, DONGU.md, KURAL_DIZINI.md baştan okunmaz; gerekirse grep.
 4. KURAL (onaylı): faktör panosu ve kuyruk riski (SKEW+VVIX) haftalık tweeti kalktı; yalnız uç değer gelince tweet (faktörde haftalık %3+ ayrışma ya da 52 hafta uç; kuyrukta SKEW >150 ya da <115, VVIX >120), normal haftada Enes'e tek satır.
+
+## 9. KALICILIK (KURAL 124-D) — HİÇBİR ŞEY YENİ SOHBETTE/HESAPTA KAYBOLMAZ (Enes 29.11 10:51)
+Enes: "Kurallara ya da yeteneklere eklediğimiz her şey başka sohbette ya da başka hesapta görülmeli; bugünkü fikirler orada devam etmeli; her yeni sohbette ve hesapta hepsini bilip üstüne koyarak devam etmeliyiz."
+Neyin nerede yaşadığı:
+- Repo (enesuludg6-debug/kontra-gorsel) = TEK DOĞRU KAYNAK. Her sohbet ve her hesap buradan okur. Hesap hafızası ve hesap yetenekleri yalnız kolaylık; yeni hesapta yoktur.
+- Kurallar: KURAL_DIZINI.md (numaralı liste) + ilgili invest/skills/*.md içinde metni.
+- Yetenekler: invest/skills/*.md (esas) + skills_hesap/<ad>/SKILL.md (birebir kopya, hesaba propose_skills ile yüklenir).
+- Enes'in tercihleri (hesap hafızasının kopyası): TERCIHLER.md.
+- Yönetim, plan, fikirler, onaylılar: YONETICI.md (+ fikir defteri, DERSLER.md, DURUM.md İÇERİK AYARI).
+- Günlük durum: DONGU.md, performans_veri.csv, kalite_defteri.json, alt_veri/gunluk_plan.json.
+HER DEĞİŞİKLİKTE (kural, yetenek, tercih, fikir) aynı işlemde:
+1. İçeriği ilgili invest/skills/*.md'ye yaz; kural ise KURAL_DIZINI.md'ye numaralı satır; Enes tercihi ise TERCIHLER.md'ye; yönetim/fikir ise YONETICI.md'ye.
+2. `cp invest/skills/X.md invest/skills_hesap/X/SKILL.md` (birebir).
+3. `python3 invest/senkron_kontrol.py` -> SENKRON TAMAM olmadan bitirme.
+4. commit + push.
+5. Hesap kopyası için propose_skills kartı (Enes kaydeder); kaydedilmese bile repo kopyası geçerlidir.
+YENİ SOHBET/HESAP AÇILIŞINDA: BASLA.md mesajı -> repo klonla -> YONETICI.md, TERCIHLER.md, KURAL_DIZINI.md (son 30 satır), `python3 invest/tur_baglam.py` -> list_triggers (çift kurma yok) -> `senkron_kontrol.py`. Yeni hesapta ayrıca: invest/skills altındaki yetenekleri propose_skills ile tek kartta (en çok 3'er) öner, en önemli 3'ü önce: enes-hesap-yoneticisi, enes-tweet-turu, enes-insanlastir.
+Sabah kontrolü her gün senkron_kontrol.py çalıştırır; sorun varsa düzeltir ve Enes'e tek satır yazar.

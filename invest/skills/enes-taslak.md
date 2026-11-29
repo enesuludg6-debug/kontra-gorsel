@@ -48,3 +48,10 @@ Veri 13-26.11: Enes'in elle attıkları medyan 522, sistem 341 (her saat dilimin
 - 101: yazmadan önce `python3 invest/ses_ornek.py` (Enes'in kendi en çok okunan tweetlerinden 3 örnek + ses özellikleri; kısa, konuşur gibi, süssüz hüküm). Kural dizini sadeleşti: KURAL_DIZINI.md 52 satır, tek geçerli rakamlar; eskisi KURAL_DIZINI_ARSIV_2711.md. Pazar perfogren SES_ORNEKLERI.md'yi yeniler.
 
 KURAL 109 (28.11): şirket adı yazılmaz, $TICKER yazılır ($NVDA'nın, $TSLA'da). Ayrıntı enes-tweet-turu KURAL 109.
+
+## Hesap kopyasından birleştirilen satırlar (29.11 senkron; repo esas)
+Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Yazım kuralları (enes-analiz-kalitesi, yasak.py, 54-C/D/E, 60, 64) ve doğruluk kuralları (her rakam 2 kaynak, kural 23) aynen geçerli. Repodaki `invest/skills/enes-taslak.md` kopyasıyla çelişirse kopya geçerli.
+- Sayaç: DONGU'daki o günün "ENES-TASLAK n/4" satırları (tur_basi.sh gösterir). Saat dilimindeki ilk tur taslak gönderilmemişse gönderir.
+- Konu: o dilimin en güçlü gelişmesi; öncelik portföy (DOCN RKLB SITM AXON CBRS VRT AVGO NBIS), sonra YZ/uzay/Nasdaq son dakika. Sistem aynı konuda tweet attıysa taslak farklı bir açı verir.
+SendUserMessage, tweet mesajlarından ayrı ve kısa: "ENES TASLAK (öğle|akşam): <metin>" + bir satır "Kaynak: <2 kaynak adı>" + varsa "Görsel önerisi: <kart düzeni ya da grafik>". Enes isterse kart çizilir ve SendUserFile ile gönderilir.
+- perfogren (10:15) Enes'in elle attığı tweetleri (via=network) taslaklarla eşleştirir; eşleşenleri performans_veri.csv'de tur=ENES-TASLAK olarak işaretler.

@@ -1,7 +1,3 @@
----
-name: "enes-korku-endeksi"
-description: "Enes'in X hesabında Salı-Cumartesi 10:40 atılan kısa CNN Korku-Açgözlülük endeksi tweeti (şu seviyeye indi/çıktı) hazırlanırken kullanılır (kural 90)."
----
 
 # KURAL 90 — Korku-Açgözlülük endeksi günlük kısa tweet (Enes 26.11.2026 08:40)
 

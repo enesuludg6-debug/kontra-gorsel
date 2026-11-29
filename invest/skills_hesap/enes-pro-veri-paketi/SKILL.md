@@ -1,7 +1,3 @@
----
-name: "enes-pro-veri-paketi"
-description: "Enes'in X hesabında profesyonel haftalık veri tweetleri (Fed vadeli beklentisi, SKEW/VVIX, hisse-tahvil korelasyonu, sektör rotasyonu, faktörler, bakır/altın, kâr tahmini revizyonu, bilanço öncesi tepki) hazırlanırken kullanılır (kural 93)."
----
 
 # KURAL 93 — Profesyonel veri paketi (Enes 26.11.2026 08:55: "bunlar da tamam, bunları da ekle")
 

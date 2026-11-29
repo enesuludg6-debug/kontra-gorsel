@@ -1,8 +1,7 @@
 ---
-name: "enes-konu-secimi"
-description: "Enes'in X hesabında her paylaşım turunda konu adaylarını beğeni verisine göre puanlayıp (konu_puan.py) atılacak tweeti seçerken ve zayıf konuyu elerken kullanılır (kural 87)."
+name: enes-konu-secimi
+description: Enes'in X hesabında her paylaşım turunda konu adaylarını beğeni verisine göre puanlayıp (konu_puan.py) atılacak tweeti seçerken ve zayıf konuyu elerken kullanılır (kural 87).
 ---
-
 # Konu seçimi puanı (kural 87)
 
 Amaç: hafta içi 18-26 tweet sınırında her tweet güçlü olsun. Sayı doldurmak için zayıf konu atılmaz; konu hisle değil veriyle seçilir.

@@ -54,7 +54,7 @@ Kapsam: sistemin ürettiği BÜTÜN finans içeriği. Buna tur tweetleri, son da
 
 ## 3. Hiyerarşi ve mevcut kurallarla uzlaştırma (ÇAKIŞMADA BU SIRA)
 
-1. **Doğruluk:** her rakam 2 bağımsız kaynaktan gelir (bilanço rakam tweetinde şirket bülteni istisnası aynen geçerli; KURAL 75: resmi kurum bültenindeki (Conference Board, BLS, BEA, Census, Fed, Hazine, ISM, Michigan) ALT KALEMLER — alt endeks, enflasyon beklentisi, iş farkı, revizyon — tek başına bültenden yazılabilir, bülten URL'si DONGU'ya 'birincil: <url>' diye düşülür; manşet rakam ve beklenti/konsensüs yine 2 kaynak). Kural 23: yalnız doğrulananlar yazılır. Uydurma rakam, akış, pozisyon ya da beklenti YASAK.
+1. **Doğruluk:** her rakam 2 bağımsız kaynaktan gelir (bilanço rakam tweetinde şirket bülteni istisnası aynen geçerli; KURAL 75: resmi kurum bültenindeki ALT KALEMLER — alt endeks, enflasyon beklentisi, iş farkı, revizyon — tek başına bültenden yazılabilir, bülten URL'si DONGU'ya 'birincil: <url>' diye düşülür; manşet rakam ve beklenti/konsensüs yine 2 kaynak). Kural 23: yalnız doğrulananlar yazılır. Uydurma rakam, akış, pozisyon ya da beklenti YASAK.
 2. **Enes'in açık yasakları:** Anthropic yazılmaz; al/sat tavsiyesi verilmez; x.com'a girilmez; yasak.py çalıştırılır; kurallar 54, 54-B, 54-C ve 54-D uygulanır; tweet soruyla bitmez; emoji, hashtag ve link kullanılmaz; kural 46 konu alanı; kural 48-B tweet sayısı tavanı; kural 56-B (yalnız tutan beklenti yazılır); iptal listesi.
 3. **Kural 59:** Enes'in görüş profili (ENES_GORUS_PROFILI.md).
 4. **Bu standart (kural 61) ve eklentileri (62-65).**
@@ -237,7 +237,7 @@ Bütün kalıplar hedef fiyat yasağına, 2 kaynak kuralına, kural 62, 64, 64-B
 - Bir kalemi rakam vermeden tek kelimelik sıfatla özetleyen cümle YASAK: "Nakit tarafı da güçlü.", "Bilanço tarafı sağlam.", "Marj cephesinde de baskı var.", "Talep de güçlü görünüyor.", "Rehber tarafı olumlu."
 - "X tarafı / X tarafında / X cephesi(nde) / X ayağı / X kanadı" kalıpları hiç kullanılmaz; kalemin adı doğrudan özne olur.
 - Rakamsız 5 kelimeden kısa "... de/da güçlü/zayıf/sağlam ..." kapanış ya da geçiş cümlesi yazılmaz. Hüküm her zaman rakamla birlikte verilir.
-- Yerine: "Serbest nakit akışı çeyrekte 1,9 Mr $ oldu, şirket 2027 için en az 5,5 Mr $ bekliyor." Güçlü olup olmadığını rakam ve kıyas gösterir, sıfat değil.
+- Yerine (örnek kalıp, rakamlar doğrulanmış kaynaktan): "Serbest nakit akışı çeyrekte X Mr $ oldu, şirket gelecek yıl için en az Y Mr $ bekliyor." Güçlü olup olmadığını rakam ve kıyas gösterir, sıfat değil.
 - yasak.py bu kalıpları yakalar (54-E satırları).
 
 ## 10. KURAL 65 — Profesyonellik çıtası (Enes 23.11 22:03: "sana attığım tweet örnekleri senin yaptıklarından çok daha profesyonel, ben o derecede profesyonel şeyler istiyorum")
@@ -349,7 +349,7 @@ Her içeriği yayımlamadan önce kendi içinde şu kontrolleri yap:
 * Aynı fikirler ve ifadeler önceki içeriklerde tekrar edilmiş mi?
 * Belirsizlikler dürüstçe ifade edilmiş mi?
 * İçerik daha kısa yazıldığında değer kaybeder mi?
-* Okur bu içeriği okuduktan sonra konuyu daha iyi anlayacak mı?
+* Okuyucu bu içeriği okuduktan sonra konuyu daha iyi anlayacak mı?
 
 Bu kontrollerden geçmeyen içeriği yeniden geliştir.
 
@@ -361,9 +361,20 @@ Her konuya aynı derecede yüzeysel yaklaşma. Her konuya kendi gerektirdiği uz
 
 Konu değişebilir. Analitik kalite, araştırma disiplini ve doğruluk standardı asla düşmemelidir.
 
+## KURAL 54-F (25.11 17:19)
+54-F (Enes 25.11 17:19: "'Asıl sürpriz büyümede.', 'masadaki soru' vb ifadeler kullanma, çok ai gibi"): dramatik çerçeve ve vurgu kalıpları yasak: 'asıl sürpriz/soru/mesele/cevap/risk...', 'masadaki soru', 'soru artık', 'tartışma konusu değil', 'işin içi başka', 'günün büyük riski', 'tablo sertleşti/netleşti', 'bedeli marjda', 'artık X'te değil, Y'de', 'cevap rakamlarda değil', 'manşet, ama', 'zincir basit'. Olgu düz cümleyle ve rakamla söylenir (ör. 'Asıl sürpriz büyümede.' yerine '3. çeyrek GDP %3,4'ten %4,3'e revize edildi, beklenti %3,5'ti.'). yasak.py yakalar; bugünkü 5 tweette geçti (DELL 11:43, BIS 11:07, gümrük 13:17, GDS analiz 15:22, PCE 16:47) — tekrar edilmez. EK (Enes 25.11 18:01: "'Bence bu seans faiz beklentisinin hisselere yansıması' çok ai ifadesi"): soyut özet cümleleri de yasak: 'bu seans/satış/düşüş X'in yansıması/göstergesi/fiyatlaması/testi', 'X'in hisselere/piyasaya yansıması', 'büyüme hisselerinden genel bir kaçış', 'risk iştahının çekilmesi'. Görüş somut söylenir: hangi hisse, ne kadar, hangi veriyle (ör. 'Bence düşüşün ana nedeni faiz değil; 10 yıllık faiz %4,82'ye inerken Nasdaq 100 %3 düştü, en çok düşenler MU −%11, AMD −%10.').
+
+## 54-G YASAK KALIPLAR (Enes 26.11 11:50: "'bunu talep sorunu saymam' çok ai gibi, bu ifadeleri kullanma")
+- Yasak: "X sorunu saymam", "saymam / sayarım", "X olarak görmem / görüyorum / değerlendiririm", "aynı gözle / bu gözle değerlendiririm", "X'e değil Y'ye bağlıyorum", "fiyatlanan şey X değil, Y", "kırılma noktam / benim eşiğim".
+- Yerine düz, somut cümle: seviye + ne olursa ne demek. Kötü: "O kapanışın altı gelmedikçe bunu talep sorunu saymam." İyi: "Hynix 1,03 milyon wonun altında kapanırsa satış derinleşir; üstünde kaldıkça bu düşüş bir düzeltme."
+- yasak.py (54-G) yakalar; çıkış 1 ise tweet atılmaz.
+
+## Hesap kopyasından birleştirilen satırlar (29.11 senkron; repo esas)
+1. **Doğruluk:** her rakam 2 bağımsız kaynaktan gelir (bilanço rakam tweetinde şirket bülteni istisnası aynen geçerli; KURAL 75: resmi kurum bültenindeki (Conference Board, BLS, BEA, Census, Fed, Hazine, ISM, Michigan) ALT KALEMLER — alt endeks, enflasyon beklentisi, iş farkı, revizyon — tek başına bültenden yazılabilir, bülten URL'si DONGU'ya 'birincil: <url>' diye düşülür; manşet rakam ve beklenti/konsensüs yine 2 kaynak). Kural 23: yalnız doğrulananlar yazılır. Uydurma rakam, akış, pozisyon ya da beklenti YASAK.
+- Yerine: "Serbest nakit akışı çeyrekte 1,9 Mr $ oldu, şirket 2027 için en az 5,5 Mr $ bekliyor." Güçlü olup olmadığını rakam ve kıyas gösterir, sıfat değil.
+* Okur bu içeriği okuduktan sonra konuyu daha iyi anlayacak mı?
 ## KURAL 54-F — Dramatik çerçeve ve vurgu kalıpları YASAK (Enes 25.11.2026 17:19: "'Asıl sürpriz büyümede.', 'masadaki soru' vb ifadeler kullanma, çok ai gibi")
 Bu kalıplar tweeti yapay zekâ yazmış gibi gösterir. Olgu düz cümleyle ve rakamla söylenir; vurguyu rakam yapar, çerçeve cümlesi yapmaz.
-
 Yasak (ve benzerleri):
 - "Asıl sürpriz / asıl soru / asıl mesele / asıl cevap / asıl risk / asıl haber ..."
 - "Masadaki soru", "soru artık ...", "artık tartışma konusu değil"
@@ -373,21 +384,14 @@ Yasak (ve benzerleri):
 - "Bedeli marjda", "faturası ..."
 - Kurgulu karşıtlık: "Yük artık üreticide değil, aracıda", "cevap rakamlarda değil, ..."
 - "Manşet, ama ...", "zincir basit", oyun/kart mecazları
-
 Örnek düzeltme:
 - YANLIŞ: "Asıl sürpriz büyümede." → DOĞRU: "3. çeyrek GDP %3,4'ten %4,3'e revize edildi, beklenti %3,5'ti."
 - YANLIŞ: "Masadaki soru 50 baz puanın ihtimali." → DOĞRU: "Bence Fed 9 Aralık'ta 50 baz puanı da konuşacak."
 - YANLIŞ: "GDS'te net kârın düşmesi manşet, ama işin içi başka." → DOĞRU: "GDS'in net kârı 728 milyon yuandan 28,5 milyona indi; düzeltilmiş FAVÖK ise %2,8 arttı."
-
 ### 54-F EK — Soyut özet cümleleri de YASAK (Enes 25.11.2026 18:01: "'Bence bu seans faiz beklentisinin hisselere yansıması' çok ai ifadesi")
 - 'bu seans/satış/düşüş/gün X'in yansıması / göstergesi / fiyatlaması / testi / hikâyesi'
 - 'X'in hisselere / piyasaya / fiyatlara yansıması'
 - 'büyüme hisselerinden genel bir kaçış', 'risk iştahının çekilmesi'
 - Görüş somut söylenir: hangi hisse, ne kadar, hangi veriyle.
 - YANLIŞ: "Bence bu seans faiz beklentisinin hisselere yansıması." → DOĞRU: "Bence düşüşün ana nedeni faiz değil; 10 yıllık faiz %4,82'ye inerken Nasdaq 100 %3 düştü, en çok düşenler MU −%11, AMD −%10."
-
 `invest/yasak.py` bu kalıpları yakalar (çıkış 1 = atma, düzelt). Repo kopyası: `invest/KURAL_DIZINI.md` 54-F.
-## 54-G YASAK KALIPLAR (Enes 26.11 11:50: "'bunu talep sorunu saymam' çok ai gibi, bu ifadeleri kullanma")
-- Yasak: "X sorunu saymam", "saymam / sayarım", "X olarak görmem / görüyorum / değerlendiririm", "aynı gözle / bu gözle değerlendiririm", "X'e değil Y'ye bağlıyorum", "fiyatlanan şey X değil, Y", "kırılma noktam / benim eşiğim".
-- Yerine düz, somut cümle: seviye + ne olursa ne demek. Kötü: "O kapanışın altı gelmedikçe bunu talep sorunu saymam." İyi: "Hynix 1,03 milyon wonun altında kapanırsa satış derinleşir; üstünde kaldıkça bu düşüş bir düzeltme."
-- yasak.py (54-G) yakalar; çıkış 1 ise tweet atılmaz.

@@ -64,3 +64,17 @@ Okur tweeti bitirince şunu düşünmeli: "Bu adam haberi değil, haberin fiyata
 
 
 ## KURAL 102 (Enes 27.11 23:34: "artık her tweet benim sesimle yazılacak"): İSTİSNASIZ HER TWEET (tur, sabit veri görevi, bilanço, sonuç takibi, alıntı, eğitici, tarihsel) Enes'in sesiyle yazılır. Yazmadan önce `python3 invest/ses_ornek.py`; yayından önce yayin_kontrol.sh içindeki `ses_kontrol.py` (28 kelimeyi aşan cümle, ortalama 18 kelime üstü, rapor dili = DUR). Ses: kısa, konuşur gibi, birinci tekil, süssüz hüküm, kendi davranışını anlatır ("ben ... bekliyorum"). Kural 60/89 (profesyonel, fon yöneticisi) İÇERİK derinliği içindir; KELİME seçiminde Enes sesi önce gelir, çelişirse Enes sesi kazanır.
+
+## Hesap kopyasından birleştirilen satırlar (29.11 senkron; repo esas)
+3. **Asimetri:** Aşağı ve yukarı senaryo kabaca ne kadar ("aşağı risk sınırlı / yukarı alan geniş" gibi düz söyle; rakam varsa kaynaklı).
+4. **Katalizor ve tarih:** Bunu ne çözer, ne zaman (bilanço, veri, karar, vade).
+- Sakin, kısa, kesin. Heyecan yok, ünlem yok; "inanılmaz", "çılgın", "bomba gibi", "uçtu", "çakıldı" yok — "sert düştü", "yüzde 11 geriledi".
+- Jargon Türkçe ve anlaşılır: "fiyatlanmış", "beklenti farkı", "risk/getiri dengesi", "katalizor", "pozisyonlanma", "kalabalık işlem", "aşağı yönlü risk". Ham İngilizce terim yok (kural 63).
+- "Akıllı para", "kurumsal para giriyor" gibi kaynaksız genellemeler YOK; akış iddiası varsa veri ve kaynak.
+- SIRA değişir: bir tweet eşikle açılır, biri pozisyonlanmayla, biri katalizor tarihiyle, biri düz olguyla. Aynı öğe sırası son 4 tweette tekrar edilmez (kalite.py yakalar).
+- KAPANIŞ değişir: aynı öğeyle (ör. eşik) art arda bitirilmez. Kapanış seçenekleri: katalizor tarihi, ikinci derece etki (kimin geliri/maliyeti), pozisyonlanma notu, kıyas rakamı, düz olgu, eşik.
+  - Katalizor: "3 Aralık bilançosu bunu netleştirir" / "Fed 9 Aralık'ta karar veriyor" / "ocak ortasındaki veri belirleyici".
+- `python3 invest/yasak.py` (hype kelimeleri, 'fonumuz/pozisyonumuz', 'akıllı para') ve `python3 invest/kalite.py kontrol` (kural 89 uyarısı: fiyatlama/beklenti/olasılık/eşik dili yoksa).
+54-H EK (Enes 28.11 11:46 'Bu yüzden ben bu kırılımı ciddiye alıyorum' -> 'çok yapay zeka yazmış'): 'X'i ciddiye alıyorum / ciddiye alırım / ciddiye almak gerek' ve 'Bu yüzden ben ...' kanaat kalıbı YASAK (yasak.py yakalar). Kanaat düz söylenir: '390 altına dönmedikçe kırılım geçerli', 'yön yukarı'.
+54-H EK-2 (Enes 28.11 12:16 'kalabalık henüz inanmadı' -> 'çok AI gibi'): piyasayı/kalabalığı kişileştiren kanaat kalıpları YASAK: 'kalabalık henüz inanmadı', 'piyasa ikna olmadı', 'yatırımcılar kabullenmedi'. Düz ve ölçülebilir yaz: 'çoğu yatırımcı hâlâ korkuyor', 'korku endeksi hâlâ 25 altında' (yasak.py 54-H yakalar).
+54-H EK-3 (Enes 28.11 13:03 'Yönü Pazartesi'nin tam seansı ve Salı gecesi $MRVL bilançosu belirler' -> 'çok AI ibaresi'): 'Yönü X belirler / belirleyecek', 'son sözü X söyleyecek', 'belirleyici olacak şey' gibi kehanet/sunucu kapanışları YASAK. Düz ve kişisel yaz: 'Salı gecesi $MRVL bilançosuna bakacağım', 'Pazartesi 26.000 üstünde kalırsa dip geride'. yasak.py 54-H yakalar.

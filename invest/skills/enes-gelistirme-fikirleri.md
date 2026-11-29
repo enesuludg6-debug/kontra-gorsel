@@ -53,3 +53,9 @@ Enes: "bundan sonra istediğim fikirler daha çok tweet'leri geliştirme yönün
 - Fikir önermek tweet işini geciktirmez: önce tur/görev biter, sonra fikir.
 - Fikir kabul edilmeden sistem davranışı değişmez (Enes'in açık isteği dışında).
 - Kişisel alım-satım tavsiyesi fikir olarak sunulmaz.
+
+## Hesap kopyasından birleştirilen satırlar (29.11 senkron; repo esas)
+Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Fikir defteri: `invest/gelistirme_fikirleri.md` (tek kaynak). Repodaki `invest/skills/enes-gelistirme-fikirleri.md` kopyasıyla çelişirse kopya geçerli.
+- Fikirlerin ANA hedefi (hepsi birlikte): (1) daha çok beğeni ve etkileşim (yanıt, repost, alıntı, kaydetme), (2) daha çok takipçi, (3) okurun daha çok ÖĞRENMESİ, (4) hesabın daha BİLGİLİ ve PROFESYONEL görünmesi.
+- İç işleyiş/hata önleme fikirleri (betiği, defter, logo gibi) yalnız bir hata tweet kalitesini ya da güveni doğrudan tehdit ediyorsa önerilir; en çok 5'te 1.
+- Sıklık: tur başına en çok 1 fikir; günde en çok 6 (Enes 24.11 16:41: "sınırı dört yapma altı yap"); aynı anda en çok 3 cevapsız fikir (fazlası defterde 'oneri' bekler). Zayıf fikirle kota doldurulmaz; fikir yoksa hiçbir şey gönderilmez.

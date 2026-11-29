@@ -43,3 +43,21 @@ Olay türü serbest: bilanço, makro veri (PCE, GDP, istihdam, TÜFE), Fed karar
 - Gece 02:00 sonrasına düşen veri dışı olaylarda sonuç tweeti sabah 11:00 sonrasındaki ilk tura kalır (bilanço gecesi istisna; kural 41 gece dahil).
 - Test edilecek rakam açıklanmadıysa (ör. şirket marj vermedi) bunu tek cümleyle yaz ve eldeki en yakın ölçüyü kullan; uydurma yok.
 - Bitince `isler.py durum <id> yapildi`, DONGU AUTO satırına "TEST-SONUC: <T> dal=<...>".
+
+## Hesap kopyasından birleştirilen satırlar (29.11 senkron; repo esas)
+Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Yazım kuralları (enes-analiz-kalitesi, yasak.py, 54-C/D/E, 64, 65) aynen geçerli. Repodaki `invest/skills/enes-sonuc-takibi.md` kopyası ile çelişirse kopya geçerli.
+Örnek (DELL, 23.11 22:30): belirleyici kalem = YZ sunucu sipariş defterinin kâra dönüşü. Test: (1) gelir konsensüs ve rehbere göre; (2) YZ sunucu geliri beklentiye göre; (3) sipariş defterinin yeni hâli ve çeyrek gelirine oranı (kaç çeyreklik iş); (4) brüt marjın önceki çeyreğe göre yönü ve bellek maliyeti açıklaması. Dallar: gelir geçti + marj geriledi = defter kâra aynı oranda dönmüyor; marj korundu = hisse için asıl destek.
+- Bilançoda ayrı görev KURULMAZ: aynı bilançonun `...-analiz` görevinin mesajına ve defter notuna test eklenir (update_trigger ile görev mesajı). Diğer olaylarda send_later ile ayrı görev kurulur (ad "Sonuç takibi: <T>", HESAP=<etiket>).
+### 2-A. Sohbet/hesap değişimine dayanıklı kayıt (Enes 25.11.2026 18:26: 'sık sık sohbet değiştiriyorum, 9 Aralık'ta başka sohbet veya hesapta olacağım')
+- send_later görevleri kurulduğu sohbete ve hesaba bağlıdır; Enes geçince eskileri kilitle kapanır. KALICI OLAN TEK ŞEY REPO.
+- Bu yüzden her test ÜÇ yere yazılır:
+  1. `python3 invest/isler.py ekle ...` (görev defteri),
+  2. `python3 invest/isler.py mesaj <ID> --yaz "<send_later'a konan TAM mesaj>"` (yeni sohbet aynı mesajı `isler.py mesaj <ID> <YENİ_ETİKET>` ile geri alıp kurar),
+  3. `python3 invest/yorumlar.py ekle <ID> "<GG.AA SS:DD>" <buffer_id> "<yorum, tek cümle>" "<eşik>" <kontrol YYYY-AA-GG>` (yorum defteri; karne buradan yazılır).
+- Sonuç belli olunca `python3 invest/yorumlar.py sonuc <ID> tuttu|tutmadi|kismen "<tek rakam>"`; tutmayan da yazılır ama tweete/karneye girmez.
+- Görev kaybolsa bile: sabah kontrolü ve her devir `python3 invest/yorumlar.py bekleyen` çalıştırır; kontrol tarihi gelmiş/geçmiş sonuçsuz yorum o günün ilk turunda sınanır.
+2. Hangi dalın gerçekleştiği, düz cümleyle.
+- Rakam yanlış çıktıysa kural 21 düzeltmesi bu tweette yapılır.
+- Kural 57 (bilanço başına en çok 2 tweet + beklenti): bilançoda sonuç takibi ANALİZ tweetinin kendisidir; sayıyı artırmaz. Analiz tweeti testin kalemleriyle AÇILIR, kalan konular sonra gelir.
+- Test edilecek rakam açıklanmadıysa bunu tek cümleyle yaz ve eldeki en yakın ölçüyü kullan; uydurma yok.
+- Bitince `isler.py durum <id> yapildi`, `yorumlar.py sonuc <id> ...`, DONGU AUTO satırına "TEST-SONUC: <T> dal=<...>".
