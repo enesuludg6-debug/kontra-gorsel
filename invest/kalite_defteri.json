@@ -1,27 +1,6 @@
 [
 {
 "jargon": {
-"fiyatlama": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "benim kırılma noktam çarşamba",
-"rekor": 0,
-"k89": [
-"fiyatlanan"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-satir-o-cerceve",
-"kalip": "N",
-"tur": "HABER",
-"zaman": "26.11 11:47",
-"gun": "26.11",
-"uzunluk": 499
-},
-{
-"jargon": {
 "katalizör": 1
 },
 "tarih": [],
@@ -1250,5 +1229,30 @@
 "gun": "28.11",
 "uzunluk": 629,
 "metin": "6 Aralık'tan itibaren ABD borsası günde 23 saat açık olacak.\n\nNasdaq ve NYSE Arca pazar akşamından cuma akşamına kadar kesintisiz işlem açıyor, her gün sadece 1 saatlik bakım arası var. Türkiye saatiyle hafta pazartesi 05:00'te başlıyor, cumartesi 04:00'te bitiyor. Normal seans aynı kalıyor, 17:30-00:00.\n\nBizim için en büyük değişiklik şu, gece gelen bilanço ya da Fed haberi artık sabah 05:00'ten itibaren fiyata yansıyacak. Bunu iyi buluyorum ama gece seansında hacim düşük olacak, yani alış ile satış fiyatı arasındaki fark açılacak. O yüzden ilk haftalarda gece gelen sert hareketlerin bir kısmı normal seansta geri alınır."
+},
+{
+"jargon": {
+"konsensüs": 1
+},
+"tarih": [],
+"terim": [
+"konsensüs"
+],
+"acilis": "normal",
+"kapanis": "konsensüs bu şirketleri borç",
+"rekor": 0,
+"k89": [
+"katalizor",
+"fiyatlanan"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-u-rakam",
+"kalip": "C",
+"tur": "TEZ",
+"zaman": "29.11 09:31",
+"gun": "29.11",
+"uzunluk": 847,
+"metin": "Leopold Aschenbrenner'ın Q3 mektubunun dolaşan bölümlerine göre $CRWV, $NBIS ve $IREN çalışan ve imzalanmış kapasitelerinin sadece 1,0-1,2 katından değerleniyor.\n\nYani piyasa imzalı sözleşmelerin ötesine neredeyse hiçbir şey ödemiyor ve GPU'ların 6 yıl sonra değersiz olacağını varsayıyor. Veri bunu desteklemiyor. $NBIS 12 Kasım'daki hissedar mektubunda megavat başına yıllık sözleşme değerinin 25 milyon doları geçtiğini, üçüncü çeyrek anlaşmalarında peşin ödemelerin yatırım harcamasının tamamından fazlasını karşıladığını yazdı. Mektuba göre anlık kiralamada (spot) marj %75 civarında, uzun sözleşmede %15.\n\nKonsensüs bu şirketleri borç yüzünden riskli görüyor, ben peşin parayla büyüdükleri için daha az riskli buluyorum. Spot marjları %15'e doğru daralırsa bu tez zayıflar ama şu an tersi oluyor, o yüzden bu değerlemeyi mantıksız buluyorum."
 }
 ]
