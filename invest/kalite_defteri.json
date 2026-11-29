@@ -1,25 +1,6 @@
 [
 {
 "jargon": {},
-"tarih": [
-"1990"
-],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "korku yüksekken yukarı gitme",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "4p-satir-k-rakam",
-"kalip": "F",
-"tur": "TARIHSEL",
-"zaman": "26.11 19:22",
-"gun": "26.11",
-"uzunluk": 393
-},
-{
-"jargon": {},
 "tarih": [],
 "terim": [
 "brüt marj"
@@ -1243,5 +1224,30 @@
 "gun": "29.11",
 "uzunluk": 327,
 "metin": "Kasım'da büyük teknoloji ikiye bölündü.\n\n$AMZN %6, $AAPL %4 civarı yükselirken $MSFT %6, $ORCL %18 civarı düştü.\n\nSatış yapay zeka altyapısına en çok harcama yapan ve bunu borçla finanse eden tarafa yüklendi. Bence bu, harcamanın geri dönüşünü görmek isteyen bir yatırımcının tepkisi, yapay zekaya olan talepten vazgeçiş değil."
+},
+{
+"jargon": {
+"çarpan": 1
+},
+"tarih": [],
+"terim": [
+"capex"
+],
+"acilis": "normal",
+"kapanis": "capex rehberleri kesilmedikçe ve",
+"rekor": 0,
+"k89": [
+"fiyatlanan",
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "7p-duz-u-cerceve",
+"kalip": "UZUN",
+"tur": "UZUN",
+"zaman": "29.11 12:01",
+"gun": "29.11",
+"uzunluk": 1446,
+"metin": "Kasım bitiyor ve bu ay yapay zeka yatırımcısı için yılın en zor aylarından biri oldu. Rakamlarla nerede olduğumuzu ve benim nasıl baktığımı uzun uzun yazayım.\n\n$SOX ayı %14 civarı kayıpla kapatmaya gidiyor. $NVDA %26, $MU %27, $MRVL %28 civarı düştü. Aynı dönemde $SPX'teki kayıp %4 civarında kaldı. Yani hasar endekste değil, liderlerde.\n\nSatışın bir de ikinci halkası var. Borçla kapasite kuran neocloud tarafı en ağır darbeyi aldı, $NBIS %42, $CRWV %20 civarı geriledi. $ORCL da %18 civarı düştü. Ortak noktaları yapay zeka altyapısına yatırımı borçla finanse etmeleri. 10 yıllık tahvil faizinin %4,94'te durması bu grubun en büyük derdi.\n\nBuna karşılık $AMZN, $AAPL ve $META ayı artıda kapatıyor. $PLTR son haftada %12 toparlandı. Para yapay zekadan çıkmadı. Donanım riski taşıyan taraftan nakit akışı güçlü tarafa geçti.\n\nBenim için şu an tek soru kâr tahminlerinin nereye gittiği. Bu ay hiper ölçekleyicilerden capex kesintisi duymadık, çip şirketlerinin rehberlerinde de bir geri adım görmedik. Fiyatlar %25-40 düşerken tahminler aynı hızla inmediyse, düşüşün büyük kısmı çarpandan geliyor demektir.\n\nÖnümüzdeki iki haftanın takvimi bu yüzden önemli. Salı gecesi $MRVL bilançosu, Cuma istihdam verisi, 9 Aralık'ta da Fed kararı var. Petrolün Kasım'da %20 civarı düşmesi enflasyon tarafında Fed'in elini rahatlatıyor.\n\nCapex rehberleri kesilmedikçe ve çip şirketlerinin sipariş defterleri gerilemedikçe bu düşüşün temelde bir karşılığı yok."
 }
 ]

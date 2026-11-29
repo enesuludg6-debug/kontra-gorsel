@@ -339,3 +339,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 29.11 | 16:30 | KISA | planlı Q08 (Enes: hak Pzt 08:00 yenilenir, önceden kur) | kartsiz | 6b0be9ca247644ad4c41d354 |
 | 29.11 | 17:20 | BAGLAM | planlı Q09 (Enes: hak Pzt 08:00 yenilenir, önceden kur) | kartsiz | 6b0be9ca26fc92a50f104d96 |
 | 29.11 | 18:10 | UZUN | planlı Q10 (Enes: hak Pzt 08:00 yenilenir, önceden kur) | kartsiz | 6b0be9cbc7ca1e95efbad80e |
+| 29.11 | 19:00 | TEZ | planlı Q11 (Enes: hak Pzt 08:00 yenilenir, önceden kur) | kartsiz | 6b0be9e216ff01c0e50ffda9 |
