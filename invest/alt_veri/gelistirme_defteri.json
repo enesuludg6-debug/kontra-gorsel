@@ -250,5 +250,29 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 22,
+  "tarih": "2026-11-30",
+  "ad": "UZUN içerik zincir (thread) denemesi",
+  "tur": "içerik",
+  "olcut": "zincir vs tek blok UZUN medyan görüntülenme",
+  "beklenen": "+%20",
+  "kaynak": "deneme",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 23,
+  "tarih": "2026-11-30",
+  "ad": "Açılış penceresi yoğunlaştırma 16:30-18:30",
+  "tur": "zamanlama",
+  "olcut": "pencere içi vs dışı tweet başı medyan görüntülenme",
+  "beklenen": "+%15",
+  "kaynak": "deneme",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

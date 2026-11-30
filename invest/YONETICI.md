@@ -94,3 +94,8 @@ Sabah kontrolü her gün senkron_kontrol.py çalıştırır; sorun varsa düzelt
 - TAKİPÇİ DEĞERİ: tur.md 7-C (4) "okur ne kazandı" tek cümle; yoksa atma.
 - tur.md'de etiket artık sabit değil (<E> = mesajdaki etiket); hesap devrinde zincir kopmaz.
 - SIRADA: telefonda tek ekran panel (bugün kaç tweet, sıradakiler, görüntülenme, açık işler, alarmlar), sabah kontrolü günceller.
+
+## 12. 30.11 FİKİR KARARLARI (Enes 20:38)
+- ONAY: zincir (UZUN'un yarısı thread), açılış penceresi 16:30-18:30 yoğunlaştırma.
+- RED (tekrar önerme): bağımsız denetçi ajan, markalı sabit seriler, tutmayanlar dahil tahmin karnesi, sabitlenmiş tweet önerisi.
+- 20:31 onaylı: kapı sadeleştirme (yapıldı), alıntı rutini, Enes tweetlerinden öğrenme, ilk saat ölçümü, yanıt cevapları.
