@@ -104,3 +104,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 130 (Enes 30.11 20:58): kaynak avı: Reddit/StockTwits, podcast/röportaj, Bigdata.com analist notları, Polymarket/Kalshi, Google Trends TR; her biri günde 1, saatleri skill enes-kaynak-avi.
 - 131/132 (Enes 30.11 21:02): 'büyük isimler ne diyor' haritası haftada 2; başkasının temel grafik fikri kendi verimizle günde 1 (skill enes-x-icerik).
 - 104-T (Enes 30.11 21:03): kart çeşitliliği: K4.tema_sec() 7 tema dönüşümlü (son 4 tekrar yok), kart türü son 5'te en çok 1.
+- 109-B (Enes 30.11 20:56 onay, 14 gün deneme): ilk geçişte 'Nvidia ($NVDA)' serbest, ad bir kez, sonrası ticker.

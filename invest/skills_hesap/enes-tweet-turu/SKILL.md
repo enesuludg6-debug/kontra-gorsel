@@ -797,3 +797,6 @@ Tweette kişi/rol/şirket durumu (CEO, istifa, iade, dava, satın alma, yasak) g
 
 ## KURAL 128 (Enes 30.11 20:50)
 Mecaz yok: "gündeme gelir, sarsıntı, sınav, nefes, fırtına, yakıt, çıta, fren, yol haritası" gibi ifadeler yasak. Teknik tweet düz: seviye, ortalama, RSI, kapanış, destek/direnç. Kart ve grafik başlıkları da düz.
+
+## KURAL 109-B (Enes 30.11 20:56 onay, 14 gün deneme)
+Şirket adı ilk geçişte "Nvidia ($NVDA)" biçiminde bir kez yazılabilir (Türkçe arama görünürlüğü); sonraki geçişler yalnız $TICKER. Konuya [ADTICKER].

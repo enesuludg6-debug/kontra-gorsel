@@ -98,7 +98,11 @@ for ad_, tk_ in SIRKET_TICKER.items():
     if m_ and ("$" + tk_.lower()) not in low.replace(" ", "") or (m_ and ad_ in ("google", "alphabet") and "$goog" not in low):
         hata.append(f"109: şirket adı '{m_.group(0)}' yerine ${tk_} yaz (Türkçe ek kesme işaretiyle: ${tk_}'ın)")
     elif m_:
-        hata.append(f"109: '{m_.group(0)}' ad olarak geçmesin; yalnız ${tk_} kullan")
+        # 109-B (Enes 30.11 20:56 onay, 14 gün deneme): ilk geçişte "Ad ($TICKER)" serbest; ad yalnız bir kez, sonrası ticker
+        _adlar = re.findall(r"(?<![\$\w])" + re.escape(ad_) + _ek + r"(?!\w)", low)
+        _parantez = re.search(re.escape(ad_) + r"\w*'?\w*\s*\(\$" + tk_.lower() + r"\)", low)
+        if not (_parantez and len(_adlar) == 1):
+            hata.append(f"109-B: şirket adı yalnız ilk geçişte 'Ad (${tk_})' biçiminde ve bir kez; sonrası ${tk_}")
 
 # Kural 54-H (Enes 27.11 19:30: "'risk masada kalır.' böyle ibareler istemiyorum, çok yapay zekâ yazmış gibi"):
 # süslü mecaz / kapanış vecizesi yasak. Kapanış düz ve ölçülebilir olur (ör. "Oran 1'in altına inene kadar temkinliyim.").
