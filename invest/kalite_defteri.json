@@ -1,29 +1,5 @@
 [
 {
-"jargon": {
-"prim": 1
-},
-"tarih": [],
-"terim": [
-"risk primi"
-],
-"acilis": "iddia",
-"kapanis": "nasdaq a etkisi enflasyon",
-"rekor": 0,
-"k89": [
-"fiyatlanan",
-"esik"
-],
-"k89_son": "esik",
-"k89_hazir": [],
-"imza": "3p-duz-o-cerceve",
-"kalip": "C",
-"tur": "HABER",
-"zaman": "27.11 12:22",
-"gun": "27.11",
-"uzunluk": 462
-},
-{
 "jargon": {},
 "tarih": [],
 "terim": [
@@ -1255,5 +1231,23 @@
 "gun": "30.11",
 "uzunluk": 243,
 "metin": "Belki saçma bir soru ama aklımdan çıkmıyor.\n\nNvidia ($NVDA) iki ayda 2 trilyon dolar değer kaybetti diyorlar. Ama o süre boyunca kimse bir yerden 2 trilyon dolar çekmedi. Her satanın karşısında bir alan vardı.\n\nBu 2 trilyon dolar şimdi nerede?"
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "o para şimdi nerede",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-cerceve",
+"kalip": "SORU",
+"tur": "TUR-3011-2110",
+"zaman": "30.11 21:11",
+"gun": "30.11",
+"uzunluk": 227,
+"metin": "Belki saçma bir soru ama aklımdan çıkmıyor.\n\nBir hisse bir haftada yüzde 30 düşüyor, haberlerde \"yüzlerce milyar dolar silindi\" yazıyor. Oysa o hafta bankadan çekilen bir para yok. Satan kadar alan da var.\n\nO para şimdi nerede?"
 }
 ]
