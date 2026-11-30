@@ -5,7 +5,7 @@ if [ -f "$(dirname "$0")/BUFFER_KAPALI.md" ]; then echo "BUFFER KAPALI (Enes 28.
 cd "$(dirname "$0")" || exit 1
 T=$(mktemp); cat > "$T"; HATA=0
 [ -s "$T" ] && grep -q "[[:alnum:]]" "$T" || { echo "  BOŞ METİN (stdin verilmedi?)"; HATA=1; }
-python3 yasak.py < "$T" | tail -5 | tee /tmp/yk_yasak.txt; grep -q "YASAK VAR" /tmp/yk_yasak.txt && HATA=1
+KALIP="$2" python3 yasak.py < "$T" | tail -5 | tee /tmp/yk_yasak.txt; grep -q "YASAK VAR" /tmp/yk_yasak.txt && HATA=1
 python3 kalite.py kontrol --tur "$1" --kalip "$2" < "$T" | tail -6 | tee /tmp/yk_kalite.txt; grep -q "KALITE HATA" /tmp/yk_kalite.txt && HATA=1
 python3 ses_kontrol.py < "$T" | tee /tmp/yk_ses.txt; grep -q "SES HATA" /tmp/yk_ses.txt && HATA=1
 python3 insan_puan.py < "$T" | tee /tmp/yk_insan.txt; grep -q "YENİDEN YAZ" /tmp/yk_insan.txt && HATA=1

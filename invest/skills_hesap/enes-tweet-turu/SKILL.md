@@ -800,3 +800,6 @@ Mecaz yok: "gündeme gelir, sarsıntı, sınav, nefes, fırtına, yakıt, çıta
 
 ## KURAL 109-B (Enes 30.11 20:56 onay, 14 gün deneme)
 Şirket adı ilk geçişte "Nvidia ($NVDA)" biçiminde bir kez yazılabilir (Türkçe arama görünürlüğü); sonraki geçişler yalnız $TICKER. Konuya [ADTICKER].
+
+## KURAL 133 SORU KALIBI (Enes 30.11 21:09)
+Patlayan "basit ama derin soru" tweetleri (K111) kendi sözümüzle soru olarak atılabilir: kalıp SORU, soruyla bitebilir, görsel yok. Cevap ertesi gün kartlı ayrı tweet (yanıtlardaki iyi tahminlerle).
