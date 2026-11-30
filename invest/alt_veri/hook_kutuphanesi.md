@@ -1,0 +1,22 @@
+# HOOK KÜTÜPHANESİ (otomatik, 2026-11-30; medyan 347). İlk satır yazarken örnek al, KOPYALAMA; yapıyı al (somut rakam, tek iddia, kişisel ses).
+
+- 4008 | EGITICI | 21:02 | Bellek DRAM ve NAND ayrimi
+- 3167 | PORTFOY | 20:37 | AVGO Kuo TPU kesintisi
+- 2753 | ? | 20:03 | Rocket Lab grafiğinde bilanço sonrası çok net bir yapı oluşt
+- 2621 | BAGLAM-GORUS | 20:57 | [A:normal] Nasdaq 100 ayı çizgisine (24.980) dokunup döndü; VIX gün içi zirveden ~5 puan geri; çizgi %3 yukarı
+- 1943 | portfoy | 11:19 | NBIS Eylül 2026 çeyreği; gelir +%571; gecikme zamanlama sorunu
+- 1475 | HABER* | 14:06 | $RKLB (roket ve uydu üreten Rocket Lab) günlük grafikte ilk
+- 1466 | BILANCO* | 13:20 | $NBIS (yapay zeka şirketlerine GPU bulut gücü kiralayan Nebi
+- 1453 | teknik | 23:29 | NDX günlük teknik analiz (ENES İSTEĞİ; Enes'in TradingView görüntüleri)
+- 1318 | PORTFOY | 20:18 | NBIS neocloud korunan kazanc
+- 1302 | BAGLAM-GORUS | 20:38 | NVDA skandal oncesinin %11 alti
+- 1273 | PORTFOY | 23:38 | CBRS analist hedef kesintileri ve dusus
+- 1258 | BILANCO* | 15:21 | Haftanın en önemli bilançosu salı akşamı.
+- 1238 | BAGLAM-GORUS | 18:32 | Çip rallisi geri verme oranı
+- 1228 | portfoy | 13:38 | RKLB: Neutron fiyat 70 Mn; 16 görev
+- 1228 | PORTFOY | 14:56 | [A:normal] RKLB fiyatlama gücü / SpaceX yörünge veri merkezi ikinci derece etkisi
+- 1143 | EGITICI | 14:16 | Ayi piyasasi nedir
+- 1076 | gorus | 01:26 | Cuma için dört not
+- 1068 | haber | 18:36 | Çip toparlanması MU AVGO AMD
+- 1068 | BAGLAM-GORUS | 22:30 | DELL bilanco oncesi
+- 1041 | PORTFOY | 11:39 | RKLB Electron fiyat gucu Neutron

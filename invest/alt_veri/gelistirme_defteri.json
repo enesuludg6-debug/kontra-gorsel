@@ -274,5 +274,53 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 24,
+  "tarih": "2026-11-30",
+  "ad": "Gündem boşluğu bonusu",
+  "tur": "içerik",
+  "olcut": "bosluk etiketli tweet medyan görüntülenme vs diğer",
+  "beklenen": "+%25",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 25,
+  "tarih": "2026-11-30",
+  "ad": "Başarısız içerik haftalık analizi",
+  "tur": "süreç",
+  "olcut": "en kötü 5'in medyanı haftadan haftaya",
+  "beklenen": "+%15",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 26,
+  "tarih": "2026-11-30",
+  "ad": "Hook kütüphanesi",
+  "tur": "içerik",
+  "olcut": "sistem tweeti medyan görüntülenme",
+  "beklenen": "+%10",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 27,
+  "tarih": "2026-11-30",
+  "ad": "Yeniden kullanım (48-120 saat)",
+  "tur": "içerik",
+  "olcut": "YENIDEN etiketli tweetlerin medyanı vs genel medyan",
+  "beklenen": "≥1,3x",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

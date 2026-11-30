@@ -12,6 +12,7 @@ Kullanım:
     --kaynak  doğrulanmış bağımsız kaynak sayısı (0/1/2+)
     --taze    1 = son 2 saatte çıkmış olgu
     --tekrar  1 = son 7 günde aynı konu atıldı
+    --bosluk  1 = konu Türkçe X'te henüz yazılmamış (gündem boşluğu, +10)
     --konu    anahtar kelime ($NVDA, Fed, AAII ...): YORGUNLUK (30.11) son 7 günde konu sütununda kaç kez geçtiğine bakar,
               3-4 kez -15, 5+ kez -30; ayrıca aynı tür son 48 saatte 4+ kez -10
 Çıktı: puan ve bileşenler. Puan tüm adaylar için DONGU'ya yazılır ('KONU-PUAN: a=72 b=55').
@@ -57,6 +58,8 @@ def main():
     yt = sum(1 for r in T if r['tarih'] >= s2 and norm(r['tur']) == tur)
     yorg = (30 if yk >= 5 else 15 if yk >= 3 else 0) + (10 if yt >= 4 else 0)
     ceza += yorg
+    bos = arg('--bosluk', 0, int)  # 30.11 gündem boşluğu: Türkçe X'te henüz yazılmamış konu +10
+    ceza -= 10 if bos else 0
     puan = round(max(0, min(100, p_tur + p_saat + p_port + p_kay + p_taze - ceza)))
     print(f"KONU-PUAN {puan}  (tür {p_tur:.0f}/25, saat {p_saat:.0f}/20, portföy {p_port}/20, kaynak {p_kay}/20, tazelik {p_taze}/15, tekrar/yorgunluk −{ceza}; konu 7g {yk}x, tür 48s {yt}x)")
     if kay < 2: print("  not: tek kaynak -> rakam 'civarı' (kural 78) ya da atma")
