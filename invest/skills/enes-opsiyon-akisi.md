@@ -16,6 +16,7 @@ Enes FL0WG0D'nin "Small $SPY bear" (SPY 694 put, 27.11 vade, 11:10'da 2.180 kont
 3. unusual_whales: en büyük akış hesabı; akış + karanlık havuz + kongre işlemleri. Reklam/haber çok, yalnız akış postları alınır.
 4. eWhispers (Earnings Whispers): bilanço öncesi tek büyük bahis (kontrat sayısı, kullanım fiyatı, vade) + beklenen oynaklık -> bilanço önizlemeleriyle birleşir.
 5. tradesviz (TradesViz): haftalık/günlük akış özeti (prim, vade, alış/satış ayrımı); ham aday listesi.
+11. WhalesFlowRadar (Enes 30.11 20:45 örneği; $TSLA 220C 5,5M$ tweeti 2,5B görüntülenme).
 6-10 (Enes 30.11 20:29 'yedek kalmasın, bunlardan da kontrol et'): FlowAlgo, Bullflow, Tradytics, InsiderFinance, QuantData. İlk 5 ile EŞİT kaynak; her akış taramasında hepsi aday havuzuna girer, sırayla dönüşümlü aranır (bir aramada 2-3 hesap adı OR ile), en iyi aday (prim büyüklüğü, ask'tan alım, olağandışı hacim, konsepte uygunluk) seçilir.
 FL0WG0D (Flow God), unusual_whales, CheddarFlow, FlowAlgo, Bullflow (bullflow), tradytics, InsiderFinance, QuantData. Takipçi sayısı takipci.py defterine; 111-T oranı (görüntülenme / takipçi ≥5x) olanlar önce.
 - Arama: WebSearch allowed_domains ["x.com","twitter.com"], sorgu "<hesap> $TICKER puts/calls sweep" ya da "unusual options activity <tarih>".
