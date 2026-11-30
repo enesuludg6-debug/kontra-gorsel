@@ -442,5 +442,17 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 38,
+  "tarih": "2026-11-30",
+  "ad": "Kart tema ve tür çeşitliliği 104-T",
+  "tur": "içerik",
+  "olcut": "kartlı tweet medyan görüntülenme",
+  "beklenen": "+%10",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

@@ -358,3 +358,31 @@ def iceriden(kicker, baslik, vurgu, ticker, tutar, kisi, satirlar, alinti, kayna
         fig.text(x, yy, _aralik(_up(et)), fontsize=10.5, family=MONO, color=MUTED, va="top")
         fig.text(x, yy - 0.025, v, fontsize=34, family=SERIF, color=INK, va="top")
     return K3.kaydet(fig, out)
+
+# ---- 30.11 TEMA SİSTEMİ (Enes 21:03 'görseller çok tek tip, hep aynı renk') ----
+TEMALAR = {
+    "gece":   dict(BG="#0A0C10", INK="#EDEFF3", MUTED="#7C8596", HAIR="#1E2430", ACC="#5B9BFF", UP="#3DDC97", DOWN="#FF6B6B", GOLD="#D9B26A"),
+    "bordo":  dict(BG="#14090C", INK="#F4ECE6", MUTED="#9C8A86", HAIR="#2C1A1F", ACC="#E8B44C", UP="#7FD8A8", DOWN="#FF7A6B", GOLD="#E8B44C"),
+    "orman":  dict(BG="#07110C", INK="#E8F3EE", MUTED="#7E968B", HAIR="#17261E", ACC="#3DDC97", UP="#3DDC97", DOWN="#FF7B6B", GOLD="#D9C36A"),
+    "mor":    dict(BG="#0E0A17", INK="#EFEAF7", MUTED="#8B84A0", HAIR="#231C31", ACC="#B48CFF", UP="#5FE0B0", DOWN="#FF7A9A", GOLD="#E0C27A"),
+    "komur":  dict(BG="#111111", INK="#F2F2F2", MUTED="#8C8C8C", HAIR="#272727", ACC="#FF8A3D", UP="#46D68C", DOWN="#FF5F57", GOLD="#FFB547"),
+    "krem":   dict(BG="#F3EEE4", INK="#17191D", MUTED="#6B6F78", HAIR="#D8D0C2", ACC="#1F5BD6", UP="#0F9D63", DOWN="#D63A3A", GOLD="#A8761C"),
+    "gazete": dict(BG="#FAFAF7", INK="#111111", MUTED="#707070", HAIR="#DADAD5", ACC="#C8102E", UP="#11845B", DOWN="#C8102E", GOLD="#9A7B2F"),
+}
+_TG = os.path.join(D, "alt_veri", "tema_gecmis.json")
+def tema(ad):
+    """Temayı uygula: modül renkleri + fonksiyonların varsayılan 'renk' parametresi."""
+    import inspect, sys as _sys
+    m = _sys.modules[__name__]; eski = m.ACC; t = TEMALAR[ad]
+    for k, v in t.items(): setattr(m, k, v)
+    for n, f in list(vars(m).items()):
+        if inspect.isfunction(f) and f.__defaults__:
+            f.__defaults__ = tuple(t["ACC"] if d == eski else d for d in f.__defaults__)
+    return ad
+def tema_sec(zorla=None):
+    """Son 4 kartta kullanılmayan temayı sırayla seç (zorla= ad verilirse o), geçmişe yaz."""
+    import json
+    g = json.load(open(_TG)) if os.path.exists(_TG) else []
+    ad = zorla or next((a for a in TEMALAR if a not in g[-4:]), list(TEMALAR)[len(g) % len(TEMALAR)])
+    os.makedirs(os.path.dirname(_TG), exist_ok=True); json.dump((g + [ad])[-30:], open(_TG, "w"))
+    return tema(ad)

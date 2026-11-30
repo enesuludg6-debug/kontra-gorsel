@@ -73,3 +73,6 @@ Okurda "bunu hazırlarken çok emek vermiş" hissi uyandırmak için: daha çok 
 - Diğer kart3 düzenleri konuya göre kullanılır: `cizgi_pro`, `hikaye`, `kucuk_coklu`, `egim`, `aralik`, `sutun`, `isi`, `siralama`, `esleme`, `esleme_video`.
 ## Ölçüm
 - 2 hafta (25.11-09.12) kart3 kartları vs eski kartlar göreli görüntülenme ve beğeni (perfogren, `duzen` sütunu).
+
+## KURAL 104-T ÇEŞİTLİLİK (Enes 30.11 21:03)
+Her kartta önce `K4.tema_sec()`: 7 tema (gece, bordo, orman, mor, komur, krem, gazete), son 4 kartta kullanılan tekrar edilmez. Kart türü son 5 kartta en çok 1 kez. Katalog g/tur/15_temalar.jpg.
