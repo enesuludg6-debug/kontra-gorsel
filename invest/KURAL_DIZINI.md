@@ -99,3 +99,5 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 126 (30.11 20:32 HATA, Enes yakaladı): $NVDA tweetinde 'Huang sonrası yönetim belirsizliği' yazıldı; Huang 23.11'de göreve iade edilmişti (8-K). Kaynak 18.11 tarihliydi. KURAL: tweette kişi/rol/şirket durumu (CEO, istifa, dava, satın alma, yasak) geçiyorsa AYNI GÜN güncel arama zorunlu; kaynak tarihi 3 günden eskiyse o cümle atılmaz. DONGU satırına 'guncel: <kaynak tarihi>'.
 - 121-K (Enes 30.11 20:42): AKIS tweetleri kartlı (kendi hacim sütun kartımız), kartsız AKIS yok.
 - 127 (Enes 30.11 20:47): 'Bu bir X değil' tanım-reddi kalıbı ve 'kumar' yasak (yasak.py); iki AKIS tweetinde aynı kalıp tekrarlandı.
+- 128 (Enes 30.11 20:50): mecaz/süslü ifade listesi yasak (gündeme gelir, sarsıntı, sınav, nefes, fırtına, yakıt, kapı açar, çıta, fren, gaza basar, yol haritası, turnusol vb.); görsel başlıkları da düz.
+- 129 (Enes 30.11 20:51): her tweet öncesi aynı konudaki tweet taraması (2 arama), en iyi görüşler kendi cümlemizle kendi görüşümüz olarak tweete katılır; cümle kopyası ve doğrulanmamış rakam yok (skill enes-fikir-tarama).

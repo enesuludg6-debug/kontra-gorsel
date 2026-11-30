@@ -370,5 +370,17 @@
   "olcum": "2026-12-07",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 32,
+  "tarih": "2026-11-30",
+  "ad": "Fikir taraması 129",
+  "tur": "içerik",
+  "olcut": "taramadan fikir alınan tweetlerin medyanı vs diğerleri",
+  "beklenen": "+%15",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

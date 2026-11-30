@@ -794,3 +794,6 @@ DERS (süreç): kalite uyarısını kapatmak için metne kalıp cümle EKLEME; u
 
 ## KURAL 126 GÜNCELLİK (30.11 Huang hatası)
 Tweette kişi/rol/şirket durumu (CEO, istifa, iade, dava, satın alma, yasak) geçiyorsa o gün güncel arama zorunlu; kaynak 3 günden eskiyse o cümle atılmaz. DONGU: guncel: <tarih>.
+
+## KURAL 128 (Enes 30.11 20:50)
+Mecaz yok: "gündeme gelir, sarsıntı, sınav, nefes, fırtına, yakıt, çıta, fren, yol haritası" gibi ifadeler yasak. Teknik tweet düz: seviye, ortalama, RSI, kapanış, destek/direnç. Kart ve grafik başlıkları da düz.
