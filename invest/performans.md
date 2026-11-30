@@ -347,3 +347,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 30.11 | 21:05 | TEKNIK | TA-STİL 1/2 SPY haftalık 40H ortalama 734,5 sınavı (Jake__Wujastyk aylık 3. kırmızı mum fikri; bizde Eylül +%0,08 yeşil -> KISMEN) | stil_cizim | 6b0db70071b2629fee32d905 |
 | 30.11 | 21:20 | EGITICI | K111 [ADTICKER] piyasa değeri kaybı nereye gidiyor: NVDA 2,1 tr$ silindi, günde 40 mr$ el değiştiriyor (bigmelloww 233,7B görüntülenme, takipçi doğrulanamadı) | kiyas | 6b0dbb811905b1dabbc99841 |
 | 30.11 | 21:30 | TARIHSEL | K111 Deutsche Bank 200 yıl 19 teknoloji devrimi: IT hisse zirvesi ~5,4 yıl, YZ 4. yıl, 5 göstergeden 3 kırmızı (DeItaone 140,1B) | kiyas | 6b0dbcc73f8bfc141ebe2f8e |
+| 30.11 | 21:45 | UZUN | TSLA dört veri: SpaceX birleşme (WSJ), Polymarket %50, 220C 5,4M$, teknik 417 (Enes isteği) | olcer | 6b0dbfe59c86623073ed5281 |
