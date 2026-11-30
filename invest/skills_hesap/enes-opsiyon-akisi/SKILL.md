@@ -10,6 +10,13 @@ Enes FL0WG0D'nin "Small $SPY bear" (SPY 694 put, 27.11 vade, 11:10'da 2.180 kont
 - En iyi saat: ABD seansı içinde (akış canlı) ya da kapanış sonrası "sonucu ne oldu".
 
 ## Kaynak hesaplar (yalnız arama motoru; x.com fetch/oturum YOK)
+İLK 5 (Enes 30.11 20:27 'en iyi beşini ekle', araştırma 30.11): ölçüt = düzenli paylaşım + tek işlem detayı (kontrat, vade, prim, ask) + etkileşim.
+1. FL0WG0D (Flow God): tek baskı ekranı (Bullflow), kontrat/vade/prim/ort. dolum; günde çok sayıda. Enes'in örneği ($LUNR 12C, $SPY bear spread).
+2. CheddarFlow: tek işlem + "ask üstü" detayı, yüksek etkileşim (ör. 18.11 $AMZN Şub'27 285C 7,1M$; 02.03 $TSLA 7,5M$ tweeti 83,5B görüntülenme).
+3. unusual_whales: en büyük akış hesabı; akış + karanlık havuz + kongre işlemleri. Reklam/haber çok, yalnız akış postları alınır.
+4. eWhispers (Earnings Whispers): bilanço öncesi tek büyük bahis (kontrat sayısı, kullanım fiyatı, vade) + beklenen oynaklık -> bilanço önizlemeleriyle birleşir.
+5. tradesviz (TradesViz): haftalık/günlük akış özeti (prim, vade, alış/satış ayrımı); ham aday listesi.
+İkincil (platform hesapları, yalnız yedek): FlowAlgo, Bullflow, Tradytics, InsiderFinance, QuantData.
 FL0WG0D (Flow God), unusual_whales, CheddarFlow, FlowAlgo, Bullflow (bullflow), tradytics, InsiderFinance, QuantData. Takipçi sayısı takipci.py defterine; 111-T oranı (görüntülenme / takipçi ≥5x) olanlar önce.
 - Arama: WebSearch allowed_domains ["x.com","twitter.com"], sorgu "<hesap> $TICKER puts/calls sweep" ya da "unusual options activity <tarih>".
 - Ücretli platform verisi (abone içeriği, Discord) KULLANILMAZ; yalnız herkese açık tweet + kendi doğrulamamız.

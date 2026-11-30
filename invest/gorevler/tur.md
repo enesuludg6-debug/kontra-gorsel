@@ -1,4 +1,5 @@
 # Otomatik paylaşım turu (kural 42 + 95 + 96 + 97 + 98 + 99) — SABİT TALİMAT
+> ARALIK SERBEST (Enes 30.11 20:28: 'istersen 5 dk istersen 1 saat'): tweetler arası en az süre kuralı (kural 112 20 dk, plan aralık) KALKTI. Karar: son dakika/alıntı hemen; aynı saatte yığılma algoritmada yazar çeşitliliği cezası yer (YONETICI 2), o yüzden sıradan tweetleri yine yay. Sıradaki tur zamanı da serbest (5-60 dk).
 > KREDİ (29.11): tur başında YALNIZ `python3 invest/tur_baglam.py` çalıştır; uzun dosyaları baştan okuma. Alıntı fırsatı (yaşı <30 dk büyük post) varsa ilk iş o.
 > İNSANLAŞTIRMA (kural 123, skill enes-insanlastir): GEÇTİ alan her metin tarayıcı bağlıysa insanlaştırıcı siteden geçer, insan_kontrol.py + yayin_kontrol.sh ile Claude onayı, sonra Enes'e.
 > KURAL 124 (Enes 29.11 10:41, SINIRSIZ YETKİ): ÖNCE invest/YONETICI.md oku. Kaç tweet, hangi saat, hangi tür kararını `python3 invest/yonetici_plan.py --goster` planı verir; aşağıdaki tür alt sınırları (açıklayıcı, TA-STİL, UZUN, AKIS, K111 vb.) artık VARSAYILANDIR, plan ve veri bunları değiştirebilir. Paylaşım Buffer'dan (Buffer kapatma kaldırıldı 29.11). Alıntı tweet serbest (YONETICI.md 3.4).

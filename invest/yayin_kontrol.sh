@@ -11,7 +11,7 @@ python3 ses_kontrol.py < "$T" | tee /tmp/yk_ses.txt; grep -q "SES HATA" /tmp/yk_
 python3 insan_puan.py < "$T" | tee /tmp/yk_insan.txt; grep -q "YENİDEN YAZ" /tmp/yk_insan.txt && HATA=1
 O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
 echo "$O" | grep -q "ÜST SINIR DOLDU" && { echo "  günlük üst sınır doldu"; HATA=1; }
-echo "$O" | grep -q "BEKLE / customScheduled" && echo "  UYARI: 20 dk dolmadı -> Buffer customScheduled en erken saatle"
+# 30.11 Enes 20:28: tweetler arası sabit aralık kuralı kaldırıldı (5 dk da olur 1 saat de); karar tur yöneticisinde
 [ $HATA = 0 ] && python3 buffer_kapi.py onayla < "$T" >/dev/null; rm -f "$T"; [ $HATA = 0 ] && echo "GEÇTİ" || echo "DUR"
 
 echo "$METIN_ICIN" >/dev/null

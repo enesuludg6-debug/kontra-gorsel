@@ -2,26 +2,6 @@
 {
 "jargon": {},
 "tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "1 aralık akşamı atlas",
-"rekor": 0,
-"k89": [
-"katalizor",
-"esik"
-],
-"k89_son": "esik",
-"k89_hazir": [],
-"imza": "3p-duz-k-cerceve",
-"kalip": "C",
-"tur": "HABER",
-"zaman": "26.11 22:24",
-"gun": "26.11",
-"uzunluk": 419
-},
-{
-"jargon": {},
-"tarih": [],
 "terim": [
 "brüt marj"
 ],
@@ -1256,5 +1236,27 @@
 "gun": "30.11",
 "uzunluk": 482,
 "metin": "Bugün yapay zeka hisseleri toparlanıyor, $NVDA yerinden kıpırdamıyor.\n$COHR ve $CRWV %9 civarı yukarıda.\n\n$NVDA ileri F/K'da 12 civarında, yani fiyatı gelecek yılın beklenen kârının 12 katı. Yıllardır bu kadar ucuz olmadı. Konsensüs kâr tahmini aşağı dönmedi, son bilançoda büyüme rehberi yükseldi. Fiyatı tutan şey Huang sonrası yönetim belirsizliği.\n\nBence bu iskonto fazla. Katalizör şubat sonundaki bilanço, o güne 3 ay var. Rehber orada kesilirse bu düşük fiyatı haklı bulurum."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "hisse bugün 12 civarı",
+"rekor": 0,
+"k89": [
+"katalizor",
+"esik",
+"fark"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-rakam",
+"kalip": "AKIS",
+"tur": "TUR-3011-2045",
+"zaman": "30.11 20:28",
+"gun": "30.11",
+"uzunluk": 500,
+"metin": "$LUNR'da bugün yükselişe yaklaşık 270 bin dolarlık bahis açıldı.\n\nKontrat 19 Mart 2027 vadeli 12 dolarlık call, yani hisse o tarihe kadar 12 doların üstüne çıkarsa kazandıran bir hak. Alıcı seans açılır açılmaz 1.200'den fazla kontratı satıcının istediği fiyattan, ortalama 2,23 dolardan topladı. Bu kontratta günlük hacim normalde 100'ün altında, bugün 1.700'ü geçti.\n\nHisse bugün %12 civarı yukarıda. Bence bu bir günlük kumar değil. Vade 3,5 ay, alıcı yükselişin bahara kadar süreceğini düşünüyor."
 }
 ]

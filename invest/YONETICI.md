@@ -24,7 +24,7 @@ DEĞİŞMEZ (sınırsız yetki bunları kaldırmaz):
 ## 3. GÜNLÜK DÖNGÜ
 1. Sabah (sabah kontrolü 09:00 + perfogren 10:15): `python3 invest/yonetici_plan.py` -> bugünün planı (hedef sayı, en iyi saatler, öncelikli/azaltılacak türler, alıntı sayısı, aralık). Plan alt_veri/gunluk_plan.json'a yazılır ve DONGU'ya özet.
 2. Her tur: `python3 invest/gun_ozet.py` + `python3 invest/yonetici_plan.py --goster`. Planın gerisindeysen ve iyi aday varsa at; ilerideysen yalnız son dakika. Konu seçimi: önce son dakika, sonra plan.oncelikli_turler, sonra keşif. plan.azalt türlerinden tweet yalnız gerçekten olağanüstüyse.
-3. Zamanlama: Buffer customScheduled ile en iyi saatlere yay, aynı saatte 2 posttan fazla yok, en az plan.aralik_dk (min 20 dk).
+3. Zamanlama (Enes 30.11 20:28: sabit aralık kalktı, 5 dk da 1 saat de olur): son dakika ve alıntı hemen; diğerleri en iyi saatlere yayılır (yazar çeşitliliği cezası). plan.aralik_dk yalnız öneridir.
 4. Alıntı (quote) tweet: günde plan.alinti kadar. Kaynak: son 6 saatte patlayan büyük finans postu (WebSearch allowed_domains x.com; URL'deki /status/<ID>). Buffer create_post metadata.twitter.retweet.id = <ID>, text = bizim Türkçe yorumumuz (rakam + hüküm, 1-3 cümle). Takipçisine göre ≥5x patlayan, Türkçe okurun ilgisini çekecek, konsepte uygun post. Aynı hesabı günde 1'den fazla alıntılama.
 5. Keşif payı: günde en az 1 tweet yeni tür/saat/biçim ([KESIF] etiketiyle kayıt) -> 7 günde ölç, iyi çıkanı öncelikliye al.
 6. Gece: günün özeti DONGU'ya; Enes'e en çok 2 satır (toplam görüntülenme, en iyi tweet, yarın ne değişiyor).
