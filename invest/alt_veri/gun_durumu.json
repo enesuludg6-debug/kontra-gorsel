@@ -1,16 +1,8 @@
 {
  "gun": "2026-11-30",
- "guncelleme": "30.11 22:08",
- "sistem_tweet": 9,
- "zamanli": [
-  {
-   "saat": "22:15",
-   "tur": "HABER",
-   "konu": "[ADTICKER] GOOGL +6 Gemini 4 Neon SWE-sweep 12 8 -> 39 Antigravity  TP",
-   "duzen": "sutun",
-   "durum": "zamanlı"
-  }
- ],
+ "guncelleme": "30.11 22:39",
+ "sistem_tweet": 11,
+ "zamanli": [],
  "bugun": [
   {
    "saat": "20:18",
@@ -69,17 +61,24 @@
    "durum": "atıldı"
   },
   {
-   "saat": "22:15",
+   "saat": "21:46",
    "tur": "HABER",
    "konu": "[ADTICKER] GOOGL +6 Gemini 4 Neon SWE-sweep 12 8 -> 39 Antigravity  TP",
    "duzen": "sutun",
-   "durum": "zamanlı"
+   "durum": "atıldı"
   },
   {
    "saat": "22:05",
    "tur": "SONDAKIKA",
    "konu": "ANT eğitim 6 hafta ertelendi  14 gün bekleme  yasa çağrısı; ANT +11 (E",
    "duzen": "kartsiz",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "22:39",
+   "tur": "TA-STIL",
+   "konu": "COHR TA 2/2: 160-175 yükselen dip  Kasım tavanı 241-247  eşik 249  263",
+   "duzen": "stil_cizim",
    "durum": "atıldı"
   }
  ],
@@ -88,16 +87,17 @@
   "HABER",
   "SONDAKIKA",
   "SORU",
+  "TA-STIL",
   "TARIHSEL",
   "TEKNIK",
   "UZUN"
  ],
  "duzenler_son5": [
-  "kiyas",
   "olcer",
   "kartsiz",
   "sutun",
-  "kartsiz"
+  "kartsiz",
+  "stil_cizim"
  ],
  "acik_hatalar": []
 }

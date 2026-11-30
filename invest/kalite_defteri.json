@@ -1,27 +1,6 @@
 [
 {
 "jargon": {},
-"tarih": [
-"2017"
-],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "2017 de kurulan platforma",
-"rekor": 0,
-"k89": [
-"katalizor"
-],
-"k89_son": "katalizor",
-"k89_hazir": [],
-"imza": "2p-duz-o-cerceve",
-"kalip": "A",
-"tur": "HABER",
-"zaman": "27.11 16:52",
-"gun": "27.11",
-"uzunluk": 470
-},
-{
-"jargon": {},
 "tarih": [],
 "terim": [],
 "acilis": "iddia",
@@ -1258,5 +1237,26 @@
 "gun": "30.11",
 "uzunluk": 612,
 "metin": "Anthropic ($ANT) sıradaki büyük modelinin eğitimini en az 6 hafta erteledi. Hisse bugün yüzde 11 civarı yukarıda.\n\nCEO Dario Amodei bugünkü yazısında eğitimi Kasım'dan Ocak'a kaydırdıklarını açıkladı. Gerekçe model ağırlıklarının güvenliği ve hizalama kalitesi. Bunu bir güvenlik olayının tetiklemediğini de not etmiş. Gelişmiş bir model artık kendi halefini geliştirmekte kullanılmadan önce 14 gün bekletilecek. Amodei yapay zekanın yapay zekayı geliştirme hızına yasayla sınır konmasını istiyor.\n\nRakiplerle arada birkaç ay olan bir yarışta 6 hafta uzun bir süre. Piyasa ise bugün bunu ceza olarak fiyatlamadı."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "temel tarafta bir not",
+"rekor": 0,
+"k89": [
+"katalizor",
+"esik"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "5p-satir-o-rakam",
+"kalip": "TEKNIK",
+"tur": "TA-STIL",
+"zaman": "30.11 22:39",
+"gun": "30.11",
+"uzunluk": 655,
+"metin": "$COHR iki günde %23 yükseldi ve şu an Kasım'ın tavanına dayandı.\n\nGrafikte gördüğüm:\n- 5 Kasım dibi 160, 25 Kasım dibi 175. İkinci satış dalgası fiyatı ilk dibe kadar indiremedi.\n- 241-247 arası Kasım'da üç kez satış gelen bölge. Bugünkü tepe 247.\n- 50 günlük ortalama 249 civarında, bu bölgenin hemen üstünde.\n\nBenim eşiğim 249 üstünde günlük kapanış. Gelirse sıradaki direnç 263 civarındaki 200 günlük üssel ortalama, ardından Ekim'de aşağı kırıldığı 288-290.\n\nGelmezse ilk destek bugün açılan 230-232 boşluğu, altında 207-210.\n\nTemel tarafta bir not: CEO Kasım'da 199 dolar civarından hisse aldı. Fiyat şu an onun alım seviyesinin yaklaşık %20 üstünde."
 }
 ]
