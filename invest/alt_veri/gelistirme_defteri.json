@@ -646,5 +646,17 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 55,
+  "tarih": "2026-12-01",
+  "ad": "Saatte en çok 2 tweet",
+  "tur": "icerik",
+  "olcut": "tweet başı medyan görüntülenme",
+  "beklenen": "≥342",
+  "kaynak": "veri",
+  "olcum": "2026-12-08",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

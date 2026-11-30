@@ -33,5 +33,15 @@
   "ad": "Otomatik paylaşım turu",
   "at": "2026-12-01T00:58:00[Europe/Istanbul]",
   "mesaj": "tur 00:58"
+ },
+ {
+  "ad": "Otomatik paylaşım turu",
+  "at": "2026-12-01T10:58:00[Europe/Istanbul]",
+  "mesaj": "tur 10:58"
+ },
+ {
+  "ad": "İş: MRVL 48 saat kendi alıntı",
+  "at": "2026-12-01T17:10:00[Europe/Istanbul]",
+  "mesaj": "MRVL kendi alıntı, X id 2126984521924980923, bilanço öncesi yeni opsiyon verisi"
  }
 ]

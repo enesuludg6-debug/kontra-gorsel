@@ -854,3 +854,5 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 22:36 (30.11) TUR-3011-2235 ERTELENDİ (136-E, Enes 12 dk önce aktif) -> 23:06 toplu tur (TA-STİL 2/2 dahil) trig_01NytrbPJpNJXc4XQKwmNbHB
 - 22:39 (30.11) ENES-ISTEGI TA-STİL 2/2 $COHR (stil grafik) 6b0dd0dd. Bugünkü 2. teknik tamam -> 23:06 turu TA atmaz. Düzeltme: rakam_kontrol eksen etiketlerini ve tam sayı seviyeleri çelişki saymıyor.
 - 23:08 (30.11) TUR-3011-2306 TOPLU: 23:08 HABER ısı haritası (gece) 6b0dd7c2 + 23:52 zamanlı VERI aralık kartı (bordo) 6b0dd807. kart4.aralik etiket çakışması düzeltildi. Sonraki tur 00:58.
+- 01:31 (01.12) TUR-0112-0058 (32 dk gecikmeli): kapanış sonrası güçlü konu yok, tweet YOK. Sonraki tur 10:58.
+- 01:35 (01.12) GECE ÖZETİ: 30.11 sistem 14 tweet; ölçülen 11 tweet ~4.000 görüntülenme (metrik gecikmeli, son 4 tweet 0). En iyi 20:18 NVDA 964. DERS: 20:40-22:05 arası 8 tweet sıkıştı, hepsi 240-380 (aynı yazar seyrelmesi) -> aynı saat içinde en çok 2 tweet. Enes NBIS 1.149. 48 saat: MRVL opsiyon (2.547) 17:10 kendi alıntı işi kuruldu (bilanço bu gece). Yetenek kartı: enes-x-icerik, enes-kaynak-avi önerildi.
