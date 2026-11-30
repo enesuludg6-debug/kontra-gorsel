@@ -791,3 +791,6 @@ Yerine: görüşü gerekçesiyle TEK düz cümlede söyle. Örnek: "Hiper ölçe
 113-D/113 bölümlerindeki "Piyasa ... fiyatlıyor, konsensüs ..., benim ayrıştığım yer" örnekleri bu kuralla GEÇERSİZ; içerik (rakam, kıyas, tetik) sürer, kalıp kullanılmaz.
 Kontrol: yasak.py 122-B satırları engeller; kalite.py uyarısı bu kalıpla kapatılamaz.
 DERS (süreç): kalite uyarısını kapatmak için metne kalıp cümle EKLEME; uyarı olgu ya da gerekçeyle karşılanmıyorsa uyarıyı bırak, tweet yine GEÇTİ ise atılır.
+
+## KURAL 126 GÜNCELLİK (30.11 Huang hatası)
+Tweette kişi/rol/şirket durumu (CEO, istifa, iade, dava, satın alma, yasak) geçiyorsa o gün güncel arama zorunlu; kaynak 3 günden eskiyse o cümle atılmaz. DONGU: guncel: <tarih>.
