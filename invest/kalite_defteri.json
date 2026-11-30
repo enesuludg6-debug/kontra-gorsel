@@ -1,27 +1,6 @@
 [
 {
 "jargon": {},
-"tarih": [
-"2024"
-],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "japonya merkez bankası nın",
-"rekor": 0,
-"k89": [
-"fiyatlanan"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "2p-duz-o-cerceve",
-"kalip": "E",
-"tur": "HABER",
-"zaman": "27.11 00:04",
-"gun": "26.11",
-"uzunluk": 470
-},
-{
-"jargon": {},
 "tarih": [],
 "terim": [],
 "acilis": "iddia",
@@ -1260,5 +1239,23 @@
 "gun": "30.11",
 "uzunluk": 500,
 "metin": "$TSLA'da bugün yaklaşık 5,4 milyon dolarlık call alındı. Bu bir yükseliş kumarı değil.\n\nKontrat 8 Ocak 2027 vadeli 220 dolarlık call. Hisse 406 dolar civarında, yani kontrat şimdiden %46 içeride. Alıcı 290 kontratı 187,2 dolardan topladı. Ödenen fiyatın neredeyse tamamı hissenin bugünkü değeri, zaman primi 1,5 dolar civarı.\n\nBu yapı 29 bin hisse tutmakla aynı kazancı veriyor ama 11,8 milyon yerine 5,4 milyon dolar bağlıyor. Bence alıcı $TSLA'yı nakdinin yarısıyla tutmak isteyen büyük bir oyuncu."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "bu hafta 734 5",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "TEKNIK",
+"tur": "TUR-3011-2045",
+"zaman": "30.11 20:48",
+"gun": "30.11",
+"uzunluk": 372,
+"metin": "$SPY 40 haftalık ortalamanın hemen altında duruyor.\nOrtalama 734,5'te, fiyat 733. İki hafta önce 687'ye kadar inip geri döndü.\n\nHaftalık RSI 50'nin altında ve tepeden gelen düşen çizginin altında. Aylıkta da Kasım ikinci kırmızı mum oluyor.\n\nBu hafta 734,5 üstünde haftalık kapanış gelirse düşüş bir sarsıntı olarak kalır. Altında kapanışta 687 dibi yeniden gündeme gelir."
 }
 ]

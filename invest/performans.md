@@ -344,3 +344,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 30.11 | 20:18 | SONDAKIKA | $NVDA ayrışma sepet toparlanırken yatay, ileri F/K 12 [merak radarı yok] | kartsiz | 6b0dafe1c338cfde970ead27 |
 | 30.11 | 20:40 | AKIS | AKIS LUNR 12C 19.03.27 ~272K$ ask ort 2,23 (FL0WG0D, Enes ekranı; Yahoo doğrulama hacim 1718) | kartsiz | 6b0db24e935a1cc47edfb7e6 |
 | 30.11 | 20:46 | AKIS | AKIS TSLA 220C 08.01.27 ~5,4M$ derin içeride (hisse ikamesi) (WhalesFlowRadar, Enes ekranı) | kiyas | 6b0db68065dff65b50debb12 |
+| 30.11 | 21:05 | TEKNIK | TA-STİL 1/2 SPY haftalık 40H ortalama 734,5 sınavı (Jake__Wujastyk aylık 3. kırmızı mum fikri; bizde Eylül +%0,08 yeşil -> KISMEN) | stil_cizim | 6b0db70071b2629fee32d905 |
