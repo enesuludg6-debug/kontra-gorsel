@@ -4,26 +4,6 @@
 "tarih": [],
 "terim": [],
 "acilis": "iddia",
-"kapanis": "abd borsası bugün yarım",
-"rekor": 0,
-"k89": [
-"fiyatlanan",
-"pozisyon"
-],
-"k89_son": "pozisyon",
-"k89_hazir": [],
-"imza": "4p-duz-k-rakam",
-"kalip": "G",
-"tur": "VADELI",
-"zaman": "27.11 11:01",
-"gun": "27.11",
-"uzunluk": 398
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
 "kapanis": "anket tek başına sinyal",
 "rekor": 0,
 "k89": [
@@ -1257,5 +1237,25 @@
 "gun": "30.11",
 "uzunluk": 372,
 "metin": "$SPY 40 haftalık ortalamanın hemen altında duruyor.\nOrtalama 734,5'te, fiyat 733. İki hafta önce 687'ye kadar inip geri döndü.\n\nHaftalık RSI 50'nin altında ve tepeden gelen düşen çizginin altında. Aylıkta da Kasım ikinci kırmızı mum oluyor.\n\nBu hafta 734,5 üstünde haftalık kapanış gelirse düşüş bir sarsıntı olarak kalır. Altında kapanışta 687 dibi yeniden gündeme gelir."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "6 ekim de 239",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "E",
+"tur": "TUR-3011-2110",
+"zaman": "30.11 21:08",
+"gun": "30.11",
+"uzunluk": 441,
+"metin": "Nvidia ($NVDA) 6 Ekim'den bu yana piyasa değerinin 2 trilyon dolardan fazlasını kaybetti. O para bir yere gitmedi.\n\nPiyasa değeri, son işlem fiyatı çarpı bütün hisseler demek. $NVDA'nın 24 milyar civarı hissesi var ve günde ortalama 40 milyar dolarlık kısmı el değiştiriyor. Yani hisselerin yüzde 1 kadarı, hepsinin fiyatını belirliyor.\n\n6 Ekim'de 239 dolardan alan biri bugün 152 dolarda kâğıt üzerinde zararda. Zarar satınca gerçekleşiyor."
 }
 ]
