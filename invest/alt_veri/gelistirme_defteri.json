@@ -358,5 +358,17 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 31,
+  "tarih": "2026-11-30",
+  "ad": "Kalıp yasağı 127 (bu bir X değil, kumar)",
+  "tur": "kalite",
+  "olcut": "Enes yapay zeka düzeltmesi",
+  "beklenen": "0/7 gün",
+  "kaynak": "Enes",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

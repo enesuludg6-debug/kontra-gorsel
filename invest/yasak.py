@@ -132,6 +132,8 @@ YZ114 = [
     (r"\*\*|^#+\s", "markdown biçimi"),
     # --- Enes'in yasakladığı sistem klişeleri (28.11) ---
     # --- Enes 30.11 20:23: "haklı bulurum, görüşüm değişir, iskonto gibi terimleri çok kullanıyorsun, çok yapay zeka gibi" ---
+    (r"\bbu\s+(bir\s+)?[^.\n]{0,40}\bdeğil\b|\bbir\s+\w+\s+(kumar|oyun|bahis|tesadüf)\w*\s+değil", "127: 'Bu bir X değil' tanım-reddi kalıbı yasak (Enes 30.11 20:47 'çok yapay zeka'). Ne olduğunu doğrudan söyle"),
+    (r"kumar", "127: 'kumar' kelimesi yasak (Enes 30.11, iki akış tweetinde tekrar)"),
     (r"haklı\s+(bul|çık|gör|say)", "125: 'haklı bulurum / haklı çıkar' kalıp kapanışı yasak (Enes 30.11). Ne düşündüğünü düz söyle"),
     (r"iskonto", "125: 'iskonto' yasak (Enes 30.11). 'ucuz', 'düşük fiyat', 'X katla işlem görüyor' de"),
     (r"katalizör|asimetri", "125: 'katalizör/asimetri' jargonu yasak (Enes 30.11). 'şubattaki bilanço belirleyecek' değil, 'şubattaki bilanço önemli' gibi düz yaz"),

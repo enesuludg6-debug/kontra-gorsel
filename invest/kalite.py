@@ -247,6 +247,14 @@ def main():
     if _ortak_kal: hata.append(f'kural 114-C: kalıp ifade {_ortak_kal} son 3 tweette de geçti.')
     _tekrar = sorted(_hk.intersection(*[set()]) if False else {w for w in _hk if any(re.search(r'\b' + w + r'\b', _o.lower()) for _o in _bugun)})
     if _tekrar: hata.append(f'kural 114-B: hüküm kelimesi {_tekrar} bugün başka tweette geçti; rakamla ya da başka kelimeyle söyle.')
+    # 127-B (Enes 30.11 20:47): aynı gün başka tweetle ortak 4 kelimelik dizi (rakam/ticker hariç) -> kalıp tekrarı
+    def _ng(x):
+        w = [z for z in re.sub(r"[^\wçğıöşü ]", " ", x.lower()).split() if not re.match(r"^\d", z) and len(z) > 1]
+        return {" ".join(w[i:i+4]) for i in range(len(w) - 3)}
+    _bu = _ng(t)
+    for _o in _bugun:
+        _ort = _bu & _ng(_o)
+        if _ort and _o.strip() != t.strip(): hata.append(f'127-B: bugün başka tweette de geçen kalıp: "{sorted(_ort)[0]}"; aynı ifadeyi iki tweette kullanma.'); break
     # 1) Uzunluk (bölüm 8-9: uzunluğu konu belirler, derinlik != kelime sayısı)
     sinir = SINIR.get(tur, VARSAYILAN)
     if n > sinir:

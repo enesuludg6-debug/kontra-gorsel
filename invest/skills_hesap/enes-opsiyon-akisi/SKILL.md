@@ -36,3 +36,6 @@ FL0WG0D (Flow God), unusual_whales, CheddarFlow, FlowAlgo, Bullflow (bullflow), 
 
 ## Örnek (28.11 22:00 zamanlandı)
 "$SPY'da 24 Kasım sabahı düşüşe yaklaşık 470 bin dolarlık bahis açıldı. / Kontrat 27 Kasım vadeli 694 put, yani endeks fonu 694 doların altına inerse para kazandıran bir sigorta. Alıcı 2.180 kontratı satıcının istediği fiyattan (ask), ortalama 2,15 dolardan topladı. ... / Düşüş gelmedi. $SPY cuma günü 728 dolardan kapattı ve put vadeyi 0,01 dolardan bitirdi. ..."
+
+## KURAL 127 (Enes 30.11 20:47)
+"Bu bir X değil" tanım-reddi kalıbı ve "kumar" kelimesi yasak; ne olduğunu doğrudan söyle (ör. "Alıcı hisseyi daha az nakitle tutuyor").

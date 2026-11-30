@@ -98,3 +98,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 112 aralık değişti (Enes 30.11 20:28): tweetler arası 20 dk alt sınırı ve tur 20-30 dk kalıbı kalktı; aralık serbest (5-60 dk), karar duruma göre.
 - 126 (30.11 20:32 HATA, Enes yakaladı): $NVDA tweetinde 'Huang sonrası yönetim belirsizliği' yazıldı; Huang 23.11'de göreve iade edilmişti (8-K). Kaynak 18.11 tarihliydi. KURAL: tweette kişi/rol/şirket durumu (CEO, istifa, dava, satın alma, yasak) geçiyorsa AYNI GÜN güncel arama zorunlu; kaynak tarihi 3 günden eskiyse o cümle atılmaz. DONGU satırına 'guncel: <kaynak tarihi>'.
 - 121-K (Enes 30.11 20:42): AKIS tweetleri kartlı (kendi hacim sütun kartımız), kartsız AKIS yok.
+- 127 (Enes 30.11 20:47): 'Bu bir X değil' tanım-reddi kalıbı ve 'kumar' yasak (yasak.py); iki AKIS tweetinde aynı kalıp tekrarlandı.
