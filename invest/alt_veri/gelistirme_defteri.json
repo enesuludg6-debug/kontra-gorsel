@@ -406,5 +406,17 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 35,
+  "tarih": "2026-11-30",
+  "ad": "Kaynak avı 130 (5 yeni kaynak)",
+  "tur": "içerik",
+  "olcut": "kaynak avı etiketli tweet medyanı vs genel",
+  "beklenen": "+%20",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]
