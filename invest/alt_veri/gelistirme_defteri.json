@@ -178,5 +178,77 @@
   "olcum": "2026-12-07",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 16,
+  "tarih": "2026-11-30",
+  "ad": "Kapı sadeleştirme (kalıp dayatan kurallar uyarıya)",
+  "tur": "kalite",
+  "olcut": "insan_puan ortalaması + Enes 'yapay' düzeltmesi + kapıdan dönüş sayısı/tweet",
+  "beklenen": "dönüş 1'in altı, insan_puan ≥90",
+  "kaynak": "deneme",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 17,
+  "tarih": "2026-11-30",
+  "ad": "Alıntı tweet rutini",
+  "tur": "algoritma",
+  "olcut": "alıntı tweet görüntülenme/takipçi ve yeni takipçi",
+  "beklenen": "günde ≥2 alıntı, medyan sistem tweetinin 1,5x",
+  "kaynak": "deneme",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 18,
+  "tarih": "2026-11-30",
+  "ad": "Enes tweetlerinden öğrenme",
+  "tur": "içerik",
+  "olcut": "sistem tweeti medyan görüntülenme/takipçi oranı",
+  "beklenen": "%17'den %20'ye",
+  "kaynak": "deneme",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 19,
+  "tarih": "2026-11-30",
+  "ad": "İlk saat ölçümü",
+  "tur": "zamanlama",
+  "olcut": "aynı gün tür ayarı sayısı ve günlük toplam görüntülenme",
+  "beklenen": "+%10",
+  "kaynak": "deneme",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 20,
+  "tarih": "2026-11-30",
+  "ad": "Yanıt cevapları",
+  "tur": "algoritma",
+  "olcut": "yanıt alan tweetlerin görüntülenmesi",
+  "beklenen": "+%20",
+  "kaynak": "deneme",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 21,
+  "tarih": "2026-11-30",
+  "ad": "Güncellik kuralı 126",
+  "tur": "kalite",
+  "olcut": "eski bilgiyle atılan tweet sayısı",
+  "beklenen": "0",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]
