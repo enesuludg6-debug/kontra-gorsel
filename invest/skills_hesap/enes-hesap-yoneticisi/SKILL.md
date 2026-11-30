@@ -18,7 +18,7 @@ Link kopyalayarak paylaşım 20, yanıt 5 (+15 karşılıklı takip), alıntı 5
 ## 3. Günlük döngü
 1. Sabah: `python3 invest/yonetici_plan.py` -> hedef sayı, en iyi saatler, öncelikli/azaltılacak türler, alıntı sayısı, aralık (veriden; hacim kovası günlük toplamı ve tweet başı medyanı birlikte en yüksek olan, %20 komşu kova keşfi). Enes'e 1 satır.
 2. Her tur: `python3 invest/gun_ozet.py` (PLAN satırı dahil). Planın gerisindeysen iyi aday varsa at, ilerideysen yalnız son dakika. Konu: önce son dakika, sonra planın öncelikli türleri, sonra keşif; 'azalt' türleri yalnız olağanüstüyse.
-3. Zamanlama: Buffer customScheduled, en iyi saatlere yay, plan aralığı (en az 20 dk).
+3. Zamanlama: Buffer customScheduled, en iyi saatlere yay; sabit aralık yok (Enes 30.11), toplu turda 2-3 tweet 60-90 dk içine yayılır.
 4. Alıntı tweet: günde plan kadar. Son 6 saatte patlayan konsepte uygun büyük finans postu (WebSearch allowed_domains x.com, URL'deki /status/<ID>); Buffer create_post metadata.twitter.retweet.id = <ID>, text = 1-3 cümle Türkçe yorum (rakam + hüküm). Aynı hesap günde en çok 1.
 5. Keşif: günde en az 1 tweet yeni tür/saat/biçim, konuya [KESIF]; 7 günde ölç.
 6. Gece: DONGU özeti, Enes'e en çok 2 satır.
