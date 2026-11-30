@@ -46,11 +46,12 @@ G = {
 def sonraki(k, simdi=None):
     ad, tur, saat, ek = G[k]; s = simdi or dt.datetime.now(TZ)
     if tur == "coklu":
+        A = []
         for i in range(0, 3):
             g = (s + dt.timedelta(days=i)).date()
             for sa in ek:
-                h, m = map(int, sa.split(":")); t = dt.datetime(g.year, g.month, g.day, h, m, tzinfo=TZ)
-                if t > s + dt.timedelta(minutes=2): return t
+                h, m = map(int, sa.split(":")); A.append(dt.datetime(g.year, g.month, g.day, h, m, tzinfo=TZ))
+        return min(t for t in A if t > s + dt.timedelta(minutes=2))
     h, m = map(int, saat.split(":"))
     for i in range(0, 400):
         g = (s + dt.timedelta(days=i)).date(); t = dt.datetime(g.year, g.month, g.day, h, m, tzinfo=TZ)
