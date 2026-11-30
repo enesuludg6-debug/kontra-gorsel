@@ -13,7 +13,7 @@ hata = []
 for n, c in uz:
     if n > 28: hata.append(f"çok uzun cümle ({n} kelime): '{c[:60]}...' -> böl, Enes kısa konuşur")
 if uz and sum(n for n, _ in uz) / len(uz) > 18: hata.append(f"cümle ortalaması {sum(n for n,_ in uz)/len(uz):.1f} kelime > 18 -> kısalt")
-RAPOR = r"söz konusu|ilgili olarak|bu bağlamda|dikkat çekici|önemle|mevcut durumda|bu çerçevede|göz önünde bulundur|altını çiz|belirtmek gerek|ifade etmek gerek|kayda değer|nitelendir|yadsınamaz|şüphesiz ki|bir yandan .* öte yandan"
+RAPOR = r"söz konusu|ilgili olarak|bu bağlamda|dikkat çekici|(?<!\w)önemle|mevcut durumda|bu çerçevede|göz önünde bulundur|altını çiz|belirtmek gerek|ifade etmek gerek|kayda değer|nitelendir|yadsınamaz|şüphesiz ki|bir yandan .* öte yandan"
 for m in set(re.findall(RAPOR, t.lower())): hata.append(f"rapor dili: '{m}' -> Enes böyle konuşmaz")
 print("SES TEMIZ" if not hata else "SES HATA (kural 102) -> Enes sesiyle yeniden yaz:\n  - " + "\n  - ".join(hata))
 sys.exit(1 if hata else 0)
