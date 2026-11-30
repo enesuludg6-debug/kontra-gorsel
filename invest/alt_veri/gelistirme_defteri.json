@@ -334,5 +334,29 @@
   "olcum": "2026-12-07",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 29,
+  "tarih": "2026-11-30",
+  "ad": "Günlük tutan/tutmayan düzenlemesi",
+  "tur": "süreç",
+  "olcut": "haftalık medyan görüntülenme eğilimi",
+  "beklenen": "haftadan haftaya +%10",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 30,
+  "tarih": "2026-11-30",
+  "ad": "Uzunluk konuya göre",
+  "tur": "içerik",
+  "olcut": "uzunluk kararı etiketli tweetlerin medyanı",
+  "beklenen": "+%10",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

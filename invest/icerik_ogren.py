@@ -45,6 +45,29 @@ elif a[0] == "basarisiz":
     for r in sorted(S, key=lambda r: r["_g"])[:5]:
         neden = [f"{k}={v} (medyan {st.median(by[k][v]):.0f})" for k, v in (("tur", r["tur"]), ("saat", r["saat"][:2]), ("duzen", r.get("duzen", "?"))) if len(by[k][v]) >= 3 and st.median(by[k][v]) < m * 0.8]
         print(f"- {int(r['_g'])} | {r['tarih']} {r['saat']} {r['tur']} | {ilk_satir(r)[:70]} | {'; '.join(neden) or 'tür/saat/düzen normal -> konu veya ilk satır'}")
+elif a[0] == "gunluk":
+    # 30.11 Enes 20:41: tutan/tutmayan kontrolü HER GÜN -> perfogren bu çıktıyla aynı gün ayar yapar
+    n = dt.datetime.now(TZ); gun = 3
+    while True:
+        son = [r for r in R if n - r["_t"] <= dt.timedelta(days=gun)]
+        if len(son) >= 20 or gun >= 7: break
+        gun += 1
+    ref = [r for r in R if n - r["_t"] <= dt.timedelta(days=14)]
+    m = st.median([r["_g"] for r in ref]) if ref else 1
+    print(f"GÜNLÜK DÜZENLEME: son {gun} gün {len(son)} olgun tweet, 14 gün medyan {m:.0f}")
+    def grup(ad, f):
+        G = defaultdict(list)
+        for r in son:
+            for k in f(r): G[k].append(r["_g"])
+        for k, v in sorted(G.items(), key=lambda x: -st.median(x[1])):
+            if len(v) < 3: continue
+            o = st.median(v) / m
+            karar = "ÇOĞALT" if o >= 1.4 else ("AZALT" if o <= 0.7 else "tut")
+            print(f"  {ad:6} {k:14} n={len(v):2} medyan {st.median(v):5.0f} ({o:.2f}x) -> {karar}")
+    grup("tür", lambda r: [r["tur"].replace("*", "")])
+    grup("saat", lambda r: [r["saat"][:2]])
+    grup("düzen", lambda r: [r.get("duzen", "?")])
+    grup("etiket", lambda r: [e for e in ("KESIF", "ZINCIR", "ACILIS", "YENIDEN", "bosluk", "merak", "UZUN") if e.lower() in (r.get("konu", "") + r.get("tur", "")).lower()])
 elif a[0] == "uzunluk":
     import json
     K = json.load(open(os.path.join(D, "kalite_defteri.json")))

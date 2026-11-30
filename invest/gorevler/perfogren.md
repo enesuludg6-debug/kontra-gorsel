@@ -26,3 +26,8 @@ KURAL 58 GÜNLÜK KOTA (Enes 20.11 10:04 "tüm mecraların hepsinden günlük to
 - KURAL 107 PAZAR: Enes favorisi 4 hesabın (X_NABIZ.md) haftanın en çok görüntülenen 1er tweeti -> hangi format tuttu -> DERSLER.md 1 satır. KURAL 101 (27.11): PAZAR günleri SES_ORNEKLERI.md'yi yenile: performans_veri.csv'de kaynak=enes en çok görüntülenen 15 tweetten portföy güncellemesi/grup duyurusu/link-only olmayanları seç, metinlerini Buffer get_post ile al, ÖRNEKLER bölümünü güncelle (tam metin kopyalanmaz, en fazla 2-3 cümle), ses özelliklerini gerekirse düzelt.
 
 - (30.11) Metrikler işlendikten sonra `python3 invest/icerik_ogren.py hook 20` (hook kütüphanesi güncellenir, commit).
+
+- (30.11 Enes 20:41 'her gün kontrol et, ona göre düzenle') GÜNLÜK DÜZENLEME: `python3 invest/icerik_ogren.py gunluk` + `python3 invest/icerik_ogren.py basarisiz 3` + `python3 invest/gelistirme.py bekleyen`.
+  * ÇOĞALT (≥1,4x, n≥3) türü/saati/biçimi bugünkü planın öncelik listesine ekle, AZALT (≤0,7x, n≥3) olanı azalt listesine; DURUM.md İÇERİK AYARI'na 'GÜNLÜK GG.AA: ...' satırı (en çok 3 satır, eskisini değiştir).
+  * Aktif denemeler (gelistirme defteri) için ARA ÖLÇÜM: 5+ örnekte ≤0,6x ise erken durdur, ≥1,5x ise erken kalıcılaştır; diğerleri süresini doldurur.
+  * Enes'e sabah planı satırında 1 cümle: 'dün tutan X, kesilen Y'.
