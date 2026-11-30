@@ -1,3 +1,4 @@
+# 30.11 KAPI SADELEŞTİRME (Enes onayı 20:31): kalıp/terim/kapanış dayatan 18 kural hata->uyarı. Engel kalanlar: yasak, doğruluk, tekrar/benzerlik, uzunluk, rakam sınırı, günlük tavan, ilk satır.
 #!/usr/bin/env python3
 """KURAL 61 — Analiz kalitesi standardı (Enes 23.11 20:08) mekanik kontrolü.
 Skill: enes-analiz-kalitesi (yoksa invest/skills/enes-analiz-kalitesi.md). Asıl metin: invest/taslak/kalite_standardi_asil.txt
@@ -288,28 +289,28 @@ def main():
     kalip = (a[a.index('--kalip') + 1].upper() if '--kalip' in a else '')
     if tur not in KALIP_MUAF:
         if not kalip:
-            hata.append('kural 63-B: --kalip A-N ver (A zincir, B o zaman/şimdi, C koşullu eşik, D değer hesabı, E tek kavram, F normalleştirme, G beklenti farkı, H birim ekonomisi, I nakit/sermaye, J değer zinciri, K tersine hesap, L akran kıyası, M tetikleyici takvimi, N kırılma noktası).')
+            uyari.append('kural 63-B: --kalip A-N ver (A zincir, B o zaman/şimdi, C koşullu eşik, D değer hesabı, E tek kavram, F normalleştirme, G beklenti farkı, H birim ekonomisi, I nakit/sermaye, J değer zinciri, K tersine hesap, L akran kıyası, M tetikleyici takvimi, N kırılma noktası).')
         else:
             for kk in [x for x in kalip.split('+') if x][:2]:
                 ok, msg = kalip_kontrol(kk, l, t)
-                if not ok: hata.append('kural 63-B: ' + msg)
+                if not ok: uyari.append('kural 63-B: ' + msg)
         if len(_sayilar(l)) < 2 and tur != 'EGITICI':
             hata.append('kural 63-B: rakamla konuş; en az 2 doğrulanmış rakam.')
     # 63-D (Enes 23.11 21:19 "14 kalıp = 14 tweette bir tekrar mı?"): birincil kalıp son 4 tweette, kalıp ikilisi son 12 tweette tekrar etmez; yapı imzası (paragraf sayısı, kısa satır/düz yazı, uzunluk bandı, açılış türü) son 3 tweetten biriyle aynı olamaz.
     if kalip:
         birincil = kalip.split('+')[0]
         if any(x.get('kalip', '').split('+')[0] == birincil for x in d[-4:]):
-            hata.append(f'kural 63-D: birincil kalıp {birincil} son 4 tweette kullanıldı; başka birincil kalıp seç (A-N) ya da bunu ikincil yap.')
+            uyari.append(f'kural 63-D: birincil kalıp {birincil} son 4 tweette kullanıldı; başka birincil kalıp seç (A-N) ya da bunu ikincil yap.')
         if '+' in kalip and any(x.get('kalip') == kalip for x in d[-12:]):
-            hata.append(f'kural 63-D: {kalip} ikilisi son 12 tweette kullanıldı.')
+            uyari.append(f'kural 63-D: {kalip} ikilisi son 12 tweette kullanıldı.')
     imza = yapi_imzasi(t)
     if any(x.get('imza') == imza for x in d[-3:]):
-        hata.append(f'kural 63-D: yapı imzası {imza} son 3 tweetten biriyle aynı; paragraf sayısını, satır biçimini (kısa satır/düz yazı), uzunluğu ya da açılış türünü (rakam/soru-olmayan çerçeve/isim/kavram) değiştir.')
+        uyari.append(f'kural 63-D: yapı imzası {imza} son 3 tweetten biriyle aynı; paragraf sayısını, satır biçimini (kısa satır/düz yazı), uzunluğu ya da açılış türünü (rakam/soru-olmayan çerçeve/isim/kavram) değiştir.')
     # KURAL 65 (Enes 23.11 22:03 "örnek tweetler senin yaptıklarından çok daha profesyonel, o derecede profesyonel şeyler istiyorum"): fiyat yüzdesi ve manşetin ötesinde en az bir İKİNCİ KATMAN veri
     if tur not in KALIP_MUAF and tur not in {'EGITICI', 'SONDAKIKA', 'HABER'}:
         ik = IKINCI_KATMAN + (r'|hacim|cci|rsi|macd|obv|bollinger|uyumsuzluk|haftalık ortalama|günlük ortalama' if tur == 'TEKNIK' else '')  # kural 108: teknik tweette ikinci katman = gösterge/hacim teyidi
         if not re.search(ik, l):
-            hata.append('kural 65: ikinci katman veri yok. Fiyat yüzdesi ve manşet yetmez; oynaklık yapısı (VIX vade eğrisi, VVIX, SKEW, VXN), örtük korelasyon, piyasa genişliği, açığa satış oranı, marj borcu, ETF/fon akışı, CFTC pozisyonu, analist tahmin revizyonu, ertelenmiş gelir/RPO, serbest nakit akışı, yatırım harcamasının gelire oranı, hisse sayısı/seyrelme, birleşme farkı, piyasa değeri/kâr ya da satış katı gibi bir veri ekle (2 kaynak ya da kendi hesabın).')
+            uyari.append('kural 65: ikinci katman veri yok. Fiyat yüzdesi ve manşet yetmez; oynaklık yapısı (VIX vade eğrisi, VVIX, SKEW, VXN), örtük korelasyon, piyasa genişliği, açığa satış oranı, marj borcu, ETF/fon akışı, CFTC pozisyonu, analist tahmin revizyonu, ertelenmiş gelir/RPO, serbest nakit akışı, yatırım harcamasının gelire oranı, hisse sayısı/seyrelme, birleşme farkı, piyasa değeri/kâr ya da satış katı gibi bir veri ekle (2 kaynak ya da kendi hesabın).')
     # 7a) KURAL 63: ham jargon ve derin analiz günlük sınırı
     hj = [re.search(k, l).group(0) for k in HAM_JARGON if re.search(k, l)]
     if hj: hata.append(f'kural 63: ham İngilizce jargon {hj}: terimi yazma, ne yaptığını gündelik Türkçeyle anlat (ör. "piyasa yapıcılar riskten korunmak için vadeli satıyor").')
@@ -346,11 +347,11 @@ def main():
         for ad in f.get('k89_hazir', []):
             pen = K89_HAZIR[ad][1]
             if any(ad in x.get('k89_hazir', []) for x in d[-pen:]):
-                hata.append(f'kural 89-B: hazır cümle ailesi "{ad}" son {pen} tweette kullanıldı; aynı fikri başka biçimde söyle ya da bu öğeyi bu tweette hiç kullanma.')
+                uyari.append(f'kural 89-B: hazır cümle ailesi "{ad}" son {pen} tweette kullanıldı; aynı fikri başka biçimde söyle ya da bu öğeyi bu tweette hiç kullanma.')
         if len(f.get('k89', [])) >= 3 and any(x.get('k89') == f['k89'] for x in d[-4:]):
-            hata.append(f'kural 89-B: öğe sırası {"→".join(f["k89"])} son 4 tweetten biriyle aynı; sırayı değiştir (ör. eşikle ya da pozisyonlanmayla aç) ya da öğelerden birini çıkar.')
+            uyari.append(f'kural 89-B: öğe sırası {"→".join(f["k89"])} son 4 tweetten biriyle aynı; sırayı değiştir (ör. eşikle ya da pozisyonlanmayla aç) ya da öğelerden birini çıkar.')
         if f.get('k89_son') and [x.get('k89_son') for x in d[-2:]].count(f['k89_son']) >= 1:
-            hata.append(f'kural 89-B: kapanış türü "{f["k89_son"]}" bir önceki 2 tweetten birinde de kapanıştı; başka öğeyle bitir (katalizör tarihi, pozisyonlanma, ikinci derece etki, düz olgu).')
+            uyari.append(f'kural 89-B: kapanış türü "{f["k89_son"]}" bir önceki 2 tweetten birinde de kapanıştı; başka öğeyle bitir (katalizör tarihi, pozisyonlanma, ikinci derece etki, düz olgu).')
     # 7b) KURAL 62 piyasa jargonu sıklığı
     jg = f['jargon']
     for k, n in jg.items():
@@ -358,7 +359,7 @@ def main():
         son6 = [x for x in d[-6:] if k in x.get('jargon', {})]
         pencere = 5 if k == 'izleme kapanışı' else 6
         sonN = [x for x in d[-pencere:] if k in x.get('jargon', {})]
-        if sonN: hata.append(f'kural 62/64-B: "{k}" ailesi son {pencere} tweette {len(sonN)} kez geçti: bu tweette kullanma. Kapanışı "ben şunu izleyeceğim" ile değil, verinin vardığı sonuçla bitir.')
+        if sonN: uyari.append(f'kural 62/64-B: "{k}" ailesi son {pencere} tweette {len(sonN)} kez geçti: bu tweette kullanma. Kapanışı "ben şunu izleyeceğim" ile değil, verinin vardığı sonuçla bitir.')
     if len(jg) > 5:  # kural 113-D 3->5; kural 113 (Enes 28.11 19:26 'çok çok profesyonel borsacı'): 1 -> 3
         hata.append(f'kural 62/113: bir tweette 3ten fazla piyasa jargonu {sorted(jg)}: en çok 5, her biri doğru yerde.')
     # 8) Tekrar (bölüm 8): son tweetlerle aynı tarihsel örnek / açılış / kapanış / terim seti
@@ -380,26 +381,26 @@ def main():
         n_pro = sum(1 for r_ in PRO113 if re.search(r_, _l))
         _deger = re.search(r'konsens|beklenti|f/k|çarpan|katı|iskonto|prim|değerleme|revizyon|marj|nakit akış|fiyatl', _l)
         _risk = re.search(r'bozar|bozulur|eşik|seviye|destek|direnç|kapanış|risk|asimetri|stop|geçersiz|m[ae]d[ıiuü]kç[ae]|görüşümü değiştir|aşağı dönerse|düşürülürse|gerilerse|indirirse|kesilirse|daralırsa|altında kalırsa', _l)
-        if not _deger: hata.append('kural 113-C: değerleme/beklenti çapası yok (çarpan, konsensüs, revizyon, iskonto, marj, fiyatlanan).')
-        if not _risk: hata.append('kural 113-C: risk/eşik çapası yok (tezi bozan seviye, kapanış teyidi, destek/direnç).')
+        if not _deger: uyari.append('kural 113-C: değerleme/beklenti çapası yok (çarpan, konsensüs, revizyon, iskonto, marj, fiyatlanan).')
+        if not _risk: uyari.append('kural 113-C: risk/eşik çapası yok (tezi bozan seviye, kapanış teyidi, destek/direnç).')
         # KURAL 113-D (Enes 19:33 'olmaz, daha da prof'): kıyas çapası + farklı görüş + amatör dil yasağı
         if not re.search(r'ortalama|akran|endekse göre|endeksin|s&p 500|nasdaq|tarihsel|yüzdelik|en düşük|en yüksek|\d{4}.den beri|beri|rakip|sektör|konsensüs', _l):
-            hata.append('kural 113-D: kıyas çapası yok (endeks, akran, tarihsel ortalama/yüzdelik, konsensüs). Rakamı bir ölçüte bağla.')
+            uyari.append('kural 113-D: kıyas çapası yok (endeks, akran, tarihsel ortalama/yüzdelik, konsensüs). Rakamı bir ölçüte bağla.')
         _amator = re.findall(r'\b(güzel|harika|müthiş|uçtu|uçuyor|çakıldı|patladı|roket|fırsat|kaçırma|bomba|efsane|gerçek alım|alım gerçek|süper|inanılmaz|resmen)\b', _l)
-        if _amator: hata.append(f'kural 113-D: amatör ifade {sorted(set(_amator))}: kurumsal karşılığını yaz (ör. fırsat -> asimetrik risk/ödül, uçtu -> %X prim, alım gerçek -> hacim teyitli).')
+        if _amator: uyari.append(f'kural 113-D: amatör ifade {sorted(set(_amator))}: kurumsal karşılığını yaz (ör. fırsat -> asimetrik risk/ödül, uçtu -> %X prim, alım gerçek -> hacim teyitli).')
         if not re.search(r'piyasa|fiyatl|konsensüs|beklenti|herkes|ortak görüş|pozisyonlanma', _l) or not re.search(r'\bben\b|benim|bence', _l):
-            hata.append('kural 113-D (122-B ile): görüşünü gerekçesiyle düz yaz (ör. "capex rehberi kesilmedikçe bu düşüşün temelde karşılığı yok"). "Piyasa bunu X diye fiyatlıyor, ben aynı fikirde değilim" kurgusu YASAK, bu uyarıyı o kalıpla kapatma.')
+            uyari.append('kural 113-D (122-B ile): görüşünü gerekçesiyle düz yaz (ör. "capex rehberi kesilmedikçe bu düşüşün temelde karşılığı yok"). "Piyasa bunu X diye fiyatlıyor, ben aynı fikirde değilim" kurgusu YASAK, bu uyarıyı o kalıpla kapatma.')
         # KURAL 113-E (Enes 19:35 'daha da prof'): kurumsal veri derinliği (fiyat dışı, rakamlı metrik) + senaryo
         if not re.search(r'\d[\d,\.]*\s*(kat\b|katı|x\b|baz puan)|(marj|f/k|konsensüs|revizyon|nakit akış|rehber|beklenti|ima edilen|eps|hisse başı)[^.\n]{0,50}\d', _l):
-            hata.append('kural 113-E: fiyat dışı kurumsal metrik yok: rakamıyla çarpan (x kat), marj, konsensüs/beklenti, revizyon, rehber, EPS ya da opsiyon ima edilen hareket ekle.')
+            uyari.append('kural 113-E: fiyat dışı kurumsal metrik yok: rakamıyla çarpan (x kat), marj, konsensüs/beklenti, revizyon, rehber, EPS ya da opsiyon ima edilen hareket ekle.')
         if not ((re.search(r'üstü|üstünde|aşarsa|geçerse', _l) and re.search(r'altı|altında|kırılırsa|kaybederse|bozar', _l)) or re.search(r'(revizyon|tahmin|rehber|marj|sipariş|talep|gelir)\w*[^.\n]{0,40}(dönerse|düşürülürse|gerilerse|indirirse|kesilirse|daralırsa|yükselirse|artarsa)', _l)):
             uyari.append('kural 113-E/116 (30.11 Enes: kalıp kapanış yasak, artık yalnız uyarı): TA tweetinde iki yönlü seviye iyi olur; diğerlerinde zorunlu değil. Koşul cümlesi yazacaksan düz anlat, "haklı bulurum / görüşüm değişir" yok.')
         # KURAL 113-F (Enes 19:40 'terimler hem prof hem anlaşılır'): en ağır terim aynı cümlede sade Türkçeyle açılır
         if re.search(r'f/k|ileri çarpan|konsensüs|revizyon|asimetri|ima edilen|pozisyonlanma|baz puan|rehber', _l) and not re.search(r'\byani\b|demek|\(|anlamına|diye bilinen|olarak bilinen', _l):
-            hata.append('kural 113-F: profesyonel terim var ama açıklaması yok: en ağır terimi aynı cümlede "yani ..." ile sade Türkçe aç (ör. ileri F/K, yani fiyatın gelecek yıl beklenen kâra oranı).')
+            uyari.append('kural 113-F: profesyonel terim var ama açıklaması yok: en ağır terimi aynı cümlede "yani ..." ile sade Türkçe aç (ör. ileri F/K, yani fiyatın gelecek yıl beklenen kâra oranı).')
         # KURAL 116 (Enes 28.11 20:36): seviyede 'eklerim/çıkarırım' gibi işlem fiili yok; teknik yalnız TA tweetinde
         if re.search(r'\b(eklerim|eklerdim|çıkarırım|alırım|satarım|alıcı olurum|satıcı olurum|kenarda kalırım|kenara çekilirim|pozisyonu? (büyütürüm|küçültürüm|azaltırım|artırırım)|kâr alırım|stop olurum)\b', _l):
-            hata.append('kural 116: işlem fiili (eklerim, çıkarırım, alıcı olurum, kenara çekilirim...) yok; görüşü ve koşulu söyle, işlem bildirme.')
+            uyari.append('kural 116: işlem fiili (eklerim, çıkarırım, alıcı olurum, kenara çekilirim...) yok; görüşü ve koşulu söyle, işlem bildirme.')
         if tur not in {'TEKNIK', 'TA-STIL', 'AKIS'}:
             _tek = re.findall(r'(\d+\s*günlük ortalama|hareketli ortalama|\bdestek\b|\bdirenç\b|kırılırsa|kırılım|trend çizgisi|haftalık kapanış|\bkapanış(ı)? (gelirse|gelmezse)|\büstü kapanış|\brsi\b|\bmacd\b|\bfibonacci\b|\bdip(in)? (altı|kırıl)|üstüne çıkarsa|altına inerse)', _l)
             if _tek: hata.append(f'kural 116: teknik analiz öğesi {sorted(set(x if isinstance(x,str) else x[0] for x in _tek))} yalnız TA tweetlerinde (tur TEKNIK); bu tweette temel tetikleyici kullan (tahmin revizyonu, rehber, marj, sipariş).')
