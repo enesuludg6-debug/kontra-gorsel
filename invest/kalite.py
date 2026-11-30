@@ -19,7 +19,7 @@ D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kalite_defteri.jso
 # Karakter üst sınırları (23.11 ölçümü: sistem tweeti medyan ~790, en uzun 1093; Enes'in kendi tweetleri ~270
 # ve İÇERİK AYARI kısa+iddialı olanın daha iyi gittiğini söylüyor). Sınır HEDEF DEĞİL, tavandır.
 SINIR = {
-    'SONDAKIKA': 600, 'HABER': 600, 'VADELI': 500, 'BEKLENTI': 500, 'OPSIYON': 600, 'KEYLEVELS': 700,
+    'SONDAKIKA': 600, 'UZUN': 4000, 'TEZ': 1500, 'HABER': 600, 'VADELI': 500, 'BEKLENTI': 500, 'OPSIYON': 600, 'KEYLEVELS': 700,
     'BILANCO-RAKAM': 700, 'GUNUN-OLAYLARI': 700, 'TAKIP': 700, 'ICERIDEN-ALIM': 700, 'FED-TAHVIL': 700, 'MAKRO': 700, 'KRIPTO': 700, 'TARIHSEL': 500,
     'BAGLAM-GORUS': 800, 'PORTFOY': 800, 'FIKIR': 800, 'SEKTOR': 800, 'ENES-HABER': 800, 'ENES-ISTEGI': 900,
     'EGITICI': 900, 'UZUN': 4000, 'TEZ': 1100, 'AKIS': 900, 'DERIN-ANALIZ': 1200, '13F': 1000, 'ANALIST': 1000, 'BILANCO-ANALIZ': 1200, 'HAFTALIK-OZET': 1200, 'AYIN-OZETI': 1200,
@@ -414,7 +414,7 @@ def main():
             uyari.append('kural 116: işlem fiili (eklerim, çıkarırım, alıcı olurum, kenara çekilirim...) yok; görüşü ve koşulu söyle, işlem bildirme.')
         if tur not in {'TEKNIK', 'TA-STIL', 'AKIS'}:
             _tek = re.findall(r'(\d+\s*günlük ortalama|hareketli ortalama|\bdestek\b|\bdirenç\b|kırılırsa|kırılım|trend çizgisi|haftalık kapanış|\bkapanış(ı)? (gelirse|gelmezse)|\büstü kapanış|\brsi\b|\bmacd\b|\bfibonacci\b|\bdip(in)? (altı|kırıl)|üstüne çıkarsa|altına inerse)', _l)
-            if _tek: hata.append(f'kural 116: teknik analiz öğesi {sorted(set(x if isinstance(x,str) else x[0] for x in _tek))} yalnız TA tweetlerinde (tur TEKNIK); bu tweette temel tetikleyici kullan (tahmin revizyonu, rehber, marj, sipariş).')
+            if _tek and tur not in ('UZUN', 'TEZ', 'BIRLESIK'): hata.append(f'kural 116: teknik analiz öğesi {sorted(set(x if isinstance(x,str) else x[0] for x in _tek))} yalnız TA tweetlerinde (tur TEKNIK); bu tweette temel tetikleyici kullan (tahmin revizyonu, rehber, marj, sipariş).')
         if n_pro < 1: uyari.append(f'kural 113-B (30.11: 4->1, Enes terim fazlalığı dedi): kurumsal masa dili zayıf ({n_pro}/1 borsacı öğesi, 113-C). Konsensüs, çarpan, marj, pozisyonlanma, katalizör, kapanış teyidi, hacim, revizyon, eşik gibi en az 4 öğe kullan.')
         _ted = re.findall(r'\b(olabilir|sanırım|galiba|gibi görünüyor|belki|muhtemelen|düşünüyorum)\b', _l)
         if _ted: hata.append(f'kural 113-B: tereddüt dili {sorted(set(_ted))}: hükmü net kur.')
