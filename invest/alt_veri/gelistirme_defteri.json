@@ -382,5 +382,29 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 33,
+  "tarih": "2026-11-30",
+  "ad": "Hareket radarı",
+  "tur": "içerik",
+  "olcut": "radar adaylı tweetlerin medyanı vs genel",
+  "beklenen": "+%20",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 34,
+  "tarih": "2026-11-30",
+  "ad": "Bilanço haftası planı",
+  "tur": "içerik",
+  "olcut": "bilanço tweetlerinin zamanında atılma oranı ve medyanı",
+  "beklenen": "zamanında %100",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]
