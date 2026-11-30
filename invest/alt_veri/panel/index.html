@@ -1,0 +1,120 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.ep-wrap{display:flex;flex-direction:column;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.ep-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.ep-lead{color:var(--color-fg-muted);font-size:var(--cds-font-size-body);margin:0}
+.ep-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.ep-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.ep-card h3{margin:0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.ep-big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin-top:var(--cds-gap-xs);min-height:1.2em}
+.ep-sec h2{font-size:var(--cds-font-size-heading);margin:0 0 var(--cds-gap-sm) 0;font-weight:var(--cds-font-weight-medium)}
+.ep-chart{position:relative;min-height:220px}
+.ep-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);color:var(--color-fg)}
+.ep-chart .tick text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.ep-chart .domain,.ep-chart .tick line{stroke:var(--cds-chart-axis)}
+.ep-tablewrap{overflow-x:auto}
+.ep-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption)}
+.ep-table th,.ep-table td{text-align:left;padding:var(--cds-pad-xs) var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.ep-table th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.ep-num{font-variant-numeric:tabular-nums;text-align:right}
+.ep-msg{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+</style>
+<div class="ep-wrap">
+  <header id="baslik">
+    <h1 class="ep-title">EnesInvestUS Paneli</h1>
+    <p class="ep-lead">Bugün <b data-draw="lead-n" data-source="ozet" data-field="bugun_tweet" data-row="0" class="dash-skeleton">—</b> sistem tweeti atıldı ya da zamanlandı. Son 14 günde günlük medyan görüntülenme <b data-draw="lead-m" data-source="ozet" data-field="medyan14" data-row="0" class="dash-skeleton">—</b>.</p>
+  </header>
+  <div class="ep-cards" id="kartlar">
+    <div class="ep-card" id="kart-bugun"><h3>Bugün sistem tweeti</h3><div class="ep-big dash-skeleton" data-draw="k-bugun" data-source="ozet" data-field="bugun_tweet" data-row="0">—</div></div>
+    <div class="ep-card" id="kart-medyan"><h3>Medyan görüntülenme, son 14 gün</h3><div class="ep-big dash-skeleton" data-draw="k-medyan" data-source="ozet" data-field="medyan14" data-row="0">—</div></div>
+    <div class="ep-card" id="kart-deney"><h3>Ölçüm bekleyen deney</h3><div class="ep-big dash-skeleton" data-draw="k-deney" data-source="ozet" data-field="bekleyen_deney" data-row="0">—</div></div>
+  </div>
+  <section class="ep-sec" id="grafik">
+    <h2>Günlük medyan görüntülenme, son 14 gün</h2>
+    <div class="ep-chart" data-draw="grafik" data-source="gunluk"></div>
+  </section>
+  <section class="ep-sec" id="bugun-tablo">
+    <h2>Bugünün tweetleri</h2>
+    <div class="ep-tablewrap">
+      <table class="ep-table" data-source="bugun" data-row-key="saat,konu">
+        <thead><tr><th data-field="saat">Saat</th><th data-field="tur">Tür</th><th data-field="konu">Konu</th><th data-field="gorsel">Görsel</th><th data-field="goruntulenme" class="ep-num">Görüntülenme</th></tr></thead>
+        <tbody data-draw="bugun-satir"></tbody>
+      </table>
+    </div>
+  </section>
+  <section class="ep-sec" id="deney-tablo">
+    <h2>Süren deneyler</h2>
+    <div class="ep-tablewrap">
+      <table class="ep-table" data-source="deneyler" data-row-key="id">
+        <thead><tr><th data-field="degisiklik">Değişiklik</th><th data-field="beklenen">Beklenen</th><th data-field="olcum_gunu">Ölçüm günü</th><th data-field="sonuc">Sonuç</th></tr></thead>
+        <tbody data-draw="deney-satir"></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+<script>
+dash.calc('ozet', {
+  inputs: ['gunluk', 'bugun', 'deneyler'],
+  title: 'Özet sayılar',
+  description: 'Bugünkü tweet sayısı, 14 günlük günlük medyanların medyanı, bekleyen deney sayısı.',
+  fn: (gunluk, bugun, deneyler) => {
+    const m = gunluk.map((r) => +r.medyan_goruntulenme).filter((v) => v > 0);
+    return [{
+      bugun_tweet: bugun.length,
+      medyan14: m.length ? Math.round(d3.median(m)) : null,
+      bekleyen_deney: deneyler.filter((r) => r.sonuc === 'bekliyor').length,
+    }];
+  },
+});
+const fmt = (v) => (v == null ? '—' : d3.format(',')(v).replace(/,/g, '.'));
+function tekDeger(name, field) {
+  dash.draw(name, (el) => {
+    const o = dash.data('ozet');
+    if (o.status !== 'loading') el.classList.remove('dash-skeleton');
+    el.textContent = o.status === 'ok' && o.data && o.data[0] ? fmt(o.data[0][field]) : '—';
+  });
+}
+tekDeger('lead-n', 'bugun_tweet'); tekDeger('lead-m', 'medyan14');
+tekDeger('k-bugun', 'bugun_tweet'); tekDeger('k-medyan', 'medyan14'); tekDeger('k-deney', 'bekleyen_deney');
+</script>
+<script>
+dash.draw('grafik', (el) => {
+  const g = dash.data('gunluk');
+  el.replaceChildren();
+  if (g.status === 'error') { const p = document.createElement('p'); p.className = 'ep-msg'; p.textContent = 'Grafik verisi yüklenemedi.'; el.append(p); return; }
+  if (g.status !== 'ok') { el.textContent = '—'; return; }
+  const rows = g.data.filter((r) => r.medyan_goruntulenme != null).map((r) => ({ t: new Date(r.tarih + 'T00:00:00Z'), v: +r.medyan_goruntulenme, n: +r.tweet }));
+  if (!rows.length) { const p = document.createElement('p'); p.className = 'ep-msg'; p.textContent = 'Henüz ölçülmüş gün yok.'; el.append(p); return; }
+  const W = el.clientWidth || 360, H = 220, m = { t: 12, r: 12, b: 26, l: 44 };
+  const x = d3.scaleUtc().domain(d3.extent(rows, (d) => d.t)).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain([0, d3.max(rows, (d) => d.v) * 1.15]).nice().range([H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Son 14 günün günlük medyan görüntülenme çizgisi');
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 90))).tickFormat(d3.utcFormat('%d.%m')));
+  svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4));
+  svg.append('path').datum(rows).attr('fill', 'none').style('stroke', dash.colors[0]).attr('stroke-width', 2).attr('d', d3.line().x((d) => x(d.t)).y((d) => y(d.v)));
+  const tip = document.createElement('div'); tip.className = 'ep-tip'; tip.hidden = true; el.append(tip);
+  svg.selectAll('circle').data(rows).join('circle').attr('cx', (d) => x(d.t)).attr('cy', (d) => y(d.v)).attr('r', 4).style('fill', dash.colors[0])
+    .on('pointerenter', (ev, d) => { tip.hidden = false; tip.textContent = `${d3.utcFormat('%d.%m')(d.t)}: medyan ${fmt(d.v)}, ${d.n} tweet`; tip.style.left = Math.min(x(d.t), W - 170) + 'px'; tip.style.top = Math.max(0, y(d.v) - 36) + 'px'; })
+    .on('pointerleave', () => { tip.hidden = true; });
+});
+function tablo(name, id, cols, numCols) {
+  dash.draw(name, (tb) => {
+    const d = dash.data(id);
+    tb.replaceChildren();
+    if (d.status !== 'ok') {
+      const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = cols.length; td.className = 'ep-msg';
+      td.textContent = d.status === 'error' ? 'Veri yüklenemedi.' : '—'; tr.append(td); tb.append(tr); return;
+    }
+    if (!d.data.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = cols.length; td.className = 'ep-msg'; td.textContent = 'Kayıt yok.'; tr.append(td); tb.append(tr); return; }
+    for (const r of d.data) {
+      const tr = document.createElement('tr');
+      if (id === 'deneyler') tr.setAttribute('data-key', String(r.id));
+      for (const c of cols) { const td = document.createElement('td'); if (numCols.includes(c)) td.className = 'ep-num'; td.textContent = r[c] == null ? '—' : (numCols.includes(c) ? fmt(+r[c]) : String(r[c])); tr.append(td); }
+      tb.append(tr);
+    }
+  });
+}
+tablo('bugun-satir', 'bugun', ['saat', 'tur', 'konu', 'gorsel', 'goruntulenme'], ['goruntulenme']);
+tablo('deney-satir', 'deneyler', ['degisiklik', 'beklenen', 'olcum_gunu', 'sonuc'], []);
+</script>
