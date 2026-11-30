@@ -4,25 +4,6 @@
 "tarih": [],
 "terim": [],
 "acilis": "iddia",
-"kapanis": "bu ay abd borsası",
-"rekor": 0,
-"k89": [
-"pozisyon"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-o-cerceve",
-"kalip": "A",
-"tur": "EGITICI",
-"zaman": "26.11 21:47",
-"gun": "26.11",
-"uzunluk": 533
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
 "kapanis": "1 aralık akşamı atlas",
 "rekor": 0,
 "k89": [
@@ -1244,5 +1225,36 @@
 "gun": "29.11",
 "uzunluk": 322,
 "metin": "$PLTR haftayı %12 yükselişle kapattı, Kasım kaybını %6,5 civarına indirdi.\n\nAynı hafta $AVGO %10 civarı düştü.\n\nÇip tarafından çıkan paranın bir kısmı yazılıma geçiyor. Yazılım şirketleri donanım siparişine bağlı değil, gelirleri abonelikten geliyor, bu tür bir satış dalgasında yatırımcının sığındığı yer de orası oluyor."
+},
+{
+"jargon": {
+"iskonto": 1,
+"katalizör": 1,
+"konsensüs": 1,
+"belirsizlik": 1
+},
+"tarih": [],
+"terim": [
+"f/k",
+"katalizör",
+"konsensüs"
+],
+"acilis": "iddia",
+"kapanis": "bence bu iskonto fazla",
+"rekor": 0,
+"k89": [
+"fiyatlanan",
+"fark",
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-cerceve",
+"kalip": "D",
+"tur": "TUR-3011-2015",
+"zaman": "30.11 20:18",
+"gun": "30.11",
+"uzunluk": 482,
+"metin": "Bugün yapay zeka hisseleri toparlanıyor, $NVDA yerinden kıpırdamıyor.\n$COHR ve $CRWV %9 civarı yukarıda.\n\n$NVDA ileri F/K'da 12 civarında, yani fiyatı gelecek yılın beklenen kârının 12 katı. Yıllardır bu kadar ucuz olmadı. Konsensüs kâr tahmini aşağı dönmedi, son bilançoda büyüme rehberi yükseldi. Fiyatı tutan şey Huang sonrası yönetim belirsizliği.\n\nBence bu iskonto fazla. Katalizör şubat sonundaki bilanço, o güne 3 ay var. Rehber orada kesilirse bu düşük fiyatı haklı bulurum."
 }
 ]

@@ -341,3 +341,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 29.11 | 18:10 | UZUN | planlı Q10 (Enes: hak Pzt 08:00 yenilenir, önceden kur) | kartsiz | 6b0be9cbc7ca1e95efbad80e |
 | 29.11 | 19:00 | TEZ | planlı Q11 (Enes: hak Pzt 08:00 yenilenir, önceden kur) | kartsiz | 6b0be9e216ff01c0e50ffda9 |
 | 29.11 | 19:50 | BAGLAM | planlı Q12 (Enes: hak Pzt 08:00 yenilenir, önceden kur) | kartsiz | 6b0be9e2247644ad4c41ea22 |
+| 30.11 | 20:18 | SONDAKIKA | $NVDA ayrışma sepet toparlanırken yatay, ileri F/K 12 [merak radarı yok] | kartsiz | 6b0dafe1c338cfde970ead27 |
