@@ -29,7 +29,7 @@ FL0WG0D (Flow God), unusual_whales, CheddarFlow, FlowAlgo, Bullflow (bullflow), 
 2. Kontrat sade Türkçe: vade, kullanım fiyatı, put/call ne demek (113-F "yani"), kaç kontrat, hangi fiyattan, ask'tan mı (agresif alıcı), dayanağa uzaklık %.
 3. Benim yorumum: hedge mi yön bahsi mi, vade kısa mı, ne fiyatlanıyor; sonuç belliyse "ne oldu" (tuttu/tutmadı ikisi de yazılabilir, bu bir gözlem tweeti, Enes'in kendi yorumu değil). Kapanış 118 tek akış.
 - Al/sat tavsiyesi, "takip edin", hesap adı anma (Enes istemedikçe) YOK. Ekran görüntüsü kopyalanmaz (abone içeriği).
-- KART ZORUNLU (Enes 30.11 20:42 'buna da görsel koymamışsın'): her AKIS tweeti kendi kartımızla: kart4 'sutun' türü, akis_tara.py çıktısından kontratın son 10 gün hacim sütunları, bugünkü sütun vurgulu; alt satır prim, vade, kullanım fiyatı, ort. dolum; kaynak 'Yahoo opsiyon verisi, kendi hesabımız'. Kart yoksa tweet atılmaz.
+- KURAL 121-K KART ZORUNLU (Enes 30.11 20:42 'buna da görsel koymamışsın'): her AKIS tweeti kendi kartımızla: kart4 'sutun' türü, akis_tara.py çıktısından kontratın son 10 gün hacim sütunları, bugünkü sütun vurgulu; alt satır prim, vade, kullanım fiyatı, ort. dolum; kaynak 'Yahoo opsiyon verisi, kendi hesabımız'. Kart yoksa tweet atılmaz.
 - 116: kullanım fiyatı/vade AKIS tweetinde serbest (kalite.py AKIS istisnası); işlem fiili yine yasak.
 - 113/114/118 aynen.
 
