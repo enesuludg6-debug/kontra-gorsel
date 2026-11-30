@@ -44,7 +44,18 @@ G = {
  "nobetci":     ("Sabit: nöbetçi (akış kontrolü)", "coklu", None, ["13:30", "17:30", "21:30", "00:45"]),  # geliştirme 30.11
  "13f":         ("Sabit: 13F serisi başlangıcı 09:05", "yillik", "09:05", [(2, 15), (5, 16), (8, 15), (11, 15)]),
 }
+def _seyrek(k):  # kural 136-F: alt_veri/zincir_mod.json 'seyrek' -> iki dönemde bir
+    import json, os
+    try: return json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "alt_veri", "zincir_mod.json"))).get(k) == "seyrek"
+    except Exception: return False
 def sonraki(k, simdi=None):
+    t = _sonraki(k, simdi)
+    if t and _seyrek(k):
+        tur = G[k][1]
+        while (tur in ("gunluk", "hafta_ici", "seans_ertesi") and t.toordinal() % 2) or (tur in ("haftalik", "coklu") and t.isocalendar()[1] % 2):
+            t = _sonraki(k, t)
+    return t
+def _sonraki(k, simdi=None):
     ad, tur, saat, ek = G[k]; s = simdi or dt.datetime.now(TZ)
     if tur == "coklu":
         A = []

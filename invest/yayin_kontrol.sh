@@ -9,6 +9,7 @@ KALIP="$2" python3 yasak.py < "$T" | tail -5 | tee /tmp/yk_yasak.txt; grep -q "Y
 python3 kalite.py kontrol --tur "$1" --kalip "$2" < "$T" | tail -6 | tee /tmp/yk_kalite.txt; grep -q "KALITE HATA" /tmp/yk_kalite.txt && HATA=1
 python3 ses_kontrol.py < "$T" | tee /tmp/yk_ses.txt; grep -q "SES HATA" /tmp/yk_ses.txt && HATA=1
 python3 insan_puan.py < "$T" | tee /tmp/yk_insan.txt; grep -q "YENİDEN YAZ" /tmp/yk_insan.txt && HATA=1
+python3 rakam_kontrol.py < "$T" | tee /tmp/yk_rakam.txt; grep -q "HATA" /tmp/yk_rakam.txt && HATA=1   # kural 136-A/B
 O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
 echo "$O" | grep -q "ÜST SINIR DOLDU" && { echo "  günlük üst sınır doldu"; HATA=1; }
 # 30.11 Enes 20:28: tweetler arası sabit aralık kuralı kaldırıldı (5 dk da olur 1 saat de); karar tur yöneticisinde

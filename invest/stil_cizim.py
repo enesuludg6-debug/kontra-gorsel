@@ -150,6 +150,9 @@ def main(a):
     fig.text(0.985, 0.012, "ENES ULUDAĞ", color=INK, fontsize=11.5, fontweight="bold", ha="right", alpha=0.85)
     fig.subplots_adjust(left=0.02, right=0.93, top=0.9, bottom=0.05)
     out = arg(a, "--out", f"/tmp/stil_{t.strip('^')}.png"); fig.savefig(out, facecolor=BG, dpi=100)
+    try:
+        import kart3 as _K3; _K3.kart_rakam(fig, out)
+    except Exception: pass
     print("stil çizim:", out, "| kırılım mumu:", d.index[kirilim].date() if kirilim is not None else "yok")
 
 if __name__ == "__main__":

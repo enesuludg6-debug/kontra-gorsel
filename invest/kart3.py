@@ -101,7 +101,16 @@ def denetle(fig):
                 sorun.append(f"ÇAKIŞMA: '{kutular[i][1]}' ile '{kutular[j][1]}'")
     return sorun
 
+def kart_rakam(fig, out):  # kural 136-B: karttaki yazılar rakam_kontrol.py için
+    import json, time, matplotlib.text as mt
+    f = os.path.join(D, "alt_veri", "kart_rakam.json")
+    try: L = [x for x in json.load(open(f)) if time.time() - x["t"] < 6 * 3600]
+    except Exception: L = []
+    L.append({"t": time.time(), "out": str(out), "metin": [t.get_text() for t in fig.findobj(mt.Text) if t.get_text().strip()]})
+    os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(L[-20:], open(f, "w"), ensure_ascii=False)
+
 def kaydet(fig, out):
+    kart_rakam(fig, out)
     sorun = denetle(fig)
     rap = os.path.join(D, out) + ".denetim"
     if sorun:

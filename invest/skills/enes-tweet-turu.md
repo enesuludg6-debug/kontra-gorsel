@@ -809,3 +809,10 @@ Tur önce gorevler/tur_kisa.md + ornekler.md ile yazılır; kural değişikliği
 
 ## KURAL 116-B / 86-U (30.11)
 UZUN ve TEZ türünde teknik öğeler (ortalama, RSI, seviye) temel analizle birlikte kullanılabilir; UZUN uzunluk tavanı 4000 karakter.
+
+## KURAL 136-137 (30.11 22:22, Enes onayı)
+- Kapı rakamı kaynakta arar (alt_veri/arama_ozet.md, fiyat önbelleği, kart rakamları) ve kart-metin uyuşmazlığını durdurur.
+- İlk satır: iki açılış yaz, insan_puan ile seç.
+- Toplu tur: turda 2-3 tweet zamanla, sonraki tur 60-90 dk. Enes son 20 dk aktifse tur 30 dk ertelenir (`enes_aktif.py kontrol`).
+- Fiyat yalnız `python3 invest/fiyat.py`. Zayıf sabit zincir Pazar `zincir_karne.py uygula` ile seyrekleşir.
+- Enes'in onayladığı her şey aynı turda repoya (KURAL_DIZINI + görev + yetenek) yazılır; başka sohbet/hesap oradan uygular.

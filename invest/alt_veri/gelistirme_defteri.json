@@ -562,5 +562,89 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 48,
+  "tarih": "2026-11-30",
+  "ad": "Rakam-kaynak kapısı",
+  "tur": "doğruluk",
+  "olcut": "kaynaksız rakam hatası",
+  "beklenen": "0",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 49,
+  "tarih": "2026-11-30",
+  "ad": "Kart-metin kapısı",
+  "tur": "doğruluk",
+  "olcut": "kart-metin uyuşmazlığı",
+  "beklenen": "0",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 50,
+  "tarih": "2026-11-30",
+  "ad": "İki açılış",
+  "tur": "içerik",
+  "olcut": "ilk saat görüntülenme",
+  "beklenen": "≥1,15x",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 51,
+  "tarih": "2026-11-30",
+  "ad": "Toplu tur",
+  "tur": "kredi",
+  "olcut": "günlük tur sayısı",
+  "beklenen": "yarıya",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 52,
+  "tarih": "2026-11-30",
+  "ad": "Enes aktifken erteleme",
+  "tur": "kredi",
+  "olcut": "çift iş",
+  "beklenen": "0",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 53,
+  "tarih": "2026-11-30",
+  "ad": "Zincir seyreltme",
+  "tur": "kredi",
+  "olcut": "zayıf zincir görev sayısı",
+  "beklenen": "-%30",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 54,
+  "tarih": "2026-11-30",
+  "ad": "Fiyat önbelleği",
+  "tur": "kredi",
+  "olcut": "tekrar veri çekme",
+  "beklenen": "0",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

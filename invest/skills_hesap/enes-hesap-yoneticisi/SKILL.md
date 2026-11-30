@@ -58,3 +58,10 @@ Repo tek doğru kaynak; hesap hafızası ve hesap yetenekleri yeni hesapta yoktu
 
 ## KURAL 135 SÜREKLİLİK (30.11)
 Tek seferlik iş kurulunca `devir.py kaydet`; hesap devrinde `devir.py hazirla <YENI> --kilit` sonra listeyi kur, `devir.py dogrula`, `devir.py eski`. Gece özeti 01:30 (gorevler/gece.md): 48 saat kendi alıntı adayı ve değişen yetenek kartı.
+
+## KURAL 136-137 (30.11 22:22, Enes onayı)
+- Kapı rakamı kaynakta arar (alt_veri/arama_ozet.md, fiyat önbelleği, kart rakamları) ve kart-metin uyuşmazlığını durdurur.
+- İlk satır: iki açılış yaz, insan_puan ile seç.
+- Toplu tur: turda 2-3 tweet zamanla, sonraki tur 60-90 dk. Enes son 20 dk aktifse tur 30 dk ertelenir (`enes_aktif.py kontrol`).
+- Fiyat yalnız `python3 invest/fiyat.py`. Zayıf sabit zincir Pazar `zincir_karne.py uygula` ile seyrekleşir.
+- Enes'in onayladığı her şey aynı turda repoya (KURAL_DIZINI + görev + yetenek) yazılır; başka sohbet/hesap oradan uygular.

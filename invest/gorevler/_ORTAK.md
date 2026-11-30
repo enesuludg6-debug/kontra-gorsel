@@ -1,3 +1,4 @@
+> 30.11 KURAL 136: sabit görev tweet atınca `python3 invest/zincir_karne.py isaretle <sonraki.py anahtarı> <buffer_id>`. Fiyat verisi yalnız `python3 invest/fiyat.py`. Tweetteki her rakam alt_veri/arama_ozet.md'de kaynağıyla olmalı (kapı durdurur). Enes sohbette doğrudan iş isterse önce `python3 invest/enes_aktif.py`.
 > 30.11 SÜREKLİLİK: tek seferlik bir iş (sonuç takibi, cevap, bilanço, alıntı) send_later ile kurulunca HEMEN `python3 invest/devir.py kaydet "<ad>" "<at>" "<mesaj>"`. Hesap devrinde `devir.py hazirla <YENI> --kilit` + `devir.py dogrula`.
 
 > KURAL 124 (29.11): her görev önce invest/YONETICI.md okur; sabit görevin tweeti veriye göre zayıf türse (yonetici_plan.py 'azalt') tweet atılmaz, Enes'e tek satır özet yeter. Paylaşım Buffer'dan.

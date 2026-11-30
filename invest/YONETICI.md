@@ -99,3 +99,6 @@ Sabah kontrolü her gün senkron_kontrol.py çalıştırır; sorun varsa düzelt
 - ONAY: zincir (UZUN'un yarısı thread), açılış penceresi 16:30-18:30 yoğunlaştırma.
 - RED (tekrar önerme): bağımsız denetçi ajan, markalı sabit seriler, tutmayanlar dahil tahmin karnesi, sabitlenmiş tweet önerisi.
 - 20:31 onaylı: kapı sadeleştirme (yapıldı), alıntı rutini, Enes tweetlerinden öğrenme, ilk saat ölçümü, yanıt cevapları.
+
+### 30.11 (22:22) Kalite + kredi paketi (kural 136) ve kalıcılık (kural 137)
+Rakam-kaynak kapısı, kart-metin kapısı, iki açılış, toplu tur (60-90 dk, turda 2-3 tweet), Enes aktifken erteleme, zayıf zincir seyreltme, fiyat önbelleği. Enes: 'onayladığım her şeyi farklı sohbet ve hesap da uygulayacak' -> bütün onaylar repo dosyalarında; yeni sohbet KURAL_DIZINI.md ve tur_kisa.md'den okur, hesap devri §5 + devir.py.
