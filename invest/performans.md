@@ -349,3 +349,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 30.11 | 21:30 | TARIHSEL | K111 Deutsche Bank 200 yıl 19 teknoloji devrimi: IT hisse zirvesi ~5,4 yıl, YZ 4. yıl, 5 göstergeden 3 kırmızı (DeItaone 140,1B) | kiyas | 6b0dbcc73f8bfc141ebe2f8e |
 | 30.11 | 21:45 | UZUN | TSLA dört veri: SpaceX birleşme (WSJ), Polymarket %50, 220C 5,4M$, teknik 417 (Enes isteği) | olcer | 6b0dbfe59c86623073ed5281 |
 | 30.11 | 22:00 | HABER | HAREKET RADARI MU +8,4 KB Securities bellek stoku <10 gün, 2027 DRAM +40 NAND +30 | kartsiz | 6b0dc24e2d23d9dedf61581c |
+| 30.11 | 22:15 | HABER | [ADTICKER] GOOGL +6 Gemini 4 Neon SWE-sweep 12,8 -> 39 Antigravity, TPU maliyet (Enes yapıştırdığı İngilizce tweet fikri) | sutun | 6b0dc429e95f5aeeb39ca9d0 |
