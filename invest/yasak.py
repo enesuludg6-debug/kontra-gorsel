@@ -231,7 +231,7 @@ if re.search(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", t): hata.append("emoji")
 import os as _os
 if t.rstrip().endswith("?") and _os.environ.get("KALIP", "") != "SORU": hata.append("soruyla bitiyor (soru tweeti ise KALIP=SORU, kural 133)")
 if re.search(r"\b(alın|satın alın|hemen al|satmalı|almalı|satın)\b(?! al)", low): hata.append("al/sat dili")
-if "anthropic" in low: hata.append("Anthropic adı")
+# 30.11 Enes 22:04: Anthropic yasağı kaldırıldı (tarafsız, doğrulanmış haber şartıyla; KURAL_DIZINI)
 
 if hata:
     print("YASAK VAR -> ATMA, düzelt:")

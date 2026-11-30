@@ -9,7 +9,7 @@ Sınır: her tweeti değil, arama motorunun dizinlediklerini görür; en yeni da
 
 ## Takip listesi (Enes düzeltir)
 Haber/kurum: Reuters, Bloomberg, CNBC, WSJ, FT, nytimes, business, markets, zerohedge (yalnız başlık, teyitsiz rakam alınmaz), unusual_whales, DeItaone (Walter Bloomberg), FirstSquawk.
-Şirket: nvidia, AMD, Marvell, Broadcom, Tesla, elonmusk, sama, OpenAI, AnthropicAI (tweete Anthropic GİRMEZ, yalnız bağlam), Microsoft, Google, Meta.
+Şirket: nvidia, AMD, Marvell, Broadcom, Tesla, elonmusk, sama, OpenAI, AnthropicAI (30.11 Enes: tweete girebilir, tarafsız ve doğrulanmış), Microsoft, Google, Meta.
 Teknik analiz (kural 108, aynı gün tweetleri): J_TradezZ, Jake__Wujastyk, TrendSpider, spluscollective (First Fellow), Venu_7_, Mj4Stocks (MJ, Enes 30.11 20:15).
 Analist/yatırımcı (Enes favorisi, kural 107): Shay Boloor (StockSavvyShay), Serenity (aleabitoreddit), Venu (Venu_7_), Duhan Samet Akdağ (DSAkdag). Diğer: Mj4Stocks (MJ, ~4,5 bin takipçi, formasyon + temel; Enes 30.11 20:15 'hem tekniğe hem temele'; YTD +%202 iddiası teyitsiz, alınmaz), dualityresearch, Dan Ives (DivesTech), Gene Munster (munster_gene), Chamath, BG2Pod, SemiAnalysis_, PeterSchiff (karşı görüş örneği).
 Türkçe finans (rakip/benchmark): DSAkdag; Enes isim verdikçe eklenir.

@@ -107,3 +107,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 109-B (Enes 30.11 20:56 onay, 14 gün deneme): ilk geçişte 'Nvidia ($NVDA)' serbest, ad bir kez, sonrası ticker.
 - 133 (Enes 30.11 21:09 'ona biraz daha benzer'): SORU kalıbı: merak sorusu tweeti soruyla bitebilir (yayin_kontrol.sh <TUR> SORU); cevap ertesi gün kartlı ayrı tweet. Cümle çevirisi yok.
 - 116-B/86-U (30.11): UZUN/TEZ türünde teknik öğeler serbest (birleşik analiz), UZUN uzunluk tavanı 4000.
+- KALICI KISIT DEĞİŞTİ (Enes 30.11 22:04 'kuralı değiştir, girer'): Anthropic tweete girebilir. Şart: yalnız doğrulanmış haber, tarafsız dil, övgü/yergi yok (Claude Anthropic modeli: çıkar çatışması), piyasa etkisi odaklı.

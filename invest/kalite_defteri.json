@@ -1,25 +1,6 @@
 [
 {
 "jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "momentum son bir yılın",
-"rekor": 0,
-"k89": [
-"pozisyon"
-],
-"k89_son": "pozisyon",
-"k89_hazir": [],
-"imza": "2p-satir-k-cerceve",
-"kalip": "B",
-"tur": "VERI-FAKTOR",
-"zaman": "27.11 16:15",
-"gun": "27.11",
-"uzunluk": 440
-},
-{
-"jargon": {},
 "tarih": [
 "2017"
 ],
@@ -1255,5 +1236,27 @@
 "gun": "30.11",
 "uzunluk": 576,
 "metin": "Alphabet ($GOOGL) bugün yüzde 6 yukarıda. Nedeni tek bir karşılaştırmada.\n\n$GOOGL'un yeni modeli Gemini 4 Neon, standart bir kodlama testinde görevlerin yüzde 12,8'ini çözüyor. Aynı model şirketin kendi ajan platformu Antigravity içinde çalışınca oran yüzde 39'a çıkıyor. Model aynı, üç katlık farkı etrafındaki yazılım yaratıyor.\n\nKodlama ajanları tek bir görev için modeli defalarca çalıştırıyor. $GOOGL bu yükü kendi TPU çiplerinde karşılayabiliyor. Ajan kullanımı arttıkça bu maliyet farkı da büyür. Bence yapay zeka hizmetini en düşük maliyetle sunabilecek şirket $GOOGL."
+},
+{
+"jargon": {
+"fiyatlama": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "rakiplerle arada birkaç ay",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "fiyatlanan",
+"k89_hazir": [],
+"imza": "3p-duz-o-cerceve",
+"kalip": "C",
+"tur": "HABER",
+"zaman": "30.11 22:05",
+"gun": "30.11",
+"uzunluk": 612,
+"metin": "Anthropic ($ANT) sıradaki büyük modelinin eğitimini en az 6 hafta erteledi. Hisse bugün yüzde 11 civarı yukarıda.\n\nCEO Dario Amodei bugünkü yazısında eğitimi Kasım'dan Ocak'a kaydırdıklarını açıkladı. Gerekçe model ağırlıklarının güvenliği ve hizalama kalitesi. Bunu bir güvenlik olayının tetiklemediğini de not etmiş. Gelişmiş bir model artık kendi halefini geliştirmekte kullanılmadan önce 14 gün bekletilecek. Amodei yapay zekanın yapay zekayı geliştirme hızına yasayla sınır konmasını istiyor.\n\nRakiplerle arada birkaç ay olan bir yarışta 6 hafta uzun bir süre. Piyasa ise bugün bunu ceza olarak fiyatlamadı."
 }
 ]
