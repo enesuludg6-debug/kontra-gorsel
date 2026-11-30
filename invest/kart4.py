@@ -320,7 +320,7 @@ def aralik(kicker, baslik, vurgu, satirlar, alinti, kaynak, out, renk=ACC, tarih
         yy = ust - 0.01 - i * h; p = (s_ - d) / (t - d)
         fig.text(x0, yy, ad, fontsize=30, family=SERIF, color=INK, va="top")
         fig.text(R4, yy, _aralik(f"%{p*100:.0f} KONUMDA"), fontsize=11, family=MONO, color=renk, va="top", ha="right")
-        by = yy - 0.065
+        by = yy - 0.085  # 30.11: fiyat etiketi adla çakışmasın
         fig.add_artist(Rectangle((x0, by), w, 0.004, transform=fig.transFigure, color=HAIR))
         fig.add_artist(Rectangle((x0, by), w * p, 0.004, transform=fig.transFigure, color=renk, alpha=0.5))
         fig.add_artist(matplotlib.patches.Circle((x0 + w * p, by + 0.002), 0.008, transform=fig.transFigure, color=renk, ec=BG, lw=2, zorder=5))

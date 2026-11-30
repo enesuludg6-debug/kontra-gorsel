@@ -9,3 +9,4 @@
 - fiyat.py/hareket: CIFR +11,6 IREN +10,0 (+%9-10 247wallst/benzinga) COHR +8,4 CRWV +8,2 MU +7,7 LITE +6,7 NBIS +6,2 GOOGL +6,1 ORCL +3,4 AMZN +1,1 NVDA -0,1 MSFT -1,0.
 - 247wallst: IREN yılbaşından -%61, CIFR -%58. Singularity: optik alıcı-verici grubu +%12,1 (7/7), neocloud +%5,1, hiperscaler +%2,3.
 - 52h: IREN 11,82-67,84 (son 14,96); CIFR 5,43-29,18 (6,34); CRWV 39,51-137,98 (47,8); NBIS 73,87-286,69 (95,1); LITE 302,81-1133,4 (548,6).
+- hesap: IREN 67,84/14,96 = 4,53 kat; konum CIFR %3,8 IREN %5,6 CRWV %8,4 NBIS %10,0. BNN: neocloud satışı borçla büyüyen veri merkezi yatırımı endişesi.
