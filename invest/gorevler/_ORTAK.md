@@ -1,3 +1,4 @@
+> 30.11 SÜREKLİLİK: tek seferlik bir iş (sonuç takibi, cevap, bilanço, alıntı) send_later ile kurulunca HEMEN `python3 invest/devir.py kaydet "<ad>" "<at>" "<mesaj>"`. Hesap devrinde `devir.py hazirla <YENI> --kilit` + `devir.py dogrula`.
 
 > KURAL 124 (29.11): her görev önce invest/YONETICI.md okur; sabit görevin tweeti veriye göre zayıf türse (yonetici_plan.py 'azalt') tweet atılmaz, Enes'e tek satır özet yeter. Paylaşım Buffer'dan.
 

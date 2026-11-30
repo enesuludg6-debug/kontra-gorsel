@@ -514,5 +514,53 @@
   "olcum": "2026-12-07",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 44,
+  "tarih": "2026-11-30",
+  "ad": "Devir aracı + doğrulama",
+  "tur": "süreç",
+  "olcut": "devirde eksik/yanlış etiketli iş sayısı",
+  "beklenen": "0",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 45,
+  "tarih": "2026-11-30",
+  "ad": "Gece özeti",
+  "tur": "süreç",
+  "olcut": "Enes'e günlük mesaj sayısı ve bilgi eksikliği",
+  "beklenen": "tek mesaj",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 46,
+  "tarih": "2026-11-30",
+  "ad": "48 saat kendi alıntı",
+  "tur": "içerik",
+  "olcut": "alıntının görüntülenmesi / orijinalin",
+  "beklenen": "≥0,5x",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 47,
+  "tarih": "2026-11-30",
+  "ad": "Haftalık karne",
+  "tur": "süreç",
+  "olcut": "haftalık karar sayısı",
+  "beklenen": "≥3 veri dayalı karar",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

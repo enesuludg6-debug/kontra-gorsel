@@ -5,3 +5,5 @@ Buffer son 7 gün includeMetrics (dosyaya yaz, python ile işle) → performans_
 SONRA SİSTEM DENETİMİ (kural 36g): zincirler (`python3 invest/sonraki.py hepsi` vs list_triggers), DURUM.md boyu (100 satır üstü → eski bölümler arsiv/), HATA_GUNLUGU + TA-FARK tekrarları → O-xxx, skill kopyası/DEVIR_TAM kural numarası uyumu; `python3 invest/ta_ek.py --karne` seviye karnesi. Enes'e 3-5 madde.
 
 - (30.11 BAŞARISIZ İÇERİK) `python3 invest/icerik_ogren.py basarisiz 7`: en kötü 5 tweetin nedeni; tekrar eden neden (tür/saat/düzen) varsa DERSLER.md'ye ders + plan ayarı; Enes'e raporda 2 satır.
+
+- (30.11 HAFTALIK KARNE, Enes onayı) Pazar: `python3 invest/icerik_ogren.py gunluk` (7 gün) + `gelistirme.py rapor` + basarisiz 7 -> DURUM.md 'HAFTALIK KARNE GG.AA' (tutan tür/saat, sonuçlanan deneyler, gelecek hafta değişenler, en çok 8 satır) ve panel_veri.py + panel güncellemesi; Enes'e 3 satır.

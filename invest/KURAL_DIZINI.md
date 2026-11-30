@@ -109,3 +109,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 116-B/86-U (30.11): UZUN/TEZ türünde teknik öğeler serbest (birleşik analiz), UZUN uzunluk tavanı 4000.
 - KALICI KISIT DEĞİŞTİ (Enes 30.11 22:04 'kuralı değiştir, girer'): Anthropic tweete girebilir. Şart: yalnız doğrulanmış haber, tarafsız dil, övgü/yergi yok (Claude Anthropic modeli: çıkar çatışması), piyasa etkisi odaklı.
 - 134 (Enes 30.11 22:07, Anthropic rehberleri): KURAL DİYETİ tur_kisa.md birincil + ornekler.md; KAPI TEST SETİ kapi_test.py (kural değişikliği öncesi zorunlu); GÜN DURUMU durum.py -> alt_veri/gun_durumu.json; arama özeti alt_veri/arama_ozet.md (ham sonuç tekrar okunmaz).
+- 135 (Enes 30.11 22:18): süreklilik: devir.py (hazirla/kaydet/dogrula/eski), gece özeti 01:30 (gorevler/gece.md), 48 saat kendi alıntı, yetenek_fark.py kartları, haftalık karne (performans.md).

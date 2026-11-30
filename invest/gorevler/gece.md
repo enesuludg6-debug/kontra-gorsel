@@ -1,0 +1,7 @@
+# Gece özeti 01:30 (Enes 30.11 onayı) — TWEET ATMAZ
+1. `python3 invest/durum.py` + Buffer list_posts (son 24 saat, sistem kanalı, includeMetrics) -> toplam görüntülenme, en iyi tweet (metrik gelmemişse 'metrikler sabah').
+2. `python3 invest/icerik_ogren.py gunluk | head -8` -> yarın ne değişiyor (ÇOĞALT/AZALT).
+3. 48 SAAT (kural 135): son 7 günün en çok görüntülenen sistem tweeti 40-56 saat önce atıldıysa ve bugün alıntılanmadıysa: yarın 16:30-18:30 penceresinde KENDİ ALINTIMIZ (Buffer create_post metadata.twitter.retweet.id = o tweetin X id'si; get_post ile serviceLink'ten al) + yeni veriyle 1-2 cümle. `devir.py kaydet` ile iş olarak kur.
+4. `python3 invest/yetenek_fark.py`: değişen varsa propose_skills kartı (en çok 3; mevcut yetenek için improvement + edits), sonra `yetenek_fark.py onerildi <adlar>`.
+5. Enes'e TEK mesaj, en çok 3 satır: "Bugün N tweet, ~X görüntülenme, en iyisi: ... | Yarın: ... | (varsa) kart: ..."
+6. DONGU'ya '- 01:3x GECE ÖZETİ ...', commit + push.

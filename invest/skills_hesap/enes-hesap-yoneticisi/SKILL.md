@@ -55,3 +55,6 @@ Repo tek doğru kaynak; hesap hafızası ve hesap yetenekleri yeni hesapta yoktu
 - Pazar: `gelistirme.py rapor` -> türe ve kaynağa göre isabet; isabet >%60 keşif payı %30, <%30 ise %15; en isabetli fikir kaynağına ağırlık.
 - Ayda bir süreç retrosu: gereksiz/eksik kontroller, ölçüm süreleri, eşikler; Enes'e 3 satır.
 - Enes'in her düzeltmesi defterde kalite/Enes; aynı hata 2. kez gelirse kalıcı kod kontrolü yazılır.
+
+## KURAL 135 SÜREKLİLİK (30.11)
+Tek seferlik iş kurulunca `devir.py kaydet`; hesap devrinde `devir.py hazirla <YENI> --kilit` sonra listeyi kur, `devir.py dogrula`, `devir.py eski`. Gece özeti 01:30 (gorevler/gece.md): 48 saat kendi alıntı adayı ve değişen yetenek kartı.
