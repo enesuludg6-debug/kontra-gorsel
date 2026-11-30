@@ -1,8 +1,16 @@
 {
  "gun": "2026-11-30",
- "guncelleme": "30.11 23:07",
- "sistem_tweet": 11,
- "zamanli": [],
+ "guncelleme": "30.11 23:09",
+ "sistem_tweet": 12,
+ "zamanli": [
+  {
+   "saat": "23:52",
+   "tur": "VERI",
+   "konu": "52 hafta aralık: CIFR %4 IREN %6 CRWV %8 NBIS %10  IREN tepeye 4 5 kat",
+   "duzen": "aralik",
+   "durum": "zamanlı"
+  }
+ ],
  "bugun": [
   {
    "saat": "20:18",
@@ -80,6 +88,20 @@
    "konu": "COHR TA 2/2: 160-175 yükselen dip  Kasım tavanı 241-247  eşik 249  263",
    "duzen": "stil_cizim",
    "durum": "atıldı"
+  },
+  {
+   "saat": "23:08",
+   "tur": "HABER",
+   "konu": "AI altyapı günü ısı haritası: para en çok düşenlere (CIFR IREN CRWV NB",
+   "duzen": "isi",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "23:52",
+   "tur": "VERI",
+   "konu": "52 hafta aralık: CIFR %4 IREN %6 CRWV %8 NBIS %10  IREN tepeye 4 5 kat",
+   "duzen": "aralik",
+   "durum": "zamanlı"
   }
  ],
  "turler": [
@@ -90,14 +112,15 @@
   "TA-STIL",
   "TARIHSEL",
   "TEKNIK",
-  "UZUN"
+  "UZUN",
+  "VERI"
  ],
  "duzenler_son5": [
-  "olcer",
-  "kartsiz",
   "sutun",
   "kartsiz",
-  "stil_cizim"
+  "stil_cizim",
+  "isi",
+  "aralik"
  ],
  "acik_hatalar": []
 }
