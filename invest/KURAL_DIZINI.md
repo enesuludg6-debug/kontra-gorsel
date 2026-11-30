@@ -102,3 +102,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 128 (Enes 30.11 20:50): mecaz/süslü ifade listesi yasak (gündeme gelir, sarsıntı, sınav, nefes, fırtına, yakıt, kapı açar, çıta, fren, gaza basar, yol haritası, turnusol vb.); görsel başlıkları da düz.
 - 129 (Enes 30.11 20:51): her tweet öncesi aynı konudaki tweet taraması (2 arama), en iyi görüşler kendi cümlemizle kendi görüşümüz olarak tweete katılır; cümle kopyası ve doğrulanmamış rakam yok (skill enes-fikir-tarama).
 - 130 (Enes 30.11 20:58): kaynak avı: Reddit/StockTwits, podcast/röportaj, Bigdata.com analist notları, Polymarket/Kalshi, Google Trends TR; her biri günde 1, saatleri skill enes-kaynak-avi.
+- 131/132 (Enes 30.11 21:02): 'büyük isimler ne diyor' haritası haftada 2; başkasının temel grafik fikri kendi verimizle günde 1 (skill enes-x-icerik).

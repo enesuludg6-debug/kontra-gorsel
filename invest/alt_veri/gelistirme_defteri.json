@@ -418,5 +418,29 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 36,
+  "tarih": "2026-11-30",
+  "ad": "HARITA formatı 131",
+  "tur": "içerik",
+  "olcut": "HARITA medyan görüntülenme + kaydetme",
+  "beklenen": "genel medyanın 1,5x",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 37,
+  "tarih": "2026-11-30",
+  "ad": "GRAFIK-FIKIR 132",
+  "tur": "içerik",
+  "olcut": "GRAFIK-FIKIR medyanı vs genel",
+  "beklenen": "1,3x",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]
