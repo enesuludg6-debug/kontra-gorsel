@@ -106,5 +106,53 @@
   "olcum": "2026-12-06",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 10,
+  "tarih": "2026-11-30",
+  "ad": "Nöbetçi akış kontrolü",
+  "tur": "süreç",
+  "olcut": "tweetsiz >3 saatlik boşluk sayısı (11-02 penceresi)",
+  "beklenen": "haftada 0 kopuk gün",
+  "kaynak": "deneme",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 11,
+  "tarih": "2026-11-30",
+  "ad": "Konu yorgunluğu cezası (konu_puan --konu)",
+  "tur": "içerik",
+  "olcut": "aynı konu 7 günde 3+ olan tweetlerin medyan görüntülenmesi vs genel",
+  "beklenen": "tekrar konu payı -%50, medyan görüntülenme +%10",
+  "kaynak": "araştırma",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 12,
+  "tarih": "2026-11-30",
+  "ad": "Merak radarı (Türkçe soru araması)",
+  "tur": "içerik",
+  "olcut": "merak: etiketli tweetlerin medyan yanıt+görüntülenmesi vs diğerleri",
+  "beklenen": "+%20 görüntülenme",
+  "kaynak": "araştırma",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 13,
+  "tarih": "2026-11-30",
+  "ad": "Takipçi değeri sorusu (tur 7-C-4)",
+  "tur": "kalite",
+  "olcut": "takip/1000 görüntülenme ve kaydetme oranı",
+  "beklenen": "+%10",
+  "kaynak": "araştırma",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

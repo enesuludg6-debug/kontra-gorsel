@@ -40,10 +40,18 @@ G = {
  "bakir_altin": ("Sabit: Bakır/altın + 10Y Sal 16:10 (tek hafta)", "haftalik", "16:10", 1),  # kural 93
  "revizyon": ("Sabit: Kâr tahmini revizyonu Pzt 18:10", "haftalik", "18:10", 0),  # kural 93
  "kalabalik": ("Sabit: Kalabalık endeksi Cmt 18:10", "haftalik", "18:10", 5),  # kural 97 (Enes 27.11 12:09)
+ "nobetci":     ("Sabit: nöbetçi (akış kontrolü)", "coklu", None, ["13:30", "17:30", "21:30", "00:45"]),  # geliştirme 30.11
  "13f":         ("Sabit: 13F serisi başlangıcı 09:05", "yillik", "09:05", [(2, 15), (5, 16), (8, 15), (11, 15)]),
 }
 def sonraki(k, simdi=None):
-    ad, tur, saat, ek = G[k]; s = simdi or dt.datetime.now(TZ); h, m = map(int, saat.split(":"))
+    ad, tur, saat, ek = G[k]; s = simdi or dt.datetime.now(TZ)
+    if tur == "coklu":
+        for i in range(0, 3):
+            g = (s + dt.timedelta(days=i)).date()
+            for sa in ek:
+                h, m = map(int, sa.split(":")); t = dt.datetime(g.year, g.month, g.day, h, m, tzinfo=TZ)
+                if t > s + dt.timedelta(minutes=2): return t
+    h, m = map(int, saat.split(":"))
     for i in range(0, 400):
         g = (s + dt.timedelta(days=i)).date(); t = dt.datetime(g.year, g.month, g.day, h, m, tzinfo=TZ)
         if t <= s + dt.timedelta(minutes=2): continue

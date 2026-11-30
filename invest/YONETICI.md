@@ -85,3 +85,12 @@ Sabah kontrolü her gün senkron_kontrol.py çalıştırır; sorun varsa düzelt
 - Pazar raporu: `gelistirme.py rapor` -> isabet oranı türe ve kaynağa göre. Süreç bunu kullanır: en isabetli fikir kaynağına (veri/araştırma/Enes/deneme) daha çok zaman, en isabetsize daha az; isabet >%60 ise keşif payı %30 (daha cesur), <%30 ise %15 ve ölçütler sıkılaştırılır. yonetici_plan.py keşif payı buna göre güncellenir.
 - Ayda bir SÜREÇ RETROSU: hangi ölçüm geç/yanlış kaldı, hangi kontrol (yasak.py, kalite.py, insan_puan.py, plan) gereksiz ya da eksik; ölçüm süreleri (7/14 gün) ve eşikler ayarlanır; gereksiz kontrol kaldırılır (kredi). Sonuç X_YONETIM.md/YONETICI.md'ye ve Enes'e 3 satır.
 - Kendi hatalarımın kaydı: Enes'in düzelttiği her şey (elle düzeltme, "bu yapay zeka gibi", "bunu yapma") defterde tür=kalite kaynak=Enes olarak girer; aynı hata türü 2. kez gelirse kalıcı kontrol (yasak/kalite kodu) yazılır.
+
+## 11. 30.11 GELİŞTİRMELERİ (Enes 30.11 20:11 "sen geliştireceksin, yönetim sende"; ajan yerine kontrol maddesi kararı)
+- 70 ajanlı yapı REDDEDİLDİ (kredi: her ajan sıfırdan başlar; tur sıralı iş; çift paylaşım riski). Roller tek turun kontrol maddeleri olarak yaşar. Yalnız yüksek riskli tweet için ayrı denetçi ajan ileride ölçülerek denenebilir.
+- NÖBETÇİ: `nobetci.py` + zincir "Sabit: nöbetçi (akış kontrolü)" (13:30, 17:30, 21:30, 00:45). Tur zinciri kopuksa yeniden kurar, Enes'e tek satır. Sorun yoksa sessiz.
+- YORGUNLUK: `konu_puan.py --konu <anahtar>`; 7 günde 3-4 kez -15, 5+ -30; aynı tür 48 saatte 4+ -10.
+- MERAK RADARI: günün ilk turu ve 19:00 sonrası ilk tur, X nabzı aramalarından biri Türkçe merak sorgusu (tur.md 3).
+- TAKİPÇİ DEĞERİ: tur.md 7-C (4) "okur ne kazandı" tek cümle; yoksa atma.
+- tur.md'de etiket artık sabit değil (<E> = mesajdaki etiket); hesap devrinde zincir kopmaz.
+- SIRADA: telefonda tek ekran panel (bugün kaç tweet, sıradakiler, görüntülenme, açık işler, alarmlar), sabah kontrolü günceller.
