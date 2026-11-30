@@ -2,6 +2,8 @@
 name: enes-fon-yoneticisi-dili
 description: Enes'in X hesabındaki her tweet bir hedge fon yöneticisinin üslubu ve profesyonelliğiyle (fiyatlanan ne, asimetri, katalizör, pozisyonlanma, risk) yazılırken kullanılır (kural 89).
 ---
+
+> KURAL 125 (Enes 30.11 20:23, ÖNCELİKLİ): 'iskonto', 'katalizör', 'asimetri', 'haklı bulurum/çıkar', 'görüşüm değişir' YASAK; bu dosyadaki örneklerde geçseler de kullanma. Koşul/tetikleyici kapanışı zorunlu değil. Jargon yerine düz Türkçe.
 # Hedge fon yöneticisi üslubu (kural 89)
 
 Enes 25.11.2026 18:31: "Sanki bir hedge fund yöneticisi tweet atıyormuş gibi; o üslubu ve profesyonelliği istiyorum."

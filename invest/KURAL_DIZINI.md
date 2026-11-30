@@ -94,3 +94,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 124-E (29.11 10:56): geliştirmeyi geliştirme — gelistirme.py defteri, ölçütsüz değişiklik yok, haftalık isabet raporu süreci ayarlar, aylık süreç retrosu (YONETICI.md 10).
 - 122-B (29.11 11:21): "Piyasa bunu X diye fiyatlıyor. Ben aynı fikirde değilim." karşıtlık kurgusu ailesi YASAK; görüş gerekçesiyle tek düz cümle. yasak.py engeller. Yer: enes-tweet-turu, enes-fon-yoneticisi-dili, YZ_IZLERI.
 - 98-c değişti (30.11 Enes 20:21 yetkisiyle): günlük 'en az 3 kartsız' zorunluluğu kalktı; görsel içeriğe göre, oran veriden (kartsız örnek 4, medyan 609 vs kartlı 346).
+- 125 (Enes 30.11 20:23 'haklı bulurum, görüşüm değişir, iskonto gibi terimler çok, çok yapay zeka gibi'): 'haklı bul/çık', 'iskonto', 'katalizör', 'asimetri' yasak (yasak.py); 113-E/116 tetikleyici zorunluluğu kalktı (uyarı), 113-B borsacı öğesi 4->1 (uyarı). Kök neden: kapı kalıp kapanışı dayatıyordu.

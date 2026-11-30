@@ -131,6 +131,10 @@ YZ114 = [
     (r"\b(peki|sonuç mu|neden mi|nasıl mı|ne mi)\b[^.\n]{0,40}\?", "kendi sorup kendi cevaplama (retorik soru)"),
     (r"\*\*|^#+\s", "markdown biçimi"),
     # --- Enes'in yasakladığı sistem klişeleri (28.11) ---
+    # --- Enes 30.11 20:23: "haklı bulurum, görüşüm değişir, iskonto gibi terimleri çok kullanıyorsun, çok yapay zeka gibi" ---
+    (r"haklı\s+(bul|çık|gör|say)", "125: 'haklı bulurum / haklı çıkar' kalıp kapanışı yasak (Enes 30.11). Ne düşündüğünü düz söyle"),
+    (r"iskonto", "125: 'iskonto' yasak (Enes 30.11). 'ucuz', 'düşük fiyat', 'X katla işlem görüyor' de"),
+    (r"katalizör|asimetri", "125: 'katalizör/asimetri' jargonu yasak (Enes 30.11). 'şubattaki bilanço belirleyecek' değil, 'şubattaki bilanço önemli' gibi düz yaz"),
     (r"tez(i|im|imiz)?\s+(boz|çök|geçersiz)", "'tezi bozar / tezim bozulur' klişesi: ne yapacağını düz söyle ('124'ün altına inerse çıkarım')"),
     (r"\brisk\w*\s+masa|\bmasada\b", "'risk masada' klişesi"),
     (r"acele etmiyorum|acele etmem|aceleci değilim|sabırla bekliyorum|sabırlı kalıyorum", "'ben acele etmiyorum' klişesi"),
@@ -191,7 +195,7 @@ for _p, _m in [(r"piyasa\s+(bunu|bunları|şunu|bu düşüşü|bu satışı|bu h
     if re.search(_p, low): hata.append(_m)
 # KURAL 118-B (Enes 28.11 22:23): "sürekli görüşüm değişir ifadesini kullanıyorsun" -> bu aile YASAK
 if re.search(r"(fikrim|görüşüm|görüşümü|bakışım|kanaatim|düşüncem)\s+(de\s+)?değiş|görüşümü değiştir|fikrimi değiştir", low):
-    hata.append("118-B: 'fikrim/görüşüm değişebilir' ailesi yasak (Enes 28.11 22:23). Tetikleyiciyi düz söyle: '445'in altında kapanış gelmedikçe trendde bozulma yok', 'sipariş defteri gerilemedikçe bu iskontoyu mantıksız buluyorum', 'rehber düşmedikçe bu düşüşün temelde karşılığı yok'")
+    hata.append("118-B: 'fikrim/görüşüm değişebilir' ailesi yasak (Enes 28.11 22:23). Koşul cümlesi zorunlu değil (30.11); yazacaksan düz: '445'in altında kapanış gelmedikçe trend bozulmuyor'")
 # KURAL 118 (Enes 28.11 21:12): kesik kesik tetikleyici + hüküm kapanışı yasak; konuşur gibi bağla
 if re.search(r"(değişir|değiştiririm|değiştirir)\.\s*(şimdilik|şu an|şu anda|bugün için)\b", low):
     hata.append("118: kapanış kesik ('...fikrim değişir. Şimdilik...'). Enes böyle konuşmaz: '<tetikleyici> olursa fikrim değişebilir ama şu an böyle bir şey gözükmüyor, o yüzden bu fiyatlamayı mantıksız buluyorum' gibi tek akışta bağla")

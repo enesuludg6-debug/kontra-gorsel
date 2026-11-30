@@ -3,6 +3,8 @@ name: "enes-analiz-kalitesi"
 description: "Enes'in X hesabı için HER finans tweeti, kart metni, bilanço/13F/özet içeriği ve 'Ne anlama geliyor?' açıklaması yazılırken kullanılır: kurumsal araştırma kalitesi standardı (kural 61)."
 ---
 
+> KURAL 125 (Enes 30.11 20:23, ÖNCELİKLİ): 'iskonto', 'katalizör', 'asimetri', 'haklı bulurum/çıkar', 'görüşüm değişir' YASAK; bu dosyadaki örneklerde geçseler de kullanma. Koşul/tetikleyici kapanışı zorunlu değil. Jargon yerine düz Türkçe.
+
 # KURAL 61 — Analiz kalitesi standardı (Enes 23.11.2026 20:08: "bu yetenek özellikle çok önemli, hiçbir hata yapmaman gerekiyor, kelimesi kelimesine çok dikkat etmen lazım")
 
 Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Bu skill, Enes'in verdiği "GLOBAL FINANCIAL INTELLIGENCE & CONTENT QUALITY STANDARD" metnini sisteme uygular. Asıl metin bu dosyanın sonundaki EK bölümünde ve `invest/taslak/kalite_standardi_asil.txt` dosyasında KELİMESİ KELİMESİNE durur. Asıl metin değiştirilmez, kısaltılmaz, başka sözcüklerle yeniden yazılmaz. Aşağıdaki bölümler yalnız onun NASIL uygulanacağını anlatır. Bir uygulama notu asıl metinle çelişir gibi görünürse asıl metin geçerlidir. Tek istisna 3. bölümdeki hiyerarşidir (doğruluk ve Enes'in açık yasakları her zaman önce gelir).

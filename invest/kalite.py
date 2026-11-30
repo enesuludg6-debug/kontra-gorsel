@@ -393,7 +393,7 @@ def main():
         if not re.search(r'\d[\d,\.]*\s*(kat\b|katı|x\b|baz puan)|(marj|f/k|konsensüs|revizyon|nakit akış|rehber|beklenti|ima edilen|eps|hisse başı)[^.\n]{0,50}\d', _l):
             hata.append('kural 113-E: fiyat dışı kurumsal metrik yok: rakamıyla çarpan (x kat), marj, konsensüs/beklenti, revizyon, rehber, EPS ya da opsiyon ima edilen hareket ekle.')
         if not ((re.search(r'üstü|üstünde|aşarsa|geçerse', _l) and re.search(r'altı|altında|kırılırsa|kaybederse|bozar', _l)) or re.search(r'(revizyon|tahmin|rehber|marj|sipariş|talep|gelir)\w*[^.\n]{0,40}(dönerse|düşürülürse|gerilerse|indirirse|kesilirse|daralırsa|yükselirse|artarsa)', _l)):
-            hata.append('kural 113-E/116: tetikleyici yok: TA tweetinde iki yönlü seviye, diğerlerinde temel tetikleyici ("tahmin revizyonu aşağı dönerse görüşümü değiştiririm").')
+            uyari.append('kural 113-E/116 (30.11 Enes: kalıp kapanış yasak, artık yalnız uyarı): TA tweetinde iki yönlü seviye iyi olur; diğerlerinde zorunlu değil. Koşul cümlesi yazacaksan düz anlat, "haklı bulurum / görüşüm değişir" yok.')
         # KURAL 113-F (Enes 19:40 'terimler hem prof hem anlaşılır'): en ağır terim aynı cümlede sade Türkçeyle açılır
         if re.search(r'f/k|ileri çarpan|konsensüs|revizyon|asimetri|ima edilen|pozisyonlanma|baz puan|rehber', _l) and not re.search(r'\byani\b|demek|\(|anlamına|diye bilinen|olarak bilinen', _l):
             hata.append('kural 113-F: profesyonel terim var ama açıklaması yok: en ağır terimi aynı cümlede "yani ..." ile sade Türkçe aç (ör. ileri F/K, yani fiyatın gelecek yıl beklenen kâra oranı).')
@@ -403,7 +403,7 @@ def main():
         if tur not in {'TEKNIK', 'TA-STIL', 'AKIS'}:
             _tek = re.findall(r'(\d+\s*günlük ortalama|hareketli ortalama|\bdestek\b|\bdirenç\b|kırılırsa|kırılım|trend çizgisi|haftalık kapanış|\bkapanış(ı)? (gelirse|gelmezse)|\büstü kapanış|\brsi\b|\bmacd\b|\bfibonacci\b|\bdip(in)? (altı|kırıl)|üstüne çıkarsa|altına inerse)', _l)
             if _tek: hata.append(f'kural 116: teknik analiz öğesi {sorted(set(x if isinstance(x,str) else x[0] for x in _tek))} yalnız TA tweetlerinde (tur TEKNIK); bu tweette temel tetikleyici kullan (tahmin revizyonu, rehber, marj, sipariş).')
-        if n_pro < 4: hata.append(f'kural 113-B: kurumsal masa dili zayıf ({n_pro}/4 borsacı öğesi, 113-C). Konsensüs, çarpan, marj, pozisyonlanma, katalizör, kapanış teyidi, hacim, revizyon, eşik gibi en az 4 öğe kullan.')
+        if n_pro < 1: uyari.append(f'kural 113-B (30.11: 4->1, Enes terim fazlalığı dedi): kurumsal masa dili zayıf ({n_pro}/1 borsacı öğesi, 113-C). Konsensüs, çarpan, marj, pozisyonlanma, katalizör, kapanış teyidi, hacim, revizyon, eşik gibi en az 4 öğe kullan.')
         _ted = re.findall(r'\b(olabilir|sanırım|galiba|gibi görünüyor|belki|muhtemelen|düşünüyorum)\b', _l)
         if _ted: hata.append(f'kural 113-B: tereddüt dili {sorted(set(_ted))}: hükmü net kur.')
         if len(re.findall(r'\bbence\b', _l)) > 1: hata.append('kural 113-B: "bence" en çok 1 kez.')
