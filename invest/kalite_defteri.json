@@ -2,23 +2,6 @@
 {
 "jargon": {},
 "tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "yönetim kurulu üyesi pagliuca",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "2p-duz-o-rakam",
-"kalip": "I",
-"tur": "ICERIDEN",
-"zaman": "27.11 14:40",
-"gun": "27.11",
-"uzunluk": 453
-},
-{
-"jargon": {},
-"tarih": [],
 "terim": [
 "sipariş defteri"
 ],
@@ -1252,5 +1235,26 @@
 "gun": "30.11",
 "uzunluk": 1529,
 "metin": "$TSLA'da bu hafta dört farklı veri aynı yöne bakıyor. Hepsini tek yerde topladım.\n\nHaber. WSJ'e göre SpaceX ($SPCX) ile $TSLA hisse takasıyla birleşmeyi görüşüyor. İki şirketin toplam değeri 3,4 trilyon dolar civarı: $SPCX 1,8 trilyon, $TSLA 1,6 trilyon dolar civarında. Bu yüzden konuşulan senaryo, $SPCX'in $TSLA'yı kendi hissesiyle alması. Anlaşma yıl sonuna kadar ya da hemen ardından gelebilir. Çözülmemiş tek büyük konu takas oranı. Bir $TSLA hissesine kaç $SPCX hissesi verileceği henüz belli değil.\n\nTahmin piyasası. Polymarket'te \"yıl sonuna kadar resmi duyuru\" sözleşmesi 12 Kasım'da yüzde 29'du. Pazar günkü haberden hemen önce yüzde 35,5'ti, şimdi yüzde 50 civarında. Para koyan kalabalık yarı yarıya diyor ve bu sözleşmede 1,9 milyon dolarlık işlem var. Aynı sözleşmenin 2027 sonu vadesi ise çok daha yüksek.\n\nOpsiyon. Bugün 220 dolarlık Ocak call'larına 5,4 milyon dolar girdi. Kontrat derin içeride, alıcı hisseyi daha az nakitle tutmayı seçmiş. Birleşme duyurusundan önce pozisyon kurmak isteyen büyük bir oyuncunun yapacağı türden bir işlem.\n\nTeknik. Hisse 413 dolarla 20, 50 ve 200 günlük ortalamaların üstünde. Son 20 günün tepesi 417'yi zorluyor. Günlük RSI 61, aşırı alım bölgesinin altında. 52 haftalık zirve 499.\n\nBence fiyat birleşmeyi henüz tam yansıtmıyor. Polymarket yarı yarıya diyor, hisse ise zirvesinin yüzde 17 altında. Belirleyici nokta takas oranı. $TSLA hissedarı yüzde 20 civarı prim bekliyor ve bu hafta Perşembe günü hissedar toplantısı var. Oran bu primin altında gelirse sevinç kısa sürer."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "stok bu kadar azken",
+"rekor": 0,
+"k89": [
+"fiyatlanan",
+"fark"
+],
+"k89_son": "fark",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "C",
+"tur": "HABER",
+"zaman": "30.11 21:37",
+"gun": "30.11",
+"uzunluk": 399,
+"metin": "$MU bugün yüzde 8 yukarıda.\nArkasında Koreli KB Securities'in bellek notu var.\n\nSamsung ve SK Hynix ($SKHY) bellek stoku 10 günlük ihtiyacın altına inmiş. KB'ye göre gelecek yıl DRAM fiyatları yüzde 40, NAND yüzde 30 civarı artabilir. Sözleşme fiyatları yükselmeye devam ediyor, düşen yalnız anlık piyasa fiyatı.\n\nStok bu kadar azken fiyatı satıcı belirliyor. Bence bu tablo 2027'ye kadar sürebilir."
 }
 ]
