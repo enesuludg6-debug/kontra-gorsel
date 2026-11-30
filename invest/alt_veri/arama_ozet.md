@@ -1,0 +1,6 @@
+
+## 30.11 22:45 COHR TA (Enes isteği)
+- Yahoo günlük: 5 Kas dip 160,2; 25 Kas dip 175,0; 25 Kas kapanış 196,2; 27 Kas 223,8 (+%14,07 tokenpost/ranzware); bugün 242,6-243 (+%8,4), gün içi tepe 247,4 (chartmill 247,36). 2 günde ~%23-24.
+- Kasım tavanı: 11 Kas 245,7, 12 Kas 241,0, 19 Kas 240,8 -> 241-247. 50 günlük ort. 248,8 / 249 (fiyat.py). 50 gün EMA 239,6, 200 gün EMA 263,39 (tokenpost, Cuma). Bugünkü boşluk açılış 232, gün dibi 230,4 (nyse/google). 207-210: 22-23 Eki / 13 Kas dipleri.
+- Moose (@Brownmoose): önceki dip oluşumu benzetmesi, 4 saatlik 200 EMA direnci üstte. Leif: CEO 199,48'den alım; ranzware: içeriden alım haberi. 13 Eki kırılım 288-290.
+- hesap (kendi): CEO alımı 199,48 -> 242,6 = +%21,6 (~%20); 196,2 -> 242,6 = +%23,6

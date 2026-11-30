@@ -41,8 +41,9 @@ if __name__ == "__main__":
         t = mt.group(0); v = sayilar(t)[0][1] if sayilar(t) else None
         if v is None or not anlamli(t, v, m, mt.end()) or t in onay: continue
         if not any(esit(v, k) for k in K + KK): hata.append(t)
-        if KK and not any(esit(v, k) for k in KK) and any(0.003 < abs(v - k) / max(abs(k), 1e-9) < 0.06 for k in KK):
-            kh.append(f"{t} (kartta {[k for k in KK if 0.003 < abs(v-k)/max(abs(k),1e-9) < 0.06][:2]})")
+        # 30.11 düzeltme: yalnız kesirli rakamlarda (5,5 / 5,4); 230 ile 232 gibi ayrı tam sayı seviyeler çelişki sayılmaz
+        yakin = [k for k in KK if 0.003 < abs(v - k) / max(abs(k), 1e-9) < 0.03 and (v % 1 or k % 1)]
+        if KK and not any(esit(v, k) for k in KK) and yakin: kh.append(f"{t} (kartta {yakin[:2]})")
     if onay: open(os.path.join(A, "rakam_onay.log"), "a").write(time.strftime("%d.%m %H:%M ") + os.environ["RAKAM_ONAY"] + "\n")
     if hata: print("  RAKAM HATA (kural 136-A): kaynakta yok ->", ", ".join(hata[:8]), "| arama_ozet.md'ye kaynağıyla yaz ya da RAKAM_ONAY")
     if kh: print("  KART-METİN HATA (kural 136-B):", "; ".join(kh[:4]))
