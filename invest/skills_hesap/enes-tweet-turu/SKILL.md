@@ -806,3 +806,6 @@ Patlayan "basit ama derin soru" tweetleri (K111) kendi sözümüzle soru olarak 
 
 ## KURAL 134 (30.11)
 Tur önce gorevler/tur_kisa.md + ornekler.md ile yazılır; kural değişikliği öncesi `python3 invest/kapi_test.py` KAPI TEST TAMAM; tur başında `python3 invest/durum.py`.
+
+## KURAL 116-B / 86-U (30.11)
+UZUN ve TEZ türünde teknik öğeler (ortalama, RSI, seviye) temel analizle birlikte kullanılabilir; UZUN uzunluk tavanı 4000 karakter.
