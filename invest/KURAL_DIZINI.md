@@ -106,3 +106,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 104-T (Enes 30.11 21:03): kart çeşitliliği: K4.tema_sec() 7 tema dönüşümlü (son 4 tekrar yok), kart türü son 5'te en çok 1.
 - 109-B (Enes 30.11 20:56 onay, 14 gün deneme): ilk geçişte 'Nvidia ($NVDA)' serbest, ad bir kez, sonrası ticker.
 - 133 (Enes 30.11 21:09 'ona biraz daha benzer'): SORU kalıbı: merak sorusu tweeti soruyla bitebilir (yayin_kontrol.sh <TUR> SORU); cevap ertesi gün kartlı ayrı tweet. Cümle çevirisi yok.
+- 116-B/86-U (30.11): UZUN/TEZ türünde teknik öğeler serbest (birleşik analiz), UZUN uzunluk tavanı 4000.
