@@ -45,6 +45,22 @@ elif a[0] == "basarisiz":
     for r in sorted(S, key=lambda r: r["_g"])[:5]:
         neden = [f"{k}={v} (medyan {st.median(by[k][v]):.0f})" for k, v in (("tur", r["tur"]), ("saat", r["saat"][:2]), ("duzen", r.get("duzen", "?"))) if len(by[k][v]) >= 3 and st.median(by[k][v]) < m * 0.8]
         print(f"- {int(r['_g'])} | {r['tarih']} {r['saat']} {r['tur']} | {ilk_satir(r)[:70]} | {'; '.join(neden) or 'tür/saat/düzen normal -> konu veya ilk satır'}")
+elif a[0] == "uzunluk":
+    import json
+    K = json.load(open(os.path.join(D, "kalite_defteri.json")))
+    Z = [(k.get("zaman"), k.get("uzunluk")) for k in K]
+    p = os.path.join(D, "alt_veri", "uzunluk_arsivi.csv")
+    if os.path.exists(p): Z += [tuple(l.strip().split(",")[:2]) for l in open(p, encoding="utf-8") if l.strip()]
+    E = {}
+    for z, u in Z:
+        try: t = dt.datetime.strptime("2026." + z, "%Y.%d.%m %H:%M").replace(tzinfo=TZ); u = int(u)
+        except Exception: continue
+        c = [r["_g"] for r in R if abs((r["_t"] - t).total_seconds()) <= 1800]
+        if c: E[z] = (u, c[0])
+    print(f"UZUNLUK KIYASI ({len(E)} eşleşen tweet)")
+    for lo, hi in ((0, 280), (280, 500), (500, 900), (900, 1500), (1500, 99999)):
+        v = [g for u, g in E.values() if lo <= u < hi]
+        if v: print(f"  {lo}-{hi} karakter: {len(v)} tweet, medyan {st.median(v):.0f}")
 elif a[0] == "yeniden":
     n = dt.datetime.now(TZ); C = [r for r in R if dt.timedelta(hours=48) <= n - r["_t"] <= dt.timedelta(hours=120) and r["_g"] >= 2 * med]
     print(f"YENİDEN İŞLEME ADAYI (48-120 saat, ≥2x medyan {med:.0f}): {len(C)}")

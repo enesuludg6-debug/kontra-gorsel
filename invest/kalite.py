@@ -211,6 +211,9 @@ def main():
         f.update({'imza': yapi_imzasi(t), 'kalip': (a[a.index('--kalip') + 1].upper() if '--kalip' in a else ''), 'tur': tur, 'zaman': _n.strftime('%d.%m %H:%M'), 'gun': (_n - dt.timedelta(hours=2)).strftime('%d.%m'), 'uzunluk': len(t.strip()), 'acilis': acilis_tipi(t), 'metin': t.strip()})
         print('ACILIS (kural 79):', f['acilis'], '-> kayit.py --konu basina [A:' + f['acilis'] + '] ekle')
         d.append(f); json.dump(d[-60:], open(D, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        # 30.11 uzunluk arşivi (uzun/kısa kıyası için kalıcı; kalite defteri 60'ta kesiliyor)
+        import os as _o; _p = _o.path.join(_o.path.dirname(D), 'alt_veri', 'uzunluk_arsivi.csv')
+        with open(_p, 'a', encoding='utf-8') as _f: _f.write(f"{f.get('zaman','')},{f.get('uzunluk','')},{f.get('kalip','')}\n")
         print('KALITE KAYDEDILDI'); return
 
     l = low(t); n = len(t.strip()); hata = []; uyari = []

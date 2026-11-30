@@ -322,5 +322,17 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 28,
+  "tarih": "2026-11-30",
+  "ad": "UZUN günde 4 denemesi (Enes gözlemi)",
+  "tur": "içerik",
+  "olcut": "UZUN medyan vs genel medyan, 900+ karakter kovası",
+  "beklenen": "UZUN ≥1,3x genel",
+  "kaynak": "Enes",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

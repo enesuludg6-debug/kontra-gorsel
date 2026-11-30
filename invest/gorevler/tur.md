@@ -1,5 +1,6 @@
 # Otomatik paylaşım turu (kural 42 + 95 + 96 + 97 + 98 + 99) — SABİT TALİMAT
 > ARALIK SERBEST (Enes 30.11 20:28: 'istersen 5 dk istersen 1 saat'): tweetler arası en az süre kuralı (kural 112 20 dk, plan aralık) KALKTI. Karar: son dakika/alıntı hemen; aynı saatte yığılma algoritmada yazar çeşitliliği cezası yer (YONETICI 2), o yüzden sıradan tweetleri yine yay. Sıradaki tur zamanı da serbest (5-60 dk).
+> UZUN DENEMESİ (30.11 20:40, Enes gözlemi + veri: UZUN medyan 473 vs genel 346, n=3): 7 gün UZUN günde 4 (2 tek blok, 1 zincir, 1 serbest), 07.12'de `icerik_ogren.py uzunluk` ile karar.
 > ZİNCİR (Enes 30.11 20:38 onay): UZUN türün günlük 2'sinden biri 3-4 tweetlik zincir (Buffer create_post metadata.twitter.thread, outer text = ilk öğe); her öğe kendi başına okunur, ilk öğe kanca. Konuya [ZINCIR]. Diğeri tek blok -> 14 günde kıyas.
 > AÇILIŞ PENCERESİ (Enes 30.11 20:38 onay): hafta içi 16:30-18:30 TSİ (ABD açılışı 17:30 ±1 saat) günün en güçlü 3-4 tweeti buraya; konuya [ACILIS]. 14 günde pencere içi/dışı kıyas.
 > KREDİ (29.11): tur başında YALNIZ `python3 invest/tur_baglam.py` çalıştır; uzun dosyaları baştan okuma. Alıntı fırsatı (yaşı <30 dk büyük post) varsa ilk iş o.
