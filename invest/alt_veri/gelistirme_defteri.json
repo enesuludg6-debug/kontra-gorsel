@@ -154,5 +154,17 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 14,
+  "tarih": "2026-11-30",
+  "ad": "Kartsız zorunluluğu kalktı, görsel içeriğe göre",
+  "tur": "içerik",
+  "olcut": "kartsız vs kartlı medyan görüntülenme (kartsız ≥15 örnek)",
+  "beklenen": "karar verisi; kartlı oran ~%70-80",
+  "kaynak": "Enes",
+  "olcum": "2026-12-14",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]
