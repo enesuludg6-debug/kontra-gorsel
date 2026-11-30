@@ -1,3 +1,6 @@
+# >>> 30.11.2026 GÜNCEL — SONRAKİ HESAP DEVRİ (E -> F) <<<
+Eski devir notları aşağıda yalnız tarihçe; içlerindeki eski kurallar (Anthropic yasağı, 20 dk aralık, 20-40 tweet) GEÇERSİZ. Güncel adımlar: invest/BASLA.md ikinci mesaj + YONETICI §5 '30.11 GÜNCEL YOL' (devir.py). Güncel tercihler TERCIHLER.md '30.11 ENES TERCİHLERİ', kurallar KURAL_DIZINI.md (en yeni satırlar geçerli).
+
 # >>> 28.11.2026 12:25 EK — HESAP DEVRİ D → E (YENİ CLAUDE HESABI, ÖNCE BUNU OKU) <<<
 - Enes 28.11 12:22: "başka bir hesaba geçeceğim, ne yazarsan geçer, tüm her şeyi aynı şekilde yapar, tüm yetenekleri uygular". Yeni hesabın etiketi **E** (o hesapta sonraki sohbetler E2, E3 ...). Enes'e SORU SORMA; eksik varsa ne yapacağını tek cümleyle söyle ve yap.
 - SIRA:

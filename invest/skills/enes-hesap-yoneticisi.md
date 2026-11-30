@@ -65,3 +65,6 @@ Tek seferlik iş kurulunca `devir.py kaydet`; hesap devrinde `devir.py hazirla <
 - Toplu tur: turda 2-3 tweet zamanla, sonraki tur 60-90 dk. Enes son 20 dk aktifse tur 30 dk ertelenir (`enes_aktif.py kontrol`).
 - Fiyat yalnız `python3 invest/fiyat.py`. Zayıf sabit zincir Pazar `zincir_karne.py uygula` ile seyrekleşir.
 - Enes'in onayladığı her şey aynı turda repoya (KURAL_DIZINI + görev + yetenek) yazılır; başka sohbet/hesap oradan uygular.
+
+## KURAL 138 (30.11 22:26)
+Tur başında `invest/gorevler/tur_kisa.md` GÜNLÜK ZORUNLULAR uygulanır: AKIS ≥1 kartlı, TA-STİL ≥2, UZUN denemesi, alıntı + 48 saat kendi alıntı, ilk saat ölçümü (`ilk_saat.py`), yanıt cevap taslakları, çeşitlilik, Enes tweetlerinden öğrenme. Enes tercihlerinin güncel listesi `invest/TERCIHLER.md` 30.11 bloğu; aynı konuda KURAL_DIZINI en yeni satırı geçerli.

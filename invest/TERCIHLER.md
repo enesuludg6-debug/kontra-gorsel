@@ -4,7 +4,7 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 ## Yönetim
 - 29.11'den beri hesabı Claude yönetiyor, sınırsız yetki (YONETICI.md). Günlük tweet sayısı serbest (2-80), veriye göre.
 - Konsept değişmez: Türkçe, ABD borsası + yapay zeka hisseleri, Enes'in sesi, AI-pozitif. Ayıp, siyaset, al/sat tavsiyesi yok.
-- Yetenekler Claude'un kontrolünde (ekle/sil/düzenle); kurallar değişecekse Enes'in onayı. Günde en az 1 geliştirme fikri, sürekli kredi tasarrufu, aylık algoritma incelemesi.
+- Yetenekler VE kurallar Claude'un kontrolünde (Enes 30.11: 'istediğin gibi kural ve yetenekleri değiştirebilirsin'); her değişiklik veriyle, KURAL_DIZINI satırı + Enes'e not. YONETICI §1 DEĞİŞMEZ maddeler hariç. Günde en az 1 geliştirme fikri, sürekli kredi tasarrufu, aylık algoritma incelemesi.
 - Enes'in X hesabına giriş yok, x.com otomasyonu yok; paylaşım Buffer'dan. Portföy güncellemesi ve TradingView TA tweetlerini Enes kendisi atar.
 - Taslaklar insanlaştırma ölçüsünden geçer (insan_puan.py; tarayıcı varsa insanlaştırıcı siteler, Enes her siteye izin verdi).
 
@@ -12,7 +12,7 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - Basit, doğal, insan gibi; "kritik nokta", "vb." gibi yapay zeka bağlaçları yok. Ortak "biz" ("bu hafta görmüştük", "bizi ilgilendiren"); veri/piyasa özne olmaz; "X şu," sunum yok; süslü mecaz yok; tek kıyas rakamı; görselin başlığı metinde tekrarlanmaz; 1-2 cümlelik paragraf; "yapay zeka" şapkasız.
 - Kendi sesi + çok üst düzey borsacı profesyonelliği birlikte; ağır terim sade Türkçeyle açılır; aynı kalıp tekrar etmez.
 - Her tweette görüş: bilançoda "beğendim/beğenmedim" ve neden; haberde "bence bunu yapmaları şu yüzden iyi/kötü". Görüş cümlesi her tweette farklı.
-- Yasak: soru ile bitirmek, "okuma" çerçeveleri ("şöyle okuyorum"), "... saymam", "Bu yüzden X'i ciddiye alıyorum", kişileştiren/kehanet kapanışları, "fikrim/görüşüm değişebilir" ailesi, seviyelerde işlem fiili (eklerim, çıkarırım...). Tetikleyici düz ve tek akışta ("445'in altında kapanış gelmedikçe trendde bozulma yok").
+- Yasak (SORU kalıbı tweetleri hariç, 30.11): soru ile bitirmek, "okuma" çerçeveleri ("şöyle okuyorum"), "... saymam", "Bu yüzden X'i ciddiye alıyorum", kişileştiren/kehanet kapanışları, "fikrim/görüşüm değişebilir" ailesi, seviyelerde işlem fiili (eklerim, çıkarırım...). Tetikleyici düz ve tek akışta ("445'in altında kapanış gelmedikçe trendde bozulma yok").
 - Teknik öğeler yalnız teknik analiz tweetlerinde; diğerlerinde temel tetikleyici.
 - Şirket adları $TICKER ($NVDA'nın). Bilançoda dönem: "Eylül 2026 çeyreği (mali 2027 2. çeyrek)".
 - Rakamlar birincil kaynaktan doğrulanır, 2 kaynak ya da "civarı"; doğrulanamayan rakam yayımlanmaz.
@@ -32,3 +32,16 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - Görüntülenmelerden sürekli öğren, içerik karışımını ayarla (perfogren her gün, yönetici planı).
 - Yeni sohbette var olan zamanlanmış görevler çoğaltılmaz, yalnız eksik olan kurulur.
 - 124-E: 'tamamen her şey sende' (Enes 29.11 10:56) — geliştirme süreci de Claude'da.
+
+## 30.11 ENES TERCİHLERİ (E hesabı; hepsi KURAL_DIZINI + tur_kisa.md'de)
+- Yapay zeka gibi duran ifade YOK: 'haklı bulurum', 'görüşüm değişir', 'iskonto', 'katalizör', 'asimetri', 'bu bir ... değil', 'kumar', 'gündeme gelir' vb. (125/127). Mecaz YOK: 'sınav', 'fırtına', 'yakıt', 'çıta', 'fren', 'yol haritası', 'turnusol' vb. (128). Aynı ifade aynı gün iki tweette yok.
+- Tweetler arası sabit aralık YOK ('istersen 5 dk istersen 1 saat'); toplu tur 60-90 dk.
+- Görsel çeşitliliği: tek tip/tek renk kart yok, 7 tema dönüşümlü (tema_sec), kart türü tekrar etmez. Opsiyon akışı tweetleri HER ZAMAN kartlı; veri/teknik tweet görselsiz atılmaz.
+- Opsiyon akışı günde ≥1 (üst sınır yok); 10 akış hesabı eşit kaynak + WhalesFlowRadar. Teknik tweet günde ≥2. Mj4Stocks temel+teknik fikir kaynağı.
+- Tweet yazmadan önce aynı konudaki X tweetleri taranır (129); beğenilen fikir kendi cümlemizle, bizim görüşümüz olarak girer; cümle/görsel kopyalanmaz.
+- Viral tarz: takipçiye göre çok etkileşim alan güncel postun TARZINDA bize özgü tweet; hisse örneği vermeden genel olabilir.
+- Uzun tweetler daha çok görüntülendi (Enes gözlemi) -> uzun denemesi; içerik tutup tutmadığı HER GÜN kontrol edilip karışım ayarlanır (icerik_ogren.py gunluk).
+- Anthropic tweete girebilir (30.11 22:04), doğrulanmış ve tarafsız dille.
+- Kişi/şirket durumu o günün kaynağıyla doğrulanır (Huang hatası, 126).
+- Canva kullanılmaz (Enes 30.11; yalnız 5 örnek istendi, onay bekliyor).
+- Onaylanan her şey başka sohbet/hesapta da aynen uygulanır (137).

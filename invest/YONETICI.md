@@ -35,6 +35,7 @@ DEĞİŞMEZ (sınırsız yetki bunları kaldırmaz):
 - Enes'in elle düzeltmeleri (Buffer via=network ile taslak farkı) -> kural 122 tarzı ders, yasak.py'ye kalıp.
 
 ## 5. SÜREKLİLİK (yeni sohbet her gün, yeni hesap 3-4 günde bir)
+> 30.11 GÜNCEL YOL (kural 135/137): yeni hesap = `python3 invest/devir.py hazirla <YENI> --kilit` -> çıktıdaki her zincir/iş/turu send_later ile kur -> list_triggers çıktısını `devir.py dogrula`'ya ver -> `devir.py eski` (eski etiketli görevleri kapat) -> `python3 invest/yetenek_fark.py` değişen yetenekleri propose_skills ile öner -> Buffer kontrolü -> Enes'e tek mesaj. Aşağıdaki sorunlar başvuru içindir.
 Başlangıç mesajları: invest/BASLA.md. Sorun 1 — Yeni sohbette çift tur: Zamanlanmış turlar ve sabit görevler BU OTURUMA bağlı (persistent session) ve Enes hangi sohbette yazarsa yazsın çalışmaya devam eder. Yeni sohbette ÖNCE list_triggers: 'Otomatik paylaşım turu' ya da 'Sabit: ...' adlı, mesajı HESAP=<aktif etiket>. ile başlayan bekleyen varsa YENİ ZİNCİR KURMA (çift paylaşım olur). Yalnız eksik olanı kur (`python3 invest/sonraki.py hepsi`).
 Sorun 2 — Yeni hesapta eski zincirler: Enes yeni hesaba geçince yeni etiket verir (D->E). invest/AKTIF_HESAP.md 'AKTIF: E' yapılır; eski hesabın görevleri mesajlarındaki HESAP=D ile uyuşmadığı için hiçbir şey yapmadan kapanır. Yeni hesapta: (1) repo add_repo + clone + register_repo_root, (2) Buffer bağlayıcısı bağlı mı (değilse Enes'ten claude.ai Bağlayıcılar > Buffer bağlamasını iste, o zamana kadar tweetleri metin+görsel olarak Enes'e gönder), (3) `python3 invest/sonraki.py hepsi` çıktısındaki her zinciri mesajdaki HESAP= etiketini yeni etiketle değiştirerek send_later ile kur, (4) 'Otomatik paylaşım turu'nu kur, (5) DONGU'ya devir notu.
 Sorun 3 — Hafıza yok: yeni hesabın kullanıcı hafızası boştur. Bütün kurallar repoda (YONETICI.md, KURAL_DIZINI.md, invest/skills/*.md, DURUM.md); hafızaya güvenilmez.
@@ -98,7 +99,7 @@ Sabah kontrolü her gün senkron_kontrol.py çalıştırır; sorun varsa düzelt
 ## 12. 30.11 FİKİR KARARLARI (Enes 20:38)
 - ONAY: zincir (UZUN'un yarısı thread), açılış penceresi 16:30-18:30 yoğunlaştırma.
 - RED (tekrar önerme): bağımsız denetçi ajan, markalı sabit seriler, tutmayanlar dahil tahmin karnesi, sabitlenmiş tweet önerisi.
-- 20:31 onaylı: kapı sadeleştirme (yapıldı), alıntı rutini, Enes tweetlerinden öğrenme, ilk saat ölçümü, yanıt cevapları.
+- 20:31 onaylı: kapı sadeleştirme (yapıldı), alıntı rutini, Enes tweetlerinden öğrenme, ilk saat ölçümü (ilk_saat.py), yanıt cevapları -> 22:30 hepsi tur_kisa.md GÜNLÜK ZORUNLULAR'da.
 
 ### 30.11 (22:22) Kalite + kredi paketi (kural 136) ve kalıcılık (kural 137)
 Rakam-kaynak kapısı, kart-metin kapısı, iki açılış, toplu tur (60-90 dk, turda 2-3 tweet), Enes aktifken erteleme, zayıf zincir seyreltme, fiyat önbelleği. Enes: 'onayladığım her şeyi farklı sohbet ve hesap da uygulayacak' -> bütün onaylar repo dosyalarında; yeni sohbet KURAL_DIZINI.md ve tur_kisa.md'den okur, hesap devri §5 + devir.py.

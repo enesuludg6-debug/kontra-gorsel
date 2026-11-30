@@ -10,4 +10,13 @@ Uzun kural listesi yerine bu sayfa + örnekler. Yasaklar ve doğruluk KODDA (yay
 5. GÖRSEL: veri/grafik/teknik/tablo -> kart (`K4.tema_sec()`, kart türü son 5'te 1 kez); tek karşılaştırmalı son dakika/soru -> kartsız. AKIS kartlı.
 6. KAPI: `bash invest/yayin_kontrol.sh <TÜR> <KALIP> < metin` GEÇTİ -> Buffer. Son dakika shareNow; turdaki diğer tweetler customScheduled ile önümüzdeki 60-90 dk'ya yayılır (aralık serbest, ama aynı dakikaya iki tweet koyma). Kart ile metin rakamı farklıysa kapı durdurur (136-B).
 7. KAYIT: `kalite.py kaydet` + `kayit.py` + `durum.py`. Sıradaki turu 60-90 dk sonraya (`python3 -c "import random;print(random.randint(60,90))"`; zamanlanmış tweetlerin bitişinden sonra) send_later ile kur + `python3 invest/devir.py kaydet` (mesaj şablonu gorevler/tur.md sonu, etiket mesajdaki). Enes'e yalnız istenirse ya da önemli bir şey varsa yaz.
+GÜNLÜK ZORUNLULAR (Enes onaylı; `python3 invest/durum.py` eksikleri gösterir, eksik varsa o turda öncelik):
+- OPSİYON AKIŞI (AKIS) günde ≥1, HER ZAMAN kendi kartımızla; kaynaklar skill enes-opsiyon-akisi (10 akış hesabı eşit + WhalesFlowRadar).
+- TA-STİL teknik tweet günde ≥2 (hafta içi biri ≥19:00, biri ≥23:00); stil_cizim.py grafiğiyle. Temel+teknik fikir kaynakları X_NABIZ.md (Mj4Stocks dahil).
+- UZUN tweet denemesi (7 gün, günde ~4; yarısı zincir/thread); açılış penceresi 16:30-18:30 yoğun.
+- ALINTI: günde plan kadar; son 6 saatte patlayan konsepte uygun büyük finans postu (Buffer metadata.twitter.retweet.id) + 48 saat kendi en iyi tweetimizi yeni veriyle alıntı (gece özeti seçer).
+- İLK SAAT: 50-90 dk önce atılan tweetler için Buffer get_post -> `python3 invest/ilk_saat.py kaydet <id> <görüntülenme> <dk>`; `ilk_saat.py rapor` ZAYIF ise o düzeni gün içinde tekrar etme, GÜÇLÜ ise aynı konuda devam/alıntı.
+- YANIT CEVAPLARI: nöbetçi ve gece özeti, en çok görüntülenen tweetlerimize gelen yanıtları x.com aramasıyla bulur; cevap gerektiren 1-2 tanesine taslak cevap Enes'e gider (Enes kendisi atar; X'e giriş yok).
+- ÇEŞİTLİLİK: kart teması `K4.tema_sec()`, kart türü son 5'te 1 kez; aynı ifade aynı gün iki tweette yok (127-B); mecaz ve yapay zeka kalıbı yok (125/127/128, yasak.py).
+- ENES TWEETLERİNDEN ÖĞRENME: perfogren her gün Enes'in kendi tweetlerini (Buffer via=network) okur, duruşu ENES_GORUS_PROFILI.md'ye, yazım farkını yasak.py/ornekler.md'ye işler.
 KURAL DEĞİŞİKLİĞİ yaparken: önce `python3 invest/kapi_test.py` KAPI TEST TAMAM olmalı.

@@ -5,3 +5,4 @@
 4. `python3 invest/yetenek_fark.py`: değişen varsa propose_skills kartı (en çok 3; mevcut yetenek için improvement + edits), sonra `yetenek_fark.py onerildi <adlar>`.
 5. Enes'e TEK mesaj, en çok 3 satır: "Bugün N tweet, ~X görüntülenme, en iyisi: ... | Yarın: ... | (varsa) kart: ..."
 6. DONGU'ya '- 01:3x GECE ÖZETİ ...', commit + push.
+- (138) YANIT CEVAPLARI: WebSearch allowed_domains x.com 'EnesInvestUS' son 24 saat; cevap gerektiren 1-2 yanıta kısa taslak cevap (Enes sesi, kapıdan geçmiş) Enes'e mesajla; Enes kendisi atar.
