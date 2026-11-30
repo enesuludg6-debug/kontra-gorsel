@@ -1,0 +1,103 @@
+{
+ "gun": "2026-11-30",
+ "guncelleme": "30.11 22:08",
+ "sistem_tweet": 9,
+ "zamanli": [
+  {
+   "saat": "22:15",
+   "tur": "HABER",
+   "konu": "[ADTICKER] GOOGL +6 Gemini 4 Neon SWE-sweep 12 8 -> 39 Antigravity  TP",
+   "duzen": "sutun",
+   "durum": "zamanlı"
+  }
+ ],
+ "bugun": [
+  {
+   "saat": "20:18",
+   "tur": "SONDAKIKA",
+   "konu": "$NVDA ayrışma sepet toparlanırken yatay  ileri F/K 12 [merak radarı yo",
+   "duzen": "kartsiz",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "20:40",
+   "tur": "AKIS",
+   "konu": "AKIS LUNR 12C 19.03.27 ~272K$ ask ort 2 23 (FL0WG0D  Enes ekranı; Yaho",
+   "duzen": "kartsiz",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "20:46",
+   "tur": "AKIS",
+   "konu": "AKIS TSLA 220C 08.01.27 ~5 4M$ derin içeride (hisse ikamesi) (WhalesFl",
+   "duzen": "kiyas",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "21:05",
+   "tur": "TEKNIK",
+   "konu": "TA-STİL 1/2 SPY haftalık 40H ortalama 734 5 sınavı (Jake__Wujastyk ayl",
+   "duzen": "stil_cizim",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "21:11",
+   "tur": "SORU",
+   "konu": "K111 SORU genel: hisse %30 düşünce silinen yüzlerce milyar nerede (big",
+   "duzen": "kartsiz",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "21:30",
+   "tur": "TARIHSEL",
+   "konu": "K111 Deutsche Bank 200 yıl 19 teknoloji devrimi: IT hisse zirvesi ~5 4",
+   "duzen": "kiyas",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "21:45",
+   "tur": "UZUN",
+   "konu": "TSLA dört veri: SpaceX birleşme (WSJ)  Polymarket %50  220C 5 4M$  tek",
+   "duzen": "olcer",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "22:00",
+   "tur": "HABER",
+   "konu": "HAREKET RADARI MU +8 4 KB Securities bellek stoku <10 gün  2027 DRAM +",
+   "duzen": "kartsiz",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "22:15",
+   "tur": "HABER",
+   "konu": "[ADTICKER] GOOGL +6 Gemini 4 Neon SWE-sweep 12 8 -> 39 Antigravity  TP",
+   "duzen": "sutun",
+   "durum": "zamanlı"
+  },
+  {
+   "saat": "22:05",
+   "tur": "SONDAKIKA",
+   "konu": "ANT eğitim 6 hafta ertelendi  14 gün bekleme  yasa çağrısı; ANT +11 (E",
+   "duzen": "kartsiz",
+   "durum": "atıldı"
+  }
+ ],
+ "turler": [
+  "AKIS",
+  "HABER",
+  "SONDAKIKA",
+  "SORU",
+  "TARIHSEL",
+  "TEKNIK",
+  "UZUN"
+ ],
+ "duzenler_son5": [
+  "kiyas",
+  "olcer",
+  "kartsiz",
+  "sutun",
+  "kartsiz"
+ ],
+ "acik_hatalar": []
+}

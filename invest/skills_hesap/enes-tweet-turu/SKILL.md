@@ -803,3 +803,6 @@ Mecaz yok: "gündeme gelir, sarsıntı, sınav, nefes, fırtına, yakıt, çıta
 
 ## KURAL 133 SORU KALIBI (Enes 30.11 21:09)
 Patlayan "basit ama derin soru" tweetleri (K111) kendi sözümüzle soru olarak atılabilir: kalıp SORU, soruyla bitebilir, görsel yok. Cevap ertesi gün kartlı ayrı tweet (yanıtlardaki iyi tahminlerle).
+
+## KURAL 134 (30.11)
+Tur önce gorevler/tur_kisa.md + ornekler.md ile yazılır; kural değişikliği öncesi `python3 invest/kapi_test.py` KAPI TEST TAMAM; tur başında `python3 invest/durum.py`.

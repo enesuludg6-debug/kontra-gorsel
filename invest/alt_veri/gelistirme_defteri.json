@@ -466,5 +466,53 @@
   "olcum": "2026-12-14",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 40,
+  "tarih": "2026-11-30",
+  "ad": "Kural diyeti tur_kisa + örnekler",
+  "tur": "kalite",
+  "olcut": "Enes 'yapay' düzeltmesi + kapıdan dönüş sayısı + medyan görüntülenme",
+  "beklenen": "düzeltme 0, dönüş <1, medyan +%10",
+  "kaynak": "araştırma",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 41,
+  "tarih": "2026-11-30",
+  "ad": "Kapı test seti",
+  "tur": "süreç",
+  "olcut": "kural değişikliği sonrası yanlış alarm sayısı",
+  "beklenen": "0",
+  "kaynak": "araştırma",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 42,
+  "tarih": "2026-11-30",
+  "ad": "Gün durumu JSON",
+  "tur": "süreç",
+  "olcut": "tur başı araç çağrısı sayısı",
+  "beklenen": "-%20",
+  "kaynak": "araştırma",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 43,
+  "tarih": "2026-11-30",
+  "ad": "Arama özeti dosyası",
+  "tur": "kredi",
+  "olcut": "tur başına token/araç çağrısı",
+  "beklenen": "-%15",
+  "kaynak": "araştırma",
+  "olcum": "2026-12-07",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

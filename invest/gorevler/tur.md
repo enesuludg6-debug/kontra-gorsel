@@ -1,4 +1,5 @@
 # Otomatik paylaşım turu (kural 42 + 95 + 96 + 97 + 98 + 99) — SABİT TALİMAT
+> 30.11 KURAL DİYETİ: ÖNCE invest/gorevler/tur_kisa.md uygula; bu dosya yalnız başvuru (grep).
 > ARALIK SERBEST (Enes 30.11 20:28: 'istersen 5 dk istersen 1 saat'): tweetler arası en az süre kuralı (kural 112 20 dk, plan aralık) KALKTI. Karar: son dakika/alıntı hemen; aynı saatte yığılma algoritmada yazar çeşitliliği cezası yer (YONETICI 2), o yüzden sıradan tweetleri yine yay. Sıradaki tur zamanı da serbest (5-60 dk).
 > UZUNLUK KONUYA GÖRE (Enes 30.11 20:41 onay): tür değil konu belirler. Tek bilgi/son dakika/akış -> kısa (≤500); birden fazla veri, neden-sonuç zinciri, karşılaştırma ya da eğitici -> UZUN (1500+, tek blok ya da zincir). Karar DONGU'ya 'uzunluk: kisa|uzun (neden)'.
 > UZUN DENEMESİ (30.11 20:40, Enes gözlemi + veri: UZUN medyan 473 vs genel 346, n=3): 7 gün UZUN günde 4 (2 tek blok, 1 zincir, 1 serbest), 07.12'de `icerik_ogren.py uzunluk` ile karar.
