@@ -365,3 +365,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 14:39 | AKIS | MU 2027 call akışı (net yön, kural 149) | kart-kiyas | 6b0eb2008daecbd5abe68187 |
 | 01.12 | 15:07 | BEKLENTI | Bu gece 6 bilanço: opsiyon beklentisi vs son 4 ort; OKTA ucuz (kart5 tablo) | kart5-tablo | 6b0eb899cc8653a46697d0d6 |
 | 01.12 | 15:23 | PORTFOY | NBIS tepeden %67 düşüş, gelir tahmini 1,2->6,8 Mr$ (ilk kart6 app grafik) | kart6-app | 6b0ebc4dae63d4b0f7cd96c2 |
+| 01.12 | 16:12 | VERI-BAKIR_ALTIN | Bakır/altın 1 ayda -%8,7, 10Y %4,92 yerinde; 4,8 altına kadar bekliyorum | kart6-iki-cizgi | 6b0ec7b059562ef3a3f98a65 |
