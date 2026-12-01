@@ -25,3 +25,4 @@
 - BE sonraki çeyrek (4Ç26, 04.02.2027) EPS beklentisi 0,96 $ (UW eps_mean_est), street 1,14.
 - BE sonraki bilanço 4 Şubat 2027 (UW upcoming report_date 2027-02-04, tahmini).
 - 01.12 CNN Korku-Açgözlülük 30.11 kapanış 29,1 (korku), 27.11 29,5, 23.11 14,9, 3 ay dibi 11,0 (24.11). Nasdaq 100 genişlik: 50g üstü %49, 200g üstü %56 (teknik_ust genislik). QQQ 658,15, 50g 704,47.
+- KASIM 2026 aylık (Yahoo 31.10 -> 30.11 kapanış): S&P 500 7.580,07 -> 7.344,73 (-%3,1); Nasdaq 100 28.384,85 -> 27.065,43 (-%4,6); Dow -%1,8; Russell 2000 -%2,2; NVDA -%25,5; SOXX -%12,3; COHR +%15,4; TSLA +%3,5; NBIS -%38,2; VRT -%19,3; DOCN -%14,2; CBRS -%8,8; SITM -%1,4; RKLB -%0,8. 24/7 Wall St (Webull): NDX 27.604 altında biterse 2008'den beri en kötü Kasım -> 27.065 ile altında.
