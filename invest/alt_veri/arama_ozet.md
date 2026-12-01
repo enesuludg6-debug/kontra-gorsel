@@ -24,3 +24,4 @@
 - BE 3. çeyrek EPS 0,76 vs beklenti 0,56 (UW earnings history). GEX (oi): put wall 182,5, flip 192,16, call wall 300. 50g 224,02, 200g 224,35.
 - BE sonraki çeyrek (4Ç26, 04.02.2027) EPS beklentisi 0,96 $ (UW eps_mean_est), street 1,14.
 - BE sonraki bilanço 4 Şubat 2027 (UW upcoming report_date 2027-02-04, tahmini).
+- 01.12 CNN Korku-Açgözlülük 30.11 kapanış 29,1 (korku), 27.11 29,5, 23.11 14,9, 3 ay dibi 11,0 (24.11). Nasdaq 100 genişlik: 50g üstü %49, 200g üstü %56 (teknik_ust genislik). QQQ 658,15, 50g 704,47.
