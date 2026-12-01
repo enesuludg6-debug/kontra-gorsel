@@ -892,3 +892,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 21:45 (01.12) AUTO (TEMEL-FIKIR): 20261201_2145_rbrk.jpg (kart6-app) - TUR-0112-2005; kaynak şirket bülteni/Fool/BigGo + Shay X; tarama: Shay RBRK ARR Buffer 6b0eff44ec55d1f92cb68860. Son 3 duzen: kart6-app, 4 4 yıl zirve), kart6-app.
 - 22:15 (01.12) AUTO (SEKTOR): 20261201_2215_yzaltyapi.jpg (kart5-tablo) - TUR-0112-2005; kaynak Yahoo kapanışlar + hareket_radari Buffer 6b0eff45dc935a4e025be296. Son 3 duzen: 4 4 yıl zirve), kart6-app, kart5-tablo.
 - 22:45 (01.12) AUTO (EGITICI): - (kartsiz) - TUR-0112-2005; kaynak nasdaq.com/databento/euronews Buffer 6b0eff45dc935a4e025be30d. Son 3 duzen: kart6-app, kart5-tablo, kartsiz.
+- 23:00 (01.12) AUTO (BEKLENTI): - (kartsiz) - Enes 22:40 isteği; kaynak Yahoo/Zacks, TipRanks, UW Buffer 6b0f230be5673466dbbd57a4. Son 3 duzen: kart5-tablo, kartsiz, kartsiz.
