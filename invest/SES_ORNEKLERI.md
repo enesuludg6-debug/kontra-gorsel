@@ -45,3 +45,7 @@ Kaynak: Buffer via=network (Enes'in elle attıkları) + performans_veri.csv kayn
 - Yükselişte seçtiği: "Ben diplere yakınız demiştim. Buyrunuz." -> haklı çıkınca kısa, kendinden emin, hafif iğneleyici hatırlatma.
 - Uzun analiz: HÜKÜMLE başlar ("Bence ..."), sonra NEDENİNİ anlatır. (Başlık harfli başlık zorunlu değil; ilk cümle hüküm.)
 - Hitap: görüşte "ben/bence", topluluk ve grup konusunda "biz".
+- Tutan tahmin (Enes kendi yazdı): "Size RKLB 50 doları korur demiştim, ne olduğunu kendiniz görünüz efendim." -> hatırlatma + "kendiniz görünüz efendim" imza ifadesi; kısa, kendinden emin.
+- Tutmayan tahmin: HİÇ ANILMAZ (kural 23 ile aynı).
+- Rakam: konuya göre; haber/ironi tweetinde 1-2 rakam, bilanço/analizde çok rakam serbest.
+- Ton: "ben" diliyle, profesyonel ama samimi, biraz karışık; HER TWEET Enes elle oturup yazmış gibi görünmeli (makine/şablon izi yok: aynı kalıpla başlayan tweetler art arda gelmez, madde işareti listesi az, cümleler doğal akar).
