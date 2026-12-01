@@ -911,3 +911,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 00:56 (02.12) AUTO (BILANCO): bilanco_gece_0212.jpg (kart5-tablo) - Enes 00:25 'neden görsel koymadın' sonrası; CRDO/OKTA düşüncelerine kart eklendi Buffer 6b0f3b7babc33608850820b7. Son 3 duzen: logo-tek, rehbe), kart5-tablo.
 - 01:02 (02.12) AUTO (BILANCO-NEDEN): logo_mdb_orj_0212.jpg (logo-tek) - 160-F neden tweeti; kaynak arama_ozet 02.12 Buffer 6b0f3da49fcf28904377fb15. Son 3 duzen: rehbe), kart5-tablo, logo-tek.
 - 01:08 (02.12) AUTO (BILANCO-NEDEN): logo_gtlb_orj_0212.jpg (logo-tek) - 160-F neden tweeti; kaynak arama_ozet 02.12 Buffer 6b0f3da595da0f91f13a63f3. Son 3 duzen: kart5-tablo, logo-tek, logo-tek.
+- 02.12 00:50 CRDO düzeltme tweeti 01:14 planlandı (6b0f4105f77e1a4f4a8564d7). Enes 00:40 'beğenmedim' tweetini (6b0f382a...dce5) siliyor.
