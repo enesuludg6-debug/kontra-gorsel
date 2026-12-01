@@ -381,3 +381,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 23:00 | BEKLENTI | MRVL bilanço konsensüs: gelir 3,15 Mr$, EPS 1,10; Q4 rehber ~3,75 belirleyici | kartsiz | 6b0f230be5673466dbbd57a4 |
 | 01.12 | 23:30 | BEKLENTI | OKTA/MDB/GTLB konsensüs kartı; MDB kritik | kart5-tablo | 6b0f230cdd1e5b8284aa7f09 |
 | 02.12 | 00:09 | BILANCO | MDB Q3 sonuç: 781,7 vs 762, rehber yükseltildi, AH -%13 | kartsiz | 6b0f377b711a178bde8aade8 |
+| 02.12 | 00:09 | BILANCO | GTLB Q3 sonuç: 293,6 vs 282, Net ARR +%56, AH +%14 | kartsiz | 6b0f379a523aeed54a6669e0 |
