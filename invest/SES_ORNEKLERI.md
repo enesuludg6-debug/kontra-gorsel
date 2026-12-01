@@ -39,3 +39,9 @@ Kaynak: Buffer via=network (Enes'in elle attıkları) + performans_veri.csv kayn
 - Enes (iyi): "Bakır altına karşı bir ayda %8,7 eridi, faiz ise yerinden kıpırdamıyor. Bu ikisi uzun süre böyle gitmez, takipte kalmakta fayda var."
 - Sistem (kötü): "$NBIS tepeden %67 düştü, bence bu fiyattan yükseliş tarafı ağır basıyor. Analistlerin çeyreklik gelir tahmini..."
 - Enes (iyi): "$NBIS geliri 2 yılda 6 katına çıkacak deniyor, hisse tepeden %67 aşağıda. Bence bu fiyat fazla karamsar."
+
+## SES TESTİ CEVAPLARI (Enes 01.12 16:40, kural 155-B)
+- Düşüş haberi kalıbı (Enes kendi yazdı): "NVDA bilanço sonrası yüzde 8 düştü. Düşüşün sebebi büyük ihtimalle ... ama bence bu satış çok mantıklı değil, çünkü ..." -> OLGU + muhtemel SEBEP + "bence" ile KARŞI GÖRÜŞ + "çünkü" ile gerekçe. Hazır seçeneklerin hiçbirini seçmedi: ne kuru haber ne sadece espri; olgu-sebep-görüş-gerekçe.
+- Yükselişte seçtiği: "Ben diplere yakınız demiştim. Buyrunuz." -> haklı çıkınca kısa, kendinden emin, hafif iğneleyici hatırlatma.
+- Uzun analiz: HÜKÜMLE başlar ("Bence ..."), sonra NEDENİNİ anlatır. (Başlık harfli başlık zorunlu değil; ilk cümle hüküm.)
+- Hitap: görüşte "ben/bence", topluluk ve grup konusunda "biz".
