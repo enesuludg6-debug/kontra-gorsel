@@ -390,3 +390,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 00:40 | SONUC | CRDO 18:13 'rehber belirleyici' sınandı: rehber beklenti kadar, marj geriliyor, beğenmedim | kartsiz | 6b0f382a232cb2ab2d28dce5 |
 | 02.12 | 00:45 | BILANCO-DUSUNCE | OKTA beğenmedim, cRPO yavaşlama | kartsiz | 6b0f382a232cb2ab2d28dd27 |
 | 02.12 | 00:50 | BILANCO-DUSUNCE | MRVL beğendim, rehber +%4, LITE sulandırması | logo-tek | 6b0f382b29489a076b7cdf60 |
+| 02.12 | 00:56 | BILANCO | Gece toplu sonuç kartı: 5'i de beklentiyi geçti, 4'ü düştü | kart5-tablo | 6b0f3b7babc33608850820b7 |
