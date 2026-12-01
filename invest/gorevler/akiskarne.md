@@ -5,3 +5,5 @@
 4. panel_veri.py sonrası alt_veri/panel/akis_karne.json'u panele yükle (sabah.md panel adımı gibi).
 
 - KURAL 141-C: `python3 invest/sabah_puan.py karne` çalıştır; sonucu karne raporuna ve DURUM.md 'SABAH PUAN KARNESİ' satırına yaz.
+
+- KURAL 148-3 BALİNA KARNESİ HERKESE AÇIK (Enes 01.12 onayı): karne artık TWEET olur. `akis_karne.py guncelle` + `rapor` -> son 4 haftada tweetlediğimiz büyük akışlardan kaçı kârda (kontrat ve hisse bazında), en iyi/en kötü örnek. Kart kart4.siralama (akış başına % değişim), başlık "Balina karnesi: N işlemin X'i kârda". Kaybedenler de gösterilir (şeffaflık; kural 23 burada geçerli değil çünkü karne kendi tahminimiz değil, başkasının akışı). Hikâye zinciri: her akışın orijinal tweetini hikaye.py ile bul, karne tweeti en güçlü akışın tweetini alıntılayabilir. Tür BALINA-KARNE.

@@ -44,6 +44,7 @@ G = {
  "sabahanaliz": ("Sabit: sabah analizi 10:20", "gunluk", "10:20", None),  # kural 141 Enes 01.12: her gün 1 kez (hafta sonu dahil)
  "gexbulten": ("Sabit: GEX bülteni 16:45", "hafta_ici", "16:45", None),  # kural 145-3
  "akiskarne": ("Sabit: Akış karnesi Cmt 14:10", "haftalik", "14:10", 5),  # kural 145-1
+ "dortgrafik": ("Sabit: Haftanın 4 grafiği Paz 13:40", "haftalik", "13:40", 6),  # kural 148-6
  "vadesonu": ("Sabit: Cuma vade sonu (max pain + GEX) 16:20", "haftalik", "16:20", 4),  # kural 147-13
  "vadeli": ("Sabit: Vadeli eğri Paz 17:10", "haftalik", "17:10", 6),  # kural 145-5
  "nobetci":     ("Sabit: nöbetçi (akış kontrolü)", "coklu", None, ["13:30", "17:30", "21:30", "00:45"]),  # geliştirme 30.11

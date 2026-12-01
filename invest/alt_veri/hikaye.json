@@ -1,0 +1,34 @@
+{
+ "MU-1100C-3011": [
+  {
+   "t": "2026-12-01 13:17",
+   "buffer": "6b0e75ce48bc0a8b6eede9e0",
+   "x": "",
+   "oz": "MU 2027 1100C 16 Mn + 790P 8 Mn (14:10)"
+  }
+ ],
+ "BE-SPACEX": [
+  {
+   "t": "2026-12-01 13:17",
+   "buffer": "6b0e78f40da1630b29d4a2bd",
+   "x": "",
+   "oz": "BE SpaceX 4,3 GW başvurusu (11:20)"
+  }
+ ],
+ "NDX-DIP": [
+  {
+   "t": "2026-12-01 13:17",
+   "buffer": "6b0e9c07839abde2f0b3c3ef",
+   "x": "",
+   "oz": "NDX 27.065, teyit için 27.000 kalıcılık"
+  }
+ ],
+ "MRVL-2911": [
+  {
+   "t": "2026-12-01 13:18",
+   "buffer": "6b0be5525d138ae0a84fb9cc",
+   "x": "2126984521924980923",
+   "oz": "29.11 MRVL 4 Aralık opsiyon tweeti (2.547 görüntülenme); 17:10 alıntı, gece bilanço"
+  }
+ ]
+}

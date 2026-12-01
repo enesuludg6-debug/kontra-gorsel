@@ -1,0 +1,3 @@
+# Haftanın 4 grafiği — Pazar 13:40 (kural 148-6, Enes 01.12 onayı)
+Tek tweette 4 görsel (Buffer assets dizisine 4 görsel). Haftanın en çok konuşulan 4 verisi: (1) haftalık endeks/sektör getirisi (TL bazlı satır dahil, tl.py), (2) haftanın en büyük UW akışı ya da karanlık havuz bloğu, (3) haftanın bilanço sürprizi ya da opsiyonların beklediği vs gerçekleşen hareket, (4) uzun vade puanında haftanın en çok yükseleni (uzun_vade_sira.json; al/sat dili yok).
+Her grafik kart4 ile ayrı (tema aynı, numaralı başlık 1/4..4/4), rakamlar arama_ozet.md'de, 2 kaynak. Metin kısa: ilk satır ≤12 kelime, her grafik için tek cümle, sonda tek görüş. Kapı GEÇTİ -> yayinla_gorsel.sh x4 -> Buffer shareNow (assets 4 öğe, her birine altText). Tür DORT-GRAFIK. Kayıt + push. Enes'e tek satır.

@@ -51,12 +51,17 @@
  },
  {
   "ad": "İş: Bilanço gecesi 01.12 (MRVL CRWD +4)",
-  "at": "2026-12-02T00:15:00+03:00",
+  "at": "2026-12-02T00:06:00+03:00",
   "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma ve bu görevi kapat. TEK SEFERLİK İŞ (kural 39-41, skill enes-bilanco-13f). git pull. Bu gece kapanış sonrası bilançolar: MRVL (sıra 1, 17:10daki alıntı tweetinin devamı), CRWD (sıra 2, siber güvenlik rallisi + ZS satın alması bağlamı), sonra OKTA, MDB, CRDO, GTLB. Her biri için resmi bülten + 1 haber; gelir, EPS, rehber vs konsensüs, seans sonrası tepki. MRVL ve CRWD ayrı kartlı tweet, kalan dördü tek toplu kart; saatte en çok 2 tweet. Yarın MRVL/CRWD Çağrı ve Beklenen hareket 17:45 görevlerini kur (devir.py kaydet). Kayıt, push, Enes e kısa özet. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
  },
  {
   "ad": "Sonuç takibi: NDX 27.000 kalıcılık",
   "at": "2026-12-05T10:35:00+03:00",
   "mesaj": "HESAP=E. ... TEST-NDX-27000 (tam mesaj isler.py / Buffer 6b0e9c07 tweeti): NDX 1-4 Aralık kapanışlarının en az 3'ü ve 4 Aralık 27.000 üstü -> sonuç tweeti; değilse iç not. Bütün mesajlar bu sohbete."
+ },
+ {
+  "ad": "İş: Bilanço hazırlık 01.12 (MRVL CRWD)",
+  "at": "2026-12-01T23:20:00+03:00",
+  "mesaj": "HESAP=E. ... BİLANÇO HAZIRLIK MRVL CRWD (kural 148-2): konsensüs 2 kaynak, beklenti kartı + boş şablon alt_veri/bilanco_hazir/<T>.json, kartları önceden yayınla, tweet atma. Bütün mesajlar bu sohbete."
  }
 ]

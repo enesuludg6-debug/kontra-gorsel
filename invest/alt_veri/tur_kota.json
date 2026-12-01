@@ -1,0 +1,121 @@
+{
+ "tarih": "2026-12-01",
+ "genel_medyan": 384,
+ "turler": {
+  "HABER": {
+   "medyan": 457,
+   "oran": 1.19,
+   "kota": "0"
+  },
+  "BILANCO": {
+   "medyan": 339,
+   "oran": 0.88,
+   "kota": "0"
+  },
+  "13F": {
+   "medyan": 312,
+   "oran": 0.81,
+   "kota": "0"
+  },
+  "KAPANIS": {
+   "medyan": 370,
+   "oran": 0.96,
+   "kota": "0"
+  },
+  "?": {
+   "medyan": 531,
+   "oran": 1.38,
+   "kota": "0"
+  },
+  "BILANCO-RAKAM": {
+   "medyan": 275,
+   "oran": 0.72,
+   "kota": "0"
+  },
+  "BILANCO-ANALIZ": {
+   "medyan": 315,
+   "oran": 0.82,
+   "kota": "0"
+  },
+  "DETAY": {
+   "medyan": 243,
+   "oran": 0.63,
+   "kota": "-1"
+  },
+  "EGITICI": {
+   "medyan": 432,
+   "oran": 1.12,
+   "kota": "0"
+  },
+  "BAGLAM-GORUS": {
+   "medyan": 427,
+   "oran": 1.11,
+   "kota": "0"
+  },
+  "BILANCO-DETAY": {
+   "medyan": 221,
+   "oran": 0.57,
+   "kota": "-1"
+  },
+  "PORTFOY": {
+   "medyan": 442,
+   "oran": 1.15,
+   "kota": "0"
+  },
+  "ENES-TEKNIK": {
+   "medyan": 443,
+   "oran": 1.15,
+   "kota": "0"
+  },
+  "MAKRO": {
+   "medyan": 372,
+   "oran": 0.97,
+   "kota": "0"
+  },
+  "SON-DAKIKA": {
+   "medyan": 359,
+   "oran": 0.93,
+   "kota": "0"
+  },
+  "BEKLENTI": {
+   "medyan": 303,
+   "oran": 0.79,
+   "kota": "0"
+  },
+  "CAGRI": {
+   "medyan": 257,
+   "oran": 0.67,
+   "kota": "-1"
+  },
+  "VADELI": {
+   "medyan": 525,
+   "oran": 1.37,
+   "kota": "0"
+  },
+  "TEKNIK": {
+   "medyan": 522,
+   "oran": 1.36,
+   "kota": "0"
+  },
+  "GORUS": {
+   "medyan": 497,
+   "oran": 1.29,
+   "kota": "0"
+  },
+  "SONDAKIKA": {
+   "medyan": 647,
+   "oran": 1.68,
+   "kota": "+1"
+  },
+  "DERIN-ANALIZ": {
+   "medyan": 473,
+   "oran": 1.23,
+   "kota": "0"
+  },
+  "K111-HABER": {
+   "medyan": 690,
+   "oran": 1.79,
+   "kota": "+1"
+  }
+ }
+}

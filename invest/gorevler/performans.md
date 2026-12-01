@@ -9,3 +9,5 @@ SONRA SİSTEM DENETİMİ (kural 36g): zincirler (`python3 invest/sonraki.py heps
 - (30.11 HAFTALIK KARNE, Enes onayı) Pazar: `python3 invest/icerik_ogren.py gunluk` (7 gün) + `gelistirme.py rapor` + basarisiz 7 -> DURUM.md 'HAFTALIK KARNE GG.AA' (tutan tür/saat, sonuçlanan deneyler, gelecek hafta değişenler, en çok 8 satır) ve panel_veri.py + panel güncellemesi; Enes'e 3 satır.
 - (136-F) Pazar karnesinde `python3 invest/zincir_karne.py uygula`: 21 günde ort. <0,7x ve >=3 tweet olan sabit zincir iki dönemde bire iner, >=1,0x olan geri açılır. Değişeni karne mesajında Enes'e yaz.
 - (145-14) Pazar: `python3 invest/akis_karne.py rapor` + `python3 invest/uw_format.py oner` -> haftalık karnede UW format çeşitliliği ve akış isabeti.
+
+- KURAL 148-5: `python3 invest/tur_kota.py` çalıştır, sonucu performans raporuna ve Enes mesajına tek satır ekle.
