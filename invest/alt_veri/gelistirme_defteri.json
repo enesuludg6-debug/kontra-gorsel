@@ -670,5 +670,17 @@
   "olcum": "2026-12-08",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 57,
+  "tarih": "2026-12-01",
+  "ad": "Sabah analizi",
+  "tur": "icerik",
+  "olcut": "sabah analizi tweetinin görüntülenmesi + Enes geri bildirimi",
+  "beklenen": "≥ medyan",
+  "kaynak": "Enes",
+  "olcum": "2026-12-15",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

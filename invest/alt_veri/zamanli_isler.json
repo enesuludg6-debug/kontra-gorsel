@@ -43,5 +43,10 @@
   "ad": "İş: MRVL 48 saat kendi alıntı",
   "at": "2026-12-01T17:10:00[Europe/Istanbul]",
   "mesaj": "MRVL kendi alıntı, X id 2126984521924980923, bilanço öncesi yeni opsiyon verisi"
+ },
+ {
+  "ad": "Sabit: sabah analizi 10:20",
+  "at": "2026-12-01T10:20:00[Europe/Istanbul]",
+  "mesaj": "zincir sabahanaliz"
  }
 ]
