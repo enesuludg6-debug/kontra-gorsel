@@ -25,8 +25,8 @@ def havuz():
         if os.path.exists(f) and time.time() - os.path.getmtime(f) < 30 * 3600: tx.append(open(f, encoding="utf-8").read())
     kart = []
     try:
-        for k in json.load(open(os.path.join(A, "kart_rakam.json"))):
-            if time.time() - k["t"] < 3 * 3600: kart.append(" ".join(k["metin"]))
+        L = [k for k in json.load(open(os.path.join(A, "kart_rakam.json"))) if time.time() - k["t"] < 3 * 3600]
+        if L: kart.append(" ".join(max(L, key=lambda k: k["t"])["metin"]))   # yalnız EN SON kart (bu tweetin kartı)
     except Exception: pass
     return " ".join(tx), " ".join(kart)
 def esit(a, b): return abs(a - b) <= max(0.051, abs(b) * 0.006)

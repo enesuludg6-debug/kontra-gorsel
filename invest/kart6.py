@@ -30,6 +30,11 @@ def _yahoo(t, rng, itv):
     u = f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range={rng}&interval={itv}&includePrePost=false"
     return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=15))["chart"]["result"][0]
 
+def _kaydet_rakam(metinler):
+    import time
+    p = os.path.join(D, "alt_veri", "kart_rakam.json"); L = json.load(open(p)) if os.path.exists(p) else []
+    L = [x for x in L if time.time() - x["t"] < 6 * 3600] + [{"t": time.time(), "metin": metinler}]; json.dump(L, open(p, "w"), ensure_ascii=False)
+
 def _imza(fig, kaynak):
     fig.text(0.06, 0.035, kaynak, font=F, fontsize=12, color=MUT, va="center")
     fig.text(0.94, 0.035, "@EnesInvestUS", font=F, fontweight="semibold", fontsize=13, color=MUT, ha="right", va="center")
@@ -42,9 +47,18 @@ def app_grafik(t, aralik="1G", out=None, ad=None, kaynak="Veri: Yahoo Finance"):
     deg = son - ref; yz = deg / ref * 100; renk = UP if deg >= 0 else DOWN
     fig = plt.figure(figsize=(10.8, 10.8), dpi=100); fig.patch.set_facecolor(W)
     bg = fig.add_axes([0, 0, 1, 1], zorder=-5); bg.axis("off"); bg.set_xlim(0, 1); bg.set_ylim(0, 1)
-    lp = os.path.join(D, "logo", f"{t}.png"); x0 = 0.06
-    if os.path.exists(lp):
-        la = fig.add_axes([0.06, 0.885, 0.055, 0.055]); la.imshow(Image.open(lp)); la.axis("off"); x0 = 0.13
+    import logo_hq
+    im, lr, lt = logo_hq.al(t); x0 = 0.06
+    if im is not None:
+        im = im.convert("RGBA")
+        if lt == "svg":   # beyaz vektör logo -> marka rengine boya (beyaz zeminde görünsün)
+            a = np.array(im); rgb = tuple(int(lr[i:i + 2], 16) for i in (1, 3, 5)) if lr.upper() != "#FFFFFF" else (17, 20, 24)
+            a[..., 0], a[..., 1], a[..., 2] = rgb; im = Image.fromarray(a)
+        a = np.array(im); op = a[a[..., 3] > 200][:, :3]
+        acik = len(op) and (op.mean() / 255) > 0.82
+        la = fig.add_axes([0.06, 0.885, 0.055, 0.055]); la.axis("off")
+        if acik: la.add_patch(FancyBboxPatch((0, 0), 1, 1, boxstyle="round,pad=0,rounding_size=0.2", fc="#111418", ec="none", transform=la.transAxes, zorder=0))
+        la.imshow(im, interpolation="lanczos", extent=(0.08, 0.92, 0.08, 0.92) if acik else (0, 1, 0, 1), zorder=1); la.set_xlim(0, 1); la.set_ylim(0, 1); x0 = 0.13
     fig.text(x0, 0.912, ad or ADLAR.get(t, t), font=FD, fontweight="bold", fontsize=34, color=INK, va="center")
     fig.text(0.06, 0.835, "Fiyat", font=F, fontweight="semibold", fontsize=15, color=INK, va="center")
     bg.plot([0.06, 0.115], [0.818, 0.818], color=INK, lw=2.4)
@@ -65,7 +79,7 @@ def app_grafik(t, aralik="1G", out=None, ad=None, kaynak="Veri: Yahoo Finance"):
         xx = 0.06 + i * 0.075
         if s == aralik: bg.add_patch(FancyBboxPatch((xx - 0.008, 0.115), 0.05, 0.035, boxstyle="round,pad=0,rounding_size=0.008", fc="#FDECEC" if deg < 0 else "#E6F6EF", ec="none"))
         fig.text(xx + 0.017, 0.1325, s, font=F, fontweight="semibold", fontsize=13, color=renk if s == aralik else MUT, ha="center", va="center")
-    _imza(fig, kaynak)
+    _imza(fig, kaynak); _kaydet_rakam([f"{_tr(son)}", f"{_tr(deg)}", f"{_tr(yz)}"])
     out = out or f"/tmp/k6_{t}_{aralik}.jpg"; fig.savefig(out, dpi=100, facecolor=W, pil_kwargs={"quality": 94}); plt.close(fig); return out
 
 def _baskin(im):

@@ -3,28 +3,364 @@
   "renk": "#76B900",
   "tur": "svg"
  },
- "SPCX": {
-  "renk": "#000000",
+ "AMD": {
+  "renk": "#ED1C24",
   "tur": "svg"
  },
- "BE": {
-  "renk": "#FFFFFF",
-  "tur": "png"
+ "AVGO": {
+  "renk": "#E31837",
+  "tur": "svg"
  },
  "MU": {
   "renk": "#FFFFFF",
   "tur": "png"
  },
- "CRWD": {
+ "TSM": {
   "renk": "#FFFFFF",
   "tur": "png"
+ },
+ "ASML": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "MRVL": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "ARM": {
+  "renk": "#0091BD",
+  "tur": "svg"
+ },
+ "QCOM": {
+  "renk": "#3253DC",
+  "tur": "svg"
+ },
+ "INTC": {
+  "renk": "#0071C5",
+  "tur": "svg"
+ },
+ "ALAB": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CRDO": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "SITM": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "LSCC": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "AMBA": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "WDC": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "STX": {
+  "renk": "#6EBE49",
+  "tur": "svg"
+ },
+ "AMAT": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "LRCX": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "KLAC": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "TER": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "ANET": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "COHR": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "LITE": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CIEN": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "AAOI": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CLS": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CRWV": {
+  "renk": "#FFFFFF",
+  "tur": "eski"
+ },
+ "NBIS": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "ORCL": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "MSFT": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "GOOGL": {
+  "renk": "#4285F4",
+  "tur": "svg"
+ },
+ "AMZN": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "META": {
+  "renk": "#0467DF",
+  "tur": "svg"
+ },
+ "DOCN": {
+  "renk": "#0080FF",
+  "tur": "svg"
+ },
+ "IREN": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CIFR": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "WULF": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "APLD": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "SMCI": {
+  "renk": "#151F6D",
+  "tur": "svg"
+ },
+ "DELL": {
+  "renk": "#007DB8",
+  "tur": "svg"
+ },
+ "VRT": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "BE": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "OKLO": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "SMR": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CEG": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "VST": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "GEV": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "ETN": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CCJ": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "PLTR": {
+  "renk": "#101113",
+  "tur": "svg"
+ },
+ "SNOW": {
+  "renk": "#29B5E8",
+  "tur": "svg"
+ },
+ "APP": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "NOW": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CRM": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "DDOG": {
+  "renk": "#632CA6",
+  "tur": "svg"
+ },
+ "MDB": {
+  "renk": "#47A248",
+  "tur": "svg"
+ },
+ "AI": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "PATH": {
+  "renk": "#FA4616",
+  "tur": "svg"
+ },
+ "SOUN": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "TEM": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "ANT": {
+  "renk": "#191919",
+  "tur": "svg"
+ },
+ "TSLA": {
+  "renk": "#CC0000",
+  "tur": "svg"
+ },
+ "AAPL": {
+  "renk": "#000000",
+  "tur": "svg"
  },
  "CBRS": {
   "renk": "#FFFFFF",
   "tur": "eski"
  },
+ "CRWD": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "PANW": {
+  "renk": "#F04E23",
+  "tur": "svg"
+ },
+ "ZS": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "FTNT": {
+  "renk": "#EE3124",
+  "tur": "svg"
+ },
+ "NET": {
+  "renk": "#F38020",
+  "tur": "svg"
+ },
+ "S": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
  "OKTA": {
   "renk": "#007DC1",
+  "tur": "svg"
+ },
+ "CYBR": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "TENB": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "QLYS": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "RPD": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "VRNS": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "SAIL": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CHKP": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "RKLB": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "LUNR": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "ASTS": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "PL": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "RDW": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "SPCE": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "BKSY": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "SATS": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "HPE": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "AXON": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "SPCX": {
+  "renk": "#000000",
+  "tur": "svg"
+ },
+ "HOOD": {
+  "renk": "#CCFF00",
   "tur": "svg"
  }
 }

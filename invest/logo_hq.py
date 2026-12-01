@@ -6,7 +6,8 @@ import os, sys, json, subprocess, urllib.request, io
 D = os.path.dirname(os.path.abspath(__file__)); O = os.path.join(D, "logo_hq"); os.makedirs(O, exist_ok=True)
 SLUG = {"NVDA": "nvidia", "SPCX": "spacex", "SPACEX": "spacex", "OKTA": "okta", "MDB": "mongodb", "GTLB": "gitlab", "TSLA": "tesla", "AMD": "amd",
         "AVGO": "broadcom", "ANT": "anthropic", "INTC": "intel", "ARM": "arm", "QCOM": "qualcomm", "PLTR": "palantir", "GOOGL": "google", "GOOG": "google",
-        "META": "meta", "AAPL": "apple", "HOOD": "robinhood", "SNOW": "snowflake", "NET": "cloudflare", "PANW": "paloaltonetworks", "DOCN": "digitalocean"}
+        "META": "meta", "AAPL": "apple", "HOOD": "robinhood", "SNOW": "snowflake", "NET": "cloudflare", "PANW": "paloaltonetworks", "DOCN": "digitalocean",
+        "STX": "seagate", "DELL": "dell", "SMCI": "supermicro", "DDOG": "datadog", "FTNT": "fortinet", "PATH": "uipath"}
 SI = "/tmp/si/node_modules/simple-icons"
 def _si():
     if not os.path.exists(SI): subprocess.run("mkdir -p /tmp/si && cd /tmp/si && npm i -s simple-icons@16", shell=True, capture_output=True)
