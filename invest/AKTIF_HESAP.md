@@ -1,6 +1,9 @@
 # AKTİF HESAP KİLİDİ (kesin kural 17)
 
+> KURAL 146 OTURUM KİLİDİ: Bu dosyayı okuyan HER görev önce `python3 invest/oturum.py kontrol <bu sohbetin session_id>` çalıştırır (session_id = sistem hatırlatmasındaki 'Claude-Session: https://claude.ai/code/<session_id>'). DUR derse: hiçbir şey yapma, ZİNCİRİ YENİDEN KURMA, tweet ve push yok, görevi kapat. (Aynı hesapta yeni sohbete geçilince eski sohbet böyle susar.)
+
 AKTIF: E
+OTURUM: session_01JKiyukFX9A1iQDXxQdRoVn
 
 Etiketler:
 - A = Enes'in kendi Claude hesabı (enesuludg6). 17.11.2026'dan beri aktif.
@@ -25,3 +28,4 @@ Geçmiş:
 - 25.11.2026 08:40 C3 devraldı (sohbet devri).
 - 26.11.2026 11:27 D devraldı (hesap devri; Enes onayı).
 - 30.11.2026 20:00 E devraldı (hesap devri; Enes onayı).
+- 01.12.2026 10:18 oturum devri: None -> session_01JKiyukFX9A1iQDXxQdRoVn

@@ -1,218 +1,236 @@
 [
  {
   "ad": "Sabit: sabah kontrolü 09:00",
-  "at": "2026-12-01T09:00:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: sabah kontrolü 09:00, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py sabah` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/sabah.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "at": "2026-12-02T09:00:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: sabah kontrolü 09:00, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py sabah` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/sabah.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: key levels 10:30",
   "at": "2026-12-01T11:00:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: key levels 10:30, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py keylevels` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/keylevels.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: key levels 10:30, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py keylevels` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/keylevels.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: içeriden alım radarı 14:20",
   "at": "2026-12-01T14:20:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: içeriden alım radarı 14:20, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py radar` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/radar.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: içeriden alım radarı 14:20, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py radar` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/radar.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: haftalık özet Cmt 10:55",
   "at": "2026-12-05T10:55:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: haftalık özet Cmt 10:55, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py haftalikozet` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/haftalikozet.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: haftalık özet Cmt 10:55, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py haftalikozet` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/haftalikozet.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: sektör ısı haritası Cmt 13:25",
   "at": "2026-12-05T13:25:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: sektör ısı haritası Cmt 13:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py sektor` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/sektor.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: sektör ısı haritası Cmt 13:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py sektor` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/sektor.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: ilgi listesi sıralama Cmt 16:25",
   "at": "2026-12-05T16:25:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: ilgi listesi sıralama Cmt 16:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py ilgisira` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/ilgisira.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: ilgi listesi sıralama Cmt 16:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py ilgisira` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/ilgisira.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: analist özeti / değerleme Paz 12:25",
   "at": "2026-12-06T12:25:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: analist özeti / değerleme Paz 12:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py analist` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/analist.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: analist özeti / değerleme Paz 12:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py analist` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/analist.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: bilanço sezonu karnesi Paz 14:25",
   "at": "2026-12-06T14:25:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: bilanço sezonu karnesi Paz 14:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py sezon` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/sezon.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: bilanço sezonu karnesi Paz 14:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py sezon` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/sezon.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: haftalık takvim Paz 20:00",
   "at": "2026-12-06T20:00:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: haftalık takvim Paz 20:00, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py takvim` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/takvim.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: haftalık takvim Paz 20:00, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py takvim` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/takvim.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: performans raporu Paz 21:30",
   "at": "2026-12-06T21:30:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: performans raporu Paz 21:30, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py performans` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/performans.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: performans raporu Paz 21:30, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py performans` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/performans.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: tutan yorumlar karnesi Cmt 20:25",
   "at": "2026-12-05T20:25:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: tutan yorumlar karnesi Cmt 20:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py karne` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/karne.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: tutan yorumlar karnesi Cmt 20:25, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py karne` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/karne.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: performans öğrenme 10:15",
-  "at": "2026-12-01T10:15:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: performans öğrenme 10:15, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py perfogren` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/perfogren.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "at": "2026-12-02T10:15:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: performans öğrenme 10:15, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py perfogren` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/perfogren.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: ayın özeti + mevsimsellik 10:55",
   "at": "2026-12-01T10:55:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: ayın özeti + mevsimsellik 10:55, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py ayinozeti` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/ayinozeti.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: ayın özeti + mevsimsellik 10:55, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py ayinozeti` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/ayinozeti.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: korku-açgözlülük endeksi 10:40",
   "at": "2026-12-01T10:40:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: korku-açgözlülük endeksi 10:40, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py korku` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/korku.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: korku-açgözlülük endeksi 10:40, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py korku` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/korku.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: AAII anketi yeni hafta Per 18:40",
   "at": "2026-12-03T18:40:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: AAII anketi yeni hafta Per 18:40, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py aaii` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/aaii.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: AAII anketi yeni hafta Per 18:40, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py aaii` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/aaii.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: AAII anketi perspektif Sal 12:40",
   "at": "2026-12-01T12:40:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: AAII anketi perspektif Sal 12:40, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py aaii2` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/aaii2.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: AAII anketi perspektif Sal 12:40, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py aaii2` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/aaii2.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Korku vade yapısı (VIX/VIX3M) Cum 18:10",
   "at": "2026-12-04T18:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Korku vade yapısı (VIX/VIX3M) Cum 18:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py vix` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/vix.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Korku vade yapısı (VIX/VIX3M) Cum 18:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py vix` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/vix.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Kredi stresi (HY primi) Çar 12:10",
   "at": "2026-12-02T12:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Kredi stresi (HY primi) Çar 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py kredi` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/kredi.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Kredi stresi (HY primi) Çar 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py kredi` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/kredi.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Nasdaq 100 genişlik Cmt 12:10",
   "at": "2026-12-05T12:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Nasdaq 100 genişlik Cmt 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py genislik` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/genislik.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Nasdaq 100 genişlik Cmt 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py genislik` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/genislik.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: CBOE put/call haftalık Cmt 15:10",
   "at": "2026-12-05T15:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: CBOE put/call haftalık Cmt 15:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py putcall` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/putcall.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: CBOE put/call haftalık Cmt 15:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py putcall` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/putcall.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Açığa satış radarı Pzt 12:10",
   "at": "2026-12-07T12:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Açığa satış radarı Pzt 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py aciga` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/aciga.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Açığa satış radarı Pzt 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py aciga` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/aciga.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Fed net likidite Cum 12:10",
   "at": "2026-12-04T12:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Fed net likidite Cum 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py fed` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/fed.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Fed net likidite Cum 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py fed` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/fed.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Yönetici alım radarı Per 12:10",
   "at": "2026-12-03T12:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Yönetici alım radarı Per 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py iceriden` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/iceriden.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Yönetici alım radarı Per 12:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py iceriden` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/iceriden.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Faiz eğrisi + reel faiz Pzt 16:10 (çift hafta)",
   "at": "2026-12-07T16:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Faiz eğrisi + reel faiz Pzt 16:10 (çift hafta), kesin kural 29). İLK İŞ: `python3 invest/sonraki.py faiz` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/faiz.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Faiz eğrisi + reel faiz Pzt 16:10 (çift hafta), kesin kural 29). İLK İŞ: `python3 invest/sonraki.py faiz` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/faiz.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Fed beklentisi (fon vadelileri) Sal 18:10",
   "at": "2026-12-01T18:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Fed beklentisi (fon vadelileri) Sal 18:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py fedwatch` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/fedwatch.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Fed beklentisi (fon vadelileri) Sal 18:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py fedwatch` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/fedwatch.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Kuyruk riski (SKEW + VVIX) Per 16:10",
   "at": "2026-12-03T16:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Kuyruk riski (SKEW + VVIX) Per 16:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py kuyruk` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/kuyruk.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Kuyruk riski (SKEW + VVIX) Per 16:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py kuyruk` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/kuyruk.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Hisse-tahvil korelasyonu Çar 16:10 (tek hafta)",
   "at": "2026-12-02T16:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Hisse-tahvil korelasyonu Çar 16:10 (tek hafta), kesin kural 29). İLK İŞ: `python3 invest/sonraki.py korelasyon` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/korelasyon.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Hisse-tahvil korelasyonu Çar 16:10 (tek hafta), kesin kural 29). İLK İŞ: `python3 invest/sonraki.py korelasyon` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/korelasyon.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Sektör rotasyon haritası Paz 16:10",
   "at": "2026-12-06T16:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Sektör rotasyon haritası Paz 16:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py rotasyon` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/rotasyon.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Sektör rotasyon haritası Paz 16:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py rotasyon` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/rotasyon.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Faktör panosu Cum 16:10",
   "at": "2026-12-04T16:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Faktör panosu Cum 16:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py faktor` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/faktor.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Faktör panosu Cum 16:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py faktor` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/faktor.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Bakır/altın + 10Y Sal 16:10 (tek hafta)",
   "at": "2026-12-01T16:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Bakır/altın + 10Y Sal 16:10 (tek hafta), kesin kural 29). İLK İŞ: `python3 invest/sonraki.py bakir_altin` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/bakir_altin.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Bakır/altın + 10Y Sal 16:10 (tek hafta), kesin kural 29). İLK İŞ: `python3 invest/sonraki.py bakir_altin` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/bakir_altin.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Kâr tahmini revizyonu Pzt 18:10",
   "at": "2026-12-07T18:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Kâr tahmini revizyonu Pzt 18:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py revizyon` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/revizyon.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Kâr tahmini revizyonu Pzt 18:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py revizyon` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/revizyon.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: Kalabalık endeksi Cmt 18:10",
   "at": "2026-12-05T18:10:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Kalabalık endeksi Cmt 18:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py kalabalik` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/kalabalik.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Kalabalık endeksi Cmt 18:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py kalabalik` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/kalabalik.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: gece özeti 01:30",
   "at": "2026-12-02T01:30:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: gece özeti 01:30, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py gece` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/gece.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: gece özeti 01:30, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py gece` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/gece.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: sabah analizi 10:20",
-  "at": "2026-12-01T10:20:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: sabah analizi 10:20, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py sabahanaliz` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/sabahanaliz.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "at": "2026-12-02T10:20:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: sabah analizi 10:20, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py sabahanaliz` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/sabahanaliz.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "tur": "zincir"
+ },
+ {
+  "ad": "Sabit: GEX bülteni 16:45",
+  "at": "2026-12-01T16:45:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: GEX bülteni 16:45, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py gexbulten` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/gexbulten.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "tur": "zincir"
+ },
+ {
+  "ad": "Sabit: Akış karnesi Cmt 14:10",
+  "at": "2026-12-05T14:10:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Akış karnesi Cmt 14:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py akiskarne` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/akiskarne.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "tur": "zincir"
+ },
+ {
+  "ad": "Sabit: Vadeli eğri Paz 17:10",
+  "at": "2026-12-06T17:10:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: Vadeli eğri Paz 17:10, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py vadeli` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/vadeli.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: nöbetçi (akış kontrolü)",
   "at": "2026-12-01T13:30:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: nöbetçi (akış kontrolü), kesin kural 29). İLK İŞ: `python3 invest/sonraki.py nobetci` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/nobetci.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: nöbetçi (akış kontrolü), kesin kural 29). İLK İŞ: `python3 invest/sonraki.py nobetci` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/nobetci.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
   "ad": "Sabit: 13F serisi başlangıcı 09:05",
   "at": "2027-02-15T09:05:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: 13F serisi başlangıcı 09:05, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py 13f` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/13f.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
+  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: 13F serisi başlangıcı 09:05, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py 13f` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=E. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/13f.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
   "tur": "zincir"
  },
  {
@@ -243,12 +261,6 @@
   "ad": "Sonuç takibi: CRWV tahvil eşiği",
   "at": "2026-12-09T20:10:00[Europe/Istanbul]",
   "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma ve bu görevi kapat. git pull. TEST-CRWV-TAHVIL (kural 66, skill enes-sonuc-takibi): 25.11 18:22 tweeti (Buffer 6b06fd325fe597980b65b3cf) 'CoreWeave tahvil getirisi %16 altına inerse hissedeki toparlanmaya daha çok güvenirim' dedi (CRWV 25.11 ~38,25 $). Bugün CoreWeave 2031/2032 tahvil getirisini 2 kaynaktan (FINRA TRACE aktaran haber, CNBC, Bloomberg) ve CRWV fiyatını Yahoo'dan al. Getiri %16 altındaysa ve CRWV 38,25 üstündeyse yorum TUTTU -> sonuç tweeti (kural 66, kural 86 kısa). Değilse tweet atma, yalnız DONGU'ya iç not (karnede tutmayan paylaşılmaz). Sonucu `python3 invest/yorumlar.py sonuc TEST-CRWV-TAHVIL tuttu|tutmadi \"<rakam>\"` ile yaz. Bitince `python3 invest/isler.py durum TEST-CRWV-TAHVIL yapildi`. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).",
-  "tur": "is"
- },
- {
-  "ad": "Otomatik paylaşım turu",
-  "at": "2026-12-01T10:58:00[Europe/Istanbul]",
-  "mesaj": "tur 10:58",
   "tur": "is"
  },
  {

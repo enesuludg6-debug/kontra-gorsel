@@ -21,3 +21,5 @@
 - (Enes 26.11 08:55 kural 93-8) `python3 invest/veri_icerik2.py yaklasan 2`: portföyde 2 gün içinde bilanço varsa o gün 16:10 'Bilanço öncesi tepki <T>' send_later kur (gorevler/bilanco_tepki.md).
 - (30.11 PANEL, Enes onayı) Panel: https://claude.ai/artifact/ShCaxA5xmkyXXkskwoLXAR (slug d0115b66-7bde-4dde-baed-78e1be797eb2). Her sabah perfogren'den sonra: `python3 invest/panel_veri.py` -> upload_asset (alt_veri/panel/gunluk.json, bugun.json, deneyler.json) -> db_get datasets/gunluk|bugun|deneyler (version) -> db_write update her birinin source.url'ini yeni /_blob/ adresiyle ve updated {at, by} ile (ifVersion). Sayfa (files/index.html) değişmez; değişecekse önce dash one-writer kuralı.
 - (145) `python3 invest/akis_karne.py guncelle` ve `rapor`; panel adımında alt_veri/panel/akis_karne.json da yüklenir.
+
+- KURAL 146 SÜREKLİLİK: list_triggers (bütün sayfalar) bekleyen HESAP=<aktif> adlarını `|` ile birleştirip `python3 invest/devir.py kontrol "<adlar>"` çalıştır; TAMAM değilse eksiği hemen kur/kaydet (YONETICI §5-146). Rapora tek satır.

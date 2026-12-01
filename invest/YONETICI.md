@@ -103,3 +103,9 @@ Sabah kontrolü her gün senkron_kontrol.py çalıştırır; sorun varsa düzelt
 
 ### 30.11 (22:22) Kalite + kredi paketi (kural 136) ve kalıcılık (kural 137)
 Rakam-kaynak kapısı, kart-metin kapısı, iki açılış, toplu tur (60-90 dk, turda 2-3 tweet), Enes aktifken erteleme, zayıf zincir seyreltme, fiyat önbelleği. Enes: 'onayladığım her şeyi farklı sohbet ve hesap da uygulayacak' -> bütün onaylar repo dosyalarında; yeni sohbet KURAL_DIZINI.md ve tur_kisa.md'den okur, hesap devri §5 + devir.py.
+
+## §5 KURAL 146 SÜREKLİLİK (01.12, bu bölüm 5'teki eski yolları geçersiz kılar)
+**Aynı hesapta yeni sohbet:** 1) `python3 invest/oturum.py al <session_id>` + push. 2) list_triggers (enabled true, limit 100) bütün sayfalar. 3) Çıktıları alt alta `python3 invest/devir.py tasi <session_id>`'e ver. 4) tasima_listesi.json'daki her görev için send_later(at=<at>, name=<ad>, message=<mesaj>) — saat birebir, yeniden hesaplanmaz; kurulunca delete_trigger(<eski_id>). Cron görevler (Yedek nöbetçi) dokunulmaz. 5) `devir.py kontrol` -> SÜREKLİLİK TAMAM.
+**Yeni hesap:** `devir.py hazirla <yeni> --kilit` -> zincirler (sonraki.py: şimdiden sonraki ilk doğru slot), zamanli_isler.json'daki gelecek tek seferlik işler (tam saat), tur. Hepsini kur; `oturum.py al`; `devir.py kontrol`.
+**Her gün:** sabah 09:00, nöbetçi, gece 01:30 görevleri list_triggers adlarıyla `devir.py kontrol` çalıştırır; EKSİK ZİNCİR -> sonraki.py ile kur, KAYIP İŞ -> zamanli_isler'deki mesajla kur, KAYITSIZ İŞ -> derived_state.prompt + run_once_at ile `devir.py kaydet`.
+**Her tek seferlik iş kurulurken:** aynı anda `devir.py kaydet "<ad>" "<at>" "<mesaj>"`.

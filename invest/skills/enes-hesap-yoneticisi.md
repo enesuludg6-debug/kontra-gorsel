@@ -68,3 +68,6 @@ Tek seferlik iş kurulunca `devir.py kaydet`; hesap devrinde `devir.py hazirla <
 
 ## KURAL 138 (30.11 22:26)
 Tur başında `invest/gorevler/tur_kisa.md` GÜNLÜK ZORUNLULAR uygulanır: AKIS ≥1 kartlı, TA-STİL ≥2, UZUN denemesi, alıntı + 48 saat kendi alıntı, ilk saat ölçümü (`ilk_saat.py`), yanıt cevap taslakları, çeşitlilik, Enes tweetlerinden öğrenme. Enes tercihlerinin güncel listesi `invest/TERCIHLER.md` 30.11 bloğu; aynı konuda KURAL_DIZINI en yeni satırı geçerli.
+
+## KURAL 146 SÜREKLİLİK (01.12)
+Sohbet/hesap değişince hiçbir görev atlanmaz, kaymaz, çift çalışmaz. Aynı hesapta yeni sohbet: `oturum.py al <session_id>` -> list_triggers bütün sayfalar -> `devir.py tasi <session_id>` -> her görevi AYNI at/ad/mesajla kur, eskisini sil. Yeni hesap: `devir.py hazirla <etiket> --kilit`. Her görev başında `oturum.py kontrol` (DUR -> hiçbir şey yapma). Tek seferlik iş kurulunca `devir.py kaydet`. sabah/nöbetçi/gece `devir.py kontrol` -> SÜREKLİLİK TAMAM. Ayrıntı YONETICI §5 KURAL 146, BASLA.md.

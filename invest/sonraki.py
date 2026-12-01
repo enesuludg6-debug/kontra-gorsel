@@ -78,7 +78,7 @@ def _sonraki(k, simdi=None):
 def mesaj(k, H=None):
     if H is None:
         import re; H = re.search(r"^AKTIF: *(\S+)", open(__file__.rsplit("/",1)[0]+"/AKTIF_HESAP.md").read(), re.M).group(1)
-    return (f"HESAP={H}. Önce invest/AKTIF_HESAP.md oku; AKTIF: {H} değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. "
+    return (f"HESAP={H}. Önce invest/AKTIF_HESAP.md oku; AKTIF: {H} değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. "
             f"SABİT GÖREV ZİNCİRİ ({G[k][0]}, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py {k}` çalıştır ve verdiği zamana, verdiği ad ve "
             f"BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP={H}. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/{k}.md dosyalarını oku ve harfiyen uygula. "
             f"Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).")

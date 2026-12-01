@@ -47,3 +47,5 @@
 
 - KURAL 68 (Enes 24.11 09:50): her görev işi bitince 'nasıl geliştirebiliriz' diye düşünür; somut fikir varsa invest/gelistirme_fikirleri.md defterine yazar ve kotaya göre Enes'e ayrı kısa mesajla önerir (skill enes-gelistirme-fikirleri, yoksa invest/skills/enes-gelistirme-fikirleri.md). Kabul edilen fikir hemen yetenek olur.
 - KURAL 74 (Enes 24.11 17:39): her tweet en az iki uzmanlık izi (U1-U6) taşır; skill enes-uzman-dil (yoksa invest/skills/enes-uzman-dil.md). DONGU kaydına 'uzman: Ux+Uy'.
+
+- KURAL 146: görev başında AKTIF_HESAP kontrolünden hemen sonra `python3 invest/oturum.py kontrol <bu sohbetin session_id>`; DUR -> hiçbir şey yapma, zincir kurma, push yok. Tek seferlik iş kurduğunda aynı anda `devir.py kaydet`.

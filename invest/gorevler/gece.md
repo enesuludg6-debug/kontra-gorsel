@@ -7,3 +7,5 @@
 6. DONGU'ya '- 01:3x GECE ÖZETİ ...', commit + push.
 - (138) YANIT CEVAPLARI: WebSearch allowed_domains x.com 'EnesInvestUS' son 24 saat; cevap gerektiren 1-2 yanıta kısa taslak cevap (Enes sesi, kapıdan geçmiş) Enes'e mesajla; Enes kendisi atar.
 - (145-3) alt_veri/gex_bulten.json bugünkü seviyeler: SPY/QQQ kapanışı çekici seviyeye yakın mı, gün içi bant tuttu mu; DONGU'ya 'GEX tuttu/tutmadı' ve 4 haftada isabet.
+
+- KURAL 146 SÜREKLİLİK: list_triggers (bütün sayfalar) bekleyen HESAP=<aktif> adlarını `|` ile birleştirip `python3 invest/devir.py kontrol "<adlar>"` çalıştır; TAMAM değilse eksiği hemen kur/kaydet (YONETICI §5-146). Rapora tek satır.
