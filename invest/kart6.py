@@ -235,3 +235,15 @@ def logo_sira(tl, out, zemin="#FFFFFF"):
             s = w * 0.86; fig.add_axes([cx - s / 2, 0.5 - s * 12.8 / 7.2 / 2, s, s * 12.8 / 7.2]).add_patch(plt.Rectangle((0, 0), 1, 1, fc="#111111")); plt.gca().axis("off")
         _orj_ciz(fig, t, cx, 0.5, w * 0.74, 0.3)
     fig.savefig(out, dpi=100, facecolor=zemin, pil_kwargs={"quality": 95}); plt.close(fig); return out
+
+def logo_yan(tl, out, adlar=None, cizgi="#E5533D"):
+    """162 sürümü: iki şirketin ORİJİNAL renkli logosu yan yana, ortada ince çizgi. Zemin: ikisi de koyu logoysa beyaz, değilse koyu."""
+    import logo_orj
+    ims = [logo_orj.al(t)[0] for t in tl[:2]]
+    z = "#FFFFFF" if all(i is None or logo_orj.zemin(i) == "#FFFFFF" for i in ims) else "#111111"
+    fig = plt.figure(figsize=(12.8, 7.2), dpi=100); fig.patch.set_facecolor(z)
+    bg = fig.add_axes([0, 0, 1, 1]); bg.axis("off"); bg.set_xlim(0, 1); bg.set_ylim(0, 1); bg.set_facecolor(z)
+    bg.plot([0.5, 0.5], [0.33, 0.67], color=cizgi, lw=2.2)
+    for i, t in enumerate(tl[:2]):
+        _orj_ciz(fig, t, 0.25 if i == 0 else 0.75, 0.5, 0.36, 0.3, ad=(adlar or {}).get(t))
+    fig.savefig(out, dpi=100, facecolor=z, pil_kwargs={"quality": 95}); plt.close(fig); return out
