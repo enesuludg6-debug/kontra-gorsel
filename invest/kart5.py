@@ -35,7 +35,7 @@ def veri(t, ay=6):
     u = f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=2y&interval=1d"
     r = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=15))["chart"]["result"][0]
     q = r["indicators"]["quote"][0]; ts = r["timestamp"]
-    rows = [(dt.datetime.utcfromtimestamp(a).date(), o, h, l, c) for a, o, h, l, c in zip(ts, q["open"], q["high"], q["low"], q["close"]) if c and o and h and l]
+    rows = [(dt.datetime.utcfromtimestamp(a).date(), o, h, l, c, v or 0) for a, o, h, l, c, v in zip(ts, q["open"], q["high"], q["low"], q["close"], q["volume"]) if c and o and h and l]
     c = np.array([x[4] for x in rows]); ma200 = np.array([c[max(0, i - 199):i + 1].mean() if i >= 199 else np.nan for i in range(len(c))])
     n = int(ay * 21); rows = rows[-n:]; ma200 = ma200[-n:]
     son = rows[-1][4]
@@ -64,7 +64,7 @@ def grafik(t, baslik, yon, seviyeler=(), kutular=(), kaynak="Yahoo Finance", out
     fig.text(0.075, 0.849, yt, font=M, fontweight="bold", fontsize=15, color=yr, va="center")
     fig.text(0.056, 0.808, baslik, font=H, fontweight="bold", fontsize=46, color=INK, va="top", wrap=True, linespacing=1.08)
     # grafik
-    ax = fig.add_axes([0.056, 0.30, 0.80, 0.39]); ax.set_facecolor("none")
+    ax = fig.add_axes([0.056, 0.30, 0.79, 0.40]); ax.set_facecolor("none")
     x = np.arange(len(rows)); o = np.array([r[1] for r in rows]); h = np.array([r[2] for r in rows]); l = np.array([r[3] for r in rows]); c = np.array([r[4] for r in rows])
     if mum:
         up = c >= o
@@ -72,9 +72,10 @@ def grafik(t, baslik, yon, seviyeler=(), kutular=(), kaynak="Yahoo Finance", out
         ax.bar(x, np.maximum(np.abs(c - o), (h.max() - l.min()) * 0.002), bottom=np.minimum(o, c), width=0.62, color=np.where(up, UP, DOWN), edgecolor="none")
     else:
         ax.plot(x, c, color=ACC, lw=2.6); ax.fill_between(x, c, c.min() * 0.97, color=ACC, alpha=0.10)
-    if np.isfinite(ma).any(): ax.plot(x, ma, color=NEU, lw=2.0, ls=(0, (5, 3)), alpha=0.9)
     lo, hi = min(l.min(), *(s for s, _ in seviyeler) if seviyeler else [l.min()]), max(h.max(), *(s for s, _ in seviyeler) if seviyeler else [h.max()])
-    pad = (hi - lo) * 0.08; ax.set_ylim(lo - pad, hi + pad); ax.set_xlim(-1, len(x) + 2)
+    pad = (hi - lo) * 0.08; ax.set_ylim(lo - (hi - lo) * 0.22, hi + pad)
+    if np.isfinite(ma).any():
+        mm = np.where(ma >= lo - (hi - lo) * 0.02, ma, np.nan); ax.plot(x, mm, color=NEU, lw=2.0, ls=(0, (5, 3)), alpha=0.9); ax.set_xlim(-1, len(x) + 2)
     for s, etk in seviyeler:
         ax.axhline(s, color=INK, lw=1.0, alpha=0.35, ls=(0, (2, 3)))
         ax.text(1, s, f" {_tr(s)}$", transform=ax.get_yaxis_transform(), font=M, fontsize=13, color=INK, va="center", ha="left", clip_on=False)
@@ -83,11 +84,16 @@ def grafik(t, baslik, yon, seviyeler=(), kutular=(), kaynak="Yahoo Finance", out
     ax.scatter([x[-1]], [c[-1]], s=90, color=INK, zorder=5, edgecolor=BG, linewidth=2)
     ax.text(1, c[-1], f" {_tr(c[-1])}$", transform=ax.get_yaxis_transform(), font=M, fontweight="bold", fontsize=13, color=BG, va="center", ha="left",
             bbox=dict(boxstyle="round,pad=0.25", fc=INK, ec="none"), clip_on=False)
+    ax.text(0.5, 0.52, t, transform=ax.transAxes, font=H, fontweight="bold", fontsize=120, color=INK, alpha=0.04, ha="center", va="center", zorder=0)
+    vol = np.array([r[5] for r in rows], float)
+    if vol.max() > 0:
+        av = ax.inset_axes([0, 0, 1, 0.16], sharex=ax); av.set_facecolor("none")
+        av.bar(x, vol, width=0.62, color=np.where(c >= o, UP, DOWN), alpha=0.28); av.set_ylim(0, vol.max() * 1.1); av.axis("off")
     for sp in ax.spines.values(): sp.set_visible(False)
-    ax.tick_params(colors=MUTED, length=0, labelsize=12); ax.set_yticks([])
+    ax.tick_params(colors=MUTED, length=0, labelsize=12)
     idx = [i for i in range(1, len(rows)) if rows[i][0].month != rows[i - 1][0].month]
     ax.set_xticks(idx); ax.set_xticklabels([AY[rows[i][0].month] for i in idx], font=M, fontsize=12, color=MUTED)
-    ax.grid(axis="y", color=HAIR, lw=0.8); ax.set_yticks(np.linspace(lo, hi, 5)); ax.set_yticklabels([])
+    ax.grid(axis="y", color=HAIR, lw=0.8); ax.yaxis.tick_right(); yt = [v for v in np.linspace(lo, hi, 5) if all(abs(v - z) > (hi - lo) * 0.07 for z in [c[-1]] + [s for s, _ in seviyeler])]; ax.set_yticks(yt); ax.set_yticklabels([_tr(v, 0) for v in yt], font=M, fontsize=12, color=MUTED)
     if np.isfinite(ma).any(): fig.text(0.944, 0.268, "— — 200 günlük ortalama", font=M, fontsize=12, color=NEU, ha="right")
     # kutular
     k = list(kutular)[:3]

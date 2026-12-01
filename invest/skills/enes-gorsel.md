@@ -76,3 +76,5 @@ Okurda "bunu hazırlarken çok emek vermiş" hissi uyandırmak için: daha çok 
 
 ## KURAL 104-T ÇEŞİTLİLİK (Enes 30.11 21:03)
 Her kartta önce `K4.tema_sec()`: 7 tema (gece, bordo, orman, mor, komur, krem, gazete), son 4 kartta kullanılan tekrar edilmez. Kart türü son 5 kartta en çok 1 kez. Katalog g/tur/15_temalar.jpg.
+
+- KURAL 151 GÖRSEL YÖNÜ (Enes 01.12 15:00-15:01: 'görsellerimizi hiç beğenmiyorum', seçim 'grafik ağırlıklı', örnek hesaplar Shay Boloor, Serenity (@aleabitoreddit), Wall St Engine, J_tradezZ): Hisse tweetlerinde varsayılan kart kart5.grafik: logo + $T + son fiyat/değişim, yön etiketi (kural 149), en çok 2 satır başlık, kartın yarısı gerçek mum grafiği (sağda fiyat ekseni, hacim, 200g ort., en çok 2 seviye, son fiyat etiketi), altta 3 kilit rakam kutusu. Bu hesapların ortak çizgisi: süssüz, bilgi yoğun, gerçek grafik ve tablo; dekoratif serif/editoryal kart yok. Onların görselleri KOPYALANMAZ, yalnız sadelik ve bilgi yoğunluğu örnek alınır. kart4 editoryal kartlar yalnız grafiği olmayan veri (endeks anketi vb.) için ve kart5 çizgisine taşınana kadar. Kart rakamları metinle birebir (136-B).
