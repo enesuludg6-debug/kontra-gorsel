@@ -17,7 +17,7 @@ Repo `/home/claude/kontra-gorsel/invest`, her zaman Türkçe. Bu dosya kural 46-
 - Link: Musk (29.07.2026) bir yıldır link cezası olmadığını söyledi, OpenTweet verisi de fark görmedi; yine de bizim kuralımız link koymamak (kural D, değişmez).
 
 ## 2. Bizim hesaba çevirisi (veri: 388 tweet, 12-26.11; sistem medyanı 347 = takipçinin %17'si, Enes 532 = %26; yalnız 6 tweet takipçi sayısını geçti)
-1. ARALIK: sistem tweetleri arası EN AZ 35 dk (yazar çeşitliliği cezası). Turlar 35-50 dk arayla, turda 1 tweet. Bilanço/son dakika istisna ama aynı saatte 2'yi geçme. Günlük sayı kural 86 (hafta içi 18-26) içinde kalır; 18'in altına inmek gerekirse DONGU'ya gerekçe.
+1. ARALIK: saat başı tweet sınırı YOK (Enes 30.11 20:28 sabit aralığı, 01.12 13:28 saatte 2 sınırını kaldırdı); yalnız aynı dakikaya iki tweet konmaz. Günlük sayı kural 86 (hafta içi 18-26) içinde kalır; 18'in altına inmek gerekirse DONGU'ya gerekçe.
 2. İLK 2 SAAT: en güçlü tweetler (açıklayıcı, portföy, Enes'in sesi) Türkiye'de ve ABD'de okurun aktif olduğu 13, 17, 20-23 slotlarına (kural 86-e). Tweet atıldıktan sonraki 60 dk içinde başka güçlü tweet atma (yeni yazar desteği akış başına 1 gönderiyi taşır).
 3. YANIT ÜRETEN İÇERİK (7-28x): her tweetin sonu okurun cevap yazmak isteyeceği net, tartışılabilir bir hükümle biter (soru DEĞİL, Enes kuralı). Enes'e her paylaşımdan sonraki mesajda "ilk 1 saatte gelen yanıtlara sen cevap ver; karşılıklı takipleştiğin birinden gelen yanıt beğeninin 28 katı değerinde" hatırlatması (günde 1 kez yeter).
 4. PAYLAŞILAN/KAYDEDİLEN İÇERİK (copy-link 28x, DM 7x): kendi hesabımızla üretilmiş veri kartları, "X nedir" açıklamaları, sıralama tabloları. Bunlar AÇIKLAYICI türde (bölüm 3).
