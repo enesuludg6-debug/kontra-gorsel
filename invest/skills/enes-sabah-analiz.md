@@ -95,3 +95,13 @@ Uzun vade puanındaki akıllı para kalemi = açığa satış 0-5 + **UW detay 0
 6. iv 0-1: get_implied_volatility_term_structure (uzun vade IV düşük/eğri normal = uzun vadeli opsiyon pahalı değil) ; get_gex_levels source=oi uzun vade call wall uzaklığı.
 Ek bilgi (puan dışı, rapora): get_max_pain uzak vadeler, get_greek_exposure_by_expiry (uzak vadelerde gamma/vanna yükü), get_short_volume_ratio_by_ticker, get_average_return_per_month_by_ticker, get_earnings_history (son 8 bilanço tepkisi).
 Kredi: hisse başı ~6 UW çağrısı; günde portföy + ilk 10 = ~110 çağrı aşırı ise ilk 6 + portföy her gün, kalan haftada 2 kez.
+
+## KURAL 141-G — TEKNİK ANALİZİ KENDİMİZ YAPMIYORUZ, X'TEKİ TA HESAPLARINDAN ALIYORUZ (Enes 01.12 10:44)
+Sabah analizi, uzun vade puanı ve hisse sıralamalarında teknik kısım **bizim çizimimiz/yorumumuz değildir**. Sıra:
+1. ÖNCE ENES'İN TA HESAPLARI: J_TradezZ, Jake__Wujastyk, TrendSpider, spluscollective (First Fellow), Venu_7_ + kural 107 hesapları (Shay Boloor, Serenity/aleabitoreddit, Akdağ teknik paylaşırsa). Arama: WebSearch allowed_domains ["x.com"], mode extended, "<hesap adı> $T" (her hisse için en çok 2 sorgu; birden çok hesap aynı sorguda: "Jake Wujastyk OR TrendSpider $T chart").
+2. YOKSA TÜM X: "<Şirket adı> $T chart levels", "$T technical analysis support resistance" — o hissedeki bütün TA tweetleri taranır.
+3. SEÇİM: en beğenilen (beğeni/görüntülenme) VE en doğru bulunan seçilir. "Doğru" ölçütü: (a) son 7 gün içinde, (b) verdiği seviyeler bugünkü fiyata anlamlı yakın (fiyat.py ile kontrol), (c) en az 2 hesap aynı seviyeyi/yönü söylüyorsa ağırlık artar, (d) UW GEX put/call wall veya karanlık havuz seviyesiyle örtüşüyorsa ağırlık artar, (e) geçmişte tutmuş hesap (karne) öncelikli. Çelişen görüşler varsa ikisi de raporda, hangisinin neden daha doğru bulunduğu tek cümle.
+4. KENDİ TA'MIZ YOK: fiyat.py / 50-200g ortalama yalnız VERİ olarak (kontrol ve süzgeç), yorum değildir. "Bizim seviye" yazılmaz; "@hesap: destek X, direnç Y" yazılır. stil_cizim yalnız TA-STİL tweetinde (kural 108-K: onların tezi) çizim için.
+5. PUAN: uzun vade "teknik" 0-10 = seçilen X TA görüşünün yönü ve gücü (yükseliş/kırılım/birikim 7-10, nötr/yatay 4-6, düşüş/kırılma 0-3) -> uzun_vade_veri.json "xta" + "xta_kaynak" ("@hesap tarih: özet"). X'te hiç görüş yoksa puan geçici fiyat konumundan, raporda "X TA bulunamadı" notu.
+6. Kısa vade puanındaki teknik 0-3 de aynı kaynaktan.
+Not: Enes doğrudan "sen analiz yap / çiz" derse enes-teknik-smc yeteneği geçerlidir; bu kural sabah analizi, sıralama ve portföy potansiyeli içindir.

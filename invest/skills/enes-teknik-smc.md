@@ -214,3 +214,6 @@ Bir hisse analiz edilirken (Enes isteği, sabah analizi, tweet öncesi araştır
 7. PİYASA BAĞLAMI: get_market_tide_chart, get_market_sector_tide (hissenin sektörü), get_market_etf_tide, get_correlations (SPY/QQQ/sektör ETF), get_average_return_per_month_by_ticker (bu ayın sezonsallığı).
 8. SENTEZ: Birleşik puan 1-10 (temel 0-3 + akış/karanlık havuz/gamma 0-4 + teknik 0-3) + izlenecek 3 seviye (blok fiyatı, GEX/max pain, teknik destek-direnç) + yaklaşan olay. Al/sat tavsiyesi yok; "izlediğim seviye" dili.
 Hız/kredi: Enes isteğinde 8 katmanın hepsi; sabah analizinde hisse başına 1, 2, 4, 5 zorunlu, diğerleri olağandışılık varsa. Hacim = yeni pozisyon denmez (OI ertesi gün). UW yoksa: Yahoo (fiyat.py), Bigdata.com, chartexchange, Alpha Vantage.
+
+## KURAL 141-G NOTU (Enes 01.12 10:44)
+Sabah analizi, hisse sıralaması ve uzun vade potansiyelinde teknik kısım KENDİ analizimiz değil: Enes'in TA hesapları (J_TradezZ, Jake__Wujastyk, TrendSpider, spluscollective, Venu_7_, Shay Boloor, Serenity, Akdağ), yoksa X'teki tüm TA tweetleri; en beğenilen ve en doğru bulunan seçilir (ayrıntı enes-sabah-analiz 141-G). Bu yetenekteki kendi çizim/analiz yalnız Enes doğrudan isterse.

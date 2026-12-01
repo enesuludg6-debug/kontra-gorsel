@@ -38,7 +38,8 @@ for t, d in V.items():
     ud = d.get("uw_detay")
     uwp = min(10, sum(ud.values())) if ud else d.get("uw", 2) * 2
     P["akıllı para"] = (3 if d["si"] < 3 else 2 if d["si"] < 8 else 0) + (2 if d["si1a"] <= -5 else 1 if d["si1a"] <= 5 else 0) + uwp
-    P["teknik"] = (5 if f > e["m200"] else 0) + (3 if -40 <= e["tepe"] <= -10 or e["tepe"] > -10 else 0) + (2 if e["g5"] > 0 else 0)
+    # Kural 141-G: teknik puan X'teki TA hesaplarından ("xta" 0-10, kaynak "xta_kaynak"); yoksa geçici olarak fiyat konumu (raporda "X TA yok" yazılır)
+    P["teknik"] = d["xta"] if "xta" in d else (5 if f > e["m200"] else 0) + (3 if -40 <= e["tepe"] <= -10 or e["tepe"] > -10 else 0) + (2 if e["g5"] > 0 else 0)
     P["tema"] = d["tema"]
     top = sum(P.values()) - (3 if d["si"] > 15 else 0)
     out.append({"t": t, "puan": top, "p": P, "f": f, "büyüme%": round(g, 1), "F/K2": round(pe2, 1) if pe2 else None, "PEG": round(peg, 2) if peg else None,
