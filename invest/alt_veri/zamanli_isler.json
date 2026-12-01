@@ -63,5 +63,10 @@
   "ad": "İş: Bilanço hazırlık 01.12 (MRVL CRWD)",
   "at": "2026-12-01T23:20:00+03:00",
   "mesaj": "HESAP=E. ... BİLANÇO HAZIRLIK MRVL CRWD (kural 148-2): konsensüs 2 kaynak, beklenti kartı + boş şablon alt_veri/bilanco_hazir/<T>.json, kartları önceden yayınla, tweet atma. Bütün mesajlar bu sohbete."
+ },
+ {
+  "ad": "Sabit: içeriden alım radarı 14:20",
+  "at": "2026-12-02T14:20:00[Europe/Istanbul]",
+  "mesaj": "zincir"
  }
 ]
