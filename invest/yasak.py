@@ -7,6 +7,7 @@
 import re, sys
 
 t = sys.stdin.read()
+import re as _re; t = _re.sub(r"\s*https://x\.com/i/status/\d+\s*$", "", t)   # kural 148-4-C: sondaki alıntı linki serbest
 low = t.lower()
 hata = []
 

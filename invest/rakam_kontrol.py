@@ -31,7 +31,7 @@ def havuz():
     return " ".join(tx), " ".join(kart)
 def esit(a, b): return abs(a - b) <= max(0.051, abs(b) * 0.006)
 if __name__ == "__main__":
-    m = sys.stdin.read(); kay, kart = havuz()
+    m = re.sub(r"https?://\S+", "", sys.stdin.read()); kay, kart = havuz()   # linkler rakam sayılmaz (148-4-C)
     K = [v for _, v in sayilar(kay)]; KK = [v for _, v in sayilar(kart)]
     # kaynak tarafında 1.234,5 / 1,234.5 ve $12.5B gibi biçimler: iki okumayı da ekle
     K += [float(x.replace(",", "")) for x in re.findall(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?", kay)] + [float(x) for x in re.findall(r"\d+\.\d+", kay)]
