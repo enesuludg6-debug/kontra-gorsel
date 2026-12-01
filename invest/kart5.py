@@ -117,3 +117,39 @@ if __name__ == "__main__":
                  seviyeler=[(779, "200g ort. · geri alınırsa tez hızlanır")],
                  kutular=[("CALL AKIŞI", "16 Mn$", "Kasım 2027 · 1.100$"), ("YILLIK KÂR KATI", "~4,5x", "kâr beklentisi x4"), ("BİLANÇO", "17 Ara", "beklenti 38$ / çeyrek")],
                  kaynak="Unusual Whales · Yahoo", ad="Micron", out="/tmp/k5_mu.jpg"))
+
+def tablo(baslik, yon, sutunlar, satirlar, kaynak, out, ust="", vurgula=(), alt_not="", tarih=None, etiket=None):
+    """Bilanço/kıyas tablosu (kart5 çizgisi). satirlar: [(ticker, [değer...], renk_kodu None|'up'|'down')]. vurgula: ticker listesi."""
+    tarih = tarih or dt.date.today()
+    fig = plt.figure(figsize=(10.8, 13.5), dpi=100); fig.patch.set_facecolor(BG)
+    bg = fig.add_axes([0, 0, 1, 1], zorder=-5); bg.axis("off"); bg.set_xlim(0, 1); bg.set_ylim(0, 1)
+    fig.text(0.056, 0.935, ust.upper(), font=M, fontsize=14, color=MUTED, va="center")
+    fig.text(0.944, 0.935, f"{tarih.day} {AY[tarih.month].upper()} {tarih.year}", font=M, fontsize=14, color=MUTED, ha="right", va="center")
+    yt, yr = YON[yon]; yt = etiket or yt; w = 0.0115 * len(yt) + 0.05
+    logolu = all(os.path.exists(os.path.join(D, "logo", f"{r[0]}.png")) for r in satirlar)
+    bg.add_patch(FancyBboxPatch((0.056, 0.872), w, 0.034, boxstyle="round,pad=0,rounding_size=0.012", fc=yr, ec="none", alpha=0.16))
+    bg.add_patch(Rectangle((0.056, 0.872), 0.006, 0.034, fc=yr, ec="none"))
+    fig.text(0.075, 0.889, yt, font=M, fontsize=15, color=yr, va="center")
+    fig.text(0.056, 0.848, baslik, font=H, fontweight="bold", fontsize=46, color=INK, va="top", linespacing=1.08)
+    top = 0.70; xs = [0.20] + [0.20 + (0.744 / (len(sutunlar))) * (i + 1) for i in range(len(sutunlar))]
+    for i, s in enumerate(sutunlar):
+        fig.text(xs[i + 1], top, s.upper(), font=M, fontsize=12, color=MUTED, ha="right", va="center")
+    bg.plot([0.056, 0.944], [top - 0.02, top - 0.02], color=HAIR, lw=1)
+    rh = min(0.085, 0.50 / max(1, len(satirlar)))
+    for j, (t, vals, rk) in enumerate(satirlar):
+        y = top - 0.02 - rh * (j + 0.5)
+        if t in vurgula: bg.add_patch(FancyBboxPatch((0.045, y - rh * 0.45), 0.91, rh * 0.9, boxstyle="round,pad=0,rounding_size=0.012", fc=PANEL, ec=yr, lw=1.4))
+        lp = os.path.join(D, "logo", f"{t}.png")
+        if logolu:
+            la = fig.add_axes([0.066, y - 0.022, 0.044, 0.044 * 0.8]); la.imshow(Image.open(lp)); la.axis("off")
+        fig.text(0.122 if logolu else 0.07, y, f"${t}", font=H, fontweight="bold", fontsize=26, color=INK, va="center")
+        for i, v in enumerate(vals):
+            c = INK
+            if i == len(vals) - 1 and rk: c = UP if rk == "up" else DOWN
+            fig.text(xs[i + 1], y, v, font=H, fontweight="bold" if i == len(vals) - 1 else "medium", fontsize=26, color=c, ha="right", va="center")
+        bg.plot([0.056, 0.944], [y - rh / 2, y - rh / 2], color=HAIR, lw=0.8)
+    if alt_not: fig.text(0.056, 0.115, alt_not, font=B, fontsize=17, color=MUTED, va="center", wrap=True)
+    bg.plot([0.056, 0.944], [0.072, 0.072], color=HAIR, lw=1)
+    fig.text(0.056, 0.045, f"KAYNAK  {kaynak.upper()}", font=M, fontsize=12, color=MUTED, va="center")
+    fig.text(0.944, 0.045, "Enes Uludağ", font=H, fontweight="bold", fontsize=20, color=INK, ha="right", va="center")
+    fig.savefig(out, dpi=100, facecolor=BG, pil_kwargs={"quality": 93}); plt.close(fig); return out
