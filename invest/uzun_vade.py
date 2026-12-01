@@ -34,7 +34,10 @@ for t, d in V.items():
     P["değerleme"] = 0 if peg is None else (20 if peg <= .5 else 16 if peg <= 1 else 12 if peg <= 1.5 else 7 if peg <= 2.5 else 3 if peg <= 4 else 0)
     P["kârlılık"] = 10 if m2 >= 30 else 7 if m2 >= 15 else 4 if m2 >= 5 else 2 if m2 > 0 else 0
     P["analist"] = (10 if up >= 40 else 8 if up >= 25 else 5 if up >= 10 else 2 if up >= 0 else 0) + (5 if alo >= 80 else 3 if alo >= 65 else 1)
-    P["akıllı para"] = (5 if d["si"] < 3 else 3 if d["si"] < 8 else 0) + (5 if d["si1a"] <= -5 else 3 if d["si1a"] <= 5 else 0) + d["uw"]
+    # Kural 141-F: akıllı para = açığa satış 0-5 + UW opsiyon/akış detayı 0-10 (uw_detay yoksa eski uw 0-5 notu x2)
+    ud = d.get("uw_detay")
+    uwp = min(10, sum(ud.values())) if ud else d.get("uw", 2) * 2
+    P["akıllı para"] = (3 if d["si"] < 3 else 2 if d["si"] < 8 else 0) + (2 if d["si1a"] <= -5 else 1 if d["si1a"] <= 5 else 0) + uwp
     P["teknik"] = (5 if f > e["m200"] else 0) + (3 if -40 <= e["tepe"] <= -10 or e["tepe"] > -10 else 0) + (2 if e["g5"] > 0 else 0)
     P["tema"] = d["tema"]
     top = sum(P.values()) - (3 if d["si"] > 15 else 0)

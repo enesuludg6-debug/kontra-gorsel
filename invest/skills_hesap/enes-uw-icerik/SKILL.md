@@ -69,3 +69,5 @@ UW yoksa: format 1 chartexchange, 6 openinsider/Bigdata.com, diğerleri atlanır
 13. PANEL: akis_karne.json, gex_bulten.json panele eklenir (sabah.md panel adımı).
 14. HAFTALIK ÖĞRENME: Cumartesi karnesinde tutan akış profili çıkarılır, 4 haftada kurala işlenir.
 (9 ve 11 — UW takip listesi ve işlem günlüğü — bağlantıyla yapılamadı; portföy listesi ENES_GORUS_PROFILI'nden, Enes ekran görüntüsüyle güncellenir.)
+
+- KURAL 141-F: uzun vade potansiyel analizinde UW uzun vadeli opsiyon/akış araçları (leaps akışı, OI teyidi, karanlık havuz birikimi, 13F, içeriden işlem, IV vade yapısı) uw_detay olarak puana girer; ayrıntı enes-sabah-analiz.

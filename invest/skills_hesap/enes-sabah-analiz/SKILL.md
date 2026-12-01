@@ -84,3 +84,14 @@ PUAN: büyüme 25 (2. yıl gelir artışı) + değerleme 20 (2 yıl sonrası F/K
 DÖNGÜ: her sabah portföy + en yüksek 10 yeniden çekilir; ayrıca `uzun_vade.py eksik` ile evrenden verisi olmayan 10 hisse eklenir (≈10 günde tüm evren). Cumartesi: tüm liste haftalık özet + değişim.
 UYARILAR (raporda her zaman): döngüsel şirketlerde (hafıza: MU, SNDK, WDC, STX) zirve kârına göre düşük F/K tuzak olabilir, not düşülür; zarar eden şirkette F/K yok sayılır; puan bilgi amaçlıdır, al/sat tavsiyesi değildir, karar Enes'in.
 RAPOR SIRASI: 1) UZUN VADE İLK 10 (puan, büyüme, F/K2, PEG, hedef potansiyeli, açığa satış, en büyük risk), 2) portföydeki hisselerin uzun vade puanı ve sırası, 3) kısa vade/tweet listesi (141-B/D), 4) evrenin en zayıf 5'i.
+
+## KURAL 141-F — UZUN VADEDE UNUSUAL WHALES'İN TÜM OPSİYON VE AKIŞ ARAÇLARI (Enes 01.12 10:41: "opsiyonlardan, özellikle Unusual Whales'in tüm çeşitlerinden yararlan")
+Uzun vade puanındaki akıllı para kalemi = açığa satış 0-5 + **UW detay 0-10** (alt_veri/uzun_vade_veri.json içinde "uw_detay": {...}). Her hisse için (derin listede) sırayla:
+1. leaps 0-3: get_flow_per_expiry -> ≥6 ay vadeli satırlarda ask tarafı call primi vs put primi (call ağırlıklı ve büyük = 3); get_option_stance_ranking stance "leaps" ile likit uzun vadeli kontrat var mı; get_flow_alerts (ticker, son 30 gün, min_dte 180) yeni açılış blokları.
+2. oi 0-1: get_open_interest_changes -> uzun vadeli call OI artışı (hacim değil OI teyidi).
+3. havuz 0-2: get_dark_pool_volume_price_group + get_dark_pool_trades (seans içi, son 20 seans; kapanış/endeks baskıları hariç) -> fiyatın altında birikim seviyesi.
+4. kurum 0-2: get_institutional_ownership_by_ticker (son 13F: units_change toplamı, yeni pozisyonlar) + Bigdata fund_trends gerekirse.
+5. iceriden 0-1: get_insider_ticker_flow / get_insider_activity_by_ticker (son 6 ay net yönetici alımı; satış planlı 10b5-1 ise nötr).
+6. iv 0-1: get_implied_volatility_term_structure (uzun vade IV düşük/eğri normal = uzun vadeli opsiyon pahalı değil) ; get_gex_levels source=oi uzun vade call wall uzaklığı.
+Ek bilgi (puan dışı, rapora): get_max_pain uzak vadeler, get_greek_exposure_by_expiry (uzak vadelerde gamma/vanna yükü), get_short_volume_ratio_by_ticker, get_average_return_per_month_by_ticker, get_earnings_history (son 8 bilanço tepkisi).
+Kredi: hisse başı ~6 UW çağrısı; günde portföy + ilk 10 = ~110 çağrı aşırı ise ilk 6 + portföy her gün, kalan haftada 2 kez.
