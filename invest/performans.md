@@ -360,3 +360,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 13:06 | SONUC | NDX 27.065, dip tam teyit değil, 27.000 kalıcılık (Enes düzeltmesi) | kartsiz | 6b0e9c07839abde2f0b3c3ef |
 | 01.12 | 13:19 | SONDAKIKA | CBRS-NVDA çok yıllık çıkarım işbirliği (Enes gönderdi) | kart-kiyas | 6b0e9f31c46c85e3a4ccb6cb |
 | 01.12 | 13:31 | EGITICI | Cevap: 2 trilyon dolar nerede (soru tweetini alıntı) | kart-kiyas | 6b0ea1ff913391d3f3fd1741 |
+| 01.12 | 13:33 | EGITICI | Cevap: 2 trilyon dolar nerede (kartsız alıntı, yeniden) | alinti | 6b0ea274ce33e0c8b19c5bb4 |
