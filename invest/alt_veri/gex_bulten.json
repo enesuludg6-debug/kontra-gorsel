@@ -1,0 +1,21 @@
+[
+ {
+  "tarih": "2026-12-01",
+  "SPY": {
+   "fiyat": 732.92,
+   "cekici": 700,
+   "itici": null,
+   "flip": 734.95,
+   "destek": 731,
+   "direnc": 733
+  },
+  "QQQ": {
+   "fiyat": 658.15,
+   "cekici": 657,
+   "flip": 650.97,
+   "destek": 657,
+   "direnc": 660,
+   "maxpain_0412": 645
+  }
+ }
+]
