@@ -389,3 +389,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 00:35 | BILANCO-DUSUNCE | GTLB çok beğendim, Net ARR hızlanma | logo-tek | 6b0f38294b4a0b17a115afe6 |
 | 02.12 | 00:40 | SONUC | CRDO 18:13 'rehber belirleyici' sınandı: rehber beklenti kadar, marj geriliyor, beğenmedim | kartsiz | 6b0f382a232cb2ab2d28dce5 |
 | 02.12 | 00:45 | BILANCO-DUSUNCE | OKTA beğenmedim, cRPO yavaşlama | kartsiz | 6b0f382a232cb2ab2d28dd27 |
+| 02.12 | 00:50 | BILANCO-DUSUNCE | MRVL beğendim, rehber +%4, LITE sulandırması | logo-tek | 6b0f382b29489a076b7cdf60 |
