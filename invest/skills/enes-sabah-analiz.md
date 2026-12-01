@@ -65,7 +65,7 @@ SIRA (her gün aynı, atlama yok; her adımın çıktısı alt_veri/sabah_analiz
 2. X TEKNİK + KATALİZÖR: WebSearch x.com, mode extended, "<Şirket adı> $T chart levels"; ikinci sorgu "<Şirket adı> $T" (son haber). Taze (≤48 sa) teknik yoksa: Bigdata.com bigdata_search "<şirket> news last 2 days" ya da Alpha Vantage NEWS_SENTIMENT (tickers=T, limit 5) ile katalizör + duygu skoru.
 3. UW DİĞER (hisse başı en fazla 4 çağrı): get_dark_pool_trades (ticker, son 5 seans, order=prem, limit 8), get_flow_per_expiry, get_gex_levels source=oi (put wall / flip / call wall), olağandışılık varsa get_implied_volatility_term_structure veya get_short_data_by_ticker veya get_insider_ticker_flow. İkinci görüş: en yüksek 2 hissede get_option_stance_ranking (directional) — aynı yönü gösteriyorsa +1.
 4. PUAN + DEFTER: her hisse `python3 invest/sabah_puan.py kaydet <T> <puan> <fiyat> "<gerekçe>"`; rapor `sabah_puan.py rapor` (sıralı + dünden değişim ▲▼). Puan farkı ≥2 artan hisse ayrıca rapora "puanı en çok yükselen" diye yazılır (tweet adayı).
-5. TWEET: en yüksek puan ≥7 -> 11:00-12:30 kartlı tweet (tur kuralları, saatte ≤2). İkinci ≥7 hisse varsa tur dosyasına (DONGU 'TUR ADAYI') yazılır.
+5. TWEET: SIRALAMA TAMAMEN BİTMEDEN tweet kurulmaz (01.12 hatası: ilk geçişte MU kuruldu, evren taramasında BE 1. çıktı). En yüksek puan ≥7 -> 11:00-12:30 kartlı tweet (tur kuralları, saatte ≤2). İkinci ≥7 hisse varsa tur dosyasına (DONGU 'TUR ADAYI') yazılır.
 6. ÖĞRENME: Cumartesi akış karnesi görevinde `sabah_puan.py karne` (puan ≥7 hisseler 1 hafta sonra yükseldi mi) -> puan ağırlıkları 4 haftada bir gözden geçirilir; sonuç DURUM.md 'SABAH PUAN KARNESİ' satırı.
 KREDİ: günde ~25-30 UW çağrısı, 6-10 web araması; aynı veriyi iki araçtan çekme.
 
