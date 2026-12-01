@@ -901,3 +901,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 00:14 (02.12) AUTO (BILANCO): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f37be29489a076b7cb036. Son 3 duzen: kartsiz, 6), kartsiz.
 - 00:18 (02.12) AUTO (BILANCO): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f37ce4b4a0b17a1157ff1. Son 3 duzen: kartsiz, 2), kartsiz.
 - 00:22 (02.12) AUTO (BILANCO): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f37e4a967d793437484ca. Son 3 duzen: 2), kartsiz, kartsiz.
+- 00:30 (02.12) AUTO (BILANCO-DUSUNCE): logo_mdb_0212.jpg (logo-tek) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f3829523aeed54a66b434. Son 3 duzen: kartsiz, 155), logo-tek.
