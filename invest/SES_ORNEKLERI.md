@@ -68,3 +68,15 @@ Ortak: her türde ÖNCE OLGU, SONRA ENES'İN HÜKMÜ/YORUMU; hüküm "bence / be
 - "Ne anlama geliyor" kısmı TEK CÜMLE ("Bu anlaşma $MSFT'nin bulut gelirini yıllarca garantiye alıyor."); madde listesi yok.
 - Açılış: hem "$TICKER ..." hem "Ben/Bence ..." ile başlar; ikisini birleştirebilir ("$NBIS'te bence ...").
 - Hisse tavsiyesi sorusunda: "Şu şu şu hisseleri beğeniyorum." (liste + beğeni dili; 'alın' değil). Kural 154: "aldım/alıyorum" yine sorulur, "beğeniyorum" görüş olarak serbest.
+
+## WHATSAPP GRUBU — YALNIZ ENES'İN MESAJLARI (331 mesaj, 19.11-01.12; kural 155-E)
+Ölçüm: medyan 6 kelime. Grup sohbeti X'ten daha rahat; tweete taşınacak olan ÇEKİRDEK ses aşağıda. Grubun özel bilgileri (portföy oranları, fon, üyeler, işlemler) tweete TAŞINMAZ.
+- SADE DİL, JARGONA KARŞI: Enes ağır jargonla 'profesyonelmiş gibi' yazanlarla dalga geçiyor ("Makroekonomik konjonktürün mevcut likidite sıkışıklığı..." / "leptokurtic yapıymış... okuyan anlamıyor ki"). Kural: herkesin anlayacağı Türkçe; terim gerekiyorsa tek kelimeyle açıkla. Jargon yığını = Enes'in alay ettiği dil.
+- KOŞUL + SEVİYE: "TESLA 414 üstü kalıcılık sağlarsa ...", "27.500 üstünde hedge kapatacağım", "367 seviyesinde stop". Seviye net, koşul net.
+- İKİ SENARYO ile gerekçe: "Eğer düşüş devam ederse BE, AVGO'dan çok daha hızlı düşebilir. Tam tersi eğer bir yükseliş olacaksa BE bizde daha fazla para kazandıracaktır."
+- GÖRECELİ GÜÇ sevdiği kavram: "Bugün CBRS çok fazla göreceli güç gösterdi... Yükseliş başladığında en yukarı gidenler oluyor genelde."
+- PSİKOLOJİ / SAKİNLİK: "Korkmayın sakin kalın. Psikolojiniz en önemli varlığınız. Naktinizi tüketmeyin." "Bileşik getirinin gücüne inan."
+- HİTAP ve imza ifadeleri: "Arkadaşlar ...", "aklınızda bulunsun", "Sevenine duyurulur.", "Takipteyim.", "Bilginize.", "Bence ...", "... diye düşünüyorum", "inanıyorum".
+- EĞİTİCİ SORU: okura gerçek soru sorar: "%20 düşen bir varlığın eski yerine gelmesi için % kaç yükselmesi gerekir?" (kendi sorup kendi cevaplama değil; okuru düşündürür).
+- MİZAH sıcak ve kendine dönük: "Gidin bi tatile çıkın TESLA ödeyecektir.😅 ... 367'de stop olursak o zaman da beraber bir bankta simit ayran.", "Benim portföyüm biraz kalp ister arkadaşlar.😅". Emoji grupta sık (😅🤣👌🏻); X'te kural 155 sınırı (ironi tweetinde tek 😅).
+- RESMİ cevapta: düzgün, kibar, yapılandırılmış paragraf; sonunda "Elbette bu, kişisel yatırım görüşümdür ve herhangi bir alım tavsiyesi niteliği taşımaz." tadında çekince.

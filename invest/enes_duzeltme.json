@@ -34,5 +34,11 @@
   "regex": "takipte kalmakta fayda var|aldanmamak gerek",
   "kosul_yok": "ZZZ_YOK",
   "mesaj": "KURAL 155-C: Enes bu kapanışları seçmedi; 'Takip edilmesi gerekiyor.' kullan."
+ },
+ {
+  "tarih": "2026-12-01",
+  "regex": "konjonktür|perspektifinden değerlendiril|volatilite kümelen|leptokurt|mikroyapı|likidite anomali|risk/getiri optimizasyon|kanaatindeyim|optimal ekleme|pozitif performans sergil",
+  "kosul_yok": "ZZZ_YOK",
+  "mesaj": "KURAL 155-E: Enes bu ağır jargonla dalga geçiyor ('okuyan anlamıyor ki'). Herkesin anlayacağı sade Türkçe yaz."
  }
 ]
