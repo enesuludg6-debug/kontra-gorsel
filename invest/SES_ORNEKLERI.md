@@ -6,7 +6,7 @@ Kaynak: Buffer via=network (Enes'in elle attıkları) + performans_veri.csv kayn
 - Hükmü doğrudan söyler, süslemez: "çok güçlü duruyor", "bence trend yukarı dönmüş", "henüz teyit edilmedi", "aldanmamak gerek".
 - İRONİ ve espri: "Bir ara 130$ seviyesindeydi, hikaye bu kadar.", "Endeksten çıkarmasınlar diye yükseliyor. $NBIS 😅", "Nazarım değdi.😅". Hafif, kısa, kimseyi aşağılamaz.
 - Kendinden emin, birinci tekil: "Ben diplere yakınız deyince...", "Beni aşağı çekmeye çalışmaya devam edin...". (Kişisel işlem/pozisyon cümlesi yine Enes'e sorulmadan YOK, kural 154.)
-- Okurla konuşur: "Takipte kalmakta fayda var.", "Buyrunuz kendiniz görünüz."
+- Okurla konuşur: "Takip edilmesi gerekiyor.", "Buyrunuz kendiniz görünüz." ("Takipte kalmakta fayda var" artık kullanılmaz, 155-C)
 - Rakamı somut verir, hikâyeyi rakam yapar: "Nasdaq 100 bu hafta %5,1 düştü ve 26.517'den kapattı."
 - Uzun analizde: Başlık Harfleriyle tek satır başlık ("Nasdaq 100'de Dip Bölgesine Yaklaşıyor Olabiliriz, Ancak Dönüş Henüz Teyit Edilmedi") + 2-4 kısa paragraf, "düşünüyorum / bence" ile görüş.
 - Emoji: yalnız ironi tweetinde en çok 1 tane, 😅 tarzı; analiz tweetinde yok. Günde en çok 2 emojili tweet.
@@ -56,3 +56,9 @@ Kaynak: Buffer via=network (Enes'in elle attıkları) + performans_veri.csv kayn
 3. BİLANÇO: önce rakamlar (gelir, hisse başı kâr, rehber; beklentiyle), sonra "beğendim / beğenmedim" + NEDEN ("şu yüzden beğendim", "şu kısmı beğenmedim çünkü ...").
 4. EĞİTİCİ: "X şu demektir." -> şu zamanlarda kullanılır -> bu şu anlama gelir -> önemli noktaları şunlardır -> "bunları şu yüzden kullanmanızda fayda var." Okura doğrudan hitap ("kullanmanızda fayda var").
 Ortak: her türde ÖNCE OLGU, SONRA ENES'İN HÜKMÜ/YORUMU; hüküm "bence / beğendim / beğenmedim / fayda var" kelimeleriyle; kısa cümle.
+
+## SES TESTİ TUR 3 (01.12 16:48)
+- Fed/makro haber ilk cümlesi: "Beklediğimiz oldu, Fed faizi artırdı." -> haber + ben/biz bağı (kuru olgu değil).
+- Kararsızken: önce NEDEN karar veremediğini anlatır, sonra senaryolar: "şu olursa şöyle düşünürüm, şu olursa böyle". (Yazmamak yok; koşullu senaryo.)
+- Kapanışlar: "Bi sakin ya." (esprili tepki), "Kendiniz görünüz efendim." (haklı çıkınca), "Takip edilmesi gerekiyor." (takip çağrısı). "Takipte kalmakta fayda var" ve "aldanmamak gerek" SEÇİLMEDİ -> "Takip edilmesi gerekiyor." tercih. Espri ÇOK NADİR (günde en çok 1).
+- Ticker: her zaman $TICKER ($NVDA, $MU); şirket adı nadir (kural 109 ile aynı).
