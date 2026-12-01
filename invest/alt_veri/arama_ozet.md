@@ -10,3 +10,13 @@
 - 247wallst: IREN yılbaşından -%61, CIFR -%58. Singularity: optik alıcı-verici grubu +%12,1 (7/7), neocloud +%5,1, hiperscaler +%2,3.
 - 52h: IREN 11,82-67,84 (son 14,96); CIFR 5,43-29,18 (6,34); CRWV 39,51-137,98 (47,8); NBIS 73,87-286,69 (95,1); LITE 302,81-1133,4 (548,6).
 - hesap: IREN 67,84/14,96 = 4,53 kat; konum CIFR %3,8 IREN %5,6 CRWV %8,4 NBIS %10,0. BNN: neocloud satışı borçla büyüyen veri merkezi yatırımı endişesi.
+
+## 01.12 SABAH ANALİZİ (UW 30.11 seansı + Yahoo)
+- MU kapanış 690,46 $ (Yahoo fiyat.py + UW upcoming prev 690,46); 50g 882,36, 200g 779,04. Bilanço 17 Aralık (17.12) kapanış sonrası, UW implied move 89,80 $ (~%13). Son 4 bilanço ertesi gün: +%10,2, -%3,8, +%15,7, +%3,0.
+- MU 271119C01100000: 2.191 kontrat ask 73,20, toplam prim 16.038.120 $, OI 0, 30.11 19:55 UTC (UW flow alerts). 1.100/690,46 = %59 üstü.
+- MU 270521P00790000: 4.608.300 + 3.788.985 = 8,40 Mn $ (iki uyarı, 30.11 19:27).
+- SITM 440,95 (+%6,69); 25.11 352,885 -> 3 seansta ~%25. Kapanış karanlık havuz 20.500 hisse 440,95 = 9,04 Mn $ + 16.008 hisse 7,06 Mn $.
+- DOCN 76,93; 2027-01-15 put primi 1,47 Mn $ (1,42 Mn bid tarafı). Kapanış baskısı 64.400 hisse 76,93 = 4,95 Mn $.
+- RKLB 54,27 (+%6,66); karanlık havuz 58.890 hisse 53,98 = 3,18 Mn $ (seans içi). Mizuho 24.11 sat, hedef 40.
+- BE 192,42 (+%18,03); 270319C00185000 ask tarafı 3,48 Mn $ (toplam 4,10), hacim/OI 8,8.
+- MU 17.12 bilanço EPS konsensüsü 37,95 $ (UW eps_mean_est), street 38,22.
