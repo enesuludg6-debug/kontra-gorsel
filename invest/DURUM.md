@@ -72,3 +72,5 @@ KURAL 95 (26.11 15:06) — X ALGORİTMASI + AÇIKLAYICI + 4 TASLAK
 - Tur aralığı 35-50 dk (tur mesajında 'randint(20,35)' yazsa bile 'randint(35,50)' kullan ve sonraki tur mesajına öyle yaz), turda 1 tweet; AÇIKLAYICI hafta içi en az 5 (DONGU 'AÇIKLAYICI n/5'); Enes taslağı hafta içi 4 (ENES-TASLAK n/4). Skill enes-x-algoritma. Bugün (26.11) AÇIKLAYICI 0/5, ENES-TASLAK 1/4.
 
 DENE 01.12 (7 gün ölç): akış/uzun/tablo formatı payını artır (turda 2-3 tweetten biri AKIS veya UZUN-tablo); VERI-VIX/KUYRUK/FAKTOR/KALABALIK tweetlerinde ilk satırı somut sonuçla aç ve kartı tablo yap; 3 hafta 0,7x altında kalırsa Pazar zincir_karne seyreltir.
+
+- Aday (01.12 20:10, 22:40 turu için): NDX 27.000 kalıcılık SONUC (13:06 tweeti; şu an 27.400, kapanışa yakın at); BE iki günde ~%38 (dün +18, bugün +17, haber yok; 11:20 tweeti "kalıcılık imzalı siparişe bağlı" dedi); SOX +%3,7, VIX 20 altı. 20:25-22:45 arası 4 tweet zamanlı (ISM/10Y, RBRK, YZ altyapı, 23 saat işlem).
