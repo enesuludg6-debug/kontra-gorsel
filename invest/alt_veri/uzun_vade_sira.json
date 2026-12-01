@@ -1,0 +1,291 @@
+{
+ "tarih": "2026-12-01",
+ "liste": [
+  {
+   "t": "MU",
+   "puan": 75,
+   "p": {
+    "büyüme": 10,
+    "değerleme": 20,
+    "kârlılık": 10,
+    "analist": 15,
+    "akıllı para": 13,
+    "teknik": 2,
+    "tema": 5
+   },
+   "f": 690.46,
+   "büyüme%": 17.4,
+   "F/K2": 3.3,
+   "PEG": 0.19,
+   "marj2%": 75.1,
+   "hedef%": 130.3,
+   "al%": 83,
+   "si%": 2.15,
+   "si1a%": 4.9
+  },
+  {
+   "t": "CBRS",
+   "puan": 73,
+   "p": {
+    "büyüme": 25,
+    "değerleme": 20,
+    "kârlılık": 7,
+    "analist": 15,
+    "akıllı para": 2,
+    "teknik": 2,
+    "tema": 5
+   },
+   "f": 99.56,
+   "büyüme%": 205.3,
+   "F/K2": 17.6,
+   "PEG": 0.09,
+   "marj2%": 20.8,
+   "hedef%": 154.8,
+   "al%": 100,
+   "si%": 15.59,
+   "si1a%": 18.1
+  },
+  {
+   "t": "DOCN",
+   "puan": 72,
+   "p": {
+    "büyüme": 21,
+    "değerleme": 20,
+    "kârlılık": 4,
+    "analist": 13,
+    "akıllı para": 8,
+    "teknik": 2,
+    "tema": 4
+   },
+   "f": 76.93,
+   "büyüme%": 54.7,
+   "F/K2": 25.9,
+   "PEG": 0.47,
+   "marj2%": 12.8,
+   "hedef%": 108.9,
+   "al%": 74,
+   "si%": 8.85,
+   "si1a%": -17.6
+  },
+  {
+   "t": "BE",
+   "puan": 69,
+   "p": {
+    "büyüme": 21,
+    "değerleme": 16,
+    "kârlılık": 7,
+    "analist": 11,
+    "akıllı para": 7,
+    "teknik": 2,
+    "tema": 5
+   },
+   "f": 192.42,
+   "büyüme%": 42.9,
+   "F/K2": 27.8,
+   "PEG": 0.65,
+   "marj2%": 23.9,
+   "hedef%": 50.1,
+   "al%": 56,
+   "si%": 7.27,
+   "si1a%": 8.4
+  },
+  {
+   "t": "COHR",
+   "puan": 68,
+   "p": {
+    "büyüme": 16,
+    "değerleme": 20,
+    "kârlılık": 7,
+    "analist": 13,
+    "akıllı para": 5,
+    "teknik": 2,
+    "tema": 5
+   },
+   "f": 242.64,
+   "büyüme%": 35.5,
+   "F/K2": 13.9,
+   "PEG": 0.39,
+   "marj2%": 21.2,
+   "hedef%": 63.2,
+   "al%": 77,
+   "si%": 5.94,
+   "si1a%": 29.1
+  },
+  {
+   "t": "SITM",
+   "puan": 66,
+   "p": {
+    "büyüme": 10,
+    "değerleme": 16,
+    "kârlılık": 10,
+    "analist": 15,
+    "akıllı para": 8,
+    "teknik": 2,
+    "tema": 5
+   },
+   "f": 440.95,
+   "büyüme%": 21.6,
+   "F/K2": 21.2,
+   "PEG": 0.98,
+   "marj2%": 38.5,
+   "hedef%": 58.2,
+   "al%": 100,
+   "si%": 6.81,
+   "si1a%": 4.4
+  },
+  {
+   "t": "NBIS",
+   "puan": 66,
+   "p": {
+    "büyüme": 25,
+    "değerleme": 20,
+    "kârlılık": 2,
+    "analist": 13,
+    "akıllı para": 2,
+    "teknik": 2,
+    "tema": 5
+   },
+   "f": 95.33,
+   "büyüme%": 146.4,
+   "F/K2": 68.6,
+   "PEG": 0.47,
+   "marj2%": 1.9,
+   "hedef%": 200.6,
+   "al%": 79,
+   "si%": 22.06,
+   "si1a%": 12.9
+  },
+  {
+   "t": "VRT",
+   "puan": 65,
+   "p": {
+    "büyüme": 10,
+    "değerleme": 16,
+    "kârlılık": 7,
+    "analist": 15,
+    "akıllı para": 10,
+    "teknik": 2,
+    "tema": 5
+   },
+   "f": 187.74,
+   "büyüme%": 24.1,
+   "F/K2": 15.9,
+   "PEG": 0.66,
+   "marj2%": 20.4,
+   "hedef%": 86.5,
+   "al%": 88,
+   "si%": 3.21,
+   "si1a%": -11.3
+  },
+  {
+   "t": "SNOW",
+   "puan": 62,
+   "p": {
+    "büyüme": 16,
+    "değerleme": 3,
+    "kârlılık": 4,
+    "analist": 15,
+    "akıllı para": 11,
+    "teknik": 10,
+    "tema": 3
+   },
+   "f": 291.21,
+   "büyüme%": 27.2,
+   "F/K2": 76.4,
+   "PEG": 2.81,
+   "marj2%": 13.7,
+   "hedef%": 47.7,
+   "al%": 81,
+   "si%": 5.09,
+   "si1a%": -5.9
+  },
+  {
+   "t": "TSLA",
+   "puan": 51,
+   "p": {
+    "büyüme": 16,
+    "değerleme": 3,
+    "kârlılık": 4,
+    "analist": 3,
+    "akıllı para": 12,
+    "teknik": 10,
+    "tema": 3
+   },
+   "f": 413.73,
+   "büyüme%": 30.3,
+   "F/K2": 118.2,
+   "PEG": 3.9,
+   "marj2%": 8.1,
+   "hedef%": 9.6,
+   "al%": 42,
+   "si%": 2.2,
+   "si1a%": -16.2
+  },
+  {
+   "t": "RKLB",
+   "puan": 49,
+   "p": {
+    "büyüme": 16,
+    "değerleme": 0,
+    "kârlılık": 4,
+    "analist": 13,
+    "akıllı para": 10,
+    "teknik": 2,
+    "tema": 4
+   },
+   "f": 54.27,
+   "büyüme%": 38.1,
+   "F/K2": 301.5,
+   "PEG": 7.91,
+   "marj2%": 7.0,
+   "hedef%": 85.6,
+   "al%": 74,
+   "si%": 7.36,
+   "si1a%": -7.6
+  },
+  {
+   "t": "NET",
+   "puan": 49,
+   "p": {
+    "büyüme": 16,
+    "değerleme": 0,
+    "kârlılık": 7,
+    "analist": 5,
+    "akıllı para": 7,
+    "teknik": 10,
+    "tema": 4
+   },
+   "f": 331.75,
+   "büyüme%": 28.6,
+   "F/K2": 146.1,
+   "PEG": 5.11,
+   "marj2%": 17.2,
+   "hedef%": 4.7,
+   "al%": 74,
+   "si%": 2.79,
+   "si1a%": 13.9
+  },
+  {
+   "t": "PANW",
+   "puan": 38,
+   "p": {
+    "büyüme": 5,
+    "değerleme": 0,
+    "kârlılık": 7,
+    "analist": 5,
+    "akıllı para": 7,
+    "teknik": 10,
+    "tema": 4
+   },
+   "f": 403.96,
+   "büyüme%": 14.5,
+   "F/K2": 80.0,
+   "PEG": 5.53,
+   "marj2%": 24.5,
+   "hedef%": 1.1,
+   "al%": 72,
+   "si%": 2.76,
+   "si1a%": 8.7
+  }
+ ]
+}
