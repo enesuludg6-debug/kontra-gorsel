@@ -909,3 +909,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 
 - 00:10 (02.12) BİLANÇO GECESİ: MRVL -%2,4 (UW ±%8), CRDO -%7,3 (±%11,8), OKTA -%10,1 (±%12,1; TEST-OKTA-0212 ertesi gün izlenecek), MDB -%7,7 (önce -%13; ±%11,6), GTLB +%17,6 (±%11) seans sonrası Yahoo. MDB ve GTLB sonuçları 30 sn arayla atıldı (aralık hatası; sonrakiler 4 dk zamanlı).
 - 00:56 (02.12) AUTO (BILANCO): bilanco_gece_0212.jpg (kart5-tablo) - Enes 00:25 'neden görsel koymadın' sonrası; CRDO/OKTA düşüncelerine kart eklendi Buffer 6b0f3b7babc33608850820b7. Son 3 duzen: logo-tek, rehbe), kart5-tablo.
+- 01:02 (02.12) AUTO (BILANCO-NEDEN): logo_mdb_orj_0212.jpg (logo-tek) - 160-F neden tweeti; kaynak arama_ozet 02.12 Buffer 6b0f3da49fcf28904377fb15. Son 3 duzen: rehbe), kart5-tablo, logo-tek.
