@@ -1,4 +1,4 @@
-# Sabah analizi 10:20 hafta içi (kural 141, Enes 01.12)
+# Sabah analizi 10:20 HER GÜN (hafta sonu dahil) (kural 141, Enes 01.12)
 1. `git pull`; `python3 invest/enes_aktif.py kontrol` (ERTELE ise 30 dk sonraya kur, çık).
 2. Skill `enes-sabah-analiz` (invest/skills/enes-sabah-analiz.md) adımlarını harfiyen uygula: `python3 invest/sabah_analiz.py sec` (3 portföy) + 2 öne çıkan; her hisse temel + karanlık havuz + X teknik + puan.
 3. Unusual Whales araçları yoksa (ToolSearch 'unusual whales' boş): Bigdata.com + chartexchange ile yap ve Enes'e raporun sonunda yeniden bağlama notu (YONETICI §5).

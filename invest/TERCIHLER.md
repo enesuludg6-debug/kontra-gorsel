@@ -46,4 +46,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - Canva kullanılmaz (Enes 30.11; yalnız 5 örnek istendi, onay bekliyor).
 - Onaylanan her şey başka sohbet/hesapta da aynen uygulanır (137).
 - Unusual Whales bağlayıcısı bağlı (01.12): opsiyon akışı/karanlık havuz/GEX verisi önce oradan; yeni hesapta yeniden bağlanması gerekir.
-- Her hafta içi sabah 10:20 analiz: portföy + günün öne çıkanları, temel + karanlık havuz + X teknik; Enes'e rapor + güçlü bulgu tweet (01.12).
+- HER GÜN (hafta sonu dahil) sabah 10:20 analiz: portföy + günün öne çıkanları, temel + karanlık havuz + X teknik; Enes'e rapor + güçlü bulgu tweet (01.12).
