@@ -1,7 +1,7 @@
 {
- "tarih": "2026-11-29",
- "hedef": 26,
- "kova": "21-35",
+ "tarih": "2026-12-01",
+ "hedef": 40,
+ "kova": "36+",
  "kova_veri": {
   "36+": {
    "tweet_basi_medyan": 352,
@@ -77,7 +77,7 @@
   "CAGRI",
   "DETAY"
  ],
- "alinti": 4,
+ "alinti": 6,
  "aralik_dk": 40,
  "kesif_payi": "%20: her gün en az 1 tweet yeni tür/saat/biçim dener ve konuya [KESIF] yazılır"
 }
