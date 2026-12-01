@@ -383,3 +383,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 00:09 | BILANCO | MDB Q3 sonuç: 781,7 vs 762, rehber yükseltildi, AH -%13 | kartsiz | 6b0f377b711a178bde8aade8 |
 | 02.12 | 00:09 | BILANCO | GTLB Q3 sonuç: 293,6 vs 282, Net ARR +%56, AH +%14 | kartsiz | 6b0f379a523aeed54a6669e0 |
 | 02.12 | 00:14 | BILANCO | CRDO Q2 sonuç: 540,2 vs 532, Q3 rehber 645-655, marj düşüyor | kartsiz | 6b0f37be29489a076b7cb036 |
+| 02.12 | 00:18 | BILANCO | OKTA Q3 sonuç: 834 vs 816, cRPO yavaşlama | kartsiz | 6b0f37ce4b4a0b17a1157ff1 |
