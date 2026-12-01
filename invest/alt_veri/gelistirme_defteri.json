@@ -682,5 +682,17 @@
   "olcum": "2026-12-15",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 58,
+  "tarih": "2026-12-01",
+  "ad": "UW içerik paketi",
+  "tur": "icerik",
+  "olcut": "UW tweetlerinin medyan görüntülenmesi",
+  "beklenen": "≥1,1x genel medyan",
+  "kaynak": "Enes",
+  "olcum": "2026-12-15",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

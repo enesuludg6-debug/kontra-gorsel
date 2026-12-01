@@ -12,6 +12,7 @@ Uzun kural listesi yerine bu sayfa + örnekler. Yasaklar ve doğruluk KODDA (yay
 7. KAYIT: `kalite.py kaydet` + `kayit.py` + `durum.py`. Sıradaki turu 60-90 dk sonraya (`python3 -c "import random;print(random.randint(60,90))"`; zamanlanmış tweetlerin bitişinden sonra) send_later ile kur + `python3 invest/devir.py kaydet` (mesaj şablonu gorevler/tur.md sonu, etiket mesajdaki). Enes'e yalnız istenirse ya da önemli bir şey varsa yaz.
 GÜNLÜK ZORUNLULAR (Enes onaylı; `python3 invest/durum.py` eksikleri gösterir, eksik varsa o turda öncelik):
 - OPSİYON AKIŞI (AKIS) günde ≥1, HER ZAMAN kendi kartımızla; BİRİNCİL kaynak Unusual Whales bağlayıcısı (mcp__unusual__*, kural 140), ikincil 10 akış hesabı + WhalesFlowRadar (skill enes-opsiyon-akisi).
+- UW İÇERİK (142): günde ≥2 Unusual Whales içerik tweeti (biri KARANLIK HAVUZ), formatlar ve saatler skill enes-uw-icerik tablosunda; o saatin formatına bak, olağandışı rakam varsa at. Kongre/Trump/seçim verisi YOK.
 - SABAH ANALİZİ (141): her gün 10:20 ayrı görev; turda aynı hisseyi o gün tekrar ele alma, analiz dosyasındaki bulguları konu adayı olarak kullan.
 - TA-STİL teknik tweet günde ≥2 (hafta içi biri ≥19:00, biri ≥23:00); stil_cizim.py grafiğiyle. Temel+teknik fikir kaynakları X_NABIZ.md (Mj4Stocks dahil).
 - UZUN tweet denemesi (7 gün, günde ~4; yarısı zincir/thread); açılış penceresi 16:30-18:30 yoğun.
