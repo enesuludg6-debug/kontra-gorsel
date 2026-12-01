@@ -2,7 +2,7 @@
 Kaynak: Enes'in kendi attığı tweetler (Buffer via=network) + portföyü + sohbette söyledikleri. Tahmin değil, bunlardan çıkan çerçeve. 10:15 perfogren görevi her gün Enes'in son 24 saatteki kendi tweetlerine bakar; yeni bir duruş görürse aşağıya "GG.AA gözlem" satırı ekler.
 
 ## Portföy ve yatırım tarzı
-- Portföy: DOCN RKLB SITM CBRS VRT NBIS TSLL COHR (01.12 Enes ekran görüntüsü; AXON ve AVGO çıktı, TSLL ve COHR eklendi; TSLL 2x Tesla ETF -> analizde TSLA). YTD ~%54.
+- Portföy: NBIS CBRS SITM COHR TSLA RKLB VRT DOCN (Enes 01.12 21:06 teyit; TSLA, TSLL 2x ETF yerine analizde TSLA). 159-D içerik önceliği bu liste. 30.11 tarihli 14 hisselik görsel (MU/BE/AMD...) Enes'in bu portföyü DEĞİL, içerik önceliğine girmez. YTD ~%54.
 - Uzun vadeli yatırımcı, dip avcısı: iyi şirketi ucuzken parça parça toplar ("Aceleci davranmıyorum, alımlarımı parça parça yapıyorum", 16.11).
 - Yatırımlarının merkezinde yapay zekâ altyapısı var: bulut (DOCN), zamanlama çipi (SITM), veri merkezi güç/soğutma (VRT), özel çip ve ağ (AVGO), YZ donanımı (CBRS); yanında uzay (RKLB) ve YZ'li güvenlik (AXON).
 
