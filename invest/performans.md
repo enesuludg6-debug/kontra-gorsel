@@ -376,3 +376,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 19:51 | AKIS | AMD Ara 2027 580C 2 dakikada 5,8 Mn$ ask, OI 305, hisse +%8 (Flow kartı stili) | akis-kart | 6b0efafb6aa9c4a6e5a84c8d |
 | 01.12 | 20:25 | VERI | ISM 55,4 4 yıl zirvesine yakın, fiyat 70,2; 10Y yeniden %5 üstü; Fed 9 Aralık artış | kart6-app | 6b0eff43f6da266a96189ef3 |
 | 01.12 | 21:45 | TEMEL-FIKIR | RBRK beat-raise ama -%13: Q4 net yeni ARR tek haneye (K107 Shay Boloor fikri) | kart6-app | 6b0eff44ec55d1f92cb68860 |
+| 01.12 | 22:15 | SEKTOR | YZ altyapı Kasım'ın en çok düşenleri bugün dönüyor: NBIS -38/+11, IREN -38/+10 | kart5-tablo | 6b0eff45dc935a4e025be296 |
