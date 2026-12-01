@@ -35,7 +35,7 @@ gorus = sum(1 for l in dongu if "biçim: görüş" in l or "bicim: gorus" in l)
 ust = 40; alt = 20  # kural 112 (Enes 28.11 12:20): her gün 20-40
 ts_hedef = 2 if pazar else 3 if haftasonu else 6
 print(f"GÜN {gg} ({'hafta sonu' if haftasonu else 'hafta içi'}) | sistem tweeti {len(R)} (eski hedef {alt}-{ust}, geçerli hedef PLAN satırında{', ÜST SINIR DOLDU' if len(R) >= ust else ''})")
-print(f"  KURAL 110: TA-STİL {ta_stil}/2+ | TEMEL-FİKİR (K107) {temel}/1+ | PATLAMA (K111) {patlama}/2+{'  <- EKSİK' if ta_stil < 2 or temel < 1 or patlama < 2 else ''}")
+print(f"  TEMEL-FİKİR (K107) {temel}/1+ | PATLAMA (K111) {patlama}/2+ (TA-STİL kotası kaldırıldı, kural 153){'  <- EKSİK' if temel < 1 or patlama < 2 else ''}")
 print(f"  AÇIKLAYICI {acik}/{0 if haftasonu else 5}{'(hafta sonu 2)' if haftasonu else ''} | ENES-TASLAK {taslak}/{ts_hedef} | EGITICI {egit}/1 | UZUN {uzun}/2 | TEZ {tez}/1 | AKIS {akis}/1 | TARIHSEL {tar}/1-2 | kartsız {kartsiz}/3 | tartışma görüşü {gorus}/2")
 if R:
     s = R[-1]; st = dt.datetime.fromisoformat(f"{s['tarih']}T{s['saat']}").replace(tzinfo=n.tzinfo)
