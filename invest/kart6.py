@@ -21,7 +21,7 @@ for f in ("Inter-Regular.otf", "Inter-Medium.otf", "Inter-SemiBold.otf", "Inter-
 F = "Inter"; FD = "Inter Display"
 W = "#FFFFFF"; INK = "#111418"; MUT = "#6B7280"; HAIR = "#ECEEF1"; UP = "#0E9F6E"; DOWN = "#E02424"
 ARAL = {"1G": ("1d", "5m"), "1H": ("5d", "30m"), "1A": ("1mo", "60m"), "3A": ("3mo", "1d"), "6A": ("6mo", "1d"), "YB": ("ytd", "1d"), "1Y": ("1y", "1d")}
-ADLAR = {"MU": "Micron Technology", "NVDA": "NVIDIA", "BE": "Bloom Energy", "CRWD": "CrowdStrike", "MRVL": "Marvell Technology", "OKTA": "Okta",
+ADLAR = {"CRDO": "Credo", "MDB": "MongoDB", "GTLB": "GitLab", "MU": "Micron Technology", "NVDA": "NVIDIA", "BE": "Bloom Energy", "CRWD": "CrowdStrike", "MRVL": "Marvell Technology", "OKTA": "Okta",
          "RKLB": "Rocket Lab", "NBIS": "Nebius", "CBRS": "Cerebras", "AVGO": "Broadcom", "AMD": "AMD", "TSLA": "Tesla", "GOOGL": "Alphabet"}
 
 def _tr(v, n=2): return f"{v:,.{n}f}".replace(",", "X").replace(".", ",").replace("X", ".")
@@ -200,4 +200,38 @@ def logo_sira(tl, out, zemin="#111111"):
         if im is not None:
             s = min(w * 0.6, 0.13); ax = fig.add_axes([cx - s / 2, 0.5, s, s * 12.8 / 7.2]); ax.imshow(im.convert("RGBA"), interpolation="lanczos"); ax.axis("off")
         fig.text(cx, 0.4, ADLAR.get(t, t).upper() if len(ADLAR.get(t, t)) < 14 else t, font=FD, fontweight="bold", fontsize=18, color="#FFFFFF", ha="center", va="center")
+    fig.savefig(out, dpi=100, facecolor=zemin, pil_kwargs={"quality": 95}); plt.close(fig); return out
+
+# KURAL 162: orijinal renkli logo sürümleri (logo_tek / logo_sira / logo_yan bunları kullanır)
+def _orj_ciz(fig, t, cx, cy, gen, yuk, ad_goster=True, ad=None, fs=34):
+    import logo_orj
+    im, tur = logo_orj.al(t)
+    if im is None:
+        fig.text(cx, cy, (ad or ADLAR.get(t, t)).upper(), font=FD, fontweight="bold", fontsize=fs + 8, color="#111111", ha="center", va="center"); return
+    w, h = im.size; W, H = fig.get_size_inches()
+    lw = gen; lh = lw * h / w * W / H
+    if lh > yuk: lh = yuk; lw = lh * w / h * H / W
+    ax = fig.add_axes([cx - lw / 2, cy - lh / 2, lw, lh]); ax.imshow(im, interpolation="lanczos"); ax.axis("off")
+    return tur
+
+def logo_tek(t, out, ad=None, zemin=None):
+    import logo_orj
+    im, tur = logo_orj.al(t); z = zemin or (logo_orj.zemin(im) if im is not None else "#FFFFFF")
+    yazi = "#FFFFFF" if z == "#111111" else "#111111"
+    fig = plt.figure(figsize=(12.8, 7.2), dpi=100); fig.patch.set_facecolor(z)
+    if tur == "tam": _orj_ciz(fig, t, 0.5, 0.5, 0.5, 0.42)
+    else:
+        _orj_ciz(fig, t, 0.5, 0.58, 0.22, 0.34)
+        fig.text(0.5, 0.3, (ad or ADLAR.get(t, t)).upper(), font=FD, fontweight="bold", fontsize=40, color=yazi, ha="center", va="center")
+    fig.savefig(out, dpi=100, facecolor=z, pil_kwargs={"quality": 95}); plt.close(fig); return out
+
+def logo_sira(tl, out, zemin="#FFFFFF"):
+    import logo_orj
+    n = len(tl); fig = plt.figure(figsize=(12.8, 7.2), dpi=100); fig.patch.set_facecolor(zemin)
+    w = 0.9 / n
+    for i, t in enumerate(tl):
+        cx = 0.05 + w * (i + 0.5); im, tur = logo_orj.al(t)
+        if im is not None and logo_orj.zemin(im) == "#111111":   # açık renkli logo beyaz zeminde kaybolur -> koyu karo
+            s = w * 0.86; fig.add_axes([cx - s / 2, 0.5 - s * 12.8 / 7.2 / 2, s, s * 12.8 / 7.2]).add_patch(plt.Rectangle((0, 0), 1, 1, fc="#111111")); plt.gca().axis("off")
+        _orj_ciz(fig, t, cx, 0.5, w * 0.74, 0.3)
     fig.savefig(out, dpi=100, facecolor=zemin, pil_kwargs={"quality": 95}); plt.close(fig); return out
