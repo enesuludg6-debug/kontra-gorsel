@@ -74,16 +74,20 @@ def _baskin(im):
     return tuple(np.median(a, axis=0) / 255)
 
 def logo_cift(tl, out=None):
+    """Resmi logolar yan yana karo (kural 151-C). SVG logo -> marka renginde zemin + beyaz logo; PNG logo -> açık zemin + renkli logo."""
+    import logo_hq
     n = len(tl); fig = plt.figure(figsize=(12, 6.75), dpi=100); fig.patch.set_facecolor(W)
-    g = 0.012; w = (1 - g * (n - 1)) / n
+    g = 0.010; w = (1 - g * (n - 1)) / n
     for i, t in enumerate(tl):
-        im = Image.open(os.path.join(D, "logo", f"{t}.png")).convert("RGBA"); r, gg, b = _baskin(im)
-        lum = 0.299 * r + 0.587 * gg + 0.114 * b
-        zemin = "#0F1115" if lum > 0.55 else "#F4F5F7"
+        im, renk, tur = logo_hq.al(t)
+        zemin = renk if tur == "svg" else "#F4F5F7"
         ax = fig.add_axes([i * (w + g), 0, w, 1]); ax.set_facecolor(zemin); ax.set_xticks([]); ax.set_yticks([])
-        for s in ax.spines.values(): s.set_visible(False)
-        li = fig.add_axes([i * (w + g) + w * 0.34, 0.34, w * 0.32, 0.32 * 12 / 6.75 * w]); li.imshow(im); li.axis("off")
-    out = out or f"/tmp/k6_logo_{'_'.join(tl)}.jpg"; fig.savefig(out, dpi=100, facecolor=W, pil_kwargs={"quality": 94}); plt.close(fig); return out
+        for sp in ax.spines.values(): sp.set_visible(False)
+        iw, ih = im.size; oran = ih / iw
+        lw = w * (0.46 if tur == "svg" else 0.40); lh = lw * oran * 12 / 6.75
+        if lh > 0.5: lh = 0.5; lw = lh / oran * 6.75 / 12
+        li = fig.add_axes([i * (w + g) + (w - lw) / 2, (1 - lh) / 2, lw, lh]); li.imshow(im, interpolation="lanczos"); li.axis("off")
+    out = out or f"/tmp/k6_logo_{'_'.join(tl)}.jpg"; fig.savefig(out, dpi=100, facecolor=W, pil_kwargs={"quality": 95}); plt.close(fig); return out
 
 def mum_beyaz(t, ay=6, seviyeler=(), trend=(), out=None, kaynak="Veri: Yahoo Finance"):
     r = _yahoo(t, "2y", "1d"); q = r["indicators"]["quote"][0]
@@ -93,6 +97,7 @@ def mum_beyaz(t, ay=6, seviyeler=(), trend=(), out=None, kaynak="Veri: Yahoo Fin
     ax = fig.add_axes([0.04, 0.10, 0.86, 0.80]); ax.set_facecolor(W)
     ax.vlines(x, l, h, color=np.where(upm, UP, DOWN), lw=1)
     ax.bar(x, np.maximum(abs(c - o), (h.max() - l.min()) * 0.002), bottom=np.minimum(o, c), width=0.65, color=np.where(upm, UP, DOWN))
+    lo = min([l.min()] + [s for s, _ in seviyeler]); hi = max([h.max()] + [s for s, _ in seviyeler]); ax.set_ylim(lo - (hi - lo) * 0.22, hi + (hi - lo) * 0.05); ax.set_xlim(-1, len(x) + 4)
     for s, e in seviyeler:
         ax.axhline(s, color="#2563EB", lw=1.4); ax.text(2, s, f" {e}", color="#2563EB", font=F, fontsize=13, va="bottom")
     for i0, y0, i1, y1 in trend: ax.plot([i0, i1], [y0, y1], color="#7C3AED", lw=2)

@@ -1,0 +1,30 @@
+{
+ "NVDA": {
+  "renk": "#76B900",
+  "tur": "svg"
+ },
+ "SPCX": {
+  "renk": "#000000",
+  "tur": "svg"
+ },
+ "BE": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "MU": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CRWD": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "CBRS": {
+  "renk": "#FFFFFF",
+  "tur": "eski"
+ },
+ "OKTA": {
+  "renk": "#007DC1",
+  "tur": "svg"
+ }
+}
