@@ -49,3 +49,10 @@ Kaynak: Buffer via=network (Enes'in elle attıkları) + performans_veri.csv kayn
 - Tutmayan tahmin: HİÇ ANILMAZ (kural 23 ile aynı).
 - Rakam: konuya göre; haber/ironi tweetinde 1-2 rakam, bilanço/analizde çok rakam serbest.
 - Ton: "ben" diliyle, profesyonel ama samimi, biraz karışık; HER TWEET Enes elle oturup yazmış gibi görünmeli (makine/şablon izi yok: aynı kalıpla başlayan tweetler art arda gelmez, madde işareti listesi az, cümleler doğal akar).
+
+## ENES'İN KENDİ YAZDIĞI KALIPLAR (ses testi yazma görevi, 01.12 16:46) — TÜR BAŞINA ZORUNLU AKIŞ
+1. HABER / ORTAKLIK: önce olgu tek cümle ("Microsoft, OpenAI ile 50 milyar dolarlık yeni bir bulut anlaşması imzaladı ve hisse %4 yükselmiş durumda."), SONRA bu ortaklık ne anlama gelir, ne için yapıldı (1-2 cümle). Görsel: logo yan yana (151-D).
+2. SERT DÜŞÜŞ / PANİK: önce olayı anlat (ne oldu, neden), sonra sakinleştiren hüküm: "Tez bozulmadıkça düşüşler alım fırsatıdır. Biraz sakin olmakta fayda var." (genel ilke olarak; belirli hisse için al emri değil, kişisel işlem cümlesi yine 154).
+3. BİLANÇO: önce rakamlar (gelir, hisse başı kâr, rehber; beklentiyle), sonra "beğendim / beğenmedim" + NEDEN ("şu yüzden beğendim", "şu kısmı beğenmedim çünkü ...").
+4. EĞİTİCİ: "X şu demektir." -> şu zamanlarda kullanılır -> bu şu anlama gelir -> önemli noktaları şunlardır -> "bunları şu yüzden kullanmanızda fayda var." Okura doğrudan hitap ("kullanmanızda fayda var").
+Ortak: her türde ÖNCE OLGU, SONRA ENES'İN HÜKMÜ/YORUMU; hüküm "bence / beğendim / beğenmedim / fayda var" kelimeleriyle; kısa cümle.
