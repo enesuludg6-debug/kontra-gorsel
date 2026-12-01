@@ -829,3 +829,6 @@ Bu sohbette `mcp__unusual__*` araçları varsa opsiyon akışının BİRİNCİL 
 - Kaynak satırı: "Unusual Whales verisi". Rakamlar arama_ozet.md'ye (136-A). Kart zorunlu (121-K).
 - Kredi: UW sorgusu web aramasından ucuz ve kesin; akış ve bilanço beklenti tweetlerinde web araması yerine önce UW.
 - Araçlar yoksa (yeni hesap, bağlantı kopuk): eski yol (X akış hesapları + akis_tara) ve Enes'e "Unusual Whales bağlayıcısını claude.ai/settings/connectors'tan yeniden ekle (https://mcp.unusualwhales.com, Unusual Whales girişi)" notu.
+
+## KURAL 139 (01.12 gece özeti, veri)
+Aynı saat içinde en çok 2 sistem tweeti (30.11 20:40-22:05 arası 8 tweet 240-380 görüntülenmede kaldı).
