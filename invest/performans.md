@@ -371,3 +371,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 16:53 | EGITICI | Bence düşüşte YZ talebi değişmedi; NDX zirveden dipte %20 (Enes ses örneği) | kart6-app | 6b0ed15a907ed72e4208a81f |
 | 01.12 | 17:11 | ALINTI | MRVL 160C OI 2.475->5.968 teyit, bu gece ±%9 (29.11 tweeti link-alıntı) | alinti | 6b0ed5ac0cb50d1fb70783d9 |
 | 01.12 | 18:13 | BEKLENTI | CRDO bilanço önizleme: gelir 532 Mn $, EPS 1,29, rehber belirleyici, ±%12 | kart6-app | 6b0ee41fc4b03d54f5023809 |
+| 01.12 | 18:39 | TEKNIK | TSLA haftalık çanak + düşüş kanalı kırılımı, 440C 18 Ara 1,9 Mn$ (Enes TA ekran görüntüsü) | kart6-mum-cizim | 6b0eea1a570f67d1beb04c18 |
