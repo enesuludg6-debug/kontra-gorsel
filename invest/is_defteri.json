@@ -3559,6 +3559,19 @@
    "guncelleme": "26.11 08:59"
   },
   {
+   "id": "BILANCO-GECE-0112",
+   "ad": "İş: Bilanço gecesi 01.12 (MRVL CRWD +4)",
+   "zaman": "2026-12-02T00:15",
+   "ne": "MRVL CRWD OKTA MDB CRDO GTLB bilanço tweetleri",
+   "ticker": "",
+   "tur": "BILANCO",
+   "durum": "kuruldu",
+   "not": "",
+   "trigger": "trig_01R8Z4poZ46GYq3anpSn1WZD",
+   "soz": "",
+   "guncelleme": "01.12 13:03"
+  },
+  {
    "id": "SABIT-kredi",
    "ad": "Sabit veri tweeti kredi",
    "zaman": "2026-12-02T12:00",
