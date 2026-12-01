@@ -12,11 +12,12 @@ python3 insan_puan.py < "$T" | tee /tmp/yk_insan.txt; grep -q "YENİDEN YAZ" /tm
 python3 rakam_kontrol.py < "$T" | tee /tmp/yk_rakam.txt; grep -q "HATA" /tmp/yk_rakam.txt && HATA=1   # kural 136-A/B
 python3 duzeltme_kontrol.py < "$T" || HATA=1   # kural 147-1 Enes düzeltme dersleri
 python3 tekrar_kontrol.py < "$T" || HATA=1
+python3 kalip_siklik.py < "$T" || HATA=1   # kural 158 kalıp kapanış günde 1
 grep -qi "@EnesInvestUS" "$T" && { echo "  KULLANICI ADI HATA: doğrusu @eufinans"; HATA=1; }   # kural 150 silinmeden yeniden atma yok
 O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
 echo "$O" | grep -q "ÜST SINIR DOLDU" && { echo "  günlük üst sınır doldu"; HATA=1; }
 # 30.11 Enes 20:28: tweetler arası sabit aralık kuralı kaldırıldı (5 dk da olur 1 saat de); karar tur yöneticisinde
-[ $HATA = 0 ] && python3 buffer_kapi.py onayla < "$T" >/dev/null; [ $HATA = 0 ] && python3 tekrar_kontrol.py kaydet < "$T"; rm -f "$T"; [ $HATA = 0 ] && echo "GEÇTİ" || echo "DUR"
+[ $HATA = 0 ] && python3 buffer_kapi.py onayla < "$T" >/dev/null; [ $HATA = 0 ] && python3 tekrar_kontrol.py kaydet < "$T"; [ $HATA = 0 ] && python3 kalip_siklik.py kaydet < "$T"; rm -f "$T"; [ $HATA = 0 ] && echo "GEÇTİ" || echo "DUR"
 
 echo "$METIN_ICIN" >/dev/null
 [ -n "$BUFKAP" ] && echo "DUR: Buffer kapalı -> Enes e gönder (BUFFER_KAPALI.md)"

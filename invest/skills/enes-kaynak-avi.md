@@ -14,3 +14,5 @@ Her kaynak günde en çok 1 tarama, sonuç `alt_veri/kaynak_avi.md`'ye (tarih + 
 | 5. Google Trends TR | 11:00 sonrası ilk tur | WebSearch "Google Trends Türkiye <ticker/şirket>" ya da trends.google.com WebFetch (açılmazsa atla) | Türk okurun merakı: en çok aranan ABD hissesi -> merak radarına aday |
 
 Sınırlar: Reddit/StockTwits iddiası teyitsiz alınmaz (yalnız 'konuşuluyor' gözlemi); pompa/meme hisse önerisi yok; kripto pompası yok (konsept).
+
+- KURAL 158 (Enes 01.12 19:58): 'Bence bu bir yıllık bir yükseliş bahsi' tarzı 'bu bir ... bahsi/hamlesi/sinyali' kalıbı ÇOK AI, yasak (kapı durdurur). 'Takip edilmesi gerekiyor.' çok sık kullanıldı: bu ve diğer kalıp kapanışlar (Kendiniz görünüz, Bi sakin ya, Tez bozulmadıkça, fayda var) GÜNDE EN ÇOK 1 kez (kalip_siklik.py). Çoğu tweet kapanış kalıbı olmadan, somut görüş ya da seviyeyle biter: '480'in üstünde kalırsa 520'yi görürüz.', 'Ben bu kadar parayı tesadüf saymıyorum.' Kapanış her tweette farklı olmalı.

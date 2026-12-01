@@ -46,5 +46,17 @@
   "regex": "portföy(üm|ümde|ümüz|ümüzde|ümdeki|ümüzdeki)|pozisyon(um|umu|umda)|nakit oranım|ytd getiri|bizim hisse",
   "kosul_yok": "ZZZ_YOK",
   "mesaj": "KURAL 156: Enes'in portföyü/pozisyonu tweette geçmez. Hisseyi bağımsız analiz olarak yaz."
+ },
+ {
+  "tarih": "2026-12-01",
+  "regex": "bence (bu|bu da|burada) bir? .{0,40}(bahsi|bahis|hamlesi|sinyali|oyunu|mesajı)\\b",
+  "kosul_yok": "",
+  "mesaj": "KURAL 158: 'Bence bu bir ... bahsi/hamlesi/sinyali' çok AI ibaresi (Enes 01.12 19:58). Görüşü düz söyle: 'Bence biri 2027'ye kadar AMD'nin 600'ü geçeceğini düşünüyor.'"
+ },
+ {
+  "tarih": "2026-12-01",
+  "regex": "bu (aslında )?bir .{0,30}(bahsi|hamlesi|sinyali)\\b",
+  "kosul_yok": "",
+  "mesaj": "KURAL 158: 'bu bir ... bahsi/hamlesi/sinyali' AI kalıbı, kullanma."
  }
 ]
