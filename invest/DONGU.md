@@ -904,3 +904,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 00:30 (02.12) AUTO (BILANCO-DUSUNCE): logo_mdb_0212.jpg (logo-tek) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f3829523aeed54a66b434. Son 3 duzen: kartsiz, 155), logo-tek.
 - 00:35 (02.12) AUTO (BILANCO-DUSUNCE): logo_gtlb_0212.jpg (logo-tek) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f38294b4a0b17a115afe6. Son 3 duzen: logo-tek, CEO be), logo-tek.
 - 00:40 (02.12) AUTO (SONUC): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f382a232cb2ab2d28dce5. Son 3 duzen: logo-tek, N), kartsiz.
+- 00:45 (02.12) AUTO (BILANCO-DUSUNCE): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f382a232cb2ab2d28dd27. Son 3 duzen: N), kartsiz, kartsiz.
