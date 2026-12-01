@@ -22,5 +22,11 @@
   "regex": "kısacası|işin özü|şunu söyleyeyim|asıl mesele şu|sonuç olarak|özetle|şöyle düşünün|burada kritik nokta|dikkat çeken nokta|gerçek şu ki",
   "kosul_yok": "ZZZ_YOK",
   "mesaj": "Enes 01.12: AI kokan geçiş/giriş kalıbı. Düz cümleyle yaz."
+ },
+ {
+  "tarih": "2026-12-01",
+  "regex": "(alıyorum|aldım|ekliyorum|ekledim|satıyorum|sattım|satmıyorum|satmam|bekletiyorum|bekliyorum pozisyon|küçültüyorum|küçülttüm|azaltıyorum|azalttım|artırıyorum|artırdım|pozisyon(um|umu|larımı|ları|) (açtım|açıyorum|kapattım|kapatıyorum|büyütüyorum|küçültüyorum)|nakitte (bekliyorum|duruyorum)|portföyüme (ekledim|aldım)|tutuyorum)",
+  "kosul_yok": "ZZZ_ENES_ONAYLI",
+  "mesaj": "KURAL 154: Enes'in kişisel işlemi/pozisyonu (alıyorum, satmıyorum, bekletiyorum, küçültüyorum...) Enes'e SORMADAN yazılmaz. Görüşü 'bence' ile yaz ya da Enes'e sor; Enes onaylarsa ENES_ONAY=1 ile geç."
  }
 ]
