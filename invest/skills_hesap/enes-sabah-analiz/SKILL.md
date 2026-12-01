@@ -47,3 +47,24 @@ Hız/kredi: Enes isteğinde 8 katmanın hepsi; sabah analizinde hisse başına 1
 13. PANEL: akis_karne.json, gex_bulten.json panele eklenir (sabah.md panel adımı).
 14. HAFTALIK ÖĞRENME: Cumartesi karnesinde tutan akış profili çıkarılır, 4 haftada kurala işlenir.
 (9 ve 11 — UW takip listesi ve işlem günlüğü — bağlantıyla yapılamadı; portföy listesi ENES_GORUS_PROFILI'nden, Enes ekran görüntüsüyle güncellenir.)
+
+## KURAL 141-B — ÜÇ AYAK + SIRALAMA ZORUNLU (Enes 01.12 10:25: "hem temelini araştıracaksın hem X'ten tekniğine bakacaksın hem Unusual'dan diğer şeylere bakacaksın ve ona göre sıralama yapacaksın")
+Her hisse için üç ayağın HEPSİ dolmadan puan verilmez:
+1. TEMEL (UW): get_earnings_history quarterly (son 4 çeyrek EPS sürpriz %, beat/miss), get_upcoming_earnings (sonraki tarih + beklenen hareket), get_analyst_ratings (30 gün). Varsa son bilanço gelir büyümesi/rehber (X/haber).
+2. X TEKNİK + HABER: WebSearch allowed_domains ["x.com"], mode **extended**, sorgu "<Şirket adı> $T chart levels" (yalnız "$T chart" alakasız sonuç getiriyor). 48 saatlik teknik görüş yoksa son 48 saatin KATALİZÖR haberini al (ör. BE SpaceX); ikisi de yoksa raporda "X'te taze görüş yok" yaz.
+3. UW DİĞER: karanlık havuz (get_dark_pool_trades, kapanış 'prior_reference_price' baskıları rutin sayılır), akış (get_flow_per_expiry: ask/bid tarafı), get_gex_levels source=oi (put wall / gamma flip / call wall = 3 seviye), gerekirse max pain/açığa satış.
+PUAN: temel 0-3 + UW (akış/havuz/gamma) 0-4 + teknik/katalizör 0-3. RAPOR **puana göre büyükten küçüğe SIRALI** verilir; her satır: puan, temel (EPS sürpriz), UW bulgusu, X/katalizör, 3 seviye (put wall / flip / call wall). Tweet en yüksek puanlıdan.
+
+## KURAL 141-C — ARAÇLARI TAM VE VERİMLİ KULLAN (Enes 01.12 10:26: "kendileri de benim dediğim şekilde yapsın, daha da geliştir, siteleri çok efektif kullan")
+SIRA (her gün aynı, atlama yok; her adımın çıktısı alt_veri/sabah_analiz/<tarih>.md'ye):
+0. ADAY SEÇİMİ: `sabah_analiz.py sec` (3 portföy) + öne çıkan 2: UW get_flow_alerts (dünkü seans, order=premium, min_premium 500000, Common Stock) + get_dark_pool_trades (order=prem, min_premium 5000000, hide_index_etf) ikisinde de geçen konsept hisse önce; Bigdata.com bigdata_search "unusual stock move yesterday AI semiconductor" ile haber teyidi.
+1. TEMEL (hisse başı):
+   - UW get_upcoming_earnings (5 hisse TEK çağrıda virgülle): sonraki tarih, implied_move, eps_mean_est, last_1d_reactions (son 4 bilanço tepkisi). Uzun EPS geçmişi gerekmez; get_earnings_history yalnız sürpriz %'si gerekiyorsa (çıktı çok uzun, ilk 4 satır kullanılır).
+   - UW get_analyst_ratings (newer_than 30 gün, limit 8).
+   - Bigdata.com (varsa) bigdata_company_tearsheet: gelir büyümesi, marj, değerleme çarpanı; yoksa Alpha Vantage COMPANY_OVERVIEW (F/K, ileri F/K, marj).
+2. X TEKNİK + KATALİZÖR: WebSearch x.com, mode extended, "<Şirket adı> $T chart levels"; ikinci sorgu "<Şirket adı> $T" (son haber). Taze (≤48 sa) teknik yoksa: Bigdata.com bigdata_search "<şirket> news last 2 days" ya da Alpha Vantage NEWS_SENTIMENT (tickers=T, limit 5) ile katalizör + duygu skoru.
+3. UW DİĞER (hisse başı en fazla 4 çağrı): get_dark_pool_trades (ticker, son 5 seans, order=prem, limit 8), get_flow_per_expiry, get_gex_levels source=oi (put wall / flip / call wall), olağandışılık varsa get_implied_volatility_term_structure veya get_short_data_by_ticker veya get_insider_ticker_flow. İkinci görüş: en yüksek 2 hissede get_option_stance_ranking (directional) — aynı yönü gösteriyorsa +1.
+4. PUAN + DEFTER: her hisse `python3 invest/sabah_puan.py kaydet <T> <puan> <fiyat> "<gerekçe>"`; rapor `sabah_puan.py rapor` (sıralı + dünden değişim ▲▼). Puan farkı ≥2 artan hisse ayrıca rapora "puanı en çok yükselen" diye yazılır (tweet adayı).
+5. TWEET: en yüksek puan ≥7 -> 11:00-12:30 kartlı tweet (tur kuralları, saatte ≤2). İkinci ≥7 hisse varsa tur dosyasına (DONGU 'TUR ADAYI') yazılır.
+6. ÖĞRENME: Cumartesi akış karnesi görevinde `sabah_puan.py karne` (puan ≥7 hisseler 1 hafta sonra yükseldi mi) -> puan ağırlıkları 4 haftada bir gözden geçirilir; sonuç DURUM.md 'SABAH PUAN KARNESİ' satırı.
+KREDİ: günde ~25-30 UW çağrısı, 6-10 web araması; aynı veriyi iki araçtan çekme.
