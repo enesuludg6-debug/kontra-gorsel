@@ -392,3 +392,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 00:50 | BILANCO-DUSUNCE | MRVL beğendim, rehber +%4, LITE sulandırması | logo-tek | 6b0f382b29489a076b7cdf60 |
 | 02.12 | 00:56 | BILANCO | Gece toplu sonuç kartı: 5'i de beklentiyi geçti, 4'ü düştü | kart5-tablo | 6b0f3b7babc33608850820b7 |
 | 02.12 | 01:02 | BILANCO-NEDEN | MDB neden düştü: Atlas %29 6 çeyrek yatay, geçici CEO | logo-tek | 6b0f3da49fcf28904377fb15 |
+| 02.12 | 01:08 | BILANCO-NEDEN | GTLB neden yükseldi: Net ARR hızlanma, NRR 119 | logo-tek | 6b0f3da595da0f91f13a63f3 |
