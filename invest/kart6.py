@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""kart6 — ÖRNEK HESAPLARIN ÇİZGİSİ (Enes 01.12 15:14 ekran kaydı: Wall St Engine, Shay Boloor, Enrich Trades).
+Gözlem: bu hesaplar tasarlanmış yazılı kart KULLANMIYOR. Görsel = (1) temiz, beyaz zeminli 'uygulama ekranı' fiyat grafiği
+(şirket adı, büyük fiyat, yeşil/kırmızı değişim, çizgi grafik, dönem sekmeleri), (2) haberde şirket logoları yan yana karo,
+(3) teknikte beyaz zeminli mum grafik + çizilmiş seviye/trend. Yorum ve yön METİNDE, görselde değil.
+Kopya yok: kendi düzenimiz, başka uygulamanın adı/logosu yok.
+  app_grafik("BE", aralik="1G"|"1H"|"1A"|"3A"|"6A"|"YB"|"1Y", out=...)
+  logo_cift(["CBRS","NVDA"], out=...)
+  mum_beyaz("CRWD", ay=6, seviyeler=[(..,"etiket")], trend=[(i0,y0,i1,y1)], out=...)"""
+import os, json, urllib.request, datetime as dt
+import numpy as np, matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib import font_manager as fm
+from matplotlib.patches import FancyBboxPatch
+from PIL import Image
+D = os.path.dirname(os.path.abspath(__file__))
+for f in ("Inter-Regular.otf", "Inter-Medium.otf", "Inter-SemiBold.otf", "Inter-Bold.otf", "InterDisplay-Bold.otf", "InterDisplay-SemiBold.otf"):
+    p = "/usr/share/fonts/opentype/inter/" + f
+    if os.path.exists(p): fm.fontManager.addfont(p)
+F = "Inter"; FD = "Inter Display"
+W = "#FFFFFF"; INK = "#111418"; MUT = "#6B7280"; HAIR = "#ECEEF1"; UP = "#0E9F6E"; DOWN = "#E02424"
+ARAL = {"1G": ("1d", "5m"), "1H": ("5d", "30m"), "1A": ("1mo", "60m"), "3A": ("3mo", "1d"), "6A": ("6mo", "1d"), "YB": ("ytd", "1d"), "1Y": ("1y", "1d")}
+ADLAR = {"MU": "Micron Technology", "NVDA": "NVIDIA", "BE": "Bloom Energy", "CRWD": "CrowdStrike", "MRVL": "Marvell Technology", "OKTA": "Okta",
+         "RKLB": "Rocket Lab", "NBIS": "Nebius", "CBRS": "Cerebras", "AVGO": "Broadcom", "AMD": "AMD", "TSLA": "Tesla", "GOOGL": "Alphabet"}
+
+def _tr(v, n=2): return f"{v:,.{n}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+def _yahoo(t, rng, itv):
+    u = f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range={rng}&interval={itv}&includePrePost=false"
+    return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=15))["chart"]["result"][0]
+
+def _imza(fig, kaynak):
+    fig.text(0.06, 0.035, kaynak, font=F, fontsize=12, color=MUT, va="center")
+    fig.text(0.94, 0.035, "@EnesInvestUS", font=F, fontweight="semibold", fontsize=13, color=MUT, ha="right", va="center")
+
+def app_grafik(t, aralik="1G", out=None, ad=None, kaynak="Veri: Yahoo Finance"):
+    rng, itv = ARAL[aralik]; r = _yahoo(t, rng, itv)
+    c = np.array([x for x in r["indicators"]["quote"][0]["close"] if x is not None], float); m = r["meta"]
+    son = m.get("regularMarketPrice", c[-1])
+    ref = m.get("chartPreviousClose", c[0]) if aralik == "1G" else c[0]
+    deg = son - ref; yz = deg / ref * 100; renk = UP if deg >= 0 else DOWN
+    fig = plt.figure(figsize=(10.8, 10.8), dpi=100); fig.patch.set_facecolor(W)
+    bg = fig.add_axes([0, 0, 1, 1], zorder=-5); bg.axis("off"); bg.set_xlim(0, 1); bg.set_ylim(0, 1)
+    lp = os.path.join(D, "logo", f"{t}.png"); x0 = 0.06
+    if os.path.exists(lp):
+        la = fig.add_axes([0.06, 0.885, 0.055, 0.055]); la.imshow(Image.open(lp)); la.axis("off"); x0 = 0.13
+    fig.text(x0, 0.912, ad or ADLAR.get(t, t), font=FD, fontweight="bold", fontsize=34, color=INK, va="center")
+    fig.text(0.06, 0.835, "Fiyat", font=F, fontweight="semibold", fontsize=15, color=INK, va="center")
+    bg.plot([0.06, 0.115], [0.818, 0.818], color=INK, lw=2.4)
+    bg.plot([0.06, 0.94], [0.816, 0.816], color=HAIR, lw=1)
+    fig.text(0.06, 0.755, f"{_tr(son)} $", font=FD, fontweight="bold", fontsize=56, color=INK, va="center")
+    ok = "↗" if deg >= 0 else "↘"; ne = {"1G": "bugün", "1H": "1 hafta", "1A": "1 ay", "3A": "3 ay", "6A": "6 ay", "YB": "yıl başından beri", "1Y": "1 yıl"}[aralik]
+    fig.text(0.06, 0.69, f"{ok} {'+' if deg >= 0 else ''}{_tr(deg)} $ ({'+' if deg >= 0 else ''}{_tr(yz)}%) {ne}", font=F, fontweight="semibold", fontsize=19, color=renk, va="center")
+    ax = fig.add_axes([0.06, 0.20, 0.88, 0.44]); ax.set_facecolor(W)
+    x = np.arange(len(c)); ax.plot(x, c, color=renk, lw=2.6)
+    if aralik == "1G": ax.axhline(ref, color=MUT, lw=1.2, ls=(0, (2, 3)))
+    lo, hi = min(c.min(), ref), max(c.max(), ref); p = (hi - lo) * 0.08; ax.set_ylim(lo - p, hi + p); ax.set_xlim(0, max(len(c) - 1, 1) if aralik != "1G" else 78)
+    for s in ax.spines.values(): s.set_visible(False)
+    ax.set_xticks([]); ax.yaxis.tick_right(); ax.tick_params(length=0, labelsize=12, colors=MUT)
+    yt = np.linspace(lo, hi, 4); ax.set_yticks(yt); ax.set_yticklabels([_tr(v, 0 if hi > 100 else 2) for v in yt], font=F)
+    ax.grid(axis="y", color=HAIR, lw=1)
+    sek = ["1G", "1H", "1A", "3A", "6A", "YB", "1Y"]
+    for i, s in enumerate(sek):
+        xx = 0.06 + i * 0.075
+        if s == aralik: bg.add_patch(FancyBboxPatch((xx - 0.008, 0.115), 0.05, 0.035, boxstyle="round,pad=0,rounding_size=0.008", fc="#FDECEC" if deg < 0 else "#E6F6EF", ec="none"))
+        fig.text(xx + 0.017, 0.1325, s, font=F, fontweight="semibold", fontsize=13, color=renk if s == aralik else MUT, ha="center", va="center")
+    _imza(fig, kaynak)
+    out = out or f"/tmp/k6_{t}_{aralik}.jpg"; fig.savefig(out, dpi=100, facecolor=W, pil_kwargs={"quality": 94}); plt.close(fig); return out
+
+def _baskin(im):
+    a = np.array(im.convert("RGBA")).reshape(-1, 4); a = a[a[:, 3] > 200][:, :3]
+    if len(a) == 0: return (0.5, 0.5, 0.5)
+    return tuple(np.median(a, axis=0) / 255)
+
+def logo_cift(tl, out=None):
+    n = len(tl); fig = plt.figure(figsize=(12, 6.75), dpi=100); fig.patch.set_facecolor(W)
+    g = 0.012; w = (1 - g * (n - 1)) / n
+    for i, t in enumerate(tl):
+        im = Image.open(os.path.join(D, "logo", f"{t}.png")).convert("RGBA"); r, gg, b = _baskin(im)
+        lum = 0.299 * r + 0.587 * gg + 0.114 * b
+        zemin = "#0F1115" if lum > 0.55 else "#F4F5F7"
+        ax = fig.add_axes([i * (w + g), 0, w, 1]); ax.set_facecolor(zemin); ax.set_xticks([]); ax.set_yticks([])
+        for s in ax.spines.values(): s.set_visible(False)
+        li = fig.add_axes([i * (w + g) + w * 0.34, 0.34, w * 0.32, 0.32 * 12 / 6.75 * w]); li.imshow(im); li.axis("off")
+    out = out or f"/tmp/k6_logo_{'_'.join(tl)}.jpg"; fig.savefig(out, dpi=100, facecolor=W, pil_kwargs={"quality": 94}); plt.close(fig); return out
+
+def mum_beyaz(t, ay=6, seviyeler=(), trend=(), out=None, kaynak="Veri: Yahoo Finance"):
+    r = _yahoo(t, "2y", "1d"); q = r["indicators"]["quote"][0]
+    rows = [(o, h, l, c, v or 0) for o, h, l, c, v in zip(q["open"], q["high"], q["low"], q["close"], q["volume"]) if None not in (o, h, l, c)][-int(ay * 21):]
+    o, h, l, c, v = map(np.array, zip(*rows)); x = np.arange(len(c)); upm = c >= o
+    fig = plt.figure(figsize=(10.8, 10.8), dpi=100); fig.patch.set_facecolor(W)
+    ax = fig.add_axes([0.04, 0.10, 0.86, 0.80]); ax.set_facecolor(W)
+    ax.vlines(x, l, h, color=np.where(upm, UP, DOWN), lw=1)
+    ax.bar(x, np.maximum(abs(c - o), (h.max() - l.min()) * 0.002), bottom=np.minimum(o, c), width=0.65, color=np.where(upm, UP, DOWN))
+    for s, e in seviyeler:
+        ax.axhline(s, color="#2563EB", lw=1.4); ax.text(2, s, f" {e}", color="#2563EB", font=F, fontsize=13, va="bottom")
+    for i0, y0, i1, y1 in trend: ax.plot([i0, i1], [y0, y1], color="#7C3AED", lw=2)
+    ax.text(0.01, 0.97, f"{t} · Günlük", transform=ax.transAxes, font=F, fontweight="semibold", fontsize=18, color=INK, va="top")
+    ax.yaxis.tick_right(); ax.tick_params(length=0, labelsize=12, colors=MUT); ax.set_xticks([])
+    ax.grid(color=HAIR, lw=1)
+    for s in ax.spines.values(): s.set_visible(False)
+    ax.annotate(f"{_tr(c[-1])}", xy=(1, c[-1]), xycoords=("axes fraction", "data"), xytext=(4, 0), textcoords="offset points", font=F, fontweight="bold", fontsize=12, color=W, va="center",
+                bbox=dict(boxstyle="square,pad=0.3", fc=UP if c[-1] >= c[-2] else DOWN, ec="none"))
+    av = ax.inset_axes([0, 0, 1, 0.15], sharex=ax); av.bar(x, v, width=0.65, color=np.where(upm, UP, DOWN), alpha=0.3); av.axis("off")
+    _imza(fig, kaynak)
+    out = out or f"/tmp/k6_mum_{t}.jpg"; fig.savefig(out, dpi=100, facecolor=W, pil_kwargs={"quality": 94}); plt.close(fig); return out
+
+if __name__ == "__main__":
+    print(app_grafik("MU", "1A")); print(logo_cift(["CBRS", "NVDA"])); print(mum_beyaz("MU", 6, seviyeler=[(779, "200g ort. 779")]))
