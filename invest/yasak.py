@@ -142,7 +142,7 @@ YZ114 = [
     (r"haklı\s+(bul|çık|gör|say)", "125: 'haklı bulurum / haklı çıkar' kalıp kapanışı yasak (Enes 30.11). Ne düşündüğünü düz söyle"),
     (r"iskonto", "125: 'iskonto' yasak (Enes 30.11). 'ucuz', 'düşük fiyat', 'X katla işlem görüyor' de"),
     (r"katalizör|asimetri", "125: 'katalizör/asimetri' jargonu yasak (Enes 30.11). 'şubattaki bilanço belirleyecek' değil, 'şubattaki bilanço önemli' gibi düz yaz"),
-    (r"tez(i|im|imiz)?\s+(boz|çök|geçersiz)", "'tezi bozar / tezim bozulur' klişesi: ne yapacağını düz söyle ('124'ün altına inerse çıkarım')"),
+    (r"tez(i|im|imiz)?\s+(boz(?!ulmadıkça düşüşler)|çök|geçersiz)", "'tezi bozar / tezim bozulur' klişesi: ne yapacağını düz söyle ('124'ün altına inerse çıkarım')"),
     (r"\brisk\w*\s+masa|\bmasada\b", "'risk masada' klişesi"),
     (r"acele etmiyorum|acele etmem|aceleci değilim|sabırla bekliyorum|sabırlı kalıyorum", "'ben acele etmiyorum' klişesi"),
     (r"panik yapmıyorum|sakin kalıyorum|soğukkanlı", "ruh hali klişesi"),

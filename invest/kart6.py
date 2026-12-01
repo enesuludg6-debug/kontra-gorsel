@@ -63,9 +63,10 @@ def app_grafik(t, aralik="1G", out=None, ad=None, kaynak="Veri: Yahoo Finance"):
     fig.text(0.06, 0.835, "Fiyat", font=F, fontweight="semibold", fontsize=15, color=INK, va="center")
     bg.plot([0.06, 0.115], [0.818, 0.818], color=INK, lw=2.4)
     bg.plot([0.06, 0.94], [0.816, 0.816], color=HAIR, lw=1)
-    fig.text(0.06, 0.755, f"{_tr(son)} $", font=FD, fontweight="bold", fontsize=56, color=INK, va="center")
+    pb = "" if t.startswith("^") else " $"
+    fig.text(0.06, 0.755, f"{_tr(son)}{pb}", font=FD, fontweight="bold", fontsize=56, color=INK, va="center")
     ok = "↗" if deg >= 0 else "↘"; ne = {"1G": "bugün", "1H": "1 hafta", "1A": "1 ay", "3A": "3 ay", "6A": "6 ay", "YB": "yıl başından beri", "1Y": "1 yıl"}[aralik]
-    fig.text(0.06, 0.69, f"{ok} {'+' if deg >= 0 else ''}{_tr(deg)} $ ({'+' if deg >= 0 else ''}{_tr(yz)}%) {ne}", font=F, fontweight="semibold", fontsize=19, color=renk, va="center")
+    fig.text(0.06, 0.69, f"{ok} {'+' if deg >= 0 else ''}{_tr(deg)}{pb} ({'+' if deg >= 0 else ''}{_tr(yz)}%) {ne}", font=F, fontweight="semibold", fontsize=19, color=renk, va="center")
     ax = fig.add_axes([0.06, 0.20, 0.88, 0.44]); ax.set_facecolor(W)
     x = np.arange(len(c)); ax.plot(x, c, color=renk, lw=2.6)
     if aralik == "1G": ax.axhline(ref, color=MUT, lw=1.2, ls=(0, (2, 3)))
