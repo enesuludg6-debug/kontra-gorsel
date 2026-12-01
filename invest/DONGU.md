@@ -898,3 +898,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 22:42 (01.12) TUR-0112-2240: tweet yok. Sayı 29 + bilanço gecesi 5 sonuç + 5 düşünce = 39; tavan 40 bilançoya ayrıldı. 23:00 MRVL ve 23:30 OKTA/MDB/GTLB beklenti tweetleri Enes isteğiyle zaten zamanlandı. NDX 27.000 sonucu 05.12 sonuç takibine bırakıldı, BE haber yok.
 - 00:09 (02.12) AUTO (BILANCO): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f377b711a178bde8aade8. Son 3 duzen: kartsiz, kart5-tablo, kartsiz.
 - 00:09 (02.12) AUTO (BILANCO): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f379a523aeed54a6669e0. Son 3 duzen: kartsiz, 7 ), kartsiz.
+- 00:14 (02.12) AUTO (BILANCO): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f37be29489a076b7cb036. Son 3 duzen: kartsiz, 6), kartsiz.
