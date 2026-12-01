@@ -71,3 +71,5 @@ UW yoksa: format 1 chartexchange, 6 openinsider/Bigdata.com, diğerleri atlanır
 (9 ve 11 — UW takip listesi ve işlem günlüğü — bağlantıyla yapılamadı; portföy listesi ENES_GORUS_PROFILI'nden, Enes ekran görüntüsüyle güncellenir.)
 
 - KURAL 141-F: uzun vade potansiyel analizinde UW uzun vadeli opsiyon/akış araçları (leaps akışı, OI teyidi, karanlık havuz birikimi, 13F, içeriden işlem, IV vade yapısı) uw_detay olarak puana girer; ayrıntı enes-sabah-analiz.
+
+- KURAL 148-4-B ALINTI + GÖRSEL BİRLİKTE OLMAZ (01.12 13:32 Enes: 'alıntılamamışsın'): Buffer'da metadata.twitter.retweet.id ile birlikte görsel (assets) gönderilince X'te tweet ALINTI OLMADAN, normal kartlı tweet olarak çıkıyor (NVDA cevap tweeti 6b0ea1ff). Kural: alıntı tweetlerinde assets BOŞ (kart yok; alıntılanan tweetin kartı görünür). Kart şartsa alıntı yerine kartlı tweet at ve metinde 'dünkü tweetimde' gibi bağ kur. Hikâye zinciri, 48 saat kendi alıntı, OI teyidi, karne alıntıları buna uyar.

@@ -832,3 +832,5 @@ Bu sohbette `mcp__unusual__*` araçları varsa opsiyon akışının BİRİNCİL 
 
 ## KURAL 139 (01.12 gece özeti, veri)
 KALDIRILDI (Enes 01.12 13:28: 'kaldır bu sınırlamayı'). Saat başı tweet sınırı yok; yalnız aynı dakikaya iki tweet konmaz.
+
+- KURAL 148-4-B ALINTI + GÖRSEL BİRLİKTE OLMAZ (01.12 13:32 Enes: 'alıntılamamışsın'): Buffer'da metadata.twitter.retweet.id ile birlikte görsel (assets) gönderilince X'te tweet ALINTI OLMADAN, normal kartlı tweet olarak çıkıyor (NVDA cevap tweeti 6b0ea1ff). Kural: alıntı tweetlerinde assets BOŞ (kart yok; alıntılanan tweetin kartı görünür). Kart şartsa alıntı yerine kartlı tweet at ve metinde 'dünkü tweetimde' gibi bağ kur. Hikâye zinciri, 48 saat kendi alıntı, OI teyidi, karne alıntıları buna uyar.

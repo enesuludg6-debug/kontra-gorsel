@@ -54,3 +54,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 01.12 13:05 ENES (TEYİT TANIMI): "dip tam teyit edilmedi, 27.000 üstünde kalıcılık isterim" -> eşik/teyit tweetlerinde TEK GÜNLÜK KAPANIŞA "teyit edildi" denmez; teyit = seviyenin üstünde kalıcılık (en az 3 kapanış ya da haftalık kapanış). Tahmin tweetinde eşik konurken de "X üstünde kalıcılık" yazılır. Sonuç tweetinde "tuttu" demeden önce kalıcılık şartı aranır. Enes'in sildiği tweet: 6b0e9b16 (13:02). Yerine 6b0e9c07.
 
 - 01.12 13:28 ENES: 'saat başı 2 tweet sınırını kaldır' -> kural 139 kaldırıldı; saat başı sınır yok, yalnız aynı dakikaya iki tweet konmaz. Eski görev mesajlarında 'saatte en çok 2' yazsa da UYGULANMAZ.
+- 01.12 13:32 Enes 'alıntılamamışsın': görselli alıntı X'te alıntısız çıktı -> alıntılar kartsız (148-4-B).
