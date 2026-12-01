@@ -16,5 +16,11 @@
   "regex": "(gerekçem|sebebi|nedeni|mantığı|cevabı) (basit|şu|net)[.:]",
   "kosul_yok": "ZZZ_YOK",
   "mesaj": "Enes 01.12 14:40: 'Gerekçem basit.' tarzı giriş kalıbı AI kokuyor. Gerekçeyi doğrudan yaz."
+ },
+ {
+  "tarih": "2026-12-01",
+  "regex": "kısacası|işin özü|şunu söyleyeyim|asıl mesele şu|sonuç olarak|özetle|şöyle düşünün|burada kritik nokta|dikkat çeken nokta|gerçek şu ki",
+  "kosul_yok": "ZZZ_YOK",
+  "mesaj": "Enes 01.12: AI kokan geçiş/giriş kalıbı. Düz cümleyle yaz."
  }
 ]
