@@ -3,7 +3,7 @@ name: enes-sabah-analiz
 description: Enes'in X hesabı için her hafta içi sabah portföy hisseleri ve günün öne çıkan hisselerinde temel analiz + karanlık havuz + X'teki teknik görüşler birleştirilip Enes'e rapor verilirken ve en güçlü bulgu tweete çevrilirken kullanılır (kural 141).
 ---
 # KURAL 141 — SABAH ANALİZİ (Enes 01.12 08:16; kural 44'teki eski 'temel analiz görevi' yerine bu biçim)
-Ne zaman: hafta içi 10:20 TSİ (`invest/gorevler/sabah_analiz.md`). Hafta sonu yok.
+Ne zaman: hafta içi 10:20 TSİ (`invest/gorevler/sabahanaliz.md`). Hafta sonu yok.
 
 ## Hisseler (her gün 5)
 - PORTFÖY 3: Enes portföyü (`ENES_GORUS_PROFILI.md` 'Portföy:' satırı, güncel olan) sırayla döner: `python3 invest/sabah_analiz.py sec` bugünün 3 portföy hissesini verir (3 günde tüm portföy).
