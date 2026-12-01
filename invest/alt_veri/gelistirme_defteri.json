@@ -694,5 +694,17 @@
   "olcum": "2026-12-15",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 59,
+  "tarih": "2026-12-01",
+  "ad": "UW her özellik içerik",
+  "tur": "icerik",
+  "olcut": "UW format çeşitliliği (14 günde kullanılan format sayısı) ve UW tweet medyanı",
+  "beklenen": "≥20/26 ve ≥ genel medyan",
+  "kaynak": "Enes",
+  "olcum": "2026-12-15",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

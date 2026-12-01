@@ -202,3 +202,15 @@ Shell yalnız Yahoo'ya çıkar; Yahoo'dan alınabilen her şey betikte, geri kal
 - stockanalysis.com: `https://stockanalysis.com/stocks/<t>/statistics/` — RESMİ (2 haftalık) açığa satış %, kapatma günü, sahiplik, değerleme. ORTEX (Bigdata.com) günlük TAHMİNDİR; farklıysa ikisini de yaz.
 - ÇALIŞMAYAN: finviz, openinsider, SEC EDGAR (robots), quiverquant ve NAAIM (JS), Nasdaq API (robots).
 - Endeks dip/tepe analizinde ve "piyasa nasıl" sorularında `nabiz.py oku` satırlarını ekle; karşıt gösterge tek başına sinyal değil, fiyat onayıyla bağlamdır.
+
+## KURAL 143 — UNUSUAL WHALES TAM HİSSE ANALİZİ (Enes 01.12 10:08: "bunların hepsini hisse analiz yeteneğimizde kullan")
+Bir hisse analiz edilirken (Enes isteği, sabah analizi, tweet öncesi araştırma) `mcp__unusual__*` araçları varsa aşağıdaki 8 katman SIRAYLA taranır; her katmandan tek satır bulgu. Araç adları ToolSearch "unusual" ile yüklenir. Kongre/Trump/seçim katmanı YOK (siyaset kuralı).
+1. FİYAT VE TEKNİK: get_stock_chart / get_ticker_candles_by_range / get_ticker_ohlc_latest_or_date; get_ticker_indicator_series (RSI, MACD, ortalamalar); get_ticker_performances (1h/1a/3a/YTD); kendi seviyelerimiz fiyat.py + stil_cizim.py.
+2. OPSİYON AKIŞI: get_flow_alerts (ticker_symbol, son 5 gün, order=premium); get_flow_per_expiry (vade bazında call/put primi, ask/bid tarafı); get_flow_per_strike; get_option_trades (tek vade); get_multi_trades (çok bacaklı işlemleri ayıkla); get_options_screener (o hissede en aktif kontratlar, Vol/OI); get_open_interest_changes (dünkü akış ertesi sabah teyit).
+3. GAMMA VE YAPI: get_gex_levels, get_gex_heatmap, get_greek_exposure_by_strike / _by_expiry, get_greek_flow_by_ticker, get_max_pain (en yakın vade), get_implied_volatility_term_structure, get_atm_chains (beklenen hareket = ATM straddle).
+4. KARANLIK HAVUZ VE BÜYÜK İŞLEM: get_dark_pool_trades (son 5 seans, büyükten küçüğe), get_dark_pool_volume_price_group (fiyat seviyesine göre yoğunluk), get_ticker_lit_flow (borsadaki büyük işlemler). Kural 142-B dikkat puanı.
+5. TEMEL: get_company_info, get_income_statements, get_balance_sheets, get_cash_flows, get_fundamental_breakdown; get_earnings_history (son 8 bilanço hareketi), get_earnings_report, get_upcoming_earnings; get_analyst_ratings (30 gün).
+6. SAHİPLİK VE AÇIĞA SATIŞ: get_insider_activity_by_ticker / get_insider_ticker_flow; get_institutional_ownership_by_ticker (13F); get_short_data_by_ticker, get_short_volume_ratio_by_ticker.
+7. PİYASA BAĞLAMI: get_market_tide_chart, get_market_sector_tide (hissenin sektörü), get_market_etf_tide, get_correlations (SPY/QQQ/sektör ETF), get_average_return_per_month_by_ticker (bu ayın sezonsallığı).
+8. SENTEZ: Birleşik puan 1-10 (temel 0-3 + akış/karanlık havuz/gamma 0-4 + teknik 0-3) + izlenecek 3 seviye (blok fiyatı, GEX/max pain, teknik destek-direnç) + yaklaşan olay. Al/sat tavsiyesi yok; "izlediğim seviye" dili.
+Hız/kredi: Enes isteğinde 8 katmanın hepsi; sabah analizinde hisse başına 1, 2, 4, 5 zorunlu, diğerleri olağandışılık varsa. Hacim = yeni pozisyon denmez (OI ertesi gün). UW yoksa: Yahoo (fiyat.py), Bigdata.com, chartexchange, Alpha Vantage.

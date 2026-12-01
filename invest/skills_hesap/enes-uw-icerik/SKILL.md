@@ -30,6 +30,27 @@ Sıradan blok ATILMAZ. Aday bloklar `get_dark_pool_trades` (dünkü/bugünkü se
 - Tweet ilk satırı en çarpıcı rakamla başlar (ör. "$NVDA'da tek seferde 1,2 milyar dolarlık blok"), sonra fiyat seviyesi ve bizim yorum. Kart: blok fiyatı fiyat grafiği üstünde yatay çizgi (stil_cizim.py --seviye) ya da kart4 kiyas.
 - Aynı mantık diğer formatlara da uygulanır: o formatın EN olağandışı tek bulgusu, sıradan veri tweet olmaz.
 
-HARİÇ (DEĞİŞMEZ kural, siyaset yok): get_politics_flow, get_recent_congress_trades, get_trump_activity, get_midterms_ratings -> tweet konusu YAPILMAZ.
+## KURAL 144 — HER ÖZELLİKTEN TWEET (Enes 01.12 10:08: "her özelliğinden tweet çıkartmamız lazım")
+Yukarıdaki 12 formata ek formatlar; amaç sitenin HER bölümünün düzenli olarak içeriğe dönmesi. `python3 invest/uw_format.py oner` en uzun süredir kullanılmayan 3 formatı verir; tweet atılınca `python3 invest/uw_format.py kaydet <kod>`. Hedef: her format en az 14 günde 1 kez (olağandışı veri varsa daha sık). Hepsi kartlı, kaynak "Unusual Whales verisi".
+| Kod | Format | Araç | Tweet açısı |
+|---|---|---|---|
+| INTERVAL | Kontrat bazlı ani hacim (Interval/Contract) | get_options_screener (order=volume_oi_ratio), get_option_trades | Bir hissede son saatlerde tek kontratta Vol/OI 5+ ve hacmin %90'ı bu aralıkta: ne, hangi vade, hisse ne yaptı |
+| 0DTE | Günün vadesi | get_flow_per_expiry (SPY/QQQ bugün), get_greek_flow_by_expiry | Bugün sona eren opsiyonlarda call/put primi ve gamma seviyeleri; gün içi fiyat davranışı |
+| MULTI | Çok bacaklı işlemler | get_multi_trades | Büyük spread/collar/risk reversal: tek bacak olarak görünen işlemin gerçek anlamı (eğitici) |
+| SICAK | En aktif kontratlar | get_options_screener | Günün en çok işlem gören 5 kontratı ve ortak tema |
+| LIT | Borsadaki büyük hisse işlemleri | get_ticker_lit_flow | Borsada (karanlık havuz değil) gün içi en büyük hisse işlemi ve saati |
+| GREEK | Delta/vega akışı | get_greek_flow (semi, mag7, technology) | Yarı iletken ya da Mag7 grubunda gün içi delta akışı yön değiştirdi mi |
+| IV | Oynaklık vade yapısı | get_implied_volatility_term_structure | Bir hissede kısa vadeli IV uzun vadeliden yüksek: yaklaşan olay fiyatlanıyor |
+| PC | Put/call oranları | get_option_stance_ranking, akış primleri | Call ağırlıklı ve put ağırlıklı en uç 5 hisse |
+| HARITA | Piyasa haritası ve aylık liderler | get_market_map_chart, get_month_performers | Ayın en çok yükselen/düşen YZ hisseleri |
+| KORELASYON | Korelasyon | get_correlations | İki hissenin ilişkisi koptu/güçlendi (ör. NVDA ile bellek hisseleri) |
+| TEMEL | Finansal tarama | get_income_statement_screener, get_cash_flow_screener, get_balance_sheet_screener | "Son çeyrekte serbest nakit akışı en hızlı büyüyen 5 YZ şirketi" gibi sıralama |
+| KURUM | Kurumsal sahiplik | get_institutional_ownership_by_ticker, get_institutions | Büyük fonların bir hissede son çeyrekte artırdığı/azalttığı pay |
+| GECMIS-BILANCO | Bilanço geçmişi | get_earnings_history | Bir hissenin son 8 bilançodaki ortalama hareketi ve yönü |
+| PERFORMANS | Hisse performansı | get_ticker_performances | YTD liderleri ve dibe yakınlar |
+| SEKTOR-ETF | Sektör ETF akışı | get_market_sector_etfs, get_market_etf_tide | (formatlar 11 ile birlikte dönüşümlü) |
+Format seçimi her turda: o gün en olağandışı veri hangisindeyse; yoksa uw_format.py oner listesinden. Aynı format 48 saatte en çok 2.
+
+HARİÇ (DEĞİŞMEZ kural, siyaset yok): get_politics_flow, get_politics_overview, get_recent_congress_trades, get_trump_activity, get_midterms_ratings -> tweet konusu YAPILMAZ. Kripto araçları (get_recent_crypto_whale_trades, crypto_*) konsept dışı -> YAPILMAZ.
 Seçim: o gün hangi formatta en olağandışı rakam varsa o (ör. blok prim > 50 mn $, GEX seviyesi fiyata %1 içinde). Zayıfsa atma. Aynı format 48 saatte en çok 2 (konu yorgunluğu).
 UW yoksa: format 1 chartexchange, 6 openinsider/Bigdata.com, diğerleri atlanır.

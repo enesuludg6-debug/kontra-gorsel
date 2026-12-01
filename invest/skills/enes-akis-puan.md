@@ -37,3 +37,6 @@ TEKNİK 6 = T1 dip bölgesi 2 (aşırı satım 1 + destek yakını 1) + T2 kanı
 Ölçüm: `akis_puan.py olc` (20 işlem günü, n>=10); puan>=7 <7'den iyi gitmiyorsa Enes'e ağırlık değişikliği öner.
 - Al, sat, hedef fiyat yok; "bizim yaklaşımımıza uyum" dili.
 - Otomatik tweet yok. Gruba ham veri ya da UW ekran görüntüsü gitmez; yalnız bizim yorum ve kartımız.
+
+## KURAL 143 (01.12)
+Enes ekran görüntüsü atmasa da Unusual Whales bağlıysa akış puanı doğrudan araçlarla hesaplanır (enes-teknik-smc KURAL 143 katman 2-4); ekran görüntüsü gelirse sütunlar: %OTM, %Total Vol (o aralıktaki pay), Sweep, Floor, Interval Vol, Vol/OI (>1 yeni pozisyon olabilir, ertesi gün OI ile teyit).
