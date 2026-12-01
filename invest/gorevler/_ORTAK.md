@@ -49,3 +49,5 @@
 - KURAL 74 (Enes 24.11 17:39): her tweet en az iki uzmanlık izi (U1-U6) taşır; skill enes-uzman-dil (yoksa invest/skills/enes-uzman-dil.md). DONGU kaydına 'uzman: Ux+Uy'.
 
 - KURAL 146: görev başında AKTIF_HESAP kontrolünden hemen sonra `python3 invest/oturum.py kontrol <bu sohbetin session_id>`; DUR -> hiçbir şey yapma, zincir kurma, push yok. Tek seferlik iş kurduğunda aynı anda `devir.py kaydet`.
+
+- KURAL 147-4 GECİKEN GÖREV (Enes 01.12 onayı): görev mesajındaki "This task fired at ..." ile şimdiki saat arasında 45 dk'dan fazla fark varsa (hak bitimi vb.): ZİNCİRİ YİNE KUR (atlamak yasak); saatine bağlı tweet (günün başlıkları, korku, açılış öncesi vb.) artık anlamsızsa ATMA ve DONGU'ya "gecikti, atlandı" yaz; içerik hâlâ geçerliyse (sonuç takibi, anket, haftalık veri) bir sonraki uygun saate kaydır, saatte 2 tweet sınırına uy; birden çok gecikmiş görev aynı anda geldiyse tek planda birleştir ve Enes'e tek mesajla bildir.

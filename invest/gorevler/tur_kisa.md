@@ -24,3 +24,9 @@ GÜNLÜK ZORUNLULAR (Enes onaylı; `python3 invest/durum.py` eksikleri gösterir
 - ÇEŞİTLİLİK: kart teması `K4.tema_sec()`, kart türü son 5'te 1 kez; aynı ifade aynı gün iki tweette yok (127-B); mecaz ve yapay zeka kalıbı yok (125/127/128, yasak.py).
 - ENES TWEETLERİNDEN ÖĞRENME: perfogren her gün Enes'in kendi tweetlerini (Buffer via=network) okur, duruşu ENES_GORUS_PROFILI.md'ye, yazım farkını yasak.py/ornekler.md'ye işler.
 KURAL DEĞİŞİKLİĞİ yaparken: önce `python3 invest/kapi_test.py` KAPI TEST TAMAM olmalı.
+
+## KURAL 147 (Enes 01.12 13:12 onayı)
+- 147-1 DÜZELTME KAPISI: Enes bir tweeti silerse/düzeltirse dersi `python3 invest/duzeltme_kontrol.py ekle "<yasak regex>" "<istisna regex>" "<mesaj>"` ile ekle; yayin_kontrol.sh her tweette uygular. Ayrıca TERCIHLER.md + ENES_GORUS_PROFILI.md'ye satır.
+- 147-2 GÖRÜŞ ÖN-ONAYI: tür SONUC/TEZ/gorus ya da metinde "teyit", "dip", "zirve", "trend döndü" gibi kesin hüküm varsa VE `enes_aktif.py kontrol` son 20 dk'da Enes aktif diyorsa: taslağı SendUserMessage ile Enes'e gönder ("10 dk içinde itiraz etmezsen atılacak"), Buffer'a customScheduled şimdi+10 dk kur. Enes itiraz ederse edit_post/delete_post. Enes aktif değilse normal akış.
+- 147-3 HER TWEET KARTLI: kartsız tweet yalnız (a) Enes'in kendi sesiyle kısa taslak, (b) alıntı tweet, (c) son dakika ilk 5 dk. Diğer tüm tweetlerde kart zorunlu.
+- 147-12 UW NABIZ 1/gün (hafta içi, seans içi 19:00-22:30 TSİ, bir turda): get_market_sector_tide (Technology, Communication Services, Industrials, Utilities) + piyasa geneli -> net call/put primi; "bugün opsiyon parası nereye akıyor" kartı (kart4.siralama). Tür UW-NABIZ.

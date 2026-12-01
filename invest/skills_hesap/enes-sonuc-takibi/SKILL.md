@@ -62,5 +62,5 @@ Repo `/home/claude/kontra-gorsel/invest`. Her zaman Türkçe. Yazım kuralları 
 - Test edilecek rakam açıklanmadıysa bunu tek cümleyle yaz ve eldeki en yakın ölçüyü kullan; uydurma yok.
 - Bitince `isler.py durum <id> yapildi`, `yorumlar.py sonuc <id> ...`, DONGU AUTO satırına "TEST-SONUC: <T> dal=<...>".
 
-## TEYİT KURALI (Enes 01.12 13:05)
+## KURAL 66-T TEYİT KURALI (Enes 01.12 13:05)
 Eşik yorumlarında 'tuttu/teyit edildi' için TEK kapanış yetmez: eşiğin üstünde/altında kalıcılık (en az 3 kapanış veya haftalık kapanış). Yeni tahmin tweetlerinde eşik 'X üstünde kalıcılık' diye yazılır. Tek kapanışta ara güncelleme yazılabilir ama 'teyit' kelimesi kullanılmaz.

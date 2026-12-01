@@ -105,3 +105,9 @@ Sabah analizi, uzun vade puanı ve hisse sıralamalarında teknik kısım **bizi
 5. PUAN: uzun vade "teknik" 0-10 = seçilen X TA görüşünün yönü ve gücü (yükseliş/kırılım/birikim 7-10, nötr/yatay 4-6, düşüş/kırılma 0-3) -> uzun_vade_veri.json "xta" + "xta_kaynak" ("@hesap tarih: özet"). X'te hiç görüş yoksa puan geçici fiyat konumundan, raporda "X TA bulunamadı" notu.
 6. Kısa vade puanındaki teknik 0-3 de aynı kaynaktan.
 Not: Enes doğrudan "sen analiz yap / çiz" derse enes-teknik-smc yeteneği geçerlidir; bu kural sabah analizi, sıralama ve portföy potansiyeli içindir.
+
+## KURAL 147 SABAH ANALİZİ EKLERİ (Enes 01.12 13:12 onayı)
+- 147-7 VERİ YENİLEME: uzun vade verisi (Bigdata tearsheet) her hisse için 2 günde bir (Enes: "haftada 1 ile şu an yaptığımızın ortalaması"); portföy hisseleri HER GÜN. Liste: `python3 invest/uzun_vade.py yenile`. Bigdata kimlikleri alt_veri/bigdata_id.json önbelleğinden; find_securities yalnız yeni hisse için.
+- 147-9 UW TARAYICI: evren taramasında Yahoo'ya ek UW get_stock_screener (sorgu dili bir kez okunur, sorgu alt_veri/uw_sorgu.txt'ye yazılır): evren tickerları için iv_rank, net premium, call/put oranı tek çağrıda -> uw.json'a eklenir.
+- 147-10 OI TEYİDİ: her sabah, dün atılan AKIS/opsiyon tweetlerindeki kontratlar için get_open_interest_changes (ticker, type, min_dte) -> OI artışı hacmin ≥%50'si ise "pozisyon teyit" (OI-TEYIT, kendi tweetimizi alıntı), değilse iç not. OI bir seans gecikmeli gelir (curr_date = sonraki seans). İlk: 02.12 sabahı MU 271119C01100000 (30.11 akışı, Buffer 6b0e75ce, 14:10 tweeti).
+- 147-11 LEAPS SIRALAMASI: uzun vade ilk 10'da get_option_stance_ranking stance "leaps" (limit 3) -> uw_detay.leaps puanı.

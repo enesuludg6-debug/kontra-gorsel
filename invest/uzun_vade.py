@@ -13,6 +13,11 @@ def b(x, esik):  # basamak
     for e, p in esik:
         if x >= e: return p
     return esik[-1][1] if False else 0
+if sys.argv[1:2] == ["yenile"]:  # kural 147-7
+    import datetime as _dt
+    port = ["DOCN","RKLB","SITM","CBRS","VRT","NBIS","TSLA","COHR"]; bug = _dt.date.today()
+    eski = [t for t in V if isinstance(V[t], dict) and (bug - _dt.date.fromisoformat(V[t].get("g", "2000-01-01"))).days >= 2 and t not in port]
+    print("BUGÜN YENİLE (portföy her gün):", " ".join(port)); print("2 GÜNÜ DOLAN:", " ".join(eski) or "-"); sys.exit()
 if sys.argv[1:2] == ["eksik"]:
     import evren
     ev = evren.tum(); var = [t for t in V if isinstance(V[t], dict)]
