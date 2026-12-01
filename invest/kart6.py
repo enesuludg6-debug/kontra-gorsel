@@ -169,3 +169,22 @@ def logo_yan(tl, out, adlar=None, cizgi="#E5533D"):
         else:
             fig.text(cx, 0.5, ad.upper(), font=FD, fontweight="bold", fontsize=40, color="#FFFFFF", va="center", ha="center")
     fig.savefig(out, dpi=100, facecolor="#111111", pil_kwargs={"quality": 95}); plt.close(fig); return out
+
+def logo_tek(t, out, ad=None, zemin="#111111"):
+    """Kural 161 (Enes 01.12 23:46: 'sürekli grafik yapmışsın, bazen sadece logo koyabilirsin'): tek şirket logo görseli.
+    Koyu düz zemin, ortada logo (yazılı logo varsa o, yoksa işaret + şirket adı), başka yazı/rakam yok. 16:9."""
+    import logo_hq
+    fig = plt.figure(figsize=(12.8, 7.2), dpi=100); fig.patch.set_facecolor(zemin)
+    bg = fig.add_axes([0, 0, 1, 1]); bg.axis("off"); bg.set_facecolor(zemin)
+    yp = os.path.join(D, "logo_hq", f"{t}_yazi.png")
+    if os.path.exists(yp):
+        im = Image.open(yp).convert("RGBA"); w, h = im.size; lw = 0.5; lh = lw * h / w * 12.8 / 7.2
+        ax = fig.add_axes([0.5 - lw / 2, 0.5 - lh / 2, lw, lh]); ax.imshow(im, interpolation="lanczos"); ax.axis("off")
+    else:
+        im, renk, tur = logo_hq.al(t); ad = ad or ADLAR.get(t, t)
+        if im is not None:
+            ax = fig.add_axes([0.5 - 0.09, 0.53, 0.18, 0.18 * 12.8 / 7.2 * 0.6]); ax.imshow(im.convert("RGBA"), interpolation="lanczos"); ax.axis("off")
+            fig.text(0.5, 0.36, ad.upper(), font=FD, fontweight="bold", fontsize=40, color="#FFFFFF", ha="center", va="center")
+        else:
+            fig.text(0.5, 0.5, ad.upper(), font=FD, fontweight="bold", fontsize=56, color="#FFFFFF", ha="center", va="center")
+    fig.savefig(out, dpi=100, facecolor=zemin, pil_kwargs={"quality": 95}); plt.close(fig); return out
