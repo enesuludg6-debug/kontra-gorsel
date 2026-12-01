@@ -62,3 +62,9 @@ Ortak: her türde ÖNCE OLGU, SONRA ENES'İN HÜKMÜ/YORUMU; hüküm "bence / be
 - Kararsızken: önce NEDEN karar veremediğini anlatır, sonra senaryolar: "şu olursa şöyle düşünürüm, şu olursa böyle". (Yazmamak yok; koşullu senaryo.)
 - Kapanışlar: "Bi sakin ya." (esprili tepki), "Kendiniz görünüz efendim." (haklı çıkınca), "Takip edilmesi gerekiyor." (takip çağrısı). "Takipte kalmakta fayda var" ve "aldanmamak gerek" SEÇİLMEDİ -> "Takip edilmesi gerekiyor." tercih. Espri ÇOK NADİR (günde en çok 1).
 - Ticker: her zaman $TICKER ($NVDA, $MU); şirket adı nadir (kural 109 ile aynı).
+
+## SES TESTİ TUR 4 (01.12 16:50)
+- Bilanço tweeti örneği (Enes seçti): "$CRWD gelirde 1,33 milyar dolar bekleniyordu, 1,36 geldi. Hisse başı kâr da beklentinin üstünde. Bilançoyu beğendim ama rehber biraz zayıf kaldı, düşüşün sebebi bu." -> beklenti-gerçekleşen, "beğendim ama ...", düşüşün sebebi.
+- "Ne anlama geliyor" kısmı TEK CÜMLE ("Bu anlaşma $MSFT'nin bulut gelirini yıllarca garantiye alıyor."); madde listesi yok.
+- Açılış: hem "$TICKER ..." hem "Ben/Bence ..." ile başlar; ikisini birleştirebilir ("$NBIS'te bence ...").
+- Hisse tavsiyesi sorusunda: "Şu şu şu hisseleri beğeniyorum." (liste + beğeni dili; 'alın' değil). Kural 154: "aldım/alıyorum" yine sorulur, "beğeniyorum" görüş olarak serbest.
