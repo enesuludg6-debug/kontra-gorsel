@@ -55,3 +55,12 @@
 - OKTA: gelir 816 Mn$ (Investing 815,97, TipRanks 815,99), EPS 0,93; rehber 813-817. UW 24,94/205,44 = ±%12,1.
 - MDB: gelir 762 Mn$ (Investing 762,50, TipRanks 762,47), EPS 1,61; rehber 756-761. UW 38,98/335,48 = ±%11,6.
 - GTLB: gelir 282 Mn$ (Investing 282,3, TipRanks 282,32), EPS 0,20. UW 5,07/46,12 = ±%11,0.
+
+## 02.12 00:15 bilanço sonuçları
+- MDB Q3 FY27 (prnewswire şirket bülteni): gelir 781,7 Mn$ +%24, Atlas +%29, non-GAAP EPS 1,68, FCF 169,2 Mn$; Q4 rehber 814-819 Mn$, EPS 1,75-1,79; FY 3,055-3,060 Mr$ (yükseltildi). Seans sonrası Yahoo 336,0 -> 291,4 (-%13,3).
+- GTLB Q3 FY27 (Business Wire/financialcontent): gelir 293,6 Mn$ +%20,2, non-GAAP EPS 0,24, 100K+ müşteri 1.643 +%17, Net ARR +%56 (CEO); Q4 rehber 312-314 Mn$, EPS 0,19-0,20; FY 1,156-1,158 Mr$. Seans sonrası Yahoo 47,57 -> 54,11 (+%13,7).
+- OKTA Q3 FY27 (Business Wire, longbridge 8-K, el-fondo): gelir 834 Mn$ +%12, non-GAAP EPS 1,04, RPO 5,019 Mr$ +%17, cRPO 2,671 Mr$ +%15; Q4 rehber 837-841 Mn$; FY 3,241-3,245 Mr$. Seans sonrası 206,28 -> 186,0 (-%9,8).
+- CRDO Q2 FY27 (Business Wire/financialcontent): gelir 540,2 Mn$ +%101,5 yıllık, +%12,8 çeyreklik, non-GAAP brüt marj %67,6; Q3 rehber beklentisi ~643-654 Mn$ (longbridge, top1markets). Seans sonrası 117,02 -> 106,78 (-%8,8).
+- CRDO ek: non-GAAP EPS 1,36 (wiseek başlık; şirket non-GAAP NI 271,1 Mn$ / ~200 Mn hisse), Q3 rehber 645-655 Mn$, non-GAAP brüt marj rehberi %65-67 (stocktitan, wiseek).
+- OKTA ek: FCF 225 Mn$; Q4 cRPO rehberi 2,818-2,828 Mr$ (+%12-13), EPS 0,97-0,99; FY EPS 3,98-4,00.
+- MRVL Q3 FY27 (şirket bülteni stocktitan + Newsquawk/stocknow): gelir 3,155 Mr$ +%52, non-GAAP EPS 1,11 (bkl 1,10), non-GAAP brüt marj %58,4; Q4 rehber 3,90 Mr$ ±%5 (bkl 3,74 FactSet/Compound), EPS 1,38-1,56 (bkl 1,36), non-GAAP GM %59-60; 4Ç veri merkezi yıllık 2 katı+, FY28 hedefi yine yükseltildi (CEO).

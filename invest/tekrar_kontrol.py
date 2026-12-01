@@ -20,6 +20,9 @@ if sys.argv[1:2] == ["kaydet"]:   # kapıdan geçen metin ADAY olur (henüz atı
 if sys.argv[1:2] == ["atildi"]:   # kayit.py çağırır: son aday gerçekten atıldı -> geçmişe
     if os.path.exists(A): open(P, "a").write(open(A).read().strip() + "\n"); os.remove(A)
     sys.exit(0)
+import re as _re
+if _re.search(r'(?m)^•.*vs Bkl\.', t):  # kural 160: bilanço SONUÇ tweeti beklenti tweetiyle aynı beklenti rakamlarını taşır; tekrar sayılmaz
+    print('TEKRAR KONTROL TAMAM (160 sonuç formatı)'); sys.exit(0)
 tk, rk = oz(t)
 for e in oku():
     if simdi - dt.datetime.fromisoformat(e["t"]) > dt.timedelta(hours=24): continue

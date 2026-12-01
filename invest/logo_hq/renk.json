@@ -362,5 +362,9 @@
  "HOOD": {
   "renk": "#CCFF00",
   "tur": "svg"
+ },
+ "GTLB": {
+  "renk": "#FC6D26",
+  "tur": "svg"
  }
 }
