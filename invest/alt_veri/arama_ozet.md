@@ -20,3 +20,7 @@
 - RKLB 54,27 (+%6,66); karanlık havuz 58.890 hisse 53,98 = 3,18 Mn $ (seans içi). Mizuho 24.11 sat, hedef 40.
 - BE 192,42 (+%18,03); 270319C00185000 ask tarafı 3,48 Mn $ (toplam 4,10), hacim/OI 8,8.
 - MU 17.12 bilanço EPS konsensüsü 37,95 $ (UW eps_mean_est), street 38,22.
+- BE 30.11 kapanış 192,42 $ (+%18,03) (Yahoo fiyat.py + UW upcoming prev 192,42 + X @marketsday). Cuma kapanışı 163,02. SpaceX Teksas TCEQ hava izni başvurusu: ~4,3 GW Bloom yakıt hücresi, 24 milyar $ YZ veri merkezi, Starbase yakını (X @marketsday + @grok Bloomberg aktarımı). Bloom kurulu baz ~1,5 GW (@marketsday). 4,3/1,5 = 2,9 kat.
+- BE 3. çeyrek EPS 0,76 vs beklenti 0,56 (UW earnings history). GEX (oi): put wall 182,5, flip 192,16, call wall 300. 50g 224,02, 200g 224,35.
+- BE sonraki çeyrek (4Ç26, 04.02.2027) EPS beklentisi 0,96 $ (UW eps_mean_est), street 1,14.
+- BE sonraki bilanço 4 Şubat 2027 (UW upcoming report_date 2027-02-04, tahmini).
