@@ -363,3 +363,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 13:33 | EGITICI | Cevap: 2 trilyon dolar nerede (kartsız alıntı, yeniden) | alinti | 6b0ea274ce33e0c8b19c5bb4 |
 | 01.12 | 13:35 | EGITICI | Cevap: 2 trilyon dolar nerede (link-alıntı) | alinti | 6b0ea2dcd5b3e86c01653dd5 |
 | 01.12 | 14:39 | AKIS | MU 2027 call akışı (net yön, kural 149) | kart-kiyas | 6b0eb2008daecbd5abe68187 |
+| 01.12 | 15:07 | BEKLENTI | Bu gece 6 bilanço: opsiyon beklentisi vs son 4 ort; OKTA ucuz (kart5 tablo) | kart5-tablo | 6b0eb899cc8653a46697d0d6 |

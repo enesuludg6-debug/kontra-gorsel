@@ -108,5 +108,16 @@
   "sonuc": "",
   "ne_oldu": "",
   "sonuc_tarih": ""
+ },
+ {
+  "id": "TEST-OKTA-0212",
+  "tweet": "01.12 15:07",
+  "buffer": "6b0eb899cc8653a46697d0d6",
+  "yorum": "OKTA bilançoda opsiyonların biçtiği ±%12,5'ten büyük hareket, yukarı yönde",
+  "esik": "02.12 kapanışı 01.12 kapanışına göre +%12,5 üstü",
+  "kontrol": "2026-12-02",
+  "sonuc": "",
+  "ne_oldu": "",
+  "sonuc_tarih": ""
  }
 ]

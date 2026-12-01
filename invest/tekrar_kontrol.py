@@ -13,9 +13,13 @@ def oku():
             try: L.append(json.loads(s))
             except: pass
     return L
-t = sys.stdin.read(); simdi = dt.datetime.now()
-if sys.argv[1:2] == ["kaydet"]:
-    open(P, "a").write(json.dumps({"t": simdi.isoformat(timespec="minutes"), "m": t}, ensure_ascii=False) + "\n"); sys.exit(0)
+simdi = dt.datetime.now(); t = "" if sys.argv[1:2] == ["atildi"] else sys.stdin.read()
+A = P.replace("son_metinler", "son_metin_aday")
+if sys.argv[1:2] == ["kaydet"]:   # kapıdan geçen metin ADAY olur (henüz atılmadı)
+    open(A, "w").write(json.dumps({"t": simdi.isoformat(timespec="minutes"), "m": t}, ensure_ascii=False)); sys.exit(0)
+if sys.argv[1:2] == ["atildi"]:   # kayit.py çağırır: son aday gerçekten atıldı -> geçmişe
+    if os.path.exists(A): open(P, "a").write(open(A).read().strip() + "\n"); os.remove(A)
+    sys.exit(0)
 tk, rk = oz(t)
 for e in oku():
     if simdi - dt.datetime.fromisoformat(e["t"]) > dt.timedelta(hours=24): continue

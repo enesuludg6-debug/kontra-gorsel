@@ -39,6 +39,7 @@ satir = f"- {x.saat} ({gun}) AUTO ({x.tur}): {x.dosya} ({x.duzen}) - {x.dongu} B
 open("DONGU.md", "a", encoding="utf-8").write(satir + "\n")
 open("performans.md", "a", encoding="utf-8").write(f"| {gun} | {x.saat} | {x.tur} | {x.konu} | {x.duzen} | {x.buffer} |\n")
 open("performans_veri.csv", "a", encoding="utf-8").write(f"{iso},{x.saat},{x.kaynak},{x.tur},{x.gorus},{x.konu.replace(',', ' ')},{x.duzen},{x.buffer},,,,,,\n")
+subprocess.run([sys.executable, "tekrar_kontrol.py", "atildi"], check=False)   # kural 150: atılan metin geçmişe
 subprocess.run([sys.executable, "periyot.py", "yap", "tweet_gunluk", f"{x.saat} {x.tur}"], check=False)
 if x.periyot:
     for p in x.periyot.split(";"): subprocess.run([sys.executable, "periyot.py", "yap", p, f"{x.saat} {x.konu}"], check=False)
