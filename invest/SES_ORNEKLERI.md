@@ -78,5 +78,5 @@ Ortak: her türde ÖNCE OLGU, SONRA ENES'İN HÜKMÜ/YORUMU; hüküm "bence / be
 - PSİKOLOJİ / SAKİNLİK: "Korkmayın sakin kalın. Psikolojiniz en önemli varlığınız. Naktinizi tüketmeyin." "Bileşik getirinin gücüne inan."
 - HİTAP ve imza ifadeleri: "Arkadaşlar ...", "aklınızda bulunsun", "Sevenine duyurulur.", "Takipteyim.", "Bilginize.", "Bence ...", "... diye düşünüyorum", "inanıyorum".
 - EĞİTİCİ SORU: okura gerçek soru sorar: "%20 düşen bir varlığın eski yerine gelmesi için % kaç yükselmesi gerekir?" (kendi sorup kendi cevaplama değil; okuru düşündürür).
-- MİZAH sıcak ve kendine dönük: "Gidin bi tatile çıkın TESLA ödeyecektir.😅 ... 367'de stop olursak o zaman da beraber bir bankta simit ayran.", "Benim portföyüm biraz kalp ister arkadaşlar.😅". Emoji grupta sık (😅🤣👌🏻); X'te kural 155 sınırı (ironi tweetinde tek 😅).
+- MİZAH sıcak ve kendine dönük: "Gidin bi tatile çıkın TESLA ödeyecektir.😅 ... 367'de stop olursak o zaman da beraber bir bankta simit ayran.". Emoji grupta sık (😅🤣👌🏻); X'te kural 155 sınırı (ironi tweetinde tek 😅).
 - RESMİ cevapta: düzgün, kibar, yapılandırılmış paragraf; sonunda "Elbette bu, kişisel yatırım görüşümdür ve herhangi bir alım tavsiyesi niteliği taşımaz." tadında çekince.
