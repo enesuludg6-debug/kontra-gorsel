@@ -11,7 +11,7 @@ Uzun kural listesi yerine bu sayfa + örnekler. Yasaklar ve doğruluk KODDA (yay
 6. KAPI: `bash invest/yayin_kontrol.sh <TÜR> <KALIP> < metin` GEÇTİ -> Buffer. Son dakika shareNow; turdaki diğer tweetler customScheduled ile önümüzdeki 60-90 dk'ya yayılır (aralık serbest, ama aynı dakikaya iki tweet koyma; aynı saat içinde en çok 2 tweet, kural 139). Kart ile metin rakamı farklıysa kapı durdurur (136-B).
 7. KAYIT: `kalite.py kaydet` + `kayit.py` + `durum.py`. Sıradaki turu 60-90 dk sonraya (`python3 -c "import random;print(random.randint(60,90))"`; zamanlanmış tweetlerin bitişinden sonra) send_later ile kur + `python3 invest/devir.py kaydet` (mesaj şablonu gorevler/tur.md sonu, etiket mesajdaki). Enes'e yalnız istenirse ya da önemli bir şey varsa yaz.
 GÜNLÜK ZORUNLULAR (Enes onaylı; `python3 invest/durum.py` eksikleri gösterir, eksik varsa o turda öncelik):
-- OPSİYON AKIŞI (AKIS) günde ≥1, HER ZAMAN kendi kartımızla; kaynaklar skill enes-opsiyon-akisi (10 akış hesabı eşit + WhalesFlowRadar).
+- OPSİYON AKIŞI (AKIS) günde ≥1, HER ZAMAN kendi kartımızla; BİRİNCİL kaynak Unusual Whales bağlayıcısı (mcp__unusual__*, kural 140), ikincil 10 akış hesabı + WhalesFlowRadar (skill enes-opsiyon-akisi).
 - TA-STİL teknik tweet günde ≥2 (hafta içi biri ≥19:00, biri ≥23:00); stil_cizim.py grafiğiyle. Temel+teknik fikir kaynakları X_NABIZ.md (Mj4Stocks dahil).
 - UZUN tweet denemesi (7 gün, günde ~4; yarısı zincir/thread); açılış penceresi 16:30-18:30 yoğun.
 - ALINTI: günde plan kadar; son 6 saatte patlayan konsepte uygun büyük finans postu (Buffer metadata.twitter.retweet.id) + 48 saat kendi en iyi tweetimizi yeni veriyle alıntı (gece özeti seçer).

@@ -45,3 +45,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - Kişi/şirket durumu o günün kaynağıyla doğrulanır (Huang hatası, 126).
 - Canva kullanılmaz (Enes 30.11; yalnız 5 örnek istendi, onay bekliyor).
 - Onaylanan her şey başka sohbet/hesapta da aynen uygulanır (137).
+- Unusual Whales bağlayıcısı bağlı (01.12): opsiyon akışı/karanlık havuz/GEX verisi önce oradan; yeni hesapta yeniden bağlanması gerekir.

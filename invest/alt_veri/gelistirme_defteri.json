@@ -658,5 +658,17 @@
   "olcum": "2026-12-08",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 56,
+  "tarih": "2026-12-01",
+  "ad": "Unusual Whales birincil akış kaynağı",
+  "tur": "kredi",
+  "olcut": "AKIS tweeti başına araç çağrısı ve görüntülenme",
+  "beklenen": "çağrı -%40, görüntülenme ≥ medyan",
+  "kaynak": "Enes",
+  "olcum": "2026-12-08",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]

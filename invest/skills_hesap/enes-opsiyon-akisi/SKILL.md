@@ -39,3 +39,13 @@ FL0WG0D (Flow God), unusual_whales, CheddarFlow, FlowAlgo, Bullflow (bullflow), 
 
 ## KURAL 127 (Enes 30.11 20:47)
 "Bu bir X değil" tanım-reddi kalıbı ve "kumar" kelimesi yasak; ne olduğunu doğrudan söyle (ör. "Alıcı hisseyi daha az nakitle tutuyor").
+
+## KURAL 140 — UNUSUAL WHALES BAĞLAYICISI (Enes 01.12 08:11 bağladı)
+Bu sohbette `mcp__unusual__*` araçları varsa opsiyon akışının BİRİNCİL kaynağı budur (gerçek zamanlı, 30.11 testi: MRVL bugünkü veri geldi). X'teki 10 akış hesabı ikincil: fikir ve teyit için.
+- Günün aday listesi: `get_flow_alerts` (order=premium, newer_than=bugün, issue_types Common Stock, min_premium 500000) + `get_options_screener` (volume_greater_oi, min_premium).
+- Hisse derinliği: `get_flow_per_expiry` (vade bazında call/put primi, ask/bid tarafı), `get_flow_per_strike`, `get_option_trades` (tek vade), `get_dark_pool_trades`, `get_gex_levels`, `get_max_pain`, `get_implied_volatility_term_structure`.
+- Bilanço: `get_upcoming_earnings`, `get_earnings_history` (geçmiş bilanço hareketleri), ATM straddle için `get_atm_chains`.
+- UW kuralı: hacim açık pozisyon değildir; OI değişimi ertesi sabah teyit edilir; teyitsizse "yeni pozisyon" deme, "hacim" de. Ask tarafı = alıcı ağırlıklı, bid tarafı = satıcı ağırlıklı.
+- Kaynak satırı: "Unusual Whales verisi". Rakamlar arama_ozet.md'ye (136-A). Kart zorunlu (121-K).
+- Kredi: UW sorgusu web aramasından ucuz ve kesin; akış ve bilanço beklenti tweetlerinde web araması yerine önce UW.
+- Araçlar yoksa (yeni hesap, bağlantı kopuk): eski yol (X akış hesapları + akis_tara) ve Enes'e "Unusual Whales bağlayıcısını claude.ai/settings/connectors'tan yeniden ekle (https://mcp.unusualwhales.com, Unusual Whales girişi)" notu.

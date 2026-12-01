@@ -819,3 +819,13 @@ UZUN ve TEZ türünde teknik öğeler (ortalama, RSI, seviye) temel analizle bir
 
 ## KURAL 138 (30.11 22:26)
 Tur başında `invest/gorevler/tur_kisa.md` GÜNLÜK ZORUNLULAR uygulanır: AKIS ≥1 kartlı, TA-STİL ≥2, UZUN denemesi, alıntı + 48 saat kendi alıntı, ilk saat ölçümü (`ilk_saat.py`), yanıt cevap taslakları, çeşitlilik, Enes tweetlerinden öğrenme. Enes tercihlerinin güncel listesi `invest/TERCIHLER.md` 30.11 bloğu; aynı konuda KURAL_DIZINI en yeni satırı geçerli.
+
+## KURAL 140 — UNUSUAL WHALES BAĞLAYICISI (Enes 01.12 08:11 bağladı)
+Bu sohbette `mcp__unusual__*` araçları varsa opsiyon akışının BİRİNCİL kaynağı budur (gerçek zamanlı, 30.11 testi: MRVL bugünkü veri geldi). X'teki 10 akış hesabı ikincil: fikir ve teyit için.
+- Günün aday listesi: `get_flow_alerts` (order=premium, newer_than=bugün, issue_types Common Stock, min_premium 500000) + `get_options_screener` (volume_greater_oi, min_premium).
+- Hisse derinliği: `get_flow_per_expiry` (vade bazında call/put primi, ask/bid tarafı), `get_flow_per_strike`, `get_option_trades` (tek vade), `get_dark_pool_trades`, `get_gex_levels`, `get_max_pain`, `get_implied_volatility_term_structure`.
+- Bilanço: `get_upcoming_earnings`, `get_earnings_history` (geçmiş bilanço hareketleri), ATM straddle için `get_atm_chains`.
+- UW kuralı: hacim açık pozisyon değildir; OI değişimi ertesi sabah teyit edilir; teyitsizse "yeni pozisyon" deme, "hacim" de. Ask tarafı = alıcı ağırlıklı, bid tarafı = satıcı ağırlıklı.
+- Kaynak satırı: "Unusual Whales verisi". Rakamlar arama_ozet.md'ye (136-A). Kart zorunlu (121-K).
+- Kredi: UW sorgusu web aramasından ucuz ve kesin; akış ve bilanço beklenti tweetlerinde web araması yerine önce UW.
+- Araçlar yoksa (yeni hesap, bağlantı kopuk): eski yol (X akış hesapları + akis_tara) ve Enes'e "Unusual Whales bağlayıcısını claude.ai/settings/connectors'tan yeniden ekle (https://mcp.unusualwhales.com, Unusual Whales girişi)" notu.
