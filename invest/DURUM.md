@@ -33,7 +33,7 @@ Son güncelleme: 01.12.2026 22:42 TSİ (C2). Turlar şunu okur: tur_basi.sh çı
 
 ## Kart
 - 25.11 11:38 KART3 VARSAYILAN (kural 84): Enes 6 örneğin hepsini beğendi (cizgi_olay, esleme, siralama, isi, bilanco, goreli); grafikler ham veriyle birebir, 'son veri' damgası, kart3.dogrula. Ölçüm: 2 hafta kart3 vs eski kart göreli görüntülenme (perfogren).
-- Son 3 düzen: kart5-tablo (YZ altyapı Kasım'ın ), kartsiz (6 Aralık'tan ABD bor), kartsiz (MRVL bilanço konsens).475->).065, dip tam ).000 dip teyid).01).03.).11 ).
+- Son 3 düzen: kartsiz (6 Aralık'tan ABD bor), kartsiz (MRVL bilanço konsens), kart5-tablo (OKTA/MDB/GTLB konsen).475->).065, dip tam ).000 dip teyid).01).03.).11 ).
 - LOGO_BUYUT 1.8, küçültme YOK; bento ve skor kare logoyu taşımıyor (bilanço rakamı = uclu); dortlu/isi kartında logolu ticker rakama biniyor (logosuz isim).
 
 ## 13F serisi (Q3 2026)
