@@ -906,3 +906,5 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 00:40 (02.12) AUTO (SONUC): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f382a232cb2ab2d28dce5. Son 3 duzen: logo-tek, N), kartsiz.
 - 00:45 (02.12) AUTO (BILANCO-DUSUNCE): - (kartsiz) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f382a232cb2ab2d28dd27. Son 3 duzen: N), kartsiz, kartsiz.
 - 00:50 (02.12) AUTO (BILANCO-DUSUNCE): logo_mrvl_0212.jpg (logo-tek) - bilanço gecesi 01-02.12; kaynak şirket bülteni + haber (arama_ozet 02.12) Buffer 6b0f382b29489a076b7cdf60. Son 3 duzen: kartsiz, cRP), logo-tek.
+
+- 00:10 (02.12) BİLANÇO GECESİ: MRVL -%2,4 (UW ±%8), CRDO -%7,3 (±%11,8), OKTA -%10,1 (±%12,1; TEST-OKTA-0212 ertesi gün izlenecek), MDB -%7,7 (önce -%13; ±%11,6), GTLB +%17,6 (±%11) seans sonrası Yahoo. MDB ve GTLB sonuçları 30 sn arayla atıldı (aralık hatası; sonrakiler 4 dk zamanlı).

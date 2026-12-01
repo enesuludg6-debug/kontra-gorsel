@@ -88,5 +88,30 @@
   "ad": "İş: Bilanço hazırlık 01.12 (MRVL CRDO OKTA MDB GTLB)",
   "at": "2026-12-01T23:20:00[Europe/Istanbul]",
   "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma ve bu görevi kapat. TEK SEFERLİK İŞ — BİLANÇO HAZIRLIK (kural 148-2 HIZ). git pull. MRVL, CRWD ve CRDO (Enes 01.12 18:12: 'CRDO bilançosu var, bilançolar hakkında yaptıklarımız gibi paylaş') bu gece ~00:05 TSİ kapanış sonrası. Her biri için: konsensüsü 2 kaynaktan topla (UW get_upcoming_earnings eps + haber/Bigdata gelir; CRDO hazır: gelir 531,9 Mn $, EPS 1,28-1,29, şirket rehberi 525-535 Mn $, arama_ozet.md), izlenecek 2 kalem (MRVL: veri merkezi geliri, özel çip; CRWD: ARR, net yeni ARR; CRDO: bir sonraki çeyrek gelir rehberi, brüt marj) arama_ozet.md'ye. Her biri için rakamları boş tweet şablonu alt_veri/bilanco_hazir/<T>.json: KURAL 155-B/D BİLANÇO AKIŞI: '$T gelirde X bekleniyordu, Y geldi. Hisse başı kâr ... Bilançoyu beğendim/beğenmedim çünkü ...' (Enes sesi, kısa, kural 154/156). Görsel: kart5.tablo (beklenti | gerçekleşen) şablonu hazırla; görselde kaynak yazılmaz (157). Tweet atma. Push. Enes'e tek satır. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
+ },
+ {
+  "ad": "Çağrı: MRVL",
+  "at": "2026-12-02T11:00:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Çağrı görevi (trig_01D2yBDYW9Jb9JtV1KhyZVtC); mesajın tamamı trigger'da, kural 40/40-B şablonu: transkript, rakam tweetinde olmayan konular, her konu ayrı tweet, bilanço başına en çok 6."
+ },
+ {
+  "ad": "Çağrı: CRDO",
+  "at": "2026-12-02T11:25:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Çağrı görevi (trig_01L7DYjdeu6SN89rupjss37f); mesajın tamamı trigger'da, kural 40/40-B şablonu: transkript, rakam tweetinde olmayan konular, her konu ayrı tweet, bilanço başına en çok 6."
+ },
+ {
+  "ad": "Çağrı: MDB",
+  "at": "2026-12-02T11:50:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Çağrı görevi (trig_01DutepAxfPMLRAYCz8UVkEP); mesajın tamamı trigger'da, kural 40/40-B şablonu: transkript, rakam tweetinde olmayan konular, her konu ayrı tweet, bilanço başına en çok 6."
+ },
+ {
+  "ad": "Çağrı: OKTA",
+  "at": "2026-12-02T12:15:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Çağrı görevi (trig_01Eccm8GfZn8DRzU7yaVNzcw); mesajın tamamı trigger'da, kural 40/40-B şablonu: transkript, rakam tweetinde olmayan konular, her konu ayrı tweet, bilanço başına en çok 6."
+ },
+ {
+  "ad": "Çağrı: GTLB",
+  "at": "2026-12-02T12:40:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. Çağrı görevi (trig_011o1SQpbrzYk4jQtkyAGUs9); mesajın tamamı trigger'da, kural 40/40-B şablonu: transkript, rakam tweetinde olmayan konular, her konu ayrı tweet, bilanço başına en çok 6."
  }
 ]
