@@ -27,6 +27,6 @@
   "tarih": "2026-12-01",
   "regex": "(alıyorum|aldım|ekliyorum|ekledim|satıyorum|sattım|satmıyorum|satmam|bekletiyorum|bekliyorum pozisyon|küçültüyorum|küçülttüm|azaltıyorum|azalttım|artırıyorum|artırdım|pozisyon(um|umu|larımı|ları|) (açtım|açıyorum|kapattım|kapatıyorum|büyütüyorum|küçültüyorum)|nakitte (bekliyorum|duruyorum)|portföyüme (ekledim|aldım)|tutuyorum)",
   "kosul_yok": "ZZZ_ENES_ONAYLI",
-  "mesaj": "KURAL 154: Enes'in kişisel işlemi/pozisyonu (alıyorum, satmıyorum, bekletiyorum, küçültüyorum...) Enes'e SORMADAN yazılmaz. Görüşü 'bence' ile yaz ya da Enes'e sor; Enes onaylarsa ENES_ONAY=1 ile geç."
+  "mesaj": "KURAL 154: Enes'in kişisel işlemi/pozisyonu (alıyorum, satmıyorum, bekletiyorum, küçültüyorum...) Enes'e SORMADAN yazılmaz. Görüşü 'bence' ile yaz ya da Enes'e sor; Enes onaylarsa ENES_ONAY=1 ile geç. Onay alınamıyorsa cümleyi görüş/koşul ibaresiyle değiştir (154-B): 'satmıyorum'->'bu seviyenin üstünde tez bozulmaz', 'bekletiyorum'->'X olmadan yükseliş zor görünüyor'."
  }
 ]
