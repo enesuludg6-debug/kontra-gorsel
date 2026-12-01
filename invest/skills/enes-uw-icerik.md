@@ -20,7 +20,7 @@ Günde EN AZ 2 UW içerik tweeti (biri karanlık havuz), üst sınır yok; AKIS 
 | 11 | SEKTÖR/ETF AKIŞI (haftada 2) | get_market_etf_tide, get_market_sector_etfs | Pazartesi/Perşembe 21:00 | Para hangi sektör ETF'ine giriyor/çıkıyor |
 | 12 | TAHMİN PİYASASI (Fed/olay haftası) | get_prediction_market | olay öncesi 1-2 gün | "Piyasa X'e %Y olasılık veriyor"; bahis/kumar dili yok |
 
-## KARANLIK HAVUZ: YALNIZ EN DİKKAT ÇEKEN BLOK (Enes 01.12 08:35)
+## KURAL 142-B KARANLIK HAVUZ: YALNIZ EN DİKKAT ÇEKEN BLOK (Enes 01.12 08:35)
 Sıradan blok ATILMAZ. Aday bloklar `get_dark_pool_trades` (dünkü/bugünkü seans, min_premium ile büyükten küçüğe) ile toplanır, her biri 0-10 DİKKAT PUANI alır, en yüksek olan (≥6) tweet olur; ≥6 yoksa o gün karanlık havuz tweeti yok, yerine başka UW formatı.
 - Büyüklük (0-3): prim ≥ 1 mr $ = 3, ≥ 250 mn $ = 2, ≥ 50 mn $ = 1.
 - Hisseye göre olağandışılık (0-3): blok hacmi o hissenin günlük ortalama hacminin ≥ %10'u = 3, ≥ %5 = 2, ≥ %2 = 1 (ortalama hacim fiyat.py/Yahoo).
