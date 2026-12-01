@@ -188,3 +188,16 @@ def logo_tek(t, out, ad=None, zemin="#111111"):
         else:
             fig.text(0.5, 0.5, ad.upper(), font=FD, fontweight="bold", fontsize=56, color="#FFFFFF", ha="center", va="center")
     fig.savefig(out, dpi=100, facecolor=zemin, pil_kwargs={"quality": 95}); plt.close(fig); return out
+
+def logo_sira(tl, out, zemin="#111111"):
+    """Kural 160-E: birden fazla şirketin bilançosu tek tweette -> logoları yan yana (yalnız logo + kısa ad), başka yazı yok."""
+    import logo_hq
+    n = len(tl); fig = plt.figure(figsize=(12.8, 7.2), dpi=100); fig.patch.set_facecolor(zemin)
+    bg = fig.add_axes([0, 0, 1, 1]); bg.axis("off"); bg.set_facecolor(zemin)
+    w = 0.86 / n
+    for i, t in enumerate(tl):
+        cx = 0.07 + w * (i + 0.5); im, renk, tur = logo_hq.al(t)
+        if im is not None:
+            s = min(w * 0.6, 0.13); ax = fig.add_axes([cx - s / 2, 0.5, s, s * 12.8 / 7.2]); ax.imshow(im.convert("RGBA"), interpolation="lanczos"); ax.axis("off")
+        fig.text(cx, 0.4, ADLAR.get(t, t).upper() if len(ADLAR.get(t, t)) < 14 else t, font=FD, fontweight="bold", fontsize=18, color="#FFFFFF", ha="center", va="center")
+    fig.savefig(out, dpi=100, facecolor=zemin, pil_kwargs={"quality": 95}); plt.close(fig); return out
