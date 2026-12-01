@@ -23,3 +23,5 @@
 - (145) `python3 invest/akis_karne.py guncelle` ve `rapor`; panel adımında alt_veri/panel/akis_karne.json da yüklenir.
 
 - KURAL 146 SÜREKLİLİK: list_triggers (bütün sayfalar) bekleyen HESAP=<aktif> adlarını `|` ile birleştirip `python3 invest/devir.py kontrol "<adlar>"` çalıştır; TAMAM değilse eksiği hemen kur/kaydet (YONETICI §5-146). Rapora tek satır.
+
+- KURAL 159-B (Enes 01.12 21:00): derin listedeki her hisse için UW_MENU.md 159-A araçlarıyla veri topla, 'python3 invest/uw_skor.py hesapla <T> <json>' çalıştır; raporda her hissenin yanına 'UW n/10', eşitlikte UW yüksek öne, UW<=3 'akıllı para karşı' notu. Tweet yönü UW ile çelişemez.
