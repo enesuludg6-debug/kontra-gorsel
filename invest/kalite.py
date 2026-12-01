@@ -337,7 +337,7 @@ def main():
     TAVAN = 40  # kural 112 (Enes 28.11): her gün 20-40; eski kural 86 tavanı (hafta sonu 10, hafta içi 26) geçersiz
     if n_gun >= TAVAN and tur not in {'ENES-ISTEGI', 'ENES-HABER', 'SONDAKIKA'}:
         hata.append(f'kural 86: bugün {n_gun} sistem tweeti atıldı (kural 112 en çok {TAVAN}); yalnız son dakika ya da Enes isteği.')
-    if tur not in MUAF86 and 'vs Bkl.' not in t:  # kural 160 bilanço kartı-metni muaf
+    if tur not in MUAF86 and not re.search(r'(?m)^•.*Bkl\.', t):  # kural 160 bilanço kartı-metni muaf
         ilk = t.strip().split('\n')[0]
         if len(re.findall(r'\w+', ilk)) > 12:
             hata.append('kural 86: ilk satır 12 kelimeyi geçiyor; tek, net iddia cümlesi yaz.')
