@@ -219,10 +219,10 @@ def logo_tek(t, out, ad=None, zemin=None):
     im, tur = logo_orj.al(t); z = zemin or (logo_orj.zemin(im) if im is not None else "#FFFFFF")
     yazi = "#FFFFFF" if z == "#111111" else "#111111"
     fig = plt.figure(figsize=(12.8, 7.2), dpi=100); fig.patch.set_facecolor(z)
-    if tur == "tam": _orj_ciz(fig, t, 0.5, 0.5, 0.5, 0.42)
+    if tur == "tam": _orj_ciz(fig, t, 0.5, 0.5, 0.84, 0.62)
     else:
-        _orj_ciz(fig, t, 0.5, 0.58, 0.22, 0.34)
-        fig.text(0.5, 0.3, (ad or ADLAR.get(t, t)).upper(), font=FD, fontweight="bold", fontsize=40, color=yazi, ha="center", va="center")
+        _orj_ciz(fig, t, 0.5, 0.58, 0.4, 0.56)
+        fig.text(0.5, 0.17, (ad or ADLAR.get(t, t)).upper(), font=FD, fontweight="bold", fontsize=40, color=yazi, ha="center", va="center")
     fig.savefig(out, dpi=100, facecolor=z, pil_kwargs={"quality": 95}); plt.close(fig); return out
 
 def logo_sira(tl, out, zemin="#FFFFFF"):
@@ -233,7 +233,7 @@ def logo_sira(tl, out, zemin="#FFFFFF"):
         cx = 0.05 + w * (i + 0.5); im, tur = logo_orj.al(t)
         if im is not None and logo_orj.zemin(im) == "#111111":   # açık renkli logo beyaz zeminde kaybolur -> koyu karo
             s = w * 0.86; fig.add_axes([cx - s / 2, 0.5 - s * 12.8 / 7.2 / 2, s, s * 12.8 / 7.2]).add_patch(plt.Rectangle((0, 0), 1, 1, fc="#111111")); plt.gca().axis("off")
-        _orj_ciz(fig, t, cx, 0.5, w * 0.74, 0.3)
+        _orj_ciz(fig, t, cx, 0.5, w * 0.9, 0.5)
     fig.savefig(out, dpi=100, facecolor=zemin, pil_kwargs={"quality": 95}); plt.close(fig); return out
 
 def logo_yan(tl, out, adlar=None, cizgi="#E5533D"):
@@ -245,5 +245,5 @@ def logo_yan(tl, out, adlar=None, cizgi="#E5533D"):
     bg = fig.add_axes([0, 0, 1, 1]); bg.axis("off"); bg.set_xlim(0, 1); bg.set_ylim(0, 1); bg.set_facecolor(z)
     bg.plot([0.5, 0.5], [0.33, 0.67], color=cizgi, lw=2.2)
     for i, t in enumerate(tl[:2]):
-        _orj_ciz(fig, t, 0.25 if i == 0 else 0.75, 0.5, 0.36, 0.3, ad=(adlar or {}).get(t))
+        _orj_ciz(fig, t, 0.25 if i == 0 else 0.75, 0.5, 0.44, 0.5, ad=(adlar or {}).get(t))
     fig.savefig(out, dpi=100, facecolor=z, pil_kwargs={"quality": 95}); plt.close(fig); return out
