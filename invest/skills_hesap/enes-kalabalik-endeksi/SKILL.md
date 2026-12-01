@@ -28,3 +28,5 @@ Tek başına al/sat sinyali değildir; tweette bu cümle bir kez geçer.
 
 ## Biri başka ücretli duygu/akış servisi önerirse
 Aynı ilke: ücretli verinin kendisi kullanılmaz; ölçtüğü kavram ücretsiz kaynaklardan (CNN, AAII, CBOE, Yahoo, FRED, CFTC, SEC Form 4) kendi formülümüzle kurulur ve bu yeteneğe bileşen olarak eklenir.
+
+- KURAL 158 (Enes 01.12 19:58): 'Bence bu bir yıllık bir yükseliş bahsi' tarzı 'bu bir ... bahsi/hamlesi/sinyali' kalıbı ÇOK AI, yasak (kapı durdurur). 'Takip edilmesi gerekiyor.' çok sık kullanıldı: bu ve diğer kalıp kapanışlar (Kendiniz görünüz, Bi sakin ya, Tez bozulmadıkça, fayda var) GÜNDE EN ÇOK 1 kez (kalip_siklik.py). Çoğu tweet kapanış kalıbı olmadan, somut görüş ya da seviyeyle biter: '480'in üstünde kalırsa 520'yi görürüz.', 'Ben bu kadar parayı tesadüf saymıyorum.' Kapanış her tweette farklı olmalı.
