@@ -354,3 +354,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 11:20 | AKIS | MU 2027 call 16Mn + put 8Mn (sabah analizi) | kart-kiyas | 6b0e75ce48bc0a8b6eede9e0 |
 | 01.12 | 11:20 | VERI | BE SpaceX 4,3 GW başvurusu (sabah analizi 1. sıra) | kart-kiyas | 6b0e78f40da1630b29d4a2bd |
 | 01.12 | 10:42 | KORKU | Korku-Açgözlülük 29 yerinde | korku-kart | 6b0e7a53d9c179bf35649289 |
+| 01.12 | 10:56 | AYLIK-OZET | Kasım 2026: Nasdaq 100 -%4,6, 2008'den beri en kötü Kasım | siralama | 6b0e7dae81af39340fdf40a4 |
