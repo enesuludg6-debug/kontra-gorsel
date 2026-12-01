@@ -55,3 +55,5 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 
 - 01.12 13:28 ENES: 'saat başı 2 tweet sınırını kaldır' -> kural 139 kaldırıldı; saat başı sınır yok, yalnız aynı dakikaya iki tweet konmaz. Eski görev mesajlarında 'saatte en çok 2' yazsa da UYGULANMAZ.
 - 01.12 13:32 Enes 'alıntılamamışsın': görselli alıntı X'te alıntısız çıktı -> alıntılar kartsız (148-4-B).
+
+- KURAL 148-4-C ALINTI = METNİN SONUNA LİNK (01.12 13:34 Enes: 'yine alıntılayamamışsın'): X API'de quote_tweet_id yalnız Enterprise planında çalışıyor; Buffer metadata.twitter.retweet.id ile atılan tweet görselli de görselsiz de ALINTI OLMADAN çıkıyor (6b0ea1ff, 6b0ea274). Kural: alıntı tweetlerinde metadata.twitter.retweet KULLANILMAZ; metnin en sonuna boş satırdan sonra 'https://x.com/i/status/<ID>' yazılır, X bunu alıntı olarak gösterir. Assets boş kalır (link + görsel olursa alıntı kartı çıkmaz). Kural 80, 86-h, 148-4-B ve tüm alıntı görevleri buna uyar.

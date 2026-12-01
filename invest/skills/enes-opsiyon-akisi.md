@@ -52,7 +52,7 @@ Bu sohbette `mcp__unusual__*` araçları varsa opsiyon akışının BİRİNCİL 
 
 ## KURAL 145 — UNUSUAL WHALES VERİMLİLİK PAKETİ (Enes 01.12 10:14 onayı; Enes'in el işi gerektirenler otomatiğe çevrildi)
 1. AKIŞ KARNESİ: her akış tweeti `python3 invest/akis_karne.py ekle <T> <yukari|asagi> <kapanış> <buffer_id> "<özet>"`; Cumartesi 14:10 karne tweeti (gorevler/akiskarne.md).
-2. ERTESİ SABAH OI TEYİDİ: günün ilk turunda (10:30 sonrası) dünkü akış tweetleri için get_open_interest_changes / get_flow_per_strike; açık pozisyon belirgin arttıysa o tweeti KENDİ ALINTIMIZLA "teyit geldi: OI X'ten Y'ye" (Buffer metadata.twitter.retweet.id; X id get_post externalLink'ten). Artmadıysa tweet yok, karneye not. `uw_format.py kaydet OI-TEYIT`.
+2. ERTESİ SABAH OI TEYİDİ: günün ilk turunda (10:30 sonrası) dünkü akış tweetleri için get_open_interest_changes / get_flow_per_strike; açık pozisyon belirgin arttıysa o tweeti KENDİ ALINTIMIZLA "teyit geldi: OI X'ten Y'ye" (metin sonuna https://x.com/i/status/<X id> (148-4-C); X id get_post externalLink'ten). Artmadıysa tweet yok, karneye not. `uw_format.py kaydet OI-TEYIT`.
 3. GEX BÜLTENİ: hafta içi 16:45 (gorevler/gexbulten.md); gece özeti tutma kontrolü.
 4. BİLANÇO KARTI: portföy ve YZ hisselerinde bilanço günü 16:00-18:00 kart: beklenen hareket (get_atm_chains straddle) vs son 8 bilanço ortalaması (get_earnings_history); bilanço sonrası ertesi gün gerçekleşen hareketle alıntı. `uw_format.py kaydet BILANCO-KART`.
 5. VADELİ EĞRİ: Pazar 17:10 (gorevler/vadeli.md; UW Futures bağlantıda yok, Yahoo).

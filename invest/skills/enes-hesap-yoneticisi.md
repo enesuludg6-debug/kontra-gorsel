@@ -19,7 +19,7 @@ Link kopyalayarak paylaşım 20, yanıt 5 (+15 karşılıklı takip), alıntı 5
 1. Sabah: `python3 invest/yonetici_plan.py` -> hedef sayı, en iyi saatler, öncelikli/azaltılacak türler, alıntı sayısı, aralık (veriden; hacim kovası günlük toplamı ve tweet başı medyanı birlikte en yüksek olan, %20 komşu kova keşfi). Enes'e 1 satır.
 2. Her tur: `python3 invest/gun_ozet.py` (PLAN satırı dahil). Planın gerisindeysen iyi aday varsa at, ilerideysen yalnız son dakika. Konu: önce son dakika, sonra planın öncelikli türleri, sonra keşif; 'azalt' türleri yalnız olağanüstüyse.
 3. Zamanlama: Buffer customScheduled, en iyi saatlere yay; sabit aralık yok (Enes 30.11), toplu turda 2-3 tweet 60-90 dk içine yayılır.
-4. Alıntı tweet: günde plan kadar. Son 6 saatte patlayan konsepte uygun büyük finans postu (WebSearch allowed_domains x.com, URL'deki /status/<ID>); Buffer create_post metadata.twitter.retweet.id = <ID>, text = 1-3 cümle Türkçe yorum (rakam + hüküm). Aynı hesap günde en çok 1.
+4. Alıntı tweet: günde plan kadar. Son 6 saatte patlayan konsepte uygun büyük finans postu (WebSearch allowed_domains x.com, URL'deki /status/<ID>); metnin sonuna https://x.com/i/status/<ID> (148-4-C), text = 1-3 cümle Türkçe yorum (rakam + hüküm). Aynı hesap günde en çok 1.
 5. Keşif: günde en az 1 tweet yeni tür/saat/biçim, konuya [KESIF]; 7 günde ölç.
 6. Gece: DONGU özeti, Enes'e en çok 2 satır.
 
@@ -71,3 +71,5 @@ Tur başında `invest/gorevler/tur_kisa.md` GÜNLÜK ZORUNLULAR uygulanır: AKIS
 
 ## KURAL 146 SÜREKLİLİK (01.12)
 Sohbet/hesap değişince hiçbir görev atlanmaz, kaymaz, çift çalışmaz. Aynı hesapta yeni sohbet: `oturum.py al <session_id>` -> list_triggers bütün sayfalar -> `devir.py tasi <session_id>` -> her görevi AYNI at/ad/mesajla kur, eskisini sil. Yeni hesap: `devir.py hazirla <etiket> --kilit`. Her görev başında `oturum.py kontrol` (DUR -> hiçbir şey yapma). Tek seferlik iş kurulunca `devir.py kaydet`. sabah/nöbetçi/gece `devir.py kontrol` -> SÜREKLİLİK TAMAM. Ayrıntı YONETICI §5 KURAL 146, BASLA.md.
+
+- KURAL 148-4-C ALINTI = METNİN SONUNA LİNK (01.12 13:34 Enes: 'yine alıntılayamamışsın'): X API'de quote_tweet_id yalnız Enterprise planında çalışıyor; Buffer metadata.twitter.retweet.id ile atılan tweet görselli de görselsiz de ALINTI OLMADAN çıkıyor (6b0ea1ff, 6b0ea274). Kural: alıntı tweetlerinde metadata.twitter.retweet KULLANILMAZ; metnin en sonuna boş satırdan sonra 'https://x.com/i/status/<ID>' yazılır, X bunu alıntı olarak gösterir. Assets boş kalır (link + görsel olursa alıntı kartı çıkmaz). Kural 80, 86-h, 148-4-B ve tüm alıntı görevleri buna uyar.
