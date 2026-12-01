@@ -20,6 +20,16 @@ Günde EN AZ 2 UW içerik tweeti (biri karanlık havuz), üst sınır yok; AKIS 
 | 11 | SEKTÖR/ETF AKIŞI (haftada 2) | get_market_etf_tide, get_market_sector_etfs | Pazartesi/Perşembe 21:00 | Para hangi sektör ETF'ine giriyor/çıkıyor |
 | 12 | TAHMİN PİYASASI (Fed/olay haftası) | get_prediction_market | olay öncesi 1-2 gün | "Piyasa X'e %Y olasılık veriyor"; bahis/kumar dili yok |
 
+## KARANLIK HAVUZ: YALNIZ EN DİKKAT ÇEKEN BLOK (Enes 01.12 08:35)
+Sıradan blok ATILMAZ. Aday bloklar `get_dark_pool_trades` (dünkü/bugünkü seans, min_premium ile büyükten küçüğe) ile toplanır, her biri 0-10 DİKKAT PUANI alır, en yüksek olan (≥6) tweet olur; ≥6 yoksa o gün karanlık havuz tweeti yok, yerine başka UW formatı.
+- Büyüklük (0-3): prim ≥ 1 mr $ = 3, ≥ 250 mn $ = 2, ≥ 50 mn $ = 1.
+- Hisseye göre olağandışılık (0-3): blok hacmi o hissenin günlük ortalama hacminin ≥ %10'u = 3, ≥ %5 = 2, ≥ %2 = 1 (ortalama hacim fiyat.py/Yahoo).
+- Fiyat ayrışması (0-2): blok fiyatı son fiyattan ≥ %2 uzakta (üstünde ya da altında) ya da 50/200 gün ortalamasına, 52h dibine/tepesine %1 içinde = 2; kendi destek/direnç seviyemizle çakışıyor = 1.
+- Tekrar ve tanınırlık (0-2): aynı fiyata 3+ blok (kümelenme) = 1; okurun bildiği YZ/çip/uzay hissesi ya da o gün haberi olan hisse = 1.
+- Endeks ETF'leri (SPY/QQQ/IWM) yalnız ≥ 2 mr $ ve olağandışı fiyattaysa; rutin ETF blokları elenir.
+- Tweet ilk satırı en çarpıcı rakamla başlar (ör. "$NVDA'da tek seferde 1,2 milyar dolarlık blok"), sonra fiyat seviyesi ve bizim yorum. Kart: blok fiyatı fiyat grafiği üstünde yatay çizgi (stil_cizim.py --seviye) ya da kart4 kiyas.
+- Aynı mantık diğer formatlara da uygulanır: o formatın EN olağandışı tek bulgusu, sıradan veri tweet olmaz.
+
 HARİÇ (DEĞİŞMEZ kural, siyaset yok): get_politics_flow, get_recent_congress_trades, get_trump_activity, get_midterms_ratings -> tweet konusu YAPILMAZ.
 Seçim: o gün hangi formatta en olağandışı rakam varsa o (ör. blok prim > 50 mn $, GEX seviyesi fiyata %1 içinde). Zayıfsa atma. Aynı format 48 saatte en çok 2 (konu yorgunluğu).
 UW yoksa: format 1 chartexchange, 6 openinsider/Bigdata.com, diğerleri atlanır.
