@@ -374,3 +374,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 18:39 | TEKNIK | TSLA haftalık çanak + düşüş kanalı kırılımı, 440C 18 Ara 1,9 Mn$ (Enes TA ekran görüntüsü) | kart6-mum-cizim | 6b0eea1a570f67d1beb04c18 |
 | 01.12 | 21:15 | EGITICI | Açığa satış oranı nedir (Enes eğitici kalıbı), NBIS %22 örnek - zamanlı | kartsiz | 6b0eebc50d7293102dbbd106 |
 | 01.12 | 19:51 | AKIS | AMD Ara 2027 580C 2 dakikada 5,8 Mn$ ask, OI 305, hisse +%8 (Flow kartı stili) | akis-kart | 6b0efafb6aa9c4a6e5a84c8d |
+| 01.12 | 20:25 | VERI | ISM 55,4 4 yıl zirvesine yakın, fiyat 70,2; 10Y yeniden %5 üstü; Fed 9 Aralık artış | kart6-app | 6b0eff43f6da266a96189ef3 |
