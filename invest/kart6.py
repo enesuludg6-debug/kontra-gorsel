@@ -143,3 +143,28 @@ def iki_cizgi(baslik, s1, ad1, s2, ad2, out, kaynak="Veri: Yahoo Finance", birim
         idx = [i for i in range(1, len(s)) if s[i][0].month != s[i - 1][0].month]
         ax.set_xticks(idx); ax.set_xticklabels([["", "Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"][s[i][0].month] for i in idx], font=F, fontsize=11, color=MUT)
     _imza(fig, kaynak); fig.savefig(out, dpi=100, facecolor=W, pil_kwargs={"quality": 94}); plt.close(fig); return out
+
+def logo_yan(tl, out, adlar=None, cizgi="#E5533D"):
+    """Enes'in beğendiği ortaklık görseli (01.12 16:25, CrowdStrike | AWS örneği): koyu düz zemin, iki şirketin logosu
+    yan yana, ortada ince dikey renkli çizgi, başka yazı yok. Logo: logo_hq/<T>_yazi.png (tam yazılı logo) varsa o;
+    yoksa logo işareti + şirket adı kalın beyaz yazı (yazılı logo gibi). 16:9."""
+    import logo_hq
+    fig = plt.figure(figsize=(12.8, 7.2), dpi=100); fig.patch.set_facecolor("#111111")
+    bg = fig.add_axes([0, 0, 1, 1]); bg.axis("off"); bg.set_xlim(0, 1); bg.set_ylim(0, 1); bg.set_facecolor("#111111")
+    bg.plot([0.5, 0.5], [0.33, 0.67], color=cizgi, lw=2.2)
+    for i, t in enumerate(tl[:2]):
+        cx = 0.25 if i == 0 else 0.75
+        yp = os.path.join(D, "logo_hq", f"{t}_yazi.png")
+        if os.path.exists(yp):
+            im = Image.open(yp).convert("RGBA"); w, h = im.size; lw = 0.36; lh = lw * h / w * 12.8 / 7.2
+            ax = fig.add_axes([cx - lw / 2, 0.5 - lh / 2, lw, lh]); ax.imshow(im, interpolation="lanczos"); ax.axis("off"); continue
+        im, renk, tur = logo_hq.al(t)
+        ad = (adlar or {}).get(t) or ADLAR.get(t, t)
+        if im is not None:
+            im = im.convert("RGBA"); a = np.array(im)
+            if tur == "svg": pass   # zaten beyaz
+            ax = fig.add_axes([cx - 0.19, 0.44, 0.07, 0.07 * 12.8 / 7.2]); ax.imshow(Image.fromarray(a), interpolation="lanczos"); ax.axis("off")
+            fig.text(cx - 0.11, 0.5, ad.upper(), font=FD, fontweight="bold", fontsize=34, color="#FFFFFF", va="center", ha="left")
+        else:
+            fig.text(cx, 0.5, ad.upper(), font=FD, fontweight="bold", fontsize=40, color="#FFFFFF", va="center", ha="center")
+    fig.savefig(out, dpi=100, facecolor="#111111", pil_kwargs={"quality": 95}); plt.close(fig); return out
