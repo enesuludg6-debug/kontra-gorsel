@@ -352,3 +352,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 30.11 | 22:15 | HABER | [ADTICKER] GOOGL +6 Gemini 4 Neon SWE-sweep 12,8 -> 39 Antigravity, TPU maliyet (Enes yapıştırdığı İngilizce tweet fikri) | sutun | 6b0dc429e95f5aeeb39ca9d0 |
 | 30.11 | 22:05 | SONDAKIKA | ANT eğitim 6 hafta ertelendi, 14 gün bekleme, yasa çağrısı; ANT +11 (Enes isteği, Anthropic kuralı kaldırıldı) | kartsiz | 6b0dc8fe21460d356653781a |
 | 01.12 | 11:20 | AKIS | MU 2027 call 16Mn + put 8Mn (sabah analizi) | kart-kiyas | 6b0e75ce48bc0a8b6eede9e0 |
+| 01.12 | 11:20 | VERI | BE SpaceX 4,3 GW başvurusu (sabah analizi 1. sıra) | kart-kiyas | 6b0e78f40da1630b29d4a2bd |
