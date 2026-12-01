@@ -5,6 +5,6 @@ Amaç: tur zinciri ya da paylaşım akışı koparsa aynı gün yakalamak. TWEET
    - YOKSA: tur zincirini 5 dk sonraya kur (send_later, ad "Otomatik paylaşım turu", mesaj invest/gorevler/tur.md KISA ŞABLON, etiket bu mesajdaki, TUR id saat), DONGU'ya "- SS:DD (GG.AA) NÖBETÇİ: tur zinciri kopuktu, yeniden kuruldu", Enes'e TEK satır.
    - VARSA ve nobetci.py ALARM diyorsa: görevin last_run durumu FAILED ise yukarıdaki gibi yeniden kur + Enes'e tek satır; değilse yalnız DONGU'ya not.
 3. Sorun yoksa Enes'e mesaj YOK, DONGU'ya yazma (kredi). Commit yalnız DONGU değiştiyse.
-- (138) YANIT CEVAPLARI: WebSearch allowed_domains x.com 'EnesInvestUS' son 24 saat; cevap gerektiren 1-2 yanıta kısa taslak cevap (Enes sesi, kapıdan geçmiş) Enes'e mesajla; Enes kendisi atar.
+- (138) YANIT CEVAPLARI: WebSearch allowed_domains x.com '@eufinans' son 24 saat; cevap gerektiren 1-2 yanıta kısa taslak cevap (Enes sesi, kapıdan geçmiş) Enes'e mesajla; Enes kendisi atar.
 
 - KURAL 146 SÜREKLİLİK: list_triggers (bütün sayfalar) bekleyen HESAP=<aktif> adlarını `|` ile birleştirip `python3 invest/devir.py kontrol "<adlar>"` çalıştır; TAMAM değilse eksiği hemen kur/kaydet (YONETICI §5-146). Rapora tek satır.
