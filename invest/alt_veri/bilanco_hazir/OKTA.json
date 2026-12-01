@@ -1,0 +1,13 @@
+{
+ "gel": "816 milyon $",
+ "eps": "0,93 $",
+ "reh": "<?>",
+ "kalem": "cRPO",
+ "im": "±%12,1 (24,94/205,44)",
+ "sira": 3,
+ "kaynak": "Investing, TipRanks, UW; rehber 813-817",
+ "not_": "TEST-OKTA-0212: ertesi gün hareketi not",
+ "ticker": "OKTA",
+ "sonuc_sablon": "$OKTA <n>. ÇEYREK BİLANÇOSU\n• Gelir <X> vs Bkl. 816 milyon $\n• Hisse başı kâr <X> vs Bkl. 0,93 $\n• cRPO <X> (yıllık +%..)\n\n<n>. Çeyrek Rehberi\n• Gelir <X> vs Bkl. <?>\n• Hisse başı kâr <X> vs Bkl. <?>\n\n<1-2 kısa cümle>",
+ "dusunce_sablon": "$OKTA bilanço sonrası seans dışında %<..>. <rehber/kilit kalem cümlesi>. Bilançoyu beğendim/beğenmedim çünkü <tek gerekçe>."
+}

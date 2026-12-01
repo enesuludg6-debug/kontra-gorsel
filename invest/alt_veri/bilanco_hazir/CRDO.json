@@ -1,0 +1,13 @@
+{
+ "gel": "532 milyon $",
+ "eps": "1,29 $",
+ "reh": "<?>",
+ "kalem": "Brüt marj",
+ "im": "±%11,8 (14,26/121,05)",
+ "sira": 2,
+ "kaynak": "Benzinga, TradingView, UW; şirket rehberi 525-535",
+ "not_": "18:13 tweeti: rakamdan çok rehber belirleyici -> sına",
+ "ticker": "CRDO",
+ "sonuc_sablon": "$CRDO <n>. ÇEYREK BİLANÇOSU\n• Gelir <X> vs Bkl. 532 milyon $\n• Hisse başı kâr <X> vs Bkl. 1,29 $\n• Brüt marj <X> (yıllık +%..)\n\n<n>. Çeyrek Rehberi\n• Gelir <X> vs Bkl. <?>\n• Hisse başı kâr <X> vs Bkl. <?>\n\n<1-2 kısa cümle>",
+ "dusunce_sablon": "$CRDO bilanço sonrası seans dışında %<..>. <rehber/kilit kalem cümlesi>. Bilançoyu beğendim/beğenmedim çünkü <tek gerekçe>."
+}

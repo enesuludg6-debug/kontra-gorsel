@@ -1,0 +1,12 @@
+{
+ "gel": "3,15 milyar $",
+ "eps": "1,10 $",
+ "reh": "~3,75 milyar $",
+ "kalem": "Veri merkezi",
+ "im": "±%8,0 (12,43/155,12)",
+ "sira": 1,
+ "kaynak": "Yahoo/Zacks, TipRanks, UW; rehber bkl StoneX/Compound",
+ "ticker": "MRVL",
+ "sonuc_sablon": "$MRVL <n>. ÇEYREK BİLANÇOSU\n• Gelir <X> vs Bkl. 3,15 milyar $\n• Hisse başı kâr <X> vs Bkl. 1,10 $\n• Veri merkezi <X> (yıllık +%..)\n\n<n>. Çeyrek Rehberi\n• Gelir <X> vs Bkl. ~3,75 milyar $\n• Hisse başı kâr <X> vs Bkl. <?>\n\n<1-2 kısa cümle>",
+ "dusunce_sablon": "$MRVL bilanço sonrası seans dışında %<..>. <rehber/kilit kalem cümlesi>. Bilançoyu beğendim/beğenmedim çünkü <tek gerekçe>."
+}

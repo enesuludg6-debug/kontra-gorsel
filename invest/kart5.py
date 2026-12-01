@@ -142,7 +142,7 @@ def tablo(baslik, yon, sutunlar, satirlar, kaynak, out, ust="", vurgula=(), alt_
         lp = os.path.join(D, "logo", f"{t}.png")
         if logolu:
             la = fig.add_axes([0.066, y - 0.022, 0.044, 0.044 * 0.8]); la.imshow(Image.open(lp)); la.axis("off")
-        fig.text(0.122 if logolu else 0.07, y, f"${t}", font=H, fontweight="bold", fontsize=26, color=INK, va="center")
+        fig.text(0.122 if logolu else 0.07, y, (f"${t}" if t.isupper() and " " not in t else t), font=H, fontweight="bold", fontsize=26, color=INK, va="center")
         for i, v in enumerate(vals):
             c = INK
             if i == len(vals) - 1 and rk: c = UP if rk == "up" else DOWN

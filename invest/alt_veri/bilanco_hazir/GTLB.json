@@ -1,0 +1,12 @@
+{
+ "gel": "282 milyon $",
+ "eps": "0,20 $",
+ "reh": "<?>",
+ "kalem": "ARR / 100K+ müşteri",
+ "im": "±%11,0 (5,07/46,12)",
+ "sira": 5,
+ "kaynak": "Investing, TipRanks, UW",
+ "ticker": "GTLB",
+ "sonuc_sablon": "$GTLB <n>. ÇEYREK BİLANÇOSU\n• Gelir <X> vs Bkl. 282 milyon $\n• Hisse başı kâr <X> vs Bkl. 0,20 $\n• ARR / 100K+ müşteri <X> (yıllık +%..)\n\n<n>. Çeyrek Rehberi\n• Gelir <X> vs Bkl. <?>\n• Hisse başı kâr <X> vs Bkl. <?>\n\n<1-2 kısa cümle>",
+ "dusunce_sablon": "$GTLB bilanço sonrası seans dışında %<..>. <rehber/kilit kalem cümlesi>. Bilançoyu beğendim/beğenmedim çünkü <tek gerekçe>."
+}

@@ -1,0 +1,12 @@
+{
+ "gel": "762 milyon $",
+ "eps": "1,61 $",
+ "reh": "<?>",
+ "kalem": "Atlas geliri",
+ "im": "±%11,6 (38,98/335,48)",
+ "sira": 4,
+ "kaynak": "Investing, TipRanks, UW; rehber 756-761",
+ "ticker": "MDB",
+ "sonuc_sablon": "$MDB <n>. ÇEYREK BİLANÇOSU\n• Gelir <X> vs Bkl. 762 milyon $\n• Hisse başı kâr <X> vs Bkl. 1,61 $\n• Atlas geliri <X> (yıllık +%..)\n\n<n>. Çeyrek Rehberi\n• Gelir <X> vs Bkl. <?>\n• Hisse başı kâr <X> vs Bkl. <?>\n\n<1-2 kısa cümle>",
+ "dusunce_sablon": "$MDB bilanço sonrası seans dışında %<..>. <rehber/kilit kalem cümlesi>. Bilançoyu beğendim/beğenmedim çünkü <tek gerekçe>."
+}
