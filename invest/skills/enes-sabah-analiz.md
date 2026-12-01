@@ -47,3 +47,10 @@ Hız/kredi: Enes isteğinde 8 katmanın hepsi; sabah analizinde hisse başına 1
 13. PANEL: akis_karne.json, gex_bulten.json panele eklenir (sabah.md panel adımı).
 14. HAFTALIK ÖĞRENME: Cumartesi karnesinde tutan akış profili çıkarılır, 4 haftada kurala işlenir.
 (9 ve 11 — UW takip listesi ve işlem günlüğü — bağlantıyla yapılamadı; portföy listesi ENES_GORUS_PROFILI'nden, Enes ekran görüntüsüyle güncellenir.)
+
+## KURAL 141-B — ÜÇ AYAK + SIRALAMA ZORUNLU (Enes 01.12 10:25: "hem temelini araştıracaksın hem X'ten tekniğine bakacaksın hem Unusual'dan diğer şeylere bakacaksın ve ona göre sıralama yapacaksın")
+Her hisse için üç ayağın HEPSİ dolmadan puan verilmez:
+1. TEMEL (UW): get_earnings_history quarterly (son 4 çeyrek EPS sürpriz %, beat/miss), get_upcoming_earnings (sonraki tarih + beklenen hareket), get_analyst_ratings (30 gün). Varsa son bilanço gelir büyümesi/rehber (X/haber).
+2. X TEKNİK + HABER: WebSearch allowed_domains ["x.com"], mode **extended**, sorgu "<Şirket adı> $T chart levels" (yalnız "$T chart" alakasız sonuç getiriyor). 48 saatlik teknik görüş yoksa son 48 saatin KATALİZÖR haberini al (ör. BE SpaceX); ikisi de yoksa raporda "X'te taze görüş yok" yaz.
+3. UW DİĞER: karanlık havuz (get_dark_pool_trades, kapanış 'prior_reference_price' baskıları rutin sayılır), akış (get_flow_per_expiry: ask/bid tarafı), get_gex_levels source=oi (put wall / gamma flip / call wall = 3 seviye), gerekirse max pain/açığa satış.
+PUAN: temel 0-3 + UW (akış/havuz/gamma) 0-4 + teknik/katalizör 0-3. RAPOR **puana göre büyükten küçüğe SIRALI** verilir; her satır: puan, temel (EPS sürpriz), UW bulgusu, X/katalizör, 3 seviye (put wall / flip / call wall). Tweet en yüksek puanlıdan.
