@@ -368,3 +368,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 16:12 | VERI-BAKIR_ALTIN | Bakır/altın 1 ayda -%8,7, 10Y %4,92 yerinde; 4,8 altına kadar bekliyorum | kart6-iki-cizgi | 6b0ec7b059562ef3a3f98a65 |
 | 01.12 | 16:16 | EGITICI | İlke: yöntem uzun süre tutmuyorsa erken uyarıdır (Enes'in gönderdiği fikir, kendi dilimizle) | kartsiz | 6b0ec8bd59562ef3a3fa1f63 |
 | 01.12 | 16:46 | GEX | QQQ 657-660 dar bant, flip 651; SPY flip 735 altında | kart5-tablo | 6b0ecfafef034cb13be9f800 |
+| 01.12 | 16:53 | EGITICI | Bence düşüşte YZ talebi değişmedi; NDX zirveden dipte %20 (Enes ses örneği) | kart6-app | 6b0ed15a907ed72e4208a81f |
