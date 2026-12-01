@@ -33,5 +33,33 @@
   "p": 4.0,
   "f": 54.27,
   "n": "EPS ıska, Mizuho sat 40"
+ },
+ {
+  "g": "2026-12-01",
+  "t": "SNOW",
+  "p": 8.0,
+  "f": 291.21,
+  "n": "Bilanço yarın (beklenen ±33,5$), seans içi 88,5 Mn$ karanlık havuz blokları, flip 290,9"
+ },
+ {
+  "g": "2026-12-01",
+  "t": "PANW",
+  "p": 7.0,
+  "f": 403.96,
+  "n": "Siber güvenlik rallisi +%10, 50g/200g üstü, put wall 380 / call wall 410"
+ },
+ {
+  "g": "2026-12-01",
+  "t": "NET",
+  "p": 6.0,
+  "f": 331.75,
+  "n": "+%11,8, 50g/200g üstü, put wall 330 / call wall 400"
+ },
+ {
+  "g": "2026-12-01",
+  "t": "GOOGL",
+  "p": 6.0,
+  "f": 295.16,
+  "n": "+%7,3, ortalamaların altında, flip 291 / put wall 295 / call wall 325"
  }
 ]

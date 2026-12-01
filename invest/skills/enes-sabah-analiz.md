@@ -68,3 +68,11 @@ SIRA (her gün aynı, atlama yok; her adımın çıktısı alt_veri/sabah_analiz
 5. TWEET: en yüksek puan ≥7 -> 11:00-12:30 kartlı tweet (tur kuralları, saatte ≤2). İkinci ≥7 hisse varsa tur dosyasına (DONGU 'TUR ADAYI') yazılır.
 6. ÖĞRENME: Cumartesi akış karnesi görevinde `sabah_puan.py karne` (puan ≥7 hisseler 1 hafta sonra yükseldi mi) -> puan ağırlıkları 4 haftada bir gözden geçirilir; sonuç DURUM.md 'SABAH PUAN KARNESİ' satırı.
 KREDİ: günde ~25-30 UW çağrısı, 6-10 web araması; aynı veriyi iki araçtan çekme.
+
+## KURAL 141-D — TÜM EVREN: YZ + YZ'Yİ İLGİLENDİREN + SİBER GÜVENLİK + UZAY (Enes 01.12 10:30: "AI, AI'ı ilgilendiren hisseler, siber güvenlik, uzay hakkında tüm hisselere yapacaksın")
+Sabah analizi artık yalnız portföy + 2 değil; evrenin TAMAMI taranır, en güçlüler derin analize girer:
+1. EVREN TARAMASI (kredi harcamaz): `python3 invest/evren.py tara /tmp/uw.json` — ~95 hisse (YZ çip, ekipman, ağ/optik, altyapı/bulut, enerji/güç, yazılım, uygulama/donanım, siber güvenlik, uzay). Yeni isim çıkarsa evren.py E sözlüğüne eklenir.
+2. UW TOPLU VERİ (2-3 çağrı, hisse başı değil): get_flow_alerts (dünkü seans, order=premium, min_premium 500000, Common Stock, limit 40) + get_dark_pool_trades **market_times ["regular"]**, newer/older_than seans saatleri, min_premium 3000000, order=prem, limit 60 (kapanış/ay sonu endeks baskıları yanıltır; QCT/contingent işlemler hedge bağlantılı, düşük ağırlık). Evrendeki hisseler için {"T":{"akis":prim,"havuz":prim,"yon":"call|put|karisik"}} -> /tmp/uw.json -> tara.
+3. DERİN ANALİZ LİSTESİ: ön puanı en yüksek 8 + portföyün o günkü 3 hissesi (sabah_analiz.py sec) + günün sektör hareketi (aynı kategoride ≥3 hisse ≥%5 ise o kategorinin lideri). Bu listeye 141-B üç ayak (temel, X teknik/katalizör, UW diğer) uygulanır; toplu çağrılar: get_upcoming_earnings 10 hisseye kadar TEK çağrı, get_gex_levels oi hisse başı.
+4. BİRLEŞME/SATIN ALMA hedefi (ör. teklif fiyatına kilitli hisse) sıralamaya alınmaz, raporda not edilir.
+5. RAPOR: (a) sektör özeti tek satır (hangi kategori güçlü/zayıf), (b) derin listenin puan sıralaması (sabah_puan.py rapor), (c) portföyün kalanı tek satırlık tarama sonucu (fiyat, 1g/5g, ortalamalara göre konum). Tweet en yüksek puan; sektör hareketi varsa sektör kartı (kart4.siralama) da aday.
