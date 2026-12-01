@@ -366,3 +366,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 15:07 | BEKLENTI | Bu gece 6 bilanço: opsiyon beklentisi vs son 4 ort; OKTA ucuz (kart5 tablo) | kart5-tablo | 6b0eb899cc8653a46697d0d6 |
 | 01.12 | 15:23 | PORTFOY | NBIS tepeden %67 düşüş, gelir tahmini 1,2->6,8 Mr$ (ilk kart6 app grafik) | kart6-app | 6b0ebc4dae63d4b0f7cd96c2 |
 | 01.12 | 16:12 | VERI-BAKIR_ALTIN | Bakır/altın 1 ayda -%8,7, 10Y %4,92 yerinde; 4,8 altına kadar bekliyorum | kart6-iki-cizgi | 6b0ec7b059562ef3a3f98a65 |
+| 01.12 | 16:16 | EGITICI | İlke: yöntem uzun süre tutmuyorsa erken uyarıdır (Enes'in gönderdiği fikir, kendi dilimizle) | kartsiz | 6b0ec8bd59562ef3a3fa1f63 |
