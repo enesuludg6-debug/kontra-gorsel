@@ -97,5 +97,16 @@
   "sonuc": "",
   "ne_oldu": "",
   "sonuc_tarih": ""
+ },
+ {
+  "id": "TEST-NDX-27000",
+  "tweet": "01.12 13:06",
+  "buffer": "6b0e9c07839abde2f0b3c3ef",
+  "yorum": "Nasdaq'ta dip tam teyit değil, 27.000 üstünde kalıcılık gerekli",
+  "esik": "NDX 1-4 Aralık en az 3 kapanış ve 4 Aralık 27.000 üstü",
+  "kontrol": "2026-12-05",
+  "sonuc": "",
+  "ne_oldu": "",
+  "sonuc_tarih": ""
  }
 ]
