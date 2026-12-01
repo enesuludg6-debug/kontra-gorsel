@@ -3625,6 +3625,19 @@
    "guncelleme": "30.11 20:06"
   },
   {
+   "id": "TEST-NDX-27000",
+   "ad": "Sonuç takibi: NDX 27.000 kalıcılık",
+   "zaman": "2026-12-05T10:35",
+   "ne": "1-4 Aralık kapanışları",
+   "ticker": "",
+   "tur": "SONUC",
+   "durum": "bekliyor",
+   "not": "",
+   "trigger": "",
+   "soz": "",
+   "guncelleme": "01.12 13:06"
+  },
+  {
    "id": "TEST-CRWV-TAHVIL",
    "ad": "Sonuç takibi: CRWV tahvil eşiği",
    "zaman": "2026-12-09T20:10",
