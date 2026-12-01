@@ -83,9 +83,9 @@
   "yorum": "Nasdaq'ta dip oluştu; haftaya ilk tam seansta 26.000 üstü teyit",
   "esik": "NDX 30.11 kapanış 26.000 üstü",
   "kontrol": "2026-12-01",
-  "sonuc": "",
-  "ne_oldu": "",
-  "sonuc_tarih": ""
+  "sonuc": "tuttu",
+  "ne_oldu": "NDX 30.11 kapanış 27.065,43 (Yahoo), eşik 26.000",
+  "sonuc_tarih": "2026-12-01"
  },
  {
   "id": "TEMEL-MRVL-FY28",

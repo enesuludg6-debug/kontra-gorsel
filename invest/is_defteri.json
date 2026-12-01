@@ -3513,11 +3513,11 @@
    "ne": "30.11 kapanışı 26.000 üstü mü",
    "ticker": "",
    "tur": "test",
-   "durum": "kuruldu",
-   "not": "",
+   "durum": "yapildi",
+   "not": "TUTTU, sonuç tweeti 6b0e9b16",
    "trigger": "trig_01U4r5XxuuiaYSLzSuot6b5E",
    "soz": "",
-   "guncelleme": "30.11 20:06"
+   "guncelleme": "01.12 13:02"
   },
   {
    "id": "SABIT-AAII2",
