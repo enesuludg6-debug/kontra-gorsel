@@ -29,3 +29,5 @@ Geçmiş:
 - 26.11.2026 11:27 D devraldı (hesap devri; Enes onayı).
 - 30.11.2026 20:00 E devraldı (hesap devri; Enes onayı).
 - 01.12.2026 10:18 oturum devri: None -> session_01JKiyukFX9A1iQDXxQdRoVn
+
+- KURAL 152 KULLANICI ADI (Enes 01.12 15:25: 'kullanıcı adımı yanlış yazmışsın, bir daha aynı hatayı yapma'): Enes'in X kullanıcı adı @eufinans (ad: Enes Uludağ). 'EnesInvestUS' yalnız iç proje/dosya adı; hiçbir görselde, metinde, imzada kullanıcı adı olarak YAZILMAZ. Kartlar kullanıcı adını yalnız invest/hesap.py KULLANICI'dan alır; kapı metinde @EnesInvestUS görürse DURDURUR. Yeni hesap devrinde hesap.py güncellenir.

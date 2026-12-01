@@ -37,7 +37,7 @@ def _kaydet_rakam(metinler):
 
 def _imza(fig, kaynak):
     fig.text(0.06, 0.035, kaynak, font=F, fontsize=12, color=MUT, va="center")
-    fig.text(0.94, 0.035, "@EnesInvestUS", font=F, fontweight="semibold", fontsize=13, color=MUT, ha="right", va="center")
+    fig.text(0.94, 0.035, __import__("hesap").KULLANICI, font=F, fontweight="semibold", fontsize=13, color=MUT, ha="right", va="center")
 
 def app_grafik(t, aralik="1G", out=None, ad=None, kaynak="Veri: Yahoo Finance"):
     rng, itv = ARAL[aralik]; r = _yahoo(t, rng, itv)
