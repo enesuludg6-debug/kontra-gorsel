@@ -41,3 +41,10 @@
 - 01.12 TSLA TA (Enes ekran görüntüsü, kural 153): haftalık çanak 2021-11 tepe ~414 (Yahoo haftalık 2021-11 yüksek 390,9 / 2024-12 488,5), kanal üst çizgi 22.12.2025 tepe 498,83'ten bugün ~422; fiyat 419,58 (fiyat.py) / 419,36 (UW stock_price). 200 haftalık ort. 301,31 (Yahoo 6y haftalık). Opsiyon: TSLA 18.12.2026 440C 30.11'de 3.190 kontrat 5,95'ten ask tarafı, toplam 1.898.050 $ (UW flow alert RepeatedHits); OI 11.297 -> 14.666 (UW OI change 01.12).
 - Açığa satış oranı eşiği: Schwab (%10 üstü yüksek, %20+ daha ciddi), Barchart (>%10 yüksek). NBIS %22 (Bigdata/ORTEX, satır yukarıda).
 - 01.12 AMD 17.12.2027 580C (UW flow alerts): 16:25 UTC 439 kontrat 3.468.166 $ (ask 3.294.300, bid 173.866) + 16:26 UTC 298 kontrat 2.351.220 $ (tamamı ask) = 737 kontrat ~5,82 Mn $; fiyat ~79; OI 305; işlem anında hacim 1.161 (UW tape 11:26 ET); spot ~459; OTM 580/459-1 = %26.
+
+## 01.12 20:10 TUR-0112-2005 kaynaklar
+- ISM imalat Kasım 2026: 55,4 (bkl 55,0), yeni sipariş 56,9, istihdam 54,2, fiyat 70,2 (önceki 75,2). Kaynak: FXEmpire, ActionForex, mlq.ai/ISM, globaleye24, @StockSavvyShay. 4 yılın zirvesine yakın: Reuters/AOL, piqmarkets.
+- 10Y: Yahoo ^TNX 5,056 (önceki 4,904); Eylül-Kasım boyunca %5 üstü dönemler: tradingeconomics, theedgemalaysia. 9 Aralık artışı fiyatlı: capitalstreetfx, @SeriousStocks.
+- RBRK Q3 FY27: abonelik ARR 1,78 Mr$ +%32, net yeni ARR ~118 Mn$ +%25 (şirket basın bülteni, Fool transkript, BigGo). FY ARR rehberi 1,900-1,904 Mr$ -> Q4 net yeni ~120-124 Mn$, ~%7 yıllık (Shay Boloor X; hesap: Q4 FY26 ~110-115 Mn$). Hisse -%13 civarı (Yahoo 100,8 vs 116,7; Fool -%12,1).
+- YZ altyapı Kasım/bugün: Yahoo günlük kapanış 30.10->30.11 ve anlık: NBIS -38,2/+11,6, IREN -37,8/+10,3, SMCI -27,8/+8,0, VRT -19,3/+6,7, OKLO -14,3/+7,5, CRWV -12,6/+8,0; hareket_radari.py aynı yön (NBIS +11,9, IREN +10,4). Bugün belirgin haber yok (arama).
+- 23 saat işlem: 6 Aralık 2026 Pazar 21:00 ET başlar, her gün 20-21 ET bakım (TSİ 04-05). Kaynak: nasdaq.com/23-5-trading, databento, euronews, cryptobriefing.
