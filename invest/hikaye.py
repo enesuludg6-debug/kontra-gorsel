@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Kural 148-4 HİKÂYE ZİNCİRİ: bir fikrin her devamı bir öncekini ALINTILAR (orijinal -> OI teyidi -> bilanço -> karne).
   python3 invest/hikaye.py ekle <hikaye_id> <buffer_id> [x_id] "<özet>"   -> zincire halka ekler (x_id yoksa sonra get_post ile doldur)
-  python3 invest/hikaye.py son <hikaye_id>                                -> alıntılanacak son halka (x_id); metadata.twitter.retweet.id = bu
+  python3 invest/hikaye.py son <hikaye_id>                                -> alıntılanacak son halka (x_id); metin sonuna https://x.com/i/status/<x_id> (148-4-C; retweet metadata YASAK)
   python3 invest/hikaye.py liste                                           -> açık hikâyeler
 Hikâye id örneği: MU-1100C-2711, BE-SPACEX, NDX-DIP."""
 import sys, json, os, datetime as dt

@@ -32,3 +32,5 @@ Kaynak: Enes'in kendi attığı tweetler (Buffer via=network) + portföyü + soh
 
 - 27.11: $TSLA paylaştı (2x swing açtığını Claude'a söyledi, teknik plan 367 stop / 414-433-455); portföy YTD %58,1 (kendi güncellemesi). 26.11: elektrik darboğazı görüşü (kapasitenin önemli kısmı 2028'e kadar elektrik bekliyor).
 - 01.12 13:05 Enes: teyit = tek kapanış değil, seviye üstünde kalıcılık (≥3 kapanış/haftalık). 'Teyit edildi' acele yazılmaz.
+
+- KURAL 148-4-C ALINTI = METNİN SONUNA LİNK: alıntı tweetinde metnin en sonuna boş satırdan sonra https://x.com/i/status/<ID>; assets boş. DOĞRULANDI (01.12 13:36 Enes: 'şimdi oldu'): link yöntemi X'te alıntı olarak görünüyor. KESİN: Buffer'da metadata.twitter.retweet ASLA kullanılmaz (ne alıntı ne retweet için).
