@@ -34,7 +34,7 @@ kartsiz = sum(1 for r in R if not r["duzen"] or r["duzen"] in ("yok", "kartsiz")
 gorus = sum(1 for l in dongu if "biçim: görüş" in l or "bicim: gorus" in l)
 ust = 40; alt = 20  # kural 112 (Enes 28.11 12:20): her gün 20-40
 import datetime as _d
-if _d.date.today().isoformat() == '2026-12-01': ust = 50  # Enes 01.12 22:48: bugünlük hak 50 (yalnız bugün; yarın 40)
+if gg == '01.12': ust = 50  # Enes 01.12 22:48: bugünlük hak 50 (yalnız bugün; yarın 40)
 ts_hedef = 2 if pazar else 3 if haftasonu else 6
 print(f"GÜN {gg} ({'hafta sonu' if haftasonu else 'hafta içi'}) | sistem tweeti {len(R)} (eski hedef {alt}-{ust}, geçerli hedef PLAN satırında{', ÜST SINIR DOLDU' if len(R) >= ust else ''})")
 print(f"  TEMEL-FİKİR (K107) {temel}/1+ | PATLAMA (K111) {patlama}/2+ (TA-STİL kotası kaldırıldı, kural 153){'  <- EKSİK' if temel < 1 or patlama < 2 else ''}")
