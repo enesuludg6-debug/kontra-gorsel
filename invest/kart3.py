@@ -52,7 +52,7 @@ def cerceve(kicker, baslik, alt="", sonuc="", kaynak=""):
                                       transform=fig.transFigure, facecolor=PANEL, edgecolor="none"))
         fig.add_artist(Rectangle((0.0555, 0.085), 0.008, 0.085, transform=fig.transFigure, color=ACC))
         _t(fig, 0.085, 0.1275, sonuc, 34 if len(sonuc) <= 46 else 30, "bold", INK, va="center")
-    fig.text(0.0555, 0.035, ("KAYNAK  " + kaynak).upper(), fontsize=22 * 0.72, color=MUTED, family=MONO, va="center")
+    pass  # kural 157: kaynak yazılmaz
     _t(fig, 0.944, 0.035, HANDLE, 26, "black", INK, ha="right", va="center")
     fig.add_artist(Rectangle((0.0555, 0.062), 0.889, 0.0015, transform=fig.transFigure, color=GRID))
     return fig, [0.0555, alt_y, 0.889, ust - alt_y]
@@ -546,7 +546,7 @@ def dosya(ticker, kicker, baslik, spot, seri, kiyas, olaylar, sonuc, kaynak, out
     if son_kare: _t(fig, L + 0.02, 0.133, sonuc, 34 if len(sonuc) < 42 else 30, "black", INK, va="center")
     fig.text(L, 0.083, "YÖNTEM  günlük kapanış • zirveden uzaklık: o güne kadarki en yüksek kapanışa göre", fontsize=17 * 0.72, color="#6B7385", family=MONO, va="center")
     fig.add_artist(Rectangle((L, 0.062), R - L, 0.0012, transform=fig.transFigure, color=GRID))
-    fig.text(L, 0.035, ("KAYNAK  " + kaynak).upper(), fontsize=20 * 0.72, color=MUTED, family=MONO, va="center")
+    pass  # kural 157: kaynak yazılmaz
     _t(fig, R, 0.035, HANDLE, 26, "black", INK, ha="right", va="center")
     if kaydetme: return fig
     return kaydet(fig, out)
@@ -589,7 +589,7 @@ def _kabuk(ticker, kicker, etiket, baslik, spot, kaynak, yontem, son_tarih=None)
     fig.text(L, y, spot, fontsize=32 * 0.72, color="#C9CED8", family="Instrument Serif", style="italic", va="top"); y -= 0.05
     fig.text(L, 0.083, "YÖNTEM  " + yontem, fontsize=17 * 0.72, color="#6B7385", family=MONO, va="center")
     fig.add_artist(Rectangle((L, 0.062), R - L, 0.0012, transform=fig.transFigure, color=GRID))
-    fig.text(L, 0.035, ("KAYNAK  " + kaynak).upper(), fontsize=20 * 0.72, color=MUTED, family=MONO, va="center")
+    pass  # kural 157: kaynak yazılmaz
     _t(fig, R, 0.035, HANDLE, 26, "black", INK, ha="right", va="center")
     return fig, y, renk
 

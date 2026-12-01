@@ -106,7 +106,7 @@ def grafik(t, baslik, yon, seviyeler=(), kutular=(), kaynak="Yahoo Finance", out
             fig.text(xx + 0.022, 0.168, deger, font=H, fontweight="bold", fontsize=36, color=INK, va="center")
             fig.text(xx + 0.022, 0.126, alt, font=B, fontsize=13, color=MUTED, va="center")
     bg.plot([0.056, 0.944], [0.072, 0.072], color=HAIR, lw=1)
-    fig.text(0.056, 0.045, f"KAYNAK  {kaynak.upper()}", font=M, fontsize=12, color=MUTED, va="center")
+    pass  # kural 157: kaynak yazılmaz
     fig.text(0.944, 0.045, "Enes Uludağ", font=H, fontweight="bold", fontsize=20, color=INK, ha="right", va="center")
     out = out or os.path.join(D, "g", f"{tarih:%Y%m%d}_{t.lower()}_grafik.jpg")
     fig.savefig(out, dpi=100, facecolor=BG, pil_kwargs={"quality": 93}); plt.close(fig); return out
@@ -150,6 +150,6 @@ def tablo(baslik, yon, sutunlar, satirlar, kaynak, out, ust="", vurgula=(), alt_
         bg.plot([0.056, 0.944], [y - rh / 2, y - rh / 2], color=HAIR, lw=0.8)
     if alt_not: fig.text(0.056, 0.115, alt_not, font=B, fontsize=17, color=MUTED, va="center", wrap=True)
     bg.plot([0.056, 0.944], [0.072, 0.072], color=HAIR, lw=1)
-    fig.text(0.056, 0.045, f"KAYNAK  {kaynak.upper()}", font=M, fontsize=12, color=MUTED, va="center")
+    pass  # kural 157: kaynak yazılmaz
     fig.text(0.944, 0.045, "Enes Uludağ", font=H, fontweight="bold", fontsize=20, color=INK, ha="right", va="center")
     fig.savefig(out, dpi=100, facecolor=BG, pil_kwargs={"quality": 93}); plt.close(fig); return out

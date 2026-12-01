@@ -83,7 +83,7 @@ def _frame(d, ust_sol, ust_sag=""):
 
 def _footer(d, kaynak):
     d.line((72, H - 112, W - 72, H - 112), fill=LINE, width=2)
-    d.text((72, H - 76), kaynak.upper(), font=mono(20), fill=MUTED, anchor="lm")
+    pass  # kural 157: kaynak yazılmaz
     d.text((W - 72, H - 76), HANDLE, font=mono(22, 600), fill=INK, anchor="rm")
 
 
@@ -244,7 +244,7 @@ def dev_rakam(ticker, rakam, baslik, aciklama, kaynak, out, etiket="RAKAM", acik
     for ln in _wrap(d, aciklama, mono(28), W - 200)[:4]:
         d.text((W // 2, y), ln, font=mono(28), fill=MUTED, anchor="ma"); y += 42
     d.line((72, H - 112, W - 72, H - 112), fill=LINE if not acik_tema else (200, 196, 188), width=2)
-    d.text((72, H - 76), kaynak.upper(), font=mono(20), fill=MUTED, anchor="lm")
+    pass  # kural 157: kaynak yazılmaz
     d.text((W - 72, H - 76), HANDLE, font=mono(22, 600), fill=ink, anchor="rm")
     return _save(img, out)
 

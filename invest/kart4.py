@@ -104,7 +104,7 @@ def cizgi(kicker, baslik, vurgu, seri, kahraman, kahraman_alt, olaylar, ref, ali
     # alıntı
     fig.text(L, 0.175, alinti, fontsize=32, family=SERIF, style="italic", color=INK, va="top")
     fig.add_artist(Rectangle((L, 0.075), R - L, 0.0007, transform=fig.transFigure, color=HAIR))
-    fig.text(L, 0.048, _aralik("KAYNAK") + "   " + _aralik(_up(kaynak)), fontsize=10.5, family=MONO, color=MUTED, va="center")
+    pass  # kural 157: kaynak yazılmaz
     fig.text(R, 0.048, "Enes Uludağ", fontsize=22, family=SERIF, color=INK, va="center", ha="right")
     return K3.kaydet(fig, out)
 
@@ -130,7 +130,7 @@ def _iskelet(kicker, baslik, vurgu, renk=ACC, ticker=None, tarih=None, alinti=""
     if alinti:
         fig.text(L4, 0.175, alinti, fontsize=32 if len(alinti) < 48 else 27, family=SERIF, style="italic", color=INK, va="top"); alt_y = 0.215
     fig.add_artist(Rectangle((L4, 0.075), R4 - L4, 0.0007, transform=fig.transFigure, color=HAIR))
-    fig.text(L4, 0.048, _aralik("KAYNAK") + "   " + _aralik(_up(kaynak)), fontsize=10.5, family=MONO, color=MUTED, va="center")
+    pass  # kural 157: kaynak yazılmaz
     fig.text(R4, 0.048, "Enes Uludağ", fontsize=22, family=SERIF, color=INK, va="center", ha="right")
     return fig, 0.745, alt_y
 
@@ -294,7 +294,7 @@ def soz(kicker, metin, vurgu_kelime, alt_satir, kaynak, out, renk=ACC, tarih=Non
     fig.add_artist(Rectangle((L4, yy - 0.02), 0.05, 0.0012, transform=fig.transFigure, color=renk))
     fig.text(L4, yy - 0.04, _aralik(_up(alt_satir)), fontsize=12, family=MONO, color=MUTED, va="top")
     fig.add_artist(Rectangle((L4, 0.075), R4 - L4, 0.0007, transform=fig.transFigure, color=HAIR))
-    fig.text(L4, 0.048, _aralik("KAYNAK") + "   " + _aralik(_up(kaynak)), fontsize=10.5, family=MONO, color=MUTED, va="center")
+    pass  # kural 157: kaynak yazılmaz
     fig.text(R4, 0.048, "Enes Uludağ", fontsize=22, family=SERIF, color=INK, va="center", ha="right")
     return K3.kaydet(fig, out)
 

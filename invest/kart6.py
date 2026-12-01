@@ -36,7 +36,7 @@ def _kaydet_rakam(metinler):
     L = [x for x in L if time.time() - x["t"] < 6 * 3600] + [{"t": time.time(), "metin": metinler}]; json.dump(L, open(p, "w"), ensure_ascii=False)
 
 def _imza(fig, kaynak):
-    fig.text(0.06, 0.035, kaynak, font=F, fontsize=12, color=MUT, va="center")
+    pass  # kural 157: görselde veri kaynağı yazılmaz
     fig.text(0.94, 0.035, __import__("hesap").KULLANICI, font=F, fontweight="semibold", fontsize=13, color=MUT, ha="right", va="center")
 
 def app_grafik(t, aralik="1G", out=None, ad=None, kaynak="Veri: Yahoo Finance"):

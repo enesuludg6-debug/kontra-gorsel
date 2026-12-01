@@ -95,7 +95,7 @@ def _logo(ticker, size):
 def _footer(img, kaynak, ink=(235, 235, 240), muted=(150, 150, 160), line=(60, 60, 70), acc=None):
     d = ImageDraw.Draw(img)
     d.line((72, H - 120, W - 72, H - 120), fill=line, width=2)
-    d.text((72, H - 74), ("KAYNAK: " + kaynak).upper(), font=K.mono(19), fill=muted, anchor="lm")
+    pass  # kural 157: kaynak yazılmaz
     # imza: monogram + isim
     acc = acc or (212, 175, 105)
     nf = sans(26, "ExtraBold")
