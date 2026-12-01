@@ -50,3 +50,5 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - Unusual Whales'ten günde ≥2 içerik tweeti (biri karanlık havuz) + diğer formatlar (01.12).
 - Unusual Whales'in bütün özellikleri hisse analizinde kullanılır (143) ve her özelliğinden düzenli tweet çıkar (144) (01.12).
 - UW verimlilik paketi (145): akış karnesi, OI teyidi, GEX bülteni, bilanço kartı, vadeli eğri, net akış, alarm taraması (01.12).
+
+- 01.12 13:05 ENES (TEYİT TANIMI): "dip tam teyit edilmedi, 27.000 üstünde kalıcılık isterim" -> eşik/teyit tweetlerinde TEK GÜNLÜK KAPANIŞA "teyit edildi" denmez; teyit = seviyenin üstünde kalıcılık (en az 3 kapanış ya da haftalık kapanış). Tahmin tweetinde eşik konurken de "X üstünde kalıcılık" yazılır. Sonuç tweetinde "tuttu" demeden önce kalıcılık şartı aranır. Enes'in sildiği tweet: 6b0e9b16 (13:02). Yerine 6b0e9c07.

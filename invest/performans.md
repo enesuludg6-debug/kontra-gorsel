@@ -357,3 +357,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 10:56 | AYLIK-OZET | Kasım 2026: Nasdaq 100 -%4,6, 2008'den beri en kötü Kasım | siralama | 6b0e7dae81af39340fdf40a4 |
 | 01.12 | 13:02 | SONUC | NDX 26.000 dip teyidi tuttu | kartsiz | 6b0e9b1611bcced234c8e97b |
 | 01.12 | 13:45 | AAII | AAII ayı 5 haftadır ortalama üstü (perspektif) | aaii-kart | 6b0e9b423bd958f566524433 |
+| 01.12 | 13:06 | SONUC | NDX 27.065, dip tam teyit değil, 27.000 kalıcılık (Enes düzeltmesi) | kartsiz | 6b0e9c07839abde2f0b3c3ef |
