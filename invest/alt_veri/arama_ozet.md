@@ -48,3 +48,10 @@
 - RBRK Q3 FY27: abonelik ARR 1,78 Mr$ +%32, net yeni ARR ~118 Mn$ +%25 (şirket basın bülteni, Fool transkript, BigGo). FY ARR rehberi 1,900-1,904 Mr$ -> Q4 net yeni ~120-124 Mn$, ~%7 yıllık (Shay Boloor X; hesap: Q4 FY26 ~110-115 Mn$). Hisse -%13 civarı (Yahoo 100,8 vs 116,7; Fool -%12,1).
 - YZ altyapı Kasım/bugün: Yahoo günlük kapanış 30.10->30.11 ve anlık: NBIS -38,2/+11,6, IREN -37,8/+10,3, SMCI -27,8/+8,0, VRT -19,3/+6,7, OKLO -14,3/+7,5, CRWV -12,6/+8,0; hareket_radari.py aynı yön (NBIS +11,9, IREN +10,4). Bugün belirgin haber yok (arama).
 - 23 saat işlem: 6 Aralık 2026 Pazar 21:00 ET başlar, her gün 20-21 ET bakım (TSİ 04-05). Kaynak: nasdaq.com/23-5-trading, databento, euronews, cryptobriefing.
+
+## 01.12 22:45 bilanço konsensüs (Enes 22:40: beklenti + sonuç + düşünce hepsini paylaş)
+- MRVL Q3 FY27: gelir 3,15 Mr$ (+%52), EPS 1,10 (Yahoo/Zacks, TipRanks, cryptobriefing, UW street 1,101); şirket rehberi 3,15 ±%5; Q4 rehber beklentisi ~3,75 Mr$ (StoneX Acree via TipRanks, Compound). UW expected 12,43/155,12 = ±%8,0; TipRanks ±%10,7.
+- CRWD: Q3 FY27 sonuçları 23.11'de Zscaler satın alımıyla birlikte açıklandı (SEC 8-K, nacionale, kalkine); 01.12 çağrısı iptal. BU GECE CRWD BİLANÇOSU YOK (UW takvimi eski kayıt).
+- OKTA: gelir 816 Mn$ (Investing 815,97, TipRanks 815,99), EPS 0,93; rehber 813-817. UW 24,94/205,44 = ±%12,1.
+- MDB: gelir 762 Mn$ (Investing 762,50, TipRanks 762,47), EPS 1,61; rehber 756-761. UW 38,98/335,48 = ±%11,6.
+- GTLB: gelir 282 Mn$ (Investing 282,3, TipRanks 282,32), EPS 0,20. UW 5,07/46,12 = ±%11,0.
