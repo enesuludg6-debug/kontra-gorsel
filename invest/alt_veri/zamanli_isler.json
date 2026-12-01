@@ -68,5 +68,15 @@
   "ad": "Sabit: içeriden alım radarı 14:20",
   "at": "2026-12-02T14:20:00[Europe/Istanbul]",
   "mesaj": "zincir"
+ },
+ {
+  "ad": "Otomatik paylaşım turu",
+  "at": "2026-12-02T11:15:00[Europe/Istanbul]",
+  "mesaj": "tur"
+ },
+ {
+  "ad": "Otomatik paylaşım turu",
+  "at": "2026-12-01T20:05:00[Europe/Istanbul]",
+  "mesaj": "tur"
  }
 ]
