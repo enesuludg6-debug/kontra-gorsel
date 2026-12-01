@@ -58,5 +58,11 @@
   "regex": "bu (aslında )?bir .{0,30}(bahsi|hamlesi|sinyali)\\b",
   "kosul_yok": "",
   "mesaj": "KURAL 158: 'bu bir ... bahsi/hamlesi/sinyali' AI kalıbı, kullanma."
+ },
+ {
+  "tarih": "2026-12-01",
+  "regex": "portf[öo]y[üu]mde|bende de var|benim de elimde|elimdeki hisse|tuttu[ğg]um hisse|takip etti[ğg]im hisselerden",
+  "kosul_yok": "",
+  "mesaj": "KURAL 159-D/156: hissenin Enes'in portföyünde olduğu tweette söylenmez/sezdirilmez."
  }
 ]
