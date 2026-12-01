@@ -386,3 +386,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 00:18 | BILANCO | OKTA Q3 sonuç: 834 vs 816, cRPO yavaşlama | kartsiz | 6b0f37ce4b4a0b17a1157ff1 |
 | 02.12 | 00:22 | BILANCO | MRVL Q3 sonuç: 3,155 vs 3,15; Q4 rehber 3,90 vs 3,74 | kartsiz | 6b0f37e4a967d793437484ca |
 | 02.12 | 00:30 | BILANCO-DUSUNCE | MDB beğendim, CEO belirsizliği | logo-tek | 6b0f3829523aeed54a66b434 |
+| 02.12 | 00:35 | BILANCO-DUSUNCE | GTLB çok beğendim, Net ARR hızlanma | logo-tek | 6b0f38294b4a0b17a115afe6 |
