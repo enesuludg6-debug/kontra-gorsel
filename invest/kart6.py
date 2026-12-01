@@ -127,3 +127,19 @@ def mum_beyaz(t, ay=6, seviyeler=(), trend=(), out=None, kaynak="Veri: Yahoo Fin
 
 if __name__ == "__main__":
     print(app_grafik("MU", "1A")); print(logo_cift(["CBRS", "NVDA"])); print(mum_beyaz("MU", 6, seviyeler=[(779, "200g ort. 779")]))
+
+def iki_cizgi(baslik, s1, ad1, s2, ad2, out, kaynak="Veri: Yahoo Finance", birim2="%"):
+    """İki gerçek seri, alt alta beyaz panel (kart6 çizgisi). s: [(tarih, değer)]. Başlık yalnız olgu (yorum metinde)."""
+    fig = plt.figure(figsize=(10.8, 10.8), dpi=100); fig.patch.set_facecolor(W)
+    fig.text(0.06, 0.93, baslik, font=FD, fontweight="bold", fontsize=30, color=INK, va="center")
+    for k, (s, ad, y0, b) in enumerate([(s1, ad1, 0.53, ""), (s2, ad2, 0.12, birim2)]):
+        ax = fig.add_axes([0.06, y0, 0.84, 0.30]); v = np.array([x[1] for x in s]); x = np.arange(len(v))
+        ref = v[-22] if len(v) > 22 else v[0]; deg = (v[-1] / ref - 1) * 100
+        renk = UP if deg >= 0 else DOWN; ax.plot(x, v, color=INK, lw=2.2); ax.plot(x[-22:], v[-22:], color=renk, lw=2.8)
+        fig.text(0.06, y0 + 0.345, ad, font=F, fontweight="semibold", fontsize=17, color=INK, va="center")
+        fig.text(0.90, y0 + 0.345, f"{_tr(v[-1], 2 if v[-1] < 100 else 0)}{b}   1 ayda {'+' if deg >= 0 else ''}{_tr(deg, 1)}%", font=F, fontweight="bold", fontsize=17, color=renk, ha="right", va="center")
+        for sp in ax.spines.values(): sp.set_visible(False)
+        ax.yaxis.tick_right(); ax.tick_params(length=0, labelsize=11, colors=MUT); ax.grid(axis="y", color=HAIR)
+        idx = [i for i in range(1, len(s)) if s[i][0].month != s[i - 1][0].month]
+        ax.set_xticks(idx); ax.set_xticklabels([["", "Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"][s[i][0].month] for i in idx], font=F, fontsize=11, color=MUT)
+    _imza(fig, kaynak); fig.savefig(out, dpi=100, facecolor=W, pil_kwargs={"quality": 94}); plt.close(fig); return out
