@@ -362,3 +362,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 01.12 | 13:31 | EGITICI | Cevap: 2 trilyon dolar nerede (soru tweetini alıntı) | kart-kiyas | 6b0ea1ff913391d3f3fd1741 |
 | 01.12 | 13:33 | EGITICI | Cevap: 2 trilyon dolar nerede (kartsız alıntı, yeniden) | alinti | 6b0ea274ce33e0c8b19c5bb4 |
 | 01.12 | 13:35 | EGITICI | Cevap: 2 trilyon dolar nerede (link-alıntı) | alinti | 6b0ea2dcd5b3e86c01653dd5 |
+| 01.12 | 14:39 | AKIS | MU 2027 call akışı (net yön, kural 149) | kart-kiyas | 6b0eb2008daecbd5abe68187 |

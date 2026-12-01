@@ -4,5 +4,11 @@
   "regex": "(teyit (edildi|oldu|geldi)|teyidi geldi|teyit etti)",
   "kosul_yok": "kalıcı|haftalık kapanış|üç kapanış|3 kapanış",
   "mesaj": "Enes 01.12 13:05: tek kapanışa 'teyit' denmez; ≥3 kapanış ya da haftalık kapanışla kalıcılık şart"
+ },
+ {
+  "tarih": "2026-12-01",
+  "regex": "(akış|tablo) tek yönlü değil|sabır ister|iki ihtimal de (var|açık)",
+  "kosul_yok": "taraftay",
+  "mesaj": "KURAL 149 (Enes 01.12): yönsüz kapanış. Hangi taraftasın, kendi davranışınla düz söyle."
  }
 ]
