@@ -49,3 +49,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - HER GÜN (hafta sonu dahil) sabah 10:20 analiz: portföy + günün öne çıkanları, temel + karanlık havuz + X teknik; Enes'e rapor + güçlü bulgu tweet (01.12).
 - Unusual Whales'ten günde ≥2 içerik tweeti (biri karanlık havuz) + diğer formatlar (01.12).
 - Unusual Whales'in bütün özellikleri hisse analizinde kullanılır (143) ve her özelliğinden düzenli tweet çıkar (144) (01.12).
+- UW verimlilik paketi (145): akış karnesi, OI teyidi, GEX bülteni, bilanço kartı, vadeli eğri, net akış, alarm taraması (01.12).

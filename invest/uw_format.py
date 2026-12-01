@@ -3,7 +3,7 @@
 import sys, os, json, datetime as dt
 F = os.path.join(os.path.dirname(os.path.abspath(__file__)), "alt_veri", "uw_format.json")
 K = ["KARANLIK","GEX","TIDE","MAXPAIN","BILANCO-BEKLENTI","ICERIDEN","ACIGA","SEZON","ANALIST","OI","SEKTOR-ETF","TAHMIN",
-     "INTERVAL","0DTE","MULTI","SICAK","LIT","GREEK","IV","PC","HARITA","KORELASYON","TEMEL","KURUM","GECMIS-BILANCO","PERFORMANS"]
+     "INTERVAL","0DTE","MULTI","SICAK","LIT","GREEK","IV","PC","HARITA","KORELASYON","TEMEL","KURUM","GECMIS-BILANCO","PERFORMANS","VADELI","NETAKIS","OI-TEYIT","BILANCO-KART","AKIS-KARNE"]
 d = json.load(open(F)) if os.path.exists(F) else {}
 if sys.argv[1:2] == ["kaydet"]:
     d[sys.argv[2].upper()] = str(dt.date.today()); json.dump(d, open(F, "w"), indent=1); print("kaydedildi", sys.argv[2])

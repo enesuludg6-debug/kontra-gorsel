@@ -49,3 +49,18 @@ Bu sohbette `mcp__unusual__*` araçları varsa opsiyon akışının BİRİNCİL 
 - Kaynak satırı: "Unusual Whales verisi". Rakamlar arama_ozet.md'ye (136-A). Kart zorunlu (121-K).
 - Kredi: UW sorgusu web aramasından ucuz ve kesin; akış ve bilanço beklenti tweetlerinde web araması yerine önce UW.
 - Araçlar yoksa (yeni hesap, bağlantı kopuk): eski yol (X akış hesapları + akis_tara) ve Enes'e "Unusual Whales bağlayıcısını claude.ai/settings/connectors'tan yeniden ekle (https://mcp.unusualwhales.com, Unusual Whales girişi)" notu.
+
+## KURAL 145 — UNUSUAL WHALES VERİMLİLİK PAKETİ (Enes 01.12 10:14 onayı; Enes'in el işi gerektirenler otomatiğe çevrildi)
+1. AKIŞ KARNESİ: her akış tweeti `python3 invest/akis_karne.py ekle <T> <yukari|asagi> <kapanış> <buffer_id> "<özet>"`; Cumartesi 14:10 karne tweeti (gorevler/akiskarne.md).
+2. ERTESİ SABAH OI TEYİDİ: günün ilk turunda (10:30 sonrası) dünkü akış tweetleri için get_open_interest_changes / get_flow_per_strike; açık pozisyon belirgin arttıysa o tweeti KENDİ ALINTIMIZLA "teyit geldi: OI X'ten Y'ye" (Buffer metadata.twitter.retweet.id; X id get_post externalLink'ten). Artmadıysa tweet yok, karneye not. `uw_format.py kaydet OI-TEYIT`.
+3. GEX BÜLTENİ: hafta içi 16:45 (gorevler/gexbulten.md); gece özeti tutma kontrolü.
+4. BİLANÇO KARTI: portföy ve YZ hisselerinde bilanço günü 16:00-18:00 kart: beklenen hareket (get_atm_chains straddle) vs son 8 bilanço ortalaması (get_earnings_history); bilanço sonrası ertesi gün gerçekleşen hareketle alıntı. `uw_format.py kaydet BILANCO-KART`.
+5. VADELİ EĞRİ: Pazar 17:10 (gorevler/vadeli.md; UW Futures bağlantıda yok, Yahoo).
+6. GÜN İÇİ GEX (Periscope yerine): S&P günlük hareket ±%1,5'i aşarsa turda get_gex_levels + get_greek_flow (mag7/semi) ile "şu an ne oluyor" tweeti.
+7. GÜN SONU NET AKIŞ: 22:30 sonrası ilk turda (gün başına 1) get_market_sector_tide + portföy/YZ hisselerinde get_flow_per_expiry net prim sıralaması -> "para bugün nereye girdi/çıktı". `uw_format.py kaydet NETAKIS`.
+8. ALARM TARAMASI (UW alarm kurma yerine): her turun başında get_flow_alerts (newer_than son tur zamanı, min_premium 500000) portföy (ENES_GORUS_PROFILI) + izleme listesi hisselerinde; çıkan varsa turun öncelikli konusu.
+10. İKİNCİ GÖRÜŞ (Trade Finder yerine): sabah analizinde get_option_stance_ranking ve get_stock_screener; bizim bulduğumuz hisse orada da öne çıkıyorsa puana +1, ters yöndeyse raporda not.
+12. RİSK/OYNAKLIK KATMANI: sabah analizinde get_implied_volatility_term_structure (kısa vade IV > uzun = yaklaşan olay) ve get_atm_chains; puana yansır.
+13. PANEL: akis_karne.json, gex_bulten.json panele eklenir (sabah.md panel adımı).
+14. HAFTALIK ÖĞRENME: Cumartesi karnesinde tutan akış profili çıkarılır, 4 haftada kurala işlenir.
+(9 ve 11 — UW takip listesi ve işlem günlüğü — bağlantıyla yapılamadı; portföy listesi ENES_GORUS_PROFILI'nden, Enes ekran görüntüsüyle güncellenir.)

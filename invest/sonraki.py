@@ -42,6 +42,9 @@ G = {
  "kalabalik": ("Sabit: Kalabalık endeksi Cmt 18:10", "haftalik", "18:10", 5),  # kural 97 (Enes 27.11 12:09)
  "gece":        ("Sabit: gece özeti 01:30", "gunluk", "01:30", None),  # 30.11 Enes onayı
  "sabahanaliz": ("Sabit: sabah analizi 10:20", "gunluk", "10:20", None),  # kural 141 Enes 01.12: her gün 1 kez (hafta sonu dahil)
+ "gexbulten": ("Sabit: GEX bülteni 16:45", "hafta_ici", "16:45", None),  # kural 145-3
+ "akiskarne": ("Sabit: Akış karnesi Cmt 14:10", "haftalik", "14:10", 5),  # kural 145-1
+ "vadeli": ("Sabit: Vadeli eğri Paz 17:10", "haftalik", "17:10", 6),  # kural 145-5
  "nobetci":     ("Sabit: nöbetçi (akış kontrolü)", "coklu", None, ["13:30", "17:30", "21:30", "00:45"]),  # geliştirme 30.11
  "13f":         ("Sabit: 13F serisi başlangıcı 09:05", "yillik", "09:05", [(2, 15), (5, 16), (8, 15), (11, 15)]),
 }

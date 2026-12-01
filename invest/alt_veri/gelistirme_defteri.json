@@ -706,5 +706,53 @@
   "olcum": "2026-12-15",
   "sonuc": null,
   "durum": "bekliyor"
+ },
+ {
+  "id": 60,
+  "tarih": "2026-12-01",
+  "ad": "Akış karnesi",
+  "tur": "içerik",
+  "olcut": "akış tweetlerinin 5 gün isabeti + karne tweeti görüntülenmesi",
+  "beklenen": "≥%55, ≥ medyan",
+  "kaynak": "Enes",
+  "olcum": "2026-12-22",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 61,
+  "tarih": "2026-12-01",
+  "ad": "OI teyit alıntısı",
+  "tur": "içerik",
+  "olcut": "teyit alıntılarının görüntülenmesi",
+  "beklenen": "≥ medyan",
+  "kaynak": "Enes",
+  "olcum": "2026-12-22",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 62,
+  "tarih": "2026-12-01",
+  "ad": "GEX bülteni",
+  "tur": "içerik",
+  "olcut": "GEX tweet görüntülenmesi ve seviye isabeti",
+  "beklenen": "≥ medyan, ≥%60",
+  "kaynak": "Enes",
+  "olcum": "2026-12-22",
+  "sonuc": null,
+  "durum": "bekliyor"
+ },
+ {
+  "id": 63,
+  "tarih": "2026-12-01",
+  "ad": "Alarm taraması",
+  "tur": "süreç",
+  "olcut": "portföy/izleme akışından çıkan tweet sayısı",
+  "beklenen": "≥3/hafta",
+  "kaynak": "Enes",
+  "olcum": "2026-12-22",
+  "sonuc": null,
+  "durum": "bekliyor"
  }
 ]
