@@ -933,3 +933,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11:12 (02.12) AUTO (GUNUN-BASLIKLARI): baslik_crm_snow_0212.jpg (logo_yan) - 11:12 (02.12) GUNUN-BASLIKLARI: Vadeliler CRM SNOW beklenen hareket Buffer 6b0fd04c1d00db06e0244d6c. Son 3 duzen: tablo, alinti, logo_yan.
 - 11:21 (02.12) AUTO (CAGRI): alinti_okta1_0212.jpg (alinti) - 11:21 (02.12) CAGRI planlı: OKTA ajan kimlik Q4 kâr rehberi Buffer 6b0fc989ed720a9923e4ac85. Son 3 duzen: alinti, logo_yan, alinti.
 - 11:39 (02.12) AUTO (CAGRI): alinti_gtlb1_0212.jpg (alinti) - 11:39 (02.12) CAGRI planlı: GTLB güven darboğaz NetARR 56 Buffer 6b0fc98aed720a9923e4acb6. Son 3 duzen: logo_yan, alinti, alinti.
+- 11:57 (02.12) AUTO (CAGRI): alinti_mdb1_0212.jpg (alinti) - 11:57 (02.12) CAGRI planlı: MDB Atlas rehber üstü bölünmüş Buffer 6b0fc98adaec19e797fb7926. Son 3 duzen: alinti, alinti, alinti.

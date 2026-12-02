@@ -403,3 +403,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 11:12 | GUNUN-BASLIKLARI | Vadeliler CRM SNOW beklenen hareket | logo_yan | 6b0fd04c1d00db06e0244d6c |
 | 02.12 | 11:21 | CAGRI | OKTA ajan kimlik Q4 kâr rehberi | alinti | 6b0fc989ed720a9923e4ac85 |
 | 02.12 | 11:39 | CAGRI | GTLB güven darboğaz NetARR 56 | alinti | 6b0fc98aed720a9923e4acb6 |
+| 02.12 | 11:57 | CAGRI | MDB Atlas rehber üstü bölünmüş | alinti | 6b0fc98adaec19e797fb7926 |
