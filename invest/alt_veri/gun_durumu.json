@@ -1,23 +1,8 @@
 {
  "gun": "2026-12-02",
- "guncelleme": "02.12 23:10",
- "sistem_tweet": 31,
- "zamanli": [
-  {
-   "saat": "23:15",
-   "tur": "BEKLENTI",
-   "konu": "SNOW bilanço beklentisi 02.12",
-   "duzen": "logo",
-   "durum": "zamanlı"
-  },
-  {
-   "saat": "23:30",
-   "tur": "BEKLENTI",
-   "konu": "NTSK-AI bilanço beklentisi 02.12",
-   "duzen": "logo",
-   "durum": "zamanlı"
-  }
- ],
+ "guncelleme": "03.12 01:30",
+ "sistem_tweet": 46,
+ "zamanli": [],
  "bugun": [
   {
    "saat": "07:21",
@@ -241,26 +226,123 @@
    "tur": "BEKLENTI",
    "konu": "SNOW bilanço beklentisi 02.12",
    "duzen": "logo",
-   "durum": "zamanlı"
+   "durum": "atıldı"
   },
   {
    "saat": "23:30",
    "tur": "BEKLENTI",
    "konu": "NTSK-AI bilanço beklentisi 02.12",
    "duzen": "logo",
-   "durum": "zamanlı"
+   "durum": "atıldı"
+  },
+  {
+   "saat": "23:42",
+   "tur": "AKIS",
+   "konu": "Teknoloji net akış call +14 6 put -81",
+   "duzen": "kart5-tablo",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:12",
+   "tur": " Newsquawk",
+   "konu": " wiseek",
+   "duzen": " stocktitan",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:18",
+   "tur": " Newsquawk",
+   "konu": " wiseek",
+   "duzen": " stocktitan",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:23",
+   "tur": " Newsquawk",
+   "konu": " wiseek",
+   "duzen": " stocktitan",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:28",
+   "tur": " stocktitan",
+   "konu": "evet",
+   "duzen": "NTSK 3Ç sonuç",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:19",
+   "tur": " stocktitan",
+   "konu": "evet",
+   "duzen": "CRM OpenAI ChatGPTforce",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:20",
+   "tur": " ad-hoc-news",
+   "konu": "SONDAKIKA",
+   "duzen": "evet",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:32",
+   "tur": " investing",
+   "konu": " stocktitan",
+   "duzen": "BILANCO-NEDEN",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:32",
+   "tur": " investing",
+   "konu": " stocktitan",
+   "duzen": "BILANCO-RAKAM",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:32",
+   "tur": " investing",
+   "konu": " stocktitan",
+   "duzen": "BILANCO-DUSUNCE",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:37",
+   "tur": "HABER",
+   "konu": "SNOW CFO değişimi",
+   "duzen": "A",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:37",
+   "tur": "HABER",
+   "konu": "NTSK CFO + AWS",
+   "duzen": "A",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "00:37",
+   "tur": "BILANCO-TOPLU",
+   "konu": "02.12 toplu sonuç",
+   "duzen": "A",
+   "durum": "atıldı"
   }
  ],
  "turler": [
+  " Newsquawk",
+  " ad-hoc-news",
+  " investing",
+  " stocktitan",
   "AKIS",
   "ANMA",
   "BEKLENTI",
+  "BILANCO-TOPLU",
   "CAGRI",
   "EGITICI",
   "ENES-HABER",
   "ENES-ISTEGI",
   "GUNUN-BASLIKLARI",
   "GUNUN-OLAYLARI",
+  "HABER",
   "KORKU",
   "MEVSIMSELLIK",
   "SELAM",
@@ -271,11 +353,11 @@
   "VERI-KREDI"
  ],
  "duzenler_son5": [
-  "kartsiz",
-  "kartsiz",
-  "logo",
-  "logo",
-  "logo"
+  "BILANCO-RAKAM",
+  "BILANCO-DUSUNCE",
+  "A",
+  "A",
+  "A"
  ],
  "acik_hatalar": []
 }
