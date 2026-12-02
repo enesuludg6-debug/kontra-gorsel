@@ -109,3 +109,10 @@
 - iyimser: @aleabitoreddit: toplam capex yavaşlasa da optik TAM katlanarak büyüyor (bakırdan optiğe geçiş, 800G->1.6T içerik artışı), tedarik zinciri için olumlu; LITE ve MRVL yorumları talep dayanıklılığında aynı.
 - kötümser: scale-out optik capex'e duyarlı kalıyor; UALink özel anahtar pazarı yok ve 'PCIe yolun sonunda' ifadeleri tartışmalı (simpletechtrend.com, @aleabitoreddit çekince); LITE alımı hisseyle, sulanma (kendi 12:33 tweetimiz).
 - ikinci derece: optik tedarik zinciri $LITE $COHR $CRDO $AAOI için capex büyümesinden bağımsız içerik artışı; kapasite hâlâ sıkışık (transkript).
+
+## 02.12 15:10 UZMAN-TARAMA $HPE
+- transkript: ir.amd.com + globenewswire 02.12 bülteni: HPE Helios'u ilk sevk eden OEM'lerden; Helios doğrulanmış tasarım bugün; Helion Agentic AI Rack (yalnız CPU, sıvı soğutmalı) 2027 2. çeyrek; 4 ProLiant Gen13 (6. nesil EPYC) 2027 1. yarı; HPE Juniper QFX doğrulanmış ağ mimarisi (el-fondo.com, fourweekmba.com). HPE Q3 FY25 bülteni (hpe.com): sunucu marjı %6,4, ağ marjı %20,8 (Juniper'ın ilk ayı). Q1 FY26 ağ geliri 2,7 Mr $, marj %23,7 (datacenterknowledge.com).
+- manşet: 'AMD-HPE ortaklık genişledi' manşeti GPU/AMD tarafına bakar; HPE için asıl fark raf içindeki Juniper scale-up anahtarlarının yüksek marjı.
+- iyimser: Eylül 2026 Vultr 1,2 Mr $ ilk Helios siparişi (@wallstengine, hpe.com); FY27 ağ büyümesi yüzde onların sonu-20'lerin başı, faaliyet marjı yüzde 20'lerin ortası-üstü (@The_AI_Investor özet), Juniper sinerjisi 800 Mn $ (@wallstengine). Raf başına 72 MI455X, scale-up anahtarı HPE Juniper (Broadcom Tomahawk 6 ile; @ogawa_tter, @MikeLongTerm).
+- kötümser: Helion 2027 Q2, gelir uzak; AI sunucu marjı düşük ve bellek maliyetleri yüksek (HPE Q1 FY26 transkript); Supermicro/Dell rekabeti (@chinoalemano: SMCI de Helios ortağı).
+- ikinci derece: $AVGO (Tomahawk 6 anahtar çipi), $SMCI (rakip Helios OEM), $AMD EPYC'in ajan iş yükü için ayrı raf (Helion) yeni CPU talebi.
