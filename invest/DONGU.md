@@ -967,3 +967,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 
 - 02.12 21:55 DEVİR E->F: kilit F, oturum session_01EmZ47prjpoG6K9b1cFVyeQ, 47 görev kuruldu (42 zincir, 4 iş, 1 tur), devir.py kontrol SÜREKLİLİK TAMAM. Buffer bağlı (enes1050392), Unusual Whales bağlayıcısı YOK. Yetenek kartı: hesap-yoneticisi, kaynak-avi, x-icerik (32 değişen kaldı). Eski D etiketli 18 görev AKTIF uyuşmadığından boş kapanacak.
 - 02.12 21:57 TUR (F ilk tur): tweet yok. Bugün 30 atıldı (plan önünde). Radar ALAB -%9,6, CRDO -%5,2; 2 aramada bugüne ait teyitli sebep yok (sonuçlar eski tarihli), uydurma sebep yazılmadı. UW bağlı değil, AKIŞ/NET AKIŞ UW'siz. Sonraki tur 23:10.
+- 02.12 22:27 UW BAĞLANDI (F hesabı): sunucu adı 'usual', araçlar mcp__usual__* (kurallardaki mcp__unusual__* ile aynı araçlar; ToolSearch '+usual <anahtar>'). get_flow_alerts test GEÇTİ.

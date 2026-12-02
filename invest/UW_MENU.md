@@ -1,5 +1,7 @@
 # KURAL 159 — UNUSUAL WHALES MENÜSÜNÜN TAMAMI: İÇERİK + ANALİZ + PUAN (Enes 01.12 21:00)
 
+> F hesabı (02.12): UW araç öneki mcp__usual__* (eski hesaplarda mcp__unusual__*). Araç adları aynı.
+
 > Enes: "BUNLARIN NERDEYSE HEPSİYLE İÇERİK FİKRİ OLUŞTUR VE TÜM İŞİMİZE YARAYACAKLARI HİSSE ANALİZİ VE PUANLAMA METRİKLERİNE EKLE, HEPSİ İÇİN KURALLAR YAZ, HER SOHBET VE HESAPTA ÇALIŞSIN."
 > Bu dosya her sohbette ve her hesapta (HESAP=E ve diğerleri) geçerlidir. Kural 142/144/145/141-F'nin üst haritasıdır; çelişkide bu dosya.
 
