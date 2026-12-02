@@ -70,3 +70,10 @@
 - Warren Buffett 96 yaşında 1 Aralık 2026 salı öldü (Berkshire açıklaması) — ABC News, CBC, Al Jazeera, Fox Business
 - Doğum 30 Ağustos 1930 Omaha — Wikipedia
 - 1965'te Berkshire'ın kontrolünü aldı — ABC News Avustralya, CBC (tekstil şirketinden 1,1 trilyon $ şirkete)
+
+## 02.12 10:40 Görüşme (earnings call) kaynakları
+- CRDO: Brennan "not able to give specific guidance for fiscal 2028", gigawatt (Enes ekran görüntüsü, Investing, Equibles, Longbridge). AEC %50-60, optik 10 kattan fazla (GuruFocus, Yahoo, Converge Digest, Longbridge). ZeroFlap ikinci 1 milyar $ ölçekli iş 4Q27 (Benzinga, GuruFocus). OmniConnect FY28 1 milyar $ yıllık hız (Investing, Converge).
+- MRVL: FY28 gelir hedefi 22 milyar $ üstü, 3 ayda ~4 milyar $ (%25) artış (GuruFocus, Futu, Longbridge). Kapasite sıkı, müşteriler daha büyük rakam getirdi (GuruFocus, Investing). FY28 EPS ~9 $, brüt marj %59-60 (Longbridge, Futu). Alıntı "Connectivity is the next major unlock..." (Investing, Longbridge).
+- MDB: Atlas 4 çeyrektir ~%29 (Longbridge, Futu). Alıntı Atlas 200-300 bp rehber üstü (Investing). Firebolt ~164 Mn$ net nakit (FourWeekMBA). CEO araması sürüyor (GuruFocus, SEC 8-K Ittycheria geçici).
+- OKTA: Alıntı "system of record for agent identities" ve "momentum is really not from the AI products" (Investing). En büyük iki anlaşma, YZ müşterisi 2 katından fazla (GuruFocus, CNBC). Q4 gelir büyümesi rehberi %10-11 (GuruFocus). Hisse %8 düştü (CNBC). cRPO 2,671 Mr$ +%15 (SEC 8-K, FourWeekMBA).
+- GTLB: "AI has made code abundant, and trust is now the constraint", Net ARR +%56, ikinci çeyrek hızlanma (SEC 8-K, last10k). Flex 6 Mn$ gelir zamanlaması (SEC 8-K). Kullanım bazlı 100 Mn$ yıllık hız hedefi aşıldı (Moomoo).
