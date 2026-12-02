@@ -155,3 +155,11 @@
 - 24.11 Eylül27 32C ask tarafı ~340K+314K+47K = ~0,7 milyon $, hisse 28,2-28,5 (UW)
 - EPS 0,83 vs beklenti 0,736 (UW earnings)
 - yönetici açık piyasa alımı yok (UW insider; F/S/10b5-1 satışlar)
+
+## 02.12 21:40 NAND TrendForce
+- Enes manşeti: TrendForce NAND kontrat 4Q27, 4Q26ya göre -%20-25 (tek kaynak -> civarı)
+- TrendForce 19.11: 1Q27 kontrat -0-5%, 2Q27den tüm kategoriler düşüş, düşüş yıl içinde genişler (trendforce.com presscenter 20261119; theregister; fourweekmba)
+- 2027 bit arz +%25-30 (xenospectrum; fourweekmba)
+- 2027 NAND capex 29,9 milyar $ +%26,7 (coinotag; tek -> civarı)
+- spot 2 haftada -%20 (trendforce news 17.11; techspot)
+- Çinli CSP kurumsal SSD sipariş kesintisi (fourweekmba; theregister)

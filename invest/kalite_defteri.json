@@ -1,25 +1,6 @@
 [
 {
 "jargon": {},
-"tarih": [
-"1986"
-],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "ben şimdi satmak için",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-satir-k-rakam",
-"kalip": "B",
-"tur": "TARIHSEL",
-"zaman": "28.11 16:38",
-"gun": "28.11",
-"uzunluk": 331
-},
-{
-"jargon": {},
 "tarih": [],
 "terim": [],
 "acilis": "normal",
@@ -1277,5 +1258,25 @@
 "gun": "02.12",
 "uzunluk": 487,
 "metin": "$HPQ bilançodan sonra %11,5 çıktı. Opsiyon akışında arkasında para birikimi görmüyorum.\n\nSon bir ayın en büyük işlemi 10 Kasım'daki 3,6 milyon $'lık Ocak 28 $ put alımı. Korunma ya da düşüş bahsiydi, hisse 31 $'a çıkınca değer kaybetti.\n\nYükseliş tarafındaki tek iz bilanço günü geldi. Eylül 2027 32 $ call'lara 0,7 milyon $ civarı girdi. Zamanlama isabetli, tutar küçük.\n\nYöneticilerden açık piyasa alımı da yok. Hisseyi kâr taşıdı. Hisse başına 0,83 $ geldi, beklenti 0,74 $ civarıydı."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "yeni oyuncu olmasa da",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "4p-duz-o-rakam",
+"kalip": "A",
+"tur": "ENES-HABER",
+"zaman": "02.12 21:42",
+"gun": "02.12",
+"uzunluk": 601,
+"metin": "TrendForce NAND kontrat fiyatlarının 2027 son çeyreğine kadar %20-25 civarı düşeceğini bekliyor.\n\nYarım saat önce $SNDK CEO'sunun sektöre yeni oyuncu girmiyor sözünü yazdım. Söz doğru. Ama arzı mevcut üreticiler büyütüyor. TrendForce 2027'de bit arzının %25-30 artmasını bekliyor, sektörün yatırım harcaması da 30 milyar $ civarına çıkıyor.\n\nTalep tarafında Çinli bulut şirketleri kurumsal SSD siparişlerini kısıyor. Spot fiyat Kasım'da iki haftada %20 düştü, kontrat fiyatı onu geriden izliyor.\n\nYeni oyuncu olmasa da döngü geri gelebiliyor. $SNDK için izlediğim rakam 2027 ilk çeyrek kontrat fiyatı."
 }
 ]
