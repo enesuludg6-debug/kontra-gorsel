@@ -128,5 +128,15 @@
   "ad": "İş: Bilanço gecesi 03.12 (PATH S IOT + DOCU)",
   "at": "2026-12-03T22:45:00[Europe/Istanbul]",
   "mesaj": "HESAP=F. ... BİLANÇO GECESİ 03.12 PATH S IOT DOCU (tam mesaj trigger trig_01EV3xxDUxW4ELC543VzGHWp)"
+ },
+ {
+  "ad": "İş: Bilanço sonuçları 02.12 (CRM SNOW NTSK AI)",
+  "at": "2026-12-03T00:08:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. BİLANÇO SONUÇLARI 02.12 gecesi (tam mesaj trig_01Qg7gau8cnVD1ssbkgNKnVz): CRM SNOW NTSK AI sonuç + düşünce tweetleri, logolar hazır, beklentiler arama_ozet 02.12 22:50."
+ },
+ {
+  "ad": "Çağrı: CRM SNOW görüşme tweetleri",
+  "at": "2026-12-03T10:45:00[Europe/Istanbul]",
+  "mesaj": "HESAP=E. ÇAĞRI TWEETLERİ CRM SNOW (tam mesaj trig_013rorkGwAowzr3NzZdSYz3h): alıntı kartı 165, 11:00-13:00 25 dk arayla."
  }
 ]
