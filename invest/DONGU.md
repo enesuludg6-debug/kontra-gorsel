@@ -926,3 +926,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 07:21 (02.12) AUTO (ANMA): buffett_anma_0212.jpg (anma) - 07:21 (02.12) ANMA: Buffett vefat Buffer 6b0f9ce1c64318af5268e977. Son 3 duzen: logo-tek, logo-tek, anma.
 - 10:28 (02.12) AUTO (SELAM): gunaydin_0212.jpg (kart) - 10:28 (02.12) SELAM: Günaydın Buffer 6b0fc89543b88a018ed61227. Son 3 duzen: logo-tek, anma, kart.
 - 10:33 (02.12) AUTO (GUNUN-OLAYLARI): olaylar_0212.jpg (logo_sira) - 10:33 (02.12) GUNUN-OLAYLARI: Bugünün olayları CRM SNOW Buffer 6b0fc9e2daec19e797fb9417. Son 3 duzen: anma, kart, logo_sira.
+- 10:41 (02.12) AUTO (KORKU): 20261202_1040_korku.jpg (korku-kart) - 10:41 (02.12) KORKU: Korku 34,9 Buffer 6b0fcbab43b88a018ed7343b. Son 3 duzen: kart, logo_sira, korku-kart.
