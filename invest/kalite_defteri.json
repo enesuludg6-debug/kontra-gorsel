@@ -1,35 +1,6 @@
 [
 {
 "jargon": {
-"katalizör": 1,
-"pozisyonlanma": 1,
-"izleme kapanışı": 1
-},
-"tarih": [],
-"terim": [
-"katalizör"
-],
-"acilis": "iddia",
-"kapanis": "fed in faiz tahmini",
-"rekor": 0,
-"k89": [
-"katalizor",
-"fiyatlanan",
-"esik",
-"pozisyon"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "7p-duz-u-rakam",
-"kalip": "E",
-"tur": "UZUN",
-"zaman": "28.11 22:07",
-"gun": "28.11",
-"uzunluk": 1892,
-"metin": "Fed 9 Aralık'ta faizi artıracak ve piyasa bunu neredeyse yüzde yüz bekliyor. Buna rağmen Nasdaq 100 bu hafta %6,8 yükseldi.\n\nBu beklentiyi doğuran veriler hafta içinde geldi. Ekim ayında kişisel tüketim harcamaları fiyat endeksi (PCE, Fed'in en çok baktığı enflasyon ölçüsü) yıllık %3,8 arttı. Gıda ve enerji hariç çekirdek tarafı %3,3 ile beklentinin 0,1 puan üstünde geldi. Üçüncü çeyrek büyümesi de %3,4'ten %4,3'e revize edildi.\n\nBu ikisi yan yana gelince Fed'in elinde bekleme gerekçesi kalmıyor. Vadeli faiz kontratlarından hesaplanan CME FedWatch, aralıkta 25 baz puanlık artışa %94 ile %99 arasında ihtimal veriyor. Artış gelirse politika faizi %4,00-4,25 aralığına çıkacak; Fed bunu eylülde de yapmıştı, ekimde beklemişti.\n\nÇoğu yatırımcının kaçırdığı nokta şu, herkesin beklediği bir faiz artışı piyasaya yeni bir şey söylemiyor. Piyasa beklenmeyen haberle düşer. Bu hafta 10 yıllık tahvil faizi 18 Kasım'daki %5,07'den %4,94'e geriledi. Yani tahvil piyasası da artışı zaten içine almış durumda.\n\nBenim için önemli olan ocak toplantısı. Fed 9 Aralık'ta artışın yanında bir sonraki toplantıya da kapı açarsa ya da artış 50 baz puan gelirse, kimsenin beklemediği bir sürpriz olur. Bunun eşiği de çekirdek PCE'nin %3,3'ün üstüne çıkması. Sıradaki katalizör 9 Aralık'ta açıklanacak faiz projeksiyonları. Yapay zekâ hisseleri gibi değerlemesi yüksek grupta da en çok o zaman acıtır, çünkü gelecekteki kâr bugüne daha yüksek faizle indirgenir.\n\nBir de büyüme tarafı var. %4,3 büyüyen bir ekonomide şirket kârları da güçlü geliyor ve yapay zekâ yatırım harcamaları bu büyümenin bir parçası. Faizin yükselmesi kötü, ama faizi yükselten şeyin güçlü talep olması iyi. Bu hafta piyasanın pozisyonlanması ikincisini daha çok önemsedi.\n\nFed'in faiz tahmini yükselirse bu artışa bakışım değişebilir ama şu an böyle bir sinyal gözükmüyor, o yüzden bu artış bana hisse satmak için yeterli gelmiyor."
-},
-{
-"jargon": {
 "fiyatlama": 1,
 "ayrışma": 1
 },
@@ -1257,5 +1228,25 @@
 "gun": "02.12",
 "uzunluk": 332,
 "metin": "$SNOW kârda beklentinin biraz altında kaldı ama büyüme beklentinin çok üstünde. Ürün geliri büyümesi dört çeyrektir hızlanıyor, bu çeyrek %45.\n\n4. çeyrek ürün geliri rehberi 1,719-1,724 milyar $. Piyasa 1,70 milyar $ civarı bekliyordu.\n\n1 milyon $ üstü harcayan müşteri 906'ya çıktı. Tek eksi, ürün brüt marjı yıllık 3,3 puan düştü."
+},
+{
+"jargon": {},
+"tarih": [
+"2017"
+],
+"terim": [],
+"acilis": "normal",
+"kapanis": "yeni cfo içeriden geldiği",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-ticker",
+"kalip": "A",
+"tur": "HABER",
+"zaman": "03.12 00:37",
+"gun": "02.12",
+"uzunluk": 364,
+"metin": "$SNOW bilançoyla aynı gece finans direktörünü de değiştirdi. Brian Robins kişisel sebeplerle ayrıldı, yerine 2017'den beri şirkette olan Brad Floering geçti.\n\nMart'ta satış direktörü de değişmişti. Bu yıl üst yönetimde ikinci büyük değişiklik.\n\nYeni CFO içeriden geldiği için rehber politikasında bir kopukluk beklemiyorum. Hisse seans sonrası %10 civarı yukarıda."
 }
 ]
