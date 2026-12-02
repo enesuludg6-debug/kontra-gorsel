@@ -407,3 +407,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 12:15 | CAGRI | CRDO optik 10 kat müşteri yoğunlaşması | alinti | 6b0fc98b9d8ac2ded1713e1f |
 | 02.12 | 12:33 | CAGRI | MRVL EPS 9 LITE sulanma | logo | 6b0fc98cdaec19e797fb79b9 |
 | 02.12 | 12:51 | CAGRI | OKTA en büyük iki anlaşma | logo | 6b0fc98d43b88a018ed67e2e |
+| 02.12 | 13:09 | CAGRI | GTLB Flex 100 Mn hedef | logo | 6b0fc98d587c7033f5a5841f |
