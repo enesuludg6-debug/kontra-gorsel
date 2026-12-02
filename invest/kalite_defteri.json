@@ -3,25 +3,6 @@
 "jargon": {},
 "tarih": [],
 "terim": [],
-"acilis": "iddia",
-"kapanis": "çizgi geri alınmadan ben",
-"rekor": 0,
-"k89": [
-"katalizor"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-rakam",
-"kalip": "A",
-"tur": "ACIKLAYICI",
-"zaman": "28.11 18:34",
-"gun": "28.11",
-"uzunluk": 405
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
 "acilis": "normal",
 "kapanis": "200 günlük ortalamanın üstünde",
 "rekor": 0,
@@ -1288,5 +1269,25 @@
 "gun": "02.12",
 "uzunluk": 241,
 "metin": "BU GECE GÜVENLİK VE YAPAY ZEKÂ YAZILIMINDA 2 BİLANÇO\n• $NTSK hisse başı kâr Bkl. -0,03 $ | opsiyon ±%18\n• $AI hisse başı kâr Bkl. -0,22 $ | opsiyon ±%10\n\nİkisi de hâlâ zarar ediyor. $NTSK'da opsiyonların fiyatladığı hareket $CRM'in iki katı."
+},
+{
+"jargon": {
+"prim": 2
+},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "bu gece crm ve",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-cerceve",
+"kalip": "N",
+"tur": "AKIS",
+"zaman": "02.12 23:11",
+"gun": "02.12",
+"uzunluk": 353,
+"metin": "Teknoloji hisselerinin opsiyonlarında bugün net call primi +14,6 milyon $ civarı, net put primi ise -81 milyon $ civarı.\n\nPut tarafındaki eksi, put'ların alınmaktan çok satıldığını gösteriyor. Yani büyük para düşüşe karşı sigorta almıyor, sigorta satıyor.\n\nBu gece $CRM ve $SNOW bilançoları öncesi teknolojide korku yok. Para yükseliş tarafında duruyor."
 }
 ]
