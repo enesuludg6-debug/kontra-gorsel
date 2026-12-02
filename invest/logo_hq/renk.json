@@ -366,5 +366,9 @@
  "GTLB": {
   "renk": "#FC6D26",
   "tur": "svg"
+ },
+ "SIG": {
+  "renk": "#FFFFFF",
+  "tur": "png"
  }
 }
