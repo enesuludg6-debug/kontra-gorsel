@@ -935,3 +935,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11:39 (02.12) AUTO (CAGRI): alinti_gtlb1_0212.jpg (alinti) - 11:39 (02.12) CAGRI planlı: GTLB güven darboğaz NetARR 56 Buffer 6b0fc98aed720a9923e4acb6. Son 3 duzen: logo_yan, alinti, alinti.
 - 11:57 (02.12) AUTO (CAGRI): alinti_mdb1_0212.jpg (alinti) - 11:57 (02.12) CAGRI planlı: MDB Atlas rehber üstü bölünmüş Buffer 6b0fc98adaec19e797fb7926. Son 3 duzen: alinti, alinti, alinti.
 - 12:15 (02.12) AUTO (CAGRI): alinti_crdo2_0212.jpg (alinti) - 12:15 (02.12) CAGRI planlı: CRDO optik 10 kat müşteri yoğunlaşması Buffer 6b0fc98b9d8ac2ded1713e1f. Son 3 duzen: alinti, alinti, alinti.
+- 12:33 (02.12) AUTO (CAGRI): logo_mrvl_v3_0212.jpg (logo) - 12:33 (02.12) CAGRI planlı: MRVL EPS 9 LITE sulanma Buffer 6b0fc98cdaec19e797fb79b9. Son 3 duzen: alinti, alinti, logo.

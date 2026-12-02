@@ -405,3 +405,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 11:39 | CAGRI | GTLB güven darboğaz NetARR 56 | alinti | 6b0fc98aed720a9923e4acb6 |
 | 02.12 | 11:57 | CAGRI | MDB Atlas rehber üstü bölünmüş | alinti | 6b0fc98adaec19e797fb7926 |
 | 02.12 | 12:15 | CAGRI | CRDO optik 10 kat müşteri yoğunlaşması | alinti | 6b0fc98b9d8ac2ded1713e1f |
+| 02.12 | 12:33 | CAGRI | MRVL EPS 9 LITE sulanma | logo | 6b0fc98cdaec19e797fb79b9 |
