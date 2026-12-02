@@ -923,3 +923,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:57 (02.12) MEVSIMSELLIK Aralık (6b0fcf51) shareNow, kart tablo. S&P %74 artı / ort %1,5; Nasdaq %1,6.
 - 11:01 GÜNÜN BAŞLIKLARI 11:12 planlı (6b0fd04c). OPSIYON: CRM ±%8,5 SNOW ±%11 (UW).
 - 11:01 'İş: Bilanço gecesi 02.12 (CRM SNOW + NTSK AI)' 22:45 kuruldu (trig_018Fv8WorQnu4KTGhhZUeviC).
+- 07:21 (02.12) AUTO (ANMA): buffett_anma_0212.jpg (anma) - 07:21 (02.12) ANMA: Buffett vefat Buffer 6b0f9ce1c64318af5268e977. Son 3 duzen: logo-tek, logo-tek, anma.
