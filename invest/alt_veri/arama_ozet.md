@@ -127,3 +127,7 @@
 
 ## 02.12 17:20 AKIS SNDK
 - UW get_open_interest_changes 02.12: SNDK270219C00105000 (strike 105) OI 914 -> 20.120 (+19.206), hacim 22.352, prim 23,1 Mn $ (prev_total_premium 23.117.217), ort. 10,34 $, ask 3.900 bid 2.088, 18:20Z (13:20 ET) 15.000 kontrat nötr blok. UW get_flow_alerts 01.12: SNDK270416C00118750 ask 2.518.880 $, hacim 2.891 / OI 253. SNDK kapanış 93,87 (Yahoo fiyat.py) / 93,83 (UW mum). Bilanço 04.02.2027 (UW next_earnings_date).
+
+## 02.12 17:58 ENES-HABER Terafab ASML
+- İddia (Enes iletti, birincil kaynak bulunamadı -> 'söyleniyor'): Terafab 2030'a kadar 100'e kadar EUV, ~40 Mr $ potansiyel sipariş, ASML tahminlerinde yok. Tutarlılık: EUV birim fiyatı 350 Mn $ üstü (kucoin.com), 100 x ~400 Mn = ~40 Mr.
+- ASML 2026 satış rehberi 36-40 Mr € (dealroom.co). ASML CEO Fouquet Musk'la doğrudan görüştüğünü doğruladı (tomshardware.com, Reuters). Terafab ilk EUV makinesi 2027 ortası (tomshardware.com aktaran bisnis.com). SPCX ticker (nasdaq.com, euronews.com).
