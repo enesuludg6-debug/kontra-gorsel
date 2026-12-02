@@ -1,29 +1,6 @@
 [
 {
 "jargon": {
-"prim": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "düşüş gelmedi spy cuma",
-"rekor": 0,
-"k89": [
-"katalizor",
-"esik"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-o-rakam",
-"kalip": "G",
-"tur": "AKIS",
-"zaman": "28.11 21:48",
-"gun": "28.11",
-"uzunluk": 628,
-"metin": "$SPY'da 24 Kasım sabahı düşüşe yaklaşık 470 bin dolarlık bahis açıldı.\n\nKontrat 27 Kasım vadeli 694 put, yani endeks fonu 694 doların altına inerse para kazandıran bir sigorta. Alıcı 2.180 kontratı satıcının istediği fiyattan (ask), ortalama 2,15 dolardan topladı. Bu fiyat, piyasanın 3 günde %3'lük bir düşüşe hâlâ ciddi ihtimal verdiğini gösteriyordu.\n\nDüşüş gelmedi. $SPY cuma günü 728 dolardan kapattı ve put vadeyi 0,01 dolardan bitirdi. Bu boyutta prim çoğu zaman bir portföyün sigortası oluyor. O yüzden tek bir akıştan yön çıkarmayı doğru bulmuyorum, ama hangi tarafa ne kadar para aktığını her gün buradan paylaşacağım."
-},
-{
-"jargon": {
 "katalizör": 1,
 "pozisyonlanma": 1,
 "izleme kapanışı": 1
@@ -1260,5 +1237,25 @@
 "gun": "02.12",
 "uzunluk": 451,
 "metin": "$AI 2. ÇEYREK BİLANÇOSU\nEkim 2026 çeyreği, mali 2027 2. çeyrek\n\n• Gelir 53,2 milyon $, yıllık -%29\n• Hisse başı zarar -0,17 $ vs Bkl. ~-0,22 $\n• Abonelik geliri 50,7 milyon $, toplamın %95'i\n\n3. Çeyrek Rehberi\n• Gelir 47-57 milyon $\n• Yıllık rehber geri çekildi\n\nŞirket yeni C3 Code modeline geçiyor ve yılın nereye gideceğini söylemiyor. Bu belirsizlikte asıl görmek istediğim şey ödeme yapan müşteri sayısı, o açıklanmadan dönüşüm başladı demek zor."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "1 milyon üstü harcayan",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-ticker",
+"kalip": "-",
+"tur": "BILANCO-DUSUNCE",
+"zaman": "03.12 00:32",
+"gun": "02.12",
+"uzunluk": 332,
+"metin": "$SNOW kârda beklentinin biraz altında kaldı ama büyüme beklentinin çok üstünde. Ürün geliri büyümesi dört çeyrektir hızlanıyor, bu çeyrek %45.\n\n4. çeyrek ürün geliri rehberi 1,719-1,724 milyar $. Piyasa 1,70 milyar $ civarı bekliyordu.\n\n1 milyon $ üstü harcayan müşteri 906'ya çıktı. Tek eksi, ürün brüt marjı yıllık 3,3 puan düştü."
 }
 ]

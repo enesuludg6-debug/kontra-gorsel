@@ -435,3 +435,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 00:20 | SONDAKIKA | NBIS Jane Street 13G %5,8 | logo-tek | 6b108b76a531cfd3a0c96501 |
 | 03.12 | 00:32 | BILANCO-NEDEN | CRM-neden--10 | logo-tek | 6b108e24a531cfd3a0cac8aa |
 | 03.12 | 00:32 | BILANCO-RAKAM | AI-2Ç-sonuç | logo-tek | 6b108e43801c4f3cc4148da5 |
+| 03.12 | 00:32 | BILANCO-DUSUNCE | SNOW-düşünce | logo-tek | 6b108e6a801c4f3cc4149cb8 |
