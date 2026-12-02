@@ -930,3 +930,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:45 (02.12) AUTO (CAGRI): alinti_crdo1_0212.jpg (alinti) - 10:45 (02.12) CAGRI: CRDO 2028 rehber yok gigawatt Buffer 6b0fc9889d8ac2ded1713c41. Son 3 duzen: korku-kart, 9), alinti.
 - 10:57 (02.12) AUTO (MEVSIMSELLIK): 20261202_aralik_mevsim2.jpg (tablo) - 10:57 (02.12) MEVSIMSELLIK: Aralık mevsimsellik Buffer 6b0fcf5188d9be09f5d32cba. Son 3 duzen: 9), alinti, tablo.
 - 11:03 (02.12) AUTO (CAGRI): alinti_mrvl1_0212.jpg (alinti) - 11:03 (02.12) CAGRI: MRVL FY28 22 Mr LITE Buffer 6b0fc988587c7033f5a58135. Son 3 duzen: alinti, tablo, alinti.
+- 11:12 (02.12) AUTO (GUNUN-BASLIKLARI): baslik_crm_snow_0212.jpg (logo_yan) - 11:12 (02.12) GUNUN-BASLIKLARI: Vadeliler CRM SNOW beklenen hareket Buffer 6b0fd04c1d00db06e0244d6c. Son 3 duzen: tablo, alinti, logo_yan.

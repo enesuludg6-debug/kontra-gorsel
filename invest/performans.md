@@ -400,3 +400,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 10:45 | CAGRI | CRDO 2028 rehber yok gigawatt | alinti | 6b0fc9889d8ac2ded1713c41 |
 | 02.12 | 10:57 | MEVSIMSELLIK | Aralık mevsimsellik | tablo | 6b0fcf5188d9be09f5d32cba |
 | 02.12 | 11:03 | CAGRI | MRVL FY28 22 Mr LITE | alinti | 6b0fc988587c7033f5a58135 |
+| 02.12 | 11:12 | GUNUN-BASLIKLARI | Vadeliler CRM SNOW beklenen hareket | logo_yan | 6b0fd04c1d00db06e0244d6c |
