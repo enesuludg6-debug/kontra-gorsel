@@ -416,3 +416,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 16:12 | VERI-KORELASYON | QQQ-TLT korelasyon -0,19 | cizgi | 6b10195125f3f2f3dc97573e |
 | 02.12 | 17:18 | AKIS | SNDK Şubat 105C OI 914->20.120 | akis-kart | 6b1028a267b1ec920283235e |
 | 02.12 | 17:54 | ENES-HABER | Terafab 100 EUV ASML 40 Mr | logo_yan | 6b10310960a27615f9346049 |
+| 02.12 | 18:48 | SONDAKIKA | ALAB -12 MRVL UALink yorumu | kart6-app | 6b103dbaf5d48b7418a311ec |
