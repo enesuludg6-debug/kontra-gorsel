@@ -427,3 +427,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 23:15 | BEKLENTI | SNOW bilanço beklentisi 02.12 | logo | 6b1075ccacc99cdd412c8b45 |
 | 02.12 | 23:30 | BEKLENTI | NTSK-AI bilanço beklentisi 02.12 | logo | 6b1075cd68e736b820bb1920 |
 | 02.12 | 23:42 | AKIS | Teknoloji net akış call +14,6 put -81 | kart5-tablo | 6b107b83c2c213081ee81a0f |
+| 03.12 | 00:12 | BILANCO-RAKAM | snowr 03.12 Enes rakamları + 2. kaynak | logo-tek | 6b1089b8a531cfd3a0c88767 |

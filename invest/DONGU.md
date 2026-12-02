@@ -976,3 +976,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 02.12 22:50 Enes: eski E oturumunu kendisi durduracak. F: 00:12 sonuç (çift kontrollü) + 03.12 10:45 çağrı kuruldu.
 - 02.12 22:53 HPQ uzun tez: Enes 'atma, kendime isteğim' -> ATILMADI. taslak alt_veri/taslak_hpq_tez_0212.txt yalnız Enes için. Not: kapı GEÇTİ sırasında tekrar_kontrol kaydet çalıştı; bu metin atılmadı, HPQ tekrar uyarısı çıkarsa bu kaydı dikkate alma.
 - 23:42 (02.12) AUTO (AKIS): tech_netakis_0212.jpg (kart5-tablo) - TUR-0212-2310 NETAKIS (UW sector tide, tek kaynak civarı); bilanço beklentileri E oturumundan; sonraki tur 03.12 11:15 Buffer 6b107b83c2c213081ee81a0f. Son 3 duzen: logo, logo, kart5-tablo.
+- 00:12 (03.12) AUTO (BILANCO-RAKAM): logo_snow_orj_0212b.jpg (logo-tek) - Enes'in yapıştırdığı Shay rakamları + stocknow/rallies/wiseek/businesswire teyidi Buffer 6b1089b8a531cfd3a0c88767. Son 3 duzen: logo, kart5-tablo, logo-tek.
