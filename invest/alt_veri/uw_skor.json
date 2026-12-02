@@ -1,1 +1,97 @@
-[]
+[
+ {
+  "g": "2026-12-02T10:22",
+  "t": "BE",
+  "puan": 4.0,
+  "kalem": {
+   "akis": 1.5,
+   "piyasa": 0.5,
+   "analist": 0,
+   "aciga": 0,
+   "temel": 0
+  },
+  "ham": {
+   "akis": 62,
+   "temel": 1,
+   "analist": 0.5,
+   "aciga": 7.3,
+   "piyasa": 0.5
+  }
+ },
+ {
+  "g": "2026-12-02T10:22",
+  "t": "CBRS",
+  "puan": 1.0,
+  "kalem": {
+   "akis": 0,
+   "piyasa": 0.5,
+   "analist": 0.5,
+   "aciga": -0.5,
+   "temel": 0
+  },
+  "ham": {
+   "akis": 50,
+   "temel": 1,
+   "analist": 1,
+   "aciga": 15.6,
+   "piyasa": 0.5
+  }
+ },
+ {
+  "g": "2026-12-02T10:22",
+  "t": "COHR",
+  "puan": 1.0,
+  "kalem": {
+   "akis": 0,
+   "piyasa": 0.5,
+   "analist": 0,
+   "aciga": 0,
+   "temel": 0
+  },
+  "ham": {
+   "akis": 42,
+   "temel": 1,
+   "analist": 0.5,
+   "aciga": 5.9,
+   "piyasa": 0.5
+  }
+ },
+ {
+  "g": "2026-12-02T10:22",
+  "t": "RKLB",
+  "puan": 4.0,
+  "kalem": {
+   "akis": 1.5,
+   "piyasa": 0.5,
+   "analist": 0,
+   "aciga": 0,
+   "temel": 0
+  },
+  "ham": {
+   "akis": 65,
+   "temel": 0,
+   "analist": 0.5,
+   "aciga": 7.4,
+   "piyasa": 0.5
+  }
+ },
+ {
+  "g": "2026-12-02T10:22",
+  "t": "TSLA",
+  "puan": 0,
+  "kalem": {
+   "akis": 0,
+   "piyasa": 0.5,
+   "analist": -0.5,
+   "aciga": 0,
+   "temel": 0
+  },
+  "ham": {
+   "akis": 50,
+   "temel": 0,
+   "analist": -0.5,
+   "aciga": 2.2,
+   "piyasa": 0.5
+  }
+ }
+]
