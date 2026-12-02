@@ -314,3 +314,18 @@
 - 1 milyon $ üstü müşteri 906, yıllık +%32 (stocktitan.net + tipranks.com)
 - düz. ürün brüt marjı %72,6, yıllık -3,3 puan (panabee.com; stocktitan 73,5 farklı tanım -> tweette yok)
 - dört çeyrektir hızlanma (stocktitan CEO alıntısı + fazen.markets)
+
+## 03.12 00:45 EK DUYURU $SNOW CFO (kural 176)
+- Brad Floering CFO, 1.12.2026'dan geçerli; 2017'den beri şirkette; Brian Robins kişisel sebeplerle ayrıldı: sec.gov 8-K Ex.99.1 (snowflake 02.12) + benzinga.com 'Snowflake Stock Soars on Q3 Earnings, New CFO'
+- Mart 2026 CRO değişikliği (Beaulier, Gannon ayrıldı): sec.gov 8-K 31.03.2026 + snowflake.com basın
+- SNOW seans sonrası +%10,69 (330,55 $): benzinga.com; X @naren00 'up 10% after market'; mlq.ai MarketWatch 'rose after hours'
+
+## 03.12 00:45 EK DUYURU $NTSK CFO + AWS (kural 176)
+- Greg Kitchener CFO, 02.12.2026 geçerli; finans SVP, ~7 yıldır şirkette; Drew Del Matto emekli, mali 2027 sonuna kadar danışman: stocktitan.net (GlobeNewswire bülteni) + netskope.com Q1 bülteni (Haziran'da emeklilik niyeti) + investors.netskope.com 8-K 03.06.2026
+- AWS iş birliği genişledi (AWS Cloud WAN üzerinde SSE): stocktitan.net + blockonomi.com
+
+## 03.12 00:45 TOPLU SONUÇ 02.12
+- SNOW gelir 1,74 / Bkl 1,65; rehber 6,232 (önce 6,07): stocktitan.net Business Wire + @wallstengine
+- CRM 11,63 / 11,46; Q4 rehber altı; AH -%10: önceki bloklar
+- NTSK 233,3 / 228,3; yıllık 899-901 (önce 888-892): önceki blok + perplexity.ai
+- AI 53,2 / 53,08; yıllık rehber geri çekildi: rallies.ai + sec.gov 8-K Ex.99.1 + tokenpost.com
