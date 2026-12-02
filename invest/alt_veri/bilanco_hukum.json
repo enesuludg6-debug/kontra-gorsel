@@ -10,5 +10,14 @@
   "hisse": "%-7.0",
   "not": "Şirket iyi, hisse düştü: sebep BEKLENTİ/FİYAT. 'Beğenmedim' YAZILMAZ; 'iş sağlam, sorun beklentide' çerçevesi.",
   "tarih": "2026-12-02"
+ },
+ "CRM": {
+  "gelir": "hafif üstünde (%+1.5)",
+  "eps": "net üstünde (%+20.0)",
+  "rehber": "orta nokta 12.215 vs tahmin 12.34: hafif altında (%-1.0)",
+  "sirket_hukmu": "karışık",
+  "puan": 0,
+  "hisse": "%-10.0",
+  "tarih": "2026-12-03"
  }
 }

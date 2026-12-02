@@ -286,3 +286,26 @@
 - Jane Street Group 14.947.676 NBIS A hissesi, %5,8, pasif 13G (13d-1(c)), olay tarihi 25.11.2026; Jane Street Capital 11.933.069 (sec.gov primary_doc + Enes metni 14,9M %5,8 / 11,9M %4,6)
 - benzer 13G'ler: IREN %6,5 (ad-hoc-news.de, 19.11), WULF %5,9 (disruptionbanking.com, 27.11)
 - Jane Street piyasa yapıcı (wikipedia); 13G pasif, kontrol niyeti yok
+
+## 03.12 00:32 CRM NEDEN (seans sonrası)
+- seans sonrası -%10 (cnbc.com + myallies.com + marketspeaker.com; investing.com ~%9)
+- 4Ç gelir rehberi 12,14-12,29 vs Bkl. 12,34 milyar $ (cnbc.com LSEG + investing.com)
+- 4Ç EPS rehberi 3,39-3,41 vs Bkl. 3,55 $ (cnbc.com + marketspeaker.com)
+- 4Ç cRPO büyüme rehberi %9 vs Bkl. ~%11 (cnbc.com StreetAccount, tek -> ~)
+- serbest nakit akışı 1,47 milyar $ vs Bkl. 1,94 milyar $ (myallies.com), yıllık -%33 (marketspeaker.com)
+- 3Ç gelirde Informatica katkısı 470 milyon $ (investing.com)
+- 25 milyar $ hızlandırılmış geri alım tamamlandı, hisse sayısı %14 azaldı (sec.gov 8-K) ; kur etkisi -50 milyon $ (cnbc.com)
+## 03.12 00:32 AI 2Ç FY27 SONUÇ
+- gelir 53,2 milyon $, yıllık -%29 (önceki 75,1) (sec.gov 8-K + ir.c3.ai + fazen.markets)
+- gelir Bkl. 54,7 milyon $ (el-fondo.com) / 53,2 (equibles) -> belirsiz, vs Bkl yazma
+- düz. hisse başı zarar -0,17 $ vs Bkl. -0,22 $ (el-fondo, tek -> ~)
+- yıllık rehber geri çekildi (eski 210-240 milyon $) (panabee.com + stocktitan.net + fazen)
+- 3Ç gelir rehberi 47-57 milyon $ (panabee + stocktitan)
+- abonelik geliri 50,7 milyon $, gelirin %95'i (sec.gov + ir.c3.ai)
+## 03.12 00:33 UZMAN-TARAMA $AI
+- transkript: bülten (ir.c3.ai, sec.gov) gelir 53,2 milyon $ rehber içinde, C3 Code dönüşümü tamam
+- manşet: gelir yıllık -%29, yıllık rehber geri çekildi (panabee.com, fazen.markets)
+- iyimser: zarar beklentiden az (el-fondo.com), abonelik payı %95, C3 Code ayda 1.000 $'dan başlıyor (stocktitan.net)
+- kötümser: rehber yok, hisse bazlı ücret gelirin %105'i (panabee.com)
+- ikinci derece: kurumsal yapay zeka uygulama yazılımında rekabet; PLTR gibi rakiplerle ayrışma
+- kaynaklar: sec.gov, panabee.com, stocktitan.net, el-fondo.com, fazen.markets
