@@ -1,8 +1,23 @@
 {
  "gun": "2026-12-02",
- "guncelleme": "02.12 21:57",
- "sistem_tweet": 30,
- "zamanli": [],
+ "guncelleme": "02.12 23:10",
+ "sistem_tweet": 31,
+ "zamanli": [
+  {
+   "saat": "23:15",
+   "tur": "BEKLENTI",
+   "konu": "SNOW bilanço beklentisi 02.12",
+   "duzen": "logo",
+   "durum": "zamanlı"
+  },
+  {
+   "saat": "23:30",
+   "tur": "BEKLENTI",
+   "konu": "NTSK-AI bilanço beklentisi 02.12",
+   "duzen": "logo",
+   "durum": "zamanlı"
+  }
+ ],
  "bugun": [
   {
    "saat": "07:21",
@@ -213,11 +228,33 @@
    "konu": "TrendForce NAND kontrat 4Q27 -20-25  SNDK CEO köprüsü",
    "duzen": "kartsiz",
    "durum": "atıldı"
+  },
+  {
+   "saat": "23:00",
+   "tur": "BEKLENTI",
+   "konu": "CRM bilanço beklentisi 02.12",
+   "duzen": "logo",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "23:15",
+   "tur": "BEKLENTI",
+   "konu": "SNOW bilanço beklentisi 02.12",
+   "duzen": "logo",
+   "durum": "zamanlı"
+  },
+  {
+   "saat": "23:30",
+   "tur": "BEKLENTI",
+   "konu": "NTSK-AI bilanço beklentisi 02.12",
+   "duzen": "logo",
+   "durum": "zamanlı"
   }
  ],
  "turler": [
   "AKIS",
   "ANMA",
+  "BEKLENTI",
   "CAGRI",
   "EGITICI",
   "ENES-HABER",
@@ -234,11 +271,11 @@
   "VERI-KREDI"
  ],
  "duzenler_son5": [
-  "iren-aylik-log",
   "kartsiz",
-  "alinti-kart",
   "kartsiz",
-  "kartsiz"
+  "logo",
+  "logo",
+  "logo"
  ],
  "acik_hatalar": []
 }
