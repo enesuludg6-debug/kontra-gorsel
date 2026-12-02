@@ -411,3 +411,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 13:27 | CAGRI | MDB Agent Engine Firebolt CEO | logo | 6b0fc98eed720a9923e4addb |
 | 02.12 | 12:19 | VERI-KREDI | HY primi 3,77->3,60 | cizgi | 6b0fe29c6a3cd0dbebc518eb |
 | 02.12 | 13:32 | UZUN | NDX TA uzun: trend kırıldı, eşik 28.100 | mum_beyaz | 6b0ff3aa8d0b249d43c0350b |
+| 02.12 | 13:49 | CAGRI | MRVL capex varsayımı yanlış okunuyor, optik TAM | alinti | 6b0ff7cb2237210278fc4fa0 |
