@@ -116,3 +116,6 @@
 - iyimser: Eylül 2026 Vultr 1,2 Mr $ ilk Helios siparişi (@wallstengine, hpe.com); FY27 ağ büyümesi yüzde onların sonu-20'lerin başı, faaliyet marjı yüzde 20'lerin ortası-üstü (@The_AI_Investor özet), Juniper sinerjisi 800 Mn $ (@wallstengine). Raf başına 72 MI455X, scale-up anahtarı HPE Juniper (Broadcom Tomahawk 6 ile; @ogawa_tter, @MikeLongTerm).
 - kötümser: Helion 2027 Q2, gelir uzak; AI sunucu marjı düşük ve bellek maliyetleri yüksek (HPE Q1 FY26 transkript); Supermicro/Dell rekabeti (@chinoalemano: SMCI de Helios ortağı).
 - ikinci derece: $AVGO (Tomahawk 6 anahtar çipi), $SMCI (rakip Helios OEM), $AMD EPYC'in ajan iş yükü için ayrı raf (Helion) yeni CPU talebi.
+
+## 02.12 16:12 Korelasyon (VERI-KORELASYON)
+- QQQ-TLT 60g korelasyon 01.12: -0,19; 1 ay önce -0,08; 5 yıl aralığı -0,30..+0,54 (Yahoo, veri_icerik2.py). 10Y ^TNX 5,054 (+13 bp) Yahoo tur_basi 02.12.

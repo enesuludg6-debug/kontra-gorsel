@@ -294,7 +294,12 @@ def cizgi_pro(kicker, baslik, alt, seri, olaylar, sonuc, kaynak, out, kahraman=N
 
 AYLAR = ["", "Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"]
 def _tr_eksen(ax):
-    ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: AYLAR[mdates.num2date(v).month]))
+    lo, hi = ax.get_xlim()
+    if hi - lo > 300:  # uzun seri: 3 ayda bir etiket + yıl (02.12 korelasyon kartında ay etiketleri üst üste bindi)
+        ax.xaxis.set_major_locator(mdates.MonthLocator(bymonth=(1, 4, 7, 10)))
+        ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{AYLAR[mdates.num2date(v).month]} {mdates.num2date(v).year % 100:02d}"))
+    else:
+        ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: AYLAR[mdates.num2date(v).month]))
     ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: _sayi(v) if abs(v) >= 1000 else (f"{v:.0f}" if v == int(v) else f"{v:.1f}".replace(".", ","))))
 
 def _ayir(ys, aralik):
