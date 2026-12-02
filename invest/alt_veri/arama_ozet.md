@@ -329,3 +329,6 @@
 - CRM 11,63 / 11,46; Q4 rehber altı; AH -%10: önceki bloklar
 - NTSK 233,3 / 228,3; yıllık 899-901 (önce 888-892): önceki blok + perplexity.ai
 - AI 53,2 / 53,08; yıllık rehber geri çekildi: rallies.ai + sec.gov 8-K Ex.99.1 + tokenpost.com
+REHBER-YON $CRM: yillik=yukari ceyrek=altinda  (yıllık 46,1-46,4 -> 46,25-46,40: salesforce.com Q2 bülteni + 02.12 bülteni)
+REHBER-YON $SNOW: yillik=yukari ceyrek=ustunde
+REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
