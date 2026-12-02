@@ -4,25 +4,6 @@
 "tarih": [],
 "terim": [],
 "acilis": "iddia",
-"kapanis": "yönü pazartesi nin tam",
-"rekor": 0,
-"k89": [
-"esik"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-satir-k-cerceve",
-"kalip": "F",
-"tur": "SONUC",
-"zaman": "28.11 11:11",
-"gun": "28.11",
-"uzunluk": 304
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
 "kapanis": "aralık zirvesinden gelen çizgi",
 "rekor": 0,
 "k89": [
@@ -1268,5 +1249,25 @@
 "gun": "02.12",
 "uzunluk": 469,
 "metin": "$SNDK'da büyük para 2027 için yükseliş tarafına yerleşiyor gibi.\n\nŞubat vadeli 105 dolarlık call'larda açık pozisyon bir günde 914'ten 20.120'ye çıktı. Toplam 23 milyon dolar civarı. En büyük parça tek bir 15.000 kontratlık blok, yönü net değil.\n\nAynı gün Nisan vadeli 118,75 dolarlık call'lara 2,5 milyon dolarlık alım geldi. İki vade de 4 Şubat bilançosunu kapsıyor.\n\nAçık pozisyon 20 kat arttı. Yani yeni pozisyon açılmış. Hepsi bilançodaki NAND fiyatlarına dayanır."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [
+"sipariş defteri"
+],
+"acilis": "normal",
+"kapanis": "euv makinesini dünyada tek",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "4p-duz-o-ticker",
+"kalip": "D",
+"tur": "ENES-HABER",
+"zaman": "02.12 17:54",
+"gun": "02.12",
+"uzunluk": 645,
+"metin": "$SPCX ve $TSLA'nın ortak çip fabrikası Terafab'ın, 2030'a kadar 100'e yakın EUV makinesine ihtiyaç duyabileceğini $ASML'ye bildirdiği söyleniyor.\n\nBu, $ASML'nin tahminlerinde henüz olmayan 40 milyar dolar civarı potansiyel sipariş demek. $ASML'nin 2026 satış hedefi 36-40 milyar euro, yani neredeyse bir yıllık gelir.\n\nHaber teyitli değil ama arka planı tutarlı. $ASML CEO'su Musk'la doğrudan görüştüğünü doğruladı. Terafab'ın ilk EUV makinesini 2027 ortasında alacağı konuşuluyor.\n\nEUV makinesini dünyada tek yapan şirket $ASML. Terafab planın yarısını bile gerçekleştirse $ASML'nin sipariş defteri 2030'a kadar dolu kalır, ben buna inanıyorum."
 }
 ]
