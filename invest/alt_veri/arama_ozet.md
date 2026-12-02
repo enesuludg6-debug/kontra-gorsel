@@ -224,3 +224,42 @@
 
 ## 02.12 23:13 NETAKIS teknoloji (UW get_market_sector_tide Technology, 20:11Z kümülatif)
 - net call primi +14,6 milyon $ ; net put primi -81,0 milyon $ (UW, tek kaynak -> civarı)
+
+## 03.12 00:13 SNOW 3Ç FY27 SONUÇ
+- gelir 1,74 milyar $ vs Bkl. 1,65 milyar $ (Shay Boloor via Enes + stocknow.ai/Newsquawk + wiseek.ai 8-K) ; yıllık +%43 (wiseek)
+- düz. hisse başı kâr 0,57 $ vs Bkl. 0,60 $ (Shay + Newsquawk)
+- faaliyet kârı 288 milyon $ vs Bkl. 259 milyon $ (Newsquawk 288,2 / 258,8; tek -> civarı)
+- ürün geliri 1,68 milyar $ yıllık +%45 (wiseek 8-K); rehber 1,588-1,593 -> üst ucun ~90 milyon $ üstü (1,68-1,593=0,087 hesap); Q2 büyüme %37 (yahoo/zacks)
+- FY27 ürün geliri rehberi ~6,23 milyar $ (önceki 6,07) (wiseek 8-K, tek -> ~); büyüme %39 vs Bkl. %36 (Shay)
+- RPO 9,6 milyar $ +%21 (Shay, tek) ; NRR %129 (Shay, tek) -> tweette yok
+- Microsoft ile Azure'a ~5 yılda milyarlarca $ harcama taahhüdü genişletildi (Newsquawk)
+
+## 03.12 00:13 UZMAN-TARAMA $SNOW
+- transkript: bülten (wiseek.ai 8-K özeti) ürün geliri +%45, yıllık rehber 6,07'den ~6,23'e; çağrı 01:00'de, ayrıntı sabah 10:45 görevinde
+- manşet: gelir ve ürün geliri büyük aştı, düzeltilmiş EPS 0,57 ile beklentinin altında; manşet 'EPS kaçırdı' diye okunabilir ama faaliyet kârı beklentiyi aştı (Newsquawk)
+- iyimser: büyüme %37'den %45'e hızlandı, yıllık rehber yükseldi, Microsoft Azure taahhüdü (stocknow.ai, wiseek.ai)
+- kötümser: RPO büyümesi %21'e yavaşladı (@StockSavvyShay), EPS beklenti altı, serbest nakit akışı 182 milyon $ ile beklenti altı (@StockSavvyShay)
+- ikinci derece: yapay zeka iş yükleri tüketim yazılımına hızla akıyor; MDB/DDOG gibi tüketim bazlı isimler için olumlu sinyal; Microsoft Azure harcaması bulut capex'ine katkı
+- kaynaklar: stocknow.ai, wiseek.ai, @StockSavvyShay, yahoo.com
+
+## 03.12 00:16 CRM 3Ç FY27 SONUÇ
+- gelir 11,63 milyar $ yıllık +%13 (rallies.ai + Shay via Enes); Bkl. 11,46 milyar $ (Newsquawk + Shay)
+- düz. hisse başı kâr 4,14 $ vs Bkl. 3,45 $ (Newsquawk/stocknow.ai + Shay)
+- cRPO 33,6 milyar $ +%14 (rallies.ai + Shay); RPO 65,3 milyar $ +%10 (Shay, tek)
+- 4Ç rehber gelir 12,14-12,29 milyar $ (rallies.ai); Shay 12,2 vs Bkl 12,4 ama stocknow 'aralık üst ucu konsensüse ulaşıyor' -> beklenti belirsiz, vs Bkl yazma
+- 4Ç rehber düz. EPS 3,40 vs Bkl. 3,56 (Shay; stocknow 'beklentinin altında' -> 2 kaynak yön)
+- yıllık gelir rehberi 46,25-46,40 milyar $ (önceki 46,1-46,4) (rallies.ai + önceki rehber sqmagazine)
+- faaliyet nakit akışı -%29 1,63 milyar $ (rallies.ai, tek)
+
+## 03.12 00:16 UZMAN-TARAMA $CRM
+- transkript: bülten özeti (rallies.ai) gelir +%13, cRPO +%14, yıllık rehber alt ucu yükseldi; çağrı 01:00, ayrıntı 10:45 görevinde
+- manşet: EPS 4,14 vs 3,45 büyük aşım; geçen çeyrekte de EPS'yi yatırım geliri şişirmişti, bu sefer kaynağı çağrıda netleşecek
+- iyimser: gelir ve cRPO beklentinin üstünde, yıllık rehber yükseldi (stocknow.ai, rallies.ai)
+- kötümser: 4. çeyrek EPS rehberi beklenti altı, organik büyüme ~%6 civarı (myallies preview), faaliyet nakit akışı -%29 (rallies.ai)
+- ikinci derece: Agentforce ARR ve Informatica katkısı yazılım sektöründe 'yapay zeka koltuk yer mi' tartışmasını etkiler (@StockSavvyShay notları)
+- kaynaklar: stocknow.ai, rallies.ai, @StockSavvyShay, myallies.com
+
+## 03.12 00:18 SNOW-MSFT Azure
+- SNOW Azure'a ~5 yılda milyarlarca $ altyapı taahhüdü, önceki 5 yıllık taahhüt 1 milyar $ (businesswire via financialcontent.com + stocktitan.net)
+- Copilot/Foundry entegrasyonu, 20 Azure bölgesi (stocktitan)
+- AWS Marketplace yıllık işlem 3 milyar $ üstü; Oracle OCI'da birinci taraf hizmet (stocktitan bülten)
