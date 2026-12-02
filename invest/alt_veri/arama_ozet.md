@@ -281,3 +281,8 @@
 - Salesforce + OpenAI 'ChatGPTforce': Salesforce CRM doğrudan ChatGPT içine; ChatGPT haftalık 1,2 milyar kullanıcı (salesforce.com bülten + stocktitan.net/BusinessWire)
 - sesle kayıt güncelleme, OpenAI dots ajanları canlı Salesforce verisiyle; Data 360 ile ChatGPT reklam hedeflemesi (aiparabellum.com + Enes metni)
 - Salesforce tüm geliştirici ve çalışanlarına ChatGPT Enterprise + Codex; Slack sesli etkileşim GPT modelleri (Enes metni, bülten)
+
+## 03.12 00:21 NBIS Jane Street 13G
+- Jane Street Group 14.947.676 NBIS A hissesi, %5,8, pasif 13G (13d-1(c)), olay tarihi 25.11.2026; Jane Street Capital 11.933.069 (sec.gov primary_doc + Enes metni 14,9M %5,8 / 11,9M %4,6)
+- benzer 13G'ler: IREN %6,5 (ad-hoc-news.de, 19.11), WULF %5,9 (disruptionbanking.com, 27.11)
+- Jane Street piyasa yapıcı (wikipedia); 13G pasif, kontrol niyeti yok
