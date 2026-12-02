@@ -221,3 +221,6 @@
 - ikinci derece: NAND/DRAM kontrat fiyatları 2Ç27'den düşerse (trendforce.com) en çok fayda gören bellek alıcıları HPQ/DELL gibi PC üreticileri; opsiyonda Eylül27 32C alımları var (unusualwhales.com)
 - kaynaklar: sec.gov, briefing.com, 247wallst.com, seekingalpha.com, trendforce.com, unusualwhales.com
 - HPQ FY26 hisse geri alımı 1,2 milyar $, temettü 1,1 milyar $; yıl sonu brüt nakit 4,4 milyar $ (sec.gov 8-K)
+
+## 02.12 23:13 NETAKIS teknoloji (UW get_market_sector_tide Technology, 20:11Z kümülatif)
+- net call primi +14,6 milyon $ ; net put primi -81,0 milyon $ (UW, tek kaynak -> civarı)
