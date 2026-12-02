@@ -148,3 +148,10 @@
 - Ara 2022 dip 1,02; Eki-Kas 2025 tepe 74,15/76,87; May-Haz 2026 68,13/70,71; Mar 2026 dip 30,76, Tem 28,93; Kas 2026 dip 11,34 kapanış 14,89; şu an ~16,1
 - log %38,2 geri çekilme 14,8 (1,02-76,87); ölçülen hedef log 29,5^2/72,5 ~12; destek çizgisi (1,02 - Nis25 5,12) şimdi ~16,2; aylık RSI 44
 - IREN açığa satış: Tapeboard 05.11.2026 %24,5 float; Benzinga sentiment %21,3 -> "%21-25 civarı"
+
+## 02.12 21:36 HPQ akış (UW)
+- HPQ 24.11 kapanış 27,94 -> 25.11 31,15 (+%11,5); bugün 31,22 (UW ohlc)
+- 10.11 Ocak27 28P 15.000 kontrat ask, floor, açılış, prim 3,6 milyon $ (UW flow alert)
+- 24.11 Eylül27 32C ask tarafı ~340K+314K+47K = ~0,7 milyon $, hisse 28,2-28,5 (UW)
+- EPS 0,83 vs beklenti 0,736 (UW earnings)
+- yönetici açık piyasa alımı yok (UW insider; F/S/10b5-1 satışlar)
