@@ -9,6 +9,7 @@ TZ = ZoneInfo("Europe/Istanbul")
 # anahtar: (ad, tur, saat, ek)  tur: gunluk | hafta_ici | seans_ertesi(Sal-Cmt) | haftalik(gun 0=Pzt..6=Paz) | ay_ilk7 | yillik([(ay,gun),...])
 G = {
  "sabah":       ("Sabit: sabah kontrolü 09:00", "gunluk", "09:00", None),
+ "olaylar":     ("Sabit: günün olayları 10:30", "hafta_ici", "10:30", None),  # kural 166 (Enes 02.12 10:32)
  "keylevels":   ("Sabit: key levels 10:30", "hafta_ici", "11:00", None),  # kural 42: tweet penceresi 11:00
  "radar":       ("Sabit: içeriden alım radarı 14:20", "hafta_ici", "14:20", None),
  "haftalikozet":("Sabit: haftalık özet Cmt 10:55", "haftalik", "10:55", 5),
