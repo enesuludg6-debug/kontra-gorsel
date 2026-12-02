@@ -430,3 +430,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 00:12 | BILANCO-RAKAM | snowr 03.12 Enes rakamları + 2. kaynak | logo-tek | 6b1089b8a531cfd3a0c88767 |
 | 03.12 | 00:18 | BILANCO-RAKAM | crmr 03.12 Enes rakamları + 2. kaynak | logo-tek | 6b1089cea531cfd3a0c892b5 |
 | 03.12 | 00:23 | ENES-HABER | sm 03.12 Enes rakamları + 2. kaynak | logo-yan | 6b1089f4801c4f3cc4125c48 |
+| 03.12 | 00:28 | BILANCO-RAKAM | NTSK 3Ç sonuç | logo-tek | 6b108a2ca531cfd3a0c8b564 |
