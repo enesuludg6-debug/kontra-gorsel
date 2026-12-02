@@ -83,3 +83,6 @@
 - GTLB: kötümser tez net retention düşüşü/yavaşlama (X Finsee Q1-Q2); gelir +%20,2 (SEC 8-K).
 - MDB: Atlas %29'da "takıldı" (Longbridge, Futu) vs "istikrarlı/dayanıklı" (X Finsee); Desai'nin Meta'ya gitmesi kırmızı bayrak (X StockMarketNerd, SEC 8-K).
 - CRDO: ilk 4 müşteri gelirin %84'ü (Seeking Alpha X, TIKR); optik karışımı brüt marjı sulandırır ama mutlak kâr sağlıklı (X Jeff Pu, Nasdaq/MarketBeat).
+
+## 02.12 10:58 Aralık mevsimselliği
+- S&P 500 Aralık 1950'den beri ~%74-75 artı (Nationwide, LPL/Fortune, StoneX); ort ~%1,5-1,6 (Stock Trader's Almanac via Yahoo, LPL/Benzinga). Nasdaq ort %1,6 (Almanac via Yahoo). İkinci yarı daha güçlü (LPL, Schaeffer's).
