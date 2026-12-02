@@ -143,5 +143,10 @@
   "ad": "İş: Bilanço sonuçları 02.12 (çift kontrol)",
   "at": "2026-12-03T00:12:00[Europe/Istanbul]",
   "mesaj": "HESAP=F. SONUÇ CRM SNOW NTSK AI (tam mesaj trig_01PgaqKVN3TqUHMTpqCYhepL)"
+ },
+ {
+  "ad": "Otomatik paylaşım turu",
+  "at": "2026-12-03T11:15:00[Europe/Istanbul]",
+  "mesaj": "tur"
  }
 ]
