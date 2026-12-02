@@ -57,7 +57,7 @@ def kredi(a):
     print(f"Yüksek getirili tahvil primi {son.t}: %{son.v:.2f} | 1 hafta önce %{h.v:.2f} ({(son.v - h.v) * 100:+.0f} baz puan) | kayıt aralığı %{x.v.min():.2f}-%{x.v.max():.2f} ({len(x)} gün)")
     print("okuma: " + ("kredi stresi YÜKSEK (>%5)" if son.v > 5 else "gerilim var ama panik yok (%4-5)" if son.v > 4 else "kredi piyasası sakin (<%4): hisse satışı tahvile sıçramamış"))
     if arg(a, "--kart"):
-        kart_cizgi(arg(a, "--kart"), "Piyasa nabzı • Kredi", f"Yüksek getirili tahvil primi %{son.v:.2f}".replace(".", ","), "ABD yüksek getirili tahvil getirisi eksi hazine, yüzde puan",
+        kart_cizgi(arg(a, "--kart"), "Piyasa nabzı • Kredi", f"Yüksek getirili tahvil primi %{son.v:.2f}".replace(".", ","), "Hazineye göre ek getiri, yüzde puan",
                    list(zip(x.t.tail(120), x.v.tail(120))), f"Bir haftada {(son.v - h.v) * 100:+.0f} baz puan".replace("-", "−"), "ICE BofA / FRED (St. Louis Fed)")
 
 def genislik(a):

@@ -91,3 +91,6 @@
 - Vadeliler: NQ -%0,76/-%0,9, ES -%0,28/-%0,34 (Benzinga, SquawkNews). Dün 3. üst üste yükseliş (Investing).
 - Opsiyon beklenen hareket: CRM 16,66 $ / 195,95 = %8,5; SNOW 34,29 / 304,5 = %11,3 (UW get_upcoming_earnings) — tek kaynak, 'civarı'.
 - OPSIYON: CRM ±%8,5 SNOW ±%11 (UW)
+
+## 02.12 12:15 Kredi stresi (VERI-KREDI)
+- HY primi (ICE BofA BAMLH0A0HYM2, FRED): 30.11 %3,60; 25-26.11 %3,77 (son dönem zirvesi); 23.11 %3,63. Eşik %4 (veri_icerik.py okuma kuralı). Korku-açgözlülük 24.11 11,0 -> 01.12 34,9 (CNN, korku.py).
