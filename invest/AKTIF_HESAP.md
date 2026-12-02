@@ -3,7 +3,7 @@
 > KURAL 146 OTURUM KİLİDİ: Bu dosyayı okuyan HER görev önce `python3 invest/oturum.py kontrol <bu sohbetin session_id>` çalıştırır (session_id = sistem hatırlatmasındaki 'Claude-Session: https://claude.ai/code/<session_id>'). DUR derse: hiçbir şey yapma, ZİNCİRİ YENİDEN KURMA, tweet ve push yok, görevi kapat. (Aynı hesapta yeni sohbete geçilince eski sohbet böyle susar.)
 
 AKTIF: E
-OTURUM: session_01JKiyukFX9A1iQDXxQdRoVn
+OTURUM: session_01JKiyugKzAUJq3jLBrX1VkP
 
 Etiketler:
 - A = Enes'in kendi Claude hesabı (enesuludg6). 17.11.2026'dan beri aktif.
@@ -40,3 +40,4 @@ Geçmiş:
 
 - KURAL 159 (her görev, her hesap): Unusual Whales içeriği ve hisse puanı invest/UW_MENU.md + uw_skor.py'a göre; yasak bölümler (Polymarket, Trump/POTUS, Congress, Crypto, Trading Journal/Portfolios) asla tweet olmaz.
 - KURAL 166 İSTİSNASIZ (Enes 02.12 10:34): 'Bugünün önemli olayları (TSİ)' tweeti ABD borsasının açık olduğu HER hafta içi gün 10:30'da günün ilk tweeti olarak atılır. Her sohbet, her hesap devri, her yeni oturum ve sabah kontrolü 'Sabit: günün olayları 10:30' zincirinin bekleyen görevini kontrol eder; yoksa `python3 invest/sonraki.py olaylar` ile hemen kurar. Zincir koptuysa ve saat 10:30-12:00 arasıysa liste hemen atılır.
+- 02.12.2026 11:18 oturum devri: session_01JKiyukFX9A1iQDXxQdRoVn -> session_01JKiyugKzAUJq3jLBrX1VkP
