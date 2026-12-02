@@ -914,3 +914,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 02.12 00:50 CRDO düzeltme tweeti 01:14 planlandı (6b0f4105f77e1a4f4a8564d7). Enes 00:40 'beğenmedim' tweetini (6b0f382a...dce5) siliyor.
 - 02.12 00:51 CRDO eski 'beğenmedim' tweeti Enes sildi; yeni görüş tweeti shareNow 6b0f414a5cc14d2c869ca00b. 01:14 planlı düzeltme silindi. Kural 164 + bilanco_hukum.py.
 - 09:0x (02.12) SABAH KONTROLÜ: zincirler tam (41 sabit + tur 11:15 + 5 çağrı), senkron tamam, Y-MDB-0212 tuttu yazıldı, BILANCO-GECE-0112 yapıldı. 07:21 Buffett anma tweeti (6b0f9ce1) Enes isteği. Gece özeti 09:05'e kaydırıldı (Enes: gece kredi harcama).
+- 09:06 GECE ÖZETİ (01.12, 09:05'e kaydırıldı): 51 tweet, 18.121 gösterim, 188 beğeni, 11 yorum, etkileşim %3,74. Öğrenme: HABER ÇOĞALT, saat 11-12-15-18-21 güçlü. Yetenek farkı (3) kart önerilmedi, kredi tasarrufu.
