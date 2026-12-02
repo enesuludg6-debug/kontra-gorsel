@@ -419,3 +419,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 18:48 | SONDAKIKA | ALAB -12 MRVL UALink yorumu | kart6-app | 6b103dbaf5d48b7418a311ec |
 | 02.12 | 18:53 | TA | NDX 27.200 gün içi test takibi | ndx-30dk-mum | 6b103ee2d6a04e456ade6e54 |
 | 02.12 | 19:59 | ENES-ISTEGI | IREN aylık 14-16 destek, ikili tepe hedefi | iren-aylik-log | 6b104e793097a9365729f972 |
+| 02.12 | 20:40 | EGITICI | Opsiyon dönüş eşiği nedir QQQ 662,5 | kartsiz | 6b1050254974c2e1ff643a64 |
