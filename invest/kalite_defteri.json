@@ -1,22 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "bu büyüklükte bir geri",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-ticker",
-"kalip": "E",
-"tur": "ACIKLAYICI",
-"zaman": "28.11 17:05",
-"gun": "28.11",
-"uzunluk": 432
-},
-{
 "jargon": {
 "çarpan": 1
 },
@@ -1278,5 +1261,28 @@
 "gun": "02.12",
 "uzunluk": 601,
 "metin": "TrendForce NAND kontrat fiyatlarının 2027 son çeyreğine kadar %20-25 civarı düşeceğini bekliyor.\n\nYarım saat önce $SNDK CEO'sunun sektöre yeni oyuncu girmiyor sözünü yazdım. Söz doğru. Ama arzı mevcut üreticiler büyütüyor. TrendForce 2027'de bit arzının %25-30 artmasını bekliyor, sektörün yatırım harcaması da 30 milyar $ civarına çıkıyor.\n\nTalep tarafında Çinli bulut şirketleri kurumsal SSD siparişlerini kısıyor. Spot fiyat Kasım'da iki haftada %20 düştü, kontrat fiyatı onu geriden izliyor.\n\nYeni oyuncu olmasa da döngü geri gelebiliyor. $SNDK için izlediğim rakam 2027 ilk çeyrek kontrat fiyatı."
+},
+{
+"jargon": {
+"fiyatlama": 1,
+"izleme kapanışı": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "şirketin kendi rehberi 11",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "2p-satir-k-rakam",
+"kalip": "A",
+"tur": "BEKLENTI",
+"zaman": "02.12 22:47",
+"gun": "02.12",
+"uzunluk": 315,
+"metin": "$CRM BİLANÇO BEKLENTİSİ (bu gece 00:00)\n• Gelir Bkl. ~11,5 milyar $ (yıllık +%12 civarı)\n• Hisse başı kâr Bkl. ~3,45 $\n• Opsiyonlar ±%8 hareket fiyatlıyor\n\nŞirketin kendi rehberi 11,42-11,50 milyar $. Piyasa üst ucun biraz üstünü bekliyor. Ben gelirden çok yıllık rehbere ve sözleşmeli gelirdeki büyümeye bakacağım."
 }
 ]

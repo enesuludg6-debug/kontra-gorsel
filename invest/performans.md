@@ -423,3 +423,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 21:07 | ENES-HABER | SNDK CEO yeni NAND projesi yok | alinti-kart | 6b105e7031ffad8380f88072 |
 | 02.12 | 21:36 | AKIS | HPQ bilanço sonrası akış, smart money yok | kartsiz | 6b1065329413c837ec042a66 |
 | 02.12 | 21:42 | ENES-HABER | TrendForce NAND kontrat 4Q27 -20-25, SNDK CEO köprüsü | kartsiz | 6b10668fbf816da5070c4258 |
+| 02.12 | 23:00 | BEKLENTI | CRM bilanço beklentisi 02.12 | logo | 6b1075ccab56a3562a311d15 |
