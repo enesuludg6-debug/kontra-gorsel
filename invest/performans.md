@@ -437,3 +437,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 00:32 | BILANCO-RAKAM | AI-2Ç-sonuç | logo-tek | 6b108e43801c4f3cc4148da5 |
 | 03.12 | 00:32 | BILANCO-DUSUNCE | SNOW-düşünce | logo-tek | 6b108e6a801c4f3cc4149cb8 |
 | 03.12 | 00:37 | HABER | SNOW CFO değişimi | A | 6b108f83625246225f32f0ae |
+| 03.12 | 00:37 | HABER | NTSK CFO + AWS | A | 6b108f8462d1ed70f77bb542 |

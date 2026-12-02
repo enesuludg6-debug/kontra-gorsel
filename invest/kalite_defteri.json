@@ -14,31 +14,6 @@
 "fiyatlanan",
 "esik"
 ],
-"k89_son": "esik",
-"k89_hazir": [],
-"imza": "3p-duz-o-rakam",
-"kalip": "N",
-"tur": "TA-STIL",
-"zaman": "28.11 22:19",
-"gun": "28.11",
-"uzunluk": 616,
-"metin": "Bu düşüşte 200 günlüğünü hiç vermeyen büyük isim $MSFT oldu.\n\n$NVDA son 10 günde 200 günlüğünün %39 altına indi. $MSFT'nin en zayıf günü 25 Kasım'dı ve fiyat o gün bile ortalamanın %7 üstündeydi. Grafikteki mavi çizgi 200 günlük, 445 dolardan geçiyor.\n\nPiyasa bu satışta bütün yapay zekâ grubunu aynı sepette fiyatladı, ben ayrışmayı daha önemli buluyorum. Son iki haftada güç zayıfladı, fiyat 50 günlüğün altında ve RSI ağustostan beri düşen bir çizginin altında. 445'in altında günlük kapanış teyidi gelirse fikrim değişebilir ama fiyat o eşiğe %10 uzakta, o yüzden bu düşüşün en sağlam büyük ismi bana göre $MSFT."
-},
-{
-"jargon": {
-"fiyatlama": 1,
-"ayrışma": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "piyasa bu satışta bütün",
-"rekor": 0,
-"k89": [
-"katalizor",
-"fiyatlanan",
-"esik"
-],
 "k89_son": "",
 "k89_hazir": [],
 "imza": "3p-duz-o-rakam",
@@ -1248,5 +1223,25 @@
 "gun": "02.12",
 "uzunluk": 364,
 "metin": "$SNOW bilançoyla aynı gece finans direktörünü de değiştirdi. Brian Robins kişisel sebeplerle ayrıldı, yerine 2017'den beri şirkette olan Brad Floering geçti.\n\nMart'ta satış direktörü de değişmişti. Bu yıl üst yönetimde ikinci büyük değişiklik.\n\nYeni CFO içeriden geldiği için rehber politikasında bir kopukluk beklemiyorum. Hisse seans sonrası %10 civarı yukarıda."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "aynı gece amzn aws",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-ticker",
+"kalip": "A",
+"tur": "HABER",
+"zaman": "03.12 00:37",
+"gun": "02.12",
+"uzunluk": 321,
+"metin": "$NTSK'da da finans direktörü değişti. Drew Del Matto emekli oluyor, yerine yaklaşık 7 yıldır şirketin finans tarafında olan Greg Kitchener geçti.\n\nAyrılık planlıydı. Del Matto emeklilik kararını Haziran'da açıklamıştı, mali yıl sonuna kadar danışman olarak kalacak.\n\nAynı gece $AMZN AWS ile iş birliğini de genişlettiler."
 }
 ]
