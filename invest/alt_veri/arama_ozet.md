@@ -163,3 +163,10 @@
 - 2027 NAND capex 29,9 milyar $ +%26,7 (coinotag; tek -> civarı)
 - spot 2 haftada -%20 (trendforce news 17.11; techspot)
 - Çinli CSP kurumsal SSD sipariş kesintisi (fourweekmba; theregister)
+
+## 02.12 22:50 BİLANÇO BEKLENTİ CRM SNOW NTSK AI
+- CRM 3Ç FY27 rehber 11,42-11,50 milyar $ (S&P Global 03.09); konsensüs gelir 11,57 milyar (chartmill) -> ~11,5 civarı; EPS 3,47 (chartmill) / 3,43 (UW) -> ~3,45
+- CRM geçen yıl 3Ç gelir 10,26 milyar (barchart) -> yıllık ~%12
+- CRM opsiyon 15,33/192,49 = ±%8 (UW)
+- SNOW gelir Bkl 1,65 milyar (earningswhispers), düz. EPS 0,60 (UW street_mean) ; opsiyon 32,74/293,6=±%11 (UW)
+- NTSK düz. EPS -0,03, opsiyon 4,82/27,22=±%18 (UW); AI düz. EPS -0,22, opsiyon 1,08/10,83=±%10 (UW)
