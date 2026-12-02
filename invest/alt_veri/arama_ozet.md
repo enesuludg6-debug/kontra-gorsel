@@ -170,3 +170,29 @@
 - CRM opsiyon 15,33/192,49 = ±%8 (UW)
 - SNOW gelir Bkl 1,65 milyar (earningswhispers), düz. EPS 0,60 (UW street_mean) ; opsiyon 32,74/293,6=±%11 (UW)
 - NTSK düz. EPS -0,03, opsiyon 4,82/27,22=±%18 (UW); AI düz. EPS -0,22, opsiyon 1,08/10,83=±%10 (UW)
+## 02.12 22:47 BILANCO BEKLENTI CRM SNOW (gece işi, F)
+- CRM gelir Bkl. ~11,46 milyar $ (Oppenheimer via Finimize; tek kaynak -> '~'); hisse başı kâr Bkl. 3,43 $ (Oppenheimer 3,43 + UW street_mean_est 3,429 -> 2 kaynak)
+- CRM opsiyon beklenen hareket 15,33/192,24 = %8 (UW get_upcoming_earnings 22:46, tek kaynak -> civarı)
+- SNOW gelir Bkl. 1,65 milyar $ (arincen) ; hisse başı kâr Bkl. 0,60 $ (arincen 0,60 + UW 0,601 -> 2 kaynak)
+- SNOW ürün geliri rehberi 1,588-1,593 milyar $, yıllık +%37-38 (TIKR + Zacks -> 2 kaynak)
+- SNOW 4. çeyrek ürün geliri Bkl. ~1,70 milyar $ (Morgan Stanley via Finimize, tek kaynak -> '~')
+- SNOW büyüme 3 çeyrektir hızlanıyor (Motley Fool + TIKR)
+- SNOW opsiyon beklenen hareket 32,74/293,27 = %11 (UW, civarı)
+- CRM gelir Bkl. 11,46 milyar $ ikinci kaynak: X @marketsday (Revenue Est 11.46B, EPS 3.45) -> gelir 2 kaynak
+- CRM: Informatica satın alması tamamlandı (Zacks/TradingView); Oppenheimer organik büyüme tartışmasının FY28'e taşınabileceğini söylüyor (Finimize)
+
+## 02.12 22:52 UZMAN-TARAMA $CRM
+- transkript: önceki çeyrek mesajı Agentforce + Data 360 ile abonelik büyümesini yeniden çift haneye taşımak (MarketWatch analist notu); bu çeyrek transkripti 00:00 sonrası okunacak
+- manşet: gelir/EPS büyük ihtimalle beklenti civarı; manşeti satın alma katkısı şişirir, piyasa organik büyümeye bakacak
+- iyimser: Agentforce benimsenmesi ve fiyat artışları abonelik büyümesini hızlandırabilir (MarketWatch analisti)
+- kötümser: Oppenheimer saha kontrollerini karışık buluyor, organik büyüme tartışması FY28'e kadar sürebilir (Finimize)
+- ikinci derece: Informatica katkısı çıkarıldığında büyüme hızı; yapay zeka ajanlarının koltuk bazlı yazılımı yiyip yemediği tartışması tüm SaaS çarpanlarını etkiliyor
+- kaynaklar: finimize.com (Oppenheimer), marketwatch.com, @marketsday, unusualwhales.com, zacks.com
+
+## 02.12 22:52 UZMAN-TARAMA $SNOW
+- transkript: Q2'de CEO, hızlanmanın yaklaşık yarısını yapay zekanın getirdiğini söyledi; ürün brüt marjı %76,4'ten %74,7'ye indi (TIKR)
+- manşet: rehberi geçmek bekleniyor; geçen yıl Aralık'ta rehber beklenti kadar gelince hisse %8 düşmüştü (Seeking Alpha) -> asıl test 4. çeyrek rehberi
+- iyimser: Morgan Stanley kontrolleri talep sağlam, ürün geliri ~1,64 milyar $, 4. çeyrek rehberi ~1,70 milyar $ bekliyor (Finimize)
+- kötümser: yapay zeka maliyeti marjı eziyor, prim değerleme hata payı bırakmıyor (TIKR); yıllık +%50'ye yakın getiri sonrası beklenti yüksek
+- ikinci derece: veri ambarı göçleri ve yapay zeka iş yükleri bulut tüketimini artırıyor; SNOW rehberi MDB/DDOG gibi tüketim bazlı yazılımlar için sinyal
+- kaynaklar: tikr.com, finimize.com (Morgan Stanley), seekingalpha.com, fool.com, unusualwhales.com
