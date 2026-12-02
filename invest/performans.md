@@ -395,3 +395,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 01:08 | BILANCO-NEDEN | GTLB neden yükseldi: Net ARR hızlanma, NRR 119 | logo-tek | 6b0f3da595da0f91f13a63f3 |
 | 02.12 | 07:21 | ANMA | Buffett vefat | anma | 6b0f9ce1c64318af5268e977 |
 | 02.12 | 10:28 | SELAM | Günaydın | kart | 6b0fc89543b88a018ed61227 |
+| 02.12 | 10:33 | GUNUN-OLAYLARI | Bugünün olayları CRM SNOW | logo_sira | 6b0fc9e2daec19e797fb9417 |
