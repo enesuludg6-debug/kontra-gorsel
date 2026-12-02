@@ -13,6 +13,7 @@ python3 rakam_kontrol.py < "$T" | tee /tmp/yk_rakam.txt; grep -q "HATA" /tmp/yk_
 python3 duzeltme_kontrol.py < "$T" || HATA=1   # kural 147-1 Enes düzeltme dersleri
 python3 tekrar_kontrol.py < "$T" || HATA=1
 python3 kalip_siklik.py < "$T" || HATA=1   # kural 158 kalıp kapanış günde 1
+python3 uzman_kontrol.py "$1" < "$T" || HATA=1   # kural 170 uzman taraması (derin türler)
 python3 bilanco_hukum.py kontrol < "$T" || HATA=1   # kural 164 bilanço hükmü rakamla
 grep -qi "@EnesInvestUS" "$T" && { echo "  KULLANICI ADI HATA: doğrusu @eufinans"; HATA=1; }   # kural 150 silinmeden yeniden atma yok
 O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'

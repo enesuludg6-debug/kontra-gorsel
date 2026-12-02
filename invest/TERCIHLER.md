@@ -97,3 +97,5 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - KURAL 158 (Enes 01.12 19:58): 'Bence bu bir yıllık bir yükseliş bahsi' tarzı 'bu bir ... bahsi/hamlesi/sinyali' kalıbı ÇOK AI, yasak (kapı durdurur). 'Takip edilmesi gerekiyor.' çok sık kullanıldı: bu ve diğer kalıp kapanışlar (Kendiniz görünüz, Bi sakin ya, Tez bozulmadıkça, fayda var) GÜNDE EN ÇOK 1 kez (kalip_siklik.py). Çoğu tweet kapanış kalıbı olmadan, somut görüş ya da seviyeyle biter: '480'in üstünde kalırsa 520'yi görürüz.', 'Ben bu kadar parayı tesadüf saymıyorum.' Kapanış her tweette farklı olmalı.
 
 - 02.12 12:11 ENES: 'Bence' çok sık -> KURAL 169: tweet başına en çok 1, günde en çok 3 tweet, son 3 tweette varsa yok; hüküm işaretsiz doğrudan cümle (kapı kalip_siklik.py).
+
+- 02.12 13:45 ENES: seviyeyi yükselt; Serenity gibi derin analistlerin görüşlerine Enes atmadan ulaş -> KURAL 170 (UZMAN_LISTESI.md + uzman_kontrol.py kapısı; transkript+manşet+iyimser+kötümser+ikinci derece, 3 kaynak).

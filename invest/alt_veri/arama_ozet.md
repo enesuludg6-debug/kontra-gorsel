@@ -102,3 +102,10 @@
 - StoneX: 26.258 yıl içinde defalarca destek/direnç; 28.745-29.000 uzun vadeli direnç bölgesi. FXEmpire: 52 haftalık ort. 27.485.
 - QQQ GEX (UW, OI, 01.12): put duvarı 670, call duvarı 680, gamma dönüşü 663, QQQ kapanış 670,01. Oran NDX/QQQ ~41,08 -> 680 ≈ 27.935, 663 ≈ 27.236.
 - İkili dip (Yahoo): 20.11 dip 24.910, 25.11 dip 24.971 (kapanış 26.047, uzun alt fitil), aradaki tepe 23.11 27.019; hedef 27.019+(27.019-24.910)=29.128 (hesap). Fib: 30.03 dip 22.841 - 06.10 tepe 31.361; %50=27.101, %38,2 geri çekilme=28.106 (hesap; Forex.com 27.100/28.100 ile aynı).
+
+## 02.12 13:50 UZMAN-TARAMA $MRVL
+- transkript: stockanalysis.com Q3 FY27 transkripti: plan 2028'den itibaren hiperscaler capex büyümesinin %15-20'ye yavaşladığını varsayıyor (Investor Day'de, Ekim, zaten modellenmişti). Scale-out ara bağlantı (DSP+analog) 2026 ve 2027'de ikiye katlanıyor; 800G beklenenden uzun sürdü; scale-up optik bu yıl ~0, FY28 sonu 1 Mr $ yıllık hız, FY29 birkaç milyar $. FY28 gelir >22 Mr $ (Ekim hedefi 20 Mr $). Kaynak 2: gurufocus.com / investing.com özetleri, longbridge.com.
+- manşet: '2028'de capex yavaşlıyor' olumsuz okunabilir; oysa varsayım Ekim Investor Day'de zaten vardı ve FY28 hedefi buna rağmen 2 Mr $ yükseltildi.
+- iyimser: @aleabitoreddit: toplam capex yavaşlasa da optik TAM katlanarak büyüyor (bakırdan optiğe geçiş, 800G->1.6T içerik artışı), tedarik zinciri için olumlu; LITE ve MRVL yorumları talep dayanıklılığında aynı.
+- kötümser: scale-out optik capex'e duyarlı kalıyor; UALink özel anahtar pazarı yok ve 'PCIe yolun sonunda' ifadeleri tartışmalı (simpletechtrend.com, @aleabitoreddit çekince); LITE alımı hisseyle, sulanma (kendi 12:33 tweetimiz).
+- ikinci derece: optik tedarik zinciri $LITE $COHR $CRDO $AAOI için capex büyümesinden bağımsız içerik artışı; kapasite hâlâ sıkışık (transkript).
