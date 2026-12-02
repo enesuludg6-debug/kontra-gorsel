@@ -21,7 +21,7 @@ for f in ("Inter-Regular.otf", "Inter-Medium.otf", "Inter-SemiBold.otf", "Inter-
 F = "Inter"; FD = "Inter Display"
 W = "#FFFFFF"; INK = "#111418"; MUT = "#6B7280"; HAIR = "#ECEEF1"; UP = "#0E9F6E"; DOWN = "#E02424"
 ARAL = {"1G": ("1d", "5m"), "1H": ("5d", "30m"), "1A": ("1mo", "60m"), "3A": ("3mo", "1d"), "6A": ("6mo", "1d"), "YB": ("ytd", "1d"), "1Y": ("1y", "1d")}
-ADLAR = {"CRDO": "Credo", "MDB": "MongoDB", "GTLB": "GitLab", "MU": "Micron Technology", "NVDA": "NVIDIA", "BE": "Bloom Energy", "CRWD": "CrowdStrike", "MRVL": "Marvell Technology", "OKTA": "Okta",
+ADLAR = {"NTSK": "Netskope", "CRDO": "Credo", "MDB": "MongoDB", "GTLB": "GitLab", "MU": "Micron Technology", "NVDA": "NVIDIA", "BE": "Bloom Energy", "CRWD": "CrowdStrike", "MRVL": "Marvell Technology", "OKTA": "Okta",
          "RKLB": "Rocket Lab", "NBIS": "Nebius", "CBRS": "Cerebras", "AVGO": "Broadcom", "AMD": "AMD", "TSLA": "Tesla", "GOOGL": "Alphabet"}
 
 def _tr(v, n=2): return f"{v:,.{n}f}".replace(",", "X").replace(".", ",").replace("X", ".")

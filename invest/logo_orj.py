@@ -52,8 +52,31 @@ def al(t):
         if x is not None and k == "svg" and renk and renk.upper() != "#FFFFFF":
             a = np.array(x.convert("RGBA")); a[..., 0], a[..., 1], a[..., 2] = (int(renk[i:i + 2], 16) for i in (1, 3, 5)); im, tur = Image.fromarray(a), "si"
         elif x is not None: im, tur = x.convert("RGBA"), "beyaz"
+    if im is None: im, tur = _gh_ara(t)   # KURAL 179-B: GitHub kod aramasında şirketin SVG logosu
     if im is None: return None, None
     im.save(p); M[t] = tur; json.dump(M, open(META_F, "w"), indent=1); return im, tur
+
+ADLAR2 = {"NTSK": "netskope", "AI": "c3ai", "PATH": "uipath", "IOT": "samsara", "DOCU": "docusign", "RBRK": "rubrik", "VEEV": "veeva",
+          "NTAP": "netapp", "BOX": "box", "CRWD": "crowdstrike", "ZS": "zscaler", "MRVL": "marvell", "NBIS": "nebius", "CRDO": "credo"}
+def _gh_ara(t):
+    """gh api search/code ile 'filename:<ad> extension:svg' ara; renkli ve boş olmayan ilk SVG'yi al (Azure-Sentinel, elastic, demisto, homarr ikon depoları)."""
+    import subprocess
+    ad = ADLAR2.get(t, t.lower())
+    try:
+        r = subprocess.run(["gh", "api", "-X", "GET", "search/code", "-f", f"q=filename:{ad} extension:svg", "--jq",
+                            '.items[:12][] | .repository.full_name+"|"+.path'], capture_output=True, text=True, timeout=30).stdout.split()
+    except Exception: return None, None
+    for satir in r:
+        repo, yol = satir.split("|", 1)
+        if "dark" in yol.lower() or "white" in yol.lower(): continue
+        for dal in ("main", "master"):
+            b = _get(f"https://raw.githubusercontent.com/{repo}/{dal}/{yol}")
+            if b and b.strip().startswith(b"<"):
+                try:
+                    im = _svg(b)
+                    if np.array(im)[..., 3].mean() > 5 and _parlak(im) < 0.85: return im, "ikon"
+                except Exception: pass
+    return None, None
 
 def zemin(im):
     return "#111111" if _parlak(im) > 0.75 else "#FFFFFF"
