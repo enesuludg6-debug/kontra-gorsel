@@ -138,3 +138,8 @@
 - iyimser: ALAB UALink Scorpio anahtarları müşteri dağıtımı 2027 2. yarı bekleniyordu, bugünkü gelirde önemsiz (stocktwits.com yorumları, teyit: ürün henüz hacimde değil cryptobriefing.com 'dropped before it ever shipped in volume').
 - kötümser: ALAB değerlemesi yüksek (weissratings.com ileri F/K 88), büyüme hikâyesinin bir ayağı UALink; CRDO da -%7,9 (Yahoo).
 - ikinci derece: Ethernet scale-up kazanan $AVGO (Tomahawk 6, HPE Helios rafında, @ogawa_tter / hpe), $MRVL kendisi Ethernet'e döndü.
+
+## 02.12 18:52 NDX gün içi (Yahoo 30dk + UW QQQ)
+- NDX 02.12 gün içi dip 27.204,5 (Yahoo ^NDX 30dk); QQQ dip 662,01 (UW) x oran 41,06 = 27.180 civarı
+- QQQ gamma flip 662,49 (UW 15:49Z) ~ NDX 27.200 civarı
+- şu an 27.288 (Yahoo), QQQ 664,5 (UW)
