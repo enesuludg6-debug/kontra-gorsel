@@ -921,3 +921,5 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:41 KORKU 34,9 (6b0fcbab) shareNow. NOT: Buffer planlı gönderi sınırı 10 (planda); kuyruk dolu iken diğer görevler customScheduled yerine shareNow kullanmalı ya da kuyruk boşalınca planlamalı.
 - 10:50 KURAL 167 eklendi; 9 planlı görüşme tweeti görüş taramasına göre edit_post ile güncellendi (CRDO1 10:45 atılmıştı).
 - 10:57 (02.12) MEVSIMSELLIK Aralık (6b0fcf51) shareNow, kart tablo. S&P %74 artı / ort %1,5; Nasdaq %1,6.
+- 11:01 GÜNÜN BAŞLIKLARI 11:12 planlı (6b0fd04c). OPSIYON: CRM ±%8,5 SNOW ±%11 (UW).
+- 11:01 'İş: Bilanço gecesi 02.12 (CRM SNOW + NTSK AI)' 22:45 kuruldu (trig_018Fv8WorQnu4KTGhhZUeviC).
