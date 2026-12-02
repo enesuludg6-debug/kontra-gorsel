@@ -1,31 +1,6 @@
 [
 {
 "jargon": {
-"fiyatlama": 1,
-"ayrışma": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "piyasa bu satışta bütün",
-"rekor": 0,
-"k89": [
-"katalizor",
-"fiyatlanan",
-"esik"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-o-rakam",
-"kalip": "N",
-"tur": "TA-STIL",
-"zaman": "28.11 22:24",
-"gun": "28.11",
-"uzunluk": 611,
-"metin": "Bu düşüşte 200 günlüğünü hiç vermeyen büyük isim $MSFT oldu.\n\n$NVDA son 10 günde 200 günlüğünün %39 altına indi. $MSFT'nin en zayıf günü 25 Kasım'dı ve fiyat o gün bile ortalamanın %7 üstündeydi. Grafikteki mavi çizgi 200 günlük, 445 dolardan geçiyor.\n\nPiyasa bu satışta bütün yapay zekâ grubunu aynı sepette fiyatladı, ben ayrışmayı daha önemli buluyorum. Son iki haftada güç zayıfladı, fiyat 50 günlüğün altında ve RSI ağustostan beri düşen bir çizginin altında. Ama 445'in altında günlük kapanış gelmedikçe trendde bir bozulma yok ve fiyat o eşiğe %10 uzakta. Bu düşüşün en sağlam büyük ismi bana göre $MSFT."
-},
-{
-"jargon": {
 "fiyatlama": 1
 },
 "tarih": [],
@@ -1243,5 +1218,23 @@
 "gun": "02.12",
 "uzunluk": 321,
 "metin": "$NTSK'da da finans direktörü değişti. Drew Del Matto emekli oluyor, yerine yaklaşık 7 yıldır şirketin finans tarafında olan Greg Kitchener geçti.\n\nAyrılık planlıydı. Del Matto emeklilik kararını Haziran'da açıklamıştı, mali yıl sonuna kadar danışman olarak kalacak.\n\nAynı gece $AMZN AWS ile iş birliğini de genişlettiler."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "i ki büyük yazılım",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "2p-satir-o-rakam",
+"kalip": "A",
+"tur": "BILANCO-TOPLU",
+"zaman": "03.12 00:37",
+"gun": "02.12",
+"uzunluk": 485,
+"metin": "BU GECENİN BİLANÇOLARI\n• $SNOW gelir 1,74 milyar $ vs Bkl. 1,65 milyar $ | yıllık rehber yükseldi | seans sonrası +%10 civarı\n• $CRM gelir 11,63 milyar $ vs Bkl. 11,46 milyar $ | 4. çeyrek rehberi Bkl. altında | seans sonrası -%10 civarı\n• $NTSK gelir 233,3 milyon $ vs Bkl. 228,3 milyon $ | yıllık rehber yükseldi\n• $AI gelir 53,2 milyon $ vs Bkl. 53,1 milyon $ | yıllık rehber geri çekildi\n\nİki büyük yazılım şirketi de geliri aştı ama hisseler ters yöne gitti. Farkı rehber yarattı."
 }
 ]

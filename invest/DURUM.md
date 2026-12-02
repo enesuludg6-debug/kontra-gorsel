@@ -34,7 +34,7 @@ Son güncelleme: 03.12.2026 00:37 TSİ (C2). Turlar şunu okur: tur_basi.sh çı
 
 ## Kart
 - 25.11 11:38 KART3 VARSAYILAN (kural 84): Enes 6 örneğin hepsini beğendi (cizgi_olay, esleme, siralama, isi, bilanco, goreli); grafikler ham veriyle birebir, 'son veri' damgası, kart3.dogrula. Ölçüm: 2 hafta kart3 vs eski kart göreli görüntülenme (perfogren).
-- Son 3 düzen: logo-tek (SNOW-düşünce), A (SNOW CFO değişimi), A (NTSK CFO + AWS).12 Enes rakaml).12 Enes raka).12 Enes rak).200 gün içi t).475->).065, dip tam ).000 dip teyid).01).03.).11 ).
+- Son 3 düzen: A (SNOW CFO değişimi), A (NTSK CFO + AWS), A (02.12 toplu sonuç).12 Enes rakaml).12 Enes raka).12 Enes rak).200 gün içi t).475->).065, dip tam ).000 dip teyid).01).03.).11 ).
 - LOGO_BUYUT 1.8, küçültme YOK; bento ve skor kare logoyu taşımıyor (bilanço rakamı = uclu); dortlu/isi kartında logolu ticker rakama biniyor (logosuz isim).
 
 ## 13F serisi (Q3 2026)
