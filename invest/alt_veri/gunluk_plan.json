@@ -9,9 +9,9 @@
    "gun": 5
   },
   "13-20": {
-   "tweet_basi_medyan": 422,
-   "gunluk_toplam_medyan": 8637,
-   "gun": 3
+   "tweet_basi_medyan": 562,
+   "gunluk_toplam_medyan": 11189,
+   "gun": 4
   },
   "7-12": {
    "tweet_basi_medyan": 332,
@@ -24,8 +24,8 @@
    "gun": 5
   },
   "2-6": {
-   "tweet_basi_medyan": 499,
-   "gunluk_toplam_medyan": 499,
+   "tweet_basi_medyan": 609,
+   "gunluk_toplam_medyan": 1881,
    "gun": 1
   }
  },
@@ -33,43 +33,43 @@
   [
    "06-09",
    584,
-   7
+   8
   ],
   [
    "21-24",
-   427,
-   86
+   443,
+   97
   ],
   [
    "12-15",
    384,
-   92
+   94
   ],
   [
    "18-21",
-   374,
-   103
+   381,
+   106
   ]
  ],
  "en_zayif_saatler": [
   [
+   "00-03",
+   356,
+   47
+  ],
+  [
    "09-12",
    350,
    56
-  ],
-  [
-   "00-03",
-   349,
-   45
   ]
  ],
  "oncelikli_turler": [
-  "K111",
   "UZUN",
+  "K111",
   "SONDAKIKA",
   "DERIN",
-  "VADELI",
-  "GORUS"
+  "AKIS",
+  "VADELI"
  ],
  "azalt": [
   "13F",
