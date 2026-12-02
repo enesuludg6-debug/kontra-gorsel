@@ -143,3 +143,8 @@
 - NDX 02.12 gün içi dip 27.204,5 (Yahoo ^NDX 30dk); QQQ dip 662,01 (UW) x oran 41,06 = 27.180 civarı
 - QQQ gamma flip 662,49 (UW 15:49Z) ~ NDX 27.200 civarı
 - şu an 27.288 (Yahoo), QQQ 664,5 (UW)
+
+## 02.12 20:00 IREN aylık (Yahoo 1mo)
+- Ara 2022 dip 1,02; Eki-Kas 2025 tepe 74,15/76,87; May-Haz 2026 68,13/70,71; Mar 2026 dip 30,76, Tem 28,93; Kas 2026 dip 11,34 kapanış 14,89; şu an ~16,1
+- log %38,2 geri çekilme 14,8 (1,02-76,87); ölçülen hedef log 29,5^2/72,5 ~12; destek çizgisi (1,02 - Nis25 5,12) şimdi ~16,2; aylık RSI 44
+- IREN açığa satış: Tapeboard 05.11.2026 %24,5 float; Benzinga sentiment %21,3 -> "%21-25 civarı"
