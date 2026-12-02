@@ -263,3 +263,16 @@
 - SNOW Azure'a ~5 yılda milyarlarca $ altyapı taahhüdü, önceki 5 yıllık taahhüt 1 milyar $ (businesswire via financialcontent.com + stocktitan.net)
 - Copilot/Foundry entegrasyonu, 20 Azure bölgesi (stocktitan)
 - AWS Marketplace yıllık işlem 3 milyar $ üstü; Oracle OCI'da birinci taraf hizmet (stocktitan bülten)
+
+## 03.12 00:22 NTSK 3Ç FY27 SONUÇ
+- gelir 233,3 milyon $ yıllık +%27 (globenewswire.com + stocktitan.net); Bkl. ~228,3 milyon $ (myallies, tek -> ~)
+- ARR 960 milyon $ +%27 (globenewswire + financialcontent); yeni net ARR rekor, +%30 (globenewswire)
+- 4Ç gelir rehberi 244-246 milyon $; yıllık 899-901 milyon $ (önceki 888-892) (stocktitan + benzinga eski rehber)
+- yeni CFO Greg Kitchener (wiseek.ai)
+## 03.12 00:22 UZMAN-TARAMA $NTSK
+- transkript: bülten 'her rehber kaleminin üstünde', rekor net yeni ARR +%30 (globenewswire.com)
+- manşet: gelir ve ARR %27 büyüme, yıllık rehber yükseldi
+- iyimser: rekor net yeni ARR, yıllık rehber 888-892'den 899-901'e (stocktitan.net)
+- kötümser: hâlâ zarar, serbest nakit marjı ~%2 (stocktitan.net); CFO değişimi (wiseek.ai)
+- ikinci derece: yapay zeka güvenliği talebi SASE tarafında ZS/PANW için de olumlu sinyal
+- kaynaklar: globenewswire.com, stocktitan.net, wiseek.ai, benzinga.com
