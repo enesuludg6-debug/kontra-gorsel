@@ -206,8 +206,8 @@ def logo_sira(tl, out, zemin="#111111"):
 def _orj_ciz(fig, t, cx, cy, gen, yuk, ad_goster=True, ad=None, fs=34):
     import logo_orj
     im, tur = logo_orj.al(t)
-    if im is None:
-        fig.text(cx, cy, (ad or ADLAR.get(t, t)).upper(), font=FD, fontweight="bold", fontsize=fs + 8, color="#111111", ha="center", va="center"); return
+    if im is None:   # KURAL 179: yazıyla logo taklidi YOK
+        raise RuntimeError(f"LOGO YOK (179): {t} için orijinal logo bulunamadı; yazılı yer tutucu yapılmaz. Enes'ten '{t} logosunu at' iste ya da logo_orj/{t}.png ekle")
     w, h = im.size; W, H = fig.get_size_inches()
     lw = gen; lh = lw * h / w * W / H
     if lh > yuk: lh = yuk; lw = lh * w / h * H / W
