@@ -928,3 +928,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:33 (02.12) AUTO (GUNUN-OLAYLARI): olaylar_0212.jpg (logo_sira) - 10:33 (02.12) GUNUN-OLAYLARI: Bugünün olayları CRM SNOW Buffer 6b0fc9e2daec19e797fb9417. Son 3 duzen: anma, kart, logo_sira.
 - 10:41 (02.12) AUTO (KORKU): 20261202_1040_korku.jpg (korku-kart) - 10:41 (02.12) KORKU: Korku 34,9 Buffer 6b0fcbab43b88a018ed7343b. Son 3 duzen: kart, logo_sira, korku-kart.
 - 10:45 (02.12) AUTO (CAGRI): alinti_crdo1_0212.jpg (alinti) - 10:45 (02.12) CAGRI: CRDO 2028 rehber yok gigawatt Buffer 6b0fc9889d8ac2ded1713c41. Son 3 duzen: korku-kart, 9), alinti.
+- 10:57 (02.12) AUTO (MEVSIMSELLIK): 20261202_aralik_mevsim2.jpg (tablo) - 10:57 (02.12) MEVSIMSELLIK: Aralık mevsimsellik Buffer 6b0fcf5188d9be09f5d32cba. Son 3 duzen: 9), alinti, tablo.
