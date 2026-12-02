@@ -118,5 +118,15 @@
   "ad": "Otomatik paylaşım turu",
   "at": "2026-12-02T23:10:00[Europe/Istanbul]",
   "mesaj": "tur"
+ },
+ {
+  "ad": "İş: Bilanço gecesi 02.12 (CRM SNOW + NTSK AI)",
+  "at": "2026-12-02T22:45:00[Europe/Istanbul]",
+  "mesaj": "HESAP=F. ... BİLANÇO GECESİ 02.12 CRM SNOW NTSK AI (tam mesaj trigger trig_01MurskpS79ze3iuCfRQLDAs)"
+ },
+ {
+  "ad": "İş: Bilanço gecesi 03.12 (PATH S IOT + DOCU)",
+  "at": "2026-12-03T22:45:00[Europe/Istanbul]",
+  "mesaj": "HESAP=F. ... BİLANÇO GECESİ 03.12 PATH S IOT DOCU (tam mesaj trigger trig_01EV3xxDUxW4ELC543VzGHWp)"
  }
 ]
