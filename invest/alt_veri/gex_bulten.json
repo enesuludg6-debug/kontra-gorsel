@@ -17,5 +17,23 @@
    "direnc": 660,
    "maxpain_0412": 645
   }
+ },
+ {
+  "tarih": "2026-12-02",
+  "SPY": {
+   "fiyat": 739.05,
+   "cekici": 740,
+   "itici": 740,
+   "flip": 735.37,
+   "maxpain": 718
+  },
+  "QQQ": {
+   "fiyat": 670.01,
+   "cekici": 670,
+   "itici": 680,
+   "flip": 663.01,
+   "maxpain": 650
+  },
+  "tweet": "yok (QQQ seviyeleri 13:32 NDX tweetinde)"
  }
 ]

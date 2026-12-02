@@ -119,3 +119,8 @@
 
 ## 02.12 16:12 Korelasyon (VERI-KORELASYON)
 - QQQ-TLT 60g korelasyon 01.12: -0,19; 1 ay önce -0,08; 5 yıl aralığı -0,30..+0,54 (Yahoo, veri_icerik2.py). 10Y ^TNX 5,054 (+13 bp) Yahoo tur_basi 02.12.
+
+## 02.12 16:47 GEX bülteni
+- UW get_gex_levels OI 01.12: SPY magnet 740, flip 735,37, put wall 739, call wall 740; QQQ magnet 670, flip 663,01, put wall 670, call wall 680. Max pain 02.12 vade: SPY 718, QQQ 650 (UW get_max_pain). Kapanış SPY 739,05 QQQ 670,01 (UW + Yahoo fiyat.py). NQ=F -
+## 02.12 16:47 GEX bülteni
+- UW get_gex_levels OI 01.12: SPY magnet 740, flip 735,37, put wall 739, call wall 740; QQQ magnet 670, flip 663,01, put wall 670, call wall 680. Max pain 02.12 vade: SPY 718, QQQ 650 (UW get_max_pain). Kapanış SPY 739,05 QQQ 670,01 (UW + Yahoo fiyat.py). NQ=F -0,26% 16:46 (Yahoo).
