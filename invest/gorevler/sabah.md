@@ -25,3 +25,4 @@
 - KURAL 146 SÜREKLİLİK: list_triggers (bütün sayfalar) bekleyen HESAP=<aktif> adlarını `|` ile birleştirip `python3 invest/devir.py kontrol "<adlar>"` çalıştır; TAMAM değilse eksiği hemen kur/kaydet (YONETICI §5-146). Rapora tek satır.
 
 - KURAL 159-B (Enes 01.12 21:00): derin listedeki her hisse için UW_MENU.md 159-A araçlarıyla veri topla, 'python3 invest/uw_skor.py hesapla <T> <json>' çalıştır; raporda her hissenin yanına 'UW n/10', eşitlikte UW yüksek öne, UW<=3 'akıllı para karşı' notu. Tweet yönü UW ile çelişemez.
+- KURAL 166 İSTİSNASIZ (Enes 02.12 10:34): 'Bugünün önemli olayları (TSİ)' tweeti ABD borsasının açık olduğu HER hafta içi gün 10:30'da günün ilk tweeti olarak atılır. Her sohbet, her hesap devri, her yeni oturum ve sabah kontrolü 'Sabit: günün olayları 10:30' zincirinin bekleyen görevini kontrol eder; yoksa `python3 invest/sonraki.py olaylar` ile hemen kurar. Zincir koptuysa ve saat 10:30-12:00 arasıysa liste hemen atılır.
