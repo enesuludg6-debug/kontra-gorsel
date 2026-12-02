@@ -309,3 +309,8 @@
 - kötümser: rehber yok, hisse bazlı ücret gelirin %105'i (panabee.com)
 - ikinci derece: kurumsal yapay zeka uygulama yazılımında rekabet; PLTR gibi rakiplerle ayrışma
 - kaynaklar: sec.gov, panabee.com, stocktitan.net, el-fondo.com, fazen.markets
+## 03.12 00:35 SNOW DÜŞÜNCE
+- 4Ç ürün geliri rehberi 1,719-1,724 milyar $, yıllık +%40-41 (sec.gov 8-K + longbridge.com + mlq.ai); Bkl. ~1,70 (Morgan Stanley, finimize)
+- 1 milyon $ üstü müşteri 906, yıllık +%32 (stocktitan.net + tipranks.com)
+- düz. ürün brüt marjı %72,6, yıllık -3,3 puan (panabee.com; stocktitan 73,5 farklı tanım -> tweette yok)
+- dört çeyrektir hızlanma (stocktitan CEO alıntısı + fazen.markets)

@@ -19,5 +19,13 @@
   "puan": 0,
   "hisse": "%-10.0",
   "tarih": "2026-12-03"
+ },
+ "SNOW": {
+  "gelir": "net üstünde (%+5.5)",
+  "eps": "net altında (%-5.0)",
+  "rehber": "orta nokta 1.7215 vs tahmin 1.7: hafif üstünde (%+1.3)",
+  "sirket_hukmu": "karışık",
+  "puan": 2,
+  "tarih": "2026-12-03"
  }
 }

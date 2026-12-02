@@ -1,33 +1,6 @@
 [
 {
 "jargon": {
-"katalizör": 1,
-"pozisyonlanma": 1
-},
-"tarih": [],
-"terim": [
-"katalizör",
-"pozisyonlanma"
-],
-"acilis": "iddia",
-"kapanis": "son tarih 14 kasım",
-"rekor": 0,
-"k89": [
-"katalizor",
-"pozisyon"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-o-cerceve",
-"kalip": "E",
-"tur": "EGITICI",
-"zaman": "28.11 20:50",
-"gun": "28.11",
-"uzunluk": 610,
-"metin": "Büyük fonların ne aldığını görmenin yasal bir yolu var: 13F bildirimi.\n\nABD'de 100 milyon doların üstünde hisse yöneten her kurum, çeyrek sonundaki uzun pozisyonlarını 45 gün içinde SEC'e (ABD sermaye piyasası kurulu) bildirmek zorunda. Bugün konuştuğumuz Situational Awareness fonunun listesi de buradan çıktı.\n\nSon tarih 14 Kasım'dı, yani gördüğümüz tablo 30 Eylül'ün fotoğrafı. Çoğu yatırımcı bu listeleri güncel pozisyonlanma sanıyor, oysa arada 6 hafta ve koca bir bilanço sezonu var. Açığa satışlar ve çoğu opsiyon da bildirimde görünmüyor. Bir sonraki katalizör Şubat ortasındaki 4. çeyrek bildirimleri."
-},
-{
-"jargon": {
 "çarpan": 1,
 "izleme kapanışı": 1
 },
@@ -1272,5 +1245,27 @@
 "gun": "02.12",
 "uzunluk": 433,
 "metin": "Jane Street, $NBIS'te %5,8'lik pasif pay bildirdi. Yaklaşık 14,9 milyon hisse, çoğu Jane Street Capital'de.\n\nSon iki haftada aynı şirketten $IREN'de %6,5, $WULF'ta %5,9'luk bildirim gelmişti. Yapay zeka altyapı hisselerinde sistemli bir pozisyon var.\n\nJane Street bir piyasa yapıcı, bu payın bir kısmı opsiyon işlemlerinin karşılığı olabilir. Yine de bu büyüklükte bir pozisyon $NBIS'teki likiditenin ve ilginin arttığını gösteriyor."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [
+"serbest nakit akışı"
+],
+"acilis": "normal",
+"kapanis": "bilançoyu karışık buldum çeyrek",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "fiyatlanan",
+"k89_hazir": [],
+"imza": "3p-satir-k-ticker",
+"kalip": "-",
+"tur": "BILANCO-NEDEN",
+"zaman": "03.12 00:32",
+"gun": "02.12",
+"uzunluk": 403,
+"metin": "$CRM beklentiyi geçti ama seans sonrası %10 düştü. Neden?\n\n• 4. çeyrek gelir rehberi 12,14-12,29 milyar $, Bkl. 12,34 milyar $\n• 4. çeyrek hisse başı kâr rehberi 3,39-3,41 $, Bkl. 3,55 $\n• Serbest nakit akışı 1,47 milyar $, Bkl. 1,94 milyar $\n• Gelirin 470 milyon $'ı Informatica satın almasından geldi\n\nBilançoyu karışık buldum. Çeyrek iyi ama piyasa rehbere bakar, rehber de beklentinin altında kaldı."
 }
 ]
