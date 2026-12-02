@@ -86,3 +86,8 @@
 
 ## 02.12 10:58 Aralık mevsimselliği
 - S&P 500 Aralık 1950'den beri ~%74-75 artı (Nationwide, LPL/Fortune, StoneX); ort ~%1,5-1,6 (Stock Trader's Almanac via Yahoo, LPL/Benzinga). Nasdaq ort %1,6 (Almanac via Yahoo). İkinci yarı daha güçlü (LPL, Schaeffer's).
+
+## 02.12 11:03 Günün başlıkları
+- Vadeliler: NQ -%0,76/-%0,9, ES -%0,28/-%0,34 (Benzinga, SquawkNews). Dün 3. üst üste yükseliş (Investing).
+- Opsiyon beklenen hareket: CRM 16,66 $ / 195,95 = %8,5; SNOW 34,29 / 304,5 = %11,3 (UW get_upcoming_earnings) — tek kaynak, 'civarı'.
+- OPSIYON: CRM ±%8,5 SNOW ±%11 (UW)
