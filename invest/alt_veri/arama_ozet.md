@@ -124,3 +124,6 @@
 - UW get_gex_levels OI 01.12: SPY magnet 740, flip 735,37, put wall 739, call wall 740; QQQ magnet 670, flip 663,01, put wall 670, call wall 680. Max pain 02.12 vade: SPY 718, QQQ 650 (UW get_max_pain). Kapanış SPY 739,05 QQQ 670,01 (UW + Yahoo fiyat.py). NQ=F -
 ## 02.12 16:47 GEX bülteni
 - UW get_gex_levels OI 01.12: SPY magnet 740, flip 735,37, put wall 739, call wall 740; QQQ magnet 670, flip 663,01, put wall 670, call wall 680. Max pain 02.12 vade: SPY 718, QQQ 650 (UW get_max_pain). Kapanış SPY 739,05 QQQ 670,01 (UW + Yahoo fiyat.py). NQ=F -0,26% 16:46 (Yahoo).
+
+## 02.12 17:20 AKIS SNDK
+- UW get_open_interest_changes 02.12: SNDK270219C00105000 (strike 105) OI 914 -> 20.120 (+19.206), hacim 22.352, prim 23,1 Mn $ (prev_total_premium 23.117.217), ort. 10,34 $, ask 3.900 bid 2.088, 18:20Z (13:20 ET) 15.000 kontrat nötr blok. UW get_flow_alerts 01.12: SNDK270416C00118750 ask 2.518.880 $, hacim 2.891 / OI 253. SNDK kapanış 93,87 (Yahoo fiyat.py) / 93,83 (UW mum). Bilanço 04.02.2027 (UW next_earnings_date).
