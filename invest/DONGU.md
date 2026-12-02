@@ -924,3 +924,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11:01 GÜNÜN BAŞLIKLARI 11:12 planlı (6b0fd04c). OPSIYON: CRM ±%8,5 SNOW ±%11 (UW).
 - 11:01 'İş: Bilanço gecesi 02.12 (CRM SNOW + NTSK AI)' 22:45 kuruldu (trig_018Fv8WorQnu4KTGhhZUeviC).
 - 07:21 (02.12) AUTO (ANMA): buffett_anma_0212.jpg (anma) - 07:21 (02.12) ANMA: Buffett vefat Buffer 6b0f9ce1c64318af5268e977. Son 3 duzen: logo-tek, logo-tek, anma.
+- 10:28 (02.12) AUTO (SELAM): gunaydin_0212.jpg (kart) - 10:28 (02.12) SELAM: Günaydın Buffer 6b0fc89543b88a018ed61227. Son 3 duzen: logo-tek, anma, kart.
