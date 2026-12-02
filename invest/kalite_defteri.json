@@ -4,23 +4,6 @@
 "tarih": [],
 "terim": [],
 "acilis": "iddia",
-"kapanis": "piyasa genişliği de düzeldi",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-rakam",
-"kalip": "B",
-"tur": "HAFTALIK-OZET",
-"zaman": "28.11 10:57",
-"gun": "28.11",
-"uzunluk": 405
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
 "kapanis": "ben endeks 25 in",
 "rekor": 0,
 "k89": [
@@ -1263,5 +1246,23 @@
 "gun": "02.12",
 "uzunluk": 765,
 "metin": "$AMD ve $HPE ortaklığı büyüyor. $HPE, $AMD'nin 72 GPU'lu Helios raflarını ilk satan şirketlerden biri oluyor. Sadece işlemcili Helion rafı da 2027'nin ikinci çeyreğinde geliyor.\n\nGözden kaçan kısım Juniper. Helios rafında GPU'ları birbirine bağlayan anahtarlar $HPE'nin Juniper ağ ürünleri.\n\nBu önemli çünkü $HPE'de ağ işi sunucudan çok daha kârlı. Juniper'ın katıldığı ilk çeyrekte sunucu faaliyet marjı %6,4, ağ marjı %20,8'di. Şirket 2027 için ağ tarafında %20'lerin ortası ile üstü arasında marj hedefliyor.\n\nHer Helios rafı düşük marjlı sunucu gelirinin yanında yüksek marjlı ağ geliri de getiriyor. İlk büyük sipariş Eylül'de geldi, Vultr 1,2 milyar dolarlık Helios rafı aldı. Raf sayısı arttıkça ağın kâra katkısının sunucudan hızlı büyüyeceğini düşünüyorum."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "yine de son 5",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-cerceve",
+"kalip": "C",
+"tur": "VERI-KORELASYON",
+"zaman": "02.12 16:12",
+"gun": "02.12",
+"uzunluk": 365,
+"metin": "Nasdaq ile uzun vadeli tahvil arasındaki 60 günlük korelasyon -0,19'a indi.\n\nEksi korelasyon, hisse düşerken tahvilin yükseldiğini, yani portföyü koruduğunu gösterir. Bir ay önce -0,08'di. Kasım satışında tahvil bu görevi kısmen yaptı.\n\nYine de son 5 yılın en düşüğü -0,30. 10 yıllık faiz %5'in üstündeyken 60/40 portföyde tahvil tek başına yeterli koruma sağlamaz."
 }
 ]

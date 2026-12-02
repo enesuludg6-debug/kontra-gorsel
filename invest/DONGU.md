@@ -952,3 +952,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 15:07 TUR-0212-1505: tweet yok (15:03 AMD/HPE Enes onaylı atıldı). Uzman nabzı: Serenity/Shay/Wall St Engine son 12 saatte yeni derin paylaşım yok. Sonraki tur 17:15 (açılış penceresi).
 - 15:20 (02.12) KURAL 171 (Enes): TA yalnız Enes onayıyla; ta_onay.py kapıya eklendi; keylevels/gexbulten/vadesonu görevlerine not.
 - 15:30 (02.12) KURAL 172 KREDİ 2.0: tur_basi 89->13 KB (tekrar çağrı), gorev_basi.py ~3 KB, _ORTAK ÇEKİRDEK, nöbetçi list_triggers yalnız ALARM.
+- 16:12 (02.12) AUTO (VERI-KORELASYON): 20261202_1610_korelasyon.jpg (cizgi) - Yahoo veri_icerik2 (pandas_ta kuruldu); 10Y 5,05; kart3 uzun seri eksen etiketi düzeltildi (3 ayda bir + yıl); zincir 09.12 (trig_018UamrY25zqfrCnsHj4cEao) Buffer 6b10195125f3f2f3dc97573e. Son 3 duzen: logo_yan, Juni), cizgi.
