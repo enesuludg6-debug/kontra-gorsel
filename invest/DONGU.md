@@ -938,3 +938,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12:33 (02.12) AUTO (CAGRI): logo_mrvl_v3_0212.jpg (logo) - 12:33 (02.12) CAGRI planlı: MRVL EPS 9 LITE sulanma Buffer 6b0fc98cdaec19e797fb79b9. Son 3 duzen: alinti, alinti, logo.
 - 12:51 (02.12) AUTO (CAGRI): logo_okta_v3_0212.jpg (logo) - 12:51 (02.12) CAGRI planlı: OKTA en büyük iki anlaşma Buffer 6b0fc98d43b88a018ed67e2e. Son 3 duzen: alinti, logo, logo.
 - 13:09 (02.12) AUTO (CAGRI): logo_gtlb_v3_0212.jpg (logo) - 13:09 (02.12) CAGRI planlı: GTLB Flex 100 Mn hedef Buffer 6b0fc98d587c7033f5a5841f. Son 3 duzen: logo, logo, logo.
+- 13:27 (02.12) AUTO (CAGRI): logo_mdb_v3_0212.jpg (logo) - 13:27 (02.12) CAGRI planlı: MDB Agent Engine Firebolt CEO Buffer 6b0fc98eed720a9923e4addb. Son 3 duzen: logo, logo, logo.
