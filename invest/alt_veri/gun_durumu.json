@@ -1,10 +1,244 @@
 {
  "gun": "2026-12-02",
- "guncelleme": "02.12 09:06",
- "sistem_tweet": 0,
+ "guncelleme": "02.12 21:57",
+ "sistem_tweet": 30,
  "zamanli": [],
- "bugun": [],
- "turler": [],
- "duzenler_son5": [],
+ "bugun": [
+  {
+   "saat": "07:21",
+   "tur": "ANMA",
+   "konu": "Buffett vefat",
+   "duzen": "anma",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "10:28",
+   "tur": "SELAM",
+   "konu": "Günaydın",
+   "duzen": "kart",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "10:33",
+   "tur": "GUNUN-OLAYLARI",
+   "konu": "Bugünün olayları CRM SNOW",
+   "duzen": "logo_sira",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "10:41",
+   "tur": "KORKU",
+   "konu": "Korku 34 9",
+   "duzen": "korku-kart",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "10:45",
+   "tur": "CAGRI",
+   "konu": "CRDO 2028 rehber yok gigawatt",
+   "duzen": "alinti",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "10:57",
+   "tur": "MEVSIMSELLIK",
+   "konu": "Aralık mevsimsellik",
+   "duzen": "tablo",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "11:03",
+   "tur": "CAGRI",
+   "konu": "MRVL FY28 22 Mr LITE",
+   "duzen": "alinti",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "11:12",
+   "tur": "GUNUN-BASLIKLARI",
+   "konu": "Vadeliler CRM SNOW beklenen hareket",
+   "duzen": "logo_yan",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "11:21",
+   "tur": "CAGRI",
+   "konu": "OKTA ajan kimlik Q4 kâr rehberi",
+   "duzen": "alinti",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "11:39",
+   "tur": "CAGRI",
+   "konu": "GTLB güven darboğaz NetARR 56",
+   "duzen": "alinti",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "11:57",
+   "tur": "CAGRI",
+   "konu": "MDB Atlas rehber üstü bölünmüş",
+   "duzen": "alinti",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "12:15",
+   "tur": "CAGRI",
+   "konu": "CRDO optik 10 kat müşteri yoğunlaşması",
+   "duzen": "alinti",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "12:33",
+   "tur": "CAGRI",
+   "konu": "MRVL EPS 9 LITE sulanma",
+   "duzen": "logo",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "12:51",
+   "tur": "CAGRI",
+   "konu": "OKTA en büyük iki anlaşma",
+   "duzen": "logo",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "13:09",
+   "tur": "CAGRI",
+   "konu": "GTLB Flex 100 Mn hedef",
+   "duzen": "logo",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "13:27",
+   "tur": "CAGRI",
+   "konu": "MDB Agent Engine Firebolt CEO",
+   "duzen": "logo",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "12:19",
+   "tur": "VERI-KREDI",
+   "konu": "HY primi 3 77->3 60",
+   "duzen": "cizgi",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "13:32",
+   "tur": "UZUN",
+   "konu": "NDX TA uzun: trend kırıldı  eşik 28.100",
+   "duzen": "mum_beyaz",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "13:49",
+   "tur": "CAGRI",
+   "konu": "MRVL capex varsayımı yanlış okunuyor  optik TAM",
+   "duzen": "alinti",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "15:03",
+   "tur": "ENES-HABER",
+   "konu": "AMD HPE Helios  Juniper ağ marjı",
+   "duzen": "logo_yan",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "16:12",
+   "tur": "VERI-KORELASYON",
+   "konu": "QQQ-TLT korelasyon -0 19",
+   "duzen": "cizgi",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "17:18",
+   "tur": "AKIS",
+   "konu": "SNDK Şubat 105C OI 914->20.120",
+   "duzen": "akis-kart",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "17:54",
+   "tur": "ENES-HABER",
+   "konu": "Terafab 100 EUV ASML 40 Mr",
+   "duzen": "logo_yan",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "18:48",
+   "tur": "SONDAKIKA",
+   "konu": "ALAB -12 MRVL UALink yorumu",
+   "duzen": "kart6-app",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "18:53",
+   "tur": "TA",
+   "konu": "NDX 27.200 gün içi test takibi",
+   "duzen": "ndx-30dk-mum",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "19:59",
+   "tur": "ENES-ISTEGI",
+   "konu": "IREN aylık 14-16 destek  ikili tepe hedefi",
+   "duzen": "iren-aylik-log",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "20:40",
+   "tur": "EGITICI",
+   "konu": "Opsiyon dönüş eşiği nedir QQQ 662 5",
+   "duzen": "kartsiz",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "21:07",
+   "tur": "ENES-HABER",
+   "konu": "SNDK CEO yeni NAND projesi yok",
+   "duzen": "alinti-kart",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "21:36",
+   "tur": "AKIS",
+   "konu": "HPQ bilanço sonrası akış  smart money yok",
+   "duzen": "kartsiz",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "21:42",
+   "tur": "ENES-HABER",
+   "konu": "TrendForce NAND kontrat 4Q27 -20-25  SNDK CEO köprüsü",
+   "duzen": "kartsiz",
+   "durum": "atıldı"
+  }
+ ],
+ "turler": [
+  "AKIS",
+  "ANMA",
+  "CAGRI",
+  "EGITICI",
+  "ENES-HABER",
+  "ENES-ISTEGI",
+  "GUNUN-BASLIKLARI",
+  "GUNUN-OLAYLARI",
+  "KORKU",
+  "MEVSIMSELLIK",
+  "SELAM",
+  "SONDAKIKA",
+  "TA",
+  "UZUN",
+  "VERI-KORELASYON",
+  "VERI-KREDI"
+ ],
+ "duzenler_son5": [
+  "iren-aylik-log",
+  "kartsiz",
+  "alinti-kart",
+  "kartsiz",
+  "kartsiz"
+ ],
  "acik_hatalar": []
 }
