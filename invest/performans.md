@@ -409,3 +409,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 02.12 | 12:51 | CAGRI | OKTA en büyük iki anlaşma | logo | 6b0fc98d43b88a018ed67e2e |
 | 02.12 | 13:09 | CAGRI | GTLB Flex 100 Mn hedef | logo | 6b0fc98d587c7033f5a5841f |
 | 02.12 | 13:27 | CAGRI | MDB Agent Engine Firebolt CEO | logo | 6b0fc98eed720a9923e4addb |
+| 02.12 | 12:19 | VERI-KREDI | HY primi 3,77->3,60 | cizgi | 6b0fe29c6a3cd0dbebc518eb |
