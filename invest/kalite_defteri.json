@@ -1,25 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "gelecek hafta mrvl bilançosu",
-"rekor": 0,
-"k89": [
-"esik"
-],
-"k89_son": "esik",
-"k89_hazir": [],
-"imza": "3p-duz-k-cerceve",
-"kalip": "N",
-"tur": "KARNE",
-"zaman": "28.11 20:26",
-"gun": "28.11",
-"uzunluk": 304,
-"metin": "Bu hafta tutan yorumlarım\n\n24.11 • çip hisseleri • $NVDA cuma kapanışının üstünde, $AMD ve $AVGO altında kalır dedim • çarşamba $NVDA 149,30, $AMD 406,03, $AVGO 300,86\n25.11 • Nasdaq 100 ayı eşiği • 24.980 savunulur dedim • cuma kapanışı 26.726\n\nGelecek hafta $MRVL bilançosu için aynı defteri tutacağım."
-},
-{
 "jargon": {
 "fiyatlama": 1,
 "konsensüs": 1
@@ -1292,5 +1272,25 @@
 "gun": "02.12",
 "uzunluk": 492,
 "metin": "GELİRDE BEKLENTİYİ EZEN $SNOW 3. ÇEYREK BİLANÇOSU\nEkim 2026 çeyreği, mali 2027 3. çeyrek\n\n• Gelir 1,74 milyar $ vs Bkl. 1,65 milyar $\n• Ürün geliri 1,68 milyar $, yıllık +%45\n• Hisse başı kâr 0,57 $ vs Bkl. 0,60 $\n• Faaliyet kârı 288 milyon $ vs Bkl. 259 milyon $\n\nYıllık Rehber\n• Ürün geliri ~6,23 milyar $, önceki rehber 6,07 milyar $\n• Ürün geliri büyümesi %39 vs Bkl. %36\n\nBen en çok hızlanmaya bakıyorum. Ürün geliri büyümesi bir önceki çeyrekteki %37'den %45'e çıktı. Ciddi bir sıçrama."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "yıllık gelir rehberi 46",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "fiyatlanan",
+"k89_hazir": [],
+"imza": "4p-satir-k-rakam",
+"kalip": "-",
+"tur": "BILANCO-RAKAM",
+"zaman": "03.12 00:13",
+"gun": "02.12",
+"uzunluk": 414,
+"metin": "$CRM 3. ÇEYREK BİLANÇOSU\nEkim 2026 çeyreği, mali 2027 3. çeyrek\n\n• Gelir 11,63 milyar $ vs Bkl. 11,46 milyar $\n• Hisse başı kâr 4,14 $ vs Bkl. 3,45 $\n• cRPO 33,6 milyar $, yıllık +%14\n\n4. Çeyrek Rehberi\n• Gelir 12,14-12,29 milyar $\n• Hisse başı kâr 3,40 $ vs Bkl. 3,56 $\n\nYıllık gelir rehberi 46,25-46,40 milyar $'a çekildi. Çeyrek güçlü ama ben asıl 4. çeyrek kâr rehberine takılıyorum, beklentinin altında kaldı."
 }
 ]
