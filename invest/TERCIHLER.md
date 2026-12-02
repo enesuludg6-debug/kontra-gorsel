@@ -99,3 +99,5 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 02.12 12:11 ENES: 'Bence' çok sık -> KURAL 169: tweet başına en çok 1, günde en çok 3 tweet, son 3 tweette varsa yok; hüküm işaretsiz doğrudan cümle (kapı kalip_siklik.py).
 
 - 02.12 13:45 ENES: seviyeyi yükselt; Serenity gibi derin analistlerin görüşlerine Enes atmadan ulaş -> KURAL 170 (UZMAN_LISTESI.md + uzman_kontrol.py kapısı; transkript+manşet+iyimser+kötümser+ikinci derece, 3 kaynak).
+
+- 02.12 15:18 ENES: hiçbir teknik analiz Enes onayı olmadan atılmaz -> KURAL 171 (ta_onay.py kapısı, ENES_ONAY=1 yalnız Enes "at" dedikten sonra).

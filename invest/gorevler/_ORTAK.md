@@ -6,6 +6,7 @@
 > **KURALLAR (23.11 20:50, kredi tasarrufu):** Bu dosyanın başındaki "!!!" kural blokları kelimesi kelimesine `invest/KURALLAR_TAM.md`'ye taşındı (hiçbiri silinmedi). Güncel kısa liste `invest/KURAL_DIZINI.md` (tur_basi.sh basar). Ayrıntı gerekince ilgili kural grep ile açılır.
 
 # SABİT GÖREVLERİN ORTAK KURALLARI
+- KURAL 171 (Enes 02.12 15:18): teknik analiz öğesi içeren hiçbir tweet Enes onayı olmadan atılmaz; kapı ta_onay.py DURDURUR. Gözetimsiz görevde taslağı sohbete gönder, TA kısmı olmadan temel versiyon atılabilir.
 
 - KURAL 104 (Enes 27.11 23:53): sabit veri görevlerinin kartları da kart4 ailesiyle çizilir (görev dosyasındaki kart3/veri_icerik --kart çağrısı yerine aynı veriyle uygun kart4 türü: korku/kalabalık -> olcer, vix/genişlik/kredi/faiz -> cizgi, faktör/rotasyon -> kiyas ya da siralama, putcall -> cizgi, iceriden -> iceriden, AAII -> kiyas, takvim -> takvim, tarihsel -> tarihsel).
 
