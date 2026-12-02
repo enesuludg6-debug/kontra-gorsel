@@ -276,3 +276,8 @@
 - kötümser: hâlâ zarar, serbest nakit marjı ~%2 (stocktitan.net); CFO değişimi (wiseek.ai)
 - ikinci derece: yapay zeka güvenliği talebi SASE tarafında ZS/PANW için de olumlu sinyal
 - kaynaklar: globenewswire.com, stocktitan.net, wiseek.ai, benzinga.com
+
+## 03.12 00:19 CRM-OpenAI ChatGPTforce
+- Salesforce + OpenAI 'ChatGPTforce': Salesforce CRM doğrudan ChatGPT içine; ChatGPT haftalık 1,2 milyar kullanıcı (salesforce.com bülten + stocktitan.net/BusinessWire)
+- sesle kayıt güncelleme, OpenAI dots ajanları canlı Salesforce verisiyle; Data 360 ile ChatGPT reklam hedeflemesi (aiparabellum.com + Enes metni)
+- Salesforce tüm geliştirici ve çalışanlarına ChatGPT Enterprise + Codex; Slack sesli etkileşim GPT modelleri (Enes metni, bülten)
