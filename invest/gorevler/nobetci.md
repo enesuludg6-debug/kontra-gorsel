@@ -9,3 +9,5 @@ Amaç: tur zinciri ya da paylaşım akışı koparsa aynı gün yakalamak. TWEET
 
 - KURAL 146 SÜREKLİLİK: list_triggers (bütün sayfalar) bekleyen HESAP=<aktif> adlarını `|` ile birleştirip `python3 invest/devir.py kontrol "<adlar>"` çalıştır; TAMAM değilse eksiği hemen kur/kaydet (YONETICI §5-146). Rapora tek satır.
 - KURAL 166 İSTİSNASIZ (Enes 02.12 10:34): 'Bugünün önemli olayları (TSİ)' tweeti ABD borsasının açık olduğu HER hafta içi gün 10:30'da günün ilk tweeti olarak atılır. Her sohbet, her hesap devri, her yeni oturum ve sabah kontrolü 'Sabit: günün olayları 10:30' zincirinin bekleyen görevini kontrol eder; yoksa `python3 invest/sonraki.py olaylar` ile hemen kurar. Zincir koptuysa ve saat 10:30-12:00 arasıysa liste hemen atılır.
+
+> KURAL 172 KREDİ (02.12): list_triggers (her sayfa ~50 KB) nöbetçide YALNIZ nobetci.py ALARM derse ya da DONGU son satırlarında son 3 saatte tur kaydı yoksa çalıştırılır; aksi halde 2. adım ve 146 süreklilik kontrolü atlanır (tam kontrol sabah kontrolü 09:00 ve gece özetinde aynen sürer). Yanıt taraması (138) günde 1 kez, 21:30 nöbetinde.

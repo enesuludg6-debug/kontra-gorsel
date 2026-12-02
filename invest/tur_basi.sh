@@ -8,9 +8,11 @@ echo "=== KILIT: $(grep -m1 '^AKTIF:' AKTIF_HESAP.md) (bu gorev HESAP=$H)"
 grep -qE "^AKTIF: $H[[:space:]]*$" AKTIF_HESAP.md || { echo "!!! AKTIF $H DEGIL -> HICBIR SEY YAPMA, GOREVI KAPAT"; exit 2; }
 tail -n 40 DONGU.md | grep -q '^DURDUR' && { echo "!!! DURDUR VAR -> DUR"; exit 3; }
 echo "=== SAAT (TSI): $(TZ=Europe/Istanbul date '+%d.%m %a %H:%M')"
-echo "=== KURAL_DIZINI.md (TEK kural listesi; tam metin KURALLAR_TAM.md, skill dosyalarini bastan OKUMA)"; cat KURAL_DIZINI.md
-echo "=== DURUM.md"; cat DURUM.md
-echo "=== DONGU son 30"; tail -n 30 DONGU.md | cut -c1-400
+# KURAL 172 KREDİ: KURAL_DIZINI ve DURUM yalnız DEĞİŞTİYSE ya da günün ilk çağrısında tam basılır; aksi halde son satırlar (tam metin dosyada, grep ile).
+_tam() { f=$1; d=$(TZ=Europe/Istanbul date +%Y%m%d); h=$(md5sum "$f" | cut -c1-10); s="alt_veri/.okundu_$(basename "$f")"; if [ "${TAM:-0}" = 1 ] || [ "$(cat "$s" 2>/dev/null)" != "$d-$h" ]; then cat "$f"; echo "$d-$h" > "$s"; else echo "  (değişmedi, bugün tam basıldı; tam metin: cat invest/$f | grep ile ara) son $2 satır:"; tail -n "$2" "$f" | cut -c1-300; fi; }
+echo "=== KURAL_DIZINI.md (TEK kural listesi; tam metin KURALLAR_TAM.md, skill dosyalarini bastan OKUMA)"; _tam KURAL_DIZINI.md 4
+echo "=== DURUM.md"; _tam DURUM.md 6
+echo "=== DONGU son 15"; tail -n 15 DONGU.md | cut -c1-300
 echo "=== SON OTOMATIK/ENES PAYLASIM"; grep -E '^- [0-9]{2}:[0-9]{2} \([0-9.]+\) (AUTO|ENES-ISTEGI)' DONGU.md | tail -n 3 | cut -c1-120
 echo "=== DERSLER (aktif + operasyon basliklari)"; sed -n '/^## AKTİF DERSLER/,/^## Gözlemler/p' DERSLER.md | grep -E '^(D|O)-0' | cut -c1-140
 echo "=== BUGUN SISTEM TWEETI (kural 42)"; python3 - <<'P'

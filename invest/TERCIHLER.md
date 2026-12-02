@@ -101,3 +101,5 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 02.12 13:45 ENES: seviyeyi yükselt; Serenity gibi derin analistlerin görüşlerine Enes atmadan ulaş -> KURAL 170 (UZMAN_LISTESI.md + uzman_kontrol.py kapısı; transkript+manşet+iyimser+kötümser+ikinci derece, 3 kaynak).
 
 - 02.12 15:18 ENES: hiçbir teknik analiz Enes onayı olmadan atılmaz -> KURAL 171 (ta_onay.py kapısı, ENES_ONAY=1 yalnız Enes "at" dedikten sonra).
+
+- 02.12 15:20 ENES: kredi tasarrufu ama hiçbir iş aksamasın -> KURAL 172 (tur_basi kısa tekrar, gorev_basi.py, _ORTAK ÇEKİRDEK, nöbetçi list_triggers yalnız ALARM, list_posts first<=10).

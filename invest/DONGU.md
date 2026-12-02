@@ -951,3 +951,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 15:03 (02.12) AUTO (ENES-HABER): logo_amd_hpe_0212.jpg (logo_yan) - Enes isteği+onay 15:03; AMD IR/globenewswire 02.12, HPE Q3FY25 bülteni marjlar, datacenterknowledge Q1FY26, Vultr 1,2 Mr (@wallstengine+hpe.com); UZMAN-TARAMA HPE Buffer 6b10091ae982dcd4e47d9f50. Son 3 duzen: mum_beyaz, alinti, logo_yan.
 - 15:07 TUR-0212-1505: tweet yok (15:03 AMD/HPE Enes onaylı atıldı). Uzman nabzı: Serenity/Shay/Wall St Engine son 12 saatte yeni derin paylaşım yok. Sonraki tur 17:15 (açılış penceresi).
 - 15:20 (02.12) KURAL 171 (Enes): TA yalnız Enes onayıyla; ta_onay.py kapıya eklendi; keylevels/gexbulten/vadesonu görevlerine not.
+- 15:30 (02.12) KURAL 172 KREDİ 2.0: tur_basi 89->13 KB (tekrar çağrı), gorev_basi.py ~3 KB, _ORTAK ÇEKİRDEK, nöbetçi list_triggers yalnız ALARM.
