@@ -36,7 +36,7 @@ if m['isimfiil'] > 3: puan -= 10; oneri.append(f"'-ması/-mesi' isim-fiil yoğun
 if m['parantez'] > 2: puan -= 8; oneri.append(f"{m['parantez']} parantez; en çok 1-2 terim açıklaması")
 if m['noktalivirgul']: puan -= 6 * m['noktalivirgul']; oneri.append("noktalı virgül yazı dili; nokta ya da 've' kullan")
 if m['iki_nokta'] > 1: puan -= 6; oneri.append("iki nokta ile sunum; düz cümle kur")
-if m['biz'] == 0 and m['n'] >= 3: puan -= 10; oneri.append("okurla bağ yok: 'gördük', 'bizi ilgilendiren', 'bence' gibi insan öznesi yok")
+if m['biz'] == 0 and m['n'] >= 3: puan -= 10; oneri.append("okurla bağ yok: 'gördük', 'bizi ilgilendiren', 'ben' gibi insan öznesi yok ('bence' kural 169 ile sınırlı)")
 puan = max(0, puan)
 print(f"İNSAN PUANI {puan}/100 (ort {m['ort']:.1f} kelime, sapma {m['sapma']:.1f}, cümle {m['n']})")
 for o in oneri: print("  -", o)
