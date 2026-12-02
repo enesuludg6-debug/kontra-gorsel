@@ -919,3 +919,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:2x SABAH ANALİZİ 02.12: BE 78/UW4, CBRS 75/UW1, COHR 72/UW1, RKLB 47/UW4, TSLA 45/UW0. Tweet yok (≥7 yok).
 - 10:28 günaydın (6b0fc895). 10:33 GÜNÜN OLAYLARI (6b0fc9e2, kural 166 yeni zincir). Görüşme tweetleri 10 adet 10:45-13:27 planlandı (alıntı kartı kural 165); Çağrı görevleri: MDB kapatıldı, MRVL/CRDO/GTLB prompt 'iptal, tweet yok' yapıldı (kapatma izni reddedildi), OKTA yalnız TEST 23:10.
 - 10:41 KORKU 34,9 (6b0fcbab) shareNow. NOT: Buffer planlı gönderi sınırı 10 (planda); kuyruk dolu iken diğer görevler customScheduled yerine shareNow kullanmalı ya da kuyruk boşalınca planlamalı.
+- 10:50 KURAL 167 eklendi; 9 planlı görüşme tweeti görüş taramasına göre edit_post ile güncellendi (CRDO1 10:45 atılmıştı).

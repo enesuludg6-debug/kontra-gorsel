@@ -77,3 +77,9 @@
 - MDB: Atlas 4 çeyrektir ~%29 (Longbridge, Futu). Alıntı Atlas 200-300 bp rehber üstü (Investing). Firebolt ~164 Mn$ net nakit (FourWeekMBA). CEO araması sürüyor (GuruFocus, SEC 8-K Ittycheria geçici).
 - OKTA: Alıntı "system of record for agent identities" ve "momentum is really not from the AI products" (Investing). En büyük iki anlaşma, YZ müşterisi 2 katından fazla (GuruFocus, CNBC). Q4 gelir büyümesi rehberi %10-11 (GuruFocus). Hisse %8 düştü (CNBC). cRPO 2,671 Mr$ +%15 (SEC 8-K, FourWeekMBA).
 - GTLB: "AI has made code abundant, and trust is now the constraint", Net ARR +%56, ikinci çeyrek hızlanma (SEC 8-K, last10k). Flex 6 Mn$ gelir zamanlaması (SEC 8-K). Kullanım bazlı 100 Mn$ yıllık hız hedefi aşıldı (Moomoo).
+## 02.12 10:50 Görüşme sonrası görüş taraması (kural 167)
+- MRVL: AH düşüş, LITE alımının stratejisi ve uygulama riskinde piyasa bölünmüş (X TopStockAlerts1, Futu/Longbridge "dilution risk"). LITE primi MRVL düşüşüyle eridi (X ParadisLabs, X VanquishTrader sulandırma endişesi).
+- OKTA: Q4 EPS rehberi 0,97-0,99 $ vs 1,03 tahmin, gelir rehberi uyumlu, FY27 rehberi tahmin üstü (X WOLF_Financial); CNBC "guidance came in light".
+- GTLB: kötümser tez net retention düşüşü/yavaşlama (X Finsee Q1-Q2); gelir +%20,2 (SEC 8-K).
+- MDB: Atlas %29'da "takıldı" (Longbridge, Futu) vs "istikrarlı/dayanıklı" (X Finsee); Desai'nin Meta'ya gitmesi kırmızı bayrak (X StockMarketNerd, SEC 8-K).
+- CRDO: ilk 4 müşteri gelirin %84'ü (Seeking Alpha X, TIKR); optik karışımı brüt marjı sulandırır ama mutlak kâr sağlıklı (X Jeff Pu, Nasdaq/MarketBeat).
