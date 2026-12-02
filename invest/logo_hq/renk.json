@@ -370,5 +370,9 @@
  "SIG": {
   "renk": "#FFFFFF",
   "tur": "png"
+ },
+ "HPQ": {
+  "renk": "#FFFFFF",
+  "tur": "png"
  }
 }

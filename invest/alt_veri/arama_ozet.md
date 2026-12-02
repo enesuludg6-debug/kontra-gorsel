@@ -196,3 +196,28 @@
 - kötümser: yapay zeka maliyeti marjı eziyor, prim değerleme hata payı bırakmıyor (TIKR); yıllık +%50'ye yakın getiri sonrası beklenti yüksek
 - ikinci derece: veri ambarı göçleri ve yapay zeka iş yükleri bulut tüketimini artırıyor; SNOW rehberi MDB/DDOG gibi tüketim bazlı yazılımlar için sinyal
 - kaynaklar: tikr.com, finimize.com (Morgan Stanley), seekingalpha.com, fool.com, unusualwhales.com
+
+## 02.12 22:55 HPQ TEZ (Enes isteği)
+- 4Ç FY26 (31.10 biten): gelir 16,0 milyar $ +%9,3; düz. EPS 0,83 (sec.gov 8-K ex99.1 + UW earnings 0,83 -> 2 kaynak)
+- PC geliri 11,8 milyar $ +%14, faaliyet marjı %3,0 (önceki çeyrek %4,6: sec.gov Q3 8-K + finviz) ; kurumsal PC +%23 8,6 milyar $; tüketici -%7; PC adedi -%29 (sec.gov 8-K)
+- cihaz başına gelir: 1,14/0,71 = 1,61 -> kabaca %60 artış (kendi hesap, sec.gov rakamlarıyla)
+- yapay zeka PC'si sevkiyatın neredeyse %60'ı (CEO, sec.gov 8-K); 1Ç'de %35 (247wallst + yahoo)
+- brüt marj ~%17,5 vs geçen yıl ~%20,2 (sec.gov rakamlarıyla hesap: 2.800/16.004)
+- sarf malzemesi geliri -%2 (sec.gov)
+- FY27 rehber düz. EPS 3,15-3,45 $, orta 3,30; 1Ç FY27 0,66-0,76; FY27 serbest nakit 2,9-3,1 milyar $ (sec.gov)
+- FY26 hissedara dönüş 2,3 milyar $ = serbest nakit akışının ~%70'i (sec.gov)
+- temettü 0,30 -> 0,31 $ çeyreklik; yıllık 1,24/31,34 = %4 civarı (sec.gov + fiyat.py)
+- fiyat 31,34 (fiyat.py 22:51) / 3,30 = 9,5 kat
+- bilanço sonrası 27,94 -> 31,15 yaklaşık +%11 (UW ohlc; 24-25.11)
+- bellek maliyeti PC malzeme maliyetinin ~%35'i (247wallst + yahoo, 1Ç FY26)
+- NAND kontrat 2Ç27'den itibaren tüm kategorilerde düşüş (trendforce.com 19.11 + theregister)
+- Windows 11 yenilemesi + yapay zeka PC talebi büyümeyi destekliyor (briefing.com)
+
+## 02.12 22:55 UZMAN-TARAMA $HPQ
+- transkript: CEO yapay zeka PC'lerinin sevkiyatın neredeyse %60'ına ulaştığını söyledi; CFO rehberde 'süren maliyet ve talep baskısına karşı ihtiyatlı görüş' (sec.gov 8-K)
+- manşet: beklentiyi aşan kâr ve temettü artışı; manşetin altında PC marjı %4,6'dan %3,0'a düştü, adet -%29
+- iyimser: yapay zeka PC'si fiyat/karışım gücü bellek maliyetini fiyata yansıtıyor; kurumsal yenileme döngüsü (briefing.com, simplywall.st/webull)
+- kötümser: bellek maliyeti malzeme maliyetinin ~%35'i, adet düşüşü çift hanede, yazıcı yapısal geriliyor (247wallst.com, yahoo.com, seekingalpha.com)
+- ikinci derece: NAND/DRAM kontrat fiyatları 2Ç27'den düşerse (trendforce.com) en çok fayda gören bellek alıcıları HPQ/DELL gibi PC üreticileri; opsiyonda Eylül27 32C alımları var (unusualwhales.com)
+- kaynaklar: sec.gov, briefing.com, 247wallst.com, seekingalpha.com, trendforce.com, unusualwhales.com
+- HPQ FY26 hisse geri alımı 1,2 milyar $, temettü 1,1 milyar $; yıl sonu brüt nakit 4,4 milyar $ (sec.gov 8-K)
