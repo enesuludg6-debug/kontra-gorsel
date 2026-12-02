@@ -1,27 +1,6 @@
 [
 {
 "jargon": {
-"çarpan": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "önümüzdeki 12 ayın beklenen",
-"rekor": 1,
-"k89": [
-"fark"
-],
-"k89_son": "fark",
-"k89_hazir": [],
-"imza": "2p-duz-k-rakam",
-"kalip": "D",
-"tur": "GORUS",
-"zaman": "28.11 17:37",
-"gun": "28.11",
-"uzunluk": 275
-},
-{
-"jargon": {
 "ayrışma": 1
 },
 "tarih": [],
@@ -1284,5 +1263,29 @@
 "gun": "02.12",
 "uzunluk": 315,
 "metin": "$CRM BİLANÇO BEKLENTİSİ (bu gece 00:00)\n• Gelir Bkl. ~11,5 milyar $ (yıllık +%12 civarı)\n• Hisse başı kâr Bkl. ~3,45 $\n• Opsiyonlar ±%8 hareket fiyatlıyor\n\nŞirketin kendi rehberi 11,42-11,50 milyar $. Piyasa üst ucun biraz üstünü bekliyor. Ben gelirden çok yıllık rehbere ve sözleşmeli gelirdeki büyümeye bakacağım."
+},
+{
+"jargon": {
+"fiyatlama": 1
+},
+"tarih": [],
+"terim": [
+"rpo"
+],
+"acilis": "normal",
+"kapanis": "i zlediğim kalem sözleşmeli",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "2p-satir-k-rakam",
+"kalip": "A",
+"tur": "BEKLENTI",
+"zaman": "02.12 22:47",
+"gun": "02.12",
+"uzunluk": 265,
+"metin": "$SNOW BİLANÇO BEKLENTİSİ (bu gece 00:05)\n• Gelir Bkl. ~1,65 milyar $\n• Düzeltilmiş hisse başı kâr Bkl. ~0,60 $\n• Opsiyonlar ±%11 hareket fiyatlıyor\n\nİzlediğim kalem sözleşmeli gelir (RPO) büyümesi. %30'un üstünde kalırsa yapay zekâ talebi gelire dönüşüyor demektir."
 }
 ]
