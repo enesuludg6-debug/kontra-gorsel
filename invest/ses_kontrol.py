@@ -16,6 +16,7 @@ if uz and sum(n for n, _ in uz) / len(uz) > 13: hata.append(f"cümle ortalaması
 RAPOR = r"gerekçem basit|kısacası|işin özü|söz konusu|ilgili olarak|bu bağlamda|dikkat çekici|(?<!\w)önemle|mevcut durumda|bu çerçevede|göz önünde bulundur|altını çiz|belirtmek gerek|ifade etmek gerek|kayda değer|nitelendir|yadsınamaz|şüphesiz ki|bir yandan .* öte yandan"
 for m in set(re.findall(RAPOR, t.lower())): hata.append(f"rapor dili: '{m}' -> Enes böyle konuşmaz")
 top = len(t.split()) if not re.search(r"(?m)^•.*Bkl\.", t) else sum(len(c.split()) for c in cumle)  # kural 160: bilanço madde satırları sayılmaz
-if top > 60: hata.append(f"toplam {top} kelime > 60: Enes tweetleri medyan 9 kelime; 1-3 cümleye indir (uzun analiz değilse)")
+import os
+if top > 60 and os.environ.get("UZUN") != "1": hata.append(f"toplam {top} kelime > 60: Enes tweetleri medyan 9 kelime; 1-3 cümleye indir (uzun analiz değilse)")
 print("SES TEMIZ" if not hata else "SES HATA (kural 102) -> Enes sesiyle yeniden yaz:\n  - " + "\n  - ".join(hata))
 sys.exit(1 if hata else 0)

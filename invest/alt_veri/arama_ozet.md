@@ -94,3 +94,11 @@
 
 ## 02.12 12:15 Kredi stresi (VERI-KREDI)
 - HY primi (ICE BofA BAMLH0A0HYM2, FRED): 30.11 %3,60; 25-26.11 %3,77 (son dönem zirvesi); 23.11 %3,63. Eşik %4 (veri_icerik.py okuma kuralı). Korku-açgözlülük 24.11 11,0 -> 01.12 34,9 (CNN, korku.py).
+
+## 02.12 13:35 NDX teknik analiz (Enes isteği, taslak)
+- NDX 01.12 kapanış 27.524 (Yahoo kart6), 20.11 gün içi dip 24.910 (Yahoo), Ekim zirvesi 06.10 31.361 (Yahoo). %10,5 toparlanma (hesap).
+- Ortalamalar (Yahoo, kendi hesap): 20g ÜOH 27.296 / BOH 27.184; 50g BOH 28.899, ÜOH 28.235; 200g BOH 28.124, ÜOH 28.177. RSI(14) ~49,5.
+- Düşen trend (06.10 tepe -> 11.11 tepe) bugün ~27.200 (kendi hesap). Forex.com 02.12: 27.100 direnç = 20 ÜOH + düşen trend + %50 Fib; 28.100 = 50/200 ÜOH + %38,2.
+- StoneX: 26.258 yıl içinde defalarca destek/direnç; 28.745-29.000 uzun vadeli direnç bölgesi. FXEmpire: 52 haftalık ort. 27.485.
+- QQQ GEX (UW, OI, 01.12): put duvarı 670, call duvarı 680, gamma dönüşü 663, QQQ kapanış 670,01. Oran NDX/QQQ ~41,08 -> 680 ≈ 27.935, 663 ≈ 27.236.
+- İkili dip (Yahoo): 20.11 dip 24.910, 25.11 dip 24.971 (kapanış 26.047, uzun alt fitil), aradaki tepe 23.11 27.019; hedef 27.019+(27.019-24.910)=29.128 (hesap). Fib: 30.03 dip 22.841 - 06.10 tepe 31.361; %50=27.101, %38,2 geri çekilme=28.106 (hesap; Forex.com 27.100/28.100 ile aynı).

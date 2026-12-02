@@ -114,9 +114,9 @@ def mum_beyaz(t, ay=6, seviyeler=(), trend=(), out=None, kaynak="Veri: Yahoo Fin
     ax.bar(x, np.maximum(abs(c - o), (h.max() - l.min()) * 0.002), bottom=np.minimum(o, c), width=0.65, color=np.where(upm, UP, DOWN))
     lo = min([l.min()] + [s for s, _ in seviyeler]); hi = max([h.max()] + [s for s, _ in seviyeler]); ax.set_ylim(lo - (hi - lo) * 0.22, hi + (hi - lo) * 0.05); ax.set_xlim(-1, len(x) + 4)
     for s, e in seviyeler:
-        ax.axhline(s, color="#2563EB", lw=1.4); ax.text(2, s, f" {e}", color="#2563EB", font=F, fontsize=13, va="bottom")
+        ax.axhline(s, color="#2563EB", lw=1.4); ax.text(2, s, f" {e}", color="#2563EB", font=F, fontsize=13, va="bottom", bbox=dict(fc=W, ec="none", pad=1.5, alpha=0.85))
     for i0, y0, i1, y1 in trend: ax.plot([i0, i1], [y0, y1], color="#7C3AED", lw=2)
-    ax.text(0.01, 0.97, f"{t} · Günlük", transform=ax.transAxes, font=F, fontweight="semibold", fontsize=18, color=INK, va="top")
+    ax.text(0.01, 0.97, f"{ {'^NDX': 'Nasdaq 100', '^GSPC': 'S&P 500'}.get(t, t)} · Günlük", transform=ax.transAxes, font=F, fontweight="semibold", fontsize=18, color=INK, va="top")
     ax.yaxis.tick_right(); ax.tick_params(length=0, labelsize=12, colors=MUT); ax.set_xticks([])
     ax.grid(color=HAIR, lw=1)
     for s in ax.spines.values(): s.set_visible(False)
