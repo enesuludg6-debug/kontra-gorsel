@@ -990,3 +990,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 00:37 (03.12) AUTO (BILANCO-TOPLU): g/toplu_sonuc_0312.jpg (A) - 160-B d Buffer 6b108f879850d5cafe6cc12e. Son 3 duzen: A, A, A.
 - 03.12 00:37 (F): Enes 'bugün atman gerekenleri hepsini hemen' -> SNOW CFO, NTSK CFO+AWS, toplu sonuç shareNow arka arkaya. 02.12 bilanço gecesi tamam: beklenti x3, sonuç x4, ek duyuru x5, CRM neden, SNOW düşünce, toplu. NTSK/AI seans sonrası hareket iki kaynakta bulunamadı, toplu tweette yazılmadı; NTSK/AI düşünce tweeti atılmadı (177 X taraması + hareket verisi yok). 10:45 çağrı tweetlerinde 177 uygulanacak.
 - 03.12 00:41 Enes NTSK yazılı-logo görselli tweet(ler)i sildi (CFO ve/veya sonuç). KURAL 179 eklendi; NTSK logosu yok, Enes'ten istendi.
+- 00:50 (03.12) takip görevi: AI sonuç (00:31), CRM neden (00:31), SNOW düşünce (00:32) + SNOW CFO/AH +%10 (00:37) zaten atılmıştı; NTSK seans sonrası 2 kaynakta yok. Yeni tweet yok (tekrar olurdu).
