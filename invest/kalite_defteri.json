@@ -1,24 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "aaoi ve iren 52",
-"rekor": 0,
-"k89": [
-"fark"
-],
-"k89_son": "fark",
-"k89_hazir": [],
-"imza": "2p-duz-k-cerceve",
-"kalip": "L",
-"tur": "K111-LISTE",
-"zaman": "28.11 15:35",
-"gun": "28.11",
-"uzunluk": 306
-},
-{
 "jargon": {
 "fiyatlama": 1
 },
@@ -1279,5 +1260,23 @@
 "gun": "02.12",
 "uzunluk": 386,
 "metin": "Opsiyon piyasasında endeksin hızını belirleyen eşiği her gün izliyorum.\n\nOpsiyon satan kurumlar riski dengelemek için hisse alıp satar. Fiyat eşiğin üstündeyken yükselişte satar, düşüşte alırlar. Hareket küçülür. Eşiğin altında tersini yaparlar, hareket büyür.\n\nBugün $QQQ'da eşik 662,5 $ civarı. Gün içi dip 662 $'da geldi ve alıcı çıktı. Kapanış üstündeyse yarın sakin seans beklerim."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "yeni oyuncu yoksa döngünün",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-ticker",
+"kalip": "B",
+"tur": "ENES-HABER",
+"zaman": "02.12 21:07",
+"gun": "02.12",
+"uzunluk": 340,
+"metin": "$SNDK CEO'su: son bir yılda yeni NAND projesi açıklayan yok. Arz sıkıntısına rağmen kimse bu işe girmiyor, teknolojiyi kopyalamak çok zor.\n\nBellekte fiyatı her döngüde yeni kapasite bozar. Kâr artar, herkes fabrika kurar, fiyat çöker.\n\nYeni oyuncu yoksa döngünün bu yarısı kalkıyor. $SNDK'yı bu yüzden klasik bellek hissesi gibi görmüyorum."
 }
 ]
