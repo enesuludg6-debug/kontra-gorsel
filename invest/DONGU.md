@@ -988,3 +988,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 00:37 (03.12) AUTO (HABER): g/snow_cfo_0312.jpg (A) - kural 176 ek duyuru Buffer 6b108f83625246225f32f0ae. Son 3 duzen: logo-tek, logo-tek, A.
 - 00:37 (03.12) AUTO (HABER): g/ntsk_cfo_0312.jpg (A) - kural 176 ek duyuru Buffer 6b108f8462d1ed70f77bb542. Son 3 duzen: logo-tek, A, A.
 - 00:37 (03.12) AUTO (BILANCO-TOPLU): g/toplu_sonuc_0312.jpg (A) - 160-B d Buffer 6b108f879850d5cafe6cc12e. Son 3 duzen: A, A, A.
+- 03.12 00:37 (F): Enes 'bugün atman gerekenleri hepsini hemen' -> SNOW CFO, NTSK CFO+AWS, toplu sonuç shareNow arka arkaya. 02.12 bilanço gecesi tamam: beklenti x3, sonuç x4, ek duyuru x5, CRM neden, SNOW düşünce, toplu. NTSK/AI seans sonrası hareket iki kaynakta bulunamadı, toplu tweette yazılmadı; NTSK/AI düşünce tweeti atılmadı (177 X taraması + hareket verisi yok). 10:45 çağrı tweetlerinde 177 uygulanacak.
