@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-01",
+ "tarih": "2026-12-02",
  "hedef": 40,
  "kova": "36+",
  "kova_veri": {
@@ -9,9 +9,9 @@
    "gun": 5
   },
   "13-20": {
-   "tweet_basi_medyan": 374,
-   "gunluk_toplam_medyan": 6707,
-   "gun": 2
+   "tweet_basi_medyan": 422,
+   "gunluk_toplam_medyan": 8637,
+   "gun": 3
   },
   "7-12": {
    "tweet_basi_medyan": 332,
@@ -19,13 +19,13 @@
    "gun": 1
   },
   "21-35": {
-   "tweet_basi_medyan": 434,
-   "gunluk_toplam_medyan": 17016,
-   "gun": 4
+   "tweet_basi_medyan": 439,
+   "gunluk_toplam_medyan": 17217,
+   "gun": 5
   },
   "2-6": {
-   "tweet_basi_medyan": 516,
-   "gunluk_toplam_medyan": 1912,
+   "tweet_basi_medyan": 499,
+   "gunluk_toplam_medyan": 499,
    "gun": 1
   }
  },
@@ -37,43 +37,43 @@
   ],
   [
    "21-24",
-   408,
-   79
+   427,
+   86
   ],
   [
    "12-15",
-   373,
-   85
+   384,
+   92
   ],
   [
    "18-21",
-   369,
-   95
+   374,
+   103
   ]
  ],
  "en_zayif_saatler": [
   [
    "09-12",
-   346,
-   53
+   350,
+   56
   ],
   [
-   "15-18",
-   345,
-   86
+   "00-03",
+   349,
+   45
   ]
  ],
  "oncelikli_turler": [
-  "VADELI",
-  "DERIN",
+  "K111",
+  "UZUN",
   "SONDAKIKA",
-  "TEKNIK",
-  "PORTFOY",
-  "EGITICI"
+  "DERIN",
+  "VADELI",
+  "GORUS"
  ],
  "azalt": [
+  "13F",
   "BEKLENTI",
-  "VERI",
   "CAGRI",
   "DETAY"
  ],
