@@ -131,3 +131,10 @@
 ## 02.12 17:58 ENES-HABER Terafab ASML
 - İddia (Enes iletti, birincil kaynak bulunamadı -> 'söyleniyor'): Terafab 2030'a kadar 100'e kadar EUV, ~40 Mr $ potansiyel sipariş, ASML tahminlerinde yok. Tutarlılık: EUV birim fiyatı 350 Mn $ üstü (kucoin.com), 100 x ~400 Mn = ~40 Mr.
 - ASML 2026 satış rehberi 36-40 Mr € (dealroom.co). ASML CEO Fouquet Musk'la doğrudan görüştüğünü doğruladı (tomshardware.com, Reuters). Terafab ilk EUV makinesi 2027 ortası (tomshardware.com aktaran bisnis.com). SPCX ticker (nasdaq.com, euronews.com).
+
+## 02.12 18:50 UZMAN-TARAMA $ALAB
+- transkript: MRVL Q3 FY27 çağrısı (stockanalysis.com, 247wallst.com aktarımı): Murphy 'leading customers decisively shifted towards Ethernet-based architectures for scale-up', 'no longer a market for dedicated UAL switches', UAL ekibini Ethernet'e kaydırdı.
+- manşet: ALAB -%12 (Yahoo fiyat.py), sebep MRVL yorumu; TD Cowen bunu ALAB için olumsuz okuma olarak gösterdi (cnbc.com, investing.com). ALAB 01.12 kapanış 226,33, seans sonrası 209,53 (-%7,42) (247wallst.com).
+- iyimser: ALAB UALink Scorpio anahtarları müşteri dağıtımı 2027 2. yarı bekleniyordu, bugünkü gelirde önemsiz (stocktwits.com yorumları, teyit: ürün henüz hacimde değil cryptobriefing.com 'dropped before it ever shipped in volume').
+- kötümser: ALAB değerlemesi yüksek (weissratings.com ileri F/K 88), büyüme hikâyesinin bir ayağı UALink; CRDO da -%7,9 (Yahoo).
+- ikinci derece: Ethernet scale-up kazanan $AVGO (Tomahawk 6, HPE Helios rafında, @ogawa_tter / hpe), $MRVL kendisi Ethernet'e döndü.
