@@ -1,26 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "eşik kapanışta kırılmadı endeks",
-"rekor": 0,
-"k89": [
-"katalizor",
-"esik"
-],
-"k89_son": "esik",
-"k89_hazir": [],
-"imza": "3p-duz-k-cerceve",
-"kalip": "N",
-"tur": "TEKNIK",
-"zaman": "28.11 20:49",
-"gun": "28.11",
-"uzunluk": 297,
-"metin": "Ne demiştik, ne oldu\n\nBildiğiniz üzere 25 Kasım'da Nasdaq 100 gün içinde 24.971'e inmiş, 24.980'deki ayı piyasası eşiğinin 9 puan altını görmüştü. O akşam eşik kapanışta kırılmadıkça ayı piyasası başlamaz demiştik.\n\nEşik kapanışta kırılmadı. Endeks cuma günü 26.726'dan kapattı, eşiğin %7 üstünde."
-},
-{
 "jargon": {
 "katalizör": 1,
 "pozisyonlanma": 1
@@ -1275,5 +1254,23 @@
 "gun": "02.12",
 "uzunluk": 375,
 "metin": "Bilançonun üstüne $CRM'den bir haber daha geldi. OpenAI ile \"ChatGPTforce\" anlaşması yapıldı, $CRM'in sistemi doğrudan ChatGPT'nin içine giriyor.\n\nSatışçılar kayıtlarını sesle güncelleyecek. OpenAI'ın ajanları canlı müşteri verisiyle çalışacak.\n\nHaftada 1,2 milyar kişinin kullandığı bir platforma girmek önemli. Yapay zekanın CRM'i yiyeceği korkusuna bundan iyi cevap olmaz."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "jane street bir piyasa",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "-",
+"tur": "SONDAKIKA",
+"zaman": "03.12 00:19",
+"gun": "02.12",
+"uzunluk": 433,
+"metin": "Jane Street, $NBIS'te %5,8'lik pasif pay bildirdi. Yaklaşık 14,9 milyon hisse, çoğu Jane Street Capital'de.\n\nSon iki haftada aynı şirketten $IREN'de %6,5, $WULF'ta %5,9'luk bildirim gelmişti. Yapay zeka altyapı hisselerinde sistemli bir pozisyon var.\n\nJane Street bir piyasa yapıcı, bu payın bir kısmı opsiyon işlemlerinin karşılığı olabilir. Yine de bu büyüklükte bir pozisyon $NBIS'teki likiditenin ve ilginin arttığını gösteriyor."
 }
 ]
