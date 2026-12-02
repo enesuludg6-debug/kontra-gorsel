@@ -493,56 +493,61 @@ tarih,saat,kaynak,tur,gorus,konu,duzen,buffer_id,gorunt,begeni,yanit,repost,er,o
 2026-11-28,22:25,enes,TEKNIK*,?,Bu düşüşte 200 günlüğünü hiç vermeyen büyük isim $MSFT oldu.,,6b0b2ac7d2877b3d899a5cbd,147,0,0,0,1.36,2026-11-30T19:42
 2026-11-28,22:27,enes,TEKNIK*,?,Bu düşüşte 200 günlüğünü hiç vermeyen büyük isim $MSFT oldu.,,6b0b2b19e771611f8fe3c77f,599,5,0,0,4.34,2026-11-30T19:42
 2026-11-28,22:30,sistem,TA-STIL,evet,TA-STİL MSFT 200G hiç vermedi (spluscollective 18.11 '200ma en önemli  çizgisini tutanı izle' tezi)  NVDA -%39,stil,ENES-ELLE,,,,,,
-2026-11-29,01:00,enes,HABER*,?,Nasdaq ve NYSE Arca pazar akşamından cuma akşamına kadar kes,,6b0b4efdd2877b3d899b5461,621,4,0,0,4.51,2026-11-30T19:42
+2026-11-29,01:00,enes,HABER*,?,Nasdaq ve NYSE Arca pazar akşamından cuma akşamına kadar kes,,6b0b4efdd2877b3d899b5461,625,4,0,0,4.48,2026-12-01T18:43
 2026-11-29,01:05,sistem,K111-HABER,evet,K111 ORAN:2x insiderwave 797 6B/399 3B: ABD borsası 6 Aralık'tan 23 saat (TSİ seans saatleri),ozel,ENES-ELLE,,,,,,
-2026-11-29,09:39,enes,HABER*,?,"Herkese günaydın,iyi pazarlar harika bir gün olsun.",,6b0bc8a7997f5932936f7183,345,4,0,0,2.03,2026-11-30T19:42
+2026-11-29,09:39,enes,HABER*,?,"Herkese günaydın,iyi pazarlar harika bir gün olsun.",,6b0bc8a7997f5932936f7183,347,4,0,0,2.02,2026-12-01T18:43
 2026-11-29,09:40,sistem,TEZ,evet,TEZ neocloud 1 0-1 2x kapasite (Leopold Q3) + NBIS 25 mn$/MW  peşin ödeme >%100 capex; spot %75 vs %15,haber,ENES-ELLE,,,,,,
 2026-11-29,10:30,sistem,EGITICI,evet,EGITICI GPU ile ASIC farkı (DRAM/NAND kalıbı  perf dersi 29.11)  MRVL salı,k4_kiyas,ENES-ELLE,,,,,,
-2026-11-29,11:17,sistem,SONDAKIKA,evet,Kasım SOX -%14 civarı  NVDA/MU/MRVL -26-28  GOOGL düz; capex kesilmedikçe risk/ödül lehimize,kartsiz,6b0bdf8e26fc92a50f0c800d,930,6,0,0,0.75,2026-11-30T19:42
-2026-11-29,12:00,sistem,TEKNIK,evet,SPX 200G altında (7297 vs 7354)  zirveden %6.7  direnç 50G 7596 (planlı),kartsiz,6b0bdfc816ff01c0e50c26f6,594,6,0,0,1.85,2026-11-30T19:42
-2026-11-29,12:40,sistem,TABLO,evet,Zirveden uzaklık tablosu MU47 NVDA37 AMD35 TSLA18 SPX7  MRVL Salı sınav (planlı; haftalık tablo 1/2),kartsiz,6b0bdfc85d138ae0a84db38f,1322,9,1,0,2.04,2026-11-30T19:42
-2026-11-29,13:20,sistem,AKIS,evet,MRVL 4 Ara 160C 2002 kontrat 1.66->3.00  put 130/120 1198; straddle 140 ~20$ ~%14; FY28 18B (planlı),kartsiz,6b0be5525d138ae0a84fb9cc,2547,24,3,0,5.54,2026-11-30T19:42
-2026-11-29,14:00,sistem,DERIN,evet,planlı Q05 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9c95d138ae0a851a045,681,7,0,0,1.32,2026-11-30T19:42
-2026-11-29,14:50,sistem,EGITICI,evet,planlı Q06 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9c96c638cc069a36c23,385,3,0,0,2.34,2026-11-30T19:42
-2026-11-29,15:40,sistem,SONDAKIKA,evet,planlı Q07 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9ca26fc92a50f104d02,785,9,0,0,1.78,2026-11-30T19:42
-2026-11-29,16:30,sistem,KISA,evet,planlı Q08 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9ca247644ad4c41d354,698,7,1,0,1.43,2026-11-30T19:42
-2026-11-29,17:20,sistem,BAGLAM,evet,planlı Q09 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9ca26fc92a50f104d96,456,4,0,0,1.1,2026-11-30T19:42
-2026-11-29,18:10,sistem,UZUN,evet,planlı Q10 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9cbc7ca1e95efbad80e,738,7,0,0,2.98,2026-11-30T19:42
-2026-11-29,19:00,sistem,TEZ,evet,planlı Q11 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9e216ff01c0e50ffda9,2241,16,1,0,1.87,2026-11-30T19:42
-2026-11-29,19:50,sistem,BAGLAM,evet,planlı Q12 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9e2247644ad4c41ea22,653,8,0,0,2.3,2026-11-30T19:42
-2026-11-30,09:31,enes,HABER*,?,"Herkese günaydın.  Yeni bir gün, yeni fırsatlar, yeni hedefl",,6b0d185fdec7a480262c4471,499,8,1,0,4.01,2026-11-30T19:42
-2026-11-30,13:24,enes,HABER*,?,Samsung’un ilk insansı robotu HR’nin ocak ayında CES’te tanı,,6b0d4ee407f5c82f6dbe716b,,,,,,
-2026-11-30,14:49,enes,HABER*,?,JPMorgan’a göre ABD’nin MATCH Act’i yasalaşırsa $ASML’nin 20,,6b0d62e4e7db49919e2c38e9,,,,,,
-2026-11-30,17:36,enes,HABER*,?,Endeksten çıkarmasınlar diye yükseliyor. $NBIS 😅,,6b0d89ee024341c716788e17,,,,,,
-2026-11-30,20:18,sistem,SONDAKIKA,evet,$NVDA ayrışma sepet toparlanırken yatay  ileri F/K 12 [merak radarı yok],kartsiz,6b0dafe1c338cfde970ead27,,,,,,
-2026-11-30,20:40,sistem,AKIS,evet,AKIS LUNR 12C 19.03.27 ~272K$ ask ort 2 23 (FL0WG0D  Enes ekranı; Yahoo doğrulama hacim 1718),kartsiz,6b0db24e935a1cc47edfb7e6,,,,,,
-2026-11-30,20:46,sistem,AKIS,evet,AKIS TSLA 220C 08.01.27 ~5 4M$ derin içeride (hisse ikamesi) (WhalesFlowRadar  Enes ekranı),kiyas,6b0db68065dff65b50debb12,,,,,,
-2026-11-30,21:05,sistem,TEKNIK,evet,TA-STİL 1/2 SPY haftalık 40H ortalama 734 5 sınavı (Jake__Wujastyk aylık 3. kırmızı mum fikri; bizde Eylül +%0 08 yeşil -> KISMEN),stil_cizim,6b0db70071b2629fee32d905,,,,,,
+2026-11-29,11:17,sistem,SONDAKIKA,evet,Kasım SOX -%14 civarı  NVDA/MU/MRVL -26-28  GOOGL düz; capex kesilmedikçe risk/ödül lehimize,kartsiz,6b0bdf8e26fc92a50f0c800d,935,6,0,0,0.75,2026-12-01T18:43
+2026-11-29,12:00,sistem,TEKNIK,evet,SPX 200G altında (7297 vs 7354)  zirveden %6.7  direnç 50G 7596 (planlı),kartsiz,6b0bdfc816ff01c0e50c26f6,600,6,0,0,1.83,2026-12-01T18:43
+2026-11-29,12:40,sistem,TABLO,evet,Zirveden uzaklık tablosu MU47 NVDA37 AMD35 TSLA18 SPX7  MRVL Salı sınav (planlı; haftalık tablo 1/2),kartsiz,6b0bdfc85d138ae0a84db38f,1330,9,1,0,2.03,2026-12-01T18:43
+2026-11-29,13:20,sistem,AKIS,evet,MRVL 4 Ara 160C 2002 kontrat 1.66->3.00  put 130/120 1198; straddle 140 ~20$ ~%14; FY28 18B (planlı),kartsiz,6b0be5525d138ae0a84fb9cc,3167,24,3,0,4.77,2026-12-01T18:43
+2026-11-29,14:00,sistem,DERIN,evet,planlı Q05 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9c95d138ae0a851a045,689,7,0,0,1.31,2026-12-01T18:43
+2026-11-29,14:50,sistem,EGITICI,evet,planlı Q06 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9c96c638cc069a36c23,392,3,0,0,2.3,2026-12-01T18:43
+2026-11-29,15:40,sistem,SONDAKIKA,evet,planlı Q07 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9ca26fc92a50f104d02,792,9,0,0,1.77,2026-12-01T18:43
+2026-11-29,16:30,sistem,KISA,evet,planlı Q08 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9ca247644ad4c41d354,716,7,1,0,1.4,2026-12-01T18:43
+2026-11-29,17:20,sistem,BAGLAM,evet,planlı Q09 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9ca26fc92a50f104d96,465,4,0,0,1.08,2026-12-01T18:43
+2026-11-29,18:10,sistem,UZUN,evet,planlı Q10 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9cbc7ca1e95efbad80e,750,7,0,0,3.07,2026-12-01T18:43
+2026-11-29,19:00,sistem,TEZ,evet,planlı Q11 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9e216ff01c0e50ffda9,2262,16,1,0,1.86,2026-12-01T18:43
+2026-11-29,19:50,sistem,BAGLAM,evet,planlı Q12 (Enes: hak Pzt 08:00 yenilenir  önceden kur),kartsiz,6b0be9e2247644ad4c41ea22,671,8,0,0,2.24,2026-12-01T18:43
+2026-11-30,09:31,enes,HABER*,?,"Herkese günaydın.  Yeni bir gün, yeni fırsatlar, yeni hedefl",,6b0d185fdec7a480262c4471,543,8,1,0,3.68,2026-12-01T18:43
+2026-11-30,13:24,enes,HABER*,?,Samsung’un ilk insansı robotu HR’nin ocak ayında CES’te tanı,,6b0d4ee407f5c82f6dbe716b,520,6,0,0,2.69,2026-12-01T18:43
+2026-11-30,14:49,enes,HABER*,?,JPMorgan’a göre ABD’nin MATCH Act’i yasalaşırsa $ASML’nin 20,,6b0d62e4e7db49919e2c38e9,533,5,0,0,1.5,2026-12-01T18:43
+2026-11-30,17:36,enes,HABER*,?,Endeksten çıkarmasınlar diye yükseliyor. $NBIS 😅,,6b0d89ee024341c716788e17,1468,30,0,0,5.52,2026-12-01T18:43
+2026-11-30,20:18,sistem,SONDAKIKA,evet,$NVDA ayrışma sepet toparlanırken yatay  ileri F/K 12 [merak radarı yok],kartsiz,6b0dafe1c338cfde970ead27,1532,8,1,0,1.76,2026-12-01T18:43
+2026-11-30,20:40,sistem,AKIS,evet,AKIS LUNR 12C 19.03.27 ~272K$ ask ort 2 23 (FL0WG0D  Enes ekranı; Yahoo doğrulama hacim 1718),kartsiz,6b0db24e935a1cc47edfb7e6,530,7,0,0,3.02,2026-12-01T18:43
+2026-11-30,20:46,sistem,AKIS,evet,AKIS TSLA 220C 08.01.27 ~5 4M$ derin içeride (hisse ikamesi) (WhalesFlowRadar  Enes ekranı),kiyas,6b0db68065dff65b50debb12,615,3,0,0,2.6,2026-12-01T18:43
+2026-11-30,21:05,sistem,TEKNIK,evet,TA-STİL 1/2 SPY haftalık 40H ortalama 734 5 sınavı (Jake__Wujastyk aylık 3. kırmızı mum fikri; bizde Eylül +%0 08 yeşil -> KISMEN),stil_cizim,6b0db70071b2629fee32d905,462,1,0,0,3.03,2026-12-01T18:43
 2026-11-30,21:11,sistem,SORU,evet,"K111 SORU genel: hisse %30 düşünce silinen yüzlerce milyar nerede (bigmelloww uyarlama, örneksiz)",kartsiz,6b0dbb811905b1dabbc99841,,,,,,
-2026-11-30,21:13,enes,HABER*,?,"Bir hisse bir haftada yüzde 30 düşüyor, haberlerde ""yüzlerce",,6b0dbceb84fda8270ebb896b,,,,,,
-2026-11-30,21:30,sistem,TARIHSEL,evet,K111 Deutsche Bank 200 yıl 19 teknoloji devrimi: IT hisse zirvesi ~5 4 yıl  YZ 4. yıl  5 göstergeden 3 kırmızı (DeItaone 140 1B),kiyas,6b0dbcc73f8bfc141ebe2f8e,,,,,,
-2026-11-30,21:45,sistem,UZUN,evet,TSLA dört veri: SpaceX birleşme (WSJ)  Polymarket %50  220C 5 4M$  teknik 417 (Enes isteği),olcer,6b0dbfe59c86623073ed5281,,,,,,
-2026-11-30,21:46,sistem,HABER,evet,[ADTICKER] GOOGL +6 Gemini 4 Neon SWE-sweep 12 8 -> 39 Antigravity  TPU maliyet (Enes yapıştırdığı İngilizce tweet fikri),sutun,6b0dc429e95f5aeeb39ca9d0,,,,,,
-2026-11-30,22:00,sistem,HABER,evet,HAREKET RADARI MU +8 4 KB Securities bellek stoku <10 gün  2027 DRAM +40 NAND +30,kartsiz,6b0dc24e2d23d9dedf61581c,,,,,,
-2026-11-30,22:05,sistem,SONDAKIKA,evet,ANT eğitim 6 hafta ertelendi  14 gün bekleme  yasa çağrısı; ANT +11 (Enes isteği  Anthropic kuralı kaldırıldı),kartsiz,6b0dc8fe21460d356653781a,,,,,,
-2026-11-30,22:39,sistem,TA-STIL,evet,COHR TA 2/2: 160-175 yükselen dip  Kasım tavanı 241-247  eşik 249  263/288-290  destek 230-232 (Enes isteği  X TA hesapları),stil_cizim,6b0dd0dd94bdb4cca7a30806,,,,,,
-2026-11-30,23:08,sistem,HABER,evet,AI altyapı günü ısı haritası: para en çok düşenlere (CIFR IREN CRWV NBIS COHR LITE)  NVDA yatay MSFT -1,isi,6b0dd7c2be4569860bb8de46,,,,,,
-2026-11-30,23:52,sistem,VERI,evet,52 hafta aralık: CIFR %4 IREN %6 CRWV %8 NBIS %10  IREN tepeye 4 5 kat,aralik,6b0dd807fad90e59d8513316,,,,,,
-2026-11-30,23:55,enes,HABER*,?,Gidip inanılmaz yükseliş olan dönemde kâr almadınız.Nasıl bi,,6b0de2d39722b02365088930,,,,,,
-2026-12-01,11:20,sistem,AKIS,evet,MU 2027 call 16Mn + put 8Mn (sabah analizi),kart-kiyas,6b0e75ce48bc0a8b6eede9e0,,,,,,
-2026-12-01,11:20,sistem,VERI,evet,BE SpaceX 4 3 GW başvurusu (sabah analizi 1. sıra),kart-kiyas,6b0e78f40da1630b29d4a2bd,,,,,,
+2026-11-30,21:13,enes,HABER*,?,"Bir hisse bir haftada yüzde 30 düşüyor, haberlerde ""yüzlerce",,6b0dbceb84fda8270ebb896b,1060,8,1,0,1.89,2026-12-01T18:43
+2026-11-30,21:30,sistem,TARIHSEL,evet,K111 Deutsche Bank 200 yıl 19 teknoloji devrimi: IT hisse zirvesi ~5 4 yıl  YZ 4. yıl  5 göstergeden 3 kırmızı (DeItaone 140 1B),kiyas,6b0dbcc73f8bfc141ebe2f8e,431,3,0,0,3.25,2026-12-01T18:43
+2026-11-30,21:45,sistem,UZUN,evet,TSLA dört veri: SpaceX birleşme (WSJ)  Polymarket %50  220C 5 4M$  teknik 417 (Enes isteği),olcer,6b0dbfe59c86623073ed5281,1159,2,0,0,1.04,2026-12-01T18:43
+2026-11-30,21:46,sistem,HABER,evet,[ADTICKER] GOOGL +6 Gemini 4 Neon SWE-sweep 12 8 -> 39 Antigravity  TPU maliyet (Enes yapıştırdığı İngilizce tweet fikri),sutun,6b0dc429e95f5aeeb39ca9d0,606,3,1,0,4.29,2026-12-01T18:43
+2026-11-30,22:00,sistem,HABER,evet,HAREKET RADARI MU +8 4 KB Securities bellek stoku <10 gün  2027 DRAM +40 NAND +30,kartsiz,6b0dc24e2d23d9dedf61581c,1719,11,0,0,1.75,2026-12-01T18:43
+2026-11-30,22:05,sistem,SONDAKIKA,evet,ANT eğitim 6 hafta ertelendi  14 gün bekleme  yasa çağrısı; ANT +11 (Enes isteği  Anthropic kuralı kaldırıldı),kartsiz,6b0dc8fe21460d356653781a,1183,3,2,0,1.61,2026-12-01T18:43
+2026-11-30,22:39,sistem,TA-STIL,evet,COHR TA 2/2: 160-175 yükselen dip  Kasım tavanı 241-247  eşik 249  263/288-290  destek 230-232 (Enes isteği  X TA hesapları),stil_cizim,6b0dd0dd94bdb4cca7a30806,954,10,0,0,3.98,2026-12-01T18:43
+2026-11-30,23:08,sistem,HABER,evet,AI altyapı günü ısı haritası: para en çok düşenlere (CIFR IREN CRWV NBIS COHR LITE)  NVDA yatay MSFT -1,isi,6b0dd7c2be4569860bb8de46,1246,7,0,0,2.49,2026-12-01T18:43
+2026-11-30,23:52,sistem,VERI,evet,52 hafta aralık: CIFR %4 IREN %6 CRWV %8 NBIS %10  IREN tepeye 4 5 kat,aralik,6b0dd807fad90e59d8513316,696,2,0,0,3.3,2026-12-01T18:43
+2026-11-30,23:55,enes,HABER*,?,Gidip inanılmaz yükseliş olan dönemde kâr almadınız.Nasıl bi,,6b0de2d39722b02365088930,1925,18,2,1,2.39,2026-12-01T18:43
+2026-12-01,00:12,enes,BILANCO*,?,"$RBRK | 3. Çeyrek Finansal Sonuçları  Rubrik, üçüncü çeyrekt",,6b0de6b420678d38343ad117,688,7,0,0,1.6,2026-12-01T18:43
+2026-12-01,00:18,enes,HABER*,?,"Portföy Getirisi • YTD Getiri: %66,34 • Günlük Getiri: +%5,2",,6b0de822406acca4417cf95a,609,9,0,0,6.57,2026-12-01T18:43
+2026-12-01,07:47,enes,HABER*,?,Erken kalkan yol alır. Günaydın.,,6b0e517cb1e0f5412c4a1377,584,13,0,0,4.11,2026-12-01T18:43
 2026-12-01,10:42,sistem,KORKU,evet,Korku-Açgözlülük 29 yerinde,korku-kart,6b0e7a53d9c179bf35649289,,,,,,
 2026-12-01,10:56,sistem,AYLIK-OZET,evet,Kasım 2026: Nasdaq 100 -%4 6  2008'den beri en kötü Kasım,siralama,6b0e7dae81af39340fdf40a4,,,,,,
+2026-12-01,11:20,sistem,AKIS,evet,MU 2027 call 16Mn + put 8Mn (sabah analizi),kart-kiyas,6b0e75ce48bc0a8b6eede9e0,,,,,,
+2026-12-01,11:20,sistem,VERI,evet,BE SpaceX 4 3 GW başvurusu (sabah analizi 1. sıra),kart-kiyas,6b0e78f40da1630b29d4a2bd,,,,,,
+2026-12-01,11:53,enes,HABER*,?,Bir önceki yazımı okumanızı tavsiye ederim.  SpaceX ile Tesl,,6b0e8b188e7ecff67371aada,,,,,,
 2026-12-01,13:02,sistem,SONUC,evet,NDX 26.000 dip teyidi tuttu,kartsiz,6b0e9b1611bcced234c8e97b,,,,,,
-2026-12-01,13:45,sistem,AAII,evet,AAII ayı 5 haftadır ortalama üstü (perspektif),aaii-kart,6b0e9b423bd958f566524433,,,,,,
 2026-12-01,13:06,sistem,SONUC,evet,NDX 27.065  dip tam teyit değil  27.000 kalıcılık (Enes düzeltmesi),kartsiz,6b0e9c07839abde2f0b3c3ef,,,,,,
 2026-12-01,13:19,sistem,SONDAKIKA,evet,CBRS-NVDA çok yıllık çıkarım işbirliği (Enes gönderdi),kart-kiyas,6b0e9f31c46c85e3a4ccb6cb,,,,,,
 2026-12-01,13:31,sistem,EGITICI,evet,Cevap: 2 trilyon dolar nerede (soru tweetini alıntı),kart-kiyas,6b0ea1ff913391d3f3fd1741,,,,,,
 2026-12-01,13:33,sistem,EGITICI,evet,Cevap: 2 trilyon dolar nerede (kartsız alıntı  yeniden),alinti,6b0ea274ce33e0c8b19c5bb4,,,,,,
 2026-12-01,13:35,sistem,EGITICI,evet,Cevap: 2 trilyon dolar nerede (link-alıntı),alinti,6b0ea2dcd5b3e86c01653dd5,,,,,,
+2026-12-01,13:45,sistem,AAII,evet,AAII ayı 5 haftadır ortalama üstü (perspektif),aaii-kart,6b0e9b423bd958f566524433,,,,,,
 2026-12-01,14:39,sistem,AKIS,evet,MU 2027 call akışı (net yön  kural 149),kart-kiyas,6b0eb2008daecbd5abe68187,,,,,,
 2026-12-01,15:07,sistem,BEKLENTI,evet,Bu gece 6 bilanço: opsiyon beklentisi vs son 4 ort; OKTA ucuz (kart5 tablo),kart5-tablo,6b0eb899cc8653a46697d0d6,,,,,,
 2026-12-01,15:23,sistem,PORTFOY,evet,NBIS tepeden %67 düşüş  gelir tahmini 1 2->6 8 Mr$ (ilk kart6 app grafik),kart6-app,6b0ebc4dae63d4b0f7cd96c2,,,,,,
+2026-12-01,15:59,enes,HABER*,?,"Sevgili Market Maker, lütfen biraz daha hızlı olabilir misin",,6b0ec4ad040b4a45a91d2f7b,,,,,,
 2026-12-01,16:12,sistem,VERI-BAKIR_ALTIN,evet,Bakır/altın 1 ayda -%8 7  10Y %4 92 yerinde; 4 8 altına kadar bekliyorum,kart6-iki-cizgi,6b0ec7b059562ef3a3f98a65,,,,,,
 2026-12-01,16:16,sistem,EGITICI,evet,İlke: yöntem uzun süre tutmuyorsa erken uyarıdır (Enes'in gönderdiği fikir  kendi dilimizle),kartsiz,6b0ec8bd59562ef3a3fa1f63,,,,,,
 2026-12-01,16:46,sistem,GEX,evet,QQQ 657-660 dar bant  flip 651; SPY flip 735 altında,kart5-tablo,6b0ecfafef034cb13be9f800,,,,,,
@@ -550,9 +555,11 @@ tarih,saat,kaynak,tur,gorus,konu,duzen,buffer_id,gorunt,begeni,yanit,repost,er,o
 2026-12-01,17:11,sistem,ALINTI,evet,MRVL 160C OI 2.475->5.968 teyit  bu gece ±%9 (29.11 tweeti link-alıntı),alinti,6b0ed5ac0cb50d1fb70783d9,,,,,,
 2026-12-01,18:13,sistem,BEKLENTI,evet,CRDO bilanço önizleme: gelir 532 Mn $  EPS 1 29  rehber belirleyici  ±%12,kart6-app,6b0ee41fc4b03d54f5023809,,,,,,
 2026-12-01,18:39,sistem,TEKNIK,evet,TSLA haftalık çanak + düşüş kanalı kırılımı  440C 18 Ara 1 9 Mn$ (Enes TA ekran görüntüsü),kart6-mum-cizim,6b0eea1a570f67d1beb04c18,,,,,,
-2026-12-01,21:15,sistem,EGITICI,evet,Açığa satış oranı nedir (Enes eğitici kalıbı)  NBIS %22 örnek - zamanlı,kartsiz,6b0eebc50d7293102dbbd106,,,,,,
+2026-12-01,18:42,enes,HABER*,?,Teşekkür ederim.🙏🏻 https://t.co/3unBvUcay0,,6b0eeb003d0570878f994671,,,,,,
 2026-12-01,19:51,sistem,AKIS,evet,AMD Ara 2027 580C 2 dakikada 5 8 Mn$ ask  OI 305  hisse +%8 (Flow kartı stili),akis-kart,6b0efafb6aa9c4a6e5a84c8d,,,,,,
+2026-12-01,20:21,enes,HABER*,?,Size söylemiştim. $TSLA,,6b0f0221a939d85494f2a09b,,,,,,
 2026-12-01,20:25,sistem,VERI,evet,ISM 55 4 4 yıl zirvesine yakın  fiyat 70 2; 10Y yeniden %5 üstü; Fed 9 Aralık artış,kart6-app,6b0eff43f6da266a96189ef3,,,,,,
+2026-12-01,21:15,sistem,EGITICI,evet,Açığa satış oranı nedir (Enes eğitici kalıbı)  NBIS %22 örnek - zamanlı,kartsiz,6b0eebc50d7293102dbbd106,,,,,,
 2026-12-01,21:45,sistem,TEMEL-FIKIR,evet,RBRK beat-raise ama -%13: Q4 net yeni ARR tek haneye (K107 Shay Boloor fikri),kart6-app,6b0eff44ec55d1f92cb68860,,,,,,
 2026-12-01,22:15,sistem,SEKTOR,evet,YZ altyapı Kasım'ın en çok düşenleri bugün dönüyor: NBIS -38/+11  IREN -38/+10,kart5-tablo,6b0eff45dc935a4e025be296,,,,,,
 2026-12-01,22:45,sistem,EGITICI,evet,6 Aralık'tan ABD borsası 23 saat açık; TSİ 04-05 kapalı; limit emir,kartsiz,6b0eff45dc935a4e025be30d,,,,,,
