@@ -1,29 +1,6 @@
 [
 {
 "jargon": {
-"çarpan": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "eğitim büyük ölçüde gpu",
-"rekor": 0,
-"k89": [
-"fark",
-"esik"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-u-cerceve",
-"kalip": "E",
-"tur": "EGITICI",
-"zaman": "29.11 10:22",
-"gun": "29.11",
-"uzunluk": 888,
-"metin": "GPU ile ASIC farkını bilmeden yapay zekâ hisselerine bakmak zor.\n\nGPU (grafik işlemci) her işi yapabilen genel amaçlı çip, $NVDA'nın ürünü; esnek ama pahalı ve çok enerji harcıyor. ASIC (özel tasarım çip) ise tek bir iş için tek bir müşteriye göre tasarlanıyor. $GOOGL'ın TPU'su ve $AMZN'ın Trainium'u bu sınıfta, $AVGO ve $MRVL bu çipleri bulut devleri için tasarlıyor. Esnekliği yok ama o işte daha ucuza ve daha az enerjiyle çalışıyor.\n\nEğitim büyük ölçüde GPU'da kalıyor, günlük kullanım (çıkarım) büyüdükçe bulut devleri maliyet için ASIC'e de kayıyor. Piyasa ASIC'i $NVDA için tehdit sayıyor ve $NVDA beklenen kârının 12,5 katına (ileri çarpan) kadar indi. Bence ASIC iki grubun da pazarını büyütüyor. $MRVL'in mali 2028 rehberi 18 milyar dolar gelir ve salı akşamki bilanço bu ayrım için ilk eşik. Rehber revizyonla düşürülürse ASIC tarafı sorgulanır ama şu an öyle bir işaret yok."
-},
-{
-"jargon": {
 "fiyatlama": 1
 },
 "tarih": [],
@@ -1230,5 +1207,23 @@
 "gun": "03.12",
 "uzunluk": 384,
 "metin": "$SNOW görüşmesinde en çok dikkatimi çeken rakam: mevcut bir müşteri 3 yıl boyunca yılda 100 milyon $ harcama sözü verdi. Şirket tarihinin en büyük sözleşmesi.\n\nBedeli de var. Yapay zeka iş yükleri daha düşük marjlı, yönetim yıllık ürün brüt marjı rehberini %73,5'e çekti.\n\nMarjı biraz verip yapay zeka müşterisini kazanmayı doğru buluyorum. Ürün geliri %45 büyürken bu takas mantıklı."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "en büyük yapay zeka",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-ticker",
+"kalip": "A",
+"tur": "BILANCO-CAGRI",
+"zaman": "03.12 10:47",
+"gun": "03.12",
+"uzunluk": 418,
+"metin": "$CRM görüşmesinde düşüşün asıl sebebi netleşti. Yönetim 4. çeyrekte sözleşmeli gelirin (cRPO) sabit kurla %10 civarı büyümesini bekliyor, bu çeyrek %15'ti.\n\nFarkın 4 puanı Informatica satın almasının baz etkisi. Bir yıl dolunca bu katkı büyüme oranından düşüyor.\n\nEn büyük yapay zeka müşterilerinde ek gelirin Agentforce'tan beri iki katına çıktığını da söylediler. Baz etkisi geçince organik tablo daha net görünecek."
 }
 ]
