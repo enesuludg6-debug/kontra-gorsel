@@ -389,3 +389,10 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - Q3 2026 (27.10; The Block, CCN, Decrypt, Finance Magnates): gelir 1,424 Mr$, kripto 120 Mn$ (%8,4), tahmin piyasası 173 Mn$ (kriptoyu geçti).
 - Yahoo 16:17: HOOD işlem öncesi 69,44 vs önceki kapanış 75,42 = -%7,9 (yapıştırılan "%11" doğrulanamadı -> "%8 civarı"). BTC-USD 52.049, 24s -%11,58.
 - Gerekçe "AI şifrelemeyi kıracak" endişesi: Decrypt 25.11 (eliptik eğri kısayolu), Prince/NSA 2-3.12; nedensellik 'gösteriliyor' diye yazıldı, kesin yazılmadı.
+
+## 03.12 16:48 ONDS OMNISYS BRO + REGNA AI
+- Ondas basın bülteni 3.12 08:30 ET (StockTitan, Tel Aviv Defense Tech Week): Omnisys BRO'nun yapay zeka destekli sürümü, Regna AI egemen ortamında; açık ağırlıklı modeller (NVIDIA Nemotron dahil), şirket içi sunucu, egemen bulut, internetsiz ortam; müşteri "veri ve modellerin tam sahipliği ve kontrolü". Bülten Palantir'i ANMIYOR; Regna AI'nın Palantir AIP üzerine kurulduğu 12/21.10 duyurularında (Morningstar/BusinessWire, UnmannedSystems). Müşteri adı yok, gelir rakamı yok.
+- Q3 2026 (12.11; Zacks, Finimize, EarningsWhispers, Panabee, IBTimes): GAAP brüt marj %21,8 (Q2 %43,1), düzeltilmiş %34,8 (Q2 %50,4); gelir 167,5 Mn$; backlog 835 Mn$; düzeltilmiş FAVÖK zararı 59,7 Mn$. Omnisys alımı 18.05 bülteninde "yüksek marjlı yazılım" diye anıldı.
+- Fiyat (Yahoo 16:39, son kapanış): ONDS 4,36 (+%1,16), PLTR 183,84.
+## 03.12 16:50 X-GORUS $ONDS
+- iyimser: @Tickerwire (18.05, Omnisys alımı = yüksek marjlı yazılıma geçiş), @AIStockSavvy (aynı yönde), Stocktwits perakende "aşırı boğa" (Ekim); kötümser: Earnings Whispers, Finimize, Zacks analizleri brüt marj çöküşü ve nakit kaybı üzerine, @CeoOndas şirketin kendi sesi. Bugüne ait yeni X tepkisi bulunamadı.
