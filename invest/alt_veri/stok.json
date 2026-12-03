@@ -14,5 +14,13 @@
   "eklendi": "2026-12-03T13:10",
   "son": "2026-12-03T13:11",
   "durum": "BAYAT"
+ },
+ {
+  "id": "TUR-0312-1510",
+  "tur": "SONDAKIKA",
+  "ozet": "Cloudflare Prince şifreleme uyarısı; Enes kendisi atacak",
+  "eklendi": "2026-12-03T15:06",
+  "son": "2026-12-03T16:06",
+  "durum": "BEKLIYOR"
  }
 ]

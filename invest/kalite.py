@@ -225,7 +225,7 @@ def main():
         w = re.sub(r'[^\wçğıöşü ]', ' ', x.lower().strip().split('\n')[-1]).split()
         return w[-1] if w else ''
     HUKUM = r'\b(aşırı|gerçek|güçlü|zayıf|net|ciddi|karamsar|iyimser|temkinli|ucuz|pahalı|sağlam|abartılı|fazla)\b'
-    _hk = set(re.findall(HUKUM, l))
+    _hk = set(re.findall(HUKUM, re.sub(r'\$[a-z]+', ' ', l)))  # cashtag ($NET gibi) hüküm kelimesi sayılmaz
     for _o in _bugun:
         if _ac(_o) and _ac(_o) == _ac(t): hata.append(f'kural 114-B: açılış "{_ac(t)}" bugün kullanıldı.'); break
     for _o in _bugun:

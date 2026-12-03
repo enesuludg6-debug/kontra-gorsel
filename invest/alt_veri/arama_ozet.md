@@ -374,3 +374,10 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - Goldman Sachs MU'yu Neutral'dan Buy'a yükseltti, 12 aylık hedef 1.100$ (önceki 1.250$); son düşüş 2028 riskini fazla fiyatlıyor, DRAM'de arz-talep 2027'de sıkı; 2028 talebi belirsizliği "meaningful risk" (investing.com 03.12 + tipranks.com/thefly 03.12 + gazewire; Enes'in yapıştırdığı TheFly metniyle birebir)
 - önceki durum: Goldman Neutral + 1.250$ hedef (tikr.com 11.11 + Goldman notu); MU kapanış 719,51 -%1,65 (fiyat.py Yahoo, investing.com sayfa göstergesi -%1,65)
 - X'te bugüne ait MU/Goldman konuşması bulunamadı (arama eski tarihli döndü); metin görüş/hüküm içermiyor, olgu aktarımı
+
+## 03.12 15:10 CLOUDFLARE PRINCE ŞİFRELEME UYARISI
+- Prince (X, 02.12 akşam): "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards." + "Assume anything that uses RSA or Elliptic Curve cryptography." (x.com/AndrewCurran_ , x.com/techAU, thehackernews.com, livetradingnews.com, vibemathlab.com)
+- RSA-2048 kırıldı mı sorusuna "There are things worse than that" dedi, sonra o gönderiyi SİLDİ (officechai.com, kucoin.com, coinotag.com)
+- ABD hükümeti post-quantum geçiş rehberi; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle ortak açıklamayla destek (thehackernews.com, techflowpost.com; bir X dizisi SpaceX'i de sayıyor, tutarsız -> şirket sayısı yazılmaz). Hangi algoritma/kim buldu/ne bulundu AÇIKLANMADI (thehackernews.com)
+- Prince: bu olay Anthropic'in kafes (lattice) kriptografi araştırmasından ayrı (officechai.com, sulat.com)
+- Fiyatlar (fiyat.py, 02.12 seans kapanışı, haber seans SONRASI geldi, tepki henüz yok): NET 329,98 | ZS 264,94 | CRWD 239,25 -> tweette hisse hareketi YOK

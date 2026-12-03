@@ -3,26 +3,6 @@
 "jargon": {},
 "tarih": [],
 "terim": [],
-"acilis": "iddia",
-"kapanis": "faize duyarlı büyüme hisseleri",
-"rekor": 0,
-"k89": [
-"katalizor"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-rakam",
-"kalip": "SONDAKIKA",
-"tur": "SONDAKIKA",
-"zaman": "29.11 12:01",
-"gun": "29.11",
-"uzunluk": 254,
-"metin": "Petrol Kasım'da %20 civarı düştü. Varil 83 dolar civarında.\n\nBunun en çok yaradığı yer enflasyon. 9 Aralık Fed kararı öncesi faiz indirimi tarafında Fed'in elini rahatlatıyor.\n\nFaize duyarlı büyüme hisseleri için de iyi haber. Çipler de bu grubun içinde."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
 "acilis": "normal",
 "kapanis": "yatırımcı en hızlı buradan",
 "rekor": 0,
@@ -1230,5 +1210,25 @@
 "gun": "03.12",
 "uzunluk": 331,
 "metin": "Goldman $MU'yu yükseltti.\n\nÖnceki derecelendirme Nötr'dü, şimdi Buy. Hedef fiyat 1.250$'dan 1.100$'a indi, yani banka hedefi kırparken tavrını olumluya çevirdi. Gerekçesi, DRAM'de arz ve talebin 2027'de de sıkı kalacağı ve son düşüşün 2028 riskini fazla fiyatlaması. 2028 talebindeki belirsizlik ise banka için hâlâ ciddi bir risk."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "amzn googl ve msft",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-ticker",
+"kalip": "C",
+"tur": "SONDAKIKA",
+"zaman": "03.12 15:06",
+"gun": "03.12",
+"uzunluk": 429,
+"metin": "$NET CEO'su Prince şifrelemede büyük bir gelişme olduğunu söyledi.\n\n2 Aralık akşamı şirketin bilgilendirildiğini ve RSA ile eliptik eğri kullanan her şeyin etkilenmiş sayılması gerektiğini yazdı. RSA-2048 çözüldü mü diye sorulunca \"bundan daha kötü şeyler var\" deyip cevabı sildi.\n\n$AMZN, $GOOGL ve $MSFT da ABD'nin şifreleme geçiş çağrısını destekledi. Hangi algoritmanın etkilendiği açıklanmadı, riskin boyutu henüz bilinmiyor."
 }
 ]
