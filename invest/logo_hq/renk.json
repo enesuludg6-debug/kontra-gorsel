@@ -382,5 +382,9 @@
  "DOCU": {
   "renk": "#FFFFFF",
   "tur": "png"
+ },
+ "MRNA": {
+  "renk": "#FFFFFF",
+  "tur": "png"
  }
 }
