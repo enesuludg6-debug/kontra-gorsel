@@ -148,5 +148,10 @@
   "ad": "Sabit: key levels 10:30",
   "at": "2026-12-04T08:00:00Z",
   "mesaj": "HESAP=F. Önce invest/AKTIF_HESAP.md oku; AKTIF: F değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: key levels 10:30, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py keylevels` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=F. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/keylevels.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
+ },
+ {
+  "ad": "Sabit: blok (187)",
+  "at": "2026-12-04T00:30:00[Europe/Istanbul]",
+  "mesaj": "Sabit: blok (187) 00:30 GECE blogu"
  }
 ]

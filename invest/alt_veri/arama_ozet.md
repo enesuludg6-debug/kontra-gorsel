@@ -422,3 +422,9 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - UW sector tide (Tech/Energy/Financials/Healthcare/Industrials/ConsCyc) + sector_etfs ozeti (11 ETF). XLK 167.30/164.07 = +1.97%; tide call +155.7M, put -39.1M. En cok prim: MSFT 02/19 505C 37.8M, MU 800C 27.9M, PANW 460C 19.4M (UW screener).
 - 03.12 22:00 NBIS: Rosenblatt Buy hedef 304, MSFT Vineland gecikmesi gecici (TipRanks, Investing.com, UW); fiyat Yahoo 114.17 +%11.6
 - 03.12 22:00 BTC/COIN/MSTR: NSA sifreleme uyarisi, BTC ~51k realized price (The Block, AP/DailyHerald, Yahoo); COIN -%10.7, MSTR -%17.3 (Yahoo)
+- 03.12 22:50 PATH Bkl: gelir 442,9M (Investing, Benzinga), EPS 0,17 (Benzinga) / 0,186 (UW) / 0,19 (Investing); yillik rehber FY27 1,79B (Benzinga); gecen yil Q3 411M (Investing) -> +%7,7; opsiyon 1,124/11,47 = %9,8 (UW); son bilanco fiyati 18,22 -> 11,46 = -%37 (UW)
+- 03.12 22:50 S Bkl: gelir 310,0M (EarningsWhispers/finviz, iTiger 310,15M; rehber 309-311M), EPS 0,09 (EW, UW 0,089); +%19,7 yillik; opsiyon 2,83/26,86 = %10,5 (UW); fiyat 26,86 = 52h zirve (Yahoo); net yeni ARR gecen ceyrek zayif (EW)
+## 03.12 22:55 UZMAN-TARAMA $PATH
+- Q3 sirket rehberi 440-445M, FY27 1,789-1,794B (@wallstengine, @WOLF_Financial 03.09); iyimser: net yeni ARR %19 hizlandi, yeniden hizlanma (@ChrisMMillas); kotumser: Q3 rehberi gelir buyumesinde sert yavaslama ima ediyor (@Finsee_main); EW: piyasa supheci
+## 03.12 22:55 UZMAN-TARAMA $S
+- Q2 ARR 1,22B +%22, FY27 EPS rehberi 0,30-0,32 vs Bkl 0,35 dusuruldu (@marketsday); kotumser: net yeni ARR neredeyse buyumedi (EarningsWhispers); iyimser: PANW %39 buyume sektor talebi guclu (Motley Fool); @tenet_research Q1 gelir beklenti kadar
