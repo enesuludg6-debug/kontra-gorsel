@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "id": "CRM-DUZELTME",
+  "tur": "DUZELTME",
+  "ozet": "CRM yıllık rehber hafif yükseldi; düşüş 4. çeyrek rehberinden (yanıt)",
+  "eklendi": "2026-12-03T13:10",
+  "son": "2026-12-03T22:10",
+  "durum": "BEKLIYOR"
+ },
+ {
+  "id": "NTSK-CFO",
+  "tur": "HABER",
+  "ozet": "NTSK CFO tweeti yeni logoyla",
+  "eklendi": "2026-12-03T13:10",
+  "son": "2026-12-03T13:11",
+  "durum": "BAYAT"
+ }
+]
