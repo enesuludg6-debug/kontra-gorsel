@@ -27,5 +27,23 @@
   "sirket_hukmu": "karışık",
   "puan": 2,
   "tarih": "2026-12-03"
+ },
+ "PATH": {
+  "gelir": "net üstünde (%+4.2)",
+  "eps": "net üstünde (%+10.5)",
+  "rehber": "orta nokta 504.5 vs tahmin 520.6: net altında (%-3.1)",
+  "sirket_hukmu": "karışık",
+  "puan": 0,
+  "hisse": "%-8.5",
+  "tarih": "2026-12-04"
+ },
+ "S": {
+  "gelir": "hafif üstünde (%+1.5)",
+  "eps": "net üstünde (%+22.2)",
+  "rehber": "orta nokta 326 vs tahmin 325.97: aynı (%+0.0)",
+  "sirket_hukmu": "karışık",
+  "puan": 2,
+  "hisse": "%+12.3",
+  "tarih": "2026-12-04"
  }
 }

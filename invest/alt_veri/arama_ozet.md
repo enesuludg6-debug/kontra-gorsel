@@ -453,3 +453,11 @@ REHBER-YON $PATH: yillik=bilinmiyor ceyrek=bilinmiyor (bulten ozetinde yok)
 - iyimser: rehber artisi kar tarafinda guclu, EPS 0,34 (panabee.com); seans sonrasi +%12 (investing.com)
 - kötümser: rehber artisi gelirden cok kardan geliyor; 1,4B donusturulebilir tahvil seyrelme riski (panabee.com); @marketsday onceki ceyrek EPS rehberi dusurulmustu
 - ikinci derece: net yeni ARR 58M (hesap) vs Q2 56M (perplexity.ai ozet) -> az artis
+- 04.12 01:17 PATH rehber (BusinessWire via financialcontent.com + investing.com + el-fondo.com + fazen.markets): Q4 gelir rehberi 502-507M vs Bkl 520,6M (investing); Q4 sonu ARR rehberi 2,045-2,050B (31.01.2027), onceki yillik ARR rehberi 2,065-2,070B (stocktitan 03.09 + investing slides); Q4 non-GAAP faaliyet kari ~155M; EPS 0,21 vs Bkl 0,19 (investing) / 0,20 (el-fondo); CFO: kur etkisi + dalgali makro; seans sonrasi -%8,5 (investing.com)
+REHBER-YON $PATH: yillik=asagi (ARR 2,065-2,070 -> 2,045-2,050) ceyrek=altinda (gelir 502-507 vs Bkl 520,6)
+- 04.12 01:17 S 1,4B/1,25B donusturulebilir: eski haber (13-16 Ekim 2026, BW/SEC 8-K), yeni duyuru degil; ayri tweet yok
+- 04.12 01:25 S teyit: FY27 non-GAAP faaliyet kari 132M, EPS 0,34 (investing.com + secwatch.observer 8-K ozeti + stocksavvy.ai + securities.io); FY27 gelir rehberi 1,209B (onceki 1,202-1,207B) (stockstofind.com + securities.io + secwatch); Q4 gelir 326M; 300M geri alim (securities.io + panabee); EPS 0,11 vs 0,09 (investing + secwatch 8-K). Onceki S tweet rakamlari 2 kaynakla dogrulandi.
+## 04.12 01:25 X-GORUS $PATH
+- iyimser: @ChrisMMillas net yeni ARR hizlaniyor (Eylul); kotumser: @Finsee_main gelir buyumesi yavasliyor; sonuc sonrasi X'te yeni gorus bulunamadi, tarama onceki cagri gorusleriyle sinirli
+## 04.12 01:25 X-GORUS $S
+- iyimser: @CitronResearch platform donusumu; kotumser: @SeekingAlpha Q1 sonrasi rehber/is cikarma dususu; @StockSavvyShay eski bilanco elestirisi; sonuc sonrasi yeni gorus bulunamadi
