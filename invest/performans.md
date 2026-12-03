@@ -440,3 +440,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 00:37 | HABER | NTSK CFO + AWS | A | 6b108f8462d1ed70f77bb542 |
 | 03.12 | 00:37 | BILANCO-TOPLU | 02.12 toplu sonuç | A | 6b108f879850d5cafe6cc12e |
 | 03.12 | 10:31 | GUNUN-OLAYLARI | 03.12 günün olayları | E | 6b111ac7f2ff418fa8bebb59 |
+| 03.12 | 11:05 | BILANCO-CAGRI | SNOW-çağrı | A | 6b111e7a5e9ca1697740743f |
