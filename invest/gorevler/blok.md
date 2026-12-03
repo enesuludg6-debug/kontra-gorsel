@@ -1,0 +1,36 @@
+# BLOK — GÜNÜN TEK ZİNCİRİ (KURAL 187, 04.12'den; Enes 03.12 13:24 "haftalık kredi en az 4-5 gün yetsin, ama en iyi sistem")
+Neden: her uyanış bu sohbetin bütün bağlamını soğuk önbellekle baştan okutur (en pahalı kalem). Eskiden günde ~30 uyanış vardı (13 zincir + 8-10 tur + 4 nöbetçi + işler). Şimdi günde 7 blok + yalnız bilanço gecesi işleri. Her blok o saatin işlerini TOPLU yapar; tweetler Buffer'da önümüzdeki saatlere customScheduled ile yayılır, akış kesilmez.
+
+BAŞLA: `cd invest && BLOK=1 bash tur_basi.sh <HESAP>` (SADE.md + DONGU özeti basar). Sonra saatin bölümünü yap. Bitince `python3 invest/olcum.py ozet` (yalnız 10:00 ve 00:30), commit + push. SONRAKİ BLOK: `python3 invest/sonraki.py blok` -> send_later (aynı ad + bu mesajın aynısı) + `python3 invest/devir.py kaydet`.
+Kurallar: SADE.md. Yayın yolu: kapı KUTU'su (OTOMATIK/KANIT/KUCUK Buffer, ENES Enes'e + stok).
+
+## 10:00 SABAH
+- Sabah kontrolü (gorevler/sabah.md adımları; DONGU'da bugün 'SABAH' satırı varsa atla) + olcum.py ozet/seri/stok/fikir + sektor_akis.py kontrol.
+- Hafta içi: "Bugünün önemli olayları (TSİ)" tweeti hazırla -> Buffer customScheduled 10:30 (günün ilk tweeti, 166).
+- Sal-Cmt: korku endeksi (kart_gosterge) -> Buffer customScheduled 10:40 (yalnız bölge değişimi ya da uç değerde metin uzar; her gün kısa tweet).
+- Sabah analizi (gorevler/sabahanaliz.md, 141): rapor Enes'e ~10:20.
+- Enes'e 1 satır: plan + pano.
+
+## 12:10 VERİ + TUR
+- gorevler/veri.md (günün veri işleri, yalnız uç değer, ≤2 tweet).
+- Tur (gorevler/tur_kisa.md = sade tur, 2-5 arası): son dakika + öncelikli türler; 2-3 tweet, 12:30-14:20 arasına yay.
+
+## 14:30 TUR
+- Tur: 2-3 tweet, 14:45-16:30 arasına yay. Opsiyon akışı (≥1/gün) burada ya da 19:30'da.
+
+## 16:45 GEX + TUR
+- Hafta içi GEX bülteni (gorevler/gexbulten.md). Cuma: vade sonu (max pain + GEX) dahil.
+- Tur: ABD açılışı 17:30 sonrası için 2-3 tweet, 17:40-19:15 arasına yay.
+
+## 19:30 SEKTÖR + TUR
+- İşlem günü: sektör akışı (182, UW get_market_sector_tide tüm sektörler, en dikkat çekeni 1 tweet; `sektor_akis.py kaydet`).
+- Tur: 2-3 tweet, 19:45-21:45 arasına yay. Cumartesi: "Ne demiştik, ne oldu" (gorevler/karne.md). Pazar: vadeli eğri (vadeli.md) + haftalık takvim (takvim.md).
+
+## 22:00 TUR
+- Tur: 2-3 tweet (uzun analiz / tez çözümü için en iyi saat), 22:15-00:15 arasına yay. Pazar: performans raporu (performans.md) + Enes'e X analytics CSV hatırlatması.
+
+## 00:30 GECE
+- Son dakika varsa 1-2 tweet. Gece özeti (gorevler/gece.md): DONGU'ya + Enes'e en çok 2 satır, olcum.py ozet. Ertesi günün bilanço işleri `isler.py durum` ile kurulu mu kontrol (kurulu değilse kur). `devir.py kontrol`.
+
+## Bilanço gecesi
+Bilanço işleri (isler.py) ayrı send_later olarak kalır; acil tweetler arasız (174). Blok o saate denk gelirse bilanço önce.

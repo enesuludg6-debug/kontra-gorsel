@@ -31,5 +31,7 @@ def bugunluk_sil(yol):
 open(os.path.join(g, "_ORTAK.md"), "w", encoding="utf-8").write(o)
 t1 = bugunluk_sil(os.path.join(g, "_ORTAK.md")); open(os.path.join(g, "_ORTAK.md"), "w", encoding="utf-8").write(t1)
 t2 = bugunluk_sil(os.path.join(D, "DURUM.md")); open(os.path.join(D, "DURUM.md"), "w", encoding="utf-8").write(t2)
+tu = os.path.join(g, "tur.md"); tt = open(tu, encoding="utf-8").read()
+open(tu, "w", encoding="utf-8").write("> !!! KURAL 187 (04.12): 'Otomatik paylaşım turu' zinciri KAPALI. Bu dosyayı bir tur mesajıyla açtıysan HİÇBİR ŞEY YAPMA, sonraki turu KURMA; DONGU'ya tek satır yaz, bitir. Turlar artık gorevler/blok.md içinde.\n\n" + tt)
 open(isaret, "w").write(dt.datetime.now().isoformat(timespec="minutes"))
-print("SADE GEÇİŞİ TAMAM. Şimdi: `python3 invest/sonraki.py veri` -> send_later (list_triggers'ta yoksa). Kapalı 30 zincir ilk tetiklenişinde kendini kapatır.")
+print("SADE GEÇİŞİ TAMAM. Şimdi: `python3 invest/sonraki.py blok` -> send_later (list_triggers'ta 'Sabit: blok' yoksa) + devir.py kaydet. Kapalı zincirler ve eski tur ilk tetiklenişinde kendini kapatır.")

@@ -51,13 +51,16 @@ G = {
  "nobetci":     ("Sabit: nöbetçi (akış kontrolü)", "coklu", None, ["13:30", "17:30", "21:30", "00:45"]),  # geliştirme 30.11
  "13f":         ("Sabit: 13F serisi başlangıcı 09:05", "yillik", "09:05", [(2, 15), (5, 16), (8, 15), (11, 15)]),
 }
-G["veri"] = ("Sabit: veri turu 12:10 (186)", "gunluk", "12:10", None)  # 186: 30 kapalı veri zincirinin yerine
 def kapali():
     import json, os, datetime as _d
     try:
         j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "alt_veri", "kapali.json"), encoding="utf-8"))
-        return set(j["kapali"]) if _d.date.today().isoformat() >= j["etkin"] else set()
+        b = _d.date.today().isoformat(); k = set(j["kapali"]) if b >= j["etkin"] else set()
+        return k | {x for x, t in j.get("tarihli", {}).items() if b >= t}
     except Exception: return set()
+import datetime as _dd
+if _dd.date.today().isoformat() >= "2026-12-04":  # KURAL 187 BLOK: günün tek zinciri
+    G["blok"] = ("Sabit: blok (187)", "coklu", None, ["10:00", "12:10", "14:30", "16:45", "19:30", "22:00", "00:30"])
 KAPALI = kapali()
 for _k in list(G):
     if _k in KAPALI: G.pop(_k)

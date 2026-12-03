@@ -8,6 +8,14 @@ echo "=== KILIT: $(grep -m1 '^AKTIF:' AKTIF_HESAP.md) (bu gorev HESAP=$H)"
 grep -qE "^AKTIF: $H[[:space:]]*$" AKTIF_HESAP.md || { echo "!!! AKTIF $H DEGIL -> HICBIR SEY YAPMA, GOREVI KAPAT"; exit 2; }
 tail -n 40 DONGU.md | grep -q '^DURDUR' && { echo "!!! DURDUR VAR -> DUR"; exit 3; }
 echo "=== SAAT (TSI): $(TZ=Europe/Istanbul date '+%d.%m %a %H:%M')"
+# KURAL 186/187 SADE MOD (04.12'den, sade_gecis.ok varsa): eski tur zinciri kapalı, yalnız BLOK çağırır; uzun dosyalar basılmaz
+if [ -f alt_veri/sade_gecis.ok ]; then
+  [ "${BLOK:-0}" = 1 ] || { echo "!!! KAPALI (187): 'Otomatik paylaşım turu' zinciri kapandı, turlar BLOK içinde -> sonraki turu KURMA, hiçbir şey yapma"; exit 3; }
+  d=$(TZ=Europe/Istanbul date +%Y%m%d); h=$(md5sum SADE.md | cut -c1-10)
+  if [ "$(cat alt_veri/.okundu_SADE 2>/dev/null)" != "$d-$h" ]; then echo "=== SADE.md"; cat SADE.md; echo "$d-$h" > alt_veri/.okundu_SADE; else echo "=== SADE.md bugün okundu, değişmedi (gerekirse: grep -n <konu> invest/SADE.md)"; fi
+  echo "=== DONGU son 8"; tail -n 8 DONGU.md | cut -c1-220
+  python3 gun_ozet.py | head -4; exit 0
+fi
 # KURAL 172 KREDİ: KURAL_DIZINI ve DURUM yalnız DEĞİŞTİYSE ya da günün ilk çağrısında tam basılır; aksi halde son satırlar (tam metin dosyada, grep ile).
 _tam() { f=$1; d=$(TZ=Europe/Istanbul date +%Y%m%d); h=$(md5sum "$f" | cut -c1-10); s="alt_veri/.okundu_$(basename "$f")"; if [ "${TAM:-0}" = 1 ] || [ "$(cat "$s" 2>/dev/null)" != "$d-$h" ]; then cat "$f"; echo "$d-$h" > "$s"; else echo "  (değişmedi, bugün tam basıldı; tam metin: cat invest/$f | grep ile ara) son $2 satır:"; tail -n "$2" "$f" | cut -c1-300; fi; }
 echo "=== KURAL_DIZINI.md (TEK kural listesi; tam metin KURALLAR_TAM.md, skill dosyalarini bastan OKUMA)"; _tam KURAL_DIZINI.md 4

@@ -48,3 +48,5 @@ Amaç: aynı işi, aynı kaliteyle, daha az token/araç çağrısıyla yapmak. H
 - Tur: tur_basi.sh tekrar çağrıda kısa çıktı verir; tam liste gerekirse `TAM=1 bash invest/tur_basi.sh E`.
 - list_triggers yalnız sabah/gece/ALARM; list_posts first<=10.
 - Kapı kodu bütün kuralları zorunlu tutar; okuma azaltmak kaliteyi düşürmez.
+
+- KURAL 187 BLOK (04.12den): tek zincir blok günde 7 uyanış (gorevler/blok.md); tur_basi.sh BLOK=1 SADE modu ~6 KB; eski tur/nöbetçi/sabit zincirler kapalı (alt_veri/kapali.json).

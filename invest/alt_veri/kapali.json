@@ -1,6 +1,6 @@
 {
  "etkin": "2026-12-04",
- "kural": "186 SADE (Enes 03.12 13:17 seçenek 2)",
+ "kural": "186 SADE + 187 BLOK (Enes 03.12 13:17 / 13:24)",
  "kapali": [
   "keylevels",
   "radar",
@@ -31,7 +31,20 @@
   "kalabalik",
   "akiskarne",
   "dortgrafik",
-  "vadesonu"
+  "vadesonu",
+  "olaylar",
+  "korku",
+  "sabahanaliz",
+  "gexbulten",
+  "gece",
+  "nobetci",
+  "takvim",
+  "performans",
+  "karne",
+  "vadeli"
  ],
- "not": "Bu görevlerin içeriği 'veri' görevinde (günde 1, 12:10) yalnız uç değerde. Geri açmak: listeden çıkar."
+ "not": "04.12'den tek zincir 'blok' (gorevler/blok.md, günde 7 uyanış) + 13f + bilanço işleri. sabah zinciri 04.12'de geçişi yapar, 05.12'den kapalı. Geri açmak: listeden çıkar.",
+ "tarihli": {
+  "sabah": "2026-12-05"
+ }
 }
