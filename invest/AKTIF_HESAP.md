@@ -3,7 +3,7 @@
 > KURAL 146 OTURUM KİLİDİ: Bu dosyayı okuyan HER görev önce `python3 invest/oturum.py kontrol <bu sohbetin session_id>` çalıştırır (session_id = sistem hatırlatmasındaki 'Claude-Session: https://claude.ai/code/<session_id>'). DUR derse: hiçbir şey yapma, ZİNCİRİ YENİDEN KURMA, tweet ve push yok, görevi kapat. (Aynı hesapta yeni sohbete geçilince eski sohbet böyle susar.)
 
 AKTIF: F
-OTURUM: session_01EmZ47prjpoG6K9b1cFVyeQ
+OTURUM: session_01EmZ47ptDs6neaQcHdxg8NF
 
 Etiketler:
 - A = Enes'in kendi Claude hesabı (enesuludg6). 17.11.2026'dan beri aktif.
@@ -43,3 +43,4 @@ Geçmiş:
 - 02.12.2026 11:18 oturum devri: session_01JKiyukFX9A1iQDXxQdRoVn -> session_01JKiyugKzAUJq3jLBrX1VkP
 - 02.12.2026 21:46 F devraldı (devir.py).
 - 02.12.2026 21:47 oturum devri: session_01JKiyugKzAUJq3jLBrX1VkP -> session_01EmZ47prjpoG6K9b1cFVyeQ
+- 03.12.2026 14:13 oturum devri: session_01EmZ47prjpoG6K9b1cFVyeQ -> session_01EmZ47ptDs6neaQcHdxg8NF
