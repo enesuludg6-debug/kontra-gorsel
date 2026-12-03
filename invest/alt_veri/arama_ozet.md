@@ -420,3 +420,5 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 
 ## Sektor akisi 03.12 (19:50)
 - UW sector tide (Tech/Energy/Financials/Healthcare/Industrials/ConsCyc) + sector_etfs ozeti (11 ETF). XLK 167.30/164.07 = +1.97%; tide call +155.7M, put -39.1M. En cok prim: MSFT 02/19 505C 37.8M, MU 800C 27.9M, PANW 460C 19.4M (UW screener).
+- 03.12 22:00 NBIS: Rosenblatt Buy hedef 304, MSFT Vineland gecikmesi gecici (TipRanks, Investing.com, UW); fiyat Yahoo 114.17 +%11.6
+- 03.12 22:00 BTC/COIN/MSTR: NSA sifreleme uyarisi, BTC ~51k realized price (The Block, AP/DailyHerald, Yahoo); COIN -%10.7, MSTR -%17.3 (Yahoo)
