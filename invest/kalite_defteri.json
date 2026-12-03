@@ -1,30 +1,5 @@
 [
 {
-"jargon": {
-"çarpan": 1
-},
-"tarih": [],
-"terim": [
-"capex"
-],
-"acilis": "normal",
-"kapanis": "capex rehberleri kesilmedikçe ve",
-"rekor": 0,
-"k89": [
-"fiyatlanan",
-"katalizor"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "7p-duz-u-cerceve",
-"kalip": "UZUN",
-"tur": "UZUN",
-"zaman": "29.11 12:01",
-"gun": "29.11",
-"uzunluk": 1446,
-"metin": "Kasım bitiyor ve bu ay yapay zeka yatırımcısı için yılın en zor aylarından biri oldu. Rakamlarla nerede olduğumuzu ve benim nasıl baktığımı uzun uzun yazayım.\n\n$SOX ayı %14 civarı kayıpla kapatmaya gidiyor. $NVDA %26, $MU %27, $MRVL %28 civarı düştü. Aynı dönemde $SPX'teki kayıp %4 civarında kaldı. Yani hasar endekste değil, liderlerde.\n\nSatışın bir de ikinci halkası var. Borçla kapasite kuran neocloud tarafı en ağır darbeyi aldı, $NBIS %42, $CRWV %20 civarı geriledi. $ORCL da %18 civarı düştü. Ortak noktaları yapay zeka altyapısına yatırımı borçla finanse etmeleri. 10 yıllık tahvil faizinin %4,94'te durması bu grubun en büyük derdi.\n\nBuna karşılık $AMZN, $AAPL ve $META ayı artıda kapatıyor. $PLTR son haftada %12 toparlandı. Para yapay zekadan çıkmadı. Donanım riski taşıyan taraftan nakit akışı güçlü tarafa geçti.\n\nBenim için şu an tek soru kâr tahminlerinin nereye gittiği. Bu ay hiper ölçekleyicilerden capex kesintisi duymadık, çip şirketlerinin rehberlerinde de bir geri adım görmedik. Fiyatlar %25-40 düşerken tahminler aynı hızla inmediyse, düşüşün büyük kısmı çarpandan geliyor demektir.\n\nÖnümüzdeki iki haftanın takvimi bu yüzden önemli. Salı gecesi $MRVL bilançosu, Cuma istihdam verisi, 9 Aralık'ta da Fed kararı var. Petrolün Kasım'da %20 civarı düşmesi enflasyon tarafında Fed'in elini rahatlatıyor.\n\nCapex rehberleri kesilmedikçe ve çip şirketlerinin sipariş defterleri gerilemedikçe bu düşüşün temelde bir karşılığı yok."
-},
-{
 "jargon": {},
 "tarih": [],
 "terim": [],
@@ -1230,5 +1205,25 @@
 "gun": "03.12",
 "uzunluk": 385,
 "metin": "$HOOD işlem öncesinde %8 civarı düşüyor.\n\nBitcoin %11,6 geriledi. Satışın gerekçesi olarak yapay zekanın kripto şifrelemesini kıracağı endişesi gösteriliyor.\n\nBizi ilgilendiren kısım, Eylül 2026 çeyreğinde $HOOD gelirinin yalnız %8'inin kriptodan gelmesi. Tahmin piyasaları 173 milyon dolarla kriptoyu geçmişti. Bitcoin'deki düşüşün bilançoya etkisi bu yüzden o %8'lik kısımla sınırlı."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "bence bu doğru hamle",
+"rekor": 0,
+"k89": [
+"fark"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-ticker",
+"kalip": "K",
+"tur": "SONDAKIKA",
+"zaman": "03.12 16:40",
+"gun": "03.12",
+"uzunluk": 473,
+"metin": "$ONDS, Omnisys'in savaş alanı planlama yazılımına yapay zeka ekledi.\n\nModeller hükümetlerin kendi sunucularında ve internetsiz ortamlarda çalışabiliyor, yani verinin dışarı çıkması gerekmiyor. Altyapıyı $PLTR'ın platformu üzerine kurulan Regna AI sağlıyor.\n\nBence bu doğru hamle çünkü $ONDS Eylül 2026 çeyreğinde brüt marjı %43,1'den %21,8'e düşüren donanım satışından yazılıma kayıyor. Müşteri adı da gelir rakamı da yok. Etkisini önümüzdeki çeyrek rakamlarında göreceğiz."
 }
 ]
