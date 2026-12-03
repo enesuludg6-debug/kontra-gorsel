@@ -37,5 +37,5 @@ Kurallar: SADE.md. Yayın yolu: kapı KUTU'su (OTOMATIK/KANIT/KUCUK Buffer, ENES
 Bilanço işleri (isler.py) ayrı send_later olarak kalır; acil tweetler arasız (174). Blok o saate denk gelirse bilanço önce.
 
 
-## 03.12 İSTİSNA (189)
-Bugün 22:00'a kadar tweetler Enes'e (görsel + kod bloğu, Buffer yok). 22:00'dan sonra normal KUTU yolu. Bilanço gecesi işleri (PATH, S) isler.py'den ayrı kalır.
+## 03.12 (189-B)
+İstisna kalktı (Enes 14:01): normal KUTU yolu, Buffer'dan at, yalnız ENES kutusu Enes'e.
