@@ -26,7 +26,7 @@ Her tur ve her görev YALNIZ bunu + örnekleri okur. Ayrıntı lazım olursa KUR
 14. KREDİ: tur başına ≤4 arama, sonuçların yalnız kullanılacak satırı arama_ozet'e; aynı veri iki kez çekilmez; büyük dosya okunmaz, grep'lenir.
 
 ## Zamanlama (187)
-- Günün tek zinciri 'blok' (gorevler/blok.md, 7 uyanış). Her blok o saatin işlerini toplu yapar, tweetleri sonraki saatlere Buffer'da yayar. Alt ajan yalnız bağımsız ağır iş için, model haiku.
+- Günün tek zinciri 'blok' (gorevler/blok.md, 7 uyanış). Her blok o saatin işlerini toplu yapar, tweetleri sonraki saatlere Buffer'da yayar. Alt ajan yalnız bağımsız ağır iş için, model haiku. Sohbet Sonnet'teyken (07.12'den, 188) derin analiz (bilanço yorumu, tez, uzun, sabah portföy) model=opus yardımcıya; rutin işler ana oturumda.
 
 ## Enes'e özel (tweet değil)
 15. Sabah analizi (10:20): portföy + en iyi 3-4 aday için "ben olsam" notları, temel + Enes'in TA hesapları + UW; teknik analiz görseli yalnız TradingView ekranı.

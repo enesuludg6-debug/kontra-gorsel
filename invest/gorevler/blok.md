@@ -10,6 +10,8 @@ Kurallar: SADE.md. Yayın yolu: kapı KUTU'su (OTOMATIK/KANIT/KUCUK Buffer, ENES
 - Sal-Cmt: korku endeksi (kart_gosterge) -> Buffer customScheduled 10:40 (yalnız bölge değişimi ya da uç değerde metin uzar; her gün kısa tweet).
 - Sabah analizi (gorevler/sabahanaliz.md, 141): rapor Enes'e ~10:20.
 - Enes'e 1 satır: plan + pano.
+- 07.12 (bir kez, 188): Enes'e 'Bugünden itibaren bu sohbetin modelini Sonnet 5.5'e alabilirsin (sağ üst model seçici). Derin analizleri Opus yardımcısına yaptıracağım.' DONGU'ya 'MODEL-HATIRLATMA 07.12'.
+- 11.12 (bir kez, 186/187/188): `olcum.py geri 8` + `olcum.py seri` ile 04-06.12 (Opus+sade) ve 07-10.12 (Sonnet+sade) kıyası: Enes düzeltme/gün, sistem tweeti medyan görüntülenme. Enes'e 2-3 satır: sade sistem kalıcı mı, Sonnet kalıcı mı; Ayarlar > Kullanım ekran görüntüsü iste.
 
 ## 12:10 VERİ + TUR
 - gorevler/veri.md (günün veri işleri, yalnız uç değer, ≤2 tweet).
