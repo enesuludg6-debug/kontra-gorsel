@@ -417,3 +417,6 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 
 ## META telefon benzeri cihaz (03.12 19:40)
 - Bloomberg Power On 03.12 (Investing.com ozeti): Bosworth "I'd consider it", saatler Muse ile cazip; Muse Charm 299$ bu hafta. Yahoo META 634.18 / onceki kapanis 646.30 (-1.88%).
+
+## Sektor akisi 03.12 (19:50)
+- UW sector tide (Tech/Energy/Financials/Healthcare/Industrials/ConsCyc) + sector_etfs ozeti (11 ETF). XLK 167.30/164.07 = +1.97%; tide call +155.7M, put -39.1M. En cok prim: MSFT 02/19 505C 37.8M, MU 800C 27.9M, PANW 460C 19.4M (UW screener).
