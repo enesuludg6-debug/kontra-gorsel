@@ -21,9 +21,9 @@ if top > 60 and os.environ.get("UZUN") != "1": hata.append(f"toplam {top} kelime
 # KURAL 180 (Enes 03.12 el düzeltmeleri)
 for _r, _m in [(r"(?i)\b(rakam|kısım|nokta|konu|mesele)\s*:", "180-a: iki nokta ile etiket kurma, virgülle akıt"),
                (r"(?im)^(Bedeli de var|İşin öbür tarafı var|Bir de şu var|Madalyonun öbür yüzü var)\.", "180-b: tek başına geçiş cümlesini sil"),
-               (r"(?i)sebebi netleşti|ortaya çıktı\.", "180-c: konuşma dili kullan ('sebebi şuymuş')"),
                (r"(?i)\bdönüş yok\b", "180-d: isim yerine fiil ('dönmüyor')")]:
     if re.search(_r, t): hata.append(_m)
+if len(re.findall(r"(?i)\b\w+(mış|miş|muş|müş)(tı|ti|tu|tü|sa|se)?\b", t)) > 1: hata.append("180-C: '-mış' aktarımı tweet başına en çok 1, arada bir kullan")
 print("SES TEMIZ" if not hata else "SES HATA (kural 102) -> Enes sesiyle yeniden yaz:\n  - " + "\n  - ".join(hata))
 sys.exit(1 if hata else 0)
 
