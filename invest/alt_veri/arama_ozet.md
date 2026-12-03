@@ -351,3 +351,8 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - iyimser: en büyük yapay zeka müşterilerinde ARR artışı Agentforce'tan beri iki katına çıktı (benzinga.com, finance.biggo.com); @StockSavvyShay rakamlar
 - kötümser: Q4 cRPO rehberi baz etkisiyle tek haneye yakın; @wallstengine rehber altı
 - ikinci derece: Informatica baz etkisi bitince organik büyüme görünür olacak
+
+## 03.12 11:02 GÜNÜN BAŞLIKLARI
+- vadeliler 10:51 TSİ: ES 7.398,50 -0,22; NQ 27.464,50 +0,18; YM 51.020 -0,61; RTY 2.779,60 -0,21 (vadeli_panel.py Yahoo + investing.com vadeliler)
+- SNOW AH +%10,69 (benzinga.com, @naren00); CRM AH -%10,9 (moomoo.com, önceki blok); CRM Dow üyesi
+- ISM hizmet 18:00 TSİ (finviz.com, financecalendar.com)

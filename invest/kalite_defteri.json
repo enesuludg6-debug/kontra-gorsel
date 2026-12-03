@@ -3,24 +3,6 @@
 "jargon": {},
 "tarih": [],
 "terim": [],
-"acilis": "normal",
-"kapanis": "ama 200 günlüğün altı",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-rakam",
-"kalip": "TEKNIK",
-"tur": "TEKNIK",
-"zaman": "29.11 11:18",
-"gun": "29.11",
-"uzunluk": 328,
-"metin": "$SPX cuma günü 7.297'de kapattı. 200 günlük ortalama 7.354'te, yani endeks haftayı bu çizginin %1 altında bitirdi.\n\nZirveden uzaklık %6,7. Düzeltme bile sayılmaz.\n\nAma 200 günlüğün altı fonların risk azalttığı bölge. 7.354 üstünde kapanış gelmedikçe toparlanmayı teyitli görmüyorum, yukarıda ilk direnç 50 günlük ortalama 7.596."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
 "acilis": "iddia",
 "kapanis": "biz ikincisini bekliyoruz i",
 "rekor": 0,
@@ -1223,5 +1205,25 @@
 "gun": "03.12",
 "uzunluk": 291,
 "metin": "Korku-Açgözlülük endeksi 32,4'te yerinde saydı, hâlâ korku bölgesinde.\n\nBir hafta önce 20,9'du, 24 Kasım'da 11'e kadar inmişti. Toparlanma durdu ama geri dönüş yok, yüksek getirili tahvil primi de %3,6'da sakin. Kredi tarafı korkmuyorken hisse tarafının temkinli kalması bana alan bırakıyor."
+},
+{
+"jargon": {
+"ayrışma": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "bugün asıl veri 18",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "F",
+"tur": "GUNUN-BASLIKLARI",
+"zaman": "03.12 11:02",
+"gun": "03.12",
+"uzunluk": 364,
+"metin": "Vadeliler karışık açılıyor. Nasdaq 100 +%0,18, Dow -%0,61.\n\nAyrışmanın sebebi gece gelen yazılım bilançoları. $SNOW seans sonrası %10 civarı yukarıdaydı, Dow'un içindeki $CRM ise %10 civarı aşağıdaydı.\n\nBugün asıl veri 18:00'deki ISM hizmet endeksi. 50'nin altına inmedikçe faiz tarafında yeni bir baskı görmüyorum, gözüm akşamki yapay zeka yazılım bilançolarında."
 }
 ]
