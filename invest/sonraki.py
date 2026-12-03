@@ -59,7 +59,7 @@ def kapali():
         return k | {x for x, t in j.get("tarihli", {}).items() if b >= t}
     except Exception: return set()
 import datetime as _dd
-if _dd.date.today().isoformat() >= "2026-12-04":  # KURAL 187 BLOK: günün tek zinciri
+if _dd.date.today().isoformat() >= "2026-12-03":  # KURAL 187 BLOK: günün tek zinciri
     G["blok"] = ("Sabit: blok (187)", "coklu", None, ["10:00", "12:10", "14:30", "16:45", "19:30", "22:00", "00:30"])
 KAPALI = kapali()
 for _k in list(G):

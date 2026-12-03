@@ -1,4 +1,4 @@
-# BLOK — GÜNÜN TEK ZİNCİRİ (KURAL 187, 04.12'den; Enes 03.12 13:24 "haftalık kredi en az 4-5 gün yetsin, ama en iyi sistem")
+# BLOK — GÜNÜN TEK ZİNCİRİ (KURAL 187, 03.12 13:36'dan [189]; Enes 03.12 13:24 "haftalık kredi en az 4-5 gün yetsin, ama en iyi sistem")
 Neden: her uyanış bu sohbetin bütün bağlamını soğuk önbellekle baştan okutur (en pahalı kalem). Eskiden günde ~30 uyanış vardı (13 zincir + 8-10 tur + 4 nöbetçi + işler). Şimdi günde 7 blok + yalnız bilanço gecesi işleri. Her blok o saatin işlerini TOPLU yapar; tweetler Buffer'da önümüzdeki saatlere customScheduled ile yayılır, akış kesilmez.
 
 BAŞLA: `cd invest && BLOK=1 bash tur_basi.sh <HESAP>` (SADE.md + DONGU özeti basar). Sonra saatin bölümünü yap. Bitince `python3 invest/olcum.py ozet` (yalnız 10:00 ve 00:30), commit + push. SONRAKİ BLOK: `python3 invest/sonraki.py blok` -> send_later (aynı ad + bu mesajın aynısı) + `python3 invest/devir.py kaydet`.
@@ -35,3 +35,7 @@ Kurallar: SADE.md. Yayın yolu: kapı KUTU'su (OTOMATIK/KANIT/KUCUK Buffer, ENES
 
 ## Bilanço gecesi
 Bilanço işleri (isler.py) ayrı send_later olarak kalır; acil tweetler arasız (174). Blok o saate denk gelirse bilanço önce.
+
+
+## 03.12 İSTİSNA (189)
+Bugün 22:00'a kadar tweetler Enes'e (görsel + kod bloğu, Buffer yok). 22:00'dan sonra normal KUTU yolu. Bilanço gecesi işleri (PATH, S) isler.py'den ayrı kalır.

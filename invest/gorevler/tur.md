@@ -1,3 +1,5 @@
+> !!! KURAL 187 (04.12): 'Otomatik paylaşım turu' zinciri KAPALI. Bu dosyayı bir tur mesajıyla açtıysan HİÇBİR ŞEY YAPMA, sonraki turu KURMA; DONGU'ya tek satır yaz, bitir. Turlar artık gorevler/blok.md içinde.
+
 # Otomatik paylaşım turu (kural 42 + 95 + 96 + 97 + 98 + 99) — SABİT TALİMAT
 > 30.11 KURAL DİYETİ: ÖNCE invest/gorevler/tur_kisa.md uygula; bu dosya yalnız başvuru (grep).
 > ARALIK SERBEST (Enes 30.11 20:28: 'istersen 5 dk istersen 1 saat'): tweetler arası en az süre kuralı (kural 112 20 dk, plan aralık) KALKTI. Karar: son dakika/alıntı hemen; aynı saatte yığılma algoritmada yazar çeşitliliği cezası yer (YONETICI 2), o yüzden sıradan tweetleri yine yay. Sıradaki tur zamanı da serbest (5-60 dk).

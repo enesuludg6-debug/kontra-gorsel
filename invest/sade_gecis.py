@@ -8,7 +8,7 @@ import os, re, shutil, datetime as dt
 D = os.path.dirname(os.path.abspath(__file__)); AR = os.path.join(D, "arsiv"); os.makedirs(AR, exist_ok=True)
 isaret = os.path.join(D, "alt_veri", "sade_gecis.ok")
 if os.path.exists(isaret): print("SADE geçişi zaten yapılmış:", open(isaret).read().strip()); raise SystemExit
-if dt.date.today().isoformat() < "2026-12-04": print("SADE geçişi 04.12'de çalışır (bugün değil)."); raise SystemExit
+if dt.date.today().isoformat() < "2026-12-03": print("erken"); raise SystemExit
 g = os.path.join(D, "gorevler")
 shutil.copy(os.path.join(g, "tur_kisa.md"), os.path.join(AR, "tur_kisa_0312.md"))
 shutil.copy(os.path.join(g, "tur_sade.md"), os.path.join(g, "tur_kisa.md"))

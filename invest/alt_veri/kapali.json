@@ -1,5 +1,5 @@
 {
- "etkin": "2026-12-04",
+ "etkin": "2026-12-03",
  "kural": "186 SADE + 187 BLOK (Enes 03.12 13:17 / 13:24)",
  "kapali": [
   "keylevels",
@@ -43,8 +43,8 @@
   "karne",
   "vadeli"
  ],
- "not": "04.12'den tek zincir 'blok' (gorevler/blok.md, günde 7 uyanış) + 13f + bilanço işleri. sabah zinciri 04.12'de geçişi yapar, 05.12'den kapalı. Geri açmak: listeden çıkar.",
+ "not": "Enes 03.12 13:33: geçiş bugün. Bugün 22:00'a kadar tweetler Enes'e (görsel+kod bloğu), 22:00'dan sonra OTOMATİK (KUTU yolu, Buffer). Tek zincir 'blok'.",
  "tarihli": {
-  "sabah": "2026-12-05"
+  "sabah": "2026-12-04"
  }
 }
