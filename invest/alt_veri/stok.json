@@ -22,5 +22,21 @@
   "eklendi": "2026-12-03T15:06",
   "son": "2026-12-03T16:06",
   "durum": "BAYAT"
+ },
+ {
+  "id": "path_gorus_0412",
+  "tur": "BILANCO-ANALIZ",
+  "ozet": "PATH bilanco gorusu (karisik), Enes atacak",
+  "eklendi": "2026-12-04T01:17",
+  "son": "2026-12-04T11:17",
+  "durum": "BEKLIYOR"
+ },
+ {
+  "id": "s_gorus_0412",
+  "tur": "BILANCO-ANALIZ",
+  "ozet": "S bilanco gorusu (begendim), Enes atacak",
+  "eklendi": "2026-12-04T01:17",
+  "son": "2026-12-04T11:17",
+  "durum": "BEKLIYOR"
  }
 ]
