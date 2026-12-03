@@ -369,3 +369,8 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 ## 03.12 13:50 NVDA DOJ CELP
 - Bloomberg aktaran yahoo finance (02.12): DOJ celp, Nvidia hedef değil tanık, Kongre daha geniş ihracat soruşturması hazırlıyor; 247wallst.com 02.12: NVDA -%3-4, SNDK -%5, MU -%2 (iki kaynak, hedef değil tanık teyitli)
 - NVDA kapanış 151,72 -%3,16 (fiyat.py Yahoo; tickeron 152,49 -%2,67 gün içi, önceki kapanış 156,67)
+
+## 03.12 14:45 MU GOLDMAN YÜKSELTME
+- Goldman Sachs MU'yu Neutral'dan Buy'a yükseltti, 12 aylık hedef 1.100$ (önceki 1.250$); son düşüş 2028 riskini fazla fiyatlıyor, DRAM'de arz-talep 2027'de sıkı; 2028 talebi belirsizliği "meaningful risk" (investing.com 03.12 + tipranks.com/thefly 03.12 + gazewire; Enes'in yapıştırdığı TheFly metniyle birebir)
+- önceki durum: Goldman Neutral + 1.250$ hedef (tikr.com 11.11 + Goldman notu); MU kapanış 719,51 -%1,65 (fiyat.py Yahoo, investing.com sayfa göstergesi -%1,65)
+- X'te bugüne ait MU/Goldman konuşması bulunamadı (arama eski tarihli döndü); metin görüş/hüküm içermiyor, olgu aktarımı
