@@ -399,3 +399,7 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 
 ## 03.12 16:58 GEX BÜLTENİ
 - UW get_gex_levels (oi, 02.12 kapanış): SPY 738,86 call wall 775, put wall 734, flip 738,8, magnet 700; QQQ 666,26 call wall 715, put wall 653, flip 666,91, magnet 650. get_max_pain 04.12 vadesi: SPY 727, QQQ 655. Fiyat Yahoo 16:46.
+
+## 03.12 17:52 SİBER RALLİ (açılış turu)
+- Sebep: NSA, ONCD ve CISA ortak yapay zeka/kuantum şifreleme uyarısı; AMZN, Anthropic, AAPL, NET, GOOGL, MSFT, OpenAI, ORCL ortak açıklama desteği. Kaynak: CNBC 03.12 movers + Benzinga NET + Investing.com + Yahoo Finance. Yahoo 17:50: ZS +11,6, CRWD +11,3, NET +11,3. BTC ~53 bin (TECHi/CoinGecko 51,9 bin 24s -13,4; Yahoo 53,5 bin).
+- İkinci konu yok: çip radarında teyitli sebepli hareket yok (NVDA -2,4, MU +3,4, ALAB +0,8).
