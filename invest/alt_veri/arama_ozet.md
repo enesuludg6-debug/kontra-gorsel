@@ -396,3 +396,6 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - Fiyat (Yahoo 16:39, son kapanış): ONDS 4,36 (+%1,16), PLTR 183,84.
 ## 03.12 16:50 X-GORUS $ONDS
 - iyimser: @Tickerwire (18.05, Omnisys alımı = yüksek marjlı yazılıma geçiş), @AIStockSavvy (aynı yönde), Stocktwits perakende "aşırı boğa" (Ekim); kötümser: Earnings Whispers, Finimize, Zacks analizleri brüt marj çöküşü ve nakit kaybı üzerine, @CeoOndas şirketin kendi sesi. Bugüne ait yeni X tepkisi bulunamadı.
+
+## 03.12 16:58 GEX BÜLTENİ
+- UW get_gex_levels (oi, 02.12 kapanış): SPY 738,86 call wall 775, put wall 734, flip 738,8, magnet 700; QQQ 666,26 call wall 715, put wall 653, flip 666,91, magnet 650. get_max_pain 04.12 vadesi: SPY 727, QQQ 655. Fiyat Yahoo 16:46.

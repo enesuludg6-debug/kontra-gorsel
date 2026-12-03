@@ -452,3 +452,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 16:19 | SONDAKIKA | MRNA NVDA sunucu (UBS) | logo-cift | 6b116c3f50865cf0573b5c3e |
 | 03.12 | 16:19 | SONDAKIKA | HOOD kripto satisi | logo-tek | 6b116c4150865cf0573b60a7 |
 | 03.12 | 16:41 | SONDAKIKA | ONDS Omnisys BRO + Regna AI | logo-yan | 6b117153b513ce20871f4af6 |
+| 03.12 | 16:58 | GEX | SPY QQQ gex seviyeleri | kiyas | ENES-ELLE |

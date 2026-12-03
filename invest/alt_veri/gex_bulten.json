@@ -35,5 +35,23 @@
    "maxpain": 650
   },
   "tweet": "yok (QQQ seviyeleri 13:32 NDX tweetinde)"
+ },
+ {
+  "tarih": "2026-12-03",
+  "SPY": {
+   "fiyat": 738.86,
+   "cekici": 700,
+   "itici": 775,
+   "flip": 738.8,
+   "maxpain": 727
+  },
+  "QQQ": {
+   "fiyat": 666.26,
+   "cekici": 650,
+   "itici": 715,
+   "flip": 666.91,
+   "maxpain": 655
+  },
+  "tweet": "ENES-ELLE taslak (171): g/20261203_1700_gex.jpg"
  }
 ]
