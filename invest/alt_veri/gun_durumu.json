@@ -1,7 +1,7 @@
 {
  "gun": "2026-12-03",
- "guncelleme": "03.12 13:37",
- "sistem_tweet": 7,
+ "guncelleme": "03.12 14:31",
+ "sistem_tweet": 8,
  "zamanli": [],
  "bugun": [
   {
@@ -52,6 +52,13 @@
    "konu": "Fed 9 Aralık artış fiyatlı; nokta tahmini",
    "duzen": "kart5-tablo",
    "durum": "atıldı"
+  },
+  {
+   "saat": "13:50",
+   "tur": "SONDAKIKA",
+   "konu": "NVDA DOJ celp; hedef degil tanik; Kongre ihracat riski",
+   "duzen": "app-grafik",
+   "durum": "atıldı"
   }
  ],
  "turler": [
@@ -60,14 +67,15 @@
   "FED-TAHVIL",
   "GUNUN-BASLIKLARI",
   "GUNUN-OLAYLARI",
-  "KORKU"
+  "KORKU",
+  "SONDAKIKA"
  ],
  "duzenler_son5": [
-  "A",
   "C",
   "F",
   "akis-kart",
-  "kart5-tablo"
+  "kart5-tablo",
+  "app-grafik"
  ],
  "acik_hatalar": []
 }
