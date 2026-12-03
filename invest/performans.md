@@ -444,3 +444,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 11:30 | BILANCO-CAGRI | CRM-çağrı | A | 6b111e7a5e9ca1697740748b |
 | 03.12 | 11:01 | KORKU | korku 32;4 yerinde | C | ENES-ELLE |
 | 03.12 | 11:03 | GUNUN-BASLIKLARI | vadeliler karışık SNOW/CRM ayrışma | F | ENES-ELLE |
+| 03.12 | 11:30 | AKIS | NVDA Ocak27 165C OI 18 gün | akis-kart | ENES-ELLE |

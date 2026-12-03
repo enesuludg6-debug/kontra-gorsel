@@ -356,3 +356,7 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - vadeliler 10:51 TSİ: ES 7.398,50 -0,22; NQ 27.464,50 +0,18; YM 51.020 -0,61; RTY 2.779,60 -0,21 (vadeli_panel.py Yahoo + investing.com vadeliler)
 - SNOW AH +%10,69 (benzinga.com, @naren00); CRM AH -%10,9 (moomoo.com, önceki blok); CRM Dow üyesi
 - ISM hizmet 18:00 TSİ (finviz.com, financecalendar.com)
+
+## 03.12 11:20 AKIS $NVDA 270115C165
+- kontrat 165 $ strike call 15.01.2027 (UW option_symbol NVDA270115C00165000); UW get_open_interest_changes: OI 35.222 -> 54.753 (02.12), 18 gün art arda artış; 01.12 hacim 31.256, ask 20.091 / bid 4.744; prim 26,29 Mn $; ort. fiyat 8,41; 17:10-17:20Z blok (UW tek kaynak -> civarı)
+- NVDA 151,72 $ (fiyat.py Yahoo + UW stock_price 151,72)

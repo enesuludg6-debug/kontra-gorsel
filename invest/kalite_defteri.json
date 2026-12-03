@@ -3,24 +3,6 @@
 "jargon": {},
 "tarih": [],
 "terim": [],
-"acilis": "iddia",
-"kapanis": "biz ikincisini bekliyoruz i",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "4p-satir-k-cerceve",
-"kalip": "TABLO",
-"tur": "TABLO",
-"zaman": "29.11 11:18",
-"gun": "29.11",
-"uzunluk": 305,
-"metin": "Cuma kapanışına göre zirvelerinden bu kadar uzaktayız\n\n$MU %47\n$NVDA %37\n$AMD %35\n$TSLA %18\n$SPX %7\n\nEndeks zirveye %7 uzaktayken lider çipler ayı piyasasında. Bu makas ya endeksin aşağı inmesiyle ya da çiplerin toparlanmasıyla kapanacak.\n\nBiz ikincisini bekliyoruz. İlk sınav Salı gecesi $MRVL bilançosu."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
 "acilis": "normal",
 "kapanis": "kasım da 28 düşmüş",
 "rekor": 0,
@@ -1225,5 +1207,27 @@
 "gun": "03.12",
 "uzunluk": 364,
 "metin": "Vadeliler karışık açılıyor. Nasdaq 100 +%0,18, Dow -%0,61.\n\nAyrışmanın sebebi gece gelen yazılım bilançoları. $SNOW seans sonrası %10 civarı yukarıdaydı, Dow'un içindeki $CRM ise %10 civarı aşağıdaydı.\n\nBugün asıl veri 18:00'deki ISM hizmet endeksi. 50'nin altına inmedikçe faiz tarafında yeni bir baskı görmüyorum, gözüm akşamki yapay zeka yazılım bilançolarında."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [
+"açık pozisyon"
+],
+"acilis": "normal",
+"kapanis": "hisse 151 da kontrat",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "A",
+"tur": "AKIS",
+"zaman": "03.12 11:16",
+"gun": "03.12",
+"uzunluk": 313,
+"metin": "$NVDA'da Ocak 2027 vadeli 165 $ call'larda açık pozisyon 18 gündür artıyor.\n\n1 Aralık'ta tek seferde 26 milyon $ civarı para girdi, alımların çoğu ask tarafındaydı. Ertesi sabah açık pozisyon 35 binden 54.753'e çıktı.\n\nHisse 151 $'da, kontrat %9 yukarıda. Biri düşüşün ortasında Ocak'a kadar toparlanmaya oynuyor."
 }
 ]
