@@ -42,3 +42,9 @@ Amaç: aynı işi, aynı kaliteyle, daha az token/araç çağrısıyla yapmak. H
 - 2 kaynak doğrulama, yayin_kontrol.sh (yasak + kalite + ses), buffer_kapi hook, AKTIF_HESAP kilidi, kayit.py/kalite kaydet/DONGU, sonraki tur send_later, Enes'e 'Paylaşıldı' mesajı, sabit görev zincirleri, günlük alt sınırlar (kural 110/111/112).
 
 - KURAL 158 (Enes 01.12 19:58): 'Bence bu bir yıllık bir yükseliş bahsi' tarzı 'bu bir ... bahsi/hamlesi/sinyali' kalıbı ÇOK AI, yasak (kapı durdurur). 'Takip edilmesi gerekiyor.' çok sık kullanıldı: bu ve diğer kalıp kapanışlar (Kendiniz görünüz, Bi sakin ya, Tez bozulmadıkça, fayda var) GÜNDE EN ÇOK 1 kez (kalip_siklik.py). Çoğu tweet kapanış kalıbı olmadan, somut görüş ya da seviyeyle biter: '480'in üstünde kalırsa 520'yi görürüz.', 'Ben bu kadar parayı tesadüf saymıyorum.' Kapanış her tweette farklı olmalı.
+
+## KREDİ 2.0 (KURAL 172, 02.12)
+- Sabit görev: `python3 invest/gorev_basi.py <anahtar> <session_id> <HESAP>` tek çağrı; _ORTAK ÇEKİRDEK yeter.
+- Tur: tur_basi.sh tekrar çağrıda kısa çıktı verir; tam liste gerekirse `TAM=1 bash invest/tur_basi.sh E`.
+- list_triggers yalnız sabah/gece/ALARM; list_posts first<=10.
+- Kapı kodu bütün kuralları zorunlu tutar; okuma azaltmak kaliteyi düşürmez.

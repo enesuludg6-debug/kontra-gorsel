@@ -1,21 +1,27 @@
 {
- "nakit": 100000.0,
- "acik": [],
- "bekleyen": [
+ "nakit": 80057.4739361725,
+ "acik": [
   {
    "t": "MSTR",
    "strateji": "derin_dip",
-   "sinyal_tarih": "2026-11-25",
-   "atr": 9.022094975852458,
-   "tutar": 20000.0
+   "giris_tarih": "2026-11-27",
+   "giris": 84.45999908447266,
+   "adet": 236,
+   "stop": 66.41580913276775,
+   "hedef": 120.54837898788249
   }
  ],
+ "bekleyen": [],
  "kapanan": [],
- "son_mum": "2026-11-25",
+ "son_mum": "2026-12-02",
  "egri": [
   {
    "tarih": "2026-11-25",
    "ozsermaye": 100000.0
+  },
+  {
+   "tarih": "2026-12-02",
+   "ozsermaye": 99874.39
   }
  ]
 }
