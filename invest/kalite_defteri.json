@@ -2,26 +2,6 @@
 {
 "jargon": {},
 "tarih": [],
-"terim": [
-"f/k"
-],
-"acilis": "iddia",
-"kapanis": "çiplerde bu ay konuşulan",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "4p-duz-k-cerceve",
-"kalip": "EGITICI",
-"tur": "EGITICI",
-"zaman": "29.11 12:01",
-"gun": "29.11",
-"uzunluk": 429,
-"metin": "Cari F/K ile ileri F/K arasındaki fark, büyüyen şirkette her şeyi değiştiriyor.\n\nCari F/K hisse fiyatını son 12 ayın kârına böler. İleri F/K ise önümüzdeki 12 ayın beklenen kârına.\n\nKârı yılda %50 büyüyen bir şirket cari bazda 45 kat görünürken ileri bazda 30 kata iner. Aynı hisse, aynı fiyat.\n\nÇiplerde bu ay konuşulan pahalılık tartışmasında önce hangi F/K'nın kullanıldığına bakmak lazım. Biz hep ileri F/K'yı takip ediyoruz."
-},
-{
-"jargon": {},
-"tarih": [],
 "terim": [],
 "acilis": "iddia",
 "kapanis": "faize duyarlı büyüme hisseleri",
@@ -1227,5 +1207,28 @@
 "gun": "03.12",
 "uzunluk": 251,
 "metin": "Bloomberg'e göre $NVDA'ya DOJ celp gönderdi.\n\nŞirket hedef değil, tanık. Konu, Çin'e kaçırıldığı iddia edilen gelişmiş çipler.\n\nHisse dün %3,2 düşüp 151,72'den kapattı. Bizi ilgilendiren, Kongre'nin ihracat kurallarını sıkılaştırıp sıkılaştırmayacağı."
+},
+{
+"jargon": {
+"fiyatlama": 1,
+"belirsizlik": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "önceki derecelendirme nötr dü",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "2p-duz-k-cerceve",
+"kalip": "B",
+"tur": "SONDAKIKA",
+"zaman": "03.12 14:34",
+"gun": "03.12",
+"uzunluk": 331,
+"metin": "Goldman $MU'yu yükseltti.\n\nÖnceki derecelendirme Nötr'dü, şimdi Buy. Hedef fiyat 1.250$'dan 1.100$'a indi, yani banka hedefi kırparken tavrını olumluya çevirdi. Gerekçesi, DRAM'de arz ve talebin 2027'de de sıkı kalacağı ve son düşüşün 2028 riskini fazla fiyatlaması. 2028 talebindeki belirsizlik ise banka için hâlâ ciddi bir risk."
 }
 ]

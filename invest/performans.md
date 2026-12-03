@@ -447,3 +447,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 11:30 | AKIS | NVDA Ocak27 165C OI 18 gün | akis-kart | ENES-ELLE |
 | 03.12 | 12:40 | FED-TAHVIL | Fed 9 Aralık artış fiyatlı; nokta tahmini | kart5-tablo | ENES-ELLE |
 | 03.12 | 13:50 | SONDAKIKA | NVDA DOJ celp; hedef degil tanik; Kongre ihracat riski | app-grafik | ENES-ELLE |
+| 03.12 | 14:50 | SONDAKIKA | MU Goldman Nötr->Buy; hedef 1.250->1.100 | app-grafik | 6b1153b66b5fa474019fc646 |
