@@ -1040,3 +1040,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 22:48 (03.12) AUTO (BILANCO): g/20261203_2300_path.jpg (KISA) - kapi GECTI KANIT Buffer 6b11c77ba00cc1d0fe0e9380. Son 3 duzen: KISA, KISA, KISA.
 - 23:20 (03.12) AUTO (BILANCO): g/20261203_2320_s.jpg (KISA) - kapi GECTI KANIT Buffer 6b11c77ebc1152233c79c74a. Son 3 duzen: KISA, KISA, KISA.
 - 00:22 (04.12) AUTO (BILANCO): g/20261203_2320_s.jpg (KISA) - kapi GECTI KANIT; EPS tek kaynak oldugu icin yazilmadi Buffer 6b11dd9625d7cee822b16d7b. Son 3 duzen: KISA, KISA, KISA.
+- 00:22 (04.12) AUTO (BILANCO): g/20261203_2300_path.jpg (KISA) - kapi GECTI KANIT; 65 uyari: net yeni ARR ikinci katman; rehber bultende bulunamadi Buffer 6b11dd99e68d7d88b9f3e545. Son 3 duzen: KISA, KISA, KISA.

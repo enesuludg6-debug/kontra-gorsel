@@ -465,3 +465,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 22:48 | BILANCO | PATH bilanco beklentisi | KISA | 6b11c77ba00cc1d0fe0e9380 |
 | 03.12 | 23:20 | BILANCO | S bilanco beklentisi | KISA | 6b11c77ebc1152233c79c74a |
 | 04.12 | 00:22 | BILANCO | S Q3 FY27 sonuc | KISA | 6b11dd9625d7cee822b16d7b |
+| 04.12 | 00:22 | BILANCO | PATH Q3 FY27 sonuc | KISA | 6b11dd99e68d7d88b9f3e545 |
