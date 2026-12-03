@@ -365,3 +365,7 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - CME FedWatch 25 bp artış ~%98 (247wallst.com 27.11) ; vadeliler artışı kesin fiyatlıyor, %85-89 çeyrek / %11-15 yarım puan (regardsofwallstreet.com) -> '%90 üstü civarı'
 - mevcut aralık %3,75-4,00, artışla %4,00-4,25 (regardsofwallstreet.com + noradarealestate.com)
 - karar 9 Aralık 14:00 ET = 22:00 TSİ, Warsh basın toplantısı 22:30 TSİ, yeni nokta tahminleri (regardsofwallstreet.com + federalreserve.gov takvim)
+
+## 03.12 13:50 NVDA DOJ CELP
+- Bloomberg aktaran yahoo finance (02.12): DOJ celp, Nvidia hedef değil tanık, Kongre daha geniş ihracat soruşturması hazırlıyor; 247wallst.com 02.12: NVDA -%3-4, SNDK -%5, MU -%2 (iki kaynak, hedef değil tanık teyitli)
+- NVDA kapanış 151,72 -%3,16 (fiyat.py Yahoo; tickeron 152,49 -%2,67 gün içi, önceki kapanış 156,67)

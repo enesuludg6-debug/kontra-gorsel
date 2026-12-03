@@ -1,25 +1,5 @@
 [
 {
-"jargon": {
-"çarpan": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "bu düşüşün büyük kısmı",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "2p-duz-k-rakam",
-"kalip": "DERIN",
-"tur": "DERIN",
-"zaman": "29.11 12:01",
-"gun": "29.11",
-"uzunluk": 174,
-"metin": "$NVDA zirvesinden %37 aşağıda, 239 dolardan 150 dolara geldi.\n\nBu düşüşün büyük kısmı çarpandan geldi. Kazanç tahminleri aynı hızla inmedikçe bu seviyeleri pahalı görmüyorum."
-},
-{
 "jargon": {},
 "tarih": [],
 "terim": [
@@ -1229,5 +1209,23 @@
 "gun": "03.12",
 "uzunluk": 423,
 "metin": "Fed 9 Aralık'ta faizi bir kez daha artıracak gibi duruyor, vadelilerde ihtimal %90'ın üstünde.\n\nBeklenen artış piyasayı pek yormaz. Herkes bekler, pozisyon önceden kurulur, karar günü sürpriz çıkmaz.\n\nBen karar metninden çok yeni tahmin noktalarına bakacağım. Faiz yükselir, uzaktaki kâr bugüne daha düşük değerle iner, büyüme hissesi ucuzlar. 2027 için ikinci artış sinyali gelirse yapay zeka hisseleri bundan payını alır."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "hisse dün 3 2",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-cerceve",
+"kalip": "E",
+"tur": "SONDAKIKA",
+"zaman": "03.12 13:38",
+"gun": "03.12",
+"uzunluk": 251,
+"metin": "Bloomberg'e göre $NVDA'ya DOJ celp gönderdi.\n\nŞirket hedef değil, tanık. Konu, Çin'e kaçırıldığı iddia edilen gelişmiş çipler.\n\nHisse dün %3,2 düşüp 151,72'den kapattı. Bizi ilgilendiren, Kongre'nin ihracat kurallarını sıkılaştırıp sıkılaştırmayacağı."
 }
 ]

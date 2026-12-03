@@ -1,16 +1,8 @@
 {
  "gun": "2026-12-03",
- "guncelleme": "03.12 11:15",
- "sistem_tweet": 4,
- "zamanli": [
-  {
-   "saat": "11:30",
-   "tur": "BILANCO-CAGRI",
-   "konu": "CRM-çağrı",
-   "duzen": "A",
-   "durum": "zamanlı"
-  }
- ],
+ "guncelleme": "03.12 13:37",
+ "sistem_tweet": 7,
+ "zamanli": [],
  "bugun": [
   {
    "saat": "10:31",
@@ -31,7 +23,7 @@
    "tur": "BILANCO-CAGRI",
    "konu": "CRM-çağrı",
    "duzen": "A",
-   "durum": "zamanlı"
+   "durum": "atıldı"
   },
   {
    "saat": "11:01",
@@ -46,20 +38,36 @@
    "konu": "vadeliler karışık SNOW/CRM ayrışma",
    "duzen": "F",
    "durum": "atıldı"
+  },
+  {
+   "saat": "11:30",
+   "tur": "AKIS",
+   "konu": "NVDA Ocak27 165C OI 18 gün",
+   "duzen": "akis-kart",
+   "durum": "atıldı"
+  },
+  {
+   "saat": "12:40",
+   "tur": "FED-TAHVIL",
+   "konu": "Fed 9 Aralık artış fiyatlı; nokta tahmini",
+   "duzen": "kart5-tablo",
+   "durum": "atıldı"
   }
  ],
  "turler": [
+  "AKIS",
   "BILANCO-CAGRI",
+  "FED-TAHVIL",
   "GUNUN-BASLIKLARI",
   "GUNUN-OLAYLARI",
   "KORKU"
  ],
  "duzenler_son5": [
-  "E",
-  "A",
   "A",
   "C",
-  "F"
+  "F",
+  "akis-kart",
+  "kart5-tablo"
  ],
  "acik_hatalar": []
 }

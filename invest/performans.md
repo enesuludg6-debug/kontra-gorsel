@@ -446,3 +446,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 11:03 | GUNUN-BASLIKLARI | vadeliler karışık SNOW/CRM ayrışma | F | ENES-ELLE |
 | 03.12 | 11:30 | AKIS | NVDA Ocak27 165C OI 18 gün | akis-kart | ENES-ELLE |
 | 03.12 | 12:40 | FED-TAHVIL | Fed 9 Aralık artış fiyatlı; nokta tahmini | kart5-tablo | ENES-ELLE |
+| 03.12 | 13:50 | SONDAKIKA | NVDA DOJ celp; hedef degil tanik; Kongre ihracat riski | app-grafik | ENES-ELLE |
