@@ -1010,3 +1010,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11:03 ENES-ELLE GÜNÜN BAŞLIKLARI (vadeliler panel 10:51)
 - 11:08 (03.12) KURAL 180: Enes'in el düzeltmeleri (SNOW/CRM/korku) kural + ses_kontrol kapısına eklendi. Korku görseli değişikliği görülemedi (pbs.twimg erişimi yok), Enes'ten istendi.
 - 11:30 (03.12) AUTO (AKIS): g/20261203_1120_nvda_akis.jpg (akis-kart) - ENES-ELLE TUR-0312-1115 UW OI teyidi Buffer ENES-ELLE. Son 3 duzen: C, F, akis-kart.
+- 11:17 TUR-0312-1115: 1 tweet ENES-ELLE (NVDA Ocak27 165C, UW OI teyidi). Sonraki tur 12:29.
