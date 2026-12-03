@@ -158,5 +158,10 @@
   "ad": "PATH ve S sonuç tweetleri",
   "at": "2026-12-04T00:08:00[Europe/Istanbul]",
   "mesaj": "HESAP=F bilanço gecesi PATH/S sonuç adımları"
+ },
+ {
+  "ad": "PATH ve S sonuç tekrar dene",
+  "at": "2026-12-04T00:20:00[Europe/Istanbul]",
+  "mesaj": "HESAP=F PATH/S bültenleri bekleniyor, sonuç tweetleri"
  }
 ]

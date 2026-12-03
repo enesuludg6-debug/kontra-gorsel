@@ -436,3 +436,4 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - iyimser: PANW buyume hizlandi, sektor talebi guclu (webull.com Motley Fool); Q2 ARR 1,22B +%22 (@marketsday)
 - kötümser: net yeni ARR neredeyse buyumedi (EarningsWhispers); @SeekingAlpha Q1 sonrasi %14 dusus, isten cikarma
 - ikinci derece: hisse 52h zirvede, beklenti yuksek; kaynak 5 (marketsday, SeekingAlpha, tenet_research, EarningsWhispers, Motley Fool)
+- 04.12 00:09 PATH Bkl teyit: Alphastreet 19 analist EPS 0,19 gelir 443,0M; MyAllies 0,19 / 443,02M. S Bkl: MyAllies EPS 0,09 gelir 310,19M. Bultenler henuz yok (IR, BW, StockTitan)
