@@ -1019,3 +1019,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 13:40 (03.12) SADE GEÇİŞ (189, Enes 13:33): sade_gecis.py çalıştı, blok zinciri 14:30'dan kuruldu, eski Sabit zincirleri silindi; 22:00'a kadar tweetler Enes'e, sonra otomatik (KUTU yolu).
 - 13:50 (03.12) AUTO (SONDAKIKA): g/20261203_1345_nvda_celp.jpg (app-grafik) - TUR-0312-1345 NVDA DOJ celp (Bloomberg/yahoo + 247wallst); KANIT kutusu; 22:00 oncesi Enes'e; kaynak arama_ozet 13:50. Zincir kurulmadi: blok 14:30 devralir. Buffer ENES-ELLE. Son 3 duzen: akis-kart, kart5-tablo, app-grafik.
 - 14:03 (03.12) Enes: normal sisteme geç, Buffer'dan at, yalnız ENES kutusu ona (189-B). 19:35 sektör ve 22:45 bilanço görevleri güncellendi.
+- 14:15 (03.12) Enes yeni sohbete geçiyor: BASLA.md güncellendi (HESAP=F, SADE, blok, KUTU yolu). Eski sohbet oturum.py al ile susar.
