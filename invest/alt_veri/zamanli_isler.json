@@ -163,5 +163,15 @@
   "ad": "PATH ve S sonuç tekrar dene",
   "at": "2026-12-04T00:20:00[Europe/Istanbul]",
   "mesaj": "HESAP=F PATH/S bültenleri bekleniyor, sonuç tweetleri"
+ },
+ {
+  "ad": "PATH rehber ve PATH/S görüş taslakları",
+  "at": "2026-12-04T01:15:00[Europe/Istanbul]",
+  "mesaj": "HESAP=F PATH rehber + gorus"
+ },
+ {
+  "ad": "PATH ve S görüşme tweetleri",
+  "at": "2026-12-04T10:45:00[Europe/Istanbul]",
+  "mesaj": "HESAP=F PATH/S gorusme"
  }
 ]
