@@ -1,29 +1,5 @@
 [
 {
-"jargon": {
-"fiyatlama": 1
-},
-"tarih": [],
-"terim": [
-"capex"
-],
-"acilis": "iddia",
-"kapanis": "hiper ölçekleyiciler capex rehberini",
-"rekor": 0,
-"k89": [
-"fiyatlanan"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "5p-duz-k-cerceve",
-"kalip": "SONDAKIKA",
-"tur": "SONDAKIKA",
-"zaman": "29.11 11:17",
-"gun": "29.11",
-"uzunluk": 413,
-"metin": "Kasım bitmeden yarı iletkenlerdeki hasar netleşti.\n\n$SOX ay başından beri %14 civarı aşağıda. $NVDA, $MU ve $MRVL'de kayıp %26-28 bandında.\n\n$GOOGL ise ayı neredeyse düz geçiriyor. Satış yapay zekanın tamamına değil, çip tarafına yüklendi.\n\nPiyasa bunu talep zirvesi diye fiyatlıyor. Ben aynı fikirde değilim.\n\nHiper ölçekleyiciler capex rehberini kesmedikçe çip tarafında risk/ödül bizim lehimize dönmüş durumda."
-},
-{
 "jargon": {},
 "tarih": [],
 "terim": [],
@@ -1225,5 +1201,27 @@
 "gun": "03.12",
 "uzunluk": 418,
 "metin": "$CRM görüşmesinde düşüşün asıl sebebi netleşti. Yönetim 4. çeyrekte sözleşmeli gelirin (cRPO) sabit kurla %10 civarı büyümesini bekliyor, bu çeyrek %15'ti.\n\nFarkın 4 puanı Informatica satın almasının baz etkisi. Bir yıl dolunca bu katkı büyüme oranından düşüyor.\n\nEn büyük yapay zeka müşterilerinde ek gelirin Agentforce'tan beri iki katına çıktığını da söylediler. Baz etkisi geçince organik tablo daha net görünecek."
+},
+{
+"jargon": {
+"prim": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "bir hafta önce 20",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "2p-duz-k-rakam",
+"kalip": "C",
+"tur": "KORKU",
+"zaman": "03.12 11:01",
+"gun": "03.12",
+"uzunluk": 291,
+"metin": "Korku-Açgözlülük endeksi 32,4'te yerinde saydı, hâlâ korku bölgesinde.\n\nBir hafta önce 20,9'du, 24 Kasım'da 11'e kadar inmişti. Toparlanma durdu ama geri dönüş yok, yüksek getirili tahvil primi de %3,6'da sakin. Kredi tarafı korkmuyorken hisse tarafının temkinli kalması bana alan bırakıyor."
 }
 ]
