@@ -411,3 +411,6 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 ## 03.12 19:10 CRM + SİBER GÜNCELLEME
 - CRM Q3 FY27 (salesforce.com bülteni + biggo + beinsure + investing.com): gelir 11,63 mr (beklenti 11,47), non-GAAP EPS 4,14 (3,45), Q4 gelir rehberi 12,14-12,29 mr (ort. beklenti 12,34), Q4 cRPO büyümesi ~%9 (Q3 %14), yıllık gelir rehberi orta nokta +75 Mn. Yahoo 19:02 CRM -%9,15.
 - Siber: Yahoo 19:02 PANW +15,7, OKTA +14,0 (tek kaynak, "civarı" yazıldı); sebep CNBC/Benzinga/Investing (NSA/CISA uyarısı). IONQ +18,7 yazılmadı: bugünkü sebep teyitsiz.
+
+## 03.12 19:35 NVDA SENATO
+- Huang Senato Bankacılık Komitesi ifadesi: "içinde çiplerimiz olan bilgisayarlar kaçırılıyor" (Yahoo canlı + Al Jazeera), Megaspeed'in çip yönlendirdiğine inanmadığını söyledi (CNBC, Hill, CBS). Kişisel konular tweete girmedi. Fiyat: 247wallst sabah ~%3 / 148 dolar, Yahoo 19:35 -%0,93.

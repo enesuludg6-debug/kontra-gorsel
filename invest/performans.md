@@ -457,3 +457,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 18:03 | VERI-MAKRO | ISM hizmet kasim 55;8 yeni siparis 61;9 istihdam daralma | k4_sutun | 6b1184ae0e91d24230d74c67 |
 | 03.12 | 19:10 | BILANCO-ANALIZ | CRM Q3 rekor gelir ama Q4 rehberi beklenti alti | logo-tek | 6b1192d6a755999dbefe860b |
 | 03.12 | 19:12 | SONDAKIKA | Siber rali genisledi PANW OKTA | logo-tek | 6b1192ee0e4296bf98f74091 |
+| 03.12 | 19:35 | SONDAKIKA | NVDA Huang Senato ifadesi cip kacakciligi | logo-tek | 6b119982cdbf63cbfa260316 |
