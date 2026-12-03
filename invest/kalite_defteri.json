@@ -1,28 +1,6 @@
 [
 {
 "jargon": {
-"fiyatlama": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "bizim için en büyük",
-"rekor": 0,
-"k89": [
-"katalizor"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-o-rakam",
-"kalip": "G",
-"tur": "K111-HABER",
-"zaman": "29.11 00:57",
-"gun": "28.11",
-"uzunluk": 629,
-"metin": "6 Aralık'tan itibaren ABD borsası günde 23 saat açık olacak.\n\nNasdaq ve NYSE Arca pazar akşamından cuma akşamına kadar kesintisiz işlem açıyor, her gün sadece 1 saatlik bakım arası var. Türkiye saatiyle hafta pazartesi 05:00'te başlıyor, cumartesi 04:00'te bitiyor. Normal seans aynı kalıyor, 17:30-00:00.\n\nBizim için en büyük değişiklik şu, gece gelen bilanço ya da Fed haberi artık sabah 05:00'ten itibaren fiyata yansıyacak. Bunu iyi buluyorum ama gece seansında hacim düşük olacak, yani alış ile satış fiyatı arasındaki fark açılacak. O yüzden ilk haftalarda gece gelen sert hareketlerin bir kısmı normal seansta geri alınır."
-},
-{
-"jargon": {
 "konsensüs": 1
 },
 "tarih": [],
@@ -1236,5 +1214,28 @@
 "gun": "02.12",
 "uzunluk": 485,
 "metin": "BU GECENİN BİLANÇOLARI\n• $SNOW gelir 1,74 milyar $ vs Bkl. 1,65 milyar $ | yıllık rehber yükseldi | seans sonrası +%10 civarı\n• $CRM gelir 11,63 milyar $ vs Bkl. 11,46 milyar $ | 4. çeyrek rehberi Bkl. altında | seans sonrası -%10 civarı\n• $NTSK gelir 233,3 milyon $ vs Bkl. 228,3 milyon $ | yıllık rehber yükseldi\n• $AI gelir 53,2 milyon $ vs Bkl. 53,1 milyon $ | yıllık rehber geri çekildi\n\nİki büyük yazılım şirketi de geliri aştı ama hisseler ters yöne gitti. Farkı rehber yarattı."
+},
+{
+"jargon": {
+"fiyatlama": 1,
+"iştah": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "gecenin ana olayı s",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "fiyatlanan",
+"k89_hazir": [],
+"imza": "5p-satir-k-cerceve",
+"kalip": "E",
+"tur": "GUNUN-OLAYLARI",
+"zaman": "03.12 10:31",
+"gun": "03.12",
+"uzunluk": 367,
+"metin": "Bugünün önemli olayları (TSİ)\n\n16:30 Haftalık işsizlik başvuruları\n17:45 Hizmet PMI (S&P Global)\n18:00 ISM hizmet endeksi + fabrika siparişleri\n\nAçılış öncesi\n$DG $KR\n\nKapanış sonrası\n$PATH $S $IOT $DOCU\n$VEEV $GWRE $ULTA\n\nGecenin ana olayı $S ve $PATH. Opsiyonlar ikisinde de %10'un üstünde hareket fiyatlıyor, yapay zeka yazılımına iştahı bu iki bilanço gösterecek."
 }
 ]
