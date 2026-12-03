@@ -1,43 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "yatırımcı en hızlı buradan",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "2p-duz-k-rakam",
-"kalip": "KISA",
-"tur": "KISA",
-"zaman": "29.11 12:01",
-"gun": "29.11",
-"uzunluk": 162,
-"metin": "$BTC Kasım'da %23 civarı kaybetti, 59 bin dolar bandında.\n\nYatırımcı en hızlı buradan çıktı. Çip hisselerindeki satışla aynı haftalara denk gelmesi tesadüf değil."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "satış yapay zeka altyapısına",
-"rekor": 0,
-"k89": [
-"fark"
-],
-"k89_son": "fark",
-"k89_hazir": [],
-"imza": "3p-duz-k-cerceve",
-"kalip": "BAGLAM",
-"tur": "BAGLAM",
-"zaman": "29.11 12:01",
-"gun": "29.11",
-"uzunluk": 327,
-"metin": "Kasım'da büyük teknoloji ikiye bölündü.\n\n$AMZN %6, $AAPL %4 civarı yükselirken $MSFT %6, $ORCL %18 civarı düştü.\n\nSatış yapay zeka altyapısına en çok harcama yapan ve bunu borçla finanse eden tarafa yüklendi. Bence bu, harcamanın geri dönüşünü görmek isteyen bir yatırımcının tepkisi, yapay zekaya olan talepten vazgeçiş değil."
-},
-{
 "jargon": {
 "çarpan": 1
 },
@@ -1230,5 +1192,43 @@
 "gun": "03.12",
 "uzunluk": 429,
 "metin": "$NET CEO'su Prince şifrelemede büyük bir gelişme olduğunu söyledi.\n\n2 Aralık akşamı şirketin bilgilendirildiğini ve RSA ile eliptik eğri kullanan her şeyin etkilenmiş sayılması gerektiğini yazdı. RSA-2048 çözüldü mü diye sorulunca \"bundan daha kötü şeyler var\" deyip cevabı sildi.\n\n$AMZN, $GOOGL ve $MSFT da ABD'nin şifreleme geçiş çağrısını destekledi. Hangi algoritmanın etkilendiği açıklanmadı, riskin boyutu henüz bilinmiyor."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "kaç sunucu aldıklarını açıklamadı",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-ticker",
+"kalip": "K",
+"tur": "SONDAKIKA",
+"zaman": "03.12 16:19",
+"gun": "03.12",
+"uzunluk": 456,
+"metin": "$MRNA $NVDA çipli sunucu almaya başladı.\n\nCEO Bancel 2 Aralık'taki UBS konferansında, hazır açık modelleri şirketin kendi sunucularında kendi verisiyle yeniden eğiteceklerini söyledi. Faz 3'teki yaklaşık 1.000 kişilik veriyle kişiselleştirilmiş kanser aşısının algoritmasını iyileştiriyorlar. Gerekçesi, insan verisi hendek olduğu için binadan dışarı çıkmaması.\n\nKaç sunucu aldıklarını açıklamadı, sipariş büyüklüğü netleşmeden $NVDA'ya etkisini ölçemeyiz."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "bizi ilgilendiren kısım eylül",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "K",
+"tur": "SONDAKIKA",
+"zaman": "03.12 16:19",
+"gun": "03.12",
+"uzunluk": 385,
+"metin": "$HOOD işlem öncesinde %8 civarı düşüyor.\n\nBitcoin %11,6 geriledi. Satışın gerekçesi olarak yapay zekanın kripto şifrelemesini kıracağı endişesi gösteriliyor.\n\nBizi ilgilendiren kısım, Eylül 2026 çeyreğinde $HOOD gelirinin yalnız %8'inin kriptodan gelmesi. Tahmin piyasaları 173 milyon dolarla kriptoyu geçmişti. Bitcoin'deki düşüşün bilançoya etkisi bu yüzden o %8'lik kısımla sınırlı."
 }
 ]
