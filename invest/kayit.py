@@ -15,6 +15,10 @@ for k in ["saat", "tur", "konu", "duzen", "buffer", "dosya", "dongu"]: a.add_arg
 a.add_argument("--gorus", default="evet"); a.add_argument("--hak", default="otomatik"); a.add_argument("--periyot", default="")
 a.add_argument("--kaynak", default="sistem"); a.add_argument("--mesaj", default="")
 x = a.parse_args()
+if x.kaynak not in ("sistem", "enes"):   # 03.12: kaynak alanına domain listesi yazılınca CSV kayıyordu
+    x.dongu = (x.dongu + " | kaynaklar: " + x.kaynak).strip(" |"); x.kaynak = "sistem"
+for _k in ("konu", "dongu"):
+    if getattr(x, _k, None): setattr(x, _k, getattr(x, _k).replace(",", ";"))
 bugun = dt.datetime.now(dt.timezone(dt.timedelta(hours=3)))
 gun = bugun.strftime("%d.%m"); iso = bugun.strftime("%Y-%m-%d")
 

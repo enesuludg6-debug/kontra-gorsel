@@ -1,22 +1,22 @@
-# HOOK KÜTÜPHANESİ (otomatik, 2026-12-01; medyan 359). İlk satır yazarken örnek al, KOPYALAMA; yapıyı al (somut rakam, tek iddia, kişisel ses).
+# HOOK KÜTÜPHANESİ (otomatik, 2026-12-03; medyan 376). İlk satır yazarken örnek al, KOPYALAMA; yapıyı al (somut rakam, tek iddia, kişisel ses).
 
 - 4008 | EGITICI | 21:02 | Bellek DRAM ve NAND ayrimi
 - 3167 | PORTFOY | 20:37 | AVGO Kuo TPU kesintisi
+- 3167 | AKIS | 13:20 | MRVL 4 Ara 160C 2002 kontrat 1.66->3.00
 - 2753 | ? | 20:03 | Rocket Lab grafiğinde bilanço sonrası çok net bir yapı oluşt
 - 2621 | BAGLAM-GORUS | 20:57 | [A:normal] Nasdaq 100 ayı çizgisine (24.980) dokunup döndü; VIX gün içi zirveden ~5 puan geri; çizgi %3 yukarı
-- 2547 | AKIS | 13:20 | MRVL 4 Ara 160C 2002 kontrat 1.66->3.00
-- 2241 | TEZ | 19:00 | planlı Q11 (Enes: hak Pzt 08:00 yenilenir
+- 2262 | TEZ | 19:00 | planlı Q11 (Enes: hak Pzt 08:00 yenilenir
+- 2238 | BEKLENTI | 18:13 | CRDO bilanço önizleme: gelir 532 Mn $
 - 1956 | UZUN | 21:39 | UZUN MRVL bilanço öncesi: %42 düşüş vs rehber artışı
 - 1943 | portfoy | 11:19 | NBIS Eylül 2026 çeyreği; gelir +%571; gecikme zamanlama sorunu
 - 1853 | ACIKLAYICI | 18:34 | ACIKLAYICI NDX 200 günlük ortalamanın %4 9 altında
+- 1732 | HABER | 22:00 | HAREKET RADARI MU +8 4 KB Securities bellek stoku <10 gün
+- 1727 | SEKTOR | 22:15 | YZ altyapı Kasım'ın en çok düşenleri bugün dönüyor: NBIS -38/+11
+- 1573 | BILANCO* | 00:51 | $CRDO bilançosu iyi, düşüş beklentinin yüksekliğinden. • Reh
+- 1545 | AKIS | 14:39 | MU 2027 call akışı (net yön
+- 1539 | SONDAKIKA | 20:18 | $NVDA ayrışma sepet toparlanırken yatay
 - 1475 | HABER* | 14:06 | $RKLB (roket ve uydu üreten Rocket Lab) günlük grafikte ilk
 - 1466 | BILANCO* | 13:20 | $NBIS (yapay zeka şirketlerine GPU bulut gücü kiralayan Nebi
 - 1453 | teknik | 23:29 | NDX günlük teknik analiz (ENES İSTEĞİ; Enes'in TradingView görüntüleri)
-- 1322 | TABLO | 12:40 | Zirveden uzaklık tablosu MU47 NVDA37 AMD35 TSLA18 SPX7
-- 1318 | PORTFOY | 20:18 | NBIS neocloud korunan kazanc
-- 1302 | BAGLAM-GORUS | 20:38 | NVDA skandal oncesinin %11 alti
-- 1273 | PORTFOY | 23:38 | CBRS analist hedef kesintileri ve dusus
-- 1258 | BILANCO* | 15:21 | Haftanın en önemli bilançosu salı akşamı.
-- 1238 | BAGLAM-GORUS | 18:32 | Çip rallisi geri verme oranı
-- 1228 | portfoy | 13:38 | RKLB: Neutron fiyat 70 Mn; 16 görev
-- 1228 | PORTFOY | 14:56 | [A:normal] RKLB fiyatlama gücü / SpaceX yörünge veri merkezi ikinci derece etkisi
+- 1425 | PORTFOY | 15:23 | NBIS tepeden %67 düşüş
+- 1330 | TABLO | 12:40 | Zirveden uzaklık tablosu MU47 NVDA37 AMD35 TSLA18 SPX7
