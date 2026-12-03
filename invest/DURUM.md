@@ -1,4 +1,5 @@
 > BUGÜNLÜK KURAL 03.12-B (Enes 12:24): bu gece YALNIZ $PATH ve $S bilançoları işlenir; $IOT, $DOCU, $VEEV, $GWRE, $ULTA için tweet YOK.
+> KURAL 185 (03.12 13:05): omurga CEKIRDEK.md + TANIM.md; ölçü panosu `python3 invest/olcum.py ozet`.
 
 > BUGÜNLÜK KURAL 03.12 (Enes 10:57 'bugün tüm tweetleri görselle beraber bana yollayacaksın, ben atacağım'): 03.12 boyunca (gece 23:59'a kadar, bilanço gecesi 04.12 00:00-02:00 dahil) HİÇBİR görev Buffer create_post/edit_post ile tweet ATMAZ ve ZAMANLAMAZ. Her tweet kapıdan (yayin_kontrol.sh) geçer, sonra Enes'e ÖNCE görsel SendUserFile (g/... dosyası), HEMEN ARDINDAN metin SendUserMessage (kod bloğu içinde, kopyalanabilir, başına '<saat> için' notu) gönderilir. Zamana duyarlı tweet (bilanço sonucu, haber) hazır olur olmaz gönderilir. Kayıt: kayit.py --buffer ENES-ELLE --kaynak sistem; DONGU'ya '- SS:DD ENES-ELLE <tür> <konu>'. Buffer list_posts/metrik çağrıları da bugün en aza (hak 198, 12.12'ye kadar). 04.12'de bu blok sabah kontrolünde silinir (kural 36b).
 

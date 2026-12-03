@@ -19,6 +19,7 @@ python3 gorus_x_kontrol.py < "$T" || HATA=1   # kural 177 görüş tweetinde X t
 python3 rehber_kontrol.py < "$T" || HATA=1   # kural 178 rehber netliği
 python3 bilanco_hukum.py kontrol < "$T" || HATA=1   # kural 164 bilanço hükmü rakamla
 grep -qi "@EnesInvestUS" "$T" && { echo "  KULLANICI ADI HATA: doğrusu @eufinans"; HATA=1; }   # kural 150 silinmeden yeniden atma yok
+echo "  KUTU (185): $(GORUS=$(grep -qiE "beğendim|beğenmedim|bence|bana göre|mantıklı değil|abartılı" "$T" && echo 1) python3 olcum.py matris "$1")  [OTOMATIK=at | KUCUK=seri kaydıyla az at | KANIT=2 kaynak+kapı | ENES=Enes karar verir]"
 O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
 echo "$O" | grep -q "ÜST SINIR DOLDU" && { echo "  günlük üst sınır doldu"; HATA=1; }
 # 30.11 Enes 20:28: tweetler arası sabit aralık kuralı kaldırıldı (5 dk da olur 1 saat de); karar tur yöneticisinde

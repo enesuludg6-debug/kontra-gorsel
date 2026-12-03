@@ -383,7 +383,8 @@ def main():
     if f['kapanis'] and any(x.get('kapanis') == f['kapanis'] for x in son15):
         hata.append(f'kapanış "{f["kapanis"]}" son 15 tweette var: farklı bitir.')
     # KURAL 113-B (Enes 28.11 19:29 'daha da prof istiyorum'): kurumsal masa seviyesi zorunlu
-    if tur not in {'ENES-ISTEGI', 'ENES-HABER', 'GUNUN-OLAYLARI'}:
+    # KURAL 185 (03.12): 113-B..F jargon/kurumsal-öğe uyarıları 155-E sade dil ile çelişiyordu (miras kısıt) -> varsayılan KAPALI; K113=1 ile açılır
+    if os.environ.get('K113') == '1' and tur not in {'ENES-ISTEGI', 'ENES-HABER', 'GUNUN-OLAYLARI'}:
         _l = t.lower()
         PRO113 = [r'konsens', r'rehber', r'beklenti', r'ileri f/k|f/k|çarpan|katı', r'marj', r'nakit akış', r'pozisyon', r'katalizör',
                   r'risk/ödül|asimetri', r'destek|direnç', r'kapanış (teyid|onay)|kapanışı', r'hacim', r'revizyon', r'realizasyon',

@@ -1,0 +1,318 @@
+[
+ {
+  "ad": "KORKU",
+  "tur_regex": "^KORKU",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "AAII",
+  "tur_regex": "^AAII",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "GEX",
+  "tur_regex": "^GEX",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "KALABALIK",
+  "tur_regex": "^(KALABALIK|VERI-KALABALIK)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "VIX",
+  "tur_regex": "^(VIX|VERI-VIX)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "KREDI",
+  "tur_regex": "^(KREDI|VERI-KREDI)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "GENISLIK",
+  "tur_regex": "^(GENISLIK|VERI-GENISLIK)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "PUTCALL",
+  "tur_regex": "^(PUTCALL|VERI-PUTCALL)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "ACIGA",
+  "tur_regex": "^(ACIGA|VERI-ACIGA)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "FED",
+  "tur_regex": "^(FED|FEDWATCH|VERI-FED)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "ICERIDEN",
+  "tur_regex": "^ICERIDEN",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "FAIZ",
+  "tur_regex": "^(FAIZ|VERI-FAIZ)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "OLAYLAR",
+  "tur_regex": "^(OLAYLAR|GUNUN-OLAYLARI|GUNUN-BASLIKLARI)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "EGITICI",
+  "tur_regex": "^EGITICI",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "TARIHSEL",
+  "tur_regex": "^TARIHSEL",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "UZUN",
+  "tur_regex": "^(UZUN|DERIN)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "TEZ",
+  "tur_regex": "^TEZ",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "AKIS",
+  "tur_regex": "^AKIS",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "K111",
+  "tur_regex": "^K111",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "TA-STIL",
+  "tur_regex": "^TA-STIL",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "TABLO",
+  "tur_regex": "^TABLO",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "VADELI",
+  "tur_regex": "^VADELI",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "KEYLEVELS",
+  "tur_regex": "^KEYLEVELS",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "HAFTALIK-OZET",
+  "tur_regex": "^HAFTALIK",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "BILANCO-ANALIZ",
+  "tur_regex": "^(BILANCO-ANALIZ|BILANCO-CAGRI|BILANCO-TOPLU)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "13F",
+  "tur_regex": "^13F",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "SEKTOR-182",
+  "tur_regex": "^SEKTOR",
+  "baslangic": "2026-12-03",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "MEKANIZMA-183",
+  "tur_regex": "^ZZZ",
+  "baslangic": "2026-12-03",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR",
+  "konu_regex": "\\[MEK\\]"
+ },
+ {
+  "ad": "KUYRUK",
+  "tur_regex": "^(KUYRUK|VERI-KUYRUK)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "FAKTOR",
+  "tur_regex": "^(FAKTOR|VERI-FAKTOR)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "KORELASYON",
+  "tur_regex": "^(KORELASYON|VERI-KORELASYON)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "BAKIR-ALTIN",
+  "tur_regex": "^(BAKIR|VERI-BAKIR)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "CAGRI",
+  "tur_regex": "^CAGRI$",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "ROTASYON",
+  "tur_regex": "^(ROTASYON|VERI-ROTASYON)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ },
+ {
+  "ad": "REVIZYON",
+  "tur_regex": "^(REVIZYON|VERI-REVIZYON)",
+  "baslangic": "2026-11-26",
+  "olum_tarihi": "2026-12-17",
+  "esik": 0.8,
+  "min_tweet": 4,
+  "durum": "SURUYOR"
+ }
+]

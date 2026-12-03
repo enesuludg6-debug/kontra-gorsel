@@ -109,3 +109,6 @@ Rakam-kaynak kapısı, kart-metin kapısı, iki açılış, toplu tur (60-90 dk,
 **Yeni hesap:** `devir.py hazirla <yeni> --kilit` -> zincirler (sonraki.py: şimdiden sonraki ilk doğru slot), zamanli_isler.json'daki gelecek tek seferlik işler (tam saat), tur. Hepsini kur; `oturum.py al`; `devir.py kontrol`.
 **Her gün:** sabah 09:00, nöbetçi, gece 01:30 görevleri list_triggers adlarıyla `devir.py kontrol` çalıştırır; EKSİK ZİNCİR -> sonraki.py ile kur, KAYIP İŞ -> zamanli_isler'deki mesajla kur, KAYITSIZ İŞ -> derived_state.prompt + run_once_at ile `devir.py kaydet`.
 **Her tek seferlik iş kurulurken:** aynı anda `devir.py kaydet "<ad>" "<at>" "<mesaj>"`.
+
+## 13. KURAL 185 ÇEKİRDEK (03.12) — BU DOSYANIN ÜSTÜNDE
+Okuma sırası: AKTIF kilidi -> TANIM.md -> CEKIRDEK.md -> tur_kisa.md. Ölçü panosu `python3 invest/olcum.py ozet`. Plan kararlarında (hacim, tür payı) olcum.py seri oranları ve geri alma ALARM'ı yonetici_plan.py'nin önüne geçer: ALARM varken hacim artırılmaz.

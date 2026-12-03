@@ -9,3 +9,5 @@
 - (145-3) alt_veri/gex_bulten.json bugünkü seviyeler: SPY/QQQ kapanışı çekici seviyeye yakın mı, gün içi bant tuttu mu; DONGU'ya 'GEX tuttu/tutmadı' ve 4 haftada isabet.
 
 - KURAL 146 SÜREKLİLİK: list_triggers (bütün sayfalar) bekleyen HESAP=<aktif> adlarını `|` ile birleştirip `python3 invest/devir.py kontrol "<adlar>"` çalıştır; TAMAM değilse eksiği hemen kur/kaydet (YONETICI §5-146). Rapora tek satır.
+
+- (185) `python3 invest/olcum.py ozet` satırı gece özetine (ALARM varsa yarın hacim artmaz, o günkü düzeltmelerden kapıya çevrilmeyen varsa çevir). Enes'in o gün sildiği/düzelttiği her şey geri_alma.csv'de mi kontrol et.
