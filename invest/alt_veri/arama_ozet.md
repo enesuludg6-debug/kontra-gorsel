@@ -407,3 +407,7 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 ## 03.12 18:03 ISM HİZMET KASIM (Enes yapıştırdı)
 - ISM bülteni (PRNewswire 03.12): PMI 55,8 (Ekim 54,5), iş faaliyeti 59,4 (53,8), yeni sipariş 61,9 (55,9), istihdam 48,9 (51,4, üç ayda ilk daralma), fiyat 68,5 (73,0, beş ayda ilk kez 70 altı). Ekim değerleri stockmarkethours ile teyit.
 - Fabrika siparişleri Ekim +1,0 / beklenti +0,4: birincil kaynakta doğrulanamadı (arama sonuçları eski yıllar), tweete yazılmadı.
+
+## 03.12 19:10 CRM + SİBER GÜNCELLEME
+- CRM Q3 FY27 (salesforce.com bülteni + biggo + beinsure + investing.com): gelir 11,63 mr (beklenti 11,47), non-GAAP EPS 4,14 (3,45), Q4 gelir rehberi 12,14-12,29 mr (ort. beklenti 12,34), Q4 cRPO büyümesi ~%9 (Q3 %14), yıllık gelir rehberi orta nokta +75 Mn. Yahoo 19:02 CRM -%9,15.
+- Siber: Yahoo 19:02 PANW +15,7, OKTA +14,0 (tek kaynak, "civarı" yazıldı); sebep CNBC/Benzinga/Investing (NSA/CISA uyarısı). IONQ +18,7 yazılmadı: bugünkü sebep teyitsiz.
