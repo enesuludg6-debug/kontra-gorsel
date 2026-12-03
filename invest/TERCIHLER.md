@@ -125,3 +125,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 186 (Enes 03.12 13:17): SADE.md tek sayfa kural + örnekler; 43 zincir -> 13 (30 veri zinciri tek 'veri' turunda); 04.12 sabah sade_gecis.py; 11.12 değerlendirme, kötüyse geri dönüş.
 - 187 (Enes 03.12 13:24): 04.12'den tek zincir 'blok' günde 7 uyanış (10:00, 12:10, 14:30, 16:45, 19:30, 22:00, 00:30); okuma 106 KB -> ~6 KB; alt ajan yalnız gerektiğinde ve haiku.
 - 188 (Enes 03.12 13:28): 04-06.12 Opus, 07.12'den Sonnet + derin işler Opus yardımcısı; 11.12 veriyle kıyas.
+- 188-B (Enes 03.12 13:30): Sonnet bugünden; derin analiz Opus yardımcı; 07.12 aşaması iptal.

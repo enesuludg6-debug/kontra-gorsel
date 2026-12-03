@@ -146,3 +146,4 @@
 
 - KURAL 185: Enes bir tweeti silerse/düzeltirse/'bu ne' derse İLK İŞ `python3 invest/olcum.py geri ekle <sildi|duzeltti|hata|kural> <TUR> "<not>"`; sonra düzeltmeyi mümkünse kapı koduna çevir (metin kuralı son çare). Yeni içerik isteği = deneme (`olcum.py seri ekle`). Omurga: CEKIRDEK.md.
 - KURAL 185-B (04.12'den): yayın yolu KUTU'ya göre: OTOMATIK/KANIT/KUCUK -> Buffer (12.12'ye kadar günde ≤~15), ENES -> Enes'e görsel+metin + stok ekle. 03.12 BUGÜNLÜK manuel mod 04.12 sabah kontrolünde kalkar.
+- KURAL 188-B (03.12 13:30): sohbet Sonnet'te. Derin analiz (bilanço yorumu/neden, tez, uzun, sabah portföy) = Agent(model='opus', prompt: arama_ozet satırları + rakamlar + SADE.md madde 9-10 + SES_ORNEKLERI'nden 3 örnek; 'yalnız taslak metin döndür'). Taslak ana oturumda kapıdan geçer.
