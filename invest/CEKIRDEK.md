@@ -3,7 +3,7 @@ Kaynak: "10-100x daha iddialı ol" makalesi. Ana fikir: üretim ucuzladı; darbo
 Hiçbir eski kural silinmedi (KURAL_DIZINI, arşiv, skills aynen duruyor). Bu dosya onların ÜSTÜNDE durur: çelişkide burası ve Enes'in en son sözü kazanır.
 
 ## 1. Okuma sırası (her tur, her görev, her yeni sohbet)
-1. AKTIF_HESAP kilidi -> 2. TANIM.md (iyi tweet ne) -> 3. bu dosya -> 4. gorevler/tur_kisa.md -> ayrıntı gerekirse KURAL_DIZINI'nden grep.
+1. AKTIF_HESAP kilidi -> 2. SADE.md (186, tek sayfa, 04.12'den birincil) -> 3. görev dosyası. TANIM.md ve bu dosya gerekçe/ölçü içindir -> ayrıntı gerekirse KURAL_DIZINI'nden grep.
 
 ## 2. Üç ölçü (olcum.py) — her gün sabah ve gece
 - GERİ ALMA: Enes'in sildiği/düzelttiği/kural ekletildiği iş / sistem tweeti. `olcum.py geri`. 3 günlük ortalama yükseliyorsa ALARM = hacim artmaz, o günkü düzeltmeler önce KAPIYA çevrilir (kural metni yetmez, kod kontrolü şart).

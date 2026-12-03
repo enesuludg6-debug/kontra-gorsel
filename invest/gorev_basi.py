@@ -14,6 +14,8 @@ if H and akt != H: print(f"!!! AKTIF {akt}, görev HESAP={H} -> HİÇBİR ŞEY Y
 o = run(f"python3 invest/oturum.py kontrol {sid}").stdout.strip()
 if "DUR" in o.upper().split(): print(f"!!! oturum.py: {o} -> HİÇBİR ŞEY YAPMA"); sys.exit(2)
 if any(l.startswith("DURDUR") for l in open(os.path.join(D, "DONGU.md"), encoding="utf-8").read().splitlines()[-40:]): print("!!! DURDUR -> DUR"); sys.exit(2)
+import sonraki as _S
+if k in _S.KAPALI: print(f"!!! KAPALI (186 SADE): {k} zinciri kapandı, içeriği 'veri' görevinde -> ZİNCİR KURMA, HİÇBİR ŞEY YAPMA (DONGU'ya tek satır)"); sys.exit(2)
 print(f"=== KİLİT: AKTIF {akt} | oturum {o}")
 s = run(f"python3 invest/sonraki.py {k}").stdout.strip().splitlines()
 print("=== ZİNCİR (send_later: at + ad aynen; mesaj = görevin kendi mesajı)"); print("  " + (s[0] if s else "sonraki.py çıktı yok"))

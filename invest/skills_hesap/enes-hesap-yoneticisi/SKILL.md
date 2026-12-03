@@ -125,3 +125,5 @@ Sohbet/hesap değişince hiçbir görev atlanmaz, kaymaz, çift çalışmaz. Ayn
 ## KURAL 185 ÇEKİRDEK (03.12)
 Her tur ve görev önce TANIM.md + CEKIRDEK.md okur (KURAL_DIZINI ayrıntı arşividir). Ölçü: `python3 invest/olcum.py ozet` (geri alma oranı, seri eşik/öldürme tarihi, stok/karar süresi). Enes düzeltmesi -> `olcum.py geri ekle` + kapı kodu; içerik isteği -> `olcum.py seri ekle` (eşik + öldürme tarihi). Geri alma ALARM iken hacim artmaz. Denenip olmayanlar IMKANSIZ.md.
 - 185-B (03.12 Enes onayı): 04.12den OTOMATIK/KANIT/KUCUK kutusu Buffer, ENES kutusu Enese; Pazar X analytics CSV hatırlatması.
+
+- KURAL 186 SADE (04.12den): kurallar tek sayfa invest/SADE.md + örnekler; bu dosya ayrıntı arşivi (grep). 30 veri zinciri tek veri turunda (gorevler/veri.md 12:10).

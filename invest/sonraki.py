@@ -51,6 +51,16 @@ G = {
  "nobetci":     ("Sabit: nöbetçi (akış kontrolü)", "coklu", None, ["13:30", "17:30", "21:30", "00:45"]),  # geliştirme 30.11
  "13f":         ("Sabit: 13F serisi başlangıcı 09:05", "yillik", "09:05", [(2, 15), (5, 16), (8, 15), (11, 15)]),
 }
+G["veri"] = ("Sabit: veri turu 12:10 (186)", "gunluk", "12:10", None)  # 186: 30 kapalı veri zincirinin yerine
+def kapali():
+    import json, os, datetime as _d
+    try:
+        j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "alt_veri", "kapali.json"), encoding="utf-8"))
+        return set(j["kapali"]) if _d.date.today().isoformat() >= j["etkin"] else set()
+    except Exception: return set()
+KAPALI = kapali()
+for _k in list(G):
+    if _k in KAPALI: G.pop(_k)
 def _seyrek(k):  # kural 136-F: alt_veri/zincir_mod.json 'seyrek' -> iki dönemde bir
     import json, os
     try: return json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "alt_veri", "zincir_mod.json"))).get(k) == "seyrek"
@@ -87,6 +97,8 @@ def mesaj(k, H=None):
             f"Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile).")
 if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else "hepsi"
+    if a in KAPALI:
+        print(f"KAPALI (186 SADE): '{a}' zinciri kapatıldı, içeriği 'veri' görevinde. ZİNCİR KURMA, görevi yapma; DONGU'ya tek satır yaz ve bitir."); sys.exit(0)
     for k in (G if a == "hepsi" else [a]):
         t = sonraki(k); print(f"{k}\tat={t.strftime('%Y-%m-%dT%H:%M:00')}[Europe/Istanbul]\tad={G[k][0]}")
         if a != "hepsi": print("mesaj=" + mesaj(k))

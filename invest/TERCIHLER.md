@@ -122,3 +122,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 
 - 185 (Enes 03.12 13:05): CEKIRDEK.md + TANIM.md omurga; olcum.py ile geri alma/karar süresi/öldürme ölçülür; seriler eşik+öldürme tarihli, eşik altı varsayılan kapanır; düzeltme önce kapı koduna; IMKANSIZ.md.
 - 185-B (Enes 03.12 13:15): 04.12'den OTOMATIK/KANIT/KUCUK Buffer'dan, ENES kutusu Enes'e; Pazar X analytics CSV hatırlatması.
+- 186 (Enes 03.12 13:17): SADE.md tek sayfa kural + örnekler; 43 zincir -> 13 (30 veri zinciri tek 'veri' turunda); 04.12 sabah sade_gecis.py; 11.12 değerlendirme, kötüyse geri dönüş.

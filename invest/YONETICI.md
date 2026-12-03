@@ -112,3 +112,6 @@ Rakam-kaynak kapısı, kart-metin kapısı, iki açılış, toplu tur (60-90 dk,
 
 ## 13. KURAL 185 ÇEKİRDEK (03.12) — BU DOSYANIN ÜSTÜNDE
 Okuma sırası: AKTIF kilidi -> TANIM.md -> CEKIRDEK.md -> tur_kisa.md. Ölçü panosu `python3 invest/olcum.py ozet`. Plan kararlarında (hacim, tür payı) olcum.py seri oranları ve geri alma ALARM'ı yonetici_plan.py'nin önüne geçer: ALARM varken hacim artırılmaz.
+
+## 14. KURAL 186 SADE (04.12'den) — BU DOSYANIN DA ÜSTÜNDE
+Okuma: AKTIF kilidi -> SADE.md -> görev dosyası. Bu dosya ve KURAL_DIZINI ayrıntı arşividir.
