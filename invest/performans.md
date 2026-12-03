@@ -454,3 +454,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 16:41 | SONDAKIKA | ONDS Omnisys BRO + Regna AI | logo-yan | 6b117153b513ce20871f4af6 |
 | 03.12 | 16:58 | GEX | SPY QQQ gex seviyeleri | kiyas | ENES-ELLE |
 | 03.12 | 17:52 | SONDAKIKA | Siber hisseler acilis +11 NSA CISA kuantum uyarisi | logo-yan | 6b1181f9b513ce20872927ca |
+| 03.12 | 18:03 | VERI-MAKRO | ISM hizmet kasim 55;8 yeni siparis 61;9 istihdam daralma | k4_sutun | 6b1184ae0e91d24230d74c67 |

@@ -403,3 +403,7 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 ## 03.12 17:52 SİBER RALLİ (açılış turu)
 - Sebep: NSA, ONCD ve CISA ortak yapay zeka/kuantum şifreleme uyarısı; AMZN, Anthropic, AAPL, NET, GOOGL, MSFT, OpenAI, ORCL ortak açıklama desteği. Kaynak: CNBC 03.12 movers + Benzinga NET + Investing.com + Yahoo Finance. Yahoo 17:50: ZS +11,6, CRWD +11,3, NET +11,3. BTC ~53 bin (TECHi/CoinGecko 51,9 bin 24s -13,4; Yahoo 53,5 bin).
 - İkinci konu yok: çip radarında teyitli sebepli hareket yok (NVDA -2,4, MU +3,4, ALAB +0,8).
+
+## 03.12 18:03 ISM HİZMET KASIM (Enes yapıştırdı)
+- ISM bülteni (PRNewswire 03.12): PMI 55,8 (Ekim 54,5), iş faaliyeti 59,4 (53,8), yeni sipariş 61,9 (55,9), istihdam 48,9 (51,4, üç ayda ilk daralma), fiyat 68,5 (73,0, beş ayda ilk kez 70 altı). Ekim değerleri stockmarkethours ile teyit.
+- Fabrika siparişleri Ekim +1,0 / beklenti +0,4: birincil kaynakta doğrulanamadı (arama sonuçları eski yıllar), tweete yazılmadı.
