@@ -1003,3 +1003,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11:30 (03.12) AUTO (BILANCO-CAGRI): g/logo_crm_orj_0212b.jpg (A) - 160-B e görüşme Buffer 6b111e7a5e9ca1697740748b. Son 3 duzen: E, A, A.
 - 10:47 ÇAĞRI CRM/SNOW: 2 tweet zamanlandı (11:05 SNOW rekor sözleşme + marj takası, 11:30 CRM cRPO/Informatica baz etkisi). Buffer uzun dönem hakkı 200 (12.12'ye kadar) olduğu için bilanço başına 1 tweet.
 - 10:56 (03.12) AYIN ÖZETİ/MEVSİMSELLİK: ikisi de 01-02.12'de atılmış; mevsimsellik periyot defterine işlenmemişti, işlendi. Tweet yok.
+- 10:58 (03.12) Enes: bugün tüm tweetler görselle Enes'e, Enes atar. BUGÜNLÜK KURAL DURUM.md + _ORTAK.md başına eklendi. Buffer'da 11:05 SNOW ve 11:30 CRM taslağa çekildi (silinmedi).
