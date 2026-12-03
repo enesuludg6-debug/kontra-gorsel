@@ -381,3 +381,11 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - ABD hükümeti post-quantum geçiş rehberi; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle ortak açıklamayla destek (thehackernews.com, techflowpost.com; bir X dizisi SpaceX'i de sayıyor, tutarsız -> şirket sayısı yazılmaz). Hangi algoritma/kim buldu/ne bulundu AÇIKLANMADI (thehackernews.com)
 - Prince: bu olay Anthropic'in kafes (lattice) kriptografi araştırmasından ayrı (officechai.com, sulat.com)
 - Fiyatlar (fiyat.py, 02.12 seans kapanışı, haber seans SONRASI geldi, tepki henüz yok): NET 329,98 | ZS 264,94 | CRWD 239,25 -> tweette hisse hareketi YOK
+
+## 03.12 16:20 MRNA UBS KONFERANSI (NVDA SUNUCU)
+- Investing.com (UBS konf. 2.12, yayın 3.12) + MarketBeat (2.12): Bancel "ilk NVIDIA çipli sunucuları almaya başladık, kendi açık ağırlıklı modellerimizi post-train ediyoruz, veri tamamen bizde"; hâlâ OpenAI/Anthropic ile çalışıyor, çoğunlukla bulutta. Sunucu sayısı/harcama AÇIKLANMADI. Faz 3 ~1.000 kişilik veri (iki kaynak). Transkript makine çıktısı ("buy back" hatası) -> "ilk" yazılmadı. $100 bin/$500 mn örneği belirsiz -> tweette yok.
+- Yapıştırılan tweet (başkasının) yalnız yönlendirdi; teyit birincil konferans dökümünden.
+## 03.12 16:30 HOOD KRİPTO SATIŞI
+- Q3 2026 (27.10; The Block, CCN, Decrypt, Finance Magnates): gelir 1,424 Mr$, kripto 120 Mn$ (%8,4), tahmin piyasası 173 Mn$ (kriptoyu geçti).
+- Yahoo 16:17: HOOD işlem öncesi 69,44 vs önceki kapanış 75,42 = -%7,9 (yapıştırılan "%11" doğrulanamadı -> "%8 civarı"). BTC-USD 52.049, 24s -%11,58.
+- Gerekçe "AI şifrelemeyi kıracak" endişesi: Decrypt 25.11 (eliptik eğri kısayolu), Prince/NSA 2-3.12; nedensellik 'gösteriliyor' diye yazıldı, kesin yazılmadı.
