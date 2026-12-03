@@ -1,0 +1,94 @@
+{
+ "tarih": "2026-12-03",
+ "pencere": "10 i\u015flem g\u00fcn\u00fc, 5 y\u0131l g\u00fcnl\u00fck kapan\u0131\u015f (Yahoo)",
+ "etf": {
+  "XLK": {
+   "n": 1244,
+   "pozitif_oran": 56.0,
+   "ort_pozitif": 4.03,
+   "medyan_pozitif": 3.39,
+   "p75_pozitif": 5.46,
+   "ort_tum": 0.62
+  },
+  "XLC": {
+   "n": 1244,
+   "pozitif_oran": 58.0,
+   "ort_pozitif": 2.85,
+   "medyan_pozitif": 2.43,
+   "p75_pozitif": 4.03,
+   "ort_tum": 0.34
+  },
+  "XLY": {
+   "n": 1244,
+   "pozitif_oran": 53.3,
+   "ort_pozitif": 3.53,
+   "medyan_pozitif": 2.84,
+   "p75_pozitif": 4.9,
+   "ort_tum": 0.23
+  },
+  "XLP": {
+   "n": 1244,
+   "pozitif_oran": 55.1,
+   "ort_pozitif": 2.01,
+   "medyan_pozitif": 1.61,
+   "p75_pozitif": 2.81,
+   "ort_tum": 0.2
+  },
+  "XLE": {
+   "n": 1244,
+   "pozitif_oran": 57.1,
+   "ort_pozitif": 4.17,
+   "medyan_pozitif": 3.55,
+   "p75_pozitif": 5.86,
+   "ort_tum": 0.76
+  },
+  "XLF": {
+   "n": 1244,
+   "pozitif_oran": 58.0,
+   "ort_pozitif": 2.76,
+   "medyan_pozitif": 2.34,
+   "p75_pozitif": 4.12,
+   "ort_tum": 0.36
+  },
+  "XLV": {
+   "n": 1244,
+   "pozitif_oran": 55.0,
+   "ort_pozitif": 2.31,
+   "medyan_pozitif": 2.0,
+   "p75_pozitif": 3.3,
+   "ort_tum": 0.28
+  },
+  "XLI": {
+   "n": 1244,
+   "pozitif_oran": 56.2,
+   "ort_pozitif": 2.7,
+   "medyan_pozitif": 2.36,
+   "p75_pozitif": 3.85,
+   "ort_tum": 0.42
+  },
+  "XLB": {
+   "n": 1244,
+   "pozitif_oran": 53.1,
+   "ort_pozitif": 2.9,
+   "medyan_pozitif": 2.53,
+   "p75_pozitif": 4.1,
+   "ort_tum": 0.18
+  },
+  "XLU": {
+   "n": 1244,
+   "pozitif_oran": 54.0,
+   "ort_pozitif": 2.7,
+   "medyan_pozitif": 2.34,
+   "p75_pozitif": 3.78,
+   "ort_tum": 0.24
+  },
+  "XLRE": {
+   "n": 1244,
+   "pozitif_oran": 51.4,
+   "ort_pozitif": 2.8,
+   "medyan_pozitif": 2.5,
+   "p75_pozitif": 4.09,
+   "ort_tum": -0.03
+  }
+ }
+}
