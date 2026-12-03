@@ -450,3 +450,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 14:50 | SONDAKIKA | MU Goldman Nötr->Buy; hedef 1.250->1.100 | app-grafik | 6b1153b66b5fa474019fc646 |
 | 03.12 | 15:10 | SONDAKIKA | [A:iddia] NET Cloudflare Prince RSA eliptik eğri uyarısı | logo-tek | ENES-ELLE |
 | 03.12 | 16:19 | SONDAKIKA | MRNA NVDA sunucu (UBS) | logo-cift | 6b116c3f50865cf0573b5c3e |
+| 03.12 | 16:19 | SONDAKIKA | HOOD kripto satisi | logo-tek | 6b116c4150865cf0573b60a7 |
