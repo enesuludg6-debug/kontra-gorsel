@@ -424,7 +424,15 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - 03.12 22:00 BTC/COIN/MSTR: NSA sifreleme uyarisi, BTC ~51k realized price (The Block, AP/DailyHerald, Yahoo); COIN -%10.7, MSTR -%17.3 (Yahoo)
 - 03.12 22:50 PATH Bkl: gelir 442,9M (Investing, Benzinga), EPS 0,17 (Benzinga) / 0,186 (UW) / 0,19 (Investing); yillik rehber FY27 1,79B (Benzinga); gecen yil Q3 411M (Investing) -> +%7,7; opsiyon 1,124/11,47 = %9,8 (UW); son bilanco fiyati 18,22 -> 11,46 = -%37 (UW)
 - 03.12 22:50 S Bkl: gelir 310,0M (EarningsWhispers/finviz, iTiger 310,15M; rehber 309-311M), EPS 0,09 (EW, UW 0,089); +%19,7 yillik; opsiyon 2,83/26,86 = %10,5 (UW); fiyat 26,86 = 52h zirve (Yahoo); net yeni ARR gecen ceyrek zayif (EW)
-## 03.12 22:55 UZMAN-TARAMA $PATH
-- Q3 sirket rehberi 440-445M, FY27 1,789-1,794B (@wallstengine, @WOLF_Financial 03.09); iyimser: net yeni ARR %19 hizlandi, yeniden hizlanma (@ChrisMMillas); kotumser: Q3 rehberi gelir buyumesinde sert yavaslama ima ediyor (@Finsee_main); EW: piyasa supheci
-## 03.12 22:55 UZMAN-TARAMA $S
-- Q2 ARR 1,22B +%22, FY27 EPS rehberi 0,30-0,32 vs Bkl 0,35 dusuruldu (@marketsday); kotumser: net yeni ARR neredeyse buyumedi (EarningsWhispers); iyimser: PANW %39 buyume sektor talebi guclu (Motley Fool); @tenet_research Q1 gelir beklenti kadar
+## 03.12 22:58 UZMAN-TARAMA $PATH
+- transkript: henuz yok (bilanco 00:10 TSI); onceki cagri 03.09: CFO degisimi Hitesh Ramani (@wallstengine)
+- manşet: Q3 rehberi 440-445M, FY27 1,789-1,794B (@wallstengine, @WOLF_Financial)
+- iyimser: net yeni ARR %19 hizlandi (@ChrisMMillas)
+- kötümser: Q3 rehberi gelir buyumesinde sert yavaslama (@Finsee_main); EarningsWhispers 'supheci piyasa'
+- ikinci derece: buyume %8'e iniyor, yillik rehber artisi sart; kaynak 5 (wallstengine, WOLF_Financial, ChrisMMillas, Finsee_main, EarningsWhispers)
+## 03.12 22:58 UZMAN-TARAMA $S
+- transkript: henuz yok; onceki cagri 28.08: FY27 EPS rehberi 0,30-0,32 vs Bkl 0,35 (@marketsday)
+- manşet: Q3 rehberi 309-311M (news.ifyouspent.com / SentinelOne IR), EPS rehberi 0,08-0,09 (finviz.com EarningsWhispers)
+- iyimser: PANW buyume hizlandi, sektor talebi guclu (webull.com Motley Fool); Q2 ARR 1,22B +%22 (@marketsday)
+- kötümser: net yeni ARR neredeyse buyumedi (EarningsWhispers); @SeekingAlpha Q1 sonrasi %14 dusus, isten cikarma
+- ikinci derece: hisse 52h zirvede, beklenti yuksek; kaynak 5 (marketsday, SeekingAlpha, tenet_research, EarningsWhispers, Motley Fool)

@@ -462,3 +462,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 19:50 | SEKTOR | Sektor akisi 03.12 Teknoloji (XLK) | logo-yan | 6b119b520d0c71d806744d30 |
 | 03.12 | 22:02 | SONDAKIKA | NBIS Rosenblatt al notu +%11 | KISA | 6b11bc933e44cf15b9857b21 |
 | 03.12 | 22:02 | SONDAKIKA | BTC 51k NSA sifreleme uyarisi COIN MSTR dusus | KISA | 6b11bc963e44cf15b9857c64 |
+| 03.12 | 22:48 | BILANCO | PATH bilanco beklentisi | KISA | 6b11c77ba00cc1d0fe0e9380 |
