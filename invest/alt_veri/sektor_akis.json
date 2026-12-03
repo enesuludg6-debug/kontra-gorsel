@@ -1,3 +1,15 @@
 {
- "kayit": []
+ "kayit": [
+  {
+   "etf": "XLK",
+   "yon": "yukari",
+   "fiyat": 167.3,
+   "buffer": "6b119b520d0c71d806744d30",
+   "x": "",
+   "ozet": "Teknoloji net call 156M, put negatif; XLK +%1,97; MSFT MU PANW",
+   "tarih": "2026-12-03",
+   "esik": 4.03,
+   "durum": "acik"
+  }
+ ]
 }
