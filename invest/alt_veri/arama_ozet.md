@@ -437,3 +437,19 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - kötümser: net yeni ARR neredeyse buyumedi (EarningsWhispers); @SeekingAlpha Q1 sonrasi %14 dusus, isten cikarma
 - ikinci derece: hisse 52h zirvede, beklenti yuksek; kaynak 5 (marketsday, SeekingAlpha, tenet_research, EarningsWhispers, Motley Fool)
 - 04.12 00:09 PATH Bkl teyit: Alphastreet 19 analist EPS 0,19 gelir 443,0M; MyAllies 0,19 / 443,02M. S Bkl: MyAllies EPS 0,09 gelir 310,19M. Bultenler henuz yok (IR, BW, StockTitan)
+- 04.12 00:22 PATH Q3 FY27 sonuc (BusinessWire via financialcontent.com + stocktitan.net): gelir 461M +%12 (Bkl 443M Alphastreet), ARR 1,998B +%12 (sirket rehberi 1,992-1,997B), net yeni ARR 60M, non-GAAP faaliyet kari 133M (rehber ~100M), GAAP faaliyet kari 80M; Q4 non-GAAP faaliyet kari rehberi ~155M (stocktitan, tek kaynak, tweete girmedi). EPS ve gelir rehberi henuz kaynakta yok.
+- 04.12 00:22 S Q3 FY27 sonuc (BusinessWire via financialcontent.com + stocktitan.net + panabee.com + investing.com): gelir 314,7M +%22 vs Bkl 310,17M (investing) / 310,2M (MyAllies); ARR 1,276B +%21; net yeni ARR 1276,1-1218 = 58M (hesap); rekor %14 non-GAAP faaliyet marji (BW); yillik rehber: faaliyet kari 132M (once 124-128M), EPS 0,34 (once 0,30-0,32) (panabee), gelir rehberi yukari (BW basligi + stocktitan), Q4 ima ~326M (stocktitan, panabee); 300M geri alim yetkisi (stocktitan, panabee); seans sonrasi 29,82 +%12,3 (investing). EPS 0,11 (investing tek kaynak, tweete girmedi).
+REHBER-YON $S: yillik=yukari ceyrek=ima 326M (Bkl 325,97M investing) ~ayni
+REHBER-YON $PATH: yillik=bilinmiyor ceyrek=bilinmiyor (bulten ozetinde yok)
+## 04.12 00:25 UZMAN-TARAMA $PATH
+- transkript: henuz yok (cagri 01:00 TSI); bulten CFO Hitesh Ramani: tum metriklerde rehber ustu, non-GAAP marj yillik +700bp (financialcontent.com BW)
+- manşet: gelir 461M vs Bkl 443M, ARR 1,998B, net yeni ARR 60M (stocktitan.net, financialcontent.com)
+- iyimser: net yeni ARR 37M -> 60M, rehberin ima ettigi ~56M ustu (@ChrisMMillas onceden ~56,5M ima hesabi)
+- kötümser: ARR buyumesi hala %12, hizlanma yok (@Finsee_main onceki ceyrek); Q4 rehberinde kur etkisi (stocktitan.net)
+- ikinci derece: faaliyet marji 133/461 = %28,9 (kendi hesap); thecompanychronicle.com Q4 icin 68-78M net yeni ARR gerektigini yazmisti
+## 04.12 00:25 UZMAN-TARAMA $S
+- transkript: henuz yok (cagri 01:00 TSI); CFO Sonalee Parekh: tum metriklerde rehber ustu, rekor %14 marj (financialcontent.com BW)
+- manşet: gelir 314,7M vs 310,2M, ARR 1,276B +%21, yillik rehber yukari, 300M geri alim (stocktitan.net, panabee.com)
+- iyimser: rehber artisi kar tarafinda guclu, EPS 0,34 (panabee.com); seans sonrasi +%12 (investing.com)
+- kötümser: rehber artisi gelirden cok kardan geliyor; 1,4B donusturulebilir tahvil seyrelme riski (panabee.com); @marketsday onceki ceyrek EPS rehberi dusurulmustu
+- ikinci derece: net yeni ARR 58M (hesap) vs Q2 56M (perplexity.ai ozet) -> az artis
