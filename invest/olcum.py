@@ -5,7 +5,7 @@ Makaledeki üç şey: doğrulama, karar, öldürme. Bu dosya üçünü sayıya �
   python3 invest/olcum.py ozet                 # tek satırlık pano (gece özeti, sabah)
   python3 invest/olcum.py geri ekle <tip> <tur> "<not>" [tarih]   # tip: sildi|duzeltti|hata|kural
   python3 invest/olcum.py geri rapor [gun=7]   # GERİ ALMA ORANI: Enes'in sildiği/düzelttiği / sistem tweeti
-  python3 invest/olcum.py seri                 # seri karnesi: eşik + öldürme tarihi; OLDU olanlar kapanır
+  python3 invest/olcum.py seri                 # seri karnesi: eşik + karar tarihi; eşik altı seriler kapanmaz, YARIM sıklığa iner (191)
   python3 invest/olcum.py seri ekle <AD> "<tur regex>" [gun=14] [esik=0.8]
   python3 invest/olcum.py stok ekle <id> <tur> <dakika> "<özet>"  # Enes onayı/elle atma bekleyen iş
   python3 invest/olcum.py stok bitti <id> [atildi|iptal]
@@ -83,7 +83,7 @@ def _seriler():
 def seri_karne(yaz=True):
     p = _perf(); S = _seriler(); sonuc = []
     for s in S:
-        if s.get("durum") in ("OLDU", "KALDI"): continue
+        if s.get("durum") in ("OLDU", "KALDI", "YARIM"): continue
         bas = dt.date.fromisoformat(s["baslangic"]); bit = dt.date.fromisoformat(s["olum_tarihi"])
         pen = [r for r in p if bas <= r["_t"] <= BUGUN and r["_g"] is not None]
         hesap = [r["_g"] for r in pen if r.get("kaynak") == "sistem"]
@@ -93,9 +93,10 @@ def seri_karne(yaz=True):
         oran = (med_s / med_h) if (med_h and med_s) else None
         karar = "SÜRÜYOR"
         if BUGUN >= bit:
-            if len(bu) < s.get("min_tweet", 4): karar = "OLDU (yeterli tweet yok)"
+            # KURAL 191 (Enes 03.12 16:56): seri kapanmaz, sıklığı yarıya iner
+            if len(bu) < s.get("min_tweet", 4): karar = "YARIM (yeterli tweet yok)"
             elif oran is not None and oran >= s["esik"]: karar = "KALDI"
-            else: karar = "OLDU"
+            else: karar = "YARIM"
             s["durum"] = karar.split()[0]; s["karar_tarihi"] = BUGUN.isoformat(); s["son_oran"] = oran
         sonuc.append((s["ad"], len(bu), med_s, oran, s["esik"], s["olum_tarihi"], karar))
     json.dump(S, open(SERI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -103,9 +104,9 @@ def seri_karne(yaz=True):
         print("seri            n   medyan  hesaba oran  eşik  öldürme    karar")
         for a, n, m, o, e, t, k in sonuc:
             print(f"{a:<14}{n:>3}  {('-' if m is None else int(m)):>7}  {('-' if o is None else f'{o:.2f}'):>11}  {e:.2f}  {t}  {k}")
-        olen = [x[0] for x in sonuc if x[6].startswith("OLDU")]
+        olen = [x[0] for x in sonuc if x[6].startswith("YARIM")]
         if olen:
-            print("KAPAT:", ", ".join(olen), "-> zinciri silme; görev dosyasının başına 'KAPALI (185)' yaz, Enes'e gece özetinde 1 satır (itiraz ederse geri açılır, yeni eşik + yeni tarih).")
+            print("YARIYA İNDİR (191):", ", ".join(olen), "-> seri KAPANMAZ; görev dosyasının başına 'YARIM SIKLIK (191)' yaz, paylaşım sıklığını yarıya indir (günlük -> gün aşırı, haftada 2 -> 1, haftalık -> 2 haftada 1); Enes'e gece özetinde 1 satır.")
     return sonuc
 
 def seri_ekle(ad, rx, gun=14, esik=0.8):
@@ -179,9 +180,9 @@ def fikir():
 def ozet():
     out, son, once, alarm = geri_rapor(7, sessiz=True)
     s = seri_karne(yaz=False); bek, bayat, kd = stok_kontrol(yaz=False)
-    olen = [x[0] for x in s if x[6].startswith("OLDU")]
+    olen = [x[0] for x in s if x[6].startswith("YARIM")]
     print(f"PANO {BUGUN}: Enes düzeltme yükü {son:.1f}/gün (önce {once:.1f}){' ALARM' if alarm else ''} | "
-          f"seri {len(s)} izlemede{', kapanan: ' + ','.join(olen) if olen else ''} | "
+          f"seri {len(s)} izlemede{', yarıya inen: ' + ','.join(olen) if olen else ''} | "
           f"stok {len(bek)} bekliyor, {len(bayat)} bayat | karar medyanı {int(st.median(kd)) if kd else '-'} dk")
 
 if __name__ == "__main__":
