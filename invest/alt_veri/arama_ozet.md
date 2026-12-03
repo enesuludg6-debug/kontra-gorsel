@@ -360,3 +360,8 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 ## 03.12 11:20 AKIS $NVDA 270115C165
 - kontrat 165 $ strike call 15.01.2027 (UW option_symbol NVDA270115C00165000); UW get_open_interest_changes: OI 35.222 -> 54.753 (02.12), 18 gün art arda artış; 01.12 hacim 31.256, ask 20.091 / bid 4.744; prim 26,29 Mn $; ort. fiyat 8,41; 17:10-17:20Z blok (UW tek kaynak -> civarı)
 - NVDA 151,72 $ (fiyat.py Yahoo + UW stock_price 151,72)
+
+## 03.12 12:35 FED 9 ARALIK
+- CME FedWatch 25 bp artış ~%98 (247wallst.com 27.11) ; vadeliler artışı kesin fiyatlıyor, %85-89 çeyrek / %11-15 yarım puan (regardsofwallstreet.com) -> '%90 üstü civarı'
+- mevcut aralık %3,75-4,00, artışla %4,00-4,25 (regardsofwallstreet.com + noradarealestate.com)
+- karar 9 Aralık 14:00 ET = 22:00 TSİ, Warsh basın toplantısı 22:30 TSİ, yeni nokta tahminleri (regardsofwallstreet.com + federalreserve.gov takvim)

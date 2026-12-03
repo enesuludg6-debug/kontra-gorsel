@@ -1,27 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "kasım da 28 düşmüş",
-"rekor": 0,
-"k89": [
-"katalizor",
-"asimetri",
-"fiyatlanan"
-],
-"k89_son": "fiyatlanan",
-"k89_hazir": [],
-"imza": "4p-duz-o-ticker",
-"kalip": "AKIS",
-"tur": "AKIS",
-"zaman": "29.11 11:42",
-"gun": "29.11",
-"uzunluk": 597,
-"metin": "$MRVL bilançosu Salı gecesi. Opsiyon tarafında yön belli olmaya başladı.\n\nCuma'nın yarım seansında 4 Aralık vadeli 160 dolarlık call'da 2.002 kontrat döndü, kontrat fiyatı 1,66'dan 3,00'a çıktı. Aynı vadede 130 ve 120 dolarlık put'larda toplam hacim 1.198'de kaldı.\n\n140 dolarlık call ve put'u birlikte almak 20 dolar civarı tutuyor. Yani bilanço haftası için %14 civarı bir hareket bekleniyor.\n\nKasım'da %28 düşmüş bir hisse için bu kadar yukarı yönlü pozisyon az görülür. Bizim FY28 için 18 milyar dolarlık gelir beklentimiz duruyor, rehber bu yolu bozmadıkça yukarı tarafı daha güçlü görüyorum."
-},
-{
 "jargon": {
 "çarpan": 1
 },
@@ -1229,5 +1207,27 @@
 "gun": "03.12",
 "uzunluk": 313,
 "metin": "$NVDA'da Ocak 2027 vadeli 165 $ call'larda açık pozisyon 18 gündür artıyor.\n\n1 Aralık'ta tek seferde 26 milyon $ civarı para girdi, alımların çoğu ask tarafındaydı. Ertesi sabah açık pozisyon 35 binden 54.753'e çıktı.\n\nHisse 151 $'da, kontrat %9 yukarıda. Biri düşüşün ortasında Ocak'a kadar toparlanmaya oynuyor."
+},
+{
+"jargon": {
+"izleme kapanışı": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "ben karar metninden çok",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "A",
+"tur": "FED-TAHVIL",
+"zaman": "03.12 12:30",
+"gun": "03.12",
+"uzunluk": 423,
+"metin": "Fed 9 Aralık'ta faizi bir kez daha artıracak gibi duruyor, vadelilerde ihtimal %90'ın üstünde.\n\nBeklenen artış piyasayı pek yormaz. Herkes bekler, pozisyon önceden kurulur, karar günü sürpriz çıkmaz.\n\nBen karar metninden çok yeni tahmin noktalarına bakacağım. Faiz yükselir, uzaktaki kâr bugüne daha düşük değerle iner, büyüme hissesi ucuzlar. 2027 için ikinci artış sinyali gelirse yapay zeka hisseleri bundan payını alır."
 }
 ]
