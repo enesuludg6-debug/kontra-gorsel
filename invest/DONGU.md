@@ -1007,3 +1007,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11:01 (03.12) AUTO (KORKU): g/20261203_1040_korku.jpg (C) - ENES-ELLE kural 90 Buffer ENES-ELLE. Son 3 duzen: A, A, C.
 - 11:01 ENES-ELLE KORKU 32,4 (CNN onayı Enes 11:00); SNOW/CRM çağrı ENES-ELLE gönderildi
 - 11:03 (03.12) AUTO (GUNUN-BASLIKLARI): g/vadeli_0312_1102.jpg (F) - ENES-ELLE kural 42/168 Buffer ENES-ELLE. Son 3 duzen: A, C, F.
+- 11:03 ENES-ELLE GÜNÜN BAŞLIKLARI (vadeliler panel 10:51)
