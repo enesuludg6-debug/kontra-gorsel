@@ -30,3 +30,4 @@
 - (182) her sabah: python3 invest/sektor_akis.py kontrol -> TUTTU satırı varsa 'ben demiştim' alıntı tweetini hazırla (bugünlük kural varsa Enes'e gönder).
 
 - (185) `python3 invest/olcum.py ozet` + `python3 invest/olcum.py seri` + `python3 invest/olcum.py stok` + `python3 invest/olcum.py fikir`: KAPAT çıkan serinin görev dosyasının başına 'KAPALI (185) <tarih>' yaz ve zincirini bir daha kurma; BAYAT taslakları düşür. Pano satırı sabah planı mesajına eklenir.
+- (185-B) 04.12 sabahı: DURUM.md ve _ORTAK.md başındaki BUGÜNLÜK KURAL 03.12 ve 03.12-B bloklarını kaldır (yerine 185-B yayın yolu geçerli).

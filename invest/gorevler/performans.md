@@ -11,3 +11,4 @@ SONRA SİSTEM DENETİMİ (kural 36g): zincirler (`python3 invest/sonraki.py heps
 - (145-14) Pazar: `python3 invest/akis_karne.py rapor` + `python3 invest/uw_format.py oner` -> haftalık karnede UW format çeşitliliği ve akış isabeti.
 
 - KURAL 148-5: `python3 invest/tur_kota.py` çalıştır, sonucu performans raporuna ve Enes mesajına tek satır ekle.
+- (185-B) Pazar: Enes'e tek satır 'X Analytics > Gönderiler > dışa aktar (CSV) atarsan haftanın gerçek sayılarıyla karar veririm.' CSV gelince performans_veri.csv'ye gerçek görüntülenme olarak işle, olcum.py seri bununla karar verir.
