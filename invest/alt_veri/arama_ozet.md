@@ -337,3 +337,17 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 - 3 Aralık ISM hizmet 10:00 ET, haftalık işsizlik, hizmet PMI, fabrika siparişleri: finviz.com 'week ahead' + financecalendar.com
 - Bilanço 03.12: UW get_upcoming_earnings (PATH S IOT DOCU VEEV GWRE ULTA kapanış sonrası; DG KR açılış öncesi) + DOCU/PATH/S zaten iş görevinde (02.12 UW)
 - Beklenen hareket: PATH 1,24 $ / 11,84 $ = %10,5; S 2,86 / 25,59 = %11,2 (UW implied_move; 02.12 UW ±%10,6 / ±%11)
+
+## 03.12 10:50 UZMAN-TARAMA $SNOW (çağrı)
+- transkript: 3 yıllık şirket rekoru sözleşme, mevcut müşteri yılda 100 milyon $ (singjupost.com transkript + finance.biggo.com özet); ürün brüt marj rehberi %73,5, yapay zeka iş yükleri daha düşük katkı marjlı (singjupost.com + news.futunn.com 'AI adoption prioritized over gross margin'); faaliyet marjı rehberi %15'e çıktı (singjupost.com)
+- manşet: ürün geliri +%45, 4. çeyrek üst üste hızlanma (gurufocus.com, investing.com)
+- iyimser: CoCo/CoWork yeni kullanıcı getiriyor, NRR %129 (@StockSavvyShay 02.12 rakam paylaşımı, @wallstengine)
+- kötümser: yapay zeka marjı çekirdekten düşük, GAAP kâr mali 2028 4. çeyreğe kadar yok (gurufocus.com, ca.investing.com)
+- ikinci derece: Azure taahhüdü + rekor sözleşme = 2027 RPO görünürlüğü
+
+## 03.12 10:50 UZMAN-TARAMA $CRM (çağrı)
+- transkript: 4. çeyrek cRPO büyümesi ~%10 sabit kur; Informatica baz etkisi ~4 puan (singjupost.com Robin Washington + benzinga.com transkript)
+- manşet: CFO cRPO yavaşlamasını baz etkisi ve yenileme zamanlamasına bağladı (moomoo.com); hisse seans sonrası -%10,9, 171,37 $ (moomoo.com)
+- iyimser: en büyük yapay zeka müşterilerinde ARR artışı Agentforce'tan beri iki katına çıktı (benzinga.com, finance.biggo.com); @StockSavvyShay rakamlar
+- kötümser: Q4 cRPO rehberi baz etkisiyle tek haneye yakın; @wallstengine rehber altı
+- ikinci derece: Informatica baz etkisi bitince organik büyüme görünür olacak
