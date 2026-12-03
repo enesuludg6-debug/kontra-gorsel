@@ -414,3 +414,6 @@ REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
 
 ## 03.12 19:35 NVDA SENATO
 - Huang Senato Bankacılık Komitesi ifadesi: "içinde çiplerimiz olan bilgisayarlar kaçırılıyor" (Yahoo canlı + Al Jazeera), Megaspeed'in çip yönlendirdiğine inanmadığını söyledi (CNBC, Hill, CBS). Kişisel konular tweete girmedi. Fiyat: 247wallst sabah ~%3 / 148 dolar, Yahoo 19:35 -%0,93.
+
+## META telefon benzeri cihaz (03.12 19:40)
+- Bloomberg Power On 03.12 (Investing.com ozeti): Bosworth "I'd consider it", saatler Muse ile cazip; Muse Charm 299$ bu hafta. Yahoo META 634.18 / onceki kapanis 646.30 (-1.88%).
