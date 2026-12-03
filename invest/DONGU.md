@@ -1043,3 +1043,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 00:22 (04.12) AUTO (BILANCO): g/20261203_2300_path.jpg (KISA) - kapi GECTI KANIT; 65 uyari: net yeni ARR ikinci katman; rehber bultende bulunamadi Buffer 6b11dd99e68d7d88b9f3e545. Son 3 duzen: KISA, KISA, KISA.
 - 00:32 GECE ÖZETİ: 03.12 43 tweet ~14,7 bin görüntülenme (metrik erken), en iyi NBIS Jane Street 1,7 bin; yarın EGITICI/BEKLENTI çoğalt, 16:00 saati; PATH/S sonuç atıldı, rehber 01:15; düzeltme yükü 12,3/gün
 - 01:30 (04.12) AUTO (BILANCO): g/20261203_2300_path.jpg (rehber blogu, ENES kutusu) - PATH rehber atildi (Q4 502-507 vs 520;6; ARR 2;045-2;050); S rakamlari 2 kaynakla teyit; 1;4B tahvil eski haber (Ekim); hukum PATH karisik; S karisik/puan 2; gorus taslaklari Enes'e Buffer 6b11ea46229a54eca2faed44. Son 3 duzen: KISA, KISA, rehber blogu, ENES kutusu.
+- 01:32 PATH rehber tweeti atildi (6b11ea46), PATH/S gorus taslaklari Enes kutusunda; 10:45 gorusme tweetleri siradaki
