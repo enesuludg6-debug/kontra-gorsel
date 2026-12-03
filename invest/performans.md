@@ -458,3 +458,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 03.12 | 19:10 | BILANCO-ANALIZ | CRM Q3 rekor gelir ama Q4 rehberi beklenti alti | logo-tek | 6b1192d6a755999dbefe860b |
 | 03.12 | 19:12 | SONDAKIKA | Siber rali genisledi PANW OKTA | logo-tek | 6b1192ee0e4296bf98f74091 |
 | 03.12 | 19:35 | SONDAKIKA | NVDA Huang Senato ifadesi cip kacakciligi | logo-tek | 6b119982cdbf63cbfa260316 |
+| 03.12 | 19:40 | SONDAKIKA | META telefon benzeri cihaz (Bosworth Bloomberg Power On) | logo-yan | 6b119b0acdbf63cbfa26f131 |
