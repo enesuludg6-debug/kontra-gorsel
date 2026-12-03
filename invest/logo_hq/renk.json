@@ -374,5 +374,13 @@
  "HPQ": {
   "renk": "#FFFFFF",
   "tur": "png"
+ },
+ "IOT": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "DOCU": {
+  "renk": "#FFFFFF",
+  "tur": "png"
  }
 }

@@ -332,3 +332,8 @@
 REHBER-YON $CRM: yillik=yukari ceyrek=altinda  (yıllık 46,1-46,4 -> 46,25-46,40: salesforce.com Q2 bülteni + 02.12 bülteni)
 REHBER-YON $SNOW: yillik=yukari ceyrek=ustunde
 REHBER-YON $NTSK: yillik=yukari ceyrek=ustunde
+
+## 03.12 10:31 GÜNÜN OLAYLARI
+- 3 Aralık ISM hizmet 10:00 ET, haftalık işsizlik, hizmet PMI, fabrika siparişleri: finviz.com 'week ahead' + financecalendar.com
+- Bilanço 03.12: UW get_upcoming_earnings (PATH S IOT DOCU VEEV GWRE ULTA kapanış sonrası; DG KR açılış öncesi) + DOCU/PATH/S zaten iş görevinde (02.12 UW)
+- Beklenen hareket: PATH 1,24 $ / 11,84 $ = %10,5; S 2,86 / 25,59 = %11,2 (UW implied_move; 02.12 UW ±%10,6 / ±%11)

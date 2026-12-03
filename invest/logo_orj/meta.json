@@ -93,5 +93,7 @@
  "HOOD": "png",
  "M": "png",
  "SIG": "beyaz",
- "NTSK": "ikon"
+ "NTSK": "ikon",
+ "IOT": "beyaz",
+ "DOCU": "beyaz"
 }
