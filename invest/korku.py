@@ -39,10 +39,12 @@ def kart(out):
     print("kart:", out)
 def kaydet_tweet(t, deger, buffer_id):
     json.dump({"tarih": t, "deger": deger, "buffer": buffer_id}, open(SON, "w")); print("son tweet kaydedildi")
+# KURAL 181-B: "kart" komutu artık kart_gosterge.py kullanır
 if __name__ == "__main__":
     a = sys.argv[1:]
     if not a: print(__doc__)
     elif a[0] == "ekle": ekle(sys.stdin.read())
     elif a[0] == "ozet": ozet()
-    elif a[0] == "kart": kart(a[1])
+    elif a[0] == "kart":   # KURAL 181-B: görsel yalnız yarım daire gösterge
+        import kart_gosterge; R = oku(); kart_gosterge.ciz(float(R["v"].iloc[-1]), a[1]); print("kart (gösterge):", a[1])
     elif a[0] == "tweetlendi": kaydet_tweet(a[1], float(a[2]), a[3])
