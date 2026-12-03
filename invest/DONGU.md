@@ -997,3 +997,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:2x (03.12) SABAH ANALİZİ: uzun vade sırası MU/BE/CBRS/COHR üstte; portföy değişikliği yok; tweet yok (yeni doğrulanmış bulgu yok); UW ayağı kredi için atlandı.
 - 10:2x (03.12) Enes isteği: HPQ uzun vade testine eklendi -> 22/100, 14/14 son sıra (büyüme %0,5, PEG 20, analist ort. hedef 30,45 fiyatın altında, 11 kurumda 1 al 4 sat, açığa ~%9). Veri: AlphaVantage FY27/FY28 + UW analist + finviz/benzinga açığa.
 - 10:31 (03.12) AUTO (GUNUN-OLAYLARI): g/olaylar_0312.jpg (E) - kural 166 Buffer 6b111ac7f2ff418fa8bebb59. Son 3 duzen: A, A, E.
+- 10:31 GÜNÜN OLAYLARI 03.12 atıldı (ISM hizmet, PATH/S/IOT/DOCU). IOT logosu baykuş çıktı (şüpheli), görselden çıkarıldı.
