@@ -1,18 +1,8 @@
 [
  {
-  "ad": "Sonuç takibi: NDX 26.000",
-  "at": "2026-12-01T11:35:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. git pull. TEST-NDX-26000 (kural 66, skill enes-sonuc-takibi): 27.11 21:14 tweeti (Buffer 6b09c8720dc186ddf75d6d5e) 'Nasdaq'ta dip oluştu; haftaya ilk tam seansta 26.000 üstü teyit' dedi. Eşik: NDX 30.11 kapanışı 26.000 üstü. Kapanışı 2 kaynaktan (Yahoo + Bloomberg/CNBC) al. Üstündeyse yorum TUTTU -> sonuç tweeti (kural 66, kural 86 kısa) ve karne defterine 'tuttu'. Değilse tweet atma, yalnız DONGU'ya iç not (kural 23: tutmayan tahmin anılmaz). Sonucu `python3 invest/yorumlar.py sonuc TEST-NDX-26000 tuttu|tutmadi \"<rakam>\"` ile yaz. invest/gorevler/_ORTAK.md + skill enes-sonuc-takibi (yoksa invest/skills/*.md) oku. Bitince `python3 invest/isler.py durum TEST-NDX-26000 yapildi`. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
- },
- {
   "ad": "Sonuç takibi: SK Hynix 1,03 milyon won eşiği",
   "at": "2026-12-04T11:10:00[Europe/Istanbul]",
   "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. git pull. TEST-SKH-0412 (kural 66, skill enes-sonuc-takibi): 26.11 11:46 tweeti (Buffer 6b07f1fb63939e1d00875fa7) 'SK Hynix 1,03 milyon won Çarşamba kapanışının altına inmedikçe satış talep sorunu değil' dedi. Eşik: 000660.KS kapanışı 26.11-04.12 boyunca 1.030.000 won üstünde kaldı mı. Günlük kapanışları 2 kaynaktan (Yahoo + Reuters/CNBC/Investing) al. Hiç altına inmediyse yorum TUTTU -> sonuç tweeti (kural 66, kural 86 kısa, $TICKER kuralı 109) ve karne defterine 'tuttu'. Değilse tweet atma, yalnız DONGU'ya iç not (kural 23). Sonucu `python3 invest/yorumlar.py sonuc TEST-SKH-0412 tuttu|tutmadi \"<rakam>\"` ile yaz. invest/gorevler/_ORTAK.md + skill enes-sonuc-takibi (yoksa invest/skills/*.md) oku. Bitince `python3 invest/isler.py durum TEST-SKH-0412 yapildi`. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
- },
- {
-  "ad": "Cevap: NVDA 2 trilyon nerede",
-  "at": "2026-12-01T13:30:00[Europe/Istanbul]",
-  "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma (tweet ve push yok) ve bu görevi kapat. git pull. KURAL 133 CEVAP TWEETİ: 30.11 21:11 SORU tweeti ('O para şimdi nerede?', Buffer 6b0dbb811905b1dabbc99841) için cevap tweeti at. Önce Buffer list_posts includeMetrics ile görüntülenme ve yanıt sayısına bak. Cevap: piyasa değeri = son fiyat x tüm hisseler; örnek NVDA ~24,3 milyar hisse, günde ortalama ~40 milyar dolarlık kısmı el değiştiriyor (yüzde 1 kadarı), fiyatı o küçük kısım belirliyor; zarar satınca gerçekleşiyor. Rakamları Yahoo'dan bugüne güncelle (kural 126). Kart hazır: invest/g/20261130_2115_nvda_egitici.jpg (rakam değiştiyse kart4 ile yeniden çiz, K4.tema_sec(), tür son 5'te 1). Kural 125-128, 127-B. bash invest/yayin_kontrol.sh EGITICI E GEÇTİ -> Buffer. Kayıt kalite.py kaydet + kayit.py + durum.py. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
  },
  {
   "ad": "Sonuç takibi: SNOW RPO",
@@ -25,19 +15,9 @@
   "mesaj": "HESAP=E. Önce invest/AKTIF_HESAP.md oku; AKTIF: E değilse hiçbir şey yapma ve bu görevi kapat. git pull. TEST-CRWV-TAHVIL (kural 66, skill enes-sonuc-takibi): 25.11 18:22 tweeti (Buffer 6b06fd325fe597980b65b3cf) 'CoreWeave tahvil getirisi %16 altına inerse hissedeki toparlanmaya daha çok güvenirim' dedi (CRWV 25.11 ~38,25 $). Bugün CoreWeave 2031/2032 tahvil getirisini 2 kaynaktan (FINRA TRACE aktaran haber, CNBC, Bloomberg) ve CRWV fiyatını Yahoo'dan al. Getiri %16 altındaysa ve CRWV 38,25 üstündeyse yorum TUTTU -> sonuç tweeti (kural 66, kural 86 kısa). Değilse tweet atma, yalnız DONGU'ya iç not (karnede tutmayan paylaşılmaz). Sonucu `python3 invest/yorumlar.py sonuc TEST-CRWV-TAHVIL tuttu|tutmadi \"<rakam>\"` ile yaz. Bitince `python3 invest/isler.py durum TEST-CRWV-TAHVIL yapildi`. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
  },
  {
-  "ad": "Otomatik paylaşım turu",
-  "at": "2026-12-01T10:58:00[Europe/Istanbul]",
-  "mesaj": "tur 10:58"
- },
- {
   "ad": "İş: MRVL 48 saat kendi alıntı",
   "at": "2026-12-01T17:10:00[Europe/Istanbul]",
   "mesaj": "MRVL kendi alıntı, X id 2126984521924980923, bilanço öncesi yeni opsiyon verisi"
- },
- {
-  "ad": "Sabit: sabah analizi 10:20",
-  "at": "2026-12-01T10:20:00[Europe/Istanbul]",
-  "mesaj": "zincir sabahanaliz"
  },
  {
   "ad": "İş: Bilanço gecesi 01.12 (MRVL CRDO OKTA MDB GTLB)",
@@ -153,5 +133,20 @@
   "ad": "Sabit: blok (187)",
   "at": "2026-12-03T14:30:00+03:00",
   "mesaj": "HESAP=F. Önce invest/AKTIF_HESAP.md oku; AKTIF: F değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: blok (187), kesin kural 29). İLK İŞ: `python3 invest/sonraki.py blok` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=F. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/blok.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
+ },
+ {
+  "ad": "İş: sektör akışı 03.12 (kural 182)",
+  "at": "2026-12-03T16:35:00Z",
+  "mesaj": "HESAP=F. Önce invest/AKTIF_HESAP.md oku; AKTIF: F değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma ve bu görevi kapat. git pull. KURAL 182 SEKTÖR AKIŞI (KURAL_DIZINI.md son 182 bloğu): UW get_market_sector_tide (mcp__usual__) ile 11 sektörün tamamını tara, en dikkat çekici sektörü seç (fiyat-akış ayrışması önce), 1 tweet yaz (net call/put primi, ETF fiyatı, en çok prim çeken 2-3 $TICKER, tek cümle yön), kendi kartımız, yayin_kontrol.sh GEÇTİ. KURAL 189-B (Enes 14:01): normal sistem, yayın yolu kapı KUTU'suna göre (OTOMATIK/KANIT/KUCUK Buffer, ENES kutusu Enes'e görsel + kod bloğu). Sektör akışı genelde KANIT: 2 kaynak + kapı GEÇTİ -> Buffer. Sonra `python3 invest/sektor_akis.py kaydet <ETF> <yon> <fiyat> <buffer id veya ENES-ELLE> \"<özet>\"`, kayit.py, DONGU, push. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
+ },
+ {
+  "ad": "İş: Bilanço gecesi 03.12 (yalnız PATH + S)",
+  "at": "2026-12-03T19:45:00Z",
+  "mesaj": "HESAP=F. Önce invest/AKTIF_HESAP.md oku; AKTIF: F değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma ve bu görevi kapat. BİLANÇO GECESİ 03.12 — ENES 12:24: 'bugün sadece PATH ve S bilançolarını yap'. YALNIZ $PATH (UiPath) ve $S (SentinelOne). $IOT, $DOCU, $VEEV, $GWRE, $ULTA için HİÇBİR tweet yok (toplu tweette de yok). UW 03.12: PATH ±%10,5, S ±%11,2 civarı beklenen hareket; konsensüsü UW get_upcoming_earnings (mcp__usual__) + 2. kaynaktan teyit et. git pull, invest/SADE.md + gorevler/_ORTAK.md + gorevler/bilanco_tepki.md oku. KURAL 189 (Enes 13:33): sade sistem bugün başladı; 22:00'dan sonra OTOMATİK: yayın yolu KUTU'ya göre (yayin_kontrol.sh KUTU satırı): rakam/haber tweetleri KANIT = 2 kaynak + kapı GEÇTİ -> Buffer (kural 185-B); beğendim/beğenmedim/bence içeren görüş tweetleri ENES kutusu -> Enes'e görsel (SendUserFile) + kod bloğu (SendUserMessage) + `olcum.py stok ekle`. Acil tweetler arasız (kural 174). Derin yorum için Opus yardımcı (188-B). Sıra: (1) 23:00-23:30 PATH ve S beklenti tweetleri, (2) sonuçlar gelince şirket IR/BusinessWire + 2. kaynakla sonuç tweeti (160-B c/d), görsel yalnız orijinal logo (179: logo yoksa yazı yok), rehberde çeyrek ve yıllık ayrı (178), (3) kural 176 ek duyuru taraması, (4) bilanco_hukum.py (164) + uzman taraması (170) + X görüş taraması (177), belirgin hareket varsa 'neden düştü/yükseldi' tweeti (160-F), basit mekanizma cümlesi (183: bugün Fed tweetinde kullanıldı, ikinci yok), Enes el düzeltmeleri (180), (5) görüşme tweetleri için 04.12 10:45'e send_later + devir.py kaydet. Kural 169, 171, 172 geçerli. Kayıt kayit.py (Buffer'a atılan: buffer id, Enes'e giden: --buffer ENES-ELLE), DONGU, push. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
+ },
+ {
+  "ad": "Sabit: key levels 10:30",
+  "at": "2026-12-04T08:00:00Z",
+  "mesaj": "HESAP=F. Önce invest/AKTIF_HESAP.md oku; AKTIF: F değilse ya da `python3 invest/oturum.py kontrol <bu sohbetin session_id>` DUR derse hiçbir şey yapma (zincir kurma, tweet ve push yok) ve bu görevi kapat. SABİT GÖREV ZİNCİRİ (Sabit: key levels 10:30, kesin kural 29). İLK İŞ: `python3 invest/sonraki.py keylevels` çalıştır ve verdiği zamana, verdiği ad ve BU MESAJIN AYNISIYLA send_later kur (list_triggers'ta aynı adlı VE mesajı HESAP=F. ile başlayan bekleyen varsa kurma; eski etiketli olanlar sayılmaz). SONRA invest/gorevler/_ORTAK.md ve invest/gorevler/keylevels.md dosyalarını oku ve harfiyen uygula. Bütün mesajlar bu sohbete (SendUserMessage / SendUserFile)."
  }
 ]
