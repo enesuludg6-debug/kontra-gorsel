@@ -1005,3 +1005,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:56 (03.12) AYIN ÖZETİ/MEVSİMSELLİK: ikisi de 01-02.12'de atılmış; mevsimsellik periyot defterine işlenmemişti, işlendi. Tweet yok.
 - 10:58 (03.12) Enes: bugün tüm tweetler görselle Enes'e, Enes atar. BUGÜNLÜK KURAL DURUM.md + _ORTAK.md başına eklendi. Buffer'da 11:05 SNOW ve 11:30 CRM taslağa çekildi (silinmedi).
 - 11:01 (03.12) AUTO (KORKU): g/20261203_1040_korku.jpg (C) - ENES-ELLE kural 90 Buffer ENES-ELLE. Son 3 duzen: A, A, C.
+- 11:01 ENES-ELLE KORKU 32,4 (CNN onayı Enes 11:00); SNOW/CRM çağrı ENES-ELLE gönderildi
