@@ -262,3 +262,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 207 TWITTERAPI EKLERİ: yanıt taslakları, TR finans gündemi, trendler, kendi tweet performansı, takipçi takibi; tara.py sonunda ekler.py tur (SADE 19o).
 - 208 GELİŞTİRME PAKETİ (kapı sadeleştirme, hesap karnesi, saat/tür ayarı, viral av, X'ten logo, hak ölçümü) + 209 GÖRSEL FİKİR AVI (SADE 19p-19q).
 - 210 TUTARLILIK (Enes 04.12 16:44 "bir öyle bir böyle konuşuyoruz"): bir konuda daha önce söylediğimiz/bildiğimiz kalıcı gerçeğe (Fed yönü, Enes düzeltmeleri, rejim) çelişen tweet çıkmaz; baglam.json + baglam_kontrol.py kapıda (SADE 19r).
+- 211 GEX BÜLTENİ ONAYSIZ (Enes 04.12 16:46 "niye ben atıyorum sen at"): GEX/max pain bülteni tweetini Enes'e taslak vermeden BEN atarım (kural 171 bu tweet için uygulanmaz; kapıya ENES_ONAY=1). Diğer teknik analiz tweetleri kural 201/171 yolunda kalır.

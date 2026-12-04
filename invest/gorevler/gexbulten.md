@@ -4,4 +4,4 @@
 3. Tweet (kart ZORUNLU, kart4 sutun/kiyas, tema_sec): "Bugün $SPY ve $QQQ için opsiyon piyasasının seviyeleri": fiyatı çeken seviye (en büyük pozitif gamma), hareketi hızlandırabilecek bölge (gamma eksiye döndüğü seviye), max pain. Tek cümle yorum: pozitif gamma = dar bant, negatif = sert hareket. Kesinlik dili yok ("çekebilir", "izlediğim seviye"). Kapı GEÇTİ -> Buffer shareNow; kalite.py kaydet + `python3 invest/uw_format.py kaydet GEX`.
 4. Gece özeti (gece.md) bu seviyelerin tutup tutmadığını kapanışla kıyaslar.
 
-> KURAL 171: bu görevin tweeti teknik seviye içeriyorsa Enes onayı şart; onay yoksa taslağı sohbete gönder, atma.
+> KURAL 171 + 211: GEX bülteni için Enes onayı GEREKMEZ (Enes 04.12 16:46 "sen at"): ENES_ONAY=1 ile kapıdan geçir, Buffer customScheduled at.
