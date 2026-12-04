@@ -1066,3 +1066,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 19:02 (04.12) KURAL 214: tv_grafik.py (Lightweight Charts) bütün hesaplar için TA grafiği. Not: GOOGL 286,76 ile 288,77 bayrak dibinin altında, kapanışa bak (18:25 tweeti).
 - 19:03 (04.12) TA-CHYM (Enes çizimi, tv_grafik ilk yayın): 34,84 kırılımı, shareNow 6b12e418. TA 3/4. Uyarılar 65/89: TA tweetinde seviye+hacim yeterli sayıldı.
 - 19:08 (04.12) KURAL 215: birebir kopya grafik yok, ta_onay.py çerçeve farkı ister.
+- 19:33 (04.12) BLOK 19:30 SEKTÖR: XLK→XLP/XLV rotasyonu (19:45, 6b12eaf7, tv_grafik XLP), sektor_akis kaydet. Tur: 18:35 ve 19:35 taramaları zaten 4 tweet attı, ek tur yok. Sonraki blok 22:00 (trig_01YBbC9E).

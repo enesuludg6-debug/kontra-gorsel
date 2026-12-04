@@ -10,6 +10,17 @@
    "tarih": "2026-12-03",
    "esik": 4.03,
    "durum": "acik"
+  },
+  {
+   "etf": "XLP",
+   "yon": "yukari",
+   "fiyat": 92.875,
+   "buffer": "6b12eaf71417299ecc07eba8",
+   "x": "",
+   "ozet": "teknolojiden savunmaya: XLK -3,2, XLP yıl zirvesi, XLV +1,9",
+   "tarih": "2026-12-04",
+   "esik": 2.01,
+   "durum": "acik"
   }
  ]
 }
