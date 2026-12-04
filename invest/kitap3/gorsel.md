@@ -35,4 +35,4 @@ Onaylı örnekler: `invest/kitap3/ornek/` (numara = 4.2'deki tür). Yeni görsel
 - Analist fikri, tez, uzun analiz: tek şirketse logo bandı + grafik, sektörse ETF grafiği.
 
 4.3 Logo yoksa yazıyla logo çizilmez: logo_orj -> şirket sitesi/resmi X profil fotoğrafı -> Enes'ten iste. Beyaz kutulu logo renkli zemine konmaz.
-4.4 TA grafiği kaynağın birebir kopyası olmaz (farklı zaman dilimi/yakınlık; ta_kaynak kaydı). Yükleme `GORSEL_TUR=LOGO|KISI|FIYAT|HABER|SABIT`.
+4.4 TA grafiği kaynağın birebir kopyası olmaz (farklı zaman dilimi/yakınlık; ta_kaynak kaydı). Yükleme `GORSEL_TUR=LOGO|KISI|FIYAT|HABER|SABIT|KART`.

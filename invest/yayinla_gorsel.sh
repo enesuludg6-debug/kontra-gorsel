@@ -4,7 +4,8 @@
 cd "$(dirname "$0")" || exit 1
 F=$1; [ -f "$F" ] || { echo "dosya yok: $F"; exit 1; }
 # KURAL 213 (Enes 04.12 18:14): görsel yalnız LOGO, KISI (olayla ilgili kişi fotoğrafı), FIYAT (fiyat hareketi grafiği), HABER (haberin/olayın kendi görüntüsü ya da fotoğrafı). Kendi ürettiğimiz yazı/rakam kartı (kart4 kiyas/sutun vb.) yok.
-case "$GORSEL_TUR" in LOGO|KISI|FIYAT|HABER|SABIT) ;; *) echo "KURAL 213 DUR: GORSEL_TUR=LOGO|KISI|FIYAT|HABER ver. Yazı/rakam kartı yasak (logo, kişi, fiyat grafiği ya da haber görüntüsü kullan)."; exit 1;; esac
+# KART (Enes 04.12 23:52-23:55, gorsel.md 4.1): yalnız sade_kart.py çıktısı (bilanço beklentisi, opsiyon akışı, blok işlem).
+case "$GORSEL_TUR" in LOGO|KISI|FIYAT|HABER|SABIT) ;; KART) [ -f "$F.sade" ] || { echo "KART DUR: yalnız sade_kart.py kartı (yanında .sade işareti yok)"; exit 1; } ;; *) echo "KURAL 213 DUR: GORSEL_TUR=LOGO|KISI|FIYAT|HABER|SABIT|KART ver. KART yalnız sade_kart.py (bilanço, opsiyon, blok)."; exit 1;; esac
 # Kart denetimi (27.11): kart3 taşma/çakışma bulduysa yayınlama
 [ -s "$F.denetim" ] && { echo "KART DENETİM SORUNU -> düzelt, yeniden çiz:"; cat "$F.denetim"; exit 1; }
 MSG="kart $(basename "$F")

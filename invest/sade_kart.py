@@ -60,7 +60,7 @@ def bilanco(t, zaman, satirlar, out, alt):
         y += 250
     d.text((80, H - 90), alt, font=f("r", 28), fill=MUT)
     d.text((W - 80, H - 90), "@eufinans", font=f("r", 28), fill=MUT, anchor="ra")
-    im.save(out, quality=94); return out
+    im.save(out, quality=94); open(out + ".sade", "w").write("sade_kart\n"); return out
 
 def akis(t, etiket, buyuk, alt_baslik, satirlar, out, alt):
     BG, INK, MUT = zemin(t); LINE = MUT
@@ -78,7 +78,7 @@ def akis(t, etiket, buyuk, alt_baslik, satirlar, out, alt):
         d.text((x, y + 85), deg, font=f("b", 52), fill=INK)
     d.text((80, H - 90), alt, font=f("r", 28), fill=MUT)
     d.text((W - 80, H - 90), "@eufinans", font=f("r", 28), fill=MUT, anchor="ra")
-    im.save(out, quality=94); return out
+    im.save(out, quality=94); open(out + ".sade", "w").write("sade_kart\n"); return out
 
 def opsiyon(t, tarih, spot, rows, out):
     """Akış ekranı görünümü: başlık + sütunlu satırlar; en büyük prim üstte ve vurgulu."""
@@ -120,7 +120,7 @@ def opsiyon(t, tarih, spot, rows, out):
         d.text((X[4], cy + 44), f"ask {ask}", font=m(24), fill=M1, anchor="ra")
         y += rh
     d.text((W - 70, H - 90), "@eufinans", font=f("r", 28), fill=MU2, anchor="ra")
-    im.save(out, quality=94); return out
+    im.save(out, quality=94); open(out + ".sade", "w").write("sade_kart\n"); return out
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser(); a.add_argument("tur"); a.add_argument("t"); a.add_argument("arg", nargs="+")
