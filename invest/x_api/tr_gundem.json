@@ -1,72 +1,80 @@
 {
-"zaman": "2026-12-04T14:36:03.478935+00:00",
-"tweet": 20,
+"zaman": "2026-12-04T15:36:25.089807+00:00",
+"tweet": 17,
 "tickerlar": [
 [
-"$NVDA",
-2
+"$SOXL",
+1
+],
+[
+"$AVGO",
+1
+],
+[
+"$UMPAS",
+1
 ]
 ],
 "en_iyi": [
 {
 "hesap": "kursadbucak",
-"begeni": 99,
-"gor": 8944,
+"begeni": 279,
+"gor": 26621,
 "metin": "Bakalım bu akşam ne insider bilgi yumurtladılar bankacılık böyle yerin dibine gidiyor. \nPPK öncesi stopaj indirimi mi gelecek acaba?"
 },
 {
-"hesap": "ibrahim___ethem",
-"begeni": 60,
-"gor": 11619,
-"metin": "Yemediği darbe kalmayan Borsa İstanbul, şimdi de 1 Aralık'ta paylarda devreye giren yukarı yönlü (%5) devre kesiciye alışmaya çalışıyor. Hisselerin işlem süreleri kısalıyor.\n\n*BIST 100'de ilk üç gün 1"
-},
-{
-"hesap": "korkmazali08",
-"begeni": 35,
-"gor": 13162,
-"metin": "🚨🚨🚨\n\n🇺🇸 ABD Kasım ayı istihdam raporu:\n\n• Tarım dışı istihdam: −6 bin (Beklenti: +90 bin)\n\n• İşsizlik oranı: %4,0 (Beklenti: %4,1)\n\n• Ortalama saatlik kazançlar, yıllık: +%3,0 (Beklenti: +%3,0)\n\n• İş "
+"hesap": "aras_024",
+"begeni": 40,
+"gor": 1346,
+"metin": "Motivasyon ❌\nDisiplin ❌\n\nSadece başarıya takıntılı :) https://t.co/6KjRhArGMH"
 },
 {
 "hesap": "ilkerkulaksiz",
 "begeni": 33,
-"gor": 4783,
-"metin": "ABD'de kasımda 6 bin kişilik istihdam kaybı var, beklenti 90 bin artıştı, eylül ve ekim de toplam 78 bin aşağı çekildi.\n\nİşsizlik oranı yüzde 4,0'a inerken istihdamın eksiye geçmesi, sorunun talepten "
+"gor": 5102,
+"metin": "Vakıfbank’tan Fiziki Altın mesajları geliyor, takmışlar yastık altı altınlara.. #altın https://t.co/CsPnyTVRbC"
 },
 {
-"hesap": "korkmazali08",
-"begeni": 33,
-"gor": 5846,
-"metin": "🇺🇸 ABD’de istihdam 6 bin azalırken önceki iki ay toplam 78 bin aşağı revize edildi. İşsizliğin %4’e düşmesine katılımın gerilemesi eşlik ediyor.\n\nTablo, işe alımlarda yavaşlamaya işaret ediyor ve Fed’"
-},
-{
-"hesap": "midasarastirma",
-"begeni": 19,
-"gor": 18127,
-"metin": "Kasım ayı tarım dışı istihdam verisi -6 bin olarak açıklanırken işsizlik oranı %4,0'a geriledi. https://t.co/CgSYg6v7a8"
-},
-{
-"hesap": "korkmazali08",
-"begeni": 17,
-"gor": 2961,
-"metin": "🚨 Trump’tan Nvidia açıklamaları: $NVDA\n\n• “Jensen Huang şirketi yönetmeye devam etmeli. Şahsen onu kaybetmek istemiyorum.”\n\n• “Cumhuriyetçilere, ‘Ne yapmak istiyorsanız yapın’ dedim.”\n\n• “Nvidia’nın b"
-},
-{
-"hesap": "korkmazali08",
-"begeni": 16,
-"gor": 3244,
-"metin": "🚨🚨🚨\n\nSemafor’a göre NVIDIA’nın ($NVDA) üç aylık finansal raporunu (10-Q) SEC’e sunmayı geciktirmesi bekleniyor"
-},
-{
-"hesap": "BloombergHT",
-"begeni": 15,
-"gor": 10006,
-"metin": "ABD'de tarım dışı istihdamda şok düşüş https://t.co/LHCMoWf9ao"
+"hesap": "ilkerkulaksiz",
+"begeni": 29,
+"gor": 5759,
+"metin": "ABD'de tarım dışı istihdam kasımda 6 bin kişi azaldı. Beklenti 90 bin artıştı. Ekim rakamı da aşağı revize edildi. Ücret artışı beklentinin altında kaldı.\n\nAltın veri öncesinde 3.638 dolardaydı. Sabah"
 },
 {
 "hesap": "babafinans",
-"begeni": 13,
-"gor": 3452,
-"metin": "🚨 #SONDAKİKA\n\nABD'DEN GELEN YENİ VERİLERLE ALTIN VE GÜMÜŞ COŞTU!\n\nABD işsizlik oranı beklentilerin altında kalarak %4'e geriledi. Neredeyse son 2 yılın en düşük seviyesi.\n\nBuna rağmen altında GÜNLÜK K"
+"begeni": 11,
+"gor": 2145,
+"metin": "🚨 #SONDAKİKA\n\nNVIDIA'DA TEKRAR BÜYÜK KRİZ VAR, %7 ÇÖKTÜ!\n\n10-Q muhasebe dosyası bugün 17:30'a kadar verilmeliydi! Neden geciktirdikleri BİLİNMİYOR!\n\nBİR ŞEY Mİ GİZLİYORLAR? https://t.co/E8JrYxJcHl"
+},
+{
+"hesap": "BloombergHT",
+"begeni": 10,
+"gor": 7796,
+"metin": "Deutsche Bank/Tarman: 2027’nin en önemli risklerinden biri likidite https://t.co/paSv8MuUU3"
+},
+{
+"hesap": "ilkerkulaksiz",
+"begeni": 9,
+"gor": 1896,
+"metin": "Amerikan tüketicisi, kötü gelen istihdam verisine rağmen aralıkta biraz daha iyimser görünüyor. Michigan tüketici güveni 55,7'ye çıktı, beklenti 53, önceki ay 51,5'ti. Bir yıllık enflasyon beklentisi "
+},
+{
+"hesap": "fbafinance",
+"begeni": 8,
+"gor": 615,
+"metin": "Market long yönlü pozisyonlarımı kapatıp put opsiyon eklediğim seviyeye geldi $SOXL \n\nPlanda değişiklik yok."
+},
+{
+"hesap": "midasarastirma",
+"begeni": 8,
+"gor": 2799,
+"metin": "Petrol fiyatları Tüpraş’ı nasıl etkiliyor?\nMidas Plus YouTube kanalından izleyebilirsiniz. https://t.co/mQyiLre2XT"
+},
+{
+"hesap": "ilkerkulaksiz",
+"begeni": 7,
+"gor": 2824,
+"metin": "Yapay zekâ tarafındaki gelir korkusu bugün Broadcom'a da sıçramış. $AVGO işlem öncesinde anlık yüzde 4'ün üzerinde kayıpla 329 dolar civarında, ağustostaki 427 dolarlık kapanış zirvesinin yaklaşık yüz"
 }
 ]
 }

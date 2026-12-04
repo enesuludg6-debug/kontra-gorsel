@@ -539,3 +539,12 @@ ikinci derece: talkmarkets.com
 - iyimser: @StockSavvyShay (14 GW ~250 milyar $ gelir potansiyeli); kötümser/nötr: crnasia (Helios henüz hacimde sevk edilmedi, hepsi teslimata bağlı), memeburn (kapasite yıllara yayılı, kilometre taşına bağlı)
 ## 04.12 17:55 X-GORUS $GOOGL (TA)
 - iyimser: @Jake__Wujastyk (03.12 'neredeyse en temiz boğa bayrağı', 317 beğeni); nötr: @Mr_Derivatives (hissedar, YouTube TV fiyatından şikâyet); kötümser: yok. Veri Yahoo: 25.11 dip 262,73, 01.12 tepe 301,68, 03.12 dip 288,77, 04.12 ~294.
+
+## 04.12 18:40 OPENAI-WSJ
+- WSJ (03.12 akşam/04.12): OpenAI Kasım sonu yıllık gelir hızı ~50 milyar $, Eylül sonuyla hemen aynı, iç 4Ç hedefinin ~%20 altında; GPT-6.2'ye ılık talep ve Anthropic rekabeti (CNBC 04.12, AA 04.12, Yahoo/Benzinga 04.12). Fiyat Yahoo 18:38 TSİ: $NBIS %-12,9, $CRWV %-13,5, $ORCL %-8,2 (98,8), $NVDA %-8,9, QQQ %-2,5.
+## 04.12 18:40 X-GORUS OpenAI/neocloud
+- kötümser: @wallstengine (AI bulut hisseleri batıyor), JPMorgan analisti 'piyasaya şok' (archyde); nötr: @StockSavvyShay liste; iyimser/karşı: @pdicarlotrader ($NBIS $CRWV $IREN uzun vadeli destek bandında dip arıyor), @garyblack00 (NVDA 10-Q gecikmesini büyük risk görmüyor)
+## 04.12 18:45 ORCL
+- @wallstengine (Markit): $ORCL 5 yıllık CDS 21 bp artışla 385 bp rekor; @wallstengine: hisse 100 $ altı, Aralık 2023'ten beri ilk, Mayıs 2023'ten beri en düşük; Tradeweb: 2036 tahvil getirisi %8,91 rekor. Önceki rekor 356 bp (S&P Global, blockonomi/moneycheck). Yahoo: 98,8 (dün 107,69).
+## 04.12 18:45 X-GORUS $ORCL
+- kötümser: @wallstengine, @DeItaone (tahvil getirisi rekor); iyimser: David Tepper'ın 172 milyon $'lık ORCL alımı (blockonomi, geçen hafta); nötr: yok
