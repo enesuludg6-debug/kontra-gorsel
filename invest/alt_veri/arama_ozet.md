@@ -515,3 +515,10 @@ ikinci derece: talkmarkets.com
 
 ## 04.12 16:50 GEX (UW get_gex_levels oi, 03.12 kapanış, time 21:15Z)
 - SPY: call wall 775, put wall 739, gamma flip 738,62, magnet 700; QQQ: call wall 673, put wall 672, flip 670,34, magnet 672. get_max_pain 04.12 vadesi: SPY 730, QQQ 657. Fiyat Yahoo 16:45: SPY 739,18, QQQ 672,16.
+
+## 04.12 16:55 FED-YON
+- Fed artırım döngüsünde (Eylül 2026'da artırdı, faiz 3,75-4,00, Aralık toplantısı 8-9 Aralık). Rapor öncesi CME FedWatch 9 Aralık çeyrek puan artırım ~%92 (FXEmpire 04.12 13:20 GMT, World Today News 04.12); MarketSpeaker 12:25 UTC: %87,5 25 bp + %12,5 50 bp. İstihdam sonrası güncel olasılık bulunamadı, yazılmadı. YÖN: artırım (indirim değil).
+## 04.12 16:55 NVDA-10Q
+- 10-Q son günü 04.12: SEC 40 gün kuralı çeyrek 25 Ekim bitişli (FourWeekMBA); @wallstengine: NVDA bugün ABD 17:30'a kadar 10-Q vermeli (= 01:30 TSİ). Önceki dokuz raporda 10-Q bilanço günü verilmişti, 17 Kasım'da vermedi, CFO 'önümüzdeki haftalarda' dedi (FourWeekMBA). Kaynak: X tek kaynak (@wallstengine) + FourWeekMBA.
+## 04.12 16:55 X-GORUS $NVDA
+- iyimser: @Jake__Wujastyk (10-Q temiz çıkarsa mini yükseliş); kötümser: @Jake__Wujastyk ('10Q ne kadar gecikirse o kadar şüpheli'), @TheValueist (Senato duruşması eleştirisi); nötr: @PhotonBull 'bakalım nasıl gidecek'
