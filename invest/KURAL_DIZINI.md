@@ -259,3 +259,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 204 BİLANÇO TARAMASI: açıklanmadan +1, +6, +30 dk sonra x_api/bilanco_tara.py; rakamlar X'ten, yorumlar +30'da (SADE 19l).
 - 205 GÜNLÜK TA EN AZ 4: tarama TA havuzu (ta_hesaplar.json, ta_aday.json), kural 201 doğrulamasıyla (SADE 19m).
 - 206 KREDİ BÜTÇESİ: en az 3 ay, günlük tavan 20.000 kredi, tara.py bütçe kontrolü + bakiye kaydı; TA kesin: J_TradezZ, MarketMaestro1, TrendSpider (SADE 19n).
+- 207 TWITTERAPI EKLERİ: yanıt taslakları, TR finans gündemi, trendler, kendi tweet performansı, takipçi takibi; tara.py sonunda ekler.py tur (SADE 19o).

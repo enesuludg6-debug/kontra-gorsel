@@ -75,3 +75,6 @@ try:
     open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} BAKIYE {bk}\n")
     print(f'BAKIYE {bk} kredi | bugün {xapi.bugun_kredi()} | bu hızla ~{int(bk/max(xapi.bugun_kredi(),1))} gün' + ('  !!! 90 GÜN ALTI' if bk / max(xapi.bugun_kredi(), 1) < 90 and now.hour >= 20 else ''))
 except Exception as e: print('bakiye okunamadı', e)
+
+# KURAL 207: ekler (yanıtlar, TR finans, gündem; 12:00 ve 22:00 performans + takipçi)
+import subprocess; subprocess.run([sys.executable, os.path.join(D, 'ekler.py'), 'tur'])
