@@ -555,3 +555,10 @@ ikinci derece: talkmarkets.com
 - XLK 161,75 (dün 167,09, %-3,2), XLP 92,875 (dün 91,70, %+1,3; gün içi 93,745 > 52 hafta zirvesi 93,48), XLV 185,92 (dün 182,52, %+1,9), SPY 731,45 (dün 739,18, %-1,0). XLP opsiyon: boğa primi 3,73 milyon $ vs ayı 2,22 milyon $. Yahoo XLP yüksek 93,75 teyit.
 ## 04.12 19:35 X-GORUS $XLK $XLP
 - kötümser (teknoloji için): @KobeissiLetter (Nasdaq 100 %-2,5, S&P %-1,5), @wallstengine (AI bulut hisseleri batıyor); iyimser (savunma): @Venu_7_ ('kötü habere tepki önemli, stres testi'); nötr: @FL0WG0D ('Santa rally iptal mi')
+
+## 04.12 19:40 GORECELI-GUC (Yahoo, kendi hesabımız, 19:38 TSİ)
+- QQQ 658,28 (%-2,1), düşen EMA21 665,24 ve EMA50 684,52 altında. Dibe yakın ve zayıf: $ORCL 25 günlük dibe %0,3, $MSFT %0,5. Günün en çok düşenleri: $NBIS %-11,4, $CRWV %-11,0, $ORCL %-8,4, $AMD %-8,2, $NVDA %-7,9, $AVGO %-7,7. Güçlü (9/21/50/200 EMA üstü): $CRWD, $NET, $OKTA, $RBRK, $S (%+15,0), $PLTR, $ANET, $TSLA, $CHYM; $META %+1,5 21 EMA üstü.
+## 04.12 19:40 X-GORUS $QQQ $NBIS $CRWV $ORCL $AMD $NVDA $MSFT $CRWD $NET $OKTA $RBRK $S
+- kötümser: @KobeissiLetter (Nasdaq 100 %-2,5), @FL0WG0D ('Santa rally iptal mi'); iyimser: @Venu_7_ (stres testi, liderlik temaları), @sunxliao ($S siber güvenlik ve kuantum teması güçlü), @Mr_Derivatives ($QQQ 'iyi geri çekilme', 2025 benzeri)
+## 04.12 19:42 X-GORUS $NBIS
+- kötümser: @wallstengine (Nebius %-11,2 ve yeni toplu dava), @StockSavvyShay ($NBIS %-13 listesinde); iyimser: @pdicarlotrader (uzun vadeli destek bandında dip arıyor), @ren_stocks (Microsoft NJ gecikmesi iptal değil, enerji kaynağı değişikliği)
