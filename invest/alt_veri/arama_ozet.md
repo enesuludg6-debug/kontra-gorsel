@@ -574,3 +574,17 @@ ikinci derece: talkmarkets.com
 - @wallstengine: BTC 50.000 $ altı, Ağustos 2024'ten beri en düşük, yapay zekanın şifrelemeyi kırabileceği korkusu; yılbaşından %-42, Ekim 2025 rekoru 126.296 $'dan %-60; Kalshi 45 bin altı. @DeItaone: %-6,44 ile 49.357 $. @KobeissiLetter: piyasa değeri 1 trilyon $ altı, kripto toplamı Ekim 2025 zirvesinden %-59. Yahoo: 49.587 (02.12 kapanış 58.868). $MSTR 64,46 (02.12: 84,0).
 ## 04.12 21:40 X-GORUS $BTC
 - kötümser: @wallstengine, @KobeissiLetter, @Mr_Derivatives ('49k geldi, oof'; BTC/QQQ 38 ayın dibi); iyimser/karşı: @sunxliao (aynı PQC korkusu $LAES/$SILC gibi kuantum güvenli şifre hisselerini taşıyor), Michael Saylor kuantum endişesini önceden 'pazarlama' diye küçümsemişti (cointelegraph)
+
+## 04.12 22:45 MSTR-BTC
+- Yahoo 22:40 TSİ: MSTR 64,68 (önceki kapanış 70,96, gün -%8,9), BTC-USD 49.180. The Block 30.11: 852.500 BTC, ortalama maliyet 75.424 $, toplam ~64,3 mlr $. Hesap: 852.500 x 49.180 = ~41,9 mlr $ -> kağıt zarar ~22,4 mlr $ (Kobeissi ~23 mlr diyor, uyumlu). Kobeissi: zirveden -%88.
+
+## 04.12 22:45 X-GORUS $MSTR
+- kötümser: @KobeissiLetter (zarar 23 mlr $'a yaklaştı, zirveden -%88), @Mr_Derivatives (STRC 100 $ sabitinin altında, Terra Luna benzetmesi), @RealSimpleAriel (işaretler vardı)
+- iyimser: @Mr_Derivatives (BTC şu an Strategy maliyetinin %35 altında, ucuz alım)
+
+## 04.12 22:45 TSMC-ARIZONA
+- 24/7 Wall St (webull): Trump 4 Aralık'ta TSMC Phoenix'te yeni fabrika temel atmada; TSMC 5. faz için düğüm/kapasite/maliyet açıklamadı. @wallstengine: Tim Cook, Hock Tan, Cristiano Amon, Lisa Su törende; C.C. Wei "paylaşacak wafer kalmadı" dedi. @StockSavvyShay: Lisa Su Arizona'da üretilen milyonlarca üst seviye EPYC sevk ettiklerini, verim ve kalitenin iyi olduğunu söyledi. Yahoo: TSM 360,9, AMD 455,8, AVGO 318,8.
+
+## 04.12 22:45 X-GORUS $TSM
+- iyimser: @StockSavvyShay (Hock Tan hâlâ daha fazla wafer istiyor, Wei diğer dostlarını hatırlatıyor), @wallstengine (Lisa Su sahneden daha fazla wafer istemeden ayrılamam dedi)
+- kötümser: 24/7 Wall St (yatırım tek yönetimin gümrük politikasına bağlanıyor, 5. faz detaysız)
