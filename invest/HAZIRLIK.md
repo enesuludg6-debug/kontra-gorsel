@@ -10,7 +10,7 @@ Amaç: yeni Claude hesabını devralmaya HAZIR hale getirmek. Bu hesap şimdilik
    - https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=1d (200)
    - https://raw.githubusercontent.com/enesuludg6-debug/kontra-gorsel/main/invest/SADE.md (200)
 3. twitterapi.io anahtarı: `ls ~/.gizli/twitterapi_key`. Yoksa Enes'ten iste, x_api/BAGLANTI.md madde 1'deki gibi yaz. ANAHTAR DEPOYA YAZILMAZ. Test: `python3 -c "import sys;sys.path.insert(0,'invest/x_api');import xapi;print(xapi.bakiye())"`.
-4. Bağlayıcılar: Buffer (list_channels içinde 6af99a1aece6dfde5fd109c7 X kanalı görünmeli; LinkedIn 6b1165f28541f09ecb2f4045'e asla yazılmaz), Unusual Whales (mcp__usual__ get_market_sector_etfs bir kez), Claude in Chrome isteğe bağlı. Bağlı değilse SuggestConnectors ile Enes'e kart.
+4. Bağlayıcılar (zorunlu: Buffer, Unusual Whales, Apify; isteğe bağlı: Alpha Vantage, Claude in Chrome). Buffer (list_channels içinde 6af99a1aece6dfde5fd109c7 X kanalı görünmeli; LinkedIn 6b1165f28541f09ecb2f4045'e asla yazılmaz), Unusual Whales (mcp__usual__ get_market_sector_etfs bir kez), Apify (apify--rag-web-browser araç listesinde), Alpha Vantage (GLOBAL_QUOTE SPY bir kez, isteğe bağlı). Bağlı değilse SuggestConnectors ile Enes'e kart.
 5. Araçlar: `python3 invest/tv_grafik.py SPY --ay 3 --ema 50 --out /tmp/t.jpg` (google-chrome gerekli; yoksa kur), `python3 -c "import kart6"`, matplotlib/PIL.
 6. Kapı: `echo "test" | bash invest/yayin_kontrol.sh HABER A` çalışıyor mu (sonuç DUR olabilir, önemli olan hata vermemesi).
 7. Okuma: invest/SADE.md, invest/KURAL_DIZINI.md son 20 kural (200-217), gorevler/blok.md. Özet çıkarma, yalnız okundu de.
