@@ -255,3 +255,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 199/200 TARAMA SEÇİM KURALLARI + LİSTE YENİLEME (çıkan hesabın yerine yenisi): SADE.md 19g-19h.
 - 201 TARAMADAN TA: doğru bulunan TA tweeti kendi grafiğimizle benzer çizilip atılır, ta_kaynak.jsonl + TA_TARAMA kapısı (SADE 19i).
 - 202 YENİ HESAP KURULUM: her yeni sohbet/hesapta YENI_HESAP_KURULUM.md kontrol listesi, eksik bağlantıları Enes'e tek mesajla iste, bağlıysa sorma.
+- 203 X TEK KAYNAK: liste50/güvenilir hesabın X gönderisinde açıkça yazan rakam tek kaynakla kullanılır (söylenti/çelişki hariç), SADE 19k.
