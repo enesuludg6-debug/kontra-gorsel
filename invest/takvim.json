@@ -34,7 +34,7 @@
   "gece": {
    "kural": "gunluk 00:00",
    "sonraki": "2026-12-05T00:00",
-   "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi"
+   "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz"
   },
   "ne_demistik": {
    "kural": "haftalik 5 19:00",
@@ -54,7 +54,7 @@
   "performans": {
    "kural": "haftalik 6 22:00",
    "sonraki": "2026-12-06T22:00",
-   "ne": "haftalık performans: tür/saat medyan görüntülenme, kitapta ayar önerisi"
+   "ne": "haftalık performans: tür/saat medyan görüntülenme, kitapta ayar önerisi; SONUNDA RÜYA adımı (kitap3/kapi-kayit.md): DONGU 7 günden eskisi arşive, ogrenilen.md doğrula/buda/birleştir"
   },
   "kredi_raporu": {
    "kural": "haftalik 0 10:00",
