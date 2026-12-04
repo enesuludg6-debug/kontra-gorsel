@@ -6,10 +6,11 @@ import sys, json, urllib.request, datetime as dt, matplotlib
 matplotlib.use('Agg'); import matplotlib.pyplot as plt
 V = [('ES=F', 'S&P 500'), ('NQ=F', 'Nasdaq 100'), ('YM=F', 'Dow Jones'), ('RTY=F', 'Russell 2000')]
 def al(t):
-    u = f'https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=1d&interval=5m&includePrePost=true'
+    u = f'https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=1d&interval=1m&includePrePost=true'
     r = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=20))['chart']['result'][0]
     m = r['meta']; c = [x for x in r['indicators']['quote'][0]['close'] if x]
-    return m['regularMarketPrice'], m['chartPreviousClose'], c, m['regularMarketTime']
+    tsl = [t for t, x in zip(r['timestamp'], r['indicators']['quote'][0]['close']) if x]
+    return c[-1], m['chartPreviousClose'], c[::5] if len(c) > 80 else c, tsl[-1]
 def tr(v, n=2): return f"{v:,.{n}f}".replace(',', 'X').replace('.', ',').replace('X', '.')
 def ciz(out):
     BG, INK, MUT, UP, DN, LN = '#0E1117', '#E6E8EB', '#8B93A1', '#21C17A', '#F0524A', '#222833'
