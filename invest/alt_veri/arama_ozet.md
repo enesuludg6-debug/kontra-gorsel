@@ -484,3 +484,7 @@ iyimser: @CitronResearch platform
 kötümser: @SeekingAlpha onceki rehber dususu
 ikinci derece: talkmarkets.com
 - 04.12 10:55 S kapanis 26,58 $ = 52h zirve (fiyat.py Yahoo + UW ohlc gerekirse); faaliyet marji %14 rekor (marketbeat + investing + 03.12 sonuc tweeti)
+
+## 04.12 12:15 OPENAI-GELIR
+- WSJ 04.12 (aktaran: dealroom, officechai, fourweekmba, X: WSJ/Sawyer Merritt/Wall St Engine): OpenAI kasım sonu yıllık gelir hızı ~50 Mr$, iki ay önceyle aynı, iç hedefin ~%20 altı; ~750 Mr$ bilgi işlem taahhüdü (fourweekmba, archyde, X WOLF); 3. çeyrek sonu 130 Mr$+ nakit, reklam 3 Mr$ ARR (Wall St Engine, WOLF/WSJ); 2025 sonu ~20 Mr$ (cryptobriefing), 2,5 katı (officechai).
+- Eski 70 Mr$ rakamı farklı sayım yöntemi (officechai, longbridge, X trending). NQ vadeli fiyat.py -%2,19 (12:15).
