@@ -564,3 +564,8 @@ ikinci derece: talkmarkets.com
 - kötümser: @wallstengine (Nebius %-11,2 ve yeni toplu dava), @StockSavvyShay ($NBIS %-13 listesinde); iyimser: @pdicarlotrader (uzun vadeli destek bandında dip arıyor), @ren_stocks (Microsoft NJ gecikmesi iptal değil, enerji kaynağı değişikliği)
 ## 04.12 19:45 ISM-HIZMET
 - @KobeissiLetter 04.12: ABD ISM hizmet PMI Kasım 55,8 (+1,3 puan), Eylül 2022'den beri en yüksek ikinci okuma, 18. ay üst üste büyüme. Fed yönü: artırım (FED-YON 17:45 satırı, Kalshi %95).
+
+## 04.12 20:40 AKIS $IONQ
+- @FL0WG0D (Bullflow görseli): IONQ 16.07.2027 vadeli 50 call, ~1.080 kontrat ask'tan ort. 6,10, ~660 bin $. UW get_flow_alerts teyit: IONQ270716C00050000, 982 kontrat 6,10 ask tarafı, 599 bin $ (RepeatedHits), hacim 1.181 / OI 190 (yeni pozisyon OI ile yarın teyit), hisse 35,52. Yahoo: IONQ 35,67, hafta başı 26,26. Başabaş 56,10 (~%57 yukarı).
+## 04.12 20:40 X-GORUS $IONQ
+- iyimser: @FL0WG0D (660 bin $ call), @sunxliao (kuantum/PQC teması güçlü), @wallstengine (IBM CEO: kuantum güvenli şifreleme 2 yılda kurumsal teknoloji harcamasının %2'si); kötümser: @DeItaone (Gemini: eliptik eğri kriptografisi kırılmadı)
