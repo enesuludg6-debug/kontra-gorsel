@@ -1045,3 +1045,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 01:30 (04.12) AUTO (BILANCO): g/20261203_2300_path.jpg (rehber blogu, ENES kutusu) - PATH rehber atildi (Q4 502-507 vs 520;6; ARR 2;045-2;050); S rakamlari 2 kaynakla teyit; 1;4B tahvil eski haber (Ekim); hukum PATH karisik; S karisik/puan 2; gorus taslaklari Enes'e Buffer 6b11ea46229a54eca2faed44. Son 3 duzen: KISA, KISA, rehber blogu, ENES kutusu.
 - 01:32 PATH rehber tweeti atildi (6b11ea46), PATH/S gorus taslaklari Enes kutusunda; 10:45 gorusme tweetleri siradaki
 - 10:25 (04.12) BLOK SABAH: Buffer 401 (token gecersiz/suresi dolmus, get_account da 401); 10:30 olaylar tweeti Enes'e taslak gitti, Buffer'a atilamadi; Buffer tweetleri durdu, Enes baglantiyi yenileyene kadar bekle
+- 10:22 (04.12) Buffer yeniden baglandi; GUNUN OLAYLARI 10:30 planlandi Buffer 6b126a158bc82fb2c613761b (gorselsiz)
