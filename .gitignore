@@ -2,3 +2,5 @@ __pycache__/
 invest/.onay/
 invest/g/*.denetim
 invest/alt_veri/.okundu_*
+invest/x_api/takip.json
+invest/x_api/son_tweetler.json

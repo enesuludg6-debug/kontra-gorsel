@@ -250,3 +250,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 
 193 (Enes 04.12 10:44): GÜNLÜK FİKİR TURU günde 4 tur (16:45/19:30/22:00/00:30; Enes 04.12 11:04 taramaların çoğu ABD açılışı 17:30 TSİ sonrası), tüm temel+teknik hesapların son 4 gönderisi (haiku alt ajan, kısa özet), her tur en iyi 1 temel + 1 teknik -> kendi tweetimiz. KOPYA YOK (benzerlik.py TAMAM, hesap adı yok, kendi verimiz), KENDİ GÖRSELİMİZ (teknik: kart6.mum_beyaz gerçek veri; temel: kendi kart). Teknik -> Enes onayı (171). SADE 19-21, X_TAKIP.md.
 195 (Enes 04.12 11:44): VADELİLER TWEETİ hafta içi her gün, 12:10 bloğunun ilk işi (vadeli_panel.py görseli, sebep 1 haber kaynağı). 186 ile kapanan 11:00 zinciri bunu düşürmüştü.
+- 196/197 X OKUMA (twitterapi.io) + İZLENEN HESAP LİSTESİ: SADE.md 19d-19e, x_api/BAGLANTI.md; her yeni sohbette ilk iş anahtar/ağ kontrolü.
