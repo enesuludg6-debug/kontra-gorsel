@@ -84,6 +84,9 @@ def bilanco(d, T, z, tip, gorusme=None):
         ("hazirlik", f"Hazırlık: {T}", t - dt.timedelta(minutes=60), "Kural 16: beklentiler 2 kaynak, CRWV iskeleti, /tmp/hazir_T.py kart, bülten URL'leri"),
         ("yayin", f"Yayın: {T} bilanço", t - dt.timedelta(minutes=2), "Kural 16 + O-011: rakam tweeti tam CRWV formatı, 3-5 dk içinde; Yahoo canlı blog/CNBC yedek"),
         ("analiz", f"Analiz: {T} bilanço", t + dt.timedelta(minutes=15), "Kural 25: kapsamlı analiz tweeti"),
+        ("xtara1", f"X bilanço taraması +1: {T}", t + dt.timedelta(minutes=1), "Kural 204: python3 invest/x_api/bilanco_tara.py T 5 -> X'teki ilk rakamlar (gelir, EPS, rehber), rakam tweeti hemen"),
+        ("xtara6", f"X bilanço taraması +6: {T}", t + dt.timedelta(minutes=6), "Kural 204: bilanco_tara.py T 10 -> rakam teyidi + eksik kalem, gerekiyorsa düzeltme yerine ek tweet"),
+        ("xtara30", f"X bilanço taraması +30: {T}", t + dt.timedelta(minutes=30), "Kural 204: bilanco_tara.py T 35 -> yorum tweetleri (rehber, görüşme, hisse tepkisi), X-GORUS + analiz/yorum tweeti"),
         ("detay", f"Detay: {T}", t + dt.timedelta(minutes=30), "Kural 41: belgeden 2-7 AYRI detay tweeti, BEKLEMEDEN (gece dahil), aralık serbest"),
     ]
     if tip == "acilis_oncesi":
