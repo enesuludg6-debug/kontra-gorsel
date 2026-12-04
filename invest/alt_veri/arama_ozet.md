@@ -550,3 +550,8 @@ ikinci derece: talkmarkets.com
 - kötümser: @wallstengine, @DeItaone (tahvil getirisi rekor); iyimser: David Tepper'ın 172 milyon $'lık ORCL alımı (blockonomi, geçen hafta); nötr: yok
 ## 04.12 19:05 X-GORUS $CHYM (TA, Enes çizimi)
 - iyimser: @Venu_7_ listesinde $CHYM (önderlik temaları); Enes: 34,84 direnci kırıldı. kötümser: yok. Veri Yahoo: Eylül tepesi 35,55 (09.09), 03.12 kapanış 35,51, 04.12 yüksek 36,29 şimdi ~35,1; 20 günlük ort. hacim ~8,8 milyon, 01-03.12 hacim 10-12,6 milyon.
+
+## 04.12 19:35 SEKTOR (UW get_market_sector_etfs, 19:31 TSİ)
+- XLK 161,75 (dün 167,09, %-3,2), XLP 92,875 (dün 91,70, %+1,3; gün içi 93,745 > 52 hafta zirvesi 93,48), XLV 185,92 (dün 182,52, %+1,9), SPY 731,45 (dün 739,18, %-1,0). XLP opsiyon: boğa primi 3,73 milyon $ vs ayı 2,22 milyon $. Yahoo XLP yüksek 93,75 teyit.
+## 04.12 19:35 X-GORUS $XLK $XLP
+- kötümser (teknoloji için): @KobeissiLetter (Nasdaq 100 %-2,5, S&P %-1,5), @wallstengine (AI bulut hisseleri batıyor); iyimser (savunma): @Venu_7_ ('kötü habere tepki önemli, stres testi'); nötr: @FL0WG0D ('Santa rally iptal mi')
