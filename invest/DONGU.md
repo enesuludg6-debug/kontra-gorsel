@@ -1049,3 +1049,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:47 (04.12) AUTO (BILANCO-CAGRI): g/20261203_2300_path.jpg (logo, 2p) - PATH cagri tweeti KANIT Buffer 6b126fdf8bc82fb2c615e846. Son 3 duzen: rehber blogu, ENES kutusu, logo, 2p.
 - 11:20 (04.12) AUTO (BILANCO-CAGRI): g/20261203_2320_s.jpg (logo, 3p) - S cagri tweeti KANIT; 11:20 planli Buffer 6b126fe2d6295805229a4b9d. Son 3 duzen: logo, 2p, logo, 3p.
 - 04.12 11:02 KEYLEVELS: zincir kapalı (186 SADE), içerik 'veri' görevinde; görev yapılmadı, zincir kurulmadı.
+- 04.12 11:12 TEST-SONUC: SKH 000660.KS dal=tuttu (min kapanış 1.053.000, eşik 1.030.000; Yahoo günlük kapanışlar; ikinci kaynak yalnız 30.11/01.12 için, tweet Enes taslağı)

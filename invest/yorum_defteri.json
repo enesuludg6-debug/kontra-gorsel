@@ -61,9 +61,9 @@
   "yorum": "SK Hynix 1,03 milyon won Çarşamba kapanışının altına inmedikçe satış talep sorunu değil",
   "esik": "000660.KS kapanış 1.030.000 won üstünde kalır mı (4.12 kapanışa kadar)",
   "kontrol": "2026-12-04",
-  "sonuc": "",
-  "ne_oldu": "",
-  "sonuc_tarih": ""
+  "sonuc": "tuttu",
+  "ne_oldu": "26.11-04.12 en düşük kapanış 1.053.000 won (26.11), eşik 1.030.000 üstünde",
+  "sonuc_tarih": "2026-12-04"
  },
  {
   "id": "Y-MDB-0212",
