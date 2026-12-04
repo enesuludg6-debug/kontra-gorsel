@@ -3,6 +3,7 @@ Ne zaman: Tweet görseli seçerken ve çizerken: tür->görsel eşleşmesi, logo
 
 ## BÖLÜM 4 — GÖRSEL (onaylı, Enes 04.12 22:22-22:25)
 4.1 GENEL: grafikler dikey (1080x1350, telefon boyu), koyu TradingView tarzı (`tv_grafik.py --dikey`), büyük yazı, önemli seviye sarı etiket. Logolar ŞİRKETİN KENDİ RENKLERİNDE (logo_orj, beyaza boyanmaz), büyük, beyaz zeminde; beyaz zeminde görünmüyorsa siyah zemin. Kendi yazı/rakam kartımız yok; istisna yalnız `sade_kart.py` (bilanço beklentisi, opsiyon akışı, blok işlem).
+4.1-C KART ZEMİNİ (Enes 04.12 23:54): sade_kart kartlarında (bilanço, opsiyon, blok) arka plan şirketin logo rengi (logo_hq/renk.json); renk bilinmiyorsa ya da beyazsa siyah (#111111). Logo zeminde düz tek renk (açık zeminde koyu, koyu zeminde beyaz), beyaz kutu yok; logonun iç boşlukları korunur. Renk yoksa renk.json'a resmi marka rengi eklenir.
 4.1-B VERİ YAZISI YOK (Enes 04.12 23:52): hiçbir görselde veri/kaynak yazısı olmaz ("Veri: ...", "Kaynak: ...", Unusual Whales, Yahoo vb.). Kaynak tweet metninde ya da alt_veri/arama_ozet.md'de kalır. Alt satır yalnız tarih ve @eufinans.
 4.2 TÜR -> GÖRSEL:
 - Şirket haberi (anlaşma, ürün, yönetim, dava): renkli logo.
