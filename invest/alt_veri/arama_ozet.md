@@ -525,3 +525,8 @@ ikinci derece: talkmarkets.com
 
 ## 04.12 17:10 X-GORUS $LAES
 - iyimser: @Volume_Stocks (düşen takoz kırılımı, devasa hacim, kuantum sonrası şifreleme hattı); nötr/teknik: @MarketMaestro1 (4,28 düzeltme bandı ve diyagonal direnç; diyagonal çizgiyi veride doğrulayamadım, kullanmadım); kötümser: yok. Veri (Yahoo): 03.12 günlük 3,95 açılış, 4,29 yüksek, 3,23 düşük, 3,53 kapanış, hacim 186 milyon (Kasım ortalaması ~5,6 milyon); 4,2-4,3 bölgesi haftalık kapanışlarda Ocak 2025 (4,24/4,30) ve Aralık 2025'te (4,24) dönüş yeri.
+
+## 04.12 17:40 NVDA-10Q-GECIKME
+- Semafor (Rohan Goswami, X, kaynaklara dayanarak): NVDA bugün sonu olan 10-Q'yu geciktirmesi bekleniyor, sebep bilinmiyor (Investing.com 09:07 ET, MarketScreener/Reuters 09:09 ET, FourWeekMBA). FourWeekMBA: henüz 12b-25 bildirimi yok, şirket yorum yapmadı. IBTimes: CFO Kress birkaç gün önce dosyalamanın yolunda olduğunu söylemişti. Fiyat Yahoo 17:38 TSİ: 140,28 (önceki kapanış 150,57, %-6,8). 12b-25 ile 10-Q için 5 takvim günü ek süre alınabilir (SEC kuralı, bilgi).
+## 04.12 17:40 X-GORUS $NVDA (gecikme)
+- kötümser: @Jake__Wujastyk ('nothing about this smells right'), @pequityresearch ('bu büyüklükte şirketin gecikmeye bahanesi yok'); nötr: @StockSavvyShay, @DeItaone, @KobeissiLetter haber aktarımı; iyimser: Trump'ın Huang'ı desteklemesi (@KobeissiLetter, @wallstengine) tek olumlu başlık
