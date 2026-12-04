@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EU FİNANS | Enes Uludağ</title>
+<meta name="description" content="ABD borsalarını yakından takip etmek, şirketleri analiz etmek ve yatırım bilgisini geliştirmek isteyenler için özel yatırım topluluğu.">
+<meta property="og:title" content="EU FİNANS | Enes Uludağ">
+<meta property="og:description" content="ABD borsaları için özel yatırım topluluğu. Aylık üyelik 500 TL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0b0d12; --card:#12151c; --line:#232834; --ink:#eef0f4; --mut:#8b93a3; --acc:#5b9dff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:radial-gradient(1200px 600px at 20% -10%, #14213d 0%, var(--bg) 55%); color:var(--ink);
+         font-family:"JetBrains Mono", ui-monospace, monospace; font-size:15px; line-height:1.65; min-height:100vh; }
+  main { max-width:640px; margin:0 auto; padding:56px 22px 72px; }
+  .kicker { font-size:12px; letter-spacing:.28em; color:var(--mut); text-transform:uppercase; }
+  h1 { font-family:"Instrument Serif", serif; font-weight:400; font-size:58px; line-height:1.02; margin:14px 0 4px; }
+  h1 em { color:var(--acc); }
+  .by { font-family:"Instrument Serif", serif; font-style:italic; font-size:24px; color:var(--mut); }
+  hr { border:0; border-top:1px solid var(--line); margin:30px 0; }
+  p.lead { font-family:"Instrument Serif", serif; font-size:23px; line-height:1.4; }
+  .price { display:flex; align-items:baseline; gap:12px; margin:26px 0 6px; }
+  .price b { font-family:"Instrument Serif", serif; font-weight:400; font-size:72px; line-height:1; }
+  .price span { color:var(--mut); }
+  h2 { font-size:12px; letter-spacing:.28em; color:var(--mut); text-transform:uppercase; font-weight:500; margin-bottom:16px; }
+  ol { list-style:none; counter-reset:i; }
+  ol li { counter-increment:i; display:grid; grid-template-columns:38px 1fr; padding:12px 0; border-bottom:1px solid var(--line); }
+  ol li::before { content:counter(i, decimal-leading-zero); color:var(--acc); }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; }
+  .row { display:flex; justify-content:space-between; gap:12px; padding:8px 0; }
+  .row span:first-child { color:var(--mut); }
+  .iban { font-size:16px; letter-spacing:.04em; word-break:break-all; margin:6px 0 14px; }
+  button { font:inherit; background:var(--acc); color:#0b0d12; border:0; border-radius:10px; padding:12px 16px; width:100%; cursor:pointer; font-weight:500; }
+  button.ok { background:#4ade80; }
+  .note { color:var(--mut); font-size:13px; margin-top:14px; }
+  .welcome { font-family:"Instrument Serif", serif; font-size:30px; margin-top:34px; }
+  footer { color:var(--mut); font-size:12px; margin-top:40px; border-top:1px solid var(--line); padding-top:18px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Özel yatırım topluluğu</div>
+  <h1>EU <em>FİNANS</em></h1>
+  <div class="by">Enes Uludağ</div>
+  <hr>
+  <p class="lead">EU FİNANS, ABD borsalarını yakından takip etmek, şirketleri analiz etmek ve yatırım bilgisini geliştirmek isteyenler için oluşturulmuş özel bir yatırım topluluğudur.</p>
+
+  <div class="price"><b>500 TL</b><span>/ aylık üyelik</span></div>
+  <hr>
+
+  <h2>Üyelik kapsamında</h2>
+  <ol>
+    <li>Her piyasa kapanışında güncel portföy paylaşımı.</li>
+    <li>Kendi alım-satım işlemlerimden anlık haberdar olma.</li>
+    <li>Büyük fonların opsiyon işlemleri ve karanlık havuzlardaki yüklü işlemlerin takibi.</li>
+    <li>ABD borsalarında işlem gören şirketlerin teknik ve temel analizleri.</li>
+    <li>Günlük piyasa ve şirket haberlerinin değerlendirilmesi.</li>
+    <li>Özel WhatsApp grubunda bilgi paylaşımı ve üye sorularının yanıtlanması.</li>
+  </ol>
+  <hr>
+
+  <h2>Üyelik ve ödeme</h2>
+  <div class="box">
+    <div class="row"><span>Banka</span><span>Yapı Kredi</span></div>
+    <div class="row"><span>Hesap sahibi</span><span>Enes Uludağ</span></div>
+    <div class="row"><span>Tutar</span><span>500 TL</span></div>
+    <div class="row"><span>IBAN</span></div>
+    <div class="iban" id="iban">TR36 0006 7010 0000 0030 7160 52</div>
+    <button id="kopya">IBAN'ı kopyala</button>
+    <p class="note">Ödeme sonrasında dekontunuzu paylaşmanız yeterlidir. Onay ardından WhatsApp topluluğuna katılımınız sağlanır.</p>
+  </div>
+  <p class="note">Üyelik bedeli, sunulan analiz ve topluluk hizmetleri karşılığındadır. Üyeler adına para yönetimi veya yatırım işlemi yapılmamaktadır.</p>
+
+  <p class="welcome">EU FİNANS ailesine hoş geldiniz.</p>
+  <div class="by">Enes Uludağ</div>
+
+  <footer>Paylaşımlar eğitim ve genel bilgilendirme amaçlıdır. Kişiye özel yatırım danışmanlığı veya getiri garantisi sunulmaz. Yatırımlar risk içerir.</footer>
+</main>
+<script>
+  document.getElementById('kopya').onclick = async function () {
+    var t = 'TR360006701000000030716052', b = this;
+    try { await navigator.clipboard.writeText(t); }
+    catch (e) { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (x) {} a.remove(); }
+    b.textContent = 'Kopyalandı'; b.className = 'ok';
+    setTimeout(function () { b.textContent = "IBAN'ı kopyala"; b.className = ''; }, 2000);
+  };
+</script>
+</body>
+</html>
