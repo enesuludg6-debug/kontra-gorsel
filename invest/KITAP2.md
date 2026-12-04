@@ -23,3 +23,13 @@ Durum: YAZILIYOR. Bitene kadar eski sistem çalışır; bitince tek kaynak bu do
 1.9 ENES ATAR: yanıtlar (taslak sistemden), portföy tweetleri, kendi TradingView TA'sı (kişisel plan: kademe, stop, hedef; işlem fiili yalnız onun elinden), kendi atacağı taslaklar. TASLAK SAYISI VE UZUNLUĞU SINIRSIZ (Enes 22:09 "sınırlama olmasın, uzun veya kısa ne gerekiyorsa"): iyi tartışma/görüş fırsatı çıktıkça gönderilir, kota yok.
 1.10 Model her zaman Opus.
 1.11 Enes'in en son sözü kitabın önündedir; sonra kitap güncellenir.
+
+## BÖLÜM 2 — DOĞRULUK VE KAYNAK (Enes 04.12 22:12 düzeltmeleriyle; 2.1-B ve 2.6 bütçe ayarı onay bekliyor)
+2.1 Her rakam doğrulanır. İzlenen listedeki ya da güvenilir haber hesabındaki X gönderisinde açıkça yazıyorsa tek kaynak yeter.
+2.1-B [ONAY BEKLİYOR] Bilanço rakamı ayrıca şirketin kendi basın bülteniyle karşılaştırılır.
+2.2 Söylenti dili ("reportedly", kaynaksız "sources say") ya da çelişkide 2 kaynak; çelişki sürerse rakam yazılmaz.
+2.3 Kaynak ve rakam tweetten önce `alt_veri/arama_ozet.md`'ye; kapı orada olmayan rakamı durdurur.
+2.4 Kişi/şirket durumu (CEO, anlaşma, ürün) her seferinde bugün kontrol edilir, bellekten yazılmaz.
+2.5 TUTARLILIK: yazmadan önce aynı konuda son 7 günde yazılanlar ve Enes'in düzeltmeleri okunur (DONGU, arama_ozet, enes_duzeltme). Ayrı bağlam dosyası yok (Enes: "2.5 yeter").
+2.6 GÖRÜŞTEN ÖNCE X: görüş içeren tweetten önce o hisse hakkında X'te ne konuşulduğuna bakılır (en az 2 hesap, iyimser + kötümser). Önce o saatin tarama verisi kullanılır (ek kredi yok); yetmezse tek hedefli arama (~300 kredi). Koşul: kredi en az 2 ay rahat yetmeli (bütçe Bölüm 8).
+2.7 Yalnız bildiklerimizi yazarız; tutmayan eski tahminimizden ya da hatamızdan tweette bahsedilmez (Enes 22:12 "sadece bildiklerimiz olsun").
