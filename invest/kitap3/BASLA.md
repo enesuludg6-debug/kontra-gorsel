@@ -34,7 +34,7 @@ Bu dosya her oturumda okunur; ayrıntı ilgili skill dosyasında, yalnız o iş 
 - Açık işler: acik_isler.md (her nabız okur). Öğrenilenler: ogrenilen.md (yalnız rüya adımı yazar).
 - Ham log: DONGU.md (her iş tek satır). Hata: HATA_GUNLUGU.md. Her işten sonra commit + push.
 - Kilit: AKTIF_HESAP.md `AKTIF:` bu hesap değilse hiçbir şey yapılmaz.
-- Nabız adımları: kitap3/NABIZ.md.
+- Nabız adımları: kitap3/NABIZ.md. Sohbet/hesap değişimi: kitap3/DEVRAL.md (Enes "devral <etiket> — anahtar: ..." yazar).
 
 ## 3 hesap (KITAP3)
 - Aktif hesap (AKTIF_HESAP.md): nabız + tüm yayın. Tek yazar.

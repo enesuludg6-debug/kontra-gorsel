@@ -50,6 +50,18 @@ c = Counter(x for r in R for x in r['tik'])
 for r in R:
     r['coklu'] = max([c[x] for x in r['tik']] or [0])
     r['puan'] = round(min(r['hiz'], 5) * 2 + (r['coklu'] >= 2) * 2 + r['rakam'] * 1.5 + bool(r['tik']) * 1, 2)
+# KITAP3: son 6 saatte DONGU'da geçen $TICKER'lar 'ATILDI' işaretlenir, puanı yarıya iner (aynı konuyu iki kez atmayalım)
+try:
+    _dl = open(os.path.join(os.path.dirname(D), 'DONGU.md'), encoding='utf-8').read().splitlines()[-40:]
+    _bug = datetime.now().strftime('(%d.%m)'); _saat = datetime.now().hour
+    _atilan = set()
+    for _l in _dl:
+        _m = re.match(r'- (\d\d):\d\d \((\d\d\.\d\d)\)', _l)
+        if _m and f'({_m.group(2)})' == _bug and (_saat - int(_m.group(1))) % 24 <= 6:
+            _atilan |= set(re.findall(r'\$[A-Z]{1,5}\b', _l.replace('\\$', '$')))
+    for r in R:
+        if set(r['tik']) & _atilan: r['puan'] = round(r['puan'] / 2, 2); r['metin'] = '[ATILDI] ' + r['metin']
+except Exception as _e: print('atilan filtresi okunamadı', _e)
 R.sort(key=lambda r: -r['puan'])
 json.dump(R, open(f'{D}/tarama_son.json', 'w'), ensure_ascii=False)
 open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} tarama {len(R)} tweet ~{kredi} kredi\n")
