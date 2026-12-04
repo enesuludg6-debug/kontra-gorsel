@@ -26,7 +26,7 @@ Her tur ve her görev YALNIZ bunu + örnekleri okur. Ayrıntı lazım olursa KUR
 14. KREDİ: tur başına ≤4 arama, sonuçların yalnız kullanılacak satırı arama_ozet'e; aynı veri iki kez çekilmez; büyük dosya okunmaz, grep'lenir.
 
 ## Zamanlama (187)
-- Günün tek zinciri 'blok' (gorevler/blok.md, 7 uyanış). Her blok o saatin işlerini toplu yapar, tweetleri sonraki saatlere Buffer'da yayar. Alt ajan yalnız bağımsız ağır iş için, model haiku. Sohbet Sonnet'te (03.12'den, 188-B) derin analiz (bilanço yorumu, tez, uzun, sabah portföy) model=opus yardımcıya; rutin işler ana oturumda.
+- Günün tek zinciri 'blok' (gorevler/blok.md, 7 uyanış). Her blok o saatin işlerini toplu yapar, tweetleri sonraki saatlere Buffer'da yayar. Alt ajan yalnız bağımsız ağır iş için, model haiku. Model (kural 212, Enes 04.12 17:05): bütün işler Opus'ta, ana sohbet dahil; 188/188-B iptal, derin analiz için ayrı Opus yardımcısına gerek yok, ana oturum kendisi yapar. Alt ajan gerekirse model=opus.
 
 ## Bağlantılar ve X takibi (192, Enes 04.12 10:33)
 17. X TAKİBİ: favori hesapların (ve akış hesaplarının) son gönderileri Apify ile, HİÇBİR X hesabına girmeden okunur (`X_TAKIP.md`): mcp__Apify__apify--rag-web-browser, path "/search", query {"query": "https://x.com/<KULLANICI>", "maxResults": 1}. Her blokta 2-4 hesap sırayla; aylık 5$ ücretsiz kredi içinde kal. Fikir kendi cümlemizle, 2 kaynakla, hesap adı anılmaz. Enes'in hesabına, ikinci/boş X hesabına ya da tarayıcıda X oturumuna ASLA girilmez (Enes'in eski hesabı bu yüzden kısıtlanmıştı).

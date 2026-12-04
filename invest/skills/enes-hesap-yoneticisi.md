@@ -130,4 +130,4 @@ Her tur ve görev önce TANIM.md + CEKIRDEK.md okur (KURAL_DIZINI ayrıntı arş
 
 - KURAL 187 BLOK (04.12den): tek zincir blok günde 7 uyanış (gorevler/blok.md); tur_basi.sh BLOK=1 SADE modu ~6 KB; eski tur/nöbetçi/sabit zincirler kapalı (alt_veri/kapali.json).
 - 188: 07.12den sohbet Sonnet; derin analiz Agent model=opus yardımcı; 11.12 kıyas.
-- 188-B (03.12 13:30): sohbet Sonnet; derin analiz/bilanço yorumu Agent model=opus yardımcıya, taslak kapıdan geçer.
+- 212 (04.12 17:05): 188/188-B İPTAL, bütün işler Opus, derin analiz ana oturumda.
