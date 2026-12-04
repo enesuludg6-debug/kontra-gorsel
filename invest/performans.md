@@ -467,3 +467,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 04.12 | 00:22 | BILANCO | S Q3 FY27 sonuc | KISA | 6b11dd9625d7cee822b16d7b |
 | 04.12 | 00:22 | BILANCO | PATH Q3 FY27 sonuc | KISA | 6b11dd99e68d7d88b9f3e545 |
 | 04.12 | 01:30 | BILANCO | PATH rehber + S teyit; PATH/S gorus taslaklari Enes'e | rehber blogu, ENES kutusu | 6b11ea46229a54eca2faed44 |
+| 04.12 | 10:47 | BILANCO-CAGRI | PATH gorusme: kur + uzayan satis suresi | logo, 2p | 6b126fdf8bc82fb2c615e846 |

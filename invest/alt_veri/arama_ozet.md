@@ -467,3 +467,20 @@ REHBER-YON $PATH: yillik=asagi (ARR 2,065-2,070 -> 2,045-2,050) ceyrek=altinda (
 - @aleabitoreddit 2s: $TSLA Optimus tedarik darbogazi 2028; 3s: CW lazer kapasitesi panik alimi, $NVDA-$COHR/Lumentum emsali; 9s: PQC (kuantum sonrasi sifreleme) harcamasi one cekildi
 - @Venu_7_ 12s: siber guvenlik guclu grup; 15s: $BE $ENTG $P $HPQ yari iletken/YZ altyapi toparlanma
 - @DSAkdag 16s: $WVE "basliyoruz"
+## 04.12 10:50 CAGRI $PATH (investing.com transkript + marketbeat.com + gurufocus.com ozet)
+- 4. ceyrek rehberi: guclu dolar + buyuk donusum projelerinde uzayan satis suresi (marketbeat + investing transkript); normal otomasyon isi 3-6 ay, buyuk projeler 12 aya kadar (marketbeat + gurufocus/ca.investing); kur etkisi Q4 gelire 13M, ARR'ye 10M (yalniz investing transkript, tweete girmez); brut marj %84 beklentisi (investing transkript)
+## 04.12 10:50 CAGRI $S (gurufocus.com + yahoo finance ozet + biggo transkript + marketbeat.com + talkmarkets.com)
+- Weingarten: NSA'nin sifreleme uyarisindan sonra uc nokta guvenligi platformunun rolu buyudu (biggo + gurufocus); uyariyi tetikleyen sinir otesi YZ modelleri (gurufocus/ca.investing + 03.12 NSA haberimiz); guclu sifreleme agin gorunurlugunu azaltir, uc nokta one cikar (yahoo + gurufocus); buyuk ABD federal kurumu anlasmayi buyuttu, 8 haneli (marketbeat + talkmarkets); YZ guvenligi en hizli buyuyen urun, 3 haneli ARR buyumesi (yalniz marketbeat, tweete girmez)
+## 04.12 10:50 UZMAN-TARAMA $PATH
+transkript: investing.com, gurufocus.com
+manşet: marketbeat.com
+iyimser: @ChrisMMillas buyuk anlasma hatti
+kötümser: @Finsee_main gelir yavaslamasi
+ikinci derece: talkmarkets.com
+## 04.12 10:50 UZMAN-TARAMA $S
+transkript: biggo.com, gurufocus.com
+manşet: marketbeat.com
+iyimser: @CitronResearch platform
+kötümser: @SeekingAlpha onceki rehber dususu
+ikinci derece: talkmarkets.com
+- 04.12 10:55 S kapanis 26,58 $ = 52h zirve (fiyat.py Yahoo + UW ohlc gerekirse); faaliyet marji %14 rekor (marketbeat + investing + 03.12 sonuc tweeti)
