@@ -522,3 +522,6 @@ ikinci derece: talkmarkets.com
 - 10-Q son günü 04.12: SEC 40 gün kuralı çeyrek 25 Ekim bitişli (FourWeekMBA); @wallstengine: NVDA bugün ABD 17:30'a kadar 10-Q vermeli (= 01:30 TSİ). Önceki dokuz raporda 10-Q bilanço günü verilmişti, 17 Kasım'da vermedi, CFO 'önümüzdeki haftalarda' dedi (FourWeekMBA). Kaynak: X tek kaynak (@wallstengine) + FourWeekMBA.
 ## 04.12 16:55 X-GORUS $NVDA
 - iyimser: @Jake__Wujastyk (10-Q temiz çıkarsa mini yükseliş); kötümser: @Jake__Wujastyk ('10Q ne kadar gecikirse o kadar şüpheli'), @TheValueist (Senato duruşması eleştirisi); nötr: @PhotonBull 'bakalım nasıl gidecek'
+
+## 04.12 17:10 X-GORUS $LAES
+- iyimser: @Volume_Stocks (düşen takoz kırılımı, devasa hacim, kuantum sonrası şifreleme hattı); nötr/teknik: @MarketMaestro1 (4,28 düzeltme bandı ve diyagonal direnç; diyagonal çizgiyi veride doğrulayamadım, kullanmadım); kötümser: yok. Veri (Yahoo): 03.12 günlük 3,95 açılış, 4,29 yüksek, 3,23 düşük, 3,53 kapanış, hacim 186 milyon (Kasım ortalaması ~5,6 milyon); 4,2-4,3 bölgesi haftalık kapanışlarda Ocak 2025 (4,24/4,30) ve Aralık 2025'te (4,24) dönüş yeri.
