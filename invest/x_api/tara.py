@@ -1,5 +1,5 @@
 """Saatlik tarama (kural 196/199): liste50 hesaplarının son N saatteki orijinal tweetlerini çeker, puanlar."""
-import json, os, sys, time, re, statistics as st
+import os, json, os, sys, time, re, statistics as st
 from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(__file__)); import xapi
 D = os.path.dirname(__file__)
@@ -53,22 +53,26 @@ print(f'{len(R)} tweet, ~{kredi} kredi, çoklu: {c.most_common(8)}')
 for r in R[:25]:
     print(r['puan'], r['hesap'], r['yas_s'], 's', r['gor'], 'hiz', r['hiz'], r['tik'], '|', r['metin'][:230].replace('\n', ' '))
 
-# KURAL 205: teknik analiz havuzu (grafikli tweetler), ayrı sorgu
-if not xapi.butce_ok(500):
-    print('BUTCE (206): TA sorgusu atlandı'); sys.exit(0)
-TA = json.load(open(f'{D}/ta_hesaplar.json'))
-q = f"({' OR '.join('from:'+n for n in TA)}) since_time:{since} filter:media -filter:replies -filter:retweets"
-d = xapi.get('/twitter/tweet/advanced_search', query=q, queryType='Latest')
-tw = d.get('tweets') or []; kr = max(len(tw), 1) * 15
-TAR = [{'id': t['id'], 'hesap': (t.get('author') or {}).get('userName'), 'begeni': t.get('likeCount'), 'gor': t.get('viewCount'),
-        'tik': sorted(set(re.findall(r'\$[A-Z]{1,5}\b', t.get('text', '')))),
-        'medya': [m.get('media_url_https') for m in ((t.get('extendedEntities') or {}).get('media') or [])],
-        'metin': t.get('text', '')[:400]} for t in tw]
-TAR.sort(key=lambda r: -(r['begeni'] or 0))
-json.dump(TAR, open(f'{D}/ta_aday.json', 'w'), ensure_ascii=False)
-open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} ta {len(TAR)} tweet ~{kr} kredi\n")
-print(f'\nTA ADAY {len(TAR)} (~{kr} kredi)')
-for r in TAR[:10]: print(r['begeni'], r['hesap'], r['tik'], '|', r['metin'][:160].replace('\n', ' '))
+# KURAL 216 (Enes 04.12 19:34 'teknikleri sen bulma, ben atıcam sen yapıcan'): TA taraması kapalı. Açmak için TA_TARA=1.
+if os.environ.get('TA_TARA') == '1':
+    # KURAL 205: teknik analiz havuzu (grafikli tweetler), ayrı sorgu
+    if not xapi.butce_ok(500):
+        print('BUTCE (206): TA sorgusu atlandı'); TA = None
+    TA = json.load(open(f'{D}/ta_hesaplar.json'))
+    q = f"({' OR '.join('from:'+n for n in TA)}) since_time:{since} filter:media -filter:replies -filter:retweets"
+    d = xapi.get('/twitter/tweet/advanced_search', query=q, queryType='Latest')
+    tw = d.get('tweets') or []; kr = max(len(tw), 1) * 15
+    TAR = [{'id': t['id'], 'hesap': (t.get('author') or {}).get('userName'), 'begeni': t.get('likeCount'), 'gor': t.get('viewCount'),
+            'tik': sorted(set(re.findall(r'\$[A-Z]{1,5}\b', t.get('text', '')))),
+            'medya': [m.get('media_url_https') for m in ((t.get('extendedEntities') or {}).get('media') or [])],
+            'metin': t.get('text', '')[:400]} for t in tw]
+    TAR.sort(key=lambda r: -(r['begeni'] or 0))
+    json.dump(TAR, open(f'{D}/ta_aday.json', 'w'), ensure_ascii=False)
+    open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} ta {len(TAR)} tweet ~{kr} kredi\n")
+    print(f'\nTA ADAY {len(TAR)} (~{kr} kredi)')
+    for r in TAR[:10]: print(r['begeni'], r['hesap'], r['tik'], '|', r['metin'][:160].replace('\n', ' '))
+else:
+    print('\nTA taraması kapalı (216): TA fikirlerini Enes gönderir')
 
 try:
     bk = xapi.bakiye(); gun = bk / max(xapi.bugun_kredi(), 1)
