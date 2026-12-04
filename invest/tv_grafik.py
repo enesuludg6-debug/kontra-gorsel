@@ -2,13 +2,13 @@
 Kullanım:
   python3 tv_grafik.py GOOGL --ay 3 --seviye "301.68:Bayrak tepesi" --cizgi 2026-12-01:301.68:2026-12-07:291.2 --ema 20,50 --out g/x.jpg
 """
-import argparse, json, os, subprocess, tempfile, urllib.request, datetime
+import argparse, json, os, subprocess, tempfile, urllib.request, urllib.parse, datetime
 
 D = os.path.dirname(os.path.abspath(__file__))
 
 
 def yahoo(t, rng, iv):
-    u = f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range={rng}&interval={iv}"
+    u = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(t)}?range={rng}&interval={iv}"
     r = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})))["chart"]["result"][0]
     q = r["indicators"]["quote"][0]
     out = []
@@ -48,9 +48,9 @@ const ch=LightweightCharts.createChart(document.getElementById('c'),{width:C.w,h
  crosshair:{mode:0}});
 const s=ch.addCandlestickSeries({upColor:'#26a69a',downColor:'#ef5350',borderVisible:false,wickUpColor:'#26a69a',wickDownColor:'#ef5350'});
 s.setData(C.rows.map(r=>({time:r.time,open:r.open,high:r.high,low:r.low,close:r.close})));
-const v=ch.addHistogramSeries({priceFormat:{type:'volume'},priceScaleId:'v',lastValueVisible:false,priceLineVisible:false});
+if(C.rows.some(r=>r.value>0)){const v=ch.addHistogramSeries({priceFormat:{type:'volume'},priceScaleId:'v',lastValueVisible:false,priceLineVisible:false});
 ch.priceScale('v').applyOptions({scaleMargins:{top:0.82,bottom:0}});
-v.setData(C.rows.map(r=>({time:r.time,value:r.value,color:r.close>=r.open?'rgba(38,166,154,.45)':'rgba(239,83,80,.45)'})));
+v.setData(C.rows.map(r=>({time:r.time,value:r.value,color:r.close>=r.open?'rgba(38,166,154,.45)':'rgba(239,83,80,.45)'})));}
 const renk=['#2962ff','#ff9800','#e91e63'];
 C.ema.forEach((e,i)=>{const l=ch.addLineSeries({color:renk[i%3],lineWidth:2,lastValueVisible:false,priceLineVisible:false});l.setData(e.d);});
 C.lvl.forEach(x=>s.createPriceLine({price:x.p,color:'#f0b90b',lineWidth:2,lineStyle:2,axisLabelVisible:true,title:x.e}));

@@ -5,9 +5,14 @@ BAŞLA: bağlantı kontrolü (SADE 18, kural 192: Buffer/Apify/UW; eksikse bağl
 Kurallar: SADE.md. Yayın yolu: kapı KUTU'su (OTOMATIK/KANIT/KUCUK Buffer, ENES Enes'e + stok).
 
 ## 10:00 SABAH
+- KURAL 217 (Enes 04.12 21:21 'kesinlikle hergün atılsın'): HER GÜN (hafta sonu dahil, istisnasız) 4 sabit tweet, Buffer customScheduled:
+  1) 10:05 "Herkese günaydın" tweeti (kısa, Enes sesi; günün tek bir notu: bugün ne var / dün ne oldu; görsel: günün ana hissesinin logosu ya da piyasa grafiği, yazı kartı yok).
+  2) 10:30 "Bugünün önemli olayları (TSİ)" saat sıralı liste (skill enes-gunun-olaylari). Hafta sonu: hafta sonu haberleri + Pazartesi'den başlayan haftanın ana olayları.
+  3) 10:40 CNN Korku-Açgözlülük endeksi (korku.py + kart_gosterge.py yarım daire gösterge). Hafta sonu son değer (Cuma kapanışı) yazılır, "hafta kapanışı" olarak.
+  4) 10:50 VIX tweeti: `python3 tv_grafik.py ^VIX --ay 6 --ema 50 --baslik "VIX · Korku endeksi" --out g/vix_<GGAA>.jpg` + seviye, günlük değişim, 20 üstü/altı yorumu. Hafta sonu Cuma kapanışı ve haftalık değişim.
+  Bu 4 tweet kapıdan geçer ama hiçbir sebeple atlanmaz; veri alınamazsa son bilinen değerle ve saatiyle yazılır.
 - Sabah kontrolü (gorevler/sabah.md adımları; DONGU'da bugün 'SABAH' satırı varsa atla) + olcum.py ozet/seri/stok/fikir + sektor_akis.py kontrol.
-- Hafta içi: "Bugünün önemli olayları (TSİ)" tweeti hazırla -> Buffer customScheduled 10:30 (günün ilk tweeti, 166).
-- Sal-Cmt: korku endeksi (kart_gosterge) -> Buffer customScheduled 10:40 (yalnız bölge değişimi ya da uç değerde metin uzar; her gün kısa tweet).
+- (Eski hafta içi olaylar / Sal-Cmt korku satırları kural 217 ile HER GÜN oldu, yukarıya bak.)
 - Sabah analizi (gorevler/sabahanaliz.md, 141): rapor Enes'e ~10:20.
 - Enes'e 1 satır: plan + pano.
 - 11.12 (bir kez, 186/187/188): `olcum.py geri 8` + `olcum.py seri` ile 27.11-02.12 (eski sistem) ve 04-10.12 (sade sistem) kıyası: Enes düzeltme/gün, sistem tweeti medyan görüntülenme. Enes'e 2-3 satır: sade sistem kalıcı mı. Model kıyası yok (kural 212: hep Opus).

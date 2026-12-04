@@ -1071,3 +1071,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 19:40 (04.12) X-TARAMA 19:35 + Enes metni: 'stres testi' göreceli güç tweeti kendi verimizle (QQQ EMA21/50 altı, siber güvenlik liderler; shareNow 6b12ec3e, tv_grafik QQQ), ISM hizmet 55,8 kartsız (20:05, 6b12ec5b, Fed yönü artırım). Sonraki tarama 20:35.
 - 20:40 (04.12) X-TARAMA 20:35: $IONQ 50C 07/2027 ~600 bin $ akış (UW teyit, 20:50 Buffer, tv_grafik; günün opsiyon akışı 1/1). IBM PQC yorumu ve Venu biyoteknoloji bir sonraki tura kaldı.
 - 21:21 (04.12) KURAL 206-B: günlük kredi tavanı 30.000.
+- 21:25 (04.12) KURAL 217: her gün 10:05 günaydın, 10:30 olaylar, 10:40 korku-açgözlülük, 10:50 VIX (blok.md 10:00). tv_grafik: ^VIX kodlama, hacimsiz seride hacim gizli.

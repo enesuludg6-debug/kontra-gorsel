@@ -15,6 +15,9 @@ Her tur ve her görev YALNIZ bunu + örnekleri okur. Ayrıntı lazım olursa KUR
 7. ÖNCELİK (seri karnesi, `olcum.py seri`): güçlü türler (tez çözümü, tablo, patlayan tweet uyarlaması, uzun analiz, vadeli, opsiyon akışı) daha çok; zayıflar yalnız uç değerde. Günde: ≥1 opsiyon akışı (kartlı), ≥1 Enes'in favori 4 hesabından temel fikir, 2 uzun, en çok 1 basit mekanizma zinciri, 1 sektör akışı (182), hafta içi 10:30 günün olayları. Haftada: "Ne demiştik, ne oldu" (1 teknik + 1 temel, yalnız tutanlar).
 8. BİLANÇO: öncesinde konsensüs tweeti; sonuçta madde listesi ($T, gelir/EPS vs Bkl., 1-3 kilit kalem, rehber bloğu), dönem "Eylül 2026 çeyreği (mali 2027 2. çeyrek)"; hemen ardından "neden düştü/yükseldi"; acil tweetler arasız.
 
+## Her gün kesin (kural 217)
+- 10:05 günaydın, 10:30 günün önemli olayları, 10:40 Korku-Açgözlülük, 10:50 VIX. Hafta sonu dahil, hiçbir gün atlanmaz (10:00 blok hazırlar).
+
 ## Görsel (kural 213)
 - TA ve fiyat grafiği (kural 214, BÜTÜN HESAPLAR): `python3 tv_grafik.py TICKER --ay 3 --seviye "301.68:Bayrak tepesi" --cizgi 2026-12-01:301.68:2026-12-07:290.2 --ema 20,50 --out g/...jpg` (TradingView görünümü, Lightweight Charts). kart6.mum_beyaz yalnız yedek.
 - TA kaynağı Enes (kural 216): teknik analizi ben aramam; Enes grafik/fikir atar, ben doğrular, tv_grafik ile farklı çerçevede çizer, yazar, Buffer'dan atarım.
