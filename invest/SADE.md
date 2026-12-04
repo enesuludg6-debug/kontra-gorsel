@@ -39,3 +39,5 @@ Her tur ve her görev YALNIZ bunu + örnekleri okur. Ayrıntı lazım olursa KUR
 15. Sabah analizi (10:20): portföy + en iyi 3-4 aday için "ben olsam" notları, temel + Enes'in TA hesapları + UW; teknik analiz görseli yalnız TradingView ekranı.
 16. Raporlama: tweet başına mesaj yok (ENES kutusu hariç); günde sabah 1 satır plan + pano, gece 2 satır özet.
 19b. VADELİLER (195): hafta içi her gün vadeli tweeti, blok 12:10 ilk iş (gorevler/blok.md).
+
+19c. AÇILIŞ ÖNCESİ AKIŞ (Enes 04.12 13:06): ABD açılışına (17:30 TSİ) kadar 30-45 dk'da 1 tweet; taze haber/veri, Buffer customScheduled ile yayılır; zamana duyarlı haberler arka arkaya (kural 03.12).
