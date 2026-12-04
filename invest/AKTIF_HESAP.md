@@ -2,6 +2,7 @@
 
 > KURAL 146 OTURUM KİLİDİ: Bu dosyayı okuyan HER görev önce `python3 invest/oturum.py kontrol <bu sohbetin session_id>` çalıştırır (session_id = sistem hatırlatmasındaki 'Claude-Session: https://claude.ai/code/<session_id>'). DUR derse: hiçbir şey yapma, ZİNCİRİ YENİDEN KURMA, tweet ve push yok, görevi kapat. (Aynı hesapta yeni sohbete geçilince eski sohbet böyle susar.)
 
+KURAL 202 YENİ HESAP/SOHBET: önce invest/YENI_HESAP_KURULUM.md (GitHub, Buffer, Unusual Whales, Apify, Alpha Vantage, twitterapi.io, ağ izinleri, bellek, görevler) kontrol; eksikleri Enes'e tek mesajla, bağlıysa sorma.
 KURAL 196 X OKUMA BAĞLANTISI: yeni sohbet/hesapta bu dosyadan sonra invest/x_api/BAGLANTI.md oku (anahtar dosyası + ağ izni kontrolü, yoksa Enes'e tek satır sor).
 
 AKTIF: F
