@@ -1,17 +1,33 @@
 #!/usr/bin/env python3
-"""Kural 158 (Enes 01.12 19:58 'Takip edilmesi gerekiyor -> bunu çok sık kullanıyorsun'):
-kalıp kapanışlar günde en çok 1 kez. Kontrol: stdin tweet | kaydet: python3 kalip_siklik.py kaydet < tweet"""
+"""TEKRAR VE KALIP KAPISI (KITAP2 Bölüm 3; Enes 04.12 22:17 'sürekli aynı cümle ve kelimeler tekrar edilmemeli').
+Kontrol: stdin tweet | kaydet: python3 kalip_siklik.py kaydet < tweet
+1) Kalıp kapanışlar günde en çok 1 (kural 158).
+2) Görüş işaretleri ('bence', 'bana göre', 'düşünüyorum', 'kanımca', 'bence de'): tweet başına en çok 1; aynı işaret son 3 tweette varsa DUR. Günlük sayı tavanı yok.
+3) Açılış: ilk 3 kelime (rakam/$TICKER hariç) son 20 tweetten biriyle aynıysa DUR.
+4) Tekrar eden 4'lü kelime dizisi (rakam/$TICKER hariç): son 20 tweetin 2+ tanesinde geçtiyse DUR, 1 tanesinde geçtiyse UYARI."""
 import sys, json, re, os, datetime as dt
 D = os.path.dirname(os.path.abspath(__file__)); P = os.path.join(D, "alt_veri", "kalip_log.jsonl")
 KALIP = {"takip edilmesi gerek": r"takip edilmesi gerek", "kendiniz görünüz": r"kendiniz g[öo]r[üu]n[üu]z",
          "bi sakin ya": r"\bbi sakin ya", "tez bozulmadıkça": r"tez bozulmad[ıi]k[çc]a", "fayda var": r"fayda var"}
-t = sys.stdin.read().lower(); bugun = dt.date.today().isoformat()
+GORUS = {"bence": r"\bbence\b", "bana göre": r"\bbana g[öo]re\b", "düşünüyorum": r"d[üu][şs][üu]n[üu]yorum",
+         "kanımca": r"\bkan[ıi]mca\b", "kanaatim": r"\bkanaatim\b"}
+raw = sys.stdin.read(); t = raw.lower(); bugun = dt.date.today().isoformat()
+
+
+def kelimeler(s):
+    s = re.sub(r"\$[a-z]{1,6}\S*", " ", s.lower())
+    return [w for w in re.findall(r"[a-zçğıöşü]+", s) if len(w) > 1]
+
+
+def dortlu(ws): return {" ".join(ws[i:i + 4]) for i in range(len(ws) - 3)}
+
+
 bul = [k for k, r in KALIP.items() if re.search(r, t)]
-BENCE = len(re.findall(r"\bbence\b", t))  # kural 169 (Enes 02.12 12:11 'sürekli bence yazmışsın')
+gorus = [k for k, r in GORUS.items() if re.search(r, t)]
 if sys.argv[1:2] == ["kaydet"]:
     with open(P, "a") as f:
         for k in bul: f.write(json.dumps({"g": bugun, "k": k}, ensure_ascii=False) + "\n")
-        f.write(json.dumps({"g": bugun, "k": "_tweet", "bence": BENCE}, ensure_ascii=False) + "\n")
+        f.write(json.dumps({"g": bugun, "k": "_tweet", "bence": int("bence" in gorus), "gorus": gorus, "metin": raw[:600]}, ensure_ascii=False) + "\n")
     sys.exit()
 L = [json.loads(x) for x in open(P)] if os.path.exists(P) else []
 hata = 0
@@ -19,8 +35,21 @@ for k in bul:
     if any(x["g"] == bugun and x["k"] == k for x in L):
         print(f"KALIP SIKLIK İHLALİ (158): '{k}' bugün zaten kullanıldı. Kapanışı somut görüş/seviye ile bitir."); hata = 1
 TW = [x for x in L if x["k"] == "_tweet"]
-if BENCE > 1: print("BENCE İHLALİ (169): tweette birden fazla 'bence'."); hata = 1
-if BENCE:
-    if sum(1 for x in TW if x["g"] == bugun and x.get("bence")) >= 3: print("BENCE İHLALİ (169): bugün 3 tweette 'bence' kullanıldı (tavan). Hükmü işaretsiz yaz: 'Hissenin önündeki risk bu.'"); hata = 1
-    if any(x.get("bence") for x in TW[-3:]): print("BENCE İHLALİ (169): son 3 tweetten birinde 'bence' var. Hükmü doğrudan yaz ya da 'bana göre / düşünüyorum' gibi başka biçim kullan."); hata = 1
+if len(gorus) > 1 or len(re.findall(GORUS["bence"], t)) > 1:
+    print(f"GÖRÜŞ İŞARETİ: tweette birden fazla görüş işareti {gorus}; hükmü işaretsiz yaz."); hata = 1
+for g in gorus:
+    if any(g in (x.get("gorus") or (["bence"] if x.get("bence") else [])) for x in TW[-3:]):
+        print(f"TEKRAR: '{g}' son 3 tweetten birinde var. Başka biçim kullan ya da hükmü işaretsiz yaz."); hata = 1
+son = [x for x in TW if x.get("metin")][-20:]
+ws = kelimeler(raw)
+if len(ws) >= 3:
+    ac = " ".join(ws[:3])
+    if any(" ".join(kelimeler(x["metin"])[:3]) == ac for x in son):
+        print(f"TEKRAR: açılış '{ac}' son 20 tweetten birinde aynı. Başka bir girişle başla."); hata = 1
+d4 = dortlu(ws); say = {}
+for x in son:
+    for q in d4 & dortlu(kelimeler(x["metin"])): say[q] = say.get(q, 0) + 1
+for q, n in sorted(say.items(), key=lambda z: -z[1]):
+    if n >= 2: print(f"TEKRAR: '{q}' son 20 tweetin {n} tanesinde geçti. Farklı söyle."); hata = 1
+    else: print(f"TEKRAR UYARI: '{q}' son 20 tweetin birinde geçti.")
 print("KALIP SIKLIK TAMAM" if not hata else "KALIP SIKLIK DUR"); sys.exit(hata)
