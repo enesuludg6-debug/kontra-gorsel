@@ -507,3 +507,8 @@ ikinci derece: talkmarkets.com
 - Kasim tarim disi istihdam -6 bin (bkl +90 bin), ekim +144 bin (önceki +165 bin), eylül +3 bin (önceki +60 bin), işsizlik %4,0 (bkl %4,1), saatlik kazanç yıllık %3,0 (bkl %3,0), özel sektör +6 bin (bkl +86 bin). Kaynak X (tek kaynak yeterli, kural 203): @DeItaone, @wallstengine, @KobeissiLetter, @StockSavvyShay aynı rakamları verdi; bülten BLS bls.gov.
 ## 04.12 16:40 X-GORUS ISTIHDAM
 - iyimser: @wallstengine/@DeItaone altın kayıplarını daralttı (faiz indirimi beklentisi), kötümser: @KobeissiLetter "ABD ekonomisi beklenmedik biçimde iş kaybetti"; yorumlar veri odaklı
+
+## 04.12 16:45 TTD-YOUTUBE
+- The Information (aktaran Investing.com TR/EN 04.12 16:12): YouTube yöneticileri yayıncı ve reklam teknolojisi şirketleriyle reklam satın alma sistemini dış platformlara açmayı görüşüyor, en erken 2027 1. çeyrek; potansiyel ortaklar $TTD, Yahoo, NBCUniversal. YouTube 2015'ten beri Google Ads Exchange üzerinden satışı bırakmıştı. YouTube Q3 reklam geliri 11,1 milyar $ (+%9, önceki çeyrek +%13, beklenti ~11,4 milyar). Ön piyasa $TTD +%8 (Investing), +%9 (@wallstengine); Yahoo canlı fiyat henüz açılış öncesi eski kota, yazılmadı. Kaynak X + 2 haber.
+## 04.12 16:45 X-GORUS $TTD
+- iyimser: @StockSavvyShay (YouTube'un ~45 milyar $ reklam harcamasının %5'i, %20 komisyonla $TTD'ye büyük gelir demek); kötümser/nötr: @Mr_Derivatives ($GOOGL hissedarı olarak kararsız, YouTube TV geçmişine gönderme); sonuç: haber henüz görüşme aşamasında, imza yok
