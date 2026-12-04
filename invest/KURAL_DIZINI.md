@@ -253,3 +253,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 196/197 X OKUMA (twitterapi.io) + İZLENEN HESAP LİSTESİ: SADE.md 19d-19e, x_api/BAGLANTI.md; her yeni sohbette ilk iş anahtar/ağ kontrolü.
 - 198 GÜNLÜK TWEET 30-50 (Enes 04.12 15:18): SADE.md 19f, yonetici_plan.py hedef 30-50.
 - 199/200 TARAMA SEÇİM KURALLARI + LİSTE YENİLEME (çıkan hesabın yerine yenisi): SADE.md 19g-19h.
+- 201 TARAMADAN TA: doğru bulunan TA tweeti kendi grafiğimizle benzer çizilip atılır, ta_kaynak.jsonl + TA_TARAMA kapısı (SADE 19i).
