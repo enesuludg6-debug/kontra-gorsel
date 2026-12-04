@@ -1047,3 +1047,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:25 (04.12) BLOK SABAH: Buffer 401 (token gecersiz/suresi dolmus, get_account da 401); 10:30 olaylar tweeti Enes'e taslak gitti, Buffer'a atilamadi; Buffer tweetleri durdu, Enes baglantiyi yenileyene kadar bekle
 - 10:22 (04.12) Buffer yeniden baglandi; GUNUN OLAYLARI 10:30 planlandi Buffer 6b126a158bc82fb2c613761b (gorselsiz)
 - 10:47 (04.12) AUTO (BILANCO-CAGRI): g/20261203_2300_path.jpg (logo, 2p) - PATH cagri tweeti KANIT Buffer 6b126fdf8bc82fb2c615e846. Son 3 duzen: rehber blogu, ENES kutusu, logo, 2p.
+- 11:20 (04.12) AUTO (BILANCO-CAGRI): g/20261203_2320_s.jpg (logo, 3p) - S cagri tweeti KANIT; 11:20 planli Buffer 6b126fe2d6295805229a4b9d. Son 3 duzen: logo, 2p, logo, 3p.
