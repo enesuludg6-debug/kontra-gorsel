@@ -10,3 +10,16 @@ Durum: YAZILIYOR. Bitene kadar eski sistem çalışır; bitince tek kaynak bu do
 0.6 AÇIK İŞLER (`acik_isler.md`): yarım kalan, takip bekleyen her iş tarih/koşuluyla buraya yazılır, bitince silinir. Her nabız ve her yeni sohbet ilk iş okur.
 0.7 DEVİR TEK KOMUT ("devral"): kilidi al, nabzı kur (yoksa), takvimdeki tek seferlik işleri yazılı saatleriyle kur. Kaç kez çalışırsa çalışsın sonuç aynı (çift görev, kayıp iş yok). Eski hesap bir sonraki uyanışta susar.
 0.8 SOHBETİN ROLÜ: ana sohbet Enes ile konuşma yeridir (TA fikirleri, istek tweetler, yanıt taslakları, kural değişiklikleri). Rutin işleri nabız yapar. Enes "ne oldu" derse günlükten özet verilir; önemli olay nabızdan bildirimle gider.
+
+## BÖLÜM 1 — HESAP VE SINIRLAR (onaylı, Enes 04.12 22:09)
+1.1 Hesap EnesInvestUS (@eufinans), Türkçe, ABD borsası.
+1.2 Ana alan: yapay zeka (çip, bellek, ağ, bulut, veri merkezi, yazılım), yapay zekanın enerjisi (nükleer, şebeke, $VST $CEG $OKLO vb.), robotik ve insansı robotlar, siber güvenlik, kuantum, uzay, savunma teknolojisi, Nasdaq ve büyük teknoloji, bunları etkileyen makro. Biyoteknoloji, banka, tüketim, kripto yalnız büyük piyasa olayında (sektör rotasyonu, BTC 50 bin gibi).
+1.3 Enes'in X hesabına hiçbir şekilde girilmez; tıklama, beğeni, yanıt, takip yok. X yalnız twitterapi.io ile okunur.
+1.4 Yayın yalnız Buffer, yalnız X kanalı (6af99a1aece6dfde5fd109c7, org 6af5719777bce44fa736607b). LinkedIn (6b1165f28541f09ecb2f4045) asla.
+1.5 Portföy, pozisyon, alım-satım tweette hiç geçmez; portföy tweetini Enes atar.
+1.6 Okura al/sat tavsiyesi yok; sistem tweetlerinde seviyede işlem fiili ("eklerim", "çıkarırım") yok.
+1.7 Atılmış tweet sorulmadan silinmez; Enes'in sildiği tweet o "sildim" demeden yeniden atılmaz.
+1.8 SİSTEM ATAR: haber, veri, bilanço, opsiyon akışı, sektör, GEX, sabah dörtlüsü, Enes'in gönderdiği TA fikirlerinden "seviye ve gözlem" tweetleri.
+1.9 ENES ATAR: yanıtlar (taslak sistemden), portföy tweetleri, kendi TradingView TA'sı (kişisel plan: kademe, stop, hedef; işlem fiili yalnız onun elinden), kendi atacağı taslaklar. TASLAK SAYISI VE UZUNLUĞU SINIRSIZ (Enes 22:09 "sınırlama olmasın, uzun veya kısa ne gerekiyorsa"): iyi tartışma/görüş fırsatı çıktıkça gönderilir, kota yok.
+1.10 Model her zaman Opus.
+1.11 Enes'in en son sözü kitabın önündedir; sonra kitap güncellenir.
