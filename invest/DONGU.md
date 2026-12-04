@@ -1081,3 +1081,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 23:12 (04.12) NABIZ 23:05 (KITAP3 ilk): kilit/kurulum TAMAM, takvim boş. Tarama: $NVDA 7,7 mn $ Haziran 2027 145C akış (UW doğrulandı; X'teki 33 mn $ Şubat 150C doğrulanamadı, kullanılmadı) 23:25 6b131d7f. Kuantum/OpenAI P=BQP haberi doğrulanmamış söylenti, atlandı. Ağ sırrı testi: Yahoo+push TAMAM, twitterapi 403 (sır başlığa eklenmiyor); Enes'e ortam değişkeni yolu önerildi. ~645 kredi.
 - 23:20 (04.12) KITAP3: DEVRAL.md + devral.sh (tek mesajla sohbet/hesap geçişi), tara.py son 6 saatte atılan $TICKER'ları [ATILDI] işaretleyip puanı yarılıyor.
 - 23:34 (04.12) DEVRAL: AKTIF=G, oturum session_01BnXvKRFNJPDLebxWgRP1Lh
+- 23:41 (04.12) KREDİ KONTROL (G): bütçe 2 aya göre ayarlı (HEDEF_BITIS 2027-02-02, günlük ~31.500, bugün ~10.300). tara.py bütçe-dur satırı olmayan GUNLUK_TAVAN'a bakıyordu, gunluk_butce() yapıldı.

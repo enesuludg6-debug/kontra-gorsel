@@ -19,7 +19,7 @@ _tsi = (datetime.now(timezone.utc).hour + 3) % 24
 if 10 <= _tsi <= 16 and _tsi % 2 == 1 and os.environ.get('ZORLA') != '1':
     print(f'SEYREK (206-C): {_tsi}:xx açılış öncesi tek saat, tarama atlandı'); sys.exit(0)
 if not xapi.butce_ok():
-    print(f'BUTCE DUR (206): bugün {xapi.bugun_kredi()} kredi >= {xapi.GUNLUK_TAVAN}; tarama atlandı'); sys.exit(0)
+    print(f'BUTCE DUR (206): bugün {xapi.bugun_kredi()} kredi >= {xapi.gunluk_butce()}; tarama atlandı'); sys.exit(0)
 out, kredi = [], 0
 for g in gruplar:
     q = f"({' OR '.join(g)}) since_time:{since} -filter:replies -filter:retweets"
