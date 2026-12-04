@@ -569,3 +569,8 @@ ikinci derece: talkmarkets.com
 - @FL0WG0D (Bullflow görseli): IONQ 16.07.2027 vadeli 50 call, ~1.080 kontrat ask'tan ort. 6,10, ~660 bin $. UW get_flow_alerts teyit: IONQ270716C00050000, 982 kontrat 6,10 ask tarafı, 599 bin $ (RepeatedHits), hacim 1.181 / OI 190 (yeni pozisyon OI ile yarın teyit), hisse 35,52. Yahoo: IONQ 35,67, hafta başı 26,26. Başabaş 56,10 (~%57 yukarı).
 ## 04.12 20:40 X-GORUS $IONQ
 - iyimser: @FL0WG0D (660 bin $ call), @sunxliao (kuantum/PQC teması güçlü), @wallstengine (IBM CEO: kuantum güvenli şifreleme 2 yılda kurumsal teknoloji harcamasının %2'si); kötümser: @DeItaone (Gemini: eliptik eğri kriptografisi kırılmadı)
+
+## 04.12 21:40 BTC-50K
+- @wallstengine: BTC 50.000 $ altı, Ağustos 2024'ten beri en düşük, yapay zekanın şifrelemeyi kırabileceği korkusu; yılbaşından %-42, Ekim 2025 rekoru 126.296 $'dan %-60; Kalshi 45 bin altı. @DeItaone: %-6,44 ile 49.357 $. @KobeissiLetter: piyasa değeri 1 trilyon $ altı, kripto toplamı Ekim 2025 zirvesinden %-59. Yahoo: 49.587 (02.12 kapanış 58.868). $MSTR 64,46 (02.12: 84,0).
+## 04.12 21:40 X-GORUS $BTC
+- kötümser: @wallstengine, @KobeissiLetter, @Mr_Derivatives ('49k geldi, oof'; BTC/QQQ 38 ayın dibi); iyimser/karşı: @sunxliao (aynı PQC korkusu $LAES/$SILC gibi kuantum güvenli şifre hisselerini taşıyor), Michael Saylor kuantum endişesini önceden 'pazarlama' diye küçümsemişti (cointelegraph)
