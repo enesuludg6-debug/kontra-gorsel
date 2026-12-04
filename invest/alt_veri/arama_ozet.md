@@ -588,3 +588,7 @@ ikinci derece: talkmarkets.com
 ## 04.12 22:45 X-GORUS $TSM
 - iyimser: @StockSavvyShay (Hock Tan hâlâ daha fazla wafer istiyor, Wei diğer dostlarını hatırlatıyor), @wallstengine (Lisa Su sahneden daha fazla wafer istemeden ayrılamam dedi)
 - kötümser: 24/7 Wall St (yatırım tek yönetimin gümrük politikasına bağlanıyor, 5. faz detaysız)
+
+## 04.12 23:10 AKIS $NVDA
+- UW get_flow_alerts 23:02 TSİ: NVDA 17 Haziran 2027 145 dolarlık call, 4.050 kontrat, 19 dolardan, toplam prim 7,7 mn $ (7,63 mn $ satış fiyatından = alıcı agresif), 8 işlem, hisse 138,27. Açık pozisyon 3.071, hacim 4.709.
+- X'teki "$33 mn Şubat 150C" (@MrMikeInvesting) UW'da doğrulanamadı, kullanılmadı.
