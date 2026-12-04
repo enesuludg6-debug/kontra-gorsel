@@ -1,0 +1,90 @@
+{
+ "not": "KITAP2 Bölüm 9. Zamanlar Europe/Istanbul. 'sonraki' yalnız takvim.py bitti/ekle ile değişir; yeni hesap aynen kullanır.",
+ "isler": {
+  "sabah_dortlu": {
+   "kural": "gunluk 10:00",
+   "sonraki": "2026-12-05T10:00",
+   "ne": "10:05 günaydın (görselsiz) hemen; 10:30 olaylar (gorsel_olaylar.py), 10:40 korku-açgözlülük, 10:50 VIX Buffer customScheduled"
+  },
+  "vadeli": {
+   "kural": "haftaici 12:00",
+   "sonraki": "2026-12-07T12:00",
+   "ne": "12:10 vadeliler tweeti, o anın verisi (vadeli_panel.py)"
+  },
+  "gex": {
+   "kural": "haftaici 16:00",
+   "sonraki": "2026-12-07T16:00",
+   "ne": "GEX + max pain (UW), Buffer ~17:00"
+  },
+  "acilis_notu": {
+   "kural": "haftaici 18:00",
+   "sonraki": "2026-12-07T18:00",
+   "ne": "Enes'e 'ben olsam': portföy + en iyi 3-4 aday (açılış+30 dk)"
+  },
+  "sektor": {
+   "kural": "haftaici 20:00",
+   "sonraki": "2026-12-07T20:00",
+   "ne": "UW sektör akışı, en dikkat çekeni 1 tweet; sektor_akis.py kaydet"
+  },
+  "kapanis_notu": {
+   "kural": "haftaici 23:00",
+   "sonraki": "2026-12-07T23:00",
+   "ne": "Enes'e 'ben olsam' (kapanış-30 dk) + açık işlerden kapanış kontrolleri"
+  },
+  "gece": {
+   "kural": "gunluk 00:00",
+   "sonraki": "2026-12-05T00:00",
+   "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi"
+  },
+  "ne_demistik": {
+   "kural": "haftalik 5 19:00",
+   "sonraki": "2026-12-05T19:00",
+   "ne": "Cumartesi 'Ne demiştik, ne oldu' (1 teknik + 1 temel, yalnız tutanlar)"
+  },
+  "haftalik_takvim": {
+   "kural": "haftalik 6 19:00",
+   "sonraki": "2026-12-06T19:00",
+   "ne": "Pazar: önümüzdeki haftanın takvimi tweeti"
+  },
+  "liste_yenileme": {
+   "kural": "haftalik 6 21:00",
+   "sonraki": "2026-12-06T21:00",
+   "ne": "liste50 haftalık ölçüm, zayıf çıkar yenisi girer, Enes'e tek satır"
+  },
+  "performans": {
+   "kural": "haftalik 6 22:00",
+   "sonraki": "2026-12-06T22:00",
+   "ne": "haftalık performans: tür/saat medyan görüntülenme, kitapta ayar önerisi"
+  },
+  "kredi_raporu": {
+   "kural": "haftalik 0 10:00",
+   "sonraki": "2026-12-07T10:00",
+   "ne": "twitterapi bakiyesi kaç gün; 60 gün hedefine göre"
+  },
+  "xlp_ben_demistim": {
+   "kural": "tek",
+   "sonraki": "2026-12-18T20:00",
+   "ne": "sektor_akis.py kontrol: XLP 04.12 kaydı 10 işlem günü sonucu"
+  },
+  "ilk_hafta_degerlendirme": {
+   "kural": "tek",
+   "sonraki": "2026-12-11T22:00",
+   "ne": "yeni sistemin ilk haftası: düzeltme sayısı, medyan görüntülenme, kredi; Enes'e 3 satır"
+  },
+  "13f_serisi": {
+   "kural": "tek",
+   "sonraki": "2027-02-15T09:05",
+   "ne": "çeyreklik 13F serisi başlangıcı"
+  },
+  "test_ndx_27000": {
+   "kural": "tek",
+   "sonraki": "2026-12-05T10:35",
+   "ne": "Sonuç takibi NDX 27.000 (yorumlar.py, is_defteri TEST-NDX-27000): tuttuysa kısa sonuç tweeti, tutmadıysa yalnız iç not"
+  },
+  "test_crwv_tahvil": {
+   "kural": "tek",
+   "sonraki": "2026-12-09T20:10",
+   "ne": "Sonuç takibi CRWV tahvil %16 + CRWV 38,25 (TEST-CRWV-TAHVIL): tuttuysa sonuç tweeti, değilse iç not"
+  }
+ }
+}
