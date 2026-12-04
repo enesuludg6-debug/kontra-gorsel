@@ -17,7 +17,7 @@ Kurallar: SADE.md. Yayın yolu: kapı KUTU'su (OTOMATIK/KANIT/KUCUK Buffer, ENES
 - Tur (gorevler/tur_kisa.md = sade tur, 2-5 arası): son dakika + öncelikli türler; 2-3 tweet, 12:30-14:20 arasına yay.
 
 ## 14:30 TUR
-- X takibi (192): Apify ile 2-4 favori hesap.
+- FİKİR TURU (193, 12:10/14:30/16:45/19:30/22:00): X_TAKIP.md tüm hesaplar haiku alt ajanla, en iyi 1 temel + 1 teknik -> kendi tweetimiz (SADE 19-21).
 - Tur: 2-3 tweet, 14:45-16:30 arasına yay. Opsiyon akışı (≥1/gün) burada ya da 19:30'da.
 
 ## 16:45 GEX + TUR
