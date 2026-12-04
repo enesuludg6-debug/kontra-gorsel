@@ -257,3 +257,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 202 YENİ HESAP KURULUM: her yeni sohbet/hesapta YENI_HESAP_KURULUM.md kontrol listesi, eksik bağlantıları Enes'e tek mesajla iste, bağlıysa sorma.
 - 203 X TEK KAYNAK: liste50/güvenilir hesabın X gönderisinde açıkça yazan rakam tek kaynakla kullanılır (söylenti/çelişki hariç), SADE 19k.
 - 204 BİLANÇO TARAMASI: açıklanmadan +1, +6, +30 dk sonra x_api/bilanco_tara.py; rakamlar X'ten, yorumlar +30'da (SADE 19l).
+- 205 GÜNLÜK TA EN AZ 4: tarama TA havuzu (ta_hesaplar.json, ta_aday.json), kural 201 doğrulamasıyla (SADE 19m).

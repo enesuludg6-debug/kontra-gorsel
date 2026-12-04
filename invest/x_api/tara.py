@@ -50,3 +50,18 @@ open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} tarama {len(R)} tweet 
 print(f'{len(R)} tweet, ~{kredi} kredi, çoklu: {c.most_common(8)}')
 for r in R[:25]:
     print(r['puan'], r['hesap'], r['yas_s'], 's', r['gor'], 'hiz', r['hiz'], r['tik'], '|', r['metin'][:230].replace('\n', ' '))
+
+# KURAL 205: teknik analiz havuzu (grafikli tweetler), ayrı sorgu
+TA = json.load(open(f'{D}/ta_hesaplar.json'))
+q = f"({' OR '.join('from:'+n for n in TA)}) since_time:{since} filter:media -filter:replies -filter:retweets"
+d = xapi.get('/twitter/tweet/advanced_search', query=q, queryType='Latest')
+tw = d.get('tweets') or []; kr = max(len(tw), 1) * 15
+TAR = [{'id': t['id'], 'hesap': (t.get('author') or {}).get('userName'), 'begeni': t.get('likeCount'), 'gor': t.get('viewCount'),
+        'tik': sorted(set(re.findall(r'\$[A-Z]{1,5}\b', t.get('text', '')))),
+        'medya': [m.get('media_url_https') for m in ((t.get('extendedEntities') or {}).get('media') or [])],
+        'metin': t.get('text', '')[:400]} for t in tw]
+TAR.sort(key=lambda r: -(r['begeni'] or 0))
+json.dump(TAR, open(f'{D}/ta_aday.json', 'w'), ensure_ascii=False)
+open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} ta {len(TAR)} tweet ~{kr} kredi\n")
+print(f'\nTA ADAY {len(TAR)} (~{kr} kredi)')
+for r in TAR[:10]: print(r['begeni'], r['hesap'], r['tik'], '|', r['metin'][:160].replace('\n', ' '))
