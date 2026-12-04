@@ -252,3 +252,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 195 (Enes 04.12 11:44): VADELİLER TWEETİ hafta içi her gün, 12:10 bloğunun ilk işi (vadeli_panel.py görseli, sebep 1 haber kaynağı). 186 ile kapanan 11:00 zinciri bunu düşürmüştü.
 - 196/197 X OKUMA (twitterapi.io) + İZLENEN HESAP LİSTESİ: SADE.md 19d-19e, x_api/BAGLANTI.md; her yeni sohbette ilk iş anahtar/ağ kontrolü.
 - 198 GÜNLÜK TWEET 30-50 (Enes 04.12 15:18): SADE.md 19f, yonetici_plan.py hedef 30-50.
+- 199/200 TARAMA SEÇİM KURALLARI + LİSTE YENİLEME (çıkan hesabın yerine yenisi): SADE.md 19g-19h.
