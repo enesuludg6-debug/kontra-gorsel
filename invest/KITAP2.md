@@ -24,9 +24,9 @@ Durum: YAZILIYOR. Bitene kadar eski sistem çalışır; bitince tek kaynak bu do
 1.10 Model her zaman Opus.
 1.11 Enes'in en son sözü kitabın önündedir; sonra kitap güncellenir.
 
-## BÖLÜM 2 — DOĞRULUK VE KAYNAK (Enes 04.12 22:12 düzeltmeleriyle; 2.1-B ve 2.6 bütçe ayarı onay bekliyor)
+## BÖLÜM 2 — DOĞRULUK VE KAYNAK (onaylı, Enes 04.12 22:12-22:15)
 2.1 Her rakam doğrulanır. İzlenen listedeki ya da güvenilir haber hesabındaki X gönderisinde açıkça yazıyorsa tek kaynak yeter.
-2.1-B [ONAY BEKLİYOR] Bilanço rakamı ayrıca şirketin kendi basın bülteniyle karşılaştırılır.
+2.1-B Bilanço rakamı da X'te açıkça yazıyorsa yeter, basın bülteni karşılaştırması zorunlu değil (Enes 22:15).
 2.2 Söylenti dili ("reportedly", kaynaksız "sources say") ya da çelişkide 2 kaynak; çelişki sürerse rakam yazılmaz.
 2.3 Kaynak ve rakam tweetten önce `alt_veri/arama_ozet.md`'ye; kapı orada olmayan rakamı durdurur.
 2.4 Kişi/şirket durumu (CEO, anlaşma, ürün) her seferinde bugün kontrol edilir, bellekten yazılmaz.
