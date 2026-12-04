@@ -18,7 +18,13 @@ if bul and tid:
     except FileNotFoundError:
         ok = False
     if ok:
-        print(f"TA ONAY TAMAM (201: tarama kaynağı {tid} doğrulandı)"); sys.exit(0)
+        # KURAL 215 (Enes 04.12 19:04): kaynağın grafiğinin birebir aynısı çizilmez; çerçeve (aralık/zaman dilimi) farklı olmalı
+        kay = [json.loads(l) for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "x_api/ta_kaynak.jsonl")) if json.loads(l).get("id") == tid][-1]
+        kc, bc = kay.get("kaynak_cerceve"), kay.get("bizim_cerceve")
+        if not kc or not bc or kc.strip().lower() == bc.strip().lower():
+            print(f"TA ONAY DUR (215): ta_kaynak kaydına kaynak_cerceve ve bizim_cerceve yaz, ikisi farklı olsun (örn. kaynak 'günlük 3 ay' -> biz 'haftalık 2 yıl' ya da 'günlük 9 ay'). Birebir kopya grafik yok.")
+            sys.exit(1)
+        print(f"TA ONAY TAMAM (201: tarama kaynağı {tid} doğrulandı; 215: {kc} -> {bc})"); sys.exit(0)
     print(f"TA ONAY DUR (201): {tid} ta_kaynak.jsonl'de dogru=true kayıtlı değil."); sys.exit(1)
 if bul and os.environ.get("ENES_ONAY") != "1":
     print(f"TA ONAY DUR (171): teknik analiz öğesi {bul[:6]} var. Taslak + görseli Enes'e gönder, 'at' demeden atma (onaydan sonra ENES_ONAY=1).")

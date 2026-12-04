@@ -17,6 +17,7 @@ Her tur ve her görev YALNIZ bunu + örnekleri okur. Ayrıntı lazım olursa KUR
 
 ## Görsel (kural 213)
 - TA ve fiyat grafiği (kural 214, BÜTÜN HESAPLAR): `python3 tv_grafik.py TICKER --ay 3 --seviye "301.68:Bayrak tepesi" --cizgi 2026-12-01:301.68:2026-12-07:290.2 --ema 20,50 --out g/...jpg` (TradingView görünümü, Lightweight Charts). kart6.mum_beyaz yalnız yedek.
+- Birebir kopya yok (kural 215, bütün hesaplar): kaynağın grafiğinden çizerken zaman dilimini ya da yakınlığı (ve tercihen göstergeleri) değiştir; ta_kaynak kaydına kaynak_cerceve + bizim_cerceve yaz, aynıysa kapı DUR.
 - Görsel yalnız LOGO, KISI fotoğrafı, FIYAT hareketi grafiği ya da HABER görüntüsü. Kendi yazı/rakam kartımız yok (istisna: bilanço beklenti tablosu, Korku-Açgözlülük göstergesi). Push: `GORSEL_TUR=LOGO bash yayinla_gorsel.sh ...`.
 
 ## Nasıl yazılır
