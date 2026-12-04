@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-03",
+ "tarih": "2026-12-04",
  "hedef": 40,
  "kova": "36+",
  "kova_veri": {
@@ -9,9 +9,9 @@
    "gun": 5
   },
   "13-20": {
-   "tweet_basi_medyan": 562,
-   "gunluk_toplam_medyan": 11189,
-   "gun": 4
+   "tweet_basi_medyan": 444,
+   "gunluk_toplam_medyan": 9438,
+   "gun": 5
   },
   "7-12": {
    "tweet_basi_medyan": 332,
@@ -19,65 +19,60 @@
    "gun": 1
   },
   "21-35": {
-   "tweet_basi_medyan": 439,
-   "gunluk_toplam_medyan": 17217,
-   "gun": 5
-  },
-  "2-6": {
-   "tweet_basi_medyan": 609,
-   "gunluk_toplam_medyan": 1881,
-   "gun": 1
+   "tweet_basi_medyan": 442,
+   "gunluk_toplam_medyan": 18410,
+   "gun": 6
   }
  },
  "en_iyi_saatler": [
   [
    "06-09",
    584,
-   8
+   9
   ],
   [
    "21-24",
-   443,
-   97
-  ],
-  [
-   "12-15",
-   384,
-   94
+   457,
+   103
   ],
   [
    "18-21",
-   381,
-   106
+   404,
+   112
+  ],
+  [
+   "15-18",
+   391,
+   104
   ]
  ],
  "en_zayif_saatler": [
   [
-   "00-03",
-   356,
-   47
+   "09-12",
+   368,
+   60
   ],
   [
-   "09-12",
-   350,
-   56
+   "00-03",
+   363,
+   61
   ]
  ],
  "oncelikli_turler": [
   "UZUN",
   "K111",
   "SONDAKIKA",
-  "DERIN",
+  "SONUC",
   "AKIS",
-  "VADELI"
+  "DERIN"
  ],
  "azalt": [
+  "ENES",
   "13F",
-  "BEKLENTI",
   "CAGRI",
   "DETAY"
  ],
  "alinti": 6,
- "aralik_dk": 40,
+ "aralik_dk": 24,
  "kesif_payi": "%20: her gün en az 1 tweet yeni tür/saat/biçim dener ve konuya [KESIF] yazılır"
 }

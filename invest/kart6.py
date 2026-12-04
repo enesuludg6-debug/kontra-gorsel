@@ -63,7 +63,7 @@ def app_grafik(t, aralik="1G", out=None, ad=None, kaynak="Veri: Yahoo Finance"):
     fig.text(0.06, 0.835, "Fiyat", font=F, fontweight="semibold", fontsize=15, color=INK, va="center")
     bg.plot([0.06, 0.115], [0.818, 0.818], color=INK, lw=2.4)
     bg.plot([0.06, 0.94], [0.816, 0.816], color=HAIR, lw=1)
-    pb = "" if t.startswith("^") else " $"
+    pb = "" if t.startswith("^") else (" ¥" if t.endswith(".T") else " ₩" if t.endswith((".KS", ".KQ")) else " $")  # 04.12: yerel para birimi
     fig.text(0.06, 0.755, f"{_tr(son)}{pb}", font=FD, fontweight="bold", fontsize=56, color=INK, va="center")
     ok = "↗" if deg >= 0 else "↘"; ne = {"1G": "bugün", "1H": "1 hafta", "1A": "1 ay", "3A": "3 ay", "6A": "6 ay", "YB": "yıl başından beri", "1Y": "1 yıl"}[aralik]
     fig.text(0.06, 0.69, f"{ok} {'+' if deg >= 0 else ''}{_tr(deg)}{pb} ({'+' if deg >= 0 else ''}{_tr(yz)}%) {ne}", font=F, fontweight="semibold", fontsize=19, color=renk, va="center")

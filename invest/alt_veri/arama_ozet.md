@@ -488,3 +488,17 @@ ikinci derece: talkmarkets.com
 ## 04.12 12:15 OPENAI-GELIR
 - WSJ 04.12 (aktaran: dealroom, officechai, fourweekmba, X: WSJ/Sawyer Merritt/Wall St Engine): OpenAI kasım sonu yıllık gelir hızı ~50 Mr$, iki ay önceyle aynı, iç hedefin ~%20 altı; ~750 Mr$ bilgi işlem taahhüdü (fourweekmba, archyde, X WOLF); 3. çeyrek sonu 130 Mr$+ nakit, reklam 3 Mr$ ARR (Wall St Engine, WOLF/WSJ); 2025 sonu ~20 Mr$ (cryptobriefing), 2,5 katı (officechai).
 - Eski 70 Mr$ rakamı farklı sayım yöntemi (officechai, longbridge, X trending). NQ vadeli fiyat.py -%2,19 (12:15).
+
+## 04.12 14:40 OPENROUTER-TOKEN
+- OpenRouter ekim 2026 aylık özeti: ekimde 790T token, eylüle göre %37, ocağa göre 25 kat; ajan anahtarları token'ların %76'sı (~600T). Kaynak: openrouter.ai/data/october-2026 (arama sonucu, sayfa tam açılamadı; 2. kaynak cryptobriefing.com openrouter-44x-token-growth-spending-lags: 790T, %37, ~25x).
+- 26 Ekim haftası ~194T token. Kaynaklar: cryptobriefing.com openrouter-10-quadrillion-token-run-rate, fourweekmba.com (Deedy Das grafiği, OpenRouter rankings verisi).
+- NOT: Enes'in yapıştırdığı tweetteki "~5T -> ~250T" tek kaynak, doğrulanmadı, kullanılmadı. Fiyat esnekliği ~5,4'ten ~1'e (cryptobriefing, harcama token'dan yavaş artıyor).
+
+## 04.12 15:35 TARAMA-1 (twitterapi.io, kural 196)
+- AMZN-HBM: Amazon, Trainium4 için Samsung ve SK hynix ile HBM4/HBM4E görüşüyor, anlaşma imzalanmadı; Trainium4 Trainium3'ün 10 katı işlem gücü. Kaynak: KED Global (Korea Economic Daily, Nafea Bshara röportajı), DIGITIMES, gurufocus, world-today-news, chipdispatch. Taramada: StockSavvyShay, LIWEI_TWCapital.
+- KIOXIA: 4 Aralık'ta SEC'e Form F-1 gizli taslak başvurusu (ADS ile ABD listesi), zamanlama/büyüklük belirsiz. Kaynak: Seeking Alpha, TechFlow, Tokenpost. Daha önce: Bloomberg/Reuters ~10 milyar $ ADR, 2027 (TrendForce/Blocks&Files Nasdaq Nisan-Haziran 2027). Geri alım 13,7 milyar $ yalnız Tokenpost -> KULLANILMADI. Taramada: wallstengine.
+- MU-GREV: 4 Aralık Taoyuan sendikası ile arabuluculuk anlaşmasız; başkan Lin Che-jui + sekreter 7 Aralık 10:00'dan itibaren süresiz açlık grevi; sonraki görüşme 18 Aralık. Kaynak: ETtoday, UDN, Mirror Media, Yahoo TW, Newtalk. Arabuluculuk sırası kaynaklarda çelişkili (3./8.) -> sayı kullanılmadı. Taoyuan ağırlıklı DRAM (TrendForce 08.10). Taichung sendikası 21 Ekim'de anlaştı (Focus Taiwan). Taramada: jukan05.
+## 04.12 15:40 X-GORUS $AMZN
+- iyimser: @StockSavvyShay (özel çiplerin büyümesi HBM talebini $NVDA ekosisteminin ötesine taşıyor), @LIWEI_TWCapital (KED haberi, Trainium4 HBM4/HBM4E); kotumser: taramada yok, genel piyasa OpenAI gelir haberiyle yapay zeka satışında (@DeItaone, @garyblack00)
+## 04.12 15:40 X-GORUS $MU
+- kotumser: @jukan05 (Taoyuan arabuluculuğu anlaşmasız, 7 Aralık süresiz açlık grevi); iyimser: @StockSavvyShay HBM talebi genişliyor ($AMZN Trainium4), @LIWEI_TWCapital Çin bellek üreticileri kapasite artırıyor (rekabet, nötr-kötümser); @DeItaone $MU dahil çip hisseleri OpenAI haberiyle düştü
