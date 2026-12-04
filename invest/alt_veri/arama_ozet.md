@@ -548,3 +548,5 @@ ikinci derece: talkmarkets.com
 - @wallstengine (Markit): $ORCL 5 yıllık CDS 21 bp artışla 385 bp rekor; @wallstengine: hisse 100 $ altı, Aralık 2023'ten beri ilk, Mayıs 2023'ten beri en düşük; Tradeweb: 2036 tahvil getirisi %8,91 rekor. Önceki rekor 356 bp (S&P Global, blockonomi/moneycheck). Yahoo: 98,8 (dün 107,69).
 ## 04.12 18:45 X-GORUS $ORCL
 - kötümser: @wallstengine, @DeItaone (tahvil getirisi rekor); iyimser: David Tepper'ın 172 milyon $'lık ORCL alımı (blockonomi, geçen hafta); nötr: yok
+## 04.12 19:05 X-GORUS $CHYM (TA, Enes çizimi)
+- iyimser: @Venu_7_ listesinde $CHYM (önderlik temaları); Enes: 34,84 direnci kırıldı. kötümser: yok. Veri Yahoo: Eylül tepesi 35,55 (09.09), 03.12 kapanış 35,51, 04.12 yüksek 36,29 şimdi ~35,1; 20 günlük ort. hacim ~8,8 milyon, 01-03.12 hacim 10-12,6 milyon.
