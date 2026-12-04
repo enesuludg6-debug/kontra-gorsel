@@ -1073,3 +1073,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 21:21 (04.12) KURAL 206-B: günlük kredi tavanı 30.000.
 - 21:25 (04.12) KURAL 217: her gün 10:05 günaydın, 10:30 olaylar, 10:40 korku-açgözlülük, 10:50 VIX (blok.md 10:00). tv_grafik: ^VIX kodlama, hacimsiz seride hacim gizli.
 - 21:30 (04.12) Yedek hesap G için HAZIRLIK.md yazıldı (çalışmaz, sadece hazırlanır).
+- 22:08 (04.12) KITAP.md taslak v1 (yeni tek kural kitabı) Enes onayına gönderildi; onaydan sonra eski kural dosyaları silinecek.
