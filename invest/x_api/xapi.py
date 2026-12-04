@@ -29,7 +29,7 @@ if __name__ == '__main__':
 
 
 # KURAL 206 KREDİ BÜTÇESİ (Enes 04.12 15:40): kalan kredi EN AZ 3 AY gitmeli.
-GUNLUK_TAVAN = 20000   # ~1,9M kredi / 95 gün
+GUNLUK_TAVAN = 30000   # Enes 04.12 21:20; ~1,9M kredi / ~63 gün
 def bugun_kredi():
     import datetime as _d
     g = _d.datetime.now(_d.timezone.utc).strftime('%Y-%m-%d'); s = 0
