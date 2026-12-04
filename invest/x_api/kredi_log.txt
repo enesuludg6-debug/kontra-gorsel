@@ -33,3 +33,5 @@
 2026-12-04T17:35:55.167729+00:00 BAKIYE 1899589
 2026-12-04T17:35:56.456355+00:00 yanitlar 12 ~180 kredi
 2026-12-04T18:36:14.584949+00:00 tarama 38 tweet ~615 kredi
+arastirma claude ~1425 kredi
+2026-12-04 22:36:07 arastirma claude tweet detay 20x15=300
