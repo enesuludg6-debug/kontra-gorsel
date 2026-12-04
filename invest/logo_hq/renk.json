@@ -386,5 +386,9 @@
  "MRNA": {
   "renk": "#FFFFFF",
   "tur": "png"
+ },
+ "SSNLF": {
+  "renk": "#1428A0",
+  "tur": "svg"
  }
 }
