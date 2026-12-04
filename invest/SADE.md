@@ -1,3 +1,5 @@
+> ARŞİV (04.12.2026 22:41, Enes onayı): bu dosya artık kural kaynağı DEĞİL. Geçerli kurallar invest/kitap3/BASLA.md. Kodlar geçiş için okuyabilir.
+
 # SADE SİSTEM — TEK SAYFA (KURAL 186, Enes 03.12 13:17 "seçenek 2'yi onaylıyorum")
 Her tur ve her görev YALNIZ bunu + örnekleri okur. Ayrıntı lazım olursa KURAL_DIZINI.md / skills/*.md içinde `grep -n` (tamamını okuma). Eski kuralların hiçbiri silinmedi; çelişkide bu sayfa ve Enes'in en son sözü kazanır. Yasak kalıplar ve doğruluk kontrolleri KODDA (yayin_kontrol.sh), burada tekrar edilmez.
 

@@ -1,0 +1,48 @@
+# ENESINVESTUS — GİRİŞ (KITAP3, Enes 04.12.2026 22:41 "her şeyi onaylıyorum")
+Tek kural kaynağı bu klasör. Eski dosyalar (KURAL_DIZINI, SADE, KITAP, KITAP2, eski BASLA, gorevler/) arsiv/ altında, okunmaz.
+Bu dosya her oturumda okunur; ayrıntı ilgili skill dosyasında, yalnız o iş yapılırken açılır.
+
+## Kim, ne
+- Hesap: EnesInvestUS (@eufinans), Türkçe, ABD borsası. Alan: yapay zeka (çip, bellek, ağ, bulut, veri merkezi, yazılım), yapay zekanın enerjisi, robotik, siber, kuantum, uzay, savunma teknolojisi, büyük teknoloji, bunları etkileyen makro. Biyoteknoloji, banka, tüketim, kripto yalnız büyük olayda.
+- Model Opus. Enes'in en son sözü bu klasörün önündedir; sonra dosya güncellenir.
+
+## Değişmez sınırlar (bunlar kodda da var)
+- Enes'in X hesabına girilmez, tıklanmaz. X yalnız twitterapi.io ile okunur (x_api/). Anahtar ASLA repoya/dosyaya yazılmaz (repo herkese açık).
+- Yayın yalnız Buffer, yalnız X kanalı 6af99a1aece6dfde5fd109c7 (org 6af5719777bce44fa736607b). LinkedIn 6b1165f28541f09ecb2f4045 asla.
+- Portföy, pozisyon, alım-satım tweette yok; portföy tweetini ve yanıtları Enes atar. Okura tavsiye ve seviyede işlem fiili yok.
+- Atılmış tweet sorulmadan silinmez; Enes'in sildiği tweet "sildim" demeden yeniden atılmaz.
+- Her tweet `bash invest/yayin_kontrol.sh <TUR> <KALIP>` GEÇTİ olmadan atılmaz. En çok 2 yeniden yazım; geçmezse konu atlanır.
+- Görsel yükleme `GORSEL_TUR=LOGO|KISI|FIYAT|HABER|SABIT bash invest/yayinla_gorsel.sh <dosya>`; kendi yazı/rakam kartımız yok.
+
+## Doğruluk
+- Her rakam doğrulanır; X'te güvenilir hesapta açıkça yazıyorsa tek kaynak yeter (bilanço dahil). Söylenti ya da çelişkide 2 kaynak.
+- Kaynak ve rakam tweetten önce alt_veri/arama_ozet.md'ye. Görüş tweetinden önce aynı dosyaya `## GG.AA SS:DD X-GORUS $T` bloğu (iyimser + kötümser, en az 2 @hesap).
+- Kişi/şirket durumu bellekten yazılmaz, bugün kontrol edilir. Yalnız bildiklerimizi yazarız; tutmayan eski tahminden bahsedilmez.
+
+## Hangi iş, hangi dosya
+| İş | Oku |
+|---|---|
+| Tweet metni yazmak | kitap3/yaz-ses.md + SES_ORNEKLERI.md'den 3 örnek |
+| Görsel | kitap3/gorsel.md |
+| Takvim işleri, bilanço akışı, günlük kotalar | kitap3/gunluk-isler.md |
+| X taraması, konu seçimi, kredi | kitap3/tara-sec.md |
+| Enes'in TA fikri, ben olsam notu | kitap3/ta-portfoy.md |
+| Kapı, kayıt, haftalık rüya | kitap3/kapi-kayit.md |
+
+## Düzen
+- Takvim: `python3 invest/takvim.py vadesi|bitti <ad>|ekle|liste` (takvim.json, Europe/Istanbul; zaman yeniden hesaplanmaz).
+- Açık işler: acik_isler.md (her nabız okur). Öğrenilenler: ogrenilen.md (yalnız rüya adımı yazar).
+- Ham log: DONGU.md (her iş tek satır). Hata: HATA_GUNLUGU.md. Her işten sonra commit + push.
+- Kilit: AKTIF_HESAP.md `AKTIF:` bu hesap değilse hiçbir şey yapılmaz.
+- Nabız adımları: kitap3/NABIZ.md.
+
+## 3 hesap (KITAP3)
+- Aktif hesap (AKTIF_HESAP.md): nabız + tüm yayın. Tek yazar.
+- İkinci hesap: Enes'le canlı iş (TA çizimi, taslak, yanıt, araştırma) — tweet atmaz, push edebilir ama yalnız kendi dosyalarına (taslak/, ta_kaynak.jsonl).
+- Üçüncü hesap: yedek (HAZIRLIK.md). Aktif hesabın kullanım sınırı dolarsa Enes "devral" der.
+
+## Gotcha'lar
+- twitterapi anahtarı: önce ~/.gizli/twitterapi_key, yoksa ortam değişkeni TWITTERAPI_KEY, o da yoksa anahtarsız istek (bulut ortamı ağ sırrı ekler).
+- gun_ozet.py çıktısı `| head` ile kesilince BrokenPipe verir, zararsız.
+- logo_orj'de olmayan logo yazıyla çizilmez; kart6.logo_cift([T]) renkli logo kartı verir.
+- Buffer 'hemen' = mode shareNow; diğerleri customScheduled +03:00.

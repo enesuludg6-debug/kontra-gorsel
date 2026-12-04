@@ -1,12 +1,13 @@
 """twitterapi.io istemcisi. Anahtar ~/.gizli/twitterapi_key (depoya GIRMEZ)."""
 import json, os, sys, time, urllib.request, urllib.parse
-KEY = open(os.path.expanduser('~/.gizli/twitterapi_key')).read().strip()
+_kf = os.path.expanduser('~/.gizli/twitterapi_key')
+KEY = open(_kf).read().strip() if os.path.exists(_kf) else os.environ.get('TWITTERAPI_KEY', '')  # yoksa anahtarsız: bulut ağ sırrı ekler
 BASE = 'https://api.twitterapi.io'
 def get(path, **p):
     u = BASE + path + '?' + urllib.parse.urlencode({k: v for k, v in p.items() if v is not None})
     for i in range(3):
         try:
-            r = urllib.request.Request(u, headers={'x-api-key': KEY})
+            r = urllib.request.Request(u, headers=({'x-api-key': KEY} if KEY else {}))
             return json.load(urllib.request.urlopen(r, timeout=30))
         except Exception as e:
             if i == 2: raise

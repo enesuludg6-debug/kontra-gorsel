@@ -1,3 +1,5 @@
+> ARŞİV (04.12.2026 22:41, Enes onayı): bu dosya artık kural kaynağı DEĞİL. Geçerli kurallar invest/kitap3/BASLA.md. Kodlar geçiş için okuyabilir.
+
 # KURAL DİZİNİ — GÜNCEL, ÇELİŞKİSİZ (sadeleştirme 27.11 19:40, Enes "hepsini yap", kural 101)
 Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'de; tam metinler `KURALLAR_TAM.md` ve `skills/*.md`. Burada her kuralın YALNIZ GÜNCEL hâli var. Ayrıntı gerekirse arşivde ya da skill'de o kuralı grep'le aç. Yeni kural gelince: buraya tek satır, eski hâli varsa burada GÜNCELLE (yan yana iki rakam bırakma), eskisini arşive ekle.
 

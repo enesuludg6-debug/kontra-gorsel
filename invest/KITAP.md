@@ -1,3 +1,5 @@
+> ARŞİV (04.12.2026 22:41, Enes onayı): bu dosya artık kural kaynağı DEĞİL. Geçerli kurallar invest/kitap3/BASLA.md. Kodlar geçiş için okuyabilir.
+
 # ENESINVESTUS KURAL KİTABI (TASLAK v1, 04.12.2026 22:05)
 
 Bu kitap onaylanınca sistemin TEK kural kaynağı olur. KURAL_DIZINI, SADE, TERCIHLER, YONETICI, DEVIR notları ve eski görev dosyaları silinir (Enes 04.12 22:00 "tamamen silinsin"). Çelişkide Enes'in sohbetteki en son sözü kazanır, sonra bu kitap güncellenir.
