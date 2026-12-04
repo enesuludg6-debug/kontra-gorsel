@@ -592,3 +592,6 @@ ikinci derece: talkmarkets.com
 ## 04.12 23:10 AKIS $NVDA
 - UW get_flow_alerts 23:02 TSİ: NVDA 17 Haziran 2027 145 dolarlık call, 4.050 kontrat, 19 dolardan, toplam prim 7,7 mn $ (7,63 mn $ satış fiyatından = alıcı agresif), 8 işlem, hisse 138,27. Açık pozisyon 3.071, hacim 4.709.
 - X'teki "$33 mn Şubat 150C" (@MrMikeInvesting) UW'da doğrulanamadı, kullanılmadı.
+
+## 05.12 01:35 NVDA-10Q-SON-GUN
+- vlsi.kr (EDGAR'ı 04.12 kapanışta kontrol ettiğini yazıyor): 4 Aralık son günü dosyasız geçti, ne 10-Q ne NT 10-Q. Kural 12b-25: NT 10-Q en geç 7 Aralık Pazartesi, 10-Q 9 Aralık'a kadar gelirse zamanında sayılır. Yahoo/Barron's: Semafor'a göre gecikme sebebi bilinmiyor. CFO Dive: Kress 1 Aralık UBS konferansında 'daha fazla özen gerekti' dedi. Bizim sec.gov kontrolümüz yapılamadı (onay bekledi).
