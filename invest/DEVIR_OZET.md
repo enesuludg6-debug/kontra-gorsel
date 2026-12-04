@@ -106,3 +106,5 @@ Her turda tweet isinin YANINDA sunlari da yap:
 - KESİN KURAL 12 (17.11 11:10): 18:00/23:30 teknik kontrollerde ilk mesaj Nasdaq 100 (^NDX) analizi; her hissede endeksle kıyas; özette "Nasdaq durumu".
 
 - KESİN KURAL 13 (17.11 12:45): her ABD işlem günü 10:30 TSİ key levels (S&P 500 + Nasdaq 100, 2 destek 2 direnç, çakışma gerekçesiyle) + günün önemli başlıkları (saat + beklenti) tweeti; her başlığın açıklanma saatine tek seferlik tur, açıklanınca 2 kaynaklı rakam tweeti. Zincir 'Günlük key levels + başlıklar', devirde A5'te kurulur.
+
+> KURAL 192 (04.12): yeni sohbet/hesapta İLK İŞ bağlantı kontrolü: Buffer, Apify, Unusual Whales araçları var ve çalışıyor mu (Buffer get_account, Apify search-actors, UW get_market_state). Yoksa/401 ise RefreshMcpTools + 1 deneme, olmazsa SearchMcpRegistry -> SuggestConnectors ile bağlan kartını Enes'e gönder, Enes bağlasın. X takibi Apify ile girişsiz (X_TAKIP.md); hiçbir X hesabına giriş yok.

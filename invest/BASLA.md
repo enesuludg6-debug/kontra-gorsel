@@ -45,3 +45,5 @@ HESAP=E. Yeni hesaba geçtim. enesuludg6-debug/kontra-gorsel reposunu ekle ve kl
 
 - KURAL 159 (her görev, her hesap): Unusual Whales içeriği ve hisse puanı invest/UW_MENU.md + uw_skor.py'a göre; yasak bölümler (Polymarket, Trump/POTUS, Congress, Crypto, Trading Journal/Portfolios) asla tweet olmaz.
 - KURAL 166 İSTİSNASIZ (Enes 02.12 10:34): 'Bugünün önemli olayları (TSİ)' tweeti ABD borsasının açık olduğu HER hafta içi gün 10:30'da günün ilk tweeti olarak atılır. Her sohbet, her hesap devri, her yeni oturum ve sabah kontrolü 'Sabit: günün olayları 10:30' zincirinin bekleyen görevini kontrol eder; yoksa `python3 invest/sonraki.py olaylar` ile hemen kurar. Zincir koptuysa ve saat 10:30-12:00 arasıysa liste hemen atılır.
+
+> KURAL 192 (04.12): yeni sohbet/hesapta İLK İŞ bağlantı kontrolü: Buffer, Apify, Unusual Whales araçları var ve çalışıyor mu (Buffer get_account, Apify search-actors, UW get_market_state). Yoksa/401 ise RefreshMcpTools + 1 deneme, olmazsa SearchMcpRegistry -> SuggestConnectors ile bağlan kartını Enes'e gönder, Enes bağlasın. X takibi Apify ile girişsiz (X_TAKIP.md); hiçbir X hesabına giriş yok.

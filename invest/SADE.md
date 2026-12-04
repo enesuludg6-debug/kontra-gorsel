@@ -28,6 +28,10 @@ Her tur ve her görev YALNIZ bunu + örnekleri okur. Ayrıntı lazım olursa KUR
 ## Zamanlama (187)
 - Günün tek zinciri 'blok' (gorevler/blok.md, 7 uyanış). Her blok o saatin işlerini toplu yapar, tweetleri sonraki saatlere Buffer'da yayar. Alt ajan yalnız bağımsız ağır iş için, model haiku. Sohbet Sonnet'te (03.12'den, 188-B) derin analiz (bilanço yorumu, tez, uzun, sabah portföy) model=opus yardımcıya; rutin işler ana oturumda.
 
+## Bağlantılar ve X takibi (192, Enes 04.12 10:33)
+17. X TAKİBİ: favori hesapların (ve akış hesaplarının) son gönderileri Apify ile, HİÇBİR X hesabına girmeden okunur (`X_TAKIP.md`): mcp__Apify__apify--rag-web-browser, path "/search", query {"query": "https://x.com/<KULLANICI>", "maxResults": 1}. Her blokta 2-4 hesap sırayla; aylık 5$ ücretsiz kredi içinde kal. Fikir kendi cümlemizle, 2 kaynakla, hesap adı anılmaz. Enes'in hesabına, ikinci/boş X hesabına ya da tarayıcıda X oturumuna ASLA girilmez (Enes'in eski hesabı bu yüzden kısıtlanmıştı).
+18. BAĞLANTI KONTROLÜ (her yeni sohbet, hesap devri ve her blok başı): gerekli bağlayıcılar Buffer, Apify, Unusual Whales (usual). Biri araç listesinde yoksa ya da 401/yetki hatası veriyorsa: bir kez yenile (RefreshMcpTools) ve tekrar dene; yine olmuyorsa SearchMcpRegistry (ör. ["buffer"], ["apify"], ["unusual whales"]) -> SuggestConnectors ile bağlan kartını HEMEN Enes'e gönder + tek satır "X bağlı değil, karttan bağla, sonra yaz". Enes'in kendisi bağlar; bağlanınca işe kaldığı yerden devam. Bağlantı yokken atılamayan zaman tweeti taslak olarak Enes'e gider.
+
 ## Enes'e özel (tweet değil)
 15. Sabah analizi (10:20): portföy + en iyi 3-4 aday için "ben olsam" notları, temel + Enes'in TA hesapları + UW; teknik analiz görseli yalnız TradingView ekranı.
 16. Raporlama: tweet başına mesaj yok (ENES kutusu hariç); günde sabah 1 satır plan + pano, gece 2 satır özet.

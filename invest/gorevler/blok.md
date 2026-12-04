@@ -1,7 +1,7 @@
 # BLOK — GÜNÜN TEK ZİNCİRİ (KURAL 187, 03.12 13:36'dan [189]; Enes 03.12 13:24 "haftalık kredi en az 4-5 gün yetsin, ama en iyi sistem")
 Neden: her uyanış bu sohbetin bütün bağlamını soğuk önbellekle baştan okutur (en pahalı kalem). Eskiden günde ~30 uyanış vardı (13 zincir + 8-10 tur + 4 nöbetçi + işler). Şimdi günde 7 blok + yalnız bilanço gecesi işleri. Her blok o saatin işlerini TOPLU yapar; tweetler Buffer'da önümüzdeki saatlere customScheduled ile yayılır, akış kesilmez.
 
-BAŞLA: `cd invest && BLOK=1 bash tur_basi.sh <HESAP>` (SADE.md + DONGU özeti basar). Sonra saatin bölümünü yap. Bitince `python3 invest/olcum.py ozet` (yalnız 10:00 ve 00:30), commit + push. SONRAKİ BLOK: `python3 invest/sonraki.py blok` -> send_later (aynı ad + bu mesajın aynısı) + `python3 invest/devir.py kaydet`.
+BAŞLA: bağlantı kontrolü (SADE 18, kural 192: Buffer/Apify/UW; eksikse bağlan kartı Enes'e) -> `cd invest && BLOK=1 bash tur_basi.sh <HESAP>` (SADE.md + DONGU özeti basar). Sonra saatin bölümünü yap. Bitince `python3 invest/olcum.py ozet` (yalnız 10:00 ve 00:30), commit + push. SONRAKİ BLOK: `python3 invest/sonraki.py blok` -> send_later (aynı ad + bu mesajın aynısı) + `python3 invest/devir.py kaydet`.
 Kurallar: SADE.md. Yayın yolu: kapı KUTU'su (OTOMATIK/KANIT/KUCUK Buffer, ENES Enes'e + stok).
 
 ## 10:00 SABAH
@@ -17,6 +17,7 @@ Kurallar: SADE.md. Yayın yolu: kapı KUTU'su (OTOMATIK/KANIT/KUCUK Buffer, ENES
 - Tur (gorevler/tur_kisa.md = sade tur, 2-5 arası): son dakika + öncelikli türler; 2-3 tweet, 12:30-14:20 arasına yay.
 
 ## 14:30 TUR
+- X takibi (192): Apify ile 2-4 favori hesap.
 - Tur: 2-3 tweet, 14:45-16:30 arasına yay. Opsiyon akışı (≥1/gün) burada ya da 19:30'da.
 
 ## 16:45 GEX + TUR
