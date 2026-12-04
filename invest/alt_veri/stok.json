@@ -38,5 +38,13 @@
   "eklendi": "2026-12-04T01:17",
   "son": "2026-12-04T11:17",
   "durum": "BEKLIYOR"
+ },
+ {
+  "id": "olaylar_0412",
+  "tur": "GUNUN-OLAYLARI",
+  "ozet": "10:30 olaylar tweeti, Buffer 401 nedeniyle Enes atacak",
+  "eklendi": "2026-12-04T10:01",
+  "son": "2026-12-04T12:01",
+  "durum": "BEKLIYOR"
  }
 ]

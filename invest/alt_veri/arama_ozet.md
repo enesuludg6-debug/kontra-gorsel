@@ -461,3 +461,4 @@ REHBER-YON $PATH: yillik=asagi (ARR 2,065-2,070 -> 2,045-2,050) ceyrek=altinda (
 - iyimser: @ChrisMMillas net yeni ARR hizlaniyor (Eylul); kotumser: @Finsee_main gelir buyumesi yavasliyor; sonuc sonrasi X'te yeni gorus bulunamadi, tarama onceki cagri gorusleriyle sinirli
 ## 04.12 01:25 X-GORUS $S
 - iyimser: @CitronResearch platform donusumu; kotumser: @SeekingAlpha Q1 sonrasi rehber/is cikarma dususu; @StockSavvyShay eski bilanco elestirisi; sonuc sonrasi yeni gorus bulunamadi
+- 04.12 10:20 OLAYLAR: NFP 16:30 TSI Bkl 80-90 bin (UW 80K, TD 90K), onceki 165 bin (UW+TD); issizlik Bkl %4,1 (UW+TD); saatlik kazanc aylik Bkl %0,3 onceki %0,4 (UW+TD); Michigan on okuma 18:00 TSI Bkl 53,8 onceki 51 (UW); Fed karari 09.12 14:00 ET (UW + regardsofwallstreet.com). Bugun buyuk teknoloji bilancosu yok (UW upcoming earnings 04.12 bos)
