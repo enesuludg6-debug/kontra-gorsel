@@ -530,3 +530,10 @@ ikinci derece: talkmarkets.com
 - Semafor (Rohan Goswami, X, kaynaklara dayanarak): NVDA bugün sonu olan 10-Q'yu geciktirmesi bekleniyor, sebep bilinmiyor (Investing.com 09:07 ET, MarketScreener/Reuters 09:09 ET, FourWeekMBA). FourWeekMBA: henüz 12b-25 bildirimi yok, şirket yorum yapmadı. IBTimes: CFO Kress birkaç gün önce dosyalamanın yolunda olduğunu söylemişti. Fiyat Yahoo 17:38 TSİ: 140,28 (önceki kapanış 150,57, %-6,8). 12b-25 ile 10-Q için 5 takvim günü ek süre alınabilir (SEC kuralı, bilgi).
 ## 04.12 17:40 X-GORUS $NVDA (gecikme)
 - kötümser: @Jake__Wujastyk ('nothing about this smells right'), @pequityresearch ('bu büyüklükte şirketin gecikmeye bahanesi yok'); nötr: @StockSavvyShay, @DeItaone, @KobeissiLetter haber aktarımı; iyimser: Trump'ın Huang'ı desteklemesi (@KobeissiLetter, @wallstengine) tek olumlu başlık
+
+## 04.12 17:45 FED-YON
+- İstihdam sonrası: @wallstengine 04.12: Kalshi'de 9 Aralık 25 bp artırım olasılığı %95 (bu yıl 3. negatif istihdama rağmen); çekirdek PCE Ekim %3,3 (Kasım 2023'ten beri en yüksek), manşet PCE %3,8. Kalshi sayfası (önbellek) %91-93. YÖN: artırım. Not: 16:58 tweetimde 'rapor olasılığı düşürür' dedim, düşmedi; bunu düzeltme olarak değil, yeni bilgi olarak yazıyorum.
+## 04.12 17:45 AMD-GW
+- Taahhütler: OpenAI 6 GW (Helios 4Ç 2026'dan), Meta 6 GW (ilk 1 GW bu yıl), Anthropic 2 GW (ilk 1 GW 2027 ilk yarı), toplam ~14 GW; AMD Anthropic'e 5 milyar $'a kadar yatırım (fierce-network, itwire, artificialintelligence-news, memeburn). @StockSavvyShay hesabı: ilk 3 GW ~60 milyar $ potansiyel gelir, 14 GW ~250 milyar $, Helios rakiplerinden ~%50 fazla HBM taşıyor.
+## 04.12 17:45 X-GORUS $AMD
+- iyimser: @StockSavvyShay (14 GW ~250 milyar $ gelir potansiyeli); kötümser/nötr: crnasia (Helios henüz hacimde sevk edilmedi, hepsi teslimata bağlı), memeburn (kapasite yıllara yayılı, kilometre taşına bağlı)
