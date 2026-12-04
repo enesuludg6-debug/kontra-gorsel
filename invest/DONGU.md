@@ -1084,3 +1084,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 23:41 (04.12) KREDİ KONTROL (G): bütçe 2 aya göre ayarlı (HEDEF_BITIS 2027-02-02, günlük ~31.500, bugün ~10.300). tara.py bütçe-dur satırı olmayan GUNLUK_TAVAN'a bakıyordu, gunluk_butce() yapıldı.
 - 23:53 (04.12) GÖRSEL (Enes 23:52): sade_kart.py eklendi (bilanço beklentisi sade, opsiyon akış ekranı kartı, blok işlem kartı). Kural 4.1-B: hiçbir görselde veri/kaynak yazısı yok. gorsel.md 4.2 güncellendi.
 - 23:55 (04.12) GÖRSEL 4.1-C (Enes 23:54): sade_kart zemini şirketin logo rengi, bilinmiyorsa siyah; logo zeminde tek renk.
+- 23:56 (04.12) GÖRSEL KURALLARI toplu (Enes 23:55): gorsel.md yeniden yazıldı (4.1-B veri yazısı yok, 4.1-C zemin logo rengi, 4.1-D sade kart düzeni, 4.2 araç+örnek eşleşmesi), kitap3/ornek/ 13 onaylı örnek, logo_bant.py eklendi, BASLA.md istisna satırı.

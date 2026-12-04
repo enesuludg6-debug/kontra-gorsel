@@ -12,7 +12,7 @@ Bu dosya her oturumda okunur; ayrıntı ilgili skill dosyasında, yalnız o iş 
 - Portföy, pozisyon, alım-satım tweette yok; portföy tweetini ve yanıtları Enes atar. Okura tavsiye ve seviyede işlem fiili yok.
 - Atılmış tweet sorulmadan silinmez; Enes'in sildiği tweet "sildim" demeden yeniden atılmaz.
 - Her tweet `bash invest/yayin_kontrol.sh <TUR> <KALIP>` GEÇTİ olmadan atılmaz. En çok 2 yeniden yazım; geçmezse konu atlanır.
-- Görsel yükleme `GORSEL_TUR=LOGO|KISI|FIYAT|HABER|SABIT bash invest/yayinla_gorsel.sh <dosya>`; kendi yazı/rakam kartımız yok.
+- Görsel yükleme `GORSEL_TUR=LOGO|KISI|FIYAT|HABER|SABIT bash invest/yayinla_gorsel.sh <dosya>`; kendi yazı/rakam kartımız yok (tek istisna sade_kart.py: bilanço beklentisi, opsiyon akışı, blok işlem). Hiçbir görselde veri/kaynak yazısı yok (gorsel.md 4.1-B).
 
 ## Doğruluk
 - Her rakam doğrulanır; X'te güvenilir hesapta açıkça yazıyorsa tek kaynak yeter (bilanço dahil). Söylenti ya da çelişkide 2 kaynak.
