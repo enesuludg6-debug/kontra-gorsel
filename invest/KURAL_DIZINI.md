@@ -261,3 +261,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 206 KREDİ BÜTÇESİ: en az 3 ay, günlük tavan 20.000 kredi, tara.py bütçe kontrolü + bakiye kaydı; TA kesin: J_TradezZ, MarketMaestro1, TrendSpider (SADE 19n).
 - 207 TWITTERAPI EKLERİ: yanıt taslakları, TR finans gündemi, trendler, kendi tweet performansı, takipçi takibi; tara.py sonunda ekler.py tur (SADE 19o).
 - 208 GELİŞTİRME PAKETİ (kapı sadeleştirme, hesap karnesi, saat/tür ayarı, viral av, X'ten logo, hak ölçümü) + 209 GÖRSEL FİKİR AVI (SADE 19p-19q).
+- 210 TUTARLILIK (Enes 04.12 16:44 "bir öyle bir böyle konuşuyoruz"): bir konuda daha önce söylediğimiz/bildiğimiz kalıcı gerçeğe (Fed yönü, Enes düzeltmeleri, rejim) çelişen tweet çıkmaz; baglam.json + baglam_kontrol.py kapıda (SADE 19r).

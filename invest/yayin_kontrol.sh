@@ -17,6 +17,7 @@ python3 uzman_kontrol.py "$1" < "$T" || HATA=1   # kural 170 uzman taraması (de
 python3 ta_onay.py < "$T" || HATA=1   # kural 171 TA Enes onayı
 python3 gorus_x_kontrol.py < "$T" || HATA=1   # kural 177 görüş tweetinde X taraması
 python3 rehber_kontrol.py < "$T" || HATA=1   # kural 178 rehber netliği
+python3 baglam_kontrol.py < "$T" || HATA=1   # kural 210 bağlam/tutarlılık: kalıcı gerçeklerle çelişme (Fed yönü vb.)
 python3 bilanco_hukum.py kontrol < "$T" || HATA=1   # kural 164 bilanço hükmü rakamla
 grep -qi "@EnesInvestUS" "$T" && { echo "  KULLANICI ADI HATA: doğrusu @eufinans"; HATA=1; }   # kural 150 silinmeden yeniden atma yok
 echo "  KUTU (185): $(GORUS=$(grep -qiE "beğendim|beğenmedim|bence|bana göre|mantıklı değil|abartılı" "$T" && echo 1) python3 olcum.py matris "$1")  [OTOMATIK=at | KUCUK=seri kaydıyla az at | KANIT=2 kaynak+kapı | ENES=Enes karar verir]"
