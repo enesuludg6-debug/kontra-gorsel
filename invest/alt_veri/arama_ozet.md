@@ -537,3 +537,5 @@ ikinci derece: talkmarkets.com
 - Taahhütler: OpenAI 6 GW (Helios 4Ç 2026'dan), Meta 6 GW (ilk 1 GW bu yıl), Anthropic 2 GW (ilk 1 GW 2027 ilk yarı), toplam ~14 GW; AMD Anthropic'e 5 milyar $'a kadar yatırım (fierce-network, itwire, artificialintelligence-news, memeburn). @StockSavvyShay hesabı: ilk 3 GW ~60 milyar $ potansiyel gelir, 14 GW ~250 milyar $, Helios rakiplerinden ~%50 fazla HBM taşıyor.
 ## 04.12 17:45 X-GORUS $AMD
 - iyimser: @StockSavvyShay (14 GW ~250 milyar $ gelir potansiyeli); kötümser/nötr: crnasia (Helios henüz hacimde sevk edilmedi, hepsi teslimata bağlı), memeburn (kapasite yıllara yayılı, kilometre taşına bağlı)
+## 04.12 17:55 X-GORUS $GOOGL (TA)
+- iyimser: @Jake__Wujastyk (03.12 'neredeyse en temiz boğa bayrağı', 317 beğeni); nötr: @Mr_Derivatives (hissedar, YouTube TV fiyatından şikâyet); kötümser: yok. Veri Yahoo: 25.11 dip 262,73, 01.12 tepe 301,68, 03.12 dip 288,77, 04.12 ~294.
