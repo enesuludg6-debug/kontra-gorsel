@@ -1075,3 +1075,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 21:30 (04.12) Yedek hesap G için HAZIRLIK.md yazıldı (çalışmaz, sadece hazırlanır).
 - 22:08 (04.12) KITAP.md taslak v1 (yeni tek kural kitabı) Enes onayına gönderildi; onaydan sonra eski kural dosyaları silinecek.
 - 22:03 (04.12) BLOK 22:00: zincir 00:30 kuruldu (trig_011dBxXY). Tur: saatlik taramalar (21:35 BTC, 22:35 sıradaki) akışı taşıyor, ayrı tur tweeti yok; Enes KITAP.md üstünde çalışıyor.
+- 22:16 (04.12) KURAL 206-C: 2 ay kuralı, dinamik günlük bütçe ~31.700, açılış öncesi seyrek tarama.

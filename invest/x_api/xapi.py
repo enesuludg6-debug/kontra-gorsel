@@ -29,7 +29,18 @@ if __name__ == '__main__':
 
 
 # KURAL 206 KREDİ BÜTÇESİ (Enes 04.12 15:40): kalan kredi EN AZ 3 AY gitmeli.
-GUNLUK_TAVAN = 30000   # Enes 04.12 21:20; ~1,9M kredi / ~63 gün
+# KURAL 206-C (Enes 04.12 22:13): sabit tavan YOK; kural 'kredi en az 2 ay yetsin'. Günlük bütçe = bakiye / (hedef bitiş tarihine kalan gün).
+# Hedef bitiş = son yükleme tarihi + 60 gün; yeni yükleme olunca HEDEF_BITIS güncellenir.
+HEDEF_BITIS = '2027-02-02'
+def gunluk_butce():
+    import datetime as _d, json as _j
+    kalan_gun = max((_d.date.fromisoformat(HEDEF_BITIS) - _d.date.today()).days, 1)
+    try:
+        bak = [l for l in open(os.path.join(os.path.dirname(__file__), 'kredi_log.txt')) if 'BAKIYE' in l][-1]
+        b = int(bak.split('BAKIYE')[1].split()[0])
+    except Exception:
+        b = 1_800_000
+    return int(b / kalan_gun)
 def bugun_kredi():
     import datetime as _d
     g = _d.datetime.now(_d.timezone.utc).strftime('%Y-%m-%d'); s = 0
@@ -42,4 +53,4 @@ def bakiye():
     d = get('/oapi/my/info'); return (d.get('recharge_credits') or 0) + (d.get('total_bonus_credits') or 0)
 def butce_ok(ek=0):
     """Günlük tavan ve kalan gün kontrolü. False dönerse ek tarama (TA genişletme vb.) yapılmaz."""
-    b = bugun_kredi(); return b + ek <= GUNLUK_TAVAN
+    b = bugun_kredi(); return b + ek <= gunluk_butce()

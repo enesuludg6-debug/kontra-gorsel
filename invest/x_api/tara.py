@@ -14,6 +14,10 @@ for n in L:
     if len(' OR '.join(g + [f'from:{n}'])) > 420: gruplar.append(g); g = []
     g.append(f'from:{n}')
 gruplar.append(g)
+# KURAL 206-C: ABD açılışından önce (10:00-16:59 TSİ) 2 saatte bir tara (tek saatlerde atla), kredi 2 ay yetsin
+_tsi = (datetime.now(timezone.utc).hour + 3) % 24
+if 10 <= _tsi <= 16 and _tsi % 2 == 1 and os.environ.get('ZORLA') != '1':
+    print(f'SEYREK (206-C): {_tsi}:xx açılış öncesi tek saat, tarama atlandı'); sys.exit(0)
 if not xapi.butce_ok():
     print(f'BUTCE DUR (206): bugün {xapi.bugun_kredi()} kredi >= {xapi.GUNLUK_TAVAN}; tarama atlandı'); sys.exit(0)
 out, kredi = [], 0

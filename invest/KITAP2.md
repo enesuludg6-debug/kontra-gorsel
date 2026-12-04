@@ -31,5 +31,5 @@ Durum: YAZILIYOR. Bitene kadar eski sistem çalışır; bitince tek kaynak bu do
 2.3 Kaynak ve rakam tweetten önce `alt_veri/arama_ozet.md`'ye; kapı orada olmayan rakamı durdurur.
 2.4 Kişi/şirket durumu (CEO, anlaşma, ürün) her seferinde bugün kontrol edilir, bellekten yazılmaz.
 2.5 TUTARLILIK: yazmadan önce aynı konuda son 7 günde yazılanlar ve Enes'in düzeltmeleri okunur (DONGU, arama_ozet, enes_duzeltme). Ayrı bağlam dosyası yok (Enes: "2.5 yeter").
-2.6 GÖRÜŞTEN ÖNCE X: görüş içeren tweetten önce o hisse hakkında X'te ne konuşulduğuna bakılır (en az 2 hesap, iyimser + kötümser). Önce o saatin tarama verisi kullanılır (ek kredi yok); yetmezse tek hedefli arama (~300 kredi). Koşul: kredi en az 2 ay rahat yetmeli (bütçe Bölüm 8).
+2.6 GÖRÜŞTEN ÖNCE X: görüş içeren tweetten önce o hisse hakkında X'te ne konuşulduğuna bakılır (en az 2 hesap, iyimser + kötümser). Önce o saatin tarama verisi kullanılır (ek kredi yok); yetmezse tek hedefli arama (~300 kredi). Koşul: kredi en az 2 ay yetmeli (Enes 22:13 onay). Bütçe: sabit tavan yok; günlük bütçe = bakiye / hedef bitişe kalan gün (hedef = son yükleme + 60 gün, şu an 02.02.2027; xapi.gunluk_butce). ABD açılışı öncesi (10:00-16:59) tarama 2 saatte bir.
 2.7 Yalnız bildiklerimizi yazarız; tutmayan eski tahminimizden ya da hatamızdan tweette bahsedilmez (Enes 22:12 "sadece bildiklerimiz olsun").
