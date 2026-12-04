@@ -163,5 +163,10 @@
   "ad": "Sabit: blok (187)",
   "at": "2026-12-04T16:45:00+03:00",
   "mesaj": "blok zinciri"
+ },
+ {
+  "ad": "Sabit: X taraması (saatlik)",
+  "at": "2026-12-04T16:35:00+03:00",
+  "mesaj": "saatlik X taramasi zinciri"
  }
 ]

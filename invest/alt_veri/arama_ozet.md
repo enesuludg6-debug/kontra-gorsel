@@ -502,3 +502,8 @@ ikinci derece: talkmarkets.com
 - iyimser: @StockSavvyShay (özel çiplerin büyümesi HBM talebini $NVDA ekosisteminin ötesine taşıyor), @LIWEI_TWCapital (KED haberi, Trainium4 HBM4/HBM4E); kotumser: taramada yok, genel piyasa OpenAI gelir haberiyle yapay zeka satışında (@DeItaone, @garyblack00)
 ## 04.12 15:40 X-GORUS $MU
 - kotumser: @jukan05 (Taoyuan arabuluculuğu anlaşmasız, 7 Aralık süresiz açlık grevi); iyimser: @StockSavvyShay HBM talebi genişliyor ($AMZN Trainium4), @LIWEI_TWCapital Çin bellek üreticileri kapasite artırıyor (rekabet, nötr-kötümser); @DeItaone $MU dahil çip hisseleri OpenAI haberiyle düştü
+
+## 04.12 16:40 ISTIHDAM (Kasim, açıklandı 16:30 TSİ)
+- Kasim tarim disi istihdam -6 bin (bkl +90 bin), ekim +144 bin (önceki +165 bin), eylül +3 bin (önceki +60 bin), işsizlik %4,0 (bkl %4,1), saatlik kazanç yıllık %3,0 (bkl %3,0), özel sektör +6 bin (bkl +86 bin). Kaynak X (tek kaynak yeterli, kural 203): @DeItaone, @wallstengine, @KobeissiLetter, @StockSavvyShay aynı rakamları verdi; bülten BLS bls.gov.
+## 04.12 16:40 X-GORUS ISTIHDAM
+- iyimser: @wallstengine/@DeItaone altın kayıplarını daralttı (faiz indirimi beklentisi), kötümser: @KobeissiLetter "ABD ekonomisi beklenmedik biçimde iş kaybetti"; yorumlar veri odaklı
