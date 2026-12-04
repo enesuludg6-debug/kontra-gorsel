@@ -14,8 +14,8 @@ TEKNİK (yalnız Enes'e taslak + grafik; kural 153/171, Buffer'dan TA atılmaz):
 Dönüş: 12:10 Shay+Serenity+Wall St Engine | 14:30 Venu+Akdağ+J_tradezZ+MarketMaestro | 16:45 Jake+TrendSpider+Zephyr | 19:30 Serenity+spluscollective+Venu | 22:00 Shay+Serenity+Akdağ+MarketMaestro | 00:30 Wall St Engine+J_tradezZ+Zephyr | 10:00 sabah: dün gece yeni gönderisi olan 2 hesap
 
 ## 193 GÜNLÜK FİKİR TURU (Enes 04.12 10:44) — yukarıdaki "Dönüş" satırının yerine geçer
-Günde 5 tur: 12:10, 14:30, 16:45, 19:30, 22:00. Her turda TÜM hesaplar (temel 6 + teknik 5 = 11), son 5-6 gönderi.
+Günde 4 tur (Enes 04.12 10:47): 12:10, 16:45, 19:30, 22:00. Her turda TÜM hesaplar (temel 6 + teknik 5 = 11), son 4 gönderi.
 Tarama: Agent (model haiku) -> her hesap için rag-web-browser; çıktı yalnız: hesap | süre | görüntülenme | tek satır fikir | status linki. Ham sayfa ana oturuma gelmez.
 Seçim: 1 temel + 1 teknik (görüntülenme/takipçi oranı, tazelik <12 saat, konu alanı). Daha önce kullanılan status ID tekrar seçilmez (alt_veri/x_takip.json).
-Maliyet: 11 x 5 = 55 tarama/gün x ~0,003$ ≈ ayda 5$ = ücretsiz kredinin sınırı. Sayaç 1.500/ay'ı geçerse o ay yalnız favori 4 hesap. Kredi biterse Apify durur, para çekilmez (kart yok).
+Maliyet: 11 x 4 = 44 tarama/gün x ~0,003$ ≈ ayda 4$ (ücretsiz 5$ içinde). Sayaç 1.400/ay'ı geçerse o ay yalnız favori 4 hesap. Kredi biterse Apify durur, para çekilmez (kart yok).
 Kopya yok + kendi görselimiz: SADE 20-21, benzerlik.py.
