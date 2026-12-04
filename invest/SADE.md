@@ -15,6 +15,9 @@ Her tur ve her görev YALNIZ bunu + örnekleri okur. Ayrıntı lazım olursa KUR
 7. ÖNCELİK (seri karnesi, `olcum.py seri`): güçlü türler (tez çözümü, tablo, patlayan tweet uyarlaması, uzun analiz, vadeli, opsiyon akışı) daha çok; zayıflar yalnız uç değerde. Günde: ≥1 opsiyon akışı (kartlı), ≥1 Enes'in favori 4 hesabından temel fikir, 2 uzun, en çok 1 basit mekanizma zinciri, 1 sektör akışı (182), hafta içi 10:30 günün olayları. Haftada: "Ne demiştik, ne oldu" (1 teknik + 1 temel, yalnız tutanlar).
 8. BİLANÇO: öncesinde konsensüs tweeti; sonuçta madde listesi ($T, gelir/EPS vs Bkl., 1-3 kilit kalem, rehber bloğu), dönem "Eylül 2026 çeyreği (mali 2027 2. çeyrek)"; hemen ardından "neden düştü/yükseldi"; acil tweetler arasız.
 
+## Görsel (kural 213)
+- Görsel yalnız LOGO, KISI fotoğrafı, FIYAT hareketi grafiği ya da HABER görüntüsü. Kendi yazı/rakam kartımız yok (istisna: bilanço beklenti tablosu, Korku-Açgözlülük göstergesi). Push: `GORSEL_TUR=LOGO bash yayinla_gorsel.sh ...`.
+
 ## Nasıl yazılır
 9. SES: Enes gibi. Kısa (çoğu 1-3 cümle), sade, birinci tekil, okurla "biz"; $TICKER; net hüküm + sebep ("beğendim çünkü...", "bence bu satış mantıksız çünkü..."). Soruyla bitmez, emoji/hashtag yok, ağır terim en çok 1 ve hemen sade karşılığı. Her seferinde farklı kalıp. Görüşten önce X'te o hisse hakkında ne konuşuluyor bak (2+ hesap, arama_ozet'e yaz).
 10. ÖRNEK: yazmadan önce SES_ORNEKLERI.md "ÖRNEKLER" bölümü + ornekler.md'den 3 örnek; onların sesiyle yaz. Kurala değil örneğe benze.
