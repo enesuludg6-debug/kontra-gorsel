@@ -33,8 +33,9 @@
   },
   "gece": {
    "kural": "gunluk 00:00",
-   "sonraki": "2026-12-05T00:00",
-   "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz"
+   "sonraki": "2026-12-06T00:00",
+   "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz",
+   "son": "2026-12-05T00:07"
   },
   "ne_demistik": {
    "kural": "haftalik 5 19:00",
@@ -80,6 +81,21 @@
    "kural": "tek",
    "sonraki": "2026-12-05T10:35",
    "ne": "Sonuç takibi NDX 27.000 (yorumlar.py, is_defteri TEST-NDX-27000): tuttuysa kısa sonuç tweeti, tutmadıysa yalnız iç not"
+  },
+  "avgo_adbe_beklenti": {
+   "kural": "tek",
+   "sonraki": "2026-12-09T18:00",
+   "ne": "AVGO + ADBE bilanço öncesi beklenti tweeti (sade_kart bilanco; AVGO HBK iki kaynakta farklı: UW street 3,82 / eps_mean 3,45, AV 3,83 -> teyitli olanı yaz)"
+  },
+  "avgo_adbe_bilanco": {
+   "kural": "tek",
+   "sonraki": "2026-12-10T00:05",
+   "ne": "AVGO + ADBE bilanço açıklaması (kapanış sonrası): 5.13 akışı, +1/+6/+30 dk tarama"
+  },
+  "cien_bilanco": {
+   "kural": "tek",
+   "sonraki": "2026-12-10T14:30",
+   "ne": "CIEN bilanço (açılış öncesi): beklenti 14:30, açıklama sonrası 5.13 akışı"
   }
  }
 }

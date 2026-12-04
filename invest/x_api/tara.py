@@ -7,8 +7,8 @@ L = json.load(open(f'{D}/liste50.json'))
 saat = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5
 since = int(time.time() - saat * 3600)
 # hesap medyan görüntülenme (göreli hız için)
-ham = json.load(open(f'{D}/son_tweetler.json'))
-med = {n: (st.median([t.get('viewCount') or 0 for t in ham.get(n) or []]) or 1) for n in L}
+ham = json.load(open(f'{D}/son_tweetler.json')) if os.path.exists(f'{D}/son_tweetler.json') else {}  # yeni hesapta yok (gitignore): medyan 1 sayılır
+med = {n: (st.median([t.get('viewCount') or 0 for t in ham.get(n)]) if ham.get(n) else 1) or 1 for n in L}
 gruplar, g = [], []
 for n in L:
     if len(' OR '.join(g + [f'from:{n}'])) > 420: gruplar.append(g); g = []
