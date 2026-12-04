@@ -260,3 +260,4 @@ Eski 106 satırlık dizin hiçbir şey silinmeden `KURAL_DIZINI_ARSIV_2711.md`'d
 - 205 GÜNLÜK TA EN AZ 4: tarama TA havuzu (ta_hesaplar.json, ta_aday.json), kural 201 doğrulamasıyla (SADE 19m).
 - 206 KREDİ BÜTÇESİ: en az 3 ay, günlük tavan 20.000 kredi, tara.py bütçe kontrolü + bakiye kaydı; TA kesin: J_TradezZ, MarketMaestro1, TrendSpider (SADE 19n).
 - 207 TWITTERAPI EKLERİ: yanıt taslakları, TR finans gündemi, trendler, kendi tweet performansı, takipçi takibi; tara.py sonunda ekler.py tur (SADE 19o).
+- 208 GELİŞTİRME PAKETİ (kapı sadeleştirme, hesap karnesi, saat/tür ayarı, viral av, X'ten logo, hak ölçümü) + 209 GÖRSEL FİKİR AVI (SADE 19p-19q).

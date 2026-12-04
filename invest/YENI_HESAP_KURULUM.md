@@ -10,7 +10,7 @@ Eksik olanları TEK MESAJDA, adım adım ve telefondan yapılabilir şekilde Ene
 | 4 | Apify bağlayıcısı | `mcp__Apify__...` araçları var mı | Ayarlar > Bağlayıcılar > Apify bağla (yedek X okuma) |
 | 5 | Alpha Vantage bağlayıcısı | `mcp__Alpha_Vantage_MCP_Server__PING` | Ayarlar > Bağlayıcılar > Alpha Vantage bağla |
 | 6 | twitterapi.io (X okuma, kural 196) | `ls ~/.gizli/twitterapi_key` + `python3 invest/x_api/xapi.py test` | (a) Ayarlar > Yetenekler > izinli alan adları: `api.twitterapi.io` (Safari'den claude.ai, uygulamada yok); (b) twitterapi.io panelinden API anahtarını sohbete yapıştır. Anahtar DEPOYA YAZILMAZ |
-| 7 | Ağ izinleri (genel) | `curl -sI https://query1.finance.yahoo.com` vb. | Yetenekler > ağ erişimi seviyesi; gerekli alan adları: api.twitterapi.io, query1.finance.yahoo.com (Yahoo fiyat), raw.githubusercontent.com |
+| 7 | Ağ izinleri (genel) | `curl -sI https://query1.finance.yahoo.com` vb. | Yetenekler > ağ erişimi seviyesi; gerekli alan adları: api.twitterapi.io, pbs.twimg.com (X'ten logo/görsel, kural 208-5), query1.finance.yahoo.com (Yahoo fiyat), raw.githubusercontent.com |
 | 8 | Bellek (memory) | profil/tercihler görünüyor mu | Ayarlar > "Sohbetlerden bellek oluştur" açık olsun |
 | 9 | Zamanlanmış görevler | `list_triggers` -> blok zinciri, sonuç takipleri | Ben kurarım (devir.py dogrula), aynı adlı varsa kurmam |
 
