@@ -9,6 +9,6 @@ Kullanim: her blokta (12:10, 14:30, 16:45, 19:30, 22:00) 2-4 hesap sirayla; yeni
 Ilk test 04.12 10:32: 4 hesap da calisti.
 
 ## Hesap listesi ve dönüş (Enes 04.12 10:40, günde ~21 tarama)
-TEMEL (fikir -> kendi cümlemiz, 2 kaynak, KUTU yolu): StockSavvyShay, aleabitoreddit, Venu_7_, DSAkdag, wallstengine
+TEMEL (fikir -> kendi cümlemiz, 2 kaynak, KUTU yolu): StockSavvyShay, aleabitoreddit, Venu_7_, DSAkdag, wallstengine, zephyr_z9 (YZ ve çip, 176 bin takipçi, Enes 04.12 10:41)
 TEKNİK (yalnız Enes'e taslak + grafik; kural 153/171, Buffer'dan TA atılmaz): J_tradezZ, Jake__Wujastyk, TrendSpider, spluscollective (+ Venu_7_ grafikleri)
-Dönüş: 12:10 Shay+Serenity+Wall St Engine | 14:30 Venu+Akdağ+J_tradezZ | 16:45 Jake+TrendSpider+Shay | 19:30 Serenity+spluscollective+Venu | 22:00 Shay+Serenity+Akdağ | 00:30 Wall St Engine+J_tradezZ | 10:00 sabah: dün gece yeni gönderisi olan 2 hesap
+Dönüş: 12:10 Shay+Serenity+Wall St Engine | 14:30 Venu+Akdağ+J_tradezZ | 16:45 Jake+TrendSpider+Zephyr | 19:30 Serenity+spluscollective+Venu | 22:00 Shay+Serenity+Akdağ | 00:30 Wall St Engine+J_tradezZ+Zephyr | 10:00 sabah: dün gece yeni gönderisi olan 2 hesap
