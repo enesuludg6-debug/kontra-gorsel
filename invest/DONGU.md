@@ -1069,3 +1069,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 19:33 (04.12) BLOK 19:30 SEKTÖR: XLK→XLP/XLV rotasyonu (19:45, 6b12eaf7, tv_grafik XLP), sektor_akis kaydet. Tur: 18:35 ve 19:35 taramaları zaten 4 tweet attı, ek tur yok. Sonraki blok 22:00 (trig_01YBbC9E).
 - 19:37 (04.12) KURAL 216: TA'yı Enes gönderir; tara.py TA sorgusu kapatıldı.
 - 19:40 (04.12) X-TARAMA 19:35 + Enes metni: 'stres testi' göreceli güç tweeti kendi verimizle (QQQ EMA21/50 altı, siber güvenlik liderler; shareNow 6b12ec3e, tv_grafik QQQ), ISM hizmet 55,8 kartsız (20:05, 6b12ec5b, Fed yönü artırım). Sonraki tarama 20:35.
+- 20:40 (04.12) X-TARAMA 20:35: $IONQ 50C 07/2027 ~600 bin $ akış (UW teyit, 20:50 Buffer, tv_grafik; günün opsiyon akışı 1/1). IBM PQC yorumu ve Venu biyoteknoloji bir sonraki tura kaldı.
