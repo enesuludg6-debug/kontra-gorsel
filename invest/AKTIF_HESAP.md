@@ -49,3 +49,4 @@ Geçmiş:
 - 03.12.2026 14:13 oturum devri: session_01EmZ47prjpoG6K9b1cFVyeQ -> session_01EmZ47ptDs6neaQcHdxg8NF
 
 > KURAL 192 (04.12): yeni sohbet/hesapta İLK İŞ bağlantı kontrolü: Buffer, Apify, Unusual Whales araçları var ve çalışıyor mu (Buffer get_account, Apify search-actors, UW get_market_state). Yoksa/401 ise RefreshMcpTools + 1 deneme, olmazsa SearchMcpRegistry -> SuggestConnectors ile bağlan kartını Enes'e gönder, Enes bağlasın. X takibi Apify ile girişsiz (X_TAKIP.md); hiçbir X hesabına giriş yok.
+- G = yeni Claude hesabı, YEDEK/HAZIRLIK (04.12 21:30): yalnız HAZIRLIK.md kontrolleri; devralana kadar çalışmaz, AKTIF F kalır.
