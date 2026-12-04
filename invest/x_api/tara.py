@@ -14,6 +14,8 @@ for n in L:
     if len(' OR '.join(g + [f'from:{n}'])) > 420: gruplar.append(g); g = []
     g.append(f'from:{n}')
 gruplar.append(g)
+if not xapi.butce_ok():
+    print(f'BUTCE DUR (206): bugün {xapi.bugun_kredi()} kredi >= {xapi.GUNLUK_TAVAN}; tarama atlandı'); sys.exit(0)
 out, kredi = [], 0
 for g in gruplar:
     q = f"({' OR '.join(g)}) since_time:{since} -filter:replies -filter:retweets"
@@ -52,6 +54,8 @@ for r in R[:25]:
     print(r['puan'], r['hesap'], r['yas_s'], 's', r['gor'], 'hiz', r['hiz'], r['tik'], '|', r['metin'][:230].replace('\n', ' '))
 
 # KURAL 205: teknik analiz havuzu (grafikli tweetler), ayrı sorgu
+if not xapi.butce_ok(500):
+    print('BUTCE (206): TA sorgusu atlandı'); sys.exit(0)
 TA = json.load(open(f'{D}/ta_hesaplar.json'))
 q = f"({' OR '.join('from:'+n for n in TA)}) since_time:{since} filter:media -filter:replies -filter:retweets"
 d = xapi.get('/twitter/tweet/advanced_search', query=q, queryType='Latest')
@@ -65,3 +69,9 @@ json.dump(TAR, open(f'{D}/ta_aday.json', 'w'), ensure_ascii=False)
 open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} ta {len(TAR)} tweet ~{kr} kredi\n")
 print(f'\nTA ADAY {len(TAR)} (~{kr} kredi)')
 for r in TAR[:10]: print(r['begeni'], r['hesap'], r['tik'], '|', r['metin'][:160].replace('\n', ' '))
+
+try:
+    bk = xapi.bakiye(); gun = bk / max(xapi.bugun_kredi(), 1)
+    open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} BAKIYE {bk}\n")
+    print(f'BAKIYE {bk} kredi | bugün {xapi.bugun_kredi()} | bu hızla ~{int(bk/max(xapi.bugun_kredi(),1))} gün' + ('  !!! 90 GÜN ALTI' if bk / max(xapi.bugun_kredi(), 1) < 90 and now.hour >= 20 else ''))
+except Exception as e: print('bakiye okunamadı', e)

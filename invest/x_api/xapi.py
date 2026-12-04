@@ -26,3 +26,20 @@ if __name__ == '__main__':
         L = takip()
         json.dump(L, open(os.path.join(os.path.dirname(__file__), 'takip.json'), 'w'), ensure_ascii=False)
         print(len(L))
+
+
+# KURAL 206 KREDİ BÜTÇESİ (Enes 04.12 15:40): kalan kredi EN AZ 3 AY gitmeli.
+GUNLUK_TAVAN = 20000   # ~1,9M kredi / 95 gün
+def bugun_kredi():
+    import datetime as _d
+    g = _d.datetime.now(_d.timezone.utc).strftime('%Y-%m-%d'); s = 0
+    try:
+        for l in open(os.path.join(os.path.dirname(__file__), 'kredi_log.txt')):
+            if l.startswith(g) and '~' in l: s += int(l.split('~')[1].split()[0])
+    except FileNotFoundError: pass
+    return s
+def bakiye():
+    d = get('/oapi/my/info'); return (d.get('recharge_credits') or 0) + (d.get('total_bonus_credits') or 0)
+def butce_ok(ek=0):
+    """Günlük tavan ve kalan gün kontrolü. False dönerse ek tarama (TA genişletme vb.) yapılmaz."""
+    b = bugun_kredi(); return b + ek <= GUNLUK_TAVAN
