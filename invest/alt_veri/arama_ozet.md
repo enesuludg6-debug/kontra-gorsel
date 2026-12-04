@@ -562,3 +562,5 @@ ikinci derece: talkmarkets.com
 - kötümser: @KobeissiLetter (Nasdaq 100 %-2,5), @FL0WG0D ('Santa rally iptal mi'); iyimser: @Venu_7_ (stres testi, liderlik temaları), @sunxliao ($S siber güvenlik ve kuantum teması güçlü), @Mr_Derivatives ($QQQ 'iyi geri çekilme', 2025 benzeri)
 ## 04.12 19:42 X-GORUS $NBIS
 - kötümser: @wallstengine (Nebius %-11,2 ve yeni toplu dava), @StockSavvyShay ($NBIS %-13 listesinde); iyimser: @pdicarlotrader (uzun vadeli destek bandında dip arıyor), @ren_stocks (Microsoft NJ gecikmesi iptal değil, enerji kaynağı değişikliği)
+## 04.12 19:45 ISM-HIZMET
+- @KobeissiLetter 04.12: ABD ISM hizmet PMI Kasım 55,8 (+1,3 puan), Eylül 2022'den beri en yüksek ikinci okuma, 18. ay üst üste büyüme. Fed yönü: artırım (FED-YON 17:45 satırı, Kalshi %95).
