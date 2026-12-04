@@ -13,7 +13,7 @@ Kurallar: SADE.md. Yayın yolu: kapı KUTU'su (OTOMATIK/KANIT/KUCUK Buffer, ENES
 - 11.12 (bir kez, 186/187/188): `olcum.py geri 8` + `olcum.py seri` ile 27.11-02.12 (Opus, eski sistem) ve 04-10.12 (Sonnet + sade) kıyası: Enes düzeltme/gün, sistem tweeti medyan görüntülenme. Enes'e 2-3 satır: sade sistem kalıcı mı, Sonnet kalıcı mı; Ayarlar > Kullanım ekran görüntüsü iste.
 
 ## 12:10 VERİ + TUR
-- VADELİLER TWEETİ (Enes 04.12 11:44 'hergün atılsın', kural 195): hafta içi HER GÜN ilk iş; `python3 invest/vadeli_panel.py g/vadeli_<GGAA>_<SSDD>.jpg` (kural 168, görsel tweetten en çok 10 dk önce) + vadeli yönü sebebi 1 haber kaynağıyla; metin kısa, rakamlar panel çıktısıyla aynı, Enes sesi, kapıdan geçir, Buffer shareNow. Hafta sonu yok.
+- VADELİLER TWEETİ (Enes 04.12 11:44 'hergün atılsın', kural 195): hafta içi HER GÜN ilk iş; `python3 invest/vadeli_panel.py g/vadeli_<GGAA>_<SSDD>.jpg` (kural 168, görsel tweetten en çok 10 dk önce) + vadeli yönü sebebi 1 haber kaynağıyla; metin kısa, rakamlar panel çıktısıyla aynı, Enes sesi, kapıdan geçir, Buffer shareNow. Hafta sonu yok. O ANIN VERİSİ (Enes 04.12 11:46): panel ve metin atmadan hemen önce alınır, tweet rakamları panel stdout ile aynı; panel 1 dk son fiyat kullanır (Yahoo gecikmesi ~10 dk kalır, görsel saati gerçek saatten geri olabilir).
 - gorevler/veri.md (günün veri işleri, yalnız uç değer, ≤2 tweet).
 - Tur (gorevler/tur_kisa.md = sade tur, 2-5 arası): son dakika + öncelikli türler; 2-3 tweet, 12:30-14:20 arasına yay.
 
