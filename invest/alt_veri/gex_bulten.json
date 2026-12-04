@@ -53,5 +53,25 @@
    "maxpain": 655
   },
   "tweet": "ENES-ELLE taslak (171): g/20261203_1700_gex.jpg"
+ },
+ {
+  "tarih": "2026-12-04",
+  "SPY": {
+   "fiyat": 739.18,
+   "cekici": 700,
+   "itici": 775,
+   "flip": 738.62,
+   "destek": 739,
+   "maxpain": 730
+  },
+  "QQQ": {
+   "fiyat": 672.16,
+   "cekici": 672,
+   "itici": 673,
+   "flip": 670.34,
+   "destek": 672,
+   "maxpain": 657
+  },
+  "tweet": "taslak Enes'e (171)"
  }
 ]

@@ -512,3 +512,6 @@ ikinci derece: talkmarkets.com
 - The Information (aktaran Investing.com TR/EN 04.12 16:12): YouTube yöneticileri yayıncı ve reklam teknolojisi şirketleriyle reklam satın alma sistemini dış platformlara açmayı görüşüyor, en erken 2027 1. çeyrek; potansiyel ortaklar $TTD, Yahoo, NBCUniversal. YouTube 2015'ten beri Google Ads Exchange üzerinden satışı bırakmıştı. YouTube Q3 reklam geliri 11,1 milyar $ (+%9, önceki çeyrek +%13, beklenti ~11,4 milyar). Ön piyasa $TTD +%8 (Investing), +%9 (@wallstengine); Yahoo canlı fiyat henüz açılış öncesi eski kota, yazılmadı. Kaynak X + 2 haber.
 ## 04.12 16:45 X-GORUS $TTD
 - iyimser: @StockSavvyShay (YouTube'un ~45 milyar $ reklam harcamasının %5'i, %20 komisyonla $TTD'ye büyük gelir demek); kötümser/nötr: @Mr_Derivatives ($GOOGL hissedarı olarak kararsız, YouTube TV geçmişine gönderme); sonuç: haber henüz görüşme aşamasında, imza yok
+
+## 04.12 16:50 GEX (UW get_gex_levels oi, 03.12 kapanış, time 21:15Z)
+- SPY: call wall 775, put wall 739, gamma flip 738,62, magnet 700; QQQ: call wall 673, put wall 672, flip 670,34, magnet 672. get_max_pain 04.12 vadesi: SPY 730, QQQ 657. Fiyat Yahoo 16:45: SPY 739,18, QQQ 672,16.
