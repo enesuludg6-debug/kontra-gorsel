@@ -16,6 +16,7 @@ Her tur ve her görev YALNIZ bunu + örnekleri okur. Ayrıntı lazım olursa KUR
 8. BİLANÇO: öncesinde konsensüs tweeti; sonuçta madde listesi ($T, gelir/EPS vs Bkl., 1-3 kilit kalem, rehber bloğu), dönem "Eylül 2026 çeyreği (mali 2027 2. çeyrek)"; hemen ardından "neden düştü/yükseldi"; acil tweetler arasız.
 
 ## Görsel (kural 213)
+- TA ve fiyat grafiği (kural 214, BÜTÜN HESAPLAR): `python3 tv_grafik.py TICKER --ay 3 --seviye "301.68:Bayrak tepesi" --cizgi 2026-12-01:301.68:2026-12-07:290.2 --ema 20,50 --out g/...jpg` (TradingView görünümü, Lightweight Charts). kart6.mum_beyaz yalnız yedek.
 - Görsel yalnız LOGO, KISI fotoğrafı, FIYAT hareketi grafiği ya da HABER görüntüsü. Kendi yazı/rakam kartımız yok (istisna: bilanço beklenti tablosu, Korku-Açgözlülük göstergesi). Push: `GORSEL_TUR=LOGO bash yayinla_gorsel.sh ...`.
 
 ## Nasıl yazılır
