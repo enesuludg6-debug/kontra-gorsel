@@ -80,11 +80,6 @@
    "kural": "tek",
    "sonraki": "2026-12-05T10:35",
    "ne": "Sonuç takibi NDX 27.000 (yorumlar.py, is_defteri TEST-NDX-27000): tuttuysa kısa sonuç tweeti, tutmadıysa yalnız iç not"
-  },
-  "test_crwv_tahvil": {
-   "kural": "tek",
-   "sonraki": "2026-12-09T20:10",
-   "ne": "Sonuç takibi CRWV tahvil %16 + CRWV 38,25 (TEST-CRWV-TAHVIL): tuttuysa sonuç tweeti, değilse iç not"
   }
  }
 }
