@@ -620,3 +620,9 @@ ikinci derece: talkmarkets.com
 
 ## 05.12 11:00 KAYNAK @damnang2 makale (Enes gönderdi)
 - X makalesi "What on Earth Are P=NP and P=BQP, and Why All the Fuss?" (@damnang2, 71 bin takipçi, 05.12 06:05 UTC, 4.281 görüntülenme; twitterapi /twitter/article). Özet: P=NP 'bulmak kontrol etmek kadar kolay mı' (4 haneli kilit 10.000 ihtimal); kübit = dönen para, 300 kübit > evrendeki atom; Grover: 100 kartta 7 tekrarla %99,5 (klasik en çok 99 deneme), sudoku tipi problemlerde sadece sıfırların yarısı; Shor 15=3x5 periyot örneği; 2017'de 45 kübit için 8.192 düğümde 0,5 PB; 30 kübit ~16 GB, 40 kübit ~16 TB, 50 kübit ~16 PB (El Capitan belleğinin ~3 katı); P=BQP kanıtlanmadı, çoğu uzman P≠BQP; ABD standart kurumu RSA/ECC için 2030 sonrası önerilmez, 2035 sonrası yasak (makale iddiası, NIST ile teyit edilmeli); 'haber gelince 2 soru: ispat doğrulandı mı, mevcut bellek/zamanla çalışır mı'.
+
+## 05.12 11:05 NIST-IR-8547
+- postquantum.com, Cloud Security Alliance (30.10.2026), encryptionconsulting.com, sslinsights: NIST IR 8547 son hali 27 Ekim 2026'da yayımlandı; kuantuma açık tüm açık anahtar algoritmaları (RSA, ECDSA, EdDSA, DH/ECDH) anahtar boyutundan bağımsız 2030 sonrası 'deprecated' (önerilmiyor), 2035 sonrası 'disallowed' (yasak). Taslakta (Kasım 2024) RSA-3072, P-256, Ed25519 2035'e kadar kabul ediliyordu; son metinde onlar da 2030'a çekildi.
+## 05.12 11:05 X-GORUS $LAES
+- iyimser: @sunxliao (04.12: kuantum/şifre korkusu $LAES, $SILC gibi kuantum güvenli şifre hisselerine para çekiyor), Mark Chen (05.12: söylenti PQC geçiş çağrısını gölgelememeli)
+- kötümser/karşı: @IncomeSharks (05.12: kripto tarafında dip çağrısı için erken, korku sürüyor), @damnang2 (P=BQP olasılığı düşük; PQC zaten standart boyutta dayanıklı, aciliyet abartılmamalı)
