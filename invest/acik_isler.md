@@ -8,3 +8,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [Enes] EU FİNANS sayfası: Enes herkese açık paylaşacak (Claude linki ya da Pages); SPK/vergi için müşavir-avukat önerildi.
 - [05.12 BUGÜN] Enes 13:27: bugün EN AZ 20 sistem tweeti. 13:35 itibarıyla 6 atıldı + 10 planlı (son planlı 18:30) = 16; kalan 4+ akşam nabızlarından (18:05-00:05 taramaları). Kapı ve doğrulama aynen.
 - [08.12+ her Cuma kapanış] $S 30,76 kırılımı (TA 05.12, Buffer 6b1408f8): haftalık kapanış 30,76 üstünde kaldıkça takip tweeti adayı; altında haftalık kapanış -> iç not.
+- [31.01.2027] $BTC kuantum imza takvimi (Buffer 6b13e885, 17:15): imza sistemi zamanında geldi mi + $BTC 42 bin üstünde mi -> takip tweeti.
