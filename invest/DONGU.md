@@ -1119,3 +1119,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 15:54 (05.12) ENES: $S tweetinin (6b1408f8, 16:30) sonuna @turkishwarsh etiketi eklendi (kaynak grafik sahibi, Early $S Investor). Metin değişmedi; kapı ilk metinde GEÇTİ, yalnız etiket eklendi.
 - 15:58 (05.12) ENES 15:54 'neden çizmedin fincanı': tv_grafik.py --kavis eklendi (dip tepe noktası, sol/sağ yarı parabol); gorsel.md TA kuralı: formasyon adı geçen TA tweetinde formasyon çizilir. S fincanlı grafik hazır (g/20261205_1600_s_fincan.jpg), atılmış tweet için Enes'e soruldu.
 - 16:02 ENES 15:55 'iğrenç çizmişsin': kavis yeniden yazıldı (tek kübik Bezier, mumları en az kesen kontrol noktası araması); S sol kenar Kas 2024 29,29, aralık 26 ay. Yeni görsel g/20261205_1600_s_fincan.jpg Enes'e gösterildi.
+- 16:08 ENES 15:58 'benim attığım gibi olmalı': --kase eklendi (dolgulu simetrik kase, aylık). S grafiği Enes'in örneğine göre yeniden çizildi; örnek kitap3/ornek/fincan_kase.jpg.

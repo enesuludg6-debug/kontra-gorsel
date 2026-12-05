@@ -106,21 +106,29 @@ C.ema.forEach((e,i)=>{const l=ch.addLineSeries({color:renk[i%3],lineWidth:2,last
 C.lvl.forEach(x=>s.createPriceLine({price:x.p,color:'#f0b90b',lineWidth:2,lineStyle:2,axisLabelVisible:true,title:x.e}));
 C.tl.forEach(x=>{const l=ch.addLineSeries({color:'#b388ff',lineWidth:2,lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false});l.setData([{time:x.a,value:x.pa},{time:x.b,value:x.pb}]);});
 (C.kv||[]).forEach(k=>{const l=ch.addLineSeries({color:'rgba(41,98,255,0.9)',lineWidth:3,lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false});l.setData(k);});
+(C.ks||[]).forEach(k=>{setTimeout(()=>{const ts=ch.timeScale(),R=C.rows;
+ const xOf=t=>{if(t.startsWith('son+')){const n=+t.slice(4);return ts.timeToCoordinate(R[R.length-1].time)+n*ts.options().barSpacing;}return ts.timeToCoordinate(t);};
+ const x0=xOf(k.a),x1=xOf(k.b),yk=s.priceToCoordinate(k.k),yd=s.priceToCoordinate(k.d);
+ const cv=document.createElement('canvas');cv.width=C.w;cv.height=C.h;cv.style.cssText='position:absolute;inset:0;z-index:3;pointer-events:none';
+ document.body.appendChild(cv);const g=cv.getContext('2d');const xm=(x0+x1)/2,cy=2*yd-yk;
+ g.beginPath();g.moveTo(x0,yk);g.quadraticCurveTo(xm,cy,x1,yk);g.closePath();g.fillStyle='rgba(98,130,255,0.22)';g.fill();
+ g.beginPath();g.moveTo(x0,yk);g.quadraticCurveTo(xm,cy,x1,yk);g.strokeStyle='#4a6cf7';g.lineWidth=6;g.lineCap='round';g.stroke();},300);});
 const o=C.ohlc,cl=C.deg>=0?'up':'dn',f=n=>n.toFixed(2);
 document.getElementById('leg').innerHTML='<b>'+C.baslik+'</b>'+C.aralik+' · <span class="'+cl+'">A '+f(o.open)+' Y '+f(o.high)+' D '+f(o.low)+' K '+f(o.close)+' '+(C.deg>=0?'+':'')+C.deg.toFixed(2)+'%</span>'+C.ema.map((e,i)=>' <span style="color:'+renk[i%3]+'">EMA '+e.p+'</span>').join('');
 </script></body></html>"""
 
 
-def ciz(t, ay=6, aralik="1d", seviyeler=(), cizgiler=(), emalar=(), out=None, baslik=None, w=1200, h=675, fs=13, kavisler=()):
-    rows_all = yahoo(t, {"1d": "2y", "1wk": "10y"}.get(aralik, "2y"), aralik)
-    n = int(ay * (21 if aralik == "1d" else 4.3))
+def ciz(t, ay=6, aralik="1d", seviyeler=(), cizgiler=(), emalar=(), out=None, baslik=None, w=1200, h=675, fs=13, kavisler=(), kaseler=()):
+    rows_all = yahoo(t, {"1d": "2y", "1wk": "10y", "1mo": "10y"}.get(aralik, "2y"), aralik)
+    n = int(ay * {"1d": 21, "1wk": 4.3, "1mo": 1}.get(aralik, 21))
     rows = rows_all[-n:]
     son, once = rows[-1]["close"], rows[-2]["close"]
-    cfg = dict(fs=fs, w=w, h=h, baslik=baslik or t, aralik={"1d": "1G", "1wk": "1H"}[aralik], rows=rows,
+    cfg = dict(fs=fs, w=w, h=h, baslik=baslik or t, aralik={"1d": "1G", "1wk": "1H", "1mo": "1A"}[aralik], rows=rows,
                lvl=[{"p": p, "e": e} for p, e in seviyeler],
                tl=[{"a": a, "pa": pa, "b": b, "pb": pb} for a, pa, b, pb in cizgiler],
                ema=[{"p": p, "d": ema(rows_all, p)[-n:]} for p in emalar],
                kv=[kavis(rows, k) for k in kavisler],
+               ks=[dict(zip('abkd', [x if i < 2 else float(x) for i, x in enumerate(q.split(','))])) for q in kaseler],
                ohlc=rows[-1], deg=round((son / once - 1) * 100, 2))
     html = HTML.replace("__LF__", str(int(fs*1.25))).replace("__BF__", str(int(fs*2.4))).replace("__LIB__", open(os.path.join(D, "lwc.js")).read()).replace("__CFG__", json.dumps(cfg))
     tmp = tempfile.NamedTemporaryFile("w", suffix=".html", delete=False)
@@ -147,6 +155,7 @@ if __name__ == "__main__":
     a.add_argument("--cizgi", action="append", default=[])
     a.add_argument("--ema", default="")
     a.add_argument("--kavis", action="append", default=[], help="fincan: SOLTARIH:fiyat,DIPTARIH:fiyat,SAGTARIH:fiyat")
+    a.add_argument("--kase", action="append", default=[], help="fincan kasesi (Enes örneği): SOLTARIH,SAGTARIH|son+N,KENAR,DIP -> dolgulu yay")
     a.add_argument("--baslik")
     a.add_argument("--out")
     a.add_argument("--dikey", action="store_true")
@@ -154,4 +163,4 @@ if __name__ == "__main__":
     sv = [(float(s.split(":", 1)[0]), s.split(":", 1)[1] if ":" in s else "") for s in x.seviye]
     cz = [(c.split(":")[0], float(c.split(":")[1]), c.split(":")[2], float(c.split(":")[3])) for c in x.cizgi]
     em = [int(e) for e in x.ema.split(",") if e]
-    print(ciz(x.t, x.ay, x.aralik, sv, cz, em, x.out, x.baslik, *((1080, 1350, 22) if x.dikey else (1200, 675, 13)), kavisler=x.kavis))
+    print(ciz(x.t, x.ay, x.aralik, sv, cz, em, x.out, x.baslik, *((1080, 1350, 22) if x.dikey else (1200, 675, 13)), kavisler=x.kavis, kaseler=x.kase))
