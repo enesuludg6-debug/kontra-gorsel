@@ -36,6 +36,16 @@ def ema(rows, n):
     return out
 
 
+def kavis(rows, k):
+    """Fincan/çanak kavisi (Enes 05.12 15:54 'neden çizmedin fincanı'): 3 nokta (sol kenar, dip, sağ kenar) 'YYYY-MM-DD:fiyat' -> mumlar boyunca ikinci derece eğri."""
+    import datetime as _d
+    P = [(_d.date.fromisoformat(a.split(":")[0]).toordinal(), float(a.split(":")[1])) for a in k.split(",")]
+    (x0, y0), (x1, y1), (x2, y2) = P
+    # dip = tepe noktası; sol ve sağ yarı ayrı parabol (kenarlar farklı uzaklıkta olsa da eğri dibin altına inmez)
+    def f(x): return y1 + ((y0 - y1) / (x0 - x1) ** 2 if x <= x1 else (y2 - y1) / (x2 - x1) ** 2) * (x - x1) ** 2
+    return [{"time": r["time"], "value": round(f(_d.date.fromisoformat(r["time"]).toordinal()), 4)} for r in rows if x0 <= _d.date.fromisoformat(r["time"]).toordinal() <= x2]
+
+
 HTML = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 html,body{margin:0;background:#131722;font-family:-apple-system,Trebuchet MS,Roboto,sans-serif}
 #c{position:absolute;inset:0}
@@ -60,12 +70,13 @@ const renk=['#2962ff','#ff9800','#e91e63'];
 C.ema.forEach((e,i)=>{const l=ch.addLineSeries({color:renk[i%3],lineWidth:2,lastValueVisible:false,priceLineVisible:false});l.setData(e.d);});
 C.lvl.forEach(x=>s.createPriceLine({price:x.p,color:'#f0b90b',lineWidth:2,lineStyle:2,axisLabelVisible:true,title:x.e}));
 C.tl.forEach(x=>{const l=ch.addLineSeries({color:'#b388ff',lineWidth:2,lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false});l.setData([{time:x.a,value:x.pa},{time:x.b,value:x.pb}]);});
+(C.kv||[]).forEach(k=>{const l=ch.addLineSeries({color:'#2962ff',lineWidth:4,lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false});l.setData(k);});
 const o=C.ohlc,cl=C.deg>=0?'up':'dn',f=n=>n.toFixed(2);
 document.getElementById('leg').innerHTML='<b>'+C.baslik+'</b>'+C.aralik+' · <span class="'+cl+'">A '+f(o.open)+' Y '+f(o.high)+' D '+f(o.low)+' K '+f(o.close)+' '+(C.deg>=0?'+':'')+C.deg.toFixed(2)+'%</span>'+C.ema.map((e,i)=>' <span style="color:'+renk[i%3]+'">EMA '+e.p+'</span>').join('');
 </script></body></html>"""
 
 
-def ciz(t, ay=6, aralik="1d", seviyeler=(), cizgiler=(), emalar=(), out=None, baslik=None, w=1200, h=675, fs=13):
+def ciz(t, ay=6, aralik="1d", seviyeler=(), cizgiler=(), emalar=(), out=None, baslik=None, w=1200, h=675, fs=13, kavisler=()):
     rows_all = yahoo(t, {"1d": "2y", "1wk": "10y"}.get(aralik, "2y"), aralik)
     n = int(ay * (21 if aralik == "1d" else 4.3))
     rows = rows_all[-n:]
@@ -74,6 +85,7 @@ def ciz(t, ay=6, aralik="1d", seviyeler=(), cizgiler=(), emalar=(), out=None, ba
                lvl=[{"p": p, "e": e} for p, e in seviyeler],
                tl=[{"a": a, "pa": pa, "b": b, "pb": pb} for a, pa, b, pb in cizgiler],
                ema=[{"p": p, "d": ema(rows_all, p)[-n:]} for p in emalar],
+               kv=[kavis(rows, k) for k in kavisler],
                ohlc=rows[-1], deg=round((son / once - 1) * 100, 2))
     html = HTML.replace("__LF__", str(int(fs*1.25))).replace("__BF__", str(int(fs*2.4))).replace("__LIB__", open(os.path.join(D, "lwc.js")).read()).replace("__CFG__", json.dumps(cfg))
     tmp = tempfile.NamedTemporaryFile("w", suffix=".html", delete=False)
@@ -99,6 +111,7 @@ if __name__ == "__main__":
     a.add_argument("--seviye", action="append", default=[])
     a.add_argument("--cizgi", action="append", default=[])
     a.add_argument("--ema", default="")
+    a.add_argument("--kavis", action="append", default=[], help="fincan: SOLTARIH:fiyat,DIPTARIH:fiyat,SAGTARIH:fiyat")
     a.add_argument("--baslik")
     a.add_argument("--out")
     a.add_argument("--dikey", action="store_true")
@@ -106,4 +119,4 @@ if __name__ == "__main__":
     sv = [(float(s.split(":", 1)[0]), s.split(":", 1)[1] if ":" in s else "") for s in x.seviye]
     cz = [(c.split(":")[0], float(c.split(":")[1]), c.split(":")[2], float(c.split(":")[3])) for c in x.cizgi]
     em = [int(e) for e in x.ema.split(",") if e]
-    print(ciz(x.t, x.ay, x.aralik, sv, cz, em, x.out, x.baslik, *((1080, 1350, 22) if x.dikey else (1200, 675, 13))))
+    print(ciz(x.t, x.ay, x.aralik, sv, cz, em, x.out, x.baslik, *((1080, 1350, 22) if x.dikey else (1200, 675, 13)), kavisler=x.kavis))
