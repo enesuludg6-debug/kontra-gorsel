@@ -147,6 +147,21 @@
    "kural": "tek",
    "sonraki": "2027-01-03T20:30",
    "ne": "SERİ 11 Ayın ilk Pazar'ı 'Sezon karnesi': bilanço beklenti/hüküm isabet dökümü (bilanco_hukum, is_defteri). Bitince bir sonraki ayın ilk Pazar'ına takvim.py ekle ile yeniden kur."
+  },
+  "seri_analist": {
+   "kural": "haftalik 1 21:30",
+   "sonraki": "2026-12-08T21:30",
+   "ne": "SERİ 12 Salı 'Analist ne dedi?': haftanın en çok ses getiren hedef fiyat / not değişikliği (UW get_analyst_ratings), katılıp katılmadığımız tek cümle gerekçeyle; şirket logosu."
+  },
+  "seri_fon": {
+   "kural": "haftalik 2 21:30",
+   "sonraki": "2026-12-09T21:30",
+   "ne": "SERİ 13 Çarşamba 'Fon ne aldı?': büyük fonların son 13F dosyalarından en dikkat çekici yeni/artırılan pozisyon (UW get_institution_holdings / get_institutional_ownership_by_ticker); 13F'in 45 gün gecikmeli olduğu yazılır; logolar."
+  },
+  "seri_vade_cuma": {
+   "kural": "haftalik 4 13:30",
+   "sonraki": "2026-12-11T13:30",
+   "ne": "SERİ 14 Cuma öğlen 'Hafta sonu öncesi pozisyon': o Cuma dolan opsiyonlarda en büyük açık pozisyon seviyeleri, max pain ve GEX (UW get_max_pain, get_gex_levels) SPY/QQQ + en çok konuşulan 1-2 hisse; seviye konuşan TA değilse grafik yok (kart/logo)."
   }
  }
 }

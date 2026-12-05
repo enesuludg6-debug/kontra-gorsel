@@ -13,6 +13,7 @@ Ne zaman: Takvimdeki rutin işleri (sabah dörtlüsü, vadeli, GEX, sektör, haf
 ## SERİLER (Enes 05.12 15:15 onay; takvimde seri_* işleri, açıklama takvim.json'da)
 - Günlük: 19:00 Günün balinası (en büyük opsiyon işlemi, kart) · Hafta içi 21:00 '1 dakikada 1 kavram' (sade, örnekli; kavramlar alt_veri/kavramlar.md, tekrar yok) · Hafta içi 23:30 Karanlık havuzun en büyüğü (blok kart).
 - Haftalık: Pzt 19:00 Kongre ne aldı · Salı 19:00 İçeriden alım · Çarşamba 19:00 Bellek ve çip nabzı · Perşembe 19:00 Açığa satış listesi · Cuma 23:30 Haftanın kazanan ve kaybedenleri · Cmt 20:00 Haftanın yanlışı · Pazar 20:00 Bir tez (uzun).
+- Ek (Enes 15:44): Salı 21:30 Analist ne dedi? · Çarşamba 21:30 Fon ne aldı? (13F, 45 gün gecikme notu) · Cuma 13:30 Hafta sonu öncesi pozisyon (vade, max pain, GEX).
 - Aylık: ayın ilk Pazar'ı 20:30 Sezon karnesi.
 - Seri tweetleri de kapı, doğrulama, görsel kurallarına tabi; veri yoksa o gün atlanır, takvim.py bitti + DONGU notu. Aynı gün aynı ticker en çok 2 tweet (seri dahil).
 - Pazar 19:00 haftalık takvim tweeti, Cumartesi 'gelecek hafta bilançolar' atıldıysa ekonomik veri/Fed takvimi açısından yapılır.
