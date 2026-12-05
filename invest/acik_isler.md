@@ -6,4 +6,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [her açılış] $LAES 4,29 direnç / 3,23 destek (Buffer 6b12c855): 4,29 üstü kapanışta takip tweeti; 3,23 altı kapanışta tweet yok.
 - [12.12 civarı] OpenAI gelir haberi sonrası $CRWV $NBIS $ORCL: yeni veri (OpenAI açıklaması, CDS) gelirse güncelleme tweeti.
 - [Enes] EU FİNANS sayfası: Enes herkese açık paylaşacak (Claude linki ya da Pages); SPK/vergi için müşavir-avukat önerildi.
-- [05.12 BUGÜN] Enes 13:27: bugün EN AZ 20 sistem tweeti (13:27'de 6). Her nabız açığı kapatır; kapı ve doğrulama aynen.
+- [05.12 BUGÜN] Enes 13:27: bugün EN AZ 20 sistem tweeti. 13:35 itibarıyla 6 atıldı + 10 planlı (son planlı 18:30) = 16; kalan 4+ akşam nabızlarından (18:05-00:05 taramaları). Kapı ve doğrulama aynen.
