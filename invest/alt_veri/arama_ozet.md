@@ -595,3 +595,7 @@ ikinci derece: talkmarkets.com
 
 ## 05.12 01:35 NVDA-10Q-SON-GUN
 - vlsi.kr (EDGAR'ı 04.12 kapanışta kontrol ettiğini yazıyor): 4 Aralık son günü dosyasız geçti, ne 10-Q ne NT 10-Q. Kural 12b-25: NT 10-Q en geç 7 Aralık Pazartesi, 10-Q 9 Aralık'a kadar gelirse zamanında sayılır. Yahoo/Barron's: Semafor'a göre gecikme sebebi bilinmiyor. CFO Dive: Kress 1 Aralık UBS konferansında 'daha fazla özen gerekti' dedi. Bizim sec.gov kontrolümüz yapılamadı (onay bekledi).
+
+## 05.12 10:25 KORKU-ACGOZLULUK
+- CNN Korku-Açgözlülük 04.12 kapanış: 40 (korku) — finhacker.cz (CNN verisi, 4 Ara 16:18 ET), worldmonitor.app (CNN 40), MacroMicro 41,11. 03.12: 47 (nötr) — feargreedmeter.com. Kripto Korku-Açgözlülük (Alternative.me) 04.12: 6, Şubat'tan beri en düşük — TradingView/CryptoBriefing + cryptotimes.io. VIX (Yahoo ^VIX): 03.12 kapanış 18,46, 04.12 kapanış 21,67.
+- Eşik: VIX 25 (kendi seçtiğimiz izleme eşiği, veri değil); VIX 04.12 kapanış 21,67 < 25.
