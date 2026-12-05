@@ -184,6 +184,8 @@ YZ114 += [
     # 6) belirsiz zaman/miktar
     (r"son dönemde|kısa vadede|önümüzdeki süreçte|uzun zamandır|bir süredir|yakın zamanda|bir hayli", "belirsiz zaman/miktar: tarih ya da rakam yaz ('3 haftadır', 'Aralık'ta')"),
 ]
+# SERİ BAŞLIĞI YOK (Enes 05.12 15:45): seriler iç isim; tweette başlık/etiket olarak yazılmaz, yalnız konunun kendisi.
+YZ114 += [(r"(günün balinası|1 dakikada 1 kavram|bir dakikada bir kavram|karanlık havuzun en büyüğü|kongre ne aldı|içeriden alım\s*[:|-]|bellek ve çip nabzı|açığa satış listesi|haftanın kazanan(ları)? ve kaybeden|haftanın yanlışı|bir tez\s*[:|-]|sezon karnesi|analist ne dedi|fon ne aldı|hafta sonu öncesi pozisyon|ne demiştik)", "seri başlığı tweette yazılmaz (Enes 05.12 15:45): konunun kendisini yaz")]
 for r_, ad in YZ114:
     if re.search(r_, low, flags=re.M):
         hata.append("114: " + ad)

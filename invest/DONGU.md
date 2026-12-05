@@ -1112,3 +1112,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 15:12 (05.12) KURAL NABIZ 6-B (Enes 15:11 onay): boş nabızda kendi verimizden en çok 1 tweet (UW akış -> karanlık havuz -> insider/Kongre -> bilanço takvimi -> performans -> eğitici); tara.py hafta sonu 6 saatlik pencere.
 - 15:17 (05.12) SERİLER (Enes 15:15 onay): takvime 10 tekrarlayan + 1 aylık seri eklendi (seri_balina, seri_kavram, seri_karanlik, seri_kongre, seri_iceriden, seri_bellek, seri_aciga, seri_hafta_kazanan, seri_yanlis, seri_tez, seri_karne); gunluk-isler.md SERİLER bölümü; alt_veri/kavramlar.md listesi. İlk çalışanlar: bugün 19:00 balina, 20:00 haftanın yanlışı.
 - 15:45 (05.12) SERİLER ek (Enes 15:44): seri_analist (Salı 21:30), seri_fon (Çarşamba 21:30), seri_vade_cuma (Cuma 13:30).
+- 15:47 (05.12) KURAL (Enes 15:45): seri başlıkları tweette yazılmaz, yalnız konu; yasak.py'ye seri adları listesi eklendi (Ne demiştik dahil); gunluk-isler SERİLER ve 5.9 güncellendi.
