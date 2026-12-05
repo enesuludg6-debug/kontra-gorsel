@@ -626,3 +626,9 @@ ikinci derece: talkmarkets.com
 ## 05.12 11:05 X-GORUS $LAES
 - iyimser: @sunxliao (04.12: kuantum/şifre korkusu $LAES, $SILC gibi kuantum güvenli şifre hisselerine para çekiyor), Mark Chen (05.12: söylenti PQC geçiş çağrısını gölgelememeli)
 - kötümser/karşı: @IncomeSharks (05.12: kripto tarafında dip çağrısı için erken, korku sürüyor), @damnang2 (P=BQP olasılığı düşük; PQC zaten standart boyutta dayanıklı, aciliyet abartılmamalı)
+
+## 05.12 12:10 NVDA-SUNUCU-SEVKIYAT
+- Benzinga (Nikkei Asia, belge ve e-postalar): Nvidia sunucu tedarikçi ve üretim ortaklarına tüm sunucu sevkiyatını hemen durdurma talimatı verdi; talimat Jensen Huang'ın göreve dönüşünden bir gün sonra geldi; önceden onaylanan siparişler de Global Trade Compliance incelemesinden yeniden geçiyor. CryptoBriefing/TokenPost: Compal ve AsusTek'e AI sunucu sevkiyatını askıya alma çağrısı; NVDA Cuma -%7,81, 138,81 $. The Inference (TrendForce'a dayanarak): üreticiler beklerken %50-100 peşin ödeme istiyor; sekiz haftalık inceleme bazı siparişleri bir sonraki mali yıla kaydırabilir. @LIWEI_TWCapital X 05.12 aynı haber.
+## 05.12 12:10 X-GORUS $NVDA
+- kötümser: @KobeissiLetter (04.12: 'NVDA yeni Enron' anlatısı yayılıyor), @LIWEI_TWCapital (sevkiyat durdurma), @Jake__Wujastyk (10-Q geciktikçe şüphe artar)
+- iyimser/karşı: @garyblack00 (10-Q gecikmesini büyük risk görmüyor), @MrMikeInvesting (Şubat vadeli büyük call alımı)
