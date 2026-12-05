@@ -68,6 +68,11 @@ if __name__ == '__main__':
     if k == 'tur':   # her saatlik taramanın sonunda
         if not xapi.butce_ok(1500): print('BUTCE (206): ekler atlandı'); sys.exit(0)
         yanitlar(); tr(); gundem()
-        h = datetime.now().hour
-        if h in (12, 22) or not os.path.exists(f'{D}/performans.json'): performans(); takipci()
+        from datetime import timezone, timedelta
+        h = datetime.now(timezone(timedelta(hours=3))).hour   # TSİ (05.12 düzeltme: eskiden UTC'ye bakıyordu, 15:00/01:00'de çalışıyordu)
+        if h in (12, 22) or not os.path.exists(f'{D}/performans.json'):
+            performans(); takipci()
+            import subprocess, sys as _s   # Enes 05.12 12:49: öğrenme modülü (ogren.py) her 12:00 ve 22:00
+            subprocess.run([_s.executable, os.path.join(os.path.dirname(D), 'ogren.py'), 'topla', '3'])
+            subprocess.run([_s.executable, os.path.join(os.path.dirname(D), 'ogren.py'), 'analiz'])
     else: globals()[k]()
