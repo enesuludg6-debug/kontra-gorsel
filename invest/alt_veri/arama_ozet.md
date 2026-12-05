@@ -632,3 +632,19 @@ ikinci derece: talkmarkets.com
 ## 05.12 12:10 X-GORUS $NVDA
 - kötümser: @KobeissiLetter (04.12: 'NVDA yeni Enron' anlatısı yayılıyor), @LIWEI_TWCapital (sevkiyat durdurma), @Jake__Wujastyk (10-Q geciktikçe şüphe artar)
 - iyimser/karşı: @garyblack00 (10-Q gecikmesini büyük risk görmüyor), @MrMikeInvesting (Şubat vadeli büyük call alımı)
+
+## 05.12 13:40 HAFTA-OZET (kendi hesap, Yahoo kapanışları 27.11 -> 04.12)
+- IONQ +%24,1 (30,99), SNDK +%20,0 (102,46), NBIS +%13,6, MU +%12,4 (727,08), LITE +%12,3, ANET +%12,2; MSTR -%21,1, COIN -%14,7, CRDO -%11,5, ORCL -%9,0, MSFT -%8,7, NVDA -%7,8; NDX +%0,6 (26.895), S&P 500 -%0,0 (7.297), Russell 2000 +%0,8.
+## 05.12 13:40 AKIS (UW get_flow_alerts 04.12, ask tarafı, prim sırası)
+- SNDK270521P00097500: 7.720 kontrat x 20,85, toplam 16,10 mn $ (ask 16,09 mn = %100), 19:46 TSİ, hisse 102,25, OI 11.584, hacim 7.730.
+- IONQ270115P00030000: 20.067 kontrat x 4,45, 8,93 mn $ (ask %100), süpürme + floor, 23:57 TSİ, hisse 30,78, hacim 25.432 > OI 17.147 (yeni pozisyon Pazartesi OI ile teyit).
+- MU270319P00750000: 18:01 TSİ 419 kontrat 4,91 mn $ (ask %67) + 19:31 TSİ 582 kontrat 6,49 mn $ (ask %79) = 11,4 mn $; MU280121C00750000 22:36 TSİ 192 kontrat 3,87 mn $ (ask %93). MU bilanço 17.12 (UW next_earnings_date).
+- TSLA280616C00400000: 300 kontrat x 116,05, 3,48 mn $ (ask 1,56 mn), 17:41 TSİ, hisse 419,29. AMD270115P00440000: 858 kontrat x 37,9, 3,25 mn $ (ask %99,7), 18:51 TSİ, hisse 444,15.
+## 05.12 13:40 BILANCO-TAKVIM (UW get_upcoming_earnings)
+- LULU 08.12 kapanış sonrası (beklenen hareket ±9,8 $ = %9,7), AVGO 09.12 kapanış sonrası (±28,88 $ = %9,1), ADBE 09.12 kapanış sonrası (±18,92 = %8,7), CIEN 10.12 açılış öncesi (±34,62 = %12,5), COST 10.12 kapanış sonrası (±35,57 = %3,2). Yüzde: kendi hesap (beklenen hareket / fiyat).
+## 05.12 13:40 X-GORUS $MU
+- iyimser: @jukan05 (NAND piyasası gelecek yıl sanıldığı kadar kötü olmaz), TrendForce (DRAM arzı sıkı); kötümser: UW akış (MU ve SNDK'da büyük put), @jukan05 (YMTC arz riski)
+## 05.12 13:40 X-GORUS $AVGO
+- iyimser: TSMC töreninde Hock Tan daha fazla wafer istedi (@StockSavvyShay 04.12); kötümser: NVDA sevkiyat durdurma ve ihracat incelemesi tüm AI tedarik zincirine yayılabilir (Benzinga/Nikkei)
+## 05.12 13:40 X-GORUS $MSTR
+- kötümser: @KobeissiLetter (zarar büyüyor), @Mr_Derivatives (Saylor tasfiye beklentisi); iyimser: Musk/Winklevoss (BTC kuantum güvenli olunca hızla toparlanır, @wallstengine 05.12)

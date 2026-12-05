@@ -100,7 +100,7 @@ def opsiyon(t, tarih, spot, rows, out):
     d.text((70, 330), f"{top:.1f}".replace(".", ",") + " mn $", font=f("b", 120), fill=INK)
     d.text((70, 480), ("Call" if cp == {"C"} else "Put" if cp == {"P"} else "Toplam") + " primi", font=f("m", 36), fill=MU2)
     # tablo
-    X = [70, 230, 470, 680, 1010]; HD = ["SAAT", "VADE", "KULLANIM", "ADET", "PRİM"]
+    X = [70, 225, 445, 625, 1010]; HD = ["SAAT", "VADE", "KULLANIM", "ADET", "PRİM"]
     y = 580; d.line((70, y, W - 70, y), fill=BRD, width=2)
     for x, h in zip(X, HD): d.text((x, y + 24), h, font=f("s", 24), fill=MU2, anchor="ra" if h == "PRİM" else "la")
     y += 80
