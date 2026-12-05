@@ -92,6 +92,61 @@
    "kural": "tek",
    "sonraki": "2026-12-10T14:30",
    "ne": "CIEN bilanço (açılış öncesi): beklenti 14:30, açıklama sonrası 5.13 akışı"
+  },
+  "seri_balina": {
+   "kural": "gunluk 19:00",
+   "sonraki": "2026-12-05T19:00",
+   "ne": "SERİ 1 Günün balinası: son işlem gününün en büyük tek opsiyon işlemi (UW get_flow_alerts, prim sırası, ask tarafı ağırlıklı), sade_kart opsiyon kartı. Hafta sonu Cuma verisi; o gün tweetlenmemiş ticker."
+  },
+  "seri_kavram": {
+   "kural": "haftaici 21:00",
+   "sonraki": "2026-12-07T21:00",
+   "ne": "SERİ 2 '1 dakikada 1 kavram': tek finans kavramı sade dille (VIX, put/call, beklenen hareket, GEX, açığa satış...), 3-4 paragraf, örnekli; kavram listesi alt_veri/kavramlar.md'de, aynısı tekrar etmez. Görsel: konuyla ilgili logo ya da sabit kart."
+  },
+  "seri_karanlik": {
+   "kural": "haftaici 23:30",
+   "sonraki": "2026-12-07T23:30",
+   "ne": "SERİ 3 Karanlık havuzun en büyüğü: günün en büyük blok işlemi (UW get_dark_pool_trades, endeks/ETF hariç), sade_kart blok kartı. Yön veride yoksa 'alım' denmez; QCT/ortalama fiyat işlemi korunma olabilir notu."
+  },
+  "seri_kongre": {
+   "kural": "haftalik 0 19:00",
+   "sonraki": "2026-12-07T19:00",
+   "ne": "SERİ 4 Pazartesi 'Kongre ne aldı': geçen haftanın en büyük Kongre işlemleri (UW get_politics_flow amounts_desc / get_recent_congress_trades). Alım ve satım ayrı belirtilir, bildirim gecikmesi yazılır. Siyasi yorum yok."
+  },
+  "seri_iceriden": {
+   "kural": "haftalik 1 19:00",
+   "sonraki": "2026-12-08T19:00",
+   "ne": "SERİ 5 Salı 'İçeriden alım': yöneticilerin kendi şirket hissesindeki büyük ALIMLARI (UW insider; planlı 10b5-1 satışları sayılmaz). Görsel şirket logosu."
+  },
+  "seri_bellek": {
+   "kural": "haftalik 2 19:00",
+   "sonraki": "2026-12-09T19:00",
+   "ne": "SERİ 6 Çarşamba 'Bellek ve çip nabzı': DRAM/NAND fiyat haberleri, MU/SNDK/SK Hynix/Samsung gelişmeleri, TrendForce verisi; haftanın tek en önemli bellek gelişmesi."
+  },
+  "seri_aciga": {
+   "kural": "haftalik 3 19:00",
+   "sonraki": "2026-12-10T19:00",
+   "ne": "SERİ 7 Perşembe 'Açığa satış listesi': en yüksek açığa satış oranlı hisseler (UW get_short_screener), sıkışma riski; 3-5 isim, görsel logolar."
+  },
+  "seri_hafta_kazanan": {
+   "kural": "haftalik 4 23:30",
+   "sonraki": "2026-12-11T23:30",
+   "ne": "SERİ 8 Cuma akşamı 'Haftanın kazanan ve kaybedenleri': takip evreninde haftalık % (Yahoo, önceki Cuma kapanışından), iki ayrı tweet, logolar."
+  },
+  "seri_yanlis": {
+   "kural": "haftalik 5 20:00",
+   "sonraki": "2026-12-05T20:00",
+   "ne": "SERİ 9 Cumartesi 'Haftanın yanlışı': bu hafta tutmayan bir tespitimiz (is_defteri TUTMADI, HATA_GUNLUGU), dürüstçe ne dedik / ne oldu / ne öğrendik. 'Ne demiştik'in tamamlayıcısı."
+  },
+  "seri_tez": {
+   "kural": "haftalik 6 20:00",
+   "sonraki": "2026-12-06T20:00",
+   "ne": "SERİ 10 Pazar 'Bir tez': haftanın temasını 4-5 paragraf uzun anlatım (UZUN=1), sade dil, rakam kaynaklı; uzman taraması (arama_ozet UZMAN-TARAMA) şartı varsa yapılır."
+  },
+  "seri_karne": {
+   "kural": "tek",
+   "sonraki": "2027-01-03T20:30",
+   "ne": "SERİ 11 Ayın ilk Pazar'ı 'Sezon karnesi': bilanço beklenti/hüküm isabet dökümü (bilanco_hukum, is_defteri). Bitince bir sonraki ayın ilk Pazar'ına takvim.py ekle ile yeniden kur."
   }
  }
 }

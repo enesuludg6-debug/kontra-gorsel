@@ -10,5 +10,12 @@ Ne zaman: Takvimdeki rutin işleri (sabah dörtlüsü, vadeli, GEX, sektör, haf
 5.12 Bilanço öncesi beklenti tweeti. 5.13 Açıklanınca +1/+6/+30 dk X taraması; ilk tweet madde listesi ("$TICKER <dönem>", "kalem: gerçek / Beklenti: X", 2-3 özel kalem, rehber), hemen "neden düştü/yükseldi", 15 dk sonra analiz + beğendim/beğenmedim.
 5.14 Günde 30-50 sistem tweeti; sayı için zayıf tweet yok. 5.15 Öncelik son dakika. 5.16 Zamana duyarlı arka arkaya, diğerleri 10-20 dk arayla. 5.17 X taraması açılış öncesi 2 saatte bir, sonra her saat, 01:00'e kadar. 5.18 Biçimler karışık: kısa tek cümle, tartışma açan görüş, açıklayıcı (tek kavramla haber), tarihsel istatistik.
 
+## SERİLER (Enes 05.12 15:15 onay; takvimde seri_* işleri, açıklama takvim.json'da)
+- Günlük: 19:00 Günün balinası (en büyük opsiyon işlemi, kart) · Hafta içi 21:00 '1 dakikada 1 kavram' (sade, örnekli; kavramlar alt_veri/kavramlar.md, tekrar yok) · Hafta içi 23:30 Karanlık havuzun en büyüğü (blok kart).
+- Haftalık: Pzt 19:00 Kongre ne aldı · Salı 19:00 İçeriden alım · Çarşamba 19:00 Bellek ve çip nabzı · Perşembe 19:00 Açığa satış listesi · Cuma 23:30 Haftanın kazanan ve kaybedenleri · Cmt 20:00 Haftanın yanlışı · Pazar 20:00 Bir tez (uzun).
+- Aylık: ayın ilk Pazar'ı 20:30 Sezon karnesi.
+- Seri tweetleri de kapı, doğrulama, görsel kurallarına tabi; veri yoksa o gün atlanır, takvim.py bitti + DONGU notu. Aynı gün aynı ticker en çok 2 tweet (seri dahil).
+- Pazar 19:00 haftalık takvim tweeti, Cumartesi 'gelecek hafta bilançolar' atıldıysa ekonomik veri/Fed takvimi açısından yapılır.
+
 ## BRİF SCRİPTLERİ (KITAP3)
 Rutin işte önce varsa brif scriptini çalıştır (veriyi çeker, süzer, 15 satır verir); modele ham veri yüklenmez. Script yoksa bu işi ilk yaptığında yaz: invest/brif/<is>.py. Sıra: sabah_dortlu, gex, vadeli, sektor.

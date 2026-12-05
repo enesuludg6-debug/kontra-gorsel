@@ -1,0 +1,16 @@
+# Kavram serisi (anlatılanlar işaretlenir)
+- [x] Shor algoritması / periyot (05.12)
+- [x] Galaktik algoritma / DRAM (05.12)
+- [ ] VIX nedir
+- [ ] Put/call oranı
+- [ ] Beklenen hareket (implied move)
+- [ ] GEX / gama pozisyonu
+- [ ] Max pain
+- [ ] Açığa satış oranı ve sıkışma
+- [ ] Karanlık havuz
+- [ ] Opsiyon zaman değeri (theta)
+- [ ] Örtük oynaklık ezilmesi (IV crush)
+- [ ] Seyrelme ve hisse geri alımı
+- [ ] Serbest nakit akışı
+- [ ] RPO / kalan performans yükümlülüğü
+- [ ] Brüt marj
