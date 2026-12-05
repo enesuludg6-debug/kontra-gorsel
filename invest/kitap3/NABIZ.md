@@ -1,4 +1,5 @@
 # NABIZ — saatlik tek görev (KITAP3)
+Ek kurallar: kitap3/gelistirme.md (G1-G9, Enes 05.12). Her nabız 6. adımdan önce G6 tazelik kontrolünü yapar.
 1. `cd` repo, `git pull --rebase` (yoksa klonla).
 2. KİLİT: invest/AKTIF_HESAP.md `AKTIF:` görev mesajındaki HESAP değilse hiçbir şey yapma, kapat.
 3. KURULUM: `python3 invest/kurulum_kontrol.py`; eksik olan yalnız bağlı işi atlatır, Enes'e günde 1 satır.

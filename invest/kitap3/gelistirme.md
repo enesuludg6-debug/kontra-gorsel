@@ -1,0 +1,11 @@
+# GELİŞTİRME — Enes 05.12 18:02 onayı ("onun dışındakileri kabul ediyorum")
+Reddedilen: TR gündemi (fon/BIST) — hesap ABD odaklı; TR konusu yalnız ABD yatırımcısını doğrudan ilgilendiriyorsa (yurt dışı hisse vergisi, aracı kurum erişimi, dolar/TL'nin ABD portföyüne etkisi).
+
+G1 ALINTI TWEET: taramada büyük İngilizce hesabın (gör >= 20 bin ya da hız yüksek) tweeti konuysa önce alıntı düşün: Buffer create_post metadata.twitter.retweet.id = tweet id, text = Türkçe yorum (kapıdan geçer, görsel şartı alıntıda aranmaz çünkü alıntılanan tweet görünür). Günde en çok 4 alıntı. Yorum tercüme değil, görüş + rakam.
+G2 FLOOD: derin araştırma (3+ kaynak, 4+ paragraf) 3-5 tweetlik zincir: metadata.twitter.thread (her parça ayrı kapı; ilk parça tek başına anlamlı iddia; görsel ilk parçada). Günde en çok 2.
+G3 SAAT: öğrenme verisi (ogrenme_aday.md) 18-21 TSİ +%53, 00-03 -%37. Kuyruğun ağırlığı 18:00-21:30 arası; 00:00-03:00 yalnız acil haber ve gece özeti. ogren.py her analizde saat bulgusunu yenilerse bu bölüm Enes'e teklif edilerek güncellenir.
+G5 SİCİL ("ne demiştik" başlıksız): açık işlerdeki her takip satırı vadesinde sonuçlanır -> TUTTU ya da TUTMADI tweeti (tarih + o günkü fiyat + bugünkü fiyat). Tutmayan da atılır. TA içerikli sicil için Enes'in ilk TA onayı yeterli sayılır (aynı ticker, aynı seviye). Seri başlığı yasağı aynen.
+G6 KUYRUK TAZELİĞİ: her nabızda Buffer'daki planlı tweetler `python3 invest/tazelik.py < metin` ile kontrol; SAPMA (%3+) varsa metin düzeltilir, yeni metin kapıdan BİR kez geçer, edit_post. (05.12 BTC 45 bin -> 42 bin olayı.)
+G7 HIZLI TARAMA (15 dk): 10:00-01:00 arası :20, :35, :50'de `HIZLI=1 python3 invest/x_api/tara.py 0.4`; yalnız son dakika (yaş < 0.5 s, büyük hesap, rakamlı) -> shareNow. Değilse iş yok, kayıt tek satır. Zincir: 'Hızlı tarama (KITAP3)' send_later, nabızla aynı kilit kuralı.
+G8 GECE SEANSI: ABD hisselerinin 23 saat işlem görmeye başladığı doğrulanırsa (borsa duyurusu) gece seansında %5+ hareket eden büyük hisse için kısa tweet türü (HABER). Doğrulanmadan kullanılmaz.
+G9 BİLANÇO AZALT: öğrenme verisi bilanço -%47. Bilanço kartı yalnız sürprizde: beklentiden %5+ sapma, rehber değişikliği ya da %8+ fiyat tepkisi. Gerisi 00:05 gece özetinde tek satır.

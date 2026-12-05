@@ -1,9 +1,12 @@
 """Saatlik tarama (kural 196/199): liste50 hesaplarının son N saatteki orijinal tweetlerini çeker, puanlar."""
-import os, json, os, sys, time, re, statistics as st
+import json, os, sys, time, re, statistics as st
 from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(__file__)); import xapi
 D = os.path.dirname(__file__)
 L = json.load(open(f'{D}/liste50.json'))
+# HIZLI=1 (Enes 05.12 18:02, 15 dk hızlı tarama): yalnız haber hızı yüksek ilk 12 hesap + büyük haber hesapları
+if os.environ.get('HIZLI') == '1':
+    L = L[:12] + [h for h in ('KobeissiLetter', 'unusual_whales', 'DeItaone') if h not in L[:12]]
 saat = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5
 from datetime import datetime as _dt, timezone as _tz, timedelta as _td
 if _dt.now(_tz(_td(hours=3))).weekday() >= 5 and saat < 6: saat = 6.0   # Enes 05.12 15:11: hafta sonu X sessiz, tarama 6 saate bakar

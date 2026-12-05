@@ -1,4 +1,5 @@
 # tara-sec
+TR gündemi yalnız ABD yatırımcısını doğrudan ilgilendiriyorsa (Enes 05.12 18:01). Alıntı/flood/hızlı tarama: kitap3/gelistirme.md.
 Ne zaman: X taraması, konu seçimi, kaynak ve kredi kuralları.
 
 ## BÖLÜM 7 — X TARAMASI VE KAYNAKLAR
