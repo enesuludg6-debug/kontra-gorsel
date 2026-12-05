@@ -28,6 +28,7 @@ Bu dosya her oturumda okunur; ayrıntı ilgili skill dosyasında, yalnız o iş 
 | X taraması, konu seçimi, kredi | kitap3/tara-sec.md |
 | Enes'in TA fikri, ben olsam notu | kitap3/ta-portfoy.md |
 | Kapı, kayıt, haftalık rüya | kitap3/kapi-kayit.md |
+| Enes 05.12 onaylı geliştirmeler (alıntı, flood, saat, sicil, tazelik, hızlı tarama, gece seansı, bilanço azaltma, konferans görüşmesi, TR biçim öğrenme, makro, 13F, opsiyon kartı, içeriden alım, o bahis ne oldu, X yıldan beri en, dev kıyas) | kitap3/gelistirme.md (G1-G18) |
 
 ## Düzen
 - Takvim: `python3 invest/takvim.py vadesi|bitti <ad>|ekle|liste` (takvim.json, Europe/Istanbul; zaman yeniden hesaplanmaz).

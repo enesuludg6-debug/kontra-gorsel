@@ -46,7 +46,7 @@
   "haftalik_takvim": {
    "kural": "haftalik 6 19:00",
    "sonraki": "2026-12-06T19:00",
-   "ne": "Pazar: önümüzdeki haftanın takvimi tweeti"
+   "ne": "Pazar: önümüzdeki haftanın takvimi tweeti | G12: haftanın ABD makro veri saatlerini (TÜFE/ÜFE, tarım dışı istihdam, PCE, Fed) takvim.py ekle ile tek iş olarak gir (açıklamadan 10 dk önce): beklenti hazır, açıklanınca gelen + beklenti kartı shareNow."
   },
   "liste_yenileme": {
    "kural": "haftalik 6 21:00",
@@ -56,7 +56,7 @@
   "performans": {
    "kural": "haftalik 6 22:00",
    "sonraki": "2026-12-06T22:00",
-   "ne": "haftalık performans: tür/saat medyan görüntülenme, kitapta ayar önerisi; SONUNDA RÜYA adımı (kitap3/kapi-kayit.md): DONGU 7 günden eskisi arşive, ogrenilen.md doğrula/buda/birleştir"
+   "ne": "haftalık performans: tür/saat medyan görüntülenme, kitapta ayar önerisi; SONUNDA RÜYA adımı (kitap3/kapi-kayit.md): DONGU 7 günden eskisi arşive, ogrenilen.md doğrula/buda/birleştir | G11: ogren.py tr (x_api/tr_finans.json hesaplarının 7 günlük en iyi 10 tweetinin biçimi, ogrenme_aday.md sonuna). G3 saat bulgusu değiştiyse Enes'e teklif."
   },
   "kredi_raporu": {
    "kural": "haftalik 0 10:00",
@@ -76,7 +76,7 @@
   "13f_serisi": {
    "kural": "tek",
    "sonraki": "2027-02-15T09:05",
-   "ne": "çeyreklik 13F serisi başlangıcı"
+   "ne": "çeyreklik 13F serisi başlangıcı | G13 (gelistirme.md, Enes 05.12): 10 gün boyunca büyük fon yeni giriş/tam çıkış/%50+ değişim, günde en çok 3, seri başlığı yok; bitince 17.05, 16.08, 16.11 için yeniden kur."
   },
   "avgo_adbe_beklenti": {
    "kural": "tek",
@@ -162,16 +162,11 @@
    "kural": "haftalik 4 13:30",
    "sonraki": "2026-12-11T13:30",
    "ne": "SERİ 14 Cuma öğlen 'Hafta sonu öncesi pozisyon': o Cuma dolan opsiyonlarda en büyük açık pozisyon seviyeleri, max pain ve GEX (UW get_max_pain, get_gex_levels) SPY/QQQ + en çok konuşulan 1-2 hisse; seviye konuşan TA değilse grafik yok (kart/logo)."
+  },
+  "opsiyon_haftalik": {
+   "kural": "haftalik 4 23:00",
+   "sonraki": "2026-12-11T23:00",
+   "ne": "G14 Haftalık opsiyon kartı: haftanın en büyük 5 opsiyon bahsi (UW flow, prim, açılış ağırlıklı, tek hisse), sade_kart opsiyon + kısa metin."
   }
- },
- "opsiyon_haftalik": {
-  "kural": "haftalik 4 23:00",
-  "sonraki": "2026-12-11T23:00",
-  "ne": "G14 Haftalık opsiyon kartı: haftanın en büyük 5 opsiyon bahsi (UW flow, prim, açılış ağırlıklı, tek hisse), sade_kart opsiyon + kısa metin."
- },
- "f13_subat": {
-  "kural": "tek",
-  "sonraki": "2027-02-16T10:30",
-  "ne": "G13 13F dönemi başladı (son gün 14.02 Pazar -> 15.02 Pzt tatil, 16.02): 10 gün boyunca büyük fon yeni giriş/tam çıkış/%50+ değişim tweetleri, günde en çok 3. Bitince 17.05 için yeniden kur."
  }
 }
