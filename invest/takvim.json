@@ -113,12 +113,12 @@
   "seri_kongre": {
    "kural": "haftalik 0 19:00",
    "sonraki": "2026-12-07T19:00",
-   "ne": "SERİ 4 Pazartesi 'Kongre ne aldı': geçen haftanın en büyük Kongre işlemleri (UW get_politics_flow amounts_desc / get_recent_congress_trades). Alım ve satım ayrı belirtilir, bildirim gecikmesi yazılır. Siyasi yorum yok."
+   "ne": "SERİ 4 Pazartesi 'Kongre ne aldı': geçen haftanın en büyük Kongre işlemleri (UW get_politics_flow amounts_desc / get_recent_congress_trades). Alım ve satım ayrı belirtilir, bildirim gecikmesi yazılır. Siyasi yorum yok. | U8: ayın ilk Pazartesi'si get_politics_overview most_held listesi."
   },
   "seri_iceriden": {
    "kural": "haftalik 1 19:00",
    "sonraki": "2026-12-08T19:00",
-   "ne": "SERİ 5 Salı 'İçeriden alım': yöneticilerin kendi şirket hissesindeki büyük ALIMLARI (UW insider; planlı 10b5-1 satışları sayılmaz). Görsel şirket logosu."
+   "ne": "SERİ 5 Salı 'İçeriden alım': yöneticilerin kendi şirket hissesindeki büyük ALIMLARI (UW insider; planlı 10b5-1 satışları sayılmaz). Görsel şirket logosu. | U7: haftalık özet satırı get_insider_sector_flow."
   },
   "seri_bellek": {
    "kural": "haftalik 2 19:00",
@@ -128,7 +128,7 @@
   "seri_aciga": {
    "kural": "haftalik 3 19:00",
    "sonraki": "2026-12-10T19:00",
-   "ne": "SERİ 7 Perşembe 'Açığa satış listesi': en yüksek açığa satış oranlı hisseler (UW get_short_screener), sıkışma riski; 3-5 isim, görsel logolar."
+   "ne": "SERİ 7 Perşembe 'Açığa satış listesi': en yüksek açığa satış oranlı hisseler (UW get_short_screener), sıkışma riski; 3-5 isim, görsel logolar. | U11: get_short_screener si_float + borç ücreti, güncel tarihli satırlar, sıkışma adayları."
   },
   "seri_hafta_kazanan": {
    "kural": "haftalik 4 23:30",
@@ -153,7 +153,7 @@
   "seri_analist": {
    "kural": "haftalik 1 21:30",
    "sonraki": "2026-12-08T21:30",
-   "ne": "SERİ 12 Salı 'Analist ne dedi?': haftanın en çok ses getiren hedef fiyat / not değişikliği (UW get_analyst_ratings), katılıp katılmadığımız tek cümle gerekçeyle; şirket logosu."
+   "ne": "SERİ 12 Salı 'Analist ne dedi?': haftanın en çok ses getiren hedef fiyat / not değişikliği (UW get_analyst_ratings), katılıp katılmadığımız tek cümle gerekçeyle; şirket logosu. | U12: get_analyst_ratings büyük kurum değişiklikleri."
   },
   "seri_fon": {
    "kural": "haftalik 2 21:30",
@@ -174,6 +174,41 @@
    "kural": "tek",
    "sonraki": "2026-12-06T11:15",
    "ne": "Yaz-ses 3.1-A: Buffer list_posts includeMetrics (sent, son 30 gün, yalnız sistem) en çok görüntülenen 10 tweet SES_ORNEKLERI.md '## AYLIK EN İYİLER <ay>' bölümüne türüyle. Ardından `python3 invest/ogren.py konu_agirlik`. Bitince bir sonraki ayın 1'i 11:15 için takvim.py ekle ile yeniden kur."
+  },
+  "oi_birikim": {
+   "kural": "haftaici 18:15",
+   "sonraki": "2026-12-07T18:15",
+   "ne": "U1 Biriken bahis (gelistirme.md): get_open_interest_changes min_days_of_oi_increases>=5, 10 mlr $+, prim 1 mn $+; bid ağırlıklıysa U2 satıcı hikâyesi. Günde 1."
+  },
+  "tide": {
+   "kural": "haftaici 23:40",
+   "sonraki": "2026-12-07T23:40",
+   "ne": "U3 Piyasa gelgiti: net call/put primi gün sonu, tek tweet 'para hangi yöne aktı'."
+  },
+  "sektor_tide": {
+   "kural": "haftalik 3 21:30",
+   "sonraki": "2026-12-10T21:30",
+   "ne": "U4 Sektör ve ETF gelgiti haftalık: opsiyon parası hangi sektöre geçti."
+  },
+  "iv_sira": {
+   "kural": "haftalik 0 21:30",
+   "sonraki": "2026-12-07T21:30",
+   "ne": "U6 Oynaklık sıralaması: takip evreninde IV rank en uç hisseler."
+  },
+  "mevsim": {
+   "kural": "tek",
+   "sonraki": "2026-12-07T12:30",
+   "ne": "U10 Mevsimsellik: get_market_seasonality, bu ayın 20 yıllık ortalaması (Aralık QQQ ort %0,29, %58 artı). Bitince bir sonraki ayın ilk iş günü 12:30 için yeniden kur."
+  },
+  "tahmin_piyasasi": {
+   "kural": "haftalik 2 20:30",
+   "sonraki": "2026-12-09T20:30",
+   "ne": "U14 Tahmin piyasası balinaları (Finance/Crypto/ekonomi Politics): büyük bahis + olasılık."
+  },
+  "tahmin_piyasasi_cmt": {
+   "kural": "haftalik 5 21:30",
+   "sonraki": "2026-12-12T21:30",
+   "ne": "U14 Tahmin piyasası balinaları, Cumartesi."
   }
  }
 }
