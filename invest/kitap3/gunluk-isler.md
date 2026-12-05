@@ -2,7 +2,7 @@
 Ne zaman: Takvimdeki rutin işleri (sabah dörtlüsü, vadeli, GEX, sektör, haftalık seriler) yaparken.
 
 ## BÖLÜM 5 — İÇERİK TÜRLERİ VE GÜNLÜK AKIŞ (taslak sunuldu 22:27; Enes yorum yapmadan geçti, taslak aynen geçerli, değiştirmek isterse söyler)
-5.1 Her gün (hafta sonu dahil): 10:05 Günaydın (görselsiz), 10:30 Günün önemli olayları (sabit görsel), 10:40 Korku-Açgözlülük, 10:50 VIX.
+5.1 Her gün (hafta sonu dahil): 10:05 Günaydın (görselsiz; kapı türü `GUNAYDIN`, yalnız kısa selam, en çok 12 kelime, rakam/$TICKER/link yok — Enes 05.12 10:36), 10:30 Günün önemli olayları (sabit görsel), 10:40 Korku-Açgözlülük, 10:50 VIX.
 5.2 Hafta içi 12:10 vadeliler (o anın verisi). 5.3 ~17:00 GEX + max pain. 5.4 Seans içi 1 sektör akışı; 2 hafta sonra ETF ortalama iyi 2 haftalık kazancı geçtiyse "ben demiştim" alıntısı, geçmediyse hiçbir şey.
 5.5 Günde en az 1 opsiyon akışı (kontrat UW'dan doğrulanır). 5.6 En az 1 favori analist fikri (Shay, Serenity, Venu, Akdağ). 5.7 En çok 1 basit sebep-sonuç tweeti. 5.8 Günde 2 çok uzun tweet (tez çözümü / uzun analiz).
 5.9 Cumartesi "Ne demiştik, ne oldu" (1 teknik + 1 temel, yalnız tutanlar; ilk satır aynen). 5.10 Pazar önümüzdeki haftanın takvimi.

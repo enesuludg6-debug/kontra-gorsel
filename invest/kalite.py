@@ -82,7 +82,7 @@ HAM_JARGON = [r'\bvanna\b', r'\bvega\b', r'\bgamma\b', r'\bdelta (hedge|hedg|nö
 DERIN_GUNLUK = 2
 IKINCI_KATMAN = r'vix|vvix|skew|vxn|oynaklık endeks|vade (eğrisi|yapısı)|korelasyon|piyasa genişli|yükselen hisse sayısı|açığa satış|marj borcu|etf (giriş|çıkış|akış)|fon akış|cftc|tahmin revizyon|beklenti revizyon|ertelenmiş gelir|kalan performans yükümlülüğü|rpo|serbest nakit|yatırım harcaması|hisse sayısı|seyrel|geri alım|birleşme farkı|piyasa değer|kârının .{0,15}kat|satış(lar)?ının .{0,15}kat|katından|ön ödeme|sipariş defteri|sipariş/satış|brüt marj|faaliyet marjı|başına|nakit (yak|akış)|borç|vade(li)? işlem|kontrat|put|opsiyon'
 # KURAL 63-B (Enes 23.11 21:11: "çoğunun etkisini göremiyorum, görmek istiyorum"): her tweet --kalip A..F ile yazılır ve kalıbın izi metinde olmalı.
-KALIP_MUAF = {'GUNUN-OLAYLARI', 'VADELI', 'BEKLENTI', 'BILANCO-RAKAM', 'KEYLEVELS', 'ENES-ISTEGI', 'ENES-HABER', 'TARIHSEL'}
+KALIP_MUAF = {'GUNAYDIN', 'GUNUN-OLAYLARI', 'VADELI', 'BEKLENTI', 'BILANCO-RAKAM', 'KEYLEVELS', 'ENES-ISTEGI', 'ENES-HABER', 'TARIHSEL'}
 def _sayilar(l): return re.findall(r'\d+(?:[.,]\d+)?', l)
 def acilis_tipi(t):
     # KURAL 79 (F-009): ilk satır en çok 12 kelime ve rakam/ticker ile başlamıyorsa 'iddia'
@@ -297,6 +297,9 @@ def main():
         zz = [re.search(k, l).group(0) for k in ZORLA[grup] if re.search(k, l)]
         if zz: uyari.append(f'{tur} tweetinde {zz}: bu bağlantı şirketin/konunun rakamlarına doğrudan etki ediyor mu? Etmiyorsa sil.')
     # 7-0) KURAL 63-B: kalıp zorunlu ve izi görünmeli
+    # GUNAYDIN (Enes 05.12 10:36 onay): yalnız kısa selam; rakam, $TICKER, link yok, en çok 12 kelime. Yasak/tekrar/ses kontrolleri aynen geçerli.
+    if tur == 'GUNAYDIN' and (len(t.split()) > 12 or re.search(r'\d|\$[A-Za-z]|https?://', t)):
+        hata.append('GUNAYDIN: yalnız kısa selam (en çok 12 kelime, rakam/$TICKER/link yok); içerik varsa gerçek türüyle at.')
     kalip = (a[a.index('--kalip') + 1].upper() if '--kalip' in a else '')
     if tur not in KALIP_MUAF:
         if not kalip:
@@ -330,7 +333,7 @@ def main():
         n_bugun = sum(1 for x in d if x.get('tur') == 'DERIN-ANALIZ' and x.get('gun') == bugun.strftime('%d.%m'))
         if n_bugun >= DERIN_GUNLUK: hata.append(f'kural 63: bugün zaten {n_bugun} DERIN-ANALIZ atıldı (günde en çok {DERIN_GUNLUK}); başka türde, kısa yaz.')
     # KURAL 86 (Enes 25.11 18:05, F-012/F-017): günlük tavan 20 + kısa, tek fikir
-    MUAF86 = {'UZUN', 'TEZ', 'AKIS', 'GUNUN-OLAYLARI', 'BILANCO-RAKAM', 'BILANCO', 'KEYLEVELS', 'ENES-ISTEGI', 'ENES-HABER', 'VADELI', 'TARIHSEL'}
+    MUAF86 = {'GUNAYDIN', 'UZUN', 'TEZ', 'AKIS', 'GUNUN-OLAYLARI', 'BILANCO-RAKAM', 'BILANCO', 'KEYLEVELS', 'ENES-ISTEGI', 'ENES-HABER', 'VADELI', 'TARIHSEL'}
     _bg = (dt.datetime.now(dt.timezone(dt.timedelta(hours=3))) - dt.timedelta(hours=2)).strftime('%d.%m')
     n_gun = sum(1 for x in d if x.get('gun') == _bg)
     _hs = (dt.datetime.now(dt.timezone(dt.timedelta(hours=3))) - dt.timedelta(hours=2)).weekday() >= 5
