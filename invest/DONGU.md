@@ -1130,3 +1130,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 18:20 HIZLI: kilit G; tarama 18:19'da (maliyet ölçümü için) zaten yapıldı (27 tweet ~420 kredi), son dakika yok; tekrar çalıştırılmadı. Enes'e hızlı tarama sıklığı soruldu (öneri: yalnız hafta içi 16:30-00:00). Sonraki 18:35.
 - 18:23 ENES 18:21 'ikinci olsun': hızlı tarama yalnız hafta içi 16:30-00:00 (G7 güncellendi); 18:35 hafta sonu tetikleyicisi silindi, zincir Pzt 07.12 16:35'ten başlıyor.
 - 18:33 ENES: neden→sonuç zincir cümlesi günde en çok 1 (gunluk-isler 5.7 güncellendi, kurallar dokümanına eklendi).
+- 18:45 ENES 18:34: (1) ses testi: alt_veri/ses_testi.jsonl (8/30 gerçek el düzeltmesi; kurgu çift eklenmedi) + ses_testi.py, kapi-kayit Rüya 1-A ve 8.4; (2) hız kuralı NABIZ 6-A + tara-sec 7.2-A + tara.py HEMEN satırı (yaş<1 s, çoklu>=3); (3) brif/sabah.py (günaydın, olaylar, korku, VIX, BTC, vadeli; CNN/kripto korku WebFetch+argüman), sabah_dortlu takvim işi bunu kullanır.

@@ -4,6 +4,7 @@ Ne zaman: X taraması, konu seçimi, kaynak ve kredi kuralları.
 
 ## BÖLÜM 7 — X TARAMASI VE KAYNAKLAR
 7.1 X yalnız twitterapi.io ile okunur (x_api/). İzlenen liste ~50 hesap (x_api/liste50.json): şirket/bot/marka hesabı yok; en az 15'i yüksek değerli finans hesabı (kevinxu haritasının üst yarısı); favori 4 (Shay, Serenity, Venu, Akdağ) her zaman listede.
+7.2-A HIZ: yaş < 1 saat + çoklu sinyal >= 3 -> beklemeden yaz, shareNow (NABIZ 6-A; tara.py 'HEMEN' satırı).
 7.2 Seçim puanı: hız (hesabın medyanının ≥2 katı), tazelik (≤3 saat), aynı hissede ≥2 hesap, doğrulanabilir rakam/belge, konu uygunluğu (Bölüm 1.2), Türk X'inde konuşulmayan konu ek puan, son 24 saatte aynı $TICKER + aynı rakam yok, net görüş eklenebilir.
 7.3 Liste yenileme (Pazar): son 7 günde <5 tweet ya da medyan görüntülenme <1.500 ya da 2 hafta sinyal yok -> çıkar, yerine yedek havuzdan gir; Enes'e tek satır (çıkan -> giren).
 7.4 Opsiyon akışı kaynakları (FL0WG0D vb.) listede; kontrat her zaman UW get_flow_alerts ile doğrulanır.

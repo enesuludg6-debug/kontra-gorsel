@@ -4,7 +4,7 @@
   "sabah_dortlu": {
    "kural": "gunluk 10:00",
    "sonraki": "2026-12-06T10:00",
-   "ne": "10:05 günaydın (görselsiz) hemen; 10:30 olaylar (gorsel_olaylar.py), 10:40 korku-açgözlülük, 10:50 VIX Buffer customScheduled | HAFTA SONU (Enes 05.12): 10:40 korku endeksi yerine haftalık değişim, 10:50 VIX yerine kripto korku-açgözlülük endeksi (gunluk-isler 5.1).",
+   "ne": "ÖNCE `python3 invest/brif/sabah.py [--korku X] [--kripto Y]` (Enes 05.12). 10:05 günaydın (görselsiz) hemen; 10:30 olaylar (gorsel_olaylar.py), 10:40 korku-açgözlülük, 10:50 VIX Buffer customScheduled | HAFTA SONU (Enes 05.12): 10:40 korku endeksi yerine haftalık değişim, 10:50 VIX yerine kripto korku-açgözlülük endeksi (gunluk-isler 5.1).",
    "son": "2026-12-05T10:08"
   },
   "vadeli": {

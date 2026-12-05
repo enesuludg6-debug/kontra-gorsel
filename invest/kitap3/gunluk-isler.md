@@ -20,4 +20,4 @@ Ne zaman: Takvimdeki rutin işleri (sabah dörtlüsü, vadeli, GEX, sektör, haf
 - Pazar 19:00 haftalık takvim tweeti, Cumartesi 'gelecek hafta bilançolar' atıldıysa ekonomik veri/Fed takvimi açısından yapılır.
 
 ## BRİF SCRİPTLERİ (KITAP3)
-Rutin işte önce varsa brif scriptini çalıştır (veriyi çeker, süzer, 15 satır verir); modele ham veri yüklenmez. Script yoksa bu işi ilk yaptığında yaz: invest/brif/<is>.py. Sıra: sabah_dortlu, gex, vadeli, sektor.
+Rutin işte önce varsa brif scriptini çalıştır (veriyi çeker, süzer, 15 satır verir); modele ham veri yüklenmez. Script yoksa bu işi ilk yaptığında yaz: invest/brif/<is>.py. Sıra: sabah_dortlu, gex, vadeli, sektor. SABAH (Enes 05.12 18:34): sabah_dortlu işi önce `python3 invest/brif/sabah.py [--korku X] [--kripto Y]` çalıştırır (günaydın, olaylar, korku-açgözlülük, VIX, BTC; en çok 15 satır). CNN ve kripto korku endeksi kabuktan açılmaz: önce WebFetch ile değeri al, argümanla ver.

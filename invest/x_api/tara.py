@@ -71,6 +71,10 @@ R.sort(key=lambda r: -r['puan'])
 json.dump(R, open(f'{D}/tarama_son.json', 'w'), ensure_ascii=False)
 open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} tarama {len(R)} tweet ~{kredi} kredi\n")
 print(f'{len(R)} tweet, ~{kredi} kredi, çoklu: {c.most_common(8)}')
+# HIZ KURALI (Enes 05.12 18:34): yaşı < 1 saat ve çoklu sinyali >= 3 (aynı $TICKER'ı 3+ hesap konuşuyor) -> nabzı beklemeden hemen yaz, shareNow
+_hemen = [r for r in R if r['yas_s'] < 1 and r['coklu'] >= 3 and not r['metin'].startswith('[ATILDI]')]
+for r in _hemen: print('HEMEN', r['tik'], r['hesap'], r['yas_s'], 's |', r['metin'][:160].replace('\n', ' '))
+if not _hemen: print('HEMEN yok')
 for r in R[:25]:
     print(r['puan'], r['hesap'], r['yas_s'], 's', r['gor'], 'hiz', r['hiz'], r['tik'], '|', r['metin'][:230].replace('\n', ' '))
 
