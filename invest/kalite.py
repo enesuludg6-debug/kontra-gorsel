@@ -344,8 +344,7 @@ def main():
         if len(re.findall(r'\w+', ilk)) > 12:
             hata.append('kural 86: ilk satır 12 kelimeyi geçiyor; tek, net iddia cümlesi yaz.')
         sy = {x for x in _sayilar(t) if not re.fullmatch(r'(19|20)\d\d', x)}
-        if len(sy) > 5: hata.append(f'kural 86: {len(sy)} farklı rakam; tek fikir, en çok 3 (sınır 5). Fazlasını karta taşı.')
-        elif len(sy) > 3: uyari.append(f'kural 86: {len(sy)} farklı rakam; hedef en çok 3, fazlası kartta.')
+        pass  # Enes 05.12 10:45: rakam sayısı sınırı (kural 86, en çok 3/sınır 5) kaldırıldı
         if len(paragraflar(t)) > 3: hata.append('kural 86: 3 paragraftan uzun; tek fikir, kısa yaz.')
     # KURAL 119 (Enes 28.11 21:36): bazı tweetler aşırı uzun
     if tur == 'UZUN':
