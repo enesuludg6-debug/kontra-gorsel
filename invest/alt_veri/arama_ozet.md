@@ -599,3 +599,10 @@ ikinci derece: talkmarkets.com
 ## 05.12 10:25 KORKU-ACGOZLULUK
 - CNN Korku-Açgözlülük 04.12 kapanış: 40 (korku) — finhacker.cz (CNN verisi, 4 Ara 16:18 ET), worldmonitor.app (CNN 40), MacroMicro 41,11. 03.12: 47 (nötr) — feargreedmeter.com. Kripto Korku-Açgözlülük (Alternative.me) 04.12: 6, Şubat'tan beri en düşük — TradingView/CryptoBriefing + cryptotimes.io. VIX (Yahoo ^VIX): 03.12 kapanış 18,46, 04.12 kapanış 21,67.
 - Eşik: VIX 25 (kendi seçtiğimiz izleme eşiği, veri değil); VIX 04.12 kapanış 21,67 < 25.
+
+## 05.12 10:50 P-BQP-YALANLAMA
+- Unusual Whales News / MLQ.ai / Chip Dispatch: Martin Shkreli 4 Aralık'ta Godel Terminal'de, isimsiz kaynaklara dayanarak OpenAI'ın P=BQP ispatını ABD istihbaratına verdiğini iddia etti; yayımlanmış makale/ispat yok. OfficeChai: OpenAI Araştırma Direktörü Mark Chen X'te "OpenAI P=BQP'yi kanıtlamadı" yazdı; Dan Roberts (OpenAI) da 4 Aralık'ta ispat olmadığını yazdı. DRAM 'Dünya belleğinin milyar katı' iddiası: globaleye24 doğruluğunu 'henüz bilinmiyor' diye listeliyor, kullanılmadı.
+- Yahoo kapanış: IONQ 30,99 (Cuma -%10,5; 27.11 kapanış 24,97'den 03.12 34,64'e +%38,7), RGTI 10,68 (-%11,2; +%41,0), QBTS 9,51 (-%10,6; +%40,4). Hesap: kendi (Yahoo serisi).
+## 05.12 10:50 X-GORUS $IONQ
+- kötümser: @wallstengine (kuantum hisseleri P=BQP haberiyle düşüyor), @StockSavvyShay (doğrulanmamış rapor kuantum hisselerini vuruyor)
+- iyimser/karşı: @damnang2 (P=BQP ve şifre kırma haberlerinin çoğu yanlış anlaşılıyor, açıklama yazısı), Mark Chen (söylenti, kuantuma dayanıklı şifreleme geçişini gölgelememeli)
