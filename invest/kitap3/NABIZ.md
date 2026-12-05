@@ -5,6 +5,7 @@
 4. OKU: invest/kitap3/BASLA.md, invest/acik_isler.md, `tail -20 invest/DONGU.md`.
 5. TAKVİM: `python3 invest/takvim.py vadesi` -> her işi ilgili skill dosyasıyla yap, `takvim.py bitti <ad>`. Saati geçmiş zamana bağlı tweet atılmaz, yalnız bitti + not.
 6. TARAMA (10:00-01:00): `python3 invest/x_api/tara.py 1.5` -> en iyi 2-4 konu (kitap3/tara-sec.md), yaz (yaz-ses), görsel (gorsel), kapı GEÇTİ, Buffer (acil shareNow, diğerleri bir sonraki nabza kadar 10-20 dk arayla).
+6-B. BOŞ NABIZ = VERİ TWEETİ (Enes 05.12 15:11 onay; 10:00-01:00): tarama doğrulanmış tweet çıkarmadıysa (ya da tek saatte tarama atlandıysa) kendi verimizden EN ÇOK 1 tweet üret: sırayla dene -> UW get_flow_alerts (son işlem günü, ask tarafı, prim sırası; o gün tweetlenmemiş ticker) -> UW get_dark_pool_trades (blok kart) -> UW insider/Kongre işlemleri -> bilanço takvimi + beklenen hareket (get_upcoming_earnings) -> haftalık/günlük performans (Yahoo) -> eğitici konu (alt_veri/arama_ozet kaynaklı). Kapı, doğrulama, görsel kuralları (grafik yalnız TA, görselsiz yok) aynen; aynı ticker günde en çok 2 tweet. Hafta sonu tara.py kendiliğinden 6 saate bakar.
 7. AÇIK İŞLER: koşulu gelmiş satırı yap, sil; yenisini ekle.
 8. KAYIT: DONGU.md tek satır, commit + push.
 9. ENES'E: tweet başına mesaj yok; yalnız önemli olay ya da eksik bağlantı. 00:05 nabzı günün 2 satır özetini gönderir.

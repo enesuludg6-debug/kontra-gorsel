@@ -5,6 +5,8 @@ sys.path.insert(0, os.path.dirname(__file__)); import xapi
 D = os.path.dirname(__file__)
 L = json.load(open(f'{D}/liste50.json'))
 saat = float(sys.argv[1]) if len(sys.argv) > 1 else 1.5
+from datetime import datetime as _dt, timezone as _tz, timedelta as _td
+if _dt.now(_tz(_td(hours=3))).weekday() >= 5 and saat < 6: saat = 6.0   # Enes 05.12 15:11: hafta sonu X sessiz, tarama 6 saate bakar
 since = int(time.time() - saat * 3600)
 # hesap medyan görüntülenme (göreli hız için)
 ham = json.load(open(f'{D}/son_tweetler.json')) if os.path.exists(f'{D}/son_tweetler.json') else {}  # yeni hesapta yok (gitignore): medyan 1 sayılır
