@@ -648,3 +648,10 @@ ikinci derece: talkmarkets.com
 - iyimser: TSMC töreninde Hock Tan daha fazla wafer istedi (@StockSavvyShay 04.12); kötümser: NVDA sevkiyat durdurma ve ihracat incelemesi tüm AI tedarik zincirine yayılabilir (Benzinga/Nikkei)
 ## 05.12 13:40 X-GORUS $MSTR
 - kötümser: @KobeissiLetter (zarar büyüyor), @Mr_Derivatives (Saylor tasfiye beklentisi); iyimser: Musk/Winklevoss (BTC kuantum güvenli olunca hızla toparlanır, @wallstengine 05.12)
+
+## 05.12 14:00 BTC-PQ
+- globaleye24 (04.12): Adam Back, Bitcoin geliştiricilerinin kuantum sonrası yükseltme üzerinde çalıştığını, hedefin Ocak 2027 sonu olduğunu söyledi; Bitcoin Core kuantum sonrası imzaları en önemli öncelik yaptı; Saylor kuantum korkusunu 'gerilla pazarlaması' diye niteledi. Cointelegraph: Bernstein, Bitcoin satışının kuantum riskini zaten fiyatladığını ve geliştiricilerin yükseltme için hâlâ zamanı olduğunu söylüyor. BTC Yahoo 05.12 ~44.876 $.
+## 05.12 14:00 X-GORUS $BTC (ek)
+- iyimser: Bernstein (risk fiyatlandı), @wallstengine 05.12 (Musk/Winklevoss: kuantum güvenli olunca hızlı toparlanma - doğrulanamadı, kullanılmadı); kötümser: @IncomeSharks (dip çağrısı için erken), @Mr_Derivatives
+## 05.12 14:00 NE-DEMISTIK $CHYM
+- 04.12 19:02 TSİ tweet (Buffer 6b12e418aff190f1c33a5fc5): 34,84 kırılımı, geri test; Yahoo 04.12 kapanış 35,24 > 34,84 -> TUTTU.
