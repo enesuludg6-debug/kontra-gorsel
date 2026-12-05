@@ -669,3 +669,6 @@ ikinci derece: talkmarkets.com
 
 ## 05.12 18:10 X-GORUS $SPCX
 - iyimser: @StockSavvyShay (2027 capex ~302 mlr $, 2030'da Çin dışı 150 GW pazarın ~%20'si; Apollo ile 51 mlr $ GPU kiralaması), @DaveMorgenscmu (SPCX ortakları kazanacak). temkinli/kötümser: @pequityresearch (Bernstein: YZ havası yılda 1-2 kez capex/balon korkusuyla düzeliyor). Kaynak: SemiAnalysis 10 GW/300-500 mlr $ capex; Fool/Yahoo: Anthropic ayda 1,25 mlr $; Bisnow: beklenenden yüksek capex sonrası hisse ~%13 düştü; Fool: Q2 YZ kapasitesi 1,4 GW.
+
+## 05.12 19:10 BALINA $ANT (UW get_flow_alerts 04.12)
+- ANT270115C00130000: 6.000 kontrat, fiyat 10,11, toplam prim 6.066.334 $ (ask 5.421.680), hisse işlem anında 122,24, OI 25.558, RepeatedHitsDescendingFill, 42 işlem. Anthropic (ANT) 19.11 Nasdaq'ta işlem görmeye başladı (IPO 83 $). Stockanalysis/Stocktwits: 15 Aralık'ta 303 milyon hisse satış yasağından çıkıyor; Nasdaq 100'e 21 Aralık girişi bekleniyor (coinalertnews: Nasdaq henüz teyit etmedi).
