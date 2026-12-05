@@ -77,3 +77,4 @@ arastirma claude ~1425 kredi
 2026-12-05T14:06:16.540701+00:00 tarama 36 tweet ~585 kredi
 2026-12-05T15:06:54.032296+00:00 tarama 40 tweet ~645 kredi
 2026-12-05T15:19:33.775396+00:00 tarama 27 tweet ~420 kredi
+2026-12-05T18:40:11 tr_bosluk 20 ~300 kredi

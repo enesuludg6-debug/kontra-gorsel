@@ -11,6 +11,7 @@ Ne zaman: Yayın kapısı, kayıt dosyaları, haftalık rüya/öğrenme adımı.
 - Kaynak ayrımı için 12:00 ve 22:00 nabzında Buffer list_posts (sent, son 2 gün) çekilip alt_veri/buffer_kaynak.jsonl güncellenir (via=network -> Enes).
 - KURAL TEKLİFİ: Pazar rüyasında bu haftanın ADAY satırları geçen haftanın arşiviyle (arsiv/ogrenme_aday_<tarih>.md) karşılaştırılır; iki hafta aynı yönde kalan her aday Enes'e tek mesajda "teklif" olarak gider: bulgu, rakam, n, önerilen kural metni, mevcut hangi kuralla çeliştiği. Enes onaylamadan hiçbir kural değişmez.
 8.5 Haftalık performans (Pazar): tür ve saat bazında medyan görüntülenme; en iyi 3 tür artırılır, en kötü 2 tür yalnız uç değerde atılır; KITAP2 Bölüm 5'e öneri olarak Enes'e tek mesaj.
+8.5-B HAFTALIK KARNE (Enes 05.12 18:39): Pazar performans işinin SONUNDA Enes'e tam 3 satır: (1) en iyi tweet (ilk satırı + görüntülenme) + neden tuttu; (2) en kötü tweet + neden tutmadı; (3) gelecek hafta ne değişecek (tek somut değişiklik). Aynı turda ayda bir ornek_havuzu ve konu_agirlik çalışmadıysa çalıştırılır.
 8.6 Dosya düzeni: büyük dosyalar okunmaz grep'lenir; DONGU.md ve arama_ozet.md her Pazar 7 günden eskisi arsiv/ klasörüne taşınır (okuma maliyeti sabit kalır).
 
 ## RÜYA (KITAP3, Enes 04.12 22:41 onay) — Pazar performans işinin son adımı

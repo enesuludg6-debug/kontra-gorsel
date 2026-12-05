@@ -3,6 +3,8 @@ Ne zaman: Tweet metni yazarken: Enes'in sesi, yasaklar, tekrar kapısı, örnekl
 
 ## BÖLÜM 3 — SES (Enes 04.12 22:17: "hiç karışmıcam, en iyi şekilde sen düzenle"; AMAÇ: hiç yapay zeka yazmış gibi durmamalı, aynı cümle/kelime tekrar edilmemeli, yasak kelimeler asla kullanılmamalı)
 3.1 Enes'in sesi: kısa, sade, birinci tekil, okurla "biz". Ölçü: yazmadan önce SES_ORNEKLERI.md'den 3 gerçek Enes tweeti okunur, kurala değil örneğe benzenir.
+3.1-A ÖRNEK HAVUZU (Enes 05.12 18:39): ayda bir (takvim ornek_havuzu) Buffer metriklerinden (list_posts includeMetrics, son 30 gün, yalnız sistem tweetleri) en çok görüntülenen 10 tweet SES_ORNEKLERI.md '## AYLIK EN İYİLER <ay>' bölümüne TÜRÜYLE (haber, bilanço, opsiyon, TA, eğitici, makro, kripto, analiz) ve görüntülenmesiyle eklenir. Her tweet yazılırken AYNI TÜRDEN en iyi 3 örnek okunur (3.1'deki genel 3 Enes örneğine ek); örneğe benzenir, kopyalanmaz.
+3.1-B AÇILIŞ (Enes 05.12 18:39): her tweet için önce 3 farklı ilk cümle yazılır, en somutu seçilir: rakamla ya da $TICKER ile başlayan, girizgâhsız ("Bugün ilginç bir gelişme var", "Şuna bakalım" gibi giriş yok), tek başına okunduğunda haberi veren. Üçü de girizgâhlıysa yeniden yazılır. Seçilmeyen ikisi DONGU'ya yazılmaz (gereksiz yük).
 3.2 Profesyonel ama anlaşılır: üst düzey trader gibi bilgili; ağır terim en çok 1 ve hemen sade karşılığı.
 3.3 Her tweette net görüş + sebep. Bilançoda açık "beğendim/beğenmedim". Yapay zekaya toptan olumsuz bakış yok.
 3.4 Biçim: paragraf 1-2 cümle; toplam kelime sınırı YOK (Enes 05.12 13:00, eski 60 kelime kaldırıldı). $TICKER her zaman; "yapay zeka" şapkasız; görsel başlığı metinde tekrarlanmaz; tek karşılaştırma rakamı.

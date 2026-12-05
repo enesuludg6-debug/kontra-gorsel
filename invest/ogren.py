@@ -133,8 +133,33 @@ def meta(bid, tur, kalip, gtur, tweet_id=''):
     open(META, 'a').write(json.dumps({'buffer_id': bid, 'tweet_id': tweet_id, 'tur': tur, 'kalip': kalip, 'gorsel_tur': gtur,
                                       'zaman': datetime.now(TSI).isoformat(timespec='minutes')}, ensure_ascii=False) + '\n'); print('meta kaydı', bid)
 
+
+def konu_agirlik():
+    """(Enes 05.12 18:39 madde 3) Hisse ve tweet türü başına ortalama görüntülenme oranı -> alt_veri/konu_agirlik.json (aylık).
+    Oran = görüntülenme / önceki 14 günün medyanı (hesap büyümesi dengelenir); yalnız sistem tweetleri. tara.py puanına eklenir."""
+    global META_D
+    META_D = {m.get('tweet_id') or m.get('buffer_id'): m for m in oku(META)}
+    R = oku(VERI)
+    for r in R: r['_f'], r['_dt'] = ozellik(r)
+    kaynak_ekle(R); R = [r for r in R if r['_kaynak'] != 'enes']; R.sort(key=lambda r: r['_dt'])
+    import statistics, collections
+    for i, r in enumerate(R):
+        once = [x['gor'] for x in R[:i] if (r['_dt'] - x['_dt']).days <= 14]
+        r['_oran'] = r['gor'] / (statistics.median(once) or 1) if len(once) >= 5 else None
+    T, K = collections.defaultdict(list), collections.defaultdict(list)
+    for r in R:
+        if r['_oran'] is None: continue
+        for t in set(re.findall(r'\$[A-Z]{1,5}\b', r['metin'])): T[t].append(r['_oran'])
+        K[r['_f']['konu']].append(r['_oran'])
+    out = {'tarih': datetime.now(TSI).strftime('%Y-%m-%d'), 'n': sum(1 for r in R if r['_oran']),
+           'ticker': {t: round(statistics.mean(v), 2) for t, v in T.items() if len(v) >= 2},
+           'tur': {k: round(statistics.mean(v), 2) for k, v in K.items() if len(v) >= 3}}
+    json.dump(out, open(os.path.join(A, 'konu_agirlik.json'), 'w'), ensure_ascii=False, indent=1)
+    print('konu_agirlik:', out['n'], 'tweet;', 'tür', out['tur']); print('ticker (ilk 10):', sorted(out['ticker'].items(), key=lambda x: -x[1])[:10])
+
 if __name__ == '__main__':
     a = sys.argv[1:] or ['analiz']
     if a[0] == 'topla': topla(*a[1:2])
     elif a[0] == 'analiz': analiz()
     elif a[0] == 'meta': meta(*a[1:6])
+    elif a[0] == 'konu_agirlik': konu_agirlik()

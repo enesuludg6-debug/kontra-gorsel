@@ -27,7 +27,8 @@ if not xapi.butce_ok():
     print(f'BUTCE DUR (206): bugün {xapi.bugun_kredi()} kredi >= {xapi.gunluk_butce()}; tarama atlandı'); sys.exit(0)
 out, kredi = [], 0
 for g in gruplar:
-    q = f"({' OR '.join(g)}) since_time:{since} -filter:replies -filter:retweets"
+    # KREDİ (Enes 05.12 18:39 madde 5): ana sorguda min_faves:20 (çok yeni tweet 20 beğeniye ulaşmamış olabilir; HIZLI taramada uygulanmaz)
+    q = f"({' OR '.join(g)}) since_time:{since} -filter:replies -filter:retweets" + ('' if os.environ.get('HIZLI') == '1' else ' min_faves:20')
     cur = None
     for _ in range(5):
         d = xapi.get('/twitter/tweet/advanced_search', query=q, queryType='Latest', cursor=cur)
@@ -67,14 +68,30 @@ try:
     for r in R:
         if set(r['tik']) & _atilan: r['puan'] = round(r['puan'] / 2, 2); r['metin'] = '[ATILDI] ' + r['metin']
 except Exception as _e: print('atilan filtresi okunamadı', _e)
+# KONU PUANI (Enes 05.12 18:39 madde 3): alt_veri/konu_agirlik.json (ogren.py konu_agirlik, aylık) -> hisse ya da tür ortalama oranı
+try:
+    _kw = json.load(open(os.path.join(os.path.dirname(D), 'alt_veri', 'konu_agirlik.json')))
+    sys.path.insert(0, os.path.dirname(D)); from ogren import KONU as _KONU
+    for r in R:
+        w = max([_kw['ticker'][t] for t in r['tik'] if t in _kw['ticker']] or [0])
+        if not w:
+            _k = [n for n, rx in _KONU.items() if re.search(rx, r['metin'].lower())]
+            w = _kw['tur'].get(_k[0] if _k else 'diğer', 1)
+        r['agirlik'] = w; r['puan'] = round(r['puan'] + max(-1.5, min(2.0, (w - 1) * 2)), 2)
+except Exception as _e: print('konu_agirlik okunamadı', _e)
 R.sort(key=lambda r: -r['puan'])
 json.dump(R, open(f'{D}/tarama_son.json', 'w'), ensure_ascii=False)
-open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} tarama {len(R)} tweet ~{kredi} kredi\n")
+open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} tarama {len(R)} tweet ~{kredi} kredi{' HIZLI' if os.environ.get('HIZLI') == '1' else ' mf20'} {saat}s\n")
 print(f'{len(R)} tweet, ~{kredi} kredi, çoklu: {c.most_common(8)}')
 # HIZ KURALI (Enes 05.12 18:34): yaşı < 1 saat ve çoklu sinyali >= 3 (aynı $TICKER'ı 3+ hesap konuşuyor) -> nabzı beklemeden hemen yaz, shareNow
 _hemen = [r for r in R if r['yas_s'] < 1 and r['coklu'] >= 3 and not r['metin'].startswith('[ATILDI]')]
 for r in _hemen: print('HEMEN', r['tik'], r['hesap'], r['yas_s'], 's |', r['metin'][:160].replace('\n', ' '))
 if not _hemen: print('HEMEN yok')
+# YANIT TASLAĞI (Enes 05.12 18:39 madde 7): favori 4 + medyanı en yüksek 10 hesap, 15 dk içinde bizim alanda paylaşım -> Enes'e 2-3 yanıt taslağı (Enes atar)
+_buyuk = ['StockSavvyShay', 'aleabitoreddit', 'Venu_7_', 'DSAkdag'] + [n for n, _ in sorted(med.items(), key=lambda x: -x[1])[:10]]
+for r in R:
+    if r['hesap'] in _buyuk and r['yas_s'] <= 0.25 and (r['tik'] or re.search(r'yapay zeka|\bai\b|chip|gpu|memory|dram|nand|data ?center|quantum|semis?', r['metin'].lower())):
+        print('YANIT', r['hesap'], r['id'], r['yas_s'], 's |', r['metin'][:160].replace('\n', ' '))
 for r in R[:25]:
     print(r['puan'], r['hesap'], r['yas_s'], 's', r['gor'], 'hiz', r['hiz'], r['tik'], '|', r['metin'][:230].replace('\n', ' '))
 
