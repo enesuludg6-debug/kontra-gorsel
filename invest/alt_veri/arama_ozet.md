@@ -666,3 +666,6 @@ ikinci derece: talkmarkets.com
 
 ## 05.12 16:00 TA $S (Enes gönderdi, aylık fincan grafiği; bizim çerçeve haftalık 3 yıl)
 - Yahoo: 04.12 kapanış 31,89 (03.12: 26,58, gün +%20,0; hafta 25,29 -> 31,89 +%26,1); Şubat 2024 zirve 30,76, Kasım 2024 zirve 29,29, Nisan 2026 dip 11,81; fincan derinliği 30,76-11,81 = 18,95 (hesap). Bilanço 03.12: Q3 FY27 gelir 314,7M (Bkl 310,2M), rekor %14 non-GAAP faaliyet marjı, yıllık rehber yukarı (arama_ozet 04.12 00:22/01:25).
+
+## 05.12 18:10 X-GORUS $SPCX
+- iyimser: @StockSavvyShay (2027 capex ~302 mlr $, 2030'da Çin dışı 150 GW pazarın ~%20'si; Apollo ile 51 mlr $ GPU kiralaması), @DaveMorgenscmu (SPCX ortakları kazanacak). temkinli/kötümser: @pequityresearch (Bernstein: YZ havası yılda 1-2 kez capex/balon korkusuyla düzeliyor). Kaynak: SemiAnalysis 10 GW/300-500 mlr $ capex; Fool/Yahoo: Anthropic ayda 1,25 mlr $; Bisnow: beklenenden yüksek capex sonrası hisse ~%13 düştü; Fool: Q2 YZ kapasitesi 1,4 GW.
