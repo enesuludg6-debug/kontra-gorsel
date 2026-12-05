@@ -40,8 +40,9 @@
   },
   "ne_demistik": {
    "kural": "haftalik 5 19:00",
-   "sonraki": "2026-12-05T19:00",
-   "ne": "Cumartesi 'Ne demiştik, ne oldu' (1 teknik + 1 temel, yalnız tutanlar)"
+   "sonraki": "2026-12-12T19:00",
+   "ne": "Cumartesi 'Ne demiştik, ne oldu' (1 teknik + 1 temel, yalnız tutanlar)",
+   "son": "2026-12-05T19:07"
   },
   "haftalik_takvim": {
    "kural": "haftalik 6 19:00",
@@ -95,8 +96,9 @@
   },
   "seri_balina": {
    "kural": "gunluk 19:00",
-   "sonraki": "2026-12-05T19:00",
-   "ne": "SERİ 1 Günün balinası: son işlem gününün en büyük tek opsiyon işlemi (UW get_flow_alerts, prim sırası, ask tarafı ağırlıklı), sade_kart opsiyon kartı. Hafta sonu Cuma verisi; o gün tweetlenmemiş ticker."
+   "sonraki": "2026-12-06T19:00",
+   "ne": "SERİ 1 Günün balinası: son işlem gününün en büyük tek opsiyon işlemi (UW get_flow_alerts, prim sırası, ask tarafı ağırlıklı), sade_kart opsiyon kartı. Hafta sonu Cuma verisi; o gün tweetlenmemiş ticker.",
+   "son": "2026-12-05T19:07"
   },
   "seri_kavram": {
    "kural": "haftaici 21:00",
