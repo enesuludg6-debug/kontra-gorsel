@@ -5,7 +5,7 @@ Ne zaman: Tweet metni yazarken: Enes'in sesi, yasaklar, tekrar kapısı, örnekl
 3.1 Enes'in sesi: kısa, sade, birinci tekil, okurla "biz". Ölçü: yazmadan önce SES_ORNEKLERI.md'den 3 gerçek Enes tweeti okunur, kurala değil örneğe benzenir.
 3.2 Profesyonel ama anlaşılır: üst düzey trader gibi bilgili; ağır terim en çok 1 ve hemen sade karşılığı.
 3.3 Her tweette net görüş + sebep. Bilançoda açık "beğendim/beğenmedim". Yapay zekaya toptan olumsuz bakış yok.
-3.4 Biçim: paragraf 1-2 cümle, çoğu tweet 1-3 paragraf; günde 2 çok uzun tweet olabilir. $TICKER her zaman; "yapay zeka" şapkasız; görsel başlığı metinde tekrarlanmaz; tek karşılaştırma rakamı.
+3.4 Biçim: paragraf 1-2 cümle; toplam kelime sınırı YOK (Enes 05.12 13:00, eski 60 kelime kaldırıldı). $TICKER her zaman; "yapay zeka" şapkasız; görsel başlığı metinde tekrarlanmaz; tek karşılaştırma rakamı.
 3.5 Bilanço dönemi "Eylül 2026 çeyreği (mali 2027 2. çeyrek)"; rehber çeyreklik/yıllık belirtilir, ters yöndeyse ikisi.
 3.6 Teknik öğeler (ortalama, destek/direnç, kırılım, kapanış seviyesi) yalnız TA tweetinde.
 3.7 YASAK (kapı kodda, asla geçmez): soruyla bitirme, emoji, hashtag, "kritik nokta", "vb.", "okuma/okuyorum" çerçevesi, "... saymam", "Bu bir X değil, Y", "Piyasa X fiyatlıyor, ben aynı fikirde değilim", iki nokta ile etiket, tek başına köprü cümle, süslü/kehanet kapanışı, "fikrim/görüşüm değişebilir", "ciddiye alıyorum", "katalizör/asimetri", heyecan kelimeleri ("uçtu", "çakıldı"), "ilginç olan şu", "mesaj net" ve kapıdaki yasak listesinin tamamı. Enes yeni bir yasak söylerse önce kapı listesine eklenir.
