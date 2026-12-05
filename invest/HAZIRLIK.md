@@ -18,3 +18,4 @@ Amaç: yeni Claude hesabını devralmaya HAZIR hale getirmek. Bu hesap şimdilik
 ## Bitiş
 Enes'e tek mesaj: maddelerin TAMAM/EKSİK listesi + eksikler için Enes'in yapacağı adım. Sonra bekle. Commit gerekmez; yaparsan yalnız bu dosyanın altına "HAZIR <tarih saat> <hesap etiketi>" satırı.
 - [ ] twitterapi anahtarı bulut ortamına AĞ SIRRI olarak eklendi (claude.ai/code > ortam > Network secrets; host api.twitterapi.io, başlık x-api-key). Her hesabın kendi ortamı var, devralmadan önce eklenmeli.
+- cairosvg (pip --break-system-packages): logo_orj._svg renkli SVG logo için gerekli (05.12).
