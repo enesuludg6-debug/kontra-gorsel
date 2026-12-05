@@ -188,6 +188,18 @@ YZ114 += [
 YZ114 += [(r"yumurta(lar)?\s+tek\s+sepet|tüm yumurtaları", "'yumurtalar tek sepette' klişesi (Enes: çok yapay zeka gibi)")]
 # SERİ BAŞLIĞI YOK (Enes 05.12 15:45): seriler iç isim; tweette başlık/etiket olarak yazılmaz, yalnız konunun kendisi.
 YZ114 += [(r"(günün balinası|1 dakikada 1 kavram|bir dakikada bir kavram|karanlık havuzun en büyüğü|kongre ne aldı|içeriden alım\s*[:|-]|bellek ve çip nabzı|açığa satış listesi|haftanın kazanan(ları)? ve kaybeden|haftanın yanlışı|bir tez\s*[:|-]|sezon karnesi|analist ne dedi|fon ne aldı|hafta sonu öncesi pozisyon|ne demiştik)", "seri başlığı tweette yazılmaz (Enes 05.12 15:45): konunun kendisini yaz")]
+# YAPAY ZEKA İZLERİ (Enes 05.12 19:03 kabul; rubenhassid listesi + Anthropic 'mannered prose'): Türkçe karşılıkları
+YZ114 += [
+    (r"işte mesele (de )?bu|asıl önemli olan (da )?bu|asıl mesele (de )?bu|herkesin kaçırdığı (nokta|kısım|şey)|tam da bu yüzden önemli|bu da çok şey söylüyor|bu çok şey anlatıyor", "YZ-4: kendini alkışlayan cümle ('işte mesele bu', 'asıl önemli olan bu'): sil, bilgi kalsın"),
+    (r"gerçek şu ki|işin aslı|işin özü|şöyle ki|şunu belirtmek|şuna dikkat|bakın,|işte şu:|meseleye bakalım|şimdi gelelim", "YZ-5: girizgâh ('gerçek şu ki', 'işin aslı'): bir cümle sonra başla"),
+    (r"\bdaha \w+, daha \w+ ve daha \w+|\bhem \w+[^.\n]{0,25}\bhem \w+[^.\n]{0,25}\bhem\b|\ben \w+, en \w+ ve en \w+", "YZ-6: kalıp üçlü sıralama ('daha hızlı, daha ucuz ve daha akıllı'): gerçekte kaç sebep varsa o kadar yaz"),
+    (r"\b\d+\s*[-–]\s*\d+\s*(dakika|saat|gün|hafta|ay)\b|\b\d+ ile \d+ (dakika|saat|gün|hafta|ay) arası", "YZ-7: belirsiz süre aralığı ('5-10 dakika'): kesin sayı yaz (kaynağın verdiği tahmin aralıkları serbest)"),
+    (r"(^|[.!]\s+)(kısacası|özetle|özetlemek gerekirse|sonuç olarak|toparlarsak|uzun lafın kısası|günün sonunda)\b", "YZ-8: özetleyen kapanış ('kısacası', 'sonuç olarak'): son bilgide dur"),
+]
+_cum = [c.strip() for c in re.split(r"(?<=[.!?])\s+", t) if c.strip()]
+for _i in range(len(_cum) - 1):
+    if len(_cum[_i].split()) <= 2 and len(_cum[_i + 1].split()) <= 2 and not re.search(r"\d|\$", _cum[_i] + _cum[_i + 1]):
+        hata.append(f"114: YZ-2: yan yana iki kısa parça ('{_cum[_i]} {_cum[_i + 1]}'): birini seç ya da tek cümle yap"); break
 for r_, ad in YZ114:
     if re.search(r_, low, flags=re.M):
         hata.append("114: " + ad)
