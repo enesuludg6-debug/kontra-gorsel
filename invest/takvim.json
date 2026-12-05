@@ -163,5 +163,15 @@
    "sonraki": "2026-12-11T13:30",
    "ne": "SERİ 14 Cuma öğlen 'Hafta sonu öncesi pozisyon': o Cuma dolan opsiyonlarda en büyük açık pozisyon seviyeleri, max pain ve GEX (UW get_max_pain, get_gex_levels) SPY/QQQ + en çok konuşulan 1-2 hisse; seviye konuşan TA değilse grafik yok (kart/logo)."
   }
+ },
+ "opsiyon_haftalik": {
+  "kural": "haftalik 4 23:00",
+  "sonraki": "2026-12-11T23:00",
+  "ne": "G14 Haftalık opsiyon kartı: haftanın en büyük 5 opsiyon bahsi (UW flow, prim, açılış ağırlıklı, tek hisse), sade_kart opsiyon + kısa metin."
+ },
+ "f13_subat": {
+  "kural": "tek",
+  "sonraki": "2027-02-16T10:30",
+  "ne": "G13 13F dönemi başladı (son gün 14.02 Pazar -> 15.02 Pzt tatil, 16.02): 10 gün boyunca büyük fon yeni giriş/tam çıkış/%50+ değişim tweetleri, günde en çok 3. Bitince 17.05 için yeniden kur."
  }
 }
