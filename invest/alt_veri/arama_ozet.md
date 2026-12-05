@@ -616,3 +616,4 @@ ikinci derece: talkmarkets.com
 ## 05.12 10:55 X-GORUS $BTC
 - sakin/karşı: @dr_cintas ('galactic' kâğıt üzerinde çalışır ama çalıştırılamayacak kadar büyük; panik yok), Mark Chen (OpenAI kanıtlamadı), @damnang2 (P=BQP haberleri yanlış anlaşılıyor)
 - kötümser: @liquidtrading DRAM iddiasını 'JUST IN' diye yaydı, @Mr_Derivatives (BTC 47,5 bin, Saylor tasfiyesi bekleniyor)
+- 05.12 11:00 ek (DRAM tweeti): PIMutation (arXiv 2503.00668): n kübit durum vektörü 2^(n+4) bayt; 50 kübit 16 petabayt, Frontier'in ana belleğini aşıyor. arXiv 2308.07402: 50 kübitten az tam simülasyon bilinen/planlanan her süper bilgisayarı doldurabiliyor. JUQCS-50 (arXiv 2511.03359): Avrupa'nın ilk exascale süper bilgisayarında ilk kez 50 kübit tam simülasyon. Her ek kübit belleği 2'ye katlar (2^n).

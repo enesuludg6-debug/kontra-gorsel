@@ -390,5 +390,13 @@
  "SSNLF": {
   "renk": "#1428A0",
   "tur": "svg"
+ },
+ "RGTI": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "QBTS": {
+  "renk": "#FFFFFF",
+  "tur": "png"
  }
 }
