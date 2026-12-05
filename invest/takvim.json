@@ -78,11 +78,6 @@
    "sonraki": "2027-02-15T09:05",
    "ne": "çeyreklik 13F serisi başlangıcı"
   },
-  "test_ndx_27000": {
-   "kural": "tek",
-   "sonraki": "2026-12-05T10:35",
-   "ne": "Sonuç takibi NDX 27.000 (yorumlar.py, is_defteri TEST-NDX-27000): tuttuysa kısa sonuç tweeti, tutmadıysa yalnız iç not"
-  },
   "avgo_adbe_beklenti": {
    "kural": "tek",
    "sonraki": "2026-12-09T18:00",

@@ -3631,11 +3631,11 @@
    "ne": "1-4 Aralık kapanışları",
    "ticker": "",
    "tur": "SONUC",
-   "durum": "bekliyor",
-   "not": "",
+   "durum": "bitti",
+   "not": "TUTMADI: 1-3 Ara kapanışları 27.524/27.368/27.611 üstte, 4 Ara 26.895 ile 27.000 altı (Yahoo ^NDX). Tweet yok, iç not.",
    "trigger": "",
    "soz": "",
-   "guncelleme": "01.12 13:06"
+   "guncelleme": "05.12 11:07"
   },
   {
    "id": "TEST-CRWV-TAHVIL",
