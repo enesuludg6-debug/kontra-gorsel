@@ -658,3 +658,8 @@ ikinci derece: talkmarkets.com
 
 ## 05.12 13:45 NVDA-NT-10Q (DÜZELTME: 01:35 kontrolündeki 'NT yok' bilgisi yanlıştı)
 - Yahoo Finance: NVIDIA Cuma (04.12) Form NT 10-Q verdi, 25 Ekim 2026'da biten çeyreğin 10-Q'sunu zamanında veremeyeceğini, izin verilen uzatma süresinde (9 Aralık Çarşamba'ya kadar) vereceğini bildirdi; PwC ile görüştü; Tayvan'daki bazı kontrollü ürün sevkiyatlarını ABD kurallarına uyum ve bunun muhasebe/finansal raporlama/kontrol etkileri açısından yeniden değerlendiriyor (Fortune, NBC aynı alıntı). CASRAI: bildirimde yönetim kurulu soruşturması (ihracat kuralı ihlali olup olmadığı) ve finansal raporlama kontrollerinde yeni tespit edilen önemli zayıflıklar (material weakness) var. NBC: şirket skandalın finansal sonuçlarda hatalı beyana yol açmadığını söyledi; 'üst yönetim ilişkileri bildirmede başarısız oldu'.
+
+## 05.12 15:50 MU-MOBIL-NAND (Enes gönderdi)
+- tech-ish / globaleye24 / MLQ.ai: Micron CEO Sanjay Mehrotra, 1 Aralık 2026 UBS konferansında: "geçen yıl mobil NAND'ın önceliğini düşürdük, şu an mobil NAND'dan neredeyse tamamen çıktık, SSD'ye odaklandık"; 3D NAND kapasitesi yüksek marjlı veri merkezi SSD'lerine kaydırılıyor; telefon DRAM'i sürüyor. Aralık 2025'te Crucial perakende işinden de çıkmıştı.
+- Yahoo (Q4 2026 çağrısı özeti) / TradingKey: mali 4. çeyrek NAND geliri 14,1 milyar $ (toplamın %26'sı), veri merkezi SSD geliri yaklaşık 10 milyar $ (NAND gelirinin üçte ikisinden fazla). Toplam gelir 54,2 milyar $.
+- Yahoo ('A NAND Warning Hit Micron'): 20 Kasım'da TrendForce'un Çinli bulut sağlayıcılarının 2027 kurumsal SSD siparişlerini sert kestiğini söylemesiyle MU %14, Sandisk %16 düştü.
