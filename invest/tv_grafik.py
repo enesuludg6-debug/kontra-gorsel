@@ -18,6 +18,11 @@ def yahoo(t, rng, iv):
             continue
         out.append({"time": datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%d"),
                     "open": o, "high": h, "low": l, "close": c, "value": v or 0})
+    # Yahoo haftalık/aylık seride son mumu bazen tekrar ekler (aynı OHLC, farklı tarih) -> değişim %0 görünür; tekrarı at
+    if iv != "1d" and len(out) >= 2:
+        g = (datetime.date.fromisoformat(out[-1]["time"]) - datetime.date.fromisoformat(out[-2]["time"])).days
+        if g < {"1wk": 7, "1mo": 28}.get(iv, 1) and out[-1]["close"] == out[-2]["close"]:
+            out.pop()   # son satır, açık dönemin (hafta/ay) günlük tekrarı
     return out
 
 

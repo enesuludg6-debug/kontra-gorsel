@@ -663,3 +663,6 @@ ikinci derece: talkmarkets.com
 - tech-ish / globaleye24 / MLQ.ai: Micron CEO Sanjay Mehrotra, 1 Aralık 2026 UBS konferansında: "geçen yıl mobil NAND'ın önceliğini düşürdük, şu an mobil NAND'dan neredeyse tamamen çıktık, SSD'ye odaklandık"; 3D NAND kapasitesi yüksek marjlı veri merkezi SSD'lerine kaydırılıyor; telefon DRAM'i sürüyor. Aralık 2025'te Crucial perakende işinden de çıkmıştı.
 - Yahoo (Q4 2026 çağrısı özeti) / TradingKey: mali 4. çeyrek NAND geliri 14,1 milyar $ (toplamın %26'sı), veri merkezi SSD geliri yaklaşık 10 milyar $ (NAND gelirinin üçte ikisinden fazla). Toplam gelir 54,2 milyar $.
 - Yahoo ('A NAND Warning Hit Micron'): 20 Kasım'da TrendForce'un Çinli bulut sağlayıcılarının 2027 kurumsal SSD siparişlerini sert kestiğini söylemesiyle MU %14, Sandisk %16 düştü.
+
+## 05.12 16:00 TA $S (Enes gönderdi, aylık fincan grafiği; bizim çerçeve haftalık 3 yıl)
+- Yahoo: 04.12 kapanış 31,89 (03.12: 26,58, gün +%20,0; hafta 25,29 -> 31,89 +%26,1); Şubat 2024 zirve 30,76, Kasım 2024 zirve 29,29, Nisan 2026 dip 11,81; fincan derinliği 30,76-11,81 = 18,95 (hesap). Bilanço 03.12: Q3 FY27 gelir 314,7M (Bkl 310,2M), rekor %14 non-GAAP faaliyet marjı, yıllık rehber yukarı (arama_ozet 04.12 00:22/01:25).
