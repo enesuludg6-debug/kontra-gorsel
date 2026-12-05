@@ -37,13 +37,48 @@ def ema(rows, n):
 
 
 def kavis(rows, k):
-    """Fincan/çanak kavisi (Enes 05.12 15:54 'neden çizmedin fincanı'): 3 nokta (sol kenar, dip, sağ kenar) 'YYYY-MM-DD:fiyat' -> mumlar boyunca ikinci derece eğri."""
+    """Fincan/çanak kavisi (Enes 05.12): 'SOL:fiyat,DIP:fiyat,SAG:fiyat'.
+    Tek parça kübik Bezier (TradingView yay aracı gibi): kırılma/köşe yok. Kontrol noktaları
+    ızgara aramasıyla seçilir: dibi gerçek dibin hemen altında ve dip tarihinde, mumları en az
+    kesen eğri. (Parabol mumları kesti, kabuk köşeli çıktı -> Enes 15:55 'iğrenç'.)"""
     import datetime as _d
-    P = [(_d.date.fromisoformat(a.split(":")[0]).toordinal(), float(a.split(":")[1])) for a in k.split(",")]
-    (x0, y0), (x1, y1), (x2, y2) = P
-    # dip = tepe noktası; sol ve sağ yarı ayrı parabol (kenarlar farklı uzaklıkta olsa da eğri dibin altına inmez)
-    def f(x): return y1 + ((y0 - y1) / (x0 - x1) ** 2 if x <= x1 else (y2 - y1) / (x2 - x1) ** 2) * (x - x1) ** 2
-    return [{"time": r["time"], "value": round(f(_d.date.fromisoformat(r["time"]).toordinal()), 4)} for r in rows if x0 <= _d.date.fromisoformat(r["time"]).toordinal() <= x2]
+    od = lambda t: _d.date.fromisoformat(t).toordinal()
+    P = [(od(a.split(":")[0]), float(a.split(":")[1])) for a in k.split(",")]
+    (x0, y0), (xd, yd), (x3, y3) = P
+    ic = [r for r in rows if x0 <= od(r["time"]) <= x3]
+    if len(ic) < 3:
+        return []
+    W = x3 - x0; H = max(y0, y3) - yd
+    hedef = yd - H * 0.02
+    govde = [(od(r["time"]), min(r["open"], r["close"]), r["low"]) for r in ic]
+    def egri(u, v, c, n=400):
+        a = (x0 + u * W, c); b = (x0 + v * W, c); pts = []
+        for i in range(n + 1):
+            t = i / n; m = 1 - t
+            pts.append((m**3*x0 + 3*m*m*t*a[0] + 3*m*t*t*b[0] + t**3*x3, m**3*y0 + 3*m*m*t*a[1] + 3*m*t*t*b[1] + t**3*y3))
+        return pts
+    def deger(pts, x):
+        for p, q in zip(pts, pts[1:]):
+            if p[0] <= x <= q[0]:
+                return p[1] if q[0] == p[0] else p[1] + (q[1]-p[1])*(x-p[0])/(q[0]-p[0])
+        return pts[-1][1]
+    en = None
+    for ui in range(0, 21):
+        for vi in range(ui, 21):
+            u, v = ui / 20, vi / 20
+            lo, hi = hedef - 3 * H, hedef
+            for _ in range(30):  # c: eğrinin dibi = hedef
+                c = (lo + hi) / 2
+                if min(y for _, y in egri(u, v, c, 120)) < hedef: lo = c
+                else: hi = c
+            pts = egri(u, v, c)
+            mx = min(pts, key=lambda p: p[1])[0]
+            kes = sum(max(0, deger(pts, x) - g) for x, g, _ in govde) + 0.5 * sum(max(0, deger(pts, x) - l) for x, _, l in govde)
+            skor = kes / len(govde) + H * 2 * abs(mx - xd) / W
+            if en is None or skor < en[0]:
+                en = (skor, pts)
+    pts = en[1]
+    return [{"time": r["time"], "value": round(deger(pts, od(r["time"])), 4)} for r in ic]
 
 
 HTML = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
@@ -70,7 +105,7 @@ const renk=['#2962ff','#ff9800','#e91e63'];
 C.ema.forEach((e,i)=>{const l=ch.addLineSeries({color:renk[i%3],lineWidth:2,lastValueVisible:false,priceLineVisible:false});l.setData(e.d);});
 C.lvl.forEach(x=>s.createPriceLine({price:x.p,color:'#f0b90b',lineWidth:2,lineStyle:2,axisLabelVisible:true,title:x.e}));
 C.tl.forEach(x=>{const l=ch.addLineSeries({color:'#b388ff',lineWidth:2,lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false});l.setData([{time:x.a,value:x.pa},{time:x.b,value:x.pb}]);});
-(C.kv||[]).forEach(k=>{const l=ch.addLineSeries({color:'#2962ff',lineWidth:4,lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false});l.setData(k);});
+(C.kv||[]).forEach(k=>{const l=ch.addLineSeries({color:'rgba(41,98,255,0.9)',lineWidth:3,lastValueVisible:false,priceLineVisible:false,crosshairMarkerVisible:false});l.setData(k);});
 const o=C.ohlc,cl=C.deg>=0?'up':'dn',f=n=>n.toFixed(2);
 document.getElementById('leg').innerHTML='<b>'+C.baslik+'</b>'+C.aralik+' · <span class="'+cl+'">A '+f(o.open)+' Y '+f(o.high)+' D '+f(o.low)+' K '+f(o.close)+' '+(C.deg>=0?'+':'')+C.deg.toFixed(2)+'%</span>'+C.ema.map((e,i)=>' <span style="color:'+renk[i%3]+'">EMA '+e.p+'</span>').join('');
 </script></body></html>"""
