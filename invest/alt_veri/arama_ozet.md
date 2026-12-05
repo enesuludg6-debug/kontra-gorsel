@@ -672,3 +672,6 @@ ikinci derece: talkmarkets.com
 
 ## 05.12 19:10 BALINA $ANT (UW get_flow_alerts 04.12)
 - ANT270115C00130000: 6.000 kontrat, fiyat 10,11, toplam prim 6.066.334 $ (ask 5.421.680), hisse işlem anında 122,24, OI 25.558, RepeatedHitsDescendingFill, 42 işlem. Anthropic (ANT) 19.11 Nasdaq'ta işlem görmeye başladı (IPO 83 $). Stockanalysis/Stocktwits: 15 Aralık'ta 303 milyon hisse satış yasağından çıkıyor; Nasdaq 100'e 21 Aralık girişi bekleniyor (coinalertnews: Nasdaq henüz teyit etmedi).
+
+## 05.12 20:40 AI-SIFRELEME (Enes iletti)
+- ADN/PBS (AP): OpenAI, Anthropic, Google ortak açıklama; NSA Çarşamba yapay zeka şirketlerinin 'bazı kriptografik sistemlerin güvenliğini etkileyen yeni keşifleri' bildirdiğini söyledi; NSA/ONCD/CISA: yapay zeka şu an acil ve yaygın tehdit değil. Anthropic yayımlanmamış Claude modelleriyle bulduğunu söyledi. Forbes: Anthropic 30 Kasım'da 4 teorik kafes kriptografisi makalesi yayımladı. Mindstudio: 21 kriptograf saldırının 302 basamaklı sayıda kuantum işlemi gerektirdiğini hesapladı; Apple, Google, Microsoft, Amazon, OpenAI, Anthropic dahil 8 şirket ortak açıklama. Cryptobriefing: Anthropic ve OpenAI araştırmacıları yayımlanmamış modellerle zayıflık bulduğunu söylüyor. Enes metnindeki 'yöntemleri yayımlamayacaklar' ve '2027 ilk yarısına kadar geçiş' doğrulanamadı, tweete girmedi.
