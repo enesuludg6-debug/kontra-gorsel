@@ -655,3 +655,6 @@ ikinci derece: talkmarkets.com
 - iyimser: Bernstein (risk fiyatlandı), @wallstengine 05.12 (Musk/Winklevoss: kuantum güvenli olunca hızlı toparlanma - doğrulanamadı, kullanılmadı); kötümser: @IncomeSharks (dip çağrısı için erken), @Mr_Derivatives
 ## 05.12 14:00 NE-DEMISTIK $CHYM
 - 04.12 19:02 TSİ tweet (Buffer 6b12e418aff190f1c33a5fc5): 34,84 kırılımı, geri test; Yahoo 04.12 kapanış 35,24 > 34,84 -> TUTTU.
+
+## 05.12 13:45 NVDA-NT-10Q (DÜZELTME: 01:35 kontrolündeki 'NT yok' bilgisi yanlıştı)
+- Yahoo Finance: NVIDIA Cuma (04.12) Form NT 10-Q verdi, 25 Ekim 2026'da biten çeyreğin 10-Q'sunu zamanında veremeyeceğini, izin verilen uzatma süresinde (9 Aralık Çarşamba'ya kadar) vereceğini bildirdi; PwC ile görüştü; Tayvan'daki bazı kontrollü ürün sevkiyatlarını ABD kurallarına uyum ve bunun muhasebe/finansal raporlama/kontrol etkileri açısından yeniden değerlendiriyor (Fortune, NBC aynı alıntı). CASRAI: bildirimde yönetim kurulu soruşturması (ihracat kuralı ihlali olup olmadığı) ve finansal raporlama kontrollerinde yeni tespit edilen önemli zayıflıklar (material weakness) var. NBC: şirket skandalın finansal sonuçlarda hatalı beyana yol açmadığını söyledi; 'üst yönetim ilişkileri bildirmede başarısız oldu'.
