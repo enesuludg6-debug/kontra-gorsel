@@ -606,3 +606,13 @@ ikinci derece: talkmarkets.com
 ## 05.12 10:50 X-GORUS $IONQ
 - kötümser: @wallstengine (kuantum hisseleri P=BQP haberiyle düşüyor), @StockSavvyShay (doğrulanmamış rapor kuantum hisselerini vuruyor)
 - iyimser/karşı: @damnang2 (P=BQP ve şifre kırma haberlerinin çoğu yanlış anlaşılıyor, açıklama yazısı), Mark Chen (söylenti, kuantuma dayanıklı şifreleme geçişini gölgelememeli)
+
+## 05.12 10:55 DRAM-P-BQP
+- İddia: @liquidtrading 'JUST IN': iddia edilen P=BQP algoritmasıyla klasik bilgisayarın kuantumu yakalaması için gereken DRAM, Dünya'daki tüm bilgisayarların belleğinin milyar katından fazla (Alvaro Cintas X alıntısı). globaleye24: doğruluğu 'henüz bilinmiyor'; kaynağı/hesabı yayımlanmadı. Shkreli metni algoritmayı 'galactic' diye niteliyordu (globaleye24).
+- Galaktik algoritma (Wikipedia, R. Lipton): asimptotik olarak en iyi ama pratikte hiç kullanılmayan algoritma; örnek: en hızlı tam sayı çarpımı 1729 boyutlu Fourier dönüşümü, matris çarpımı rekorları.
+- Küresel DRAM: Commercial Times (TrendForce 26.12.2025): 2026 küresel DRAM kapasitesi ~40 EB.
+- KENDİ HESAP: 40 EB x 1 milyar = 4x10^28 bayt. Kaba kuvvet kuantum simülasyonu n kübit için 2^n genlik x 16 bayt; 4x10^28/16 = 2^91 -> ~91 kübit. (Kurulu toplam bellek yıllık üretimden büyük olduğu için gerçek eşdeğer birkaç kübit fazla, ~90 civarı.)
+- Şifre: Roetteler, Naehrig, Svore, Lauter (ASIACRYPT 2017): P-256 eliptik eğri için Shor ile 2330 mantıksal kübit (9n+2log2n+10 formülü). Kaba kuvvet simülasyonu 2330 kübit için ~10^703 bayt (kendi hesap).
+## 05.12 10:55 X-GORUS $BTC
+- sakin/karşı: @dr_cintas ('galactic' kâğıt üzerinde çalışır ama çalıştırılamayacak kadar büyük; panik yok), Mark Chen (OpenAI kanıtlamadı), @damnang2 (P=BQP haberleri yanlış anlaşılıyor)
+- kötümser: @liquidtrading DRAM iddiasını 'JUST IN' diye yaydı, @Mr_Derivatives (BTC 47,5 bin, Saylor tasfiyesi bekleniyor)
