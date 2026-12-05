@@ -308,8 +308,7 @@ def main():
             for kk in [x for x in kalip.split('+') if x][:2]:
                 ok, msg = kalip_kontrol(kk, l, t)
                 if not ok: uyari.append('kural 63-B: ' + msg)
-        if len(_sayilar(l)) < 2 and tur != 'EGITICI':
-            hata.append('kural 63-B: rakamla konuş; en az 2 doğrulanmış rakam.')
+        # Enes 05.12 10:43: "illa rakam gerekmesin, rakamsız da girsin" -> en az 2 rakam şartı kaldırıldı (rakam yazılırsa kaynak kontrolü rakam_kontrol.py'de aynen sürer).
     # 63-D (Enes 23.11 21:19 "14 kalıp = 14 tweette bir tekrar mı?"): birincil kalıp son 4 tweette, kalıp ikilisi son 12 tweette tekrar etmez; yapı imzası (paragraf sayısı, kısa satır/düz yazı, uzunluk bandı, açılış türü) son 3 tweetten biriyle aynı olamaz.
     if kalip:
         birincil = kalip.split('+')[0]

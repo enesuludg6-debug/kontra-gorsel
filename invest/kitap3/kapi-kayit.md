@@ -2,6 +2,7 @@
 Ne zaman: Yayın kapısı, kayıt dosyaları, haftalık rüya/öğrenme adımı.
 
 ## BÖLÜM 8 — KAPI, KAYIT VE ÖĞRENME
+8.0 RAKAM ŞARTI YOK (Enes 05.12 10:43): tweetin rakam içermesi zorunlu değil, rakamsız tweet kapıdan geçer. Rakam yazılırsa kaynak kontrolü (rakam_kontrol, arama_ozet) ve 'en çok 3 rakam' sınırı aynen geçerli.
 8.1 Her tweet `bash invest/yayin_kontrol.sh <TUR> <KALIP>` GEÇTİ olmadan atılmaz. KATI (DUR): yasak kelime/kalıp listesi, ses (soru sonu, emoji, hashtag), rakam kaynağı (arama_ozet), tekrar kapısı (3.8), görsel türü (yayinla_gorsel GORSEL_TUR), TA kaydı, X-GORUS (görüşte), portföy/işlem fiili. UYARI (atılabilir, DONGU'ya tek cümle): kalıp harfi uyumu (63), ikinci katman veri (65), rakam sayısı (86), fon yöneticisi dili (89), insan puanı 70-80 arası. Eski kurallar arasındaki çelişki (89 'katalizör yaz' vs yasak) uyarıya inerek çözülür.
 8.2 Kapı bir tweeti en çok 2 yeniden yazımda geçirmeli; 3. denemede de geçmiyorsa konu atlanır, DONGU'ya sebep yazılır (sonsuz döngü ve Claude kullanımı israfı yok).
 8.3 Kayıt: DONGU.md (her iş tek satır), alt_veri/arama_ozet.md (kaynak + X-GORUS), HATA_GUNLUGU.md (hatalar), acik_isler.md (takipler). Her işten sonra commit + push.
