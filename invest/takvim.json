@@ -34,9 +34,9 @@
   },
   "gece": {
    "kural": "gunluk 00:00",
-   "sonraki": "2026-12-07T00:00",
+   "sonraki": "2026-12-08T00:00",
    "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz",
-   "son": "2026-12-06T00:11"
+   "son": "2026-12-07T00:05"
   },
   "ne_demistik": {
    "kural": "haftalik 5 19:00",
@@ -235,6 +235,16 @@
    "kural": "tek",
    "sonraki": "2026-12-14T19:30",
    "ne": "K8 O BAHİS NE OLDU: $MPWR MPWR270617C01330000 (06.12 balina kartı, Buffer 6b1588a8, giriş primi 2,863,119 $, yön etiketi YONLU_ZAYIF). UW'den bugünkü değer + açık pozisyon; kazanç da kayıp da yazılır, sade_kart opsiyon (giriş/bugün). Yön tahmini tuttu mu -> alt_veri/bahis_takip.jsonl 'sonuc' alanı. Kapanmış/eşleşikse 'pozisyon kapanmış görünüyor' yazılır."
+  },
+  "fed_karar_0912": {
+   "kural": "tek",
+   "sonraki": "2026-12-09T21:50",
+   "ne": "G12 Fed kararı 22:00 TSİ: beklenti hazır (Kalshi 25 bp artırım ~%96, bant 3,75-4 -> 4-4,25; FED-YON arama_ozet), açıklanınca karar + nokta grafiği + Warsh tonu tweeti shareNow."
+  },
+  "tufe_kasim_1012": {
+   "kural": "tek",
+   "sonraki": "2026-12-10T16:20",
+   "ne": "G12 Kasım TÜFE 16:30 TSİ: beklenti yıllık %3,7, çekirdek yıllık %2,9, çekirdek aylık %0,3 (UW get_market_events). Açıklanınca gelen + beklenti kartı shareNow."
   }
  }
 }
