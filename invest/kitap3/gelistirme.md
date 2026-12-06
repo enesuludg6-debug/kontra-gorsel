@@ -40,4 +40,4 @@ U14 TAHMİN PİYASASI BALİNALARI: get_prediction_whales / get_prediction_unusua
 
 ## MASA ÖNERİLERİ — Enes 06.12 11:03 ("K7, K8 kabul"; 11:06 "K5, K6 kabul"; K1-K4, K9-K11 alınmadı)
 K7 terim açıklaması -> yaz-ses 3.2-A, kapı terim_kontrol.py. K8 her balina kartının 7 gün sonra takibi -> gunluk-isler 5.19. Ek: balina yön tahmini (yönlü/korunma/belirsiz) -> gunluk-isler 5.18, balina_yon.py. K5 gerileme testi + K6 kural bütçesi -> kapi-kayit 8.1-A ve Rüya 3-A (kapi_regresyon.py, kural_butce.py, kural_kanca.sh).
-TAKİPÇİ İSTEKLERİ (Enes 06.12 11:12 "9 8 5 3 2 1 kabul"; 4, 6, 7, 10 alınmadı): T1 akşam beşlisi + T9 düşüş günü -> gunluk-isler 5.20; T2 kavram bağı + T8 teknik anlam -> yaz-ses 3.2-A/B; T3 uzaklık yüzdesi -> 5.18; T5 hız -> NABIZ 6-A1.
+TAKİPÇİ İSTEKLERİ (Enes 06.12 11:12 "9 8 5 3 2 1 kabul"; 4, 6, 7, 10 alınmadı): T1 akşam beşlisi + T9 düşüş günü -> gunluk-isler 5.20; T2 kavram bağı + T8 teknik anlam -> yaz-ses 3.2-A/B; T3 uzaklık yüzdesi -> 5.18; T5 hız -> NABIZ 6-A1. 11:15 ikinci tur: yalnız T7 yarın önizlemesi kabul -> gunluk-isler 5.12.

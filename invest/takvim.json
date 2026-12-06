@@ -220,6 +220,11 @@
    "kural": "haftaici 23:10",
    "sonraki": "2026-12-07T23:10",
    "ne": "T9 (gunluk-isler 5.20): $QQQ ya da $SPY gün içi %2,5+ düşüşteyse geçmiş benzer düşüşler sonrası 1 hafta/1 ay medyan getiri tweeti (yalnız veri, tavsiye yok); değilse yalnız bitti."
+  },
+  "yarin_onizleme": {
+   "kural": "gunluk 20:30",
+   "sonraki": "2026-12-06T20:30",
+   "ne": "T7 (gunluk-isler 5.12): yarın Fed/TÜFE/ÜFE/istihdam/PCE ya da büyük bilanço varsa tek önizleme tweeti (saat TSİ, beklenti, fiyatlanan hareket; UW get_upcoming_earnings + get_market_events). Yoksa yalnız bitti."
   }
  }
 }
