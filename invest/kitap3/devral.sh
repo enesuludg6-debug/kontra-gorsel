@@ -5,9 +5,14 @@
 set -e
 cd "$(dirname "$0")/.."
 ET="$1"; SID="$2"
+# ETIKET "oto" ise: AKTIF_HESAP.md'deki harften sonraki harf (G -> H)
+if [ "$ET" = "oto" ]; then ESKI=$(grep -m1 "^AKTIF:" AKTIF_HESAP.md | awk '{print $2}'); ET=$(python3 -c "import sys;e=sys.argv[1];print(chr(ord(e[0])+1) if e and e[0].isalpha() and e[0]!='Z' else 'A')" "$ESKI"); echo "etiket otomatik: $ESKI -> $ET"; fi
 [ -n "$ET" ] && [ -n "$SID" ] || { echo "kullanım: devral.sh <ETIKET> <SESSION_ID>"; exit 1; }
 # 1) anahtar: stdin'den geldiyse yaz (repoya asla girmez)
-if [ ! -t 0 ]; then K=$(cat | tr -d ' \n\r'); [ -n "$K" ] && { mkdir -p ~/.gizli; printf %s "$K" > ~/.gizli/twitterapi_key; chmod 600 ~/.gizli/twitterapi_key; echo "anahtar yazıldı"; }; fi
+if [ ! -t 0 ]; then K=$(cat | tr -d ' \n\r')
+  case "$K" in *"<"*|*">"*|*anahtar*|*ANAHTAR*) echo "HATA: anahtar yerine yer tutucu geldi. Enes'ten gerçek twitterapi.io anahtarını iste; devral durdu."; exit 2;; esac
+  [ -n "$K" ] && [ ${#K} -lt 16 ] && { echo "HATA: anahtar çok kısa (${#K} karakter); devral durdu."; exit 2; }
+  [ -n "$K" ] && { mkdir -p ~/.gizli; printf %s "$K" > ~/.gizli/twitterapi_key; chmod 600 ~/.gizli/twitterapi_key; echo "anahtar yazıldı"; }; fi
 # 2) kilit: etiket + oturum
 git pull -q --rebase || true
 sed -i "s/^AKTIF: *\S*/AKTIF: $ET/" AKTIF_HESAP.md
