@@ -44,7 +44,7 @@ Kaynak: Buffer via=network (Enes'in elle attıkları) + performans_veri.csv kayn
 - Düşüş haberi kalıbı (Enes kendi yazdı): "NVDA bilanço sonrası yüzde 8 düştü. Düşüşün sebebi büyük ihtimalle ... ama bence bu satış çok mantıklı değil, çünkü ..." -> OLGU + muhtemel SEBEP + "bence" ile KARŞI GÖRÜŞ + "çünkü" ile gerekçe. Hazır seçeneklerin hiçbirini seçmedi: ne kuru haber ne sadece espri; olgu-sebep-görüş-gerekçe.
 - Yükselişte seçtiği: "Ben diplere yakınız demiştim. Buyrunuz." -> haklı çıkınca kısa, kendinden emin, hafif iğneleyici hatırlatma.
 - Uzun analiz: HÜKÜMLE başlar ("Bence ..."), sonra NEDENİNİ anlatır. (Başlık harfli başlık zorunlu değil; ilk cümle hüküm.)
-- Hitap: görüşte "ben/bence", topluluk ve grup konusunda "biz".
+- Hitap: her yerde "ben/bence" (Enes 06.12 18:08: "biz değil ben dili"; eski "topluluk konusunda biz" kaldırıldı).
 - Tutan tahmin (Enes kendi yazdı): "Size RKLB 50 doları korur demiştim, ne olduğunu kendiniz görünüz efendim." -> hatırlatma + "kendiniz görünüz efendim" imza ifadesi; kısa, kendinden emin.
 - Tutmayan tahmin: HİÇ ANILMAZ (kural 23 ile aynı).
 - Rakam: konuya göre; haber/ironi tweetinde 1-2 rakam, bilanço/analizde çok rakam serbest.
@@ -118,7 +118,7 @@ Cuma'nın yarım seansında 4 Aralık vadeli 160 dolarlık call'da 2.002 kontrat
 
 140 dolarlık call ve put'u birlikte almak 20 dolar civarı tutuyor. Yani bilanço haftası için %14 civarı bir hareket bekleniyor.
 
-Kasım'da %28 düşmüş bir hisse için bu kadar yukarı yönlü pozisyon az görülür. Bizim FY28 için 18 milyar dolarlık gelir beklentimiz duruyor, rehber bu yolu bozmadıkça yukarı tarafı daha güçlü görüyorum.
+Kasım'da %28 düşmüş bir hisse için bu kadar yukarı yönlü pozisyon az görülür. [eski biz dili; şimdi: Benim FY28 için 18 milyar dolarlık gelir beklentim duruyor], rehber bu yolu bozmadıkça yukarı tarafı daha güçlü görüyorum.
 
 ### 5. [FİYAT-KIYAS] 2026-11-23 — 3167 görüntülenme, 19 beğeni, 0 yanıt (Buffer 6b0479bcff0a846b7faca7a9)
 $AVGO bugün yalnız %1,6 yukarıda, çip endeksleri ise %14-15 yükseliyor. Cuma günkü %12'lik düşüşün çok küçük bir kısmı geri alındı.

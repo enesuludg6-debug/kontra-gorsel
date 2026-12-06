@@ -24,6 +24,9 @@ for _r, _m in [(r"(?i)\b(rakam|kısım|nokta|konu|mesele)\s*:", "180-a: iki nokt
                (r"(?i)\bdönüş yok\b", "180-d: isim yerine fiil ('dönmüyor')")]:
     if re.search(_r, t): hata.append(_m)
 if len(re.findall(r"(?i)\b\w+(mış|miş|muş|müş)(tı|ti|tu|tü|sa|se)?\b", t)) > 1: hata.append("180-C: '-mış' aktarımı tweet başına en çok 1, arada bir kullan")
+# BEN DİLİ (Enes 06.12 18:08): birinci çoğul yok
+_biz = set(m.group(0) for m in re.finditer(r"(?i)(?<!\w)(biz|bizim|bizi|bize|bizce|bizde|bizden|bizler)(?!\w)|(?<!\w)\w+(ıyoruz|iyoruz|uyoruz|üyoruz|acağız|eceğiz|mıştık|miştik|muştuk|müştük)(?!\w)|(?<!\w)(bakalım|görelim|diyelim|hatırlayalım)(?!\w)", t))
+if _biz: hata.append("BEN DİLİ (Enes 06.12): 'biz' dili yok -> " + ", ".join(sorted(_biz)) + " yerine 'ben' (görüyorum, bence, bakacağım)")
 print("SES TEMIZ" if not hata else "SES HATA (kural 102) -> Enes sesiyle yeniden yaz:\n  - " + "\n  - ".join(hata))
 sys.exit(1 if hata else 0)
 
