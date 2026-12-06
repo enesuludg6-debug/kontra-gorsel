@@ -724,3 +724,15 @@ ikinci derece: talkmarkets.com
 - Web: Q2 2026 çağrısı ön ödeme sermaye harcamasının %50-60'ı (roic.ai transkript, blockspace); Q3 (Kasım) %100'ün üstü (tikr 14.11, unite.ai, webpronews). Üçüncü taraf colocation gecikmesi (New Jersey) Microsoft kapasitesinin bir kısmını 2027 2. çeyreğe itti (unite.ai, techcrunch). 4.12 NBIS %-11,49, 101,65 $ (@StragglerLiu).
 ## 06.12 19:55 X-GORUS $NBIS
 - İyimser: @yianisz (2028 kapasitesi satılıyor, fiyatlar 1,5-2 kat), @Jletechinvestor (talep sorun değil). Kötümser: @StragglerLiu (45 milyar $ finansman duvarı ve elektrik gecikmeleri fiyatlanıyor).
+
+## 06.12 20:08 NVDA-DOJ-BLANCHE
+- ABC This Week (@ThisWeekABC 14:53 UTC, 2129589992540471445) + Bloomberg (@business 14:55 UTC, 2129590473052340604): Başsavcı Todd Blanche, DOJ'un Nvidia ya da Huang'ın suç işlediğine dair kanıtı olmadığını söyledi; 'iyi kurumsal vatandaş', 'işbirlikçi ortak'. @wallstengine 16:44 UTC: Nvidia Megaspeed soruşturmasının hedefi değil. Önceki: 03.12 DOJ celbi (hedef değil tanık).
+## 06.12 20:12 X-GORUS $NVDA
+- İyimser: @DiligentPlane ('BULLISH'), @StockSavvyShay (141 $ üstü açılış gösteriliyor, kripto toparlanması + açıklama). Kötümser: @Acyn (ABC'de Brennan: şirket yasayı ihlal edip etmediğini bilmediğini söylemiş, uyum yöneticisi ilanı açmış), @Mr_Derivatives (Huang'ın 25 gün içinde ayrılma olasılığı tahmin piyasasında %11,3).
+
+## 06.12 20:20 UZMAN-TARAMA $CRWV
+- transkript: Q3 2026 (10.11) gelir 3,661 mlr $ (+%168), birikmiş sipariş ~132,5 mlr $, net faiz gideri 846 mn $ (gelirin %23,1'i, fourweekmba.com hesabı), net zarar 709 mn $, 4Ç faiz rehberi 1,05-1,15 mlr $, 2026 gelir rehberi 13-13,3 mlr $, yatırım 37-39 mlr $ (thestockobserver.com, implicator.ai, pulse2.com). Intrator: 'mevcut getirilerden teminatsız borç piyasasını kullanmayacağız' (inc.com). Borç ~47 mlr $ (valueaddvc.com, implicator.ai).
+- manşet: 4,3 mlr $ GPU teminatlı kredi, talep 8-10 mlr $ (@MarketObservers, @CaktusJxck CFO Agrawal); WSJ OpenAI gelir hedefin ~%20 altı (04.12, arama_ozet 04.12 18:40), CRWV 04.12 -%11,8 (@joinautopilot).
+- iyimser: @phd_investor_ (OpenAI çekilirse ön ödeme ve GPU CRWV'de kalır, Q3'te GPU fiyatları +%25/+%10), @CaktusJxck (kredi talebi finansman stratejisini doğruluyor).
+- kötümser: @lbee197 (47,5 mlr $ borç, 2027'de 11 mlr $ vade, 4,1 mlr $ serbest nakit), @edzitron (müşteri yoğunlaşması, OpenAI net 360 ödeme), @TequestaChief (hesaplama fazlası, kira fiyatı baskısı), @AlphaSenseInc uzman (neocloud'ların hiçbiri kredi değerliliği taşımıyor).
+- ikinci derece: Fed 9.12 artırım beklentisi %96 (FED-YON 19:15) borç maliyetine baskı; NBIS ön ödeme %100+ (tikr.com) ve borç maliyeti ~%4 vs CRWV ~%8 (@StockSavvyShay) -> aynı gelirde farklı kâr.
