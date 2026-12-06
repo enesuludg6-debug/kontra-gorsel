@@ -13,6 +13,8 @@ if [ ! -t 0 ]; then K=$(cat | tr -d ' \n\r')
   case "$K" in *"<"*|*">"*|*anahtar*|*ANAHTAR*) echo "HATA: anahtar yerine yer tutucu geldi. Enes'ten gerçek twitterapi.io anahtarını iste; devral durdu."; exit 2;; esac
   [ -n "$K" ] && [ ${#K} -lt 16 ] && { echo "HATA: anahtar çok kısa (${#K} karakter); devral durdu."; exit 2; }
   [ -n "$K" ] && { mkdir -p ~/.gizli; printf %s "$K" > ~/.gizli/twitterapi_key; chmod 600 ~/.gizli/twitterapi_key; echo "anahtar yazıldı"; }; fi
+# 1-B) K5/K6 pre-push kancası (Enes 06.12)
+ln -sf ../../invest/kural_kanca.sh "$(git rev-parse --show-toplevel)/.git/hooks/pre-push" 2>/dev/null || true
 # 2) kilit: etiket + oturum
 git pull -q --rebase || true
 sed -i "s/^AKTIF: *\S*/AKTIF: $ET/" AKTIF_HESAP.md

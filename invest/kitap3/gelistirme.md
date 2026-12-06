@@ -38,5 +38,5 @@ U11 AÇIĞA SATIŞ + BORÇ ÜCRETİ: get_short_screener (si_float yüksek, fee_r
 U12 ANALİST NOT DEĞİŞİKLİKLERİ: get_analyst_ratings; büyük kurum (GS, MS, JPM, BofA, Citi, UBS vb.) yükseltme/düşürme/büyük hedef değişikliği takip evreninde -> gün içi tweet (HABER), seri_analist Salı 21:30 haftalık özet.
 U14 TAHMİN PİYASASI BALİNALARI: get_prediction_whales / get_prediction_unusual_markets / get_prediction_smart_money; YALNIZ Finance, Crypto ve ekonomiyle ilgili Politics kategorileri (spor, kültür, hava YOK): 'Fed'in Aralık'ta indirmesine X bin dolar bahis', olasılık ve son değişim. Takvim tahmin_piyasasi Çarşamba 20:30 ve Cumartesi 21:30; haftada en çok 3.
 
-## MASA ÖNERİLERİ — Enes 06.12 11:03 ("K7, K8 kabul"; K1-K6, K9-K11 alınmadı)
-K7 terim açıklaması -> yaz-ses 3.2-A, kapı terim_kontrol.py. K8 her balina kartının 7 gün sonra takibi -> gunluk-isler 5.19. Ek: balina yön tahmini (yönlü/korunma/belirsiz) -> gunluk-isler 5.18, balina_yon.py.
+## MASA ÖNERİLERİ — Enes 06.12 11:03 ("K7, K8 kabul"; 11:06 "K5, K6 kabul"; K1-K4, K9-K11 alınmadı)
+K7 terim açıklaması -> yaz-ses 3.2-A, kapı terim_kontrol.py. K8 her balina kartının 7 gün sonra takibi -> gunluk-isler 5.19. Ek: balina yön tahmini (yönlü/korunma/belirsiz) -> gunluk-isler 5.18, balina_yon.py. K5 gerileme testi + K6 kural bütçesi -> kapi-kayit 8.1-A ve Rüya 3-A (kapi_regresyon.py, kural_butce.py, kural_kanca.sh).
