@@ -52,8 +52,9 @@
   },
   "liste_yenileme": {
    "kural": "haftalik 6 21:00",
-   "sonraki": "2026-12-06T21:00",
-   "ne": "liste50 haftalık ölçüm, zayıf çıkar yenisi girer, Enes'e tek satır"
+   "sonraki": "2026-12-13T21:00",
+   "ne": "liste50 haftalık ölçüm, zayıf çıkar yenisi girer, Enes'e tek satır",
+   "son": "2026-12-06T21:07"
   },
   "performans": {
    "kural": "haftalik 6 22:00",
@@ -225,8 +226,9 @@
   },
   "yarin_onizleme": {
    "kural": "gunluk 20:30",
-   "sonraki": "2026-12-06T20:30",
-   "ne": "T7 (gunluk-isler 5.12): yarın Fed/TÜFE/ÜFE/istihdam/PCE ya da büyük bilanço varsa tek önizleme tweeti (saat TSİ, beklenti, fiyatlanan hareket; UW get_upcoming_earnings + get_market_events). Yoksa yalnız bitti."
+   "sonraki": "2026-12-07T20:30",
+   "ne": "T7 (gunluk-isler 5.12): yarın Fed/TÜFE/ÜFE/istihdam/PCE ya da büyük bilanço varsa tek önizleme tweeti (saat TSİ, beklenti, fiyatlanan hareket; UW get_upcoming_earnings + get_market_events). Yoksa yalnız bitti.",
+   "son": "2026-12-06T21:06"
   },
   "bahis_mpwr_1206": {
    "kural": "tek",

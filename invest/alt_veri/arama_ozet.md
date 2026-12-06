@@ -736,3 +736,6 @@ ikinci derece: talkmarkets.com
 - iyimser: @phd_investor_ (OpenAI çekilirse ön ödeme ve GPU CRWV'de kalır, Q3'te GPU fiyatları +%25/+%10), @CaktusJxck (kredi talebi finansman stratejisini doğruluyor).
 - kötümser: @lbee197 (47,5 mlr $ borç, 2027'de 11 mlr $ vade, 4,1 mlr $ serbest nakit), @edzitron (müşteri yoğunlaşması, OpenAI net 360 ödeme), @TequestaChief (hesaplama fazlası, kira fiyatı baskısı), @AlphaSenseInc uzman (neocloud'ların hiçbiri kredi değerliliği taşımıyor).
 - ikinci derece: Fed 9.12 artırım beklentisi %96 (FED-YON 19:15) borç maliyetine baskı; NBIS ön ödeme %100+ (tikr.com) ve borç maliyeti ~%4 vs CRWV ~%8 (@StockSavvyShay) -> aynı gelirde farklı kâr.
+
+## 06.12 21:10 SPCX-STARSHIP43
+- @SawyerMerritt 06.12 17:18 UTC (2129626437145489469), @XFreeze 17:24 UTC, @SpaceInvestor_D: Ship 43 altı motorlu tam süreli statik ateşleme tamamlandı; Flight 16 en erken 16 Aralık (@SpaceInvestor_D, @wvmattz NET). @NASASpaceflight 05.12: önceki gün tek motorlu test. Gemi testleri bitti (@SpaceInvestor_D).
