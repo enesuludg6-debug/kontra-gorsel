@@ -718,3 +718,9 @@ ikinci derece: talkmarkets.com
 
 ## 06.12 19:30 BALINA $MPWR
 - UW get_flow_alerts 04.12 17:40 UTC (id 168b19ed): MPWR270617C01330000, 104 kontrat, 275,30 $, toplam prim 2.863.119 $, ask tarafı %100, OI 0 (teyitsiz), hisse 1.351,48 $; bilanço 04.02.2027. balina_yon: YONLU_ZAYIF, kullanım %1,6 altında, vade 195 gün. Başa baş 1.330+275,3=1.605,3 $ (+%18,8, kendi hesap). Cuma ask-taraflı en büyük ilk 7 işlem (SNDK, IONQ, NVDA, MU, ANT, AMD, TSLA) 04-05.12'de tweetlenmişti.
+
+## 06.12 19:55 NBIS-ONODEME (Enes 19:49 iletti)
+- X: @Joshuatrader1 06.12 00:07 UTC (via @kalshi_finance), @AShmueil 10:07 UTC: Volozh 'kapasiteyi 2027 sonuna kadar satıyoruz, %50 ön ödeme'; her GW ~50 milyar $ (@AShmueil, @EasonBrooksQ). @yianisz 16:40 UTC: 5+ GW sözleşmeli, 2028 kapasitesi satılıyor, sözleşme fiyatları 1,5-2 kat.
+- Web: Q2 2026 çağrısı ön ödeme sermaye harcamasının %50-60'ı (roic.ai transkript, blockspace); Q3 (Kasım) %100'ün üstü (tikr 14.11, unite.ai, webpronews). Üçüncü taraf colocation gecikmesi (New Jersey) Microsoft kapasitesinin bir kısmını 2027 2. çeyreğe itti (unite.ai, techcrunch). 4.12 NBIS %-11,49, 101,65 $ (@StragglerLiu).
+## 06.12 19:55 X-GORUS $NBIS
+- İyimser: @yianisz (2028 kapasitesi satılıyor, fiyatlar 1,5-2 kat), @Jletechinvestor (talep sorun değil). Kötümser: @StragglerLiu (45 milyar $ finansman duvarı ve elektrik gecikmeleri fiyatlanıyor).
