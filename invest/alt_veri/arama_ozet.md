@@ -708,3 +708,13 @@ ikinci derece: talkmarkets.com
 ## 06.12 18:15 X-GORUS $CRWV
 - İyimser: @StockSavvyShay en büyük sipariş defteri CRWV'de; talep arzdan hızlı (17.09 NBIS GPU fiyat artışı).
 - Kötümser: @StockSavvyShay 17.09 yüksek faiz CRWV için gerçek baskı, kapasite gelirden önce kuruluyor; dönüştürülebilir tahvil (NBIS) hisse sulanması riski taşır.
+
+## 06.12 19:10 HAFTALIK-TAKVIM 07-11.12
+- UW get_market_events: Fed kararı 09.12 19:00 UTC (22:00 TSİ), önceki bant %3,75-4; Kasım TÜFE 10.12 13:30 UTC (16:30 TSİ), yıllık beklenti %3,7, çekirdek yıllık %2,9.
+- UW get_upcoming_earnings: AVGO 09.12 kapanış sonrası, beklenen hareket 28,88 $ / fiyat 312,2 $ = %9,3 (kendi hesap); ADBE 09.12 kapanış sonrası; SNPS 08.12 kapanış sonrası; CIEN 10.12 açılış öncesi.
+- @KobeissiLetter 06.12 (2129585864682459393): 10 yıllık tahvil ihalesi Salı; NVDA gecikmiş 10-Q son saat Çarşamba 17:30 ET (01:30 TSİ Perşembe); Jensen Huang Perşembe Temsilciler Meclisi İstihbarat Komitesi'nde ifade.
+## 06.12 19:15 FED-YON
+- 9 Aralık (karar 22:00 TSİ): @x_MrXvn 06.12 14:10 UTC Kalshi 25 bp artırım olasılığı %96; @DeFi_Machine 05.12 CME FedWatch 25 bp artırım (4,00-4,25) %95,6, 50 bp %4,4; @KobeissiLetter 06.12 15:18 UTC 'Fed'in Çarşamba artırması bekleniyor', Trump 'dev indirim' çağrısı. YÖN: artırım. Mevcut bant %3,75-4 (UW prev).
+
+## 06.12 19:30 BALINA $MPWR
+- UW get_flow_alerts 04.12 17:40 UTC (id 168b19ed): MPWR270617C01330000, 104 kontrat, 275,30 $, toplam prim 2.863.119 $, ask tarafı %100, OI 0 (teyitsiz), hisse 1.351,48 $; bilanço 04.02.2027. balina_yon: YONLU_ZAYIF, kullanım %1,6 altında, vade 195 gün. Başa baş 1.330+275,3=1.605,3 $ (+%18,8, kendi hesap). Cuma ask-taraflı en büyük ilk 7 işlem (SNDK, IONQ, NVDA, MU, ANT, AMD, TSLA) 04-05.12'de tweetlenmişti.
