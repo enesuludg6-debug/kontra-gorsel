@@ -24,6 +24,7 @@ Yeni sohbeti aç (aynı hesap ya da başka hesap), repo olarak kontra-gorsel'i s
    - Hızlı tarama zincirini de kur (adım 3-B). Eski sohbetteki Hızlı tarama da kilitle susar.
    - Kitap/PDF gibi sohbet makinesindeki dosyalar repoda değildir; yeni sohbette yoksa normaldir.
    - Commit atıf satırları yeni sohbetin kendi Claude-Session adresiyle yazılır.
+   - BAĞLAYICI KONTROLÜ (06.12, başka hesap): ToolSearch ile mcp__Buffer__create_post ve mcp__Unusual_Whales__get_flow_alerts ara. Buffer yoksa nabız/zincir KURMA, kilidi alma (devral.sh çalıştırma); Enes'e tek mesaj: "Bu hesapta Buffer bağlı değil: claude.ai Ayarlar > Bağlayıcılar'dan Buffer (zorunlu), Unusual Whales (balina/opsiyon), Apify (yedek) bağla, sonra 'tamam' yaz." UW yoksa devral, opsiyon serilerini atla ve Enes'e söyle. add_repo GitHub erişimi yok derse aynı mesaja GitHub'ı ekle.
 1. Repo yoksa klonla. `echo "<anahtar>" | bash invest/kitap3/devral.sh <ETIKET> <bu sohbetin session_id>` (session_id: commit atıf satırındaki Claude-Session adresinin sonu). Anahtarı başka hiçbir yere yazma.
 2. invest/kitap3/BASLA.md, invest/acik_isler.md ve `tail -20 invest/DONGU.md` oku.
 3. NABIZ kur: send_later, ad "Nabız (KITAP3)", zaman bir sonraki saatin :05'i (01:05 sonrasıysa 10:05), mesaj:
