@@ -695,3 +695,8 @@ ikinci derece: talkmarkets.com
 - tbreak (Matt Wood, AWS): kira imzasından sahanın hazır olmasına süre ~30 aydan ~12 aya indi; daha küçük modüllerle yeniden yarıya indirmeyi hedefliyorlar; tipik bir haftada 20'den fazla veri merkezi odası, on binlerce hızlandırıcı ve sunucu, yüz binlerce optik parça; Trainium 3 rampası Trainium 2'den %30 hızlı.
 - DCD re:Invent 2026 analizi: haftada 20 oda; bir veri merkezi tipik 60-70 MW, odalara bölünüyor.
 - @wallstengine 06.12. Bağlam: Amazon 2026 capex 220 mlr $ (Data Center Knowledge).
+
+## 06.12 17:10 LAZER-DARBOGAZ-2027
+- @aleabitoreddit 06.12 (2129570968603656671) Digitimes alıntısı: lazer kıtlığı 2027'de optik alıcı-verici sevkiyatının ana kısıtı; arzın 2029'dan önce belirgin gevşemesi beklenmiyor; 2027 takılabilir optik alıcı-verici sevkiyatı 166 milyon adet, 800G ve 1.6T öncülüğünde.
+- Digitimes 12.10.2026: Lumentum yapay zeka lazer kapasitesinin 2029 başına kadar satıldığını söyledi.
+- Yole Group: lazer ışık kaynağı en görünür kısıt; 2026-2027 için 800G ve üstü ~150 milyon adet.
