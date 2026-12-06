@@ -1147,3 +1147,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:55 (06.12) DEVRAL kuralları: bağlamsız yeni sohbet için tam yapıştırma mesajı (add_repo + DEVRAL.md), etiket 'oto' (G->H), yer tutucu/kısa anahtar reddi (devral.sh), hızlı tarama zinciri devire eklendi (Enes 10:55: yeni sohbet repoyu ve 'H'yi tanımadı).
 - 10:57 (06.12) DEVRAL: AKTIF=H, oturum session_01BnXvKSkZVzDeNb4E34ZRwR
 - 10:58 (06.12) DEVRAL H tamam: nabız 11:05 (trig_018YAYZGduptv66s6ZZo51dL), hızlı tarama Pzt 07.12 16:35 (trig_018BTcnTLk1LeWMgHsoqbKqk). G'nin tetikleri kilitle susacak, dokunulmadı.
+- 11:10 (06.12) ENES 11:03: K7 (terim_kontrol.py kapıda, yaz-ses 3.2-A) ve K8 (balina_yon.py takip, gunluk-isler 5.19) kabul. Balina yön etiketi (YONLU_GUCLU/ZAYIF, KORUNMA_OLASI, BELIRSIZ; 5.18). 04.12 $ANT 130C kartı eşleşik ters işlem çıktı -> acik_isler Pazartesi OI kontrolü. kapi_test 0/0.

@@ -19,6 +19,7 @@ python3 gorus_x_kontrol.py < "$T" || HATA=1   # kural 177 görüş tweetinde X t
 python3 rehber_kontrol.py < "$T" || HATA=1   # kural 178 rehber netliği
 python3 baglam_kontrol.py < "$T" || HATA=1   # kural 210 bağlam/tutarlılık: kalıcı gerçeklerle çelişme (Fed yönü vb.)
 python3 bilanco_hukum.py kontrol < "$T" || HATA=1   # kural 164 bilanço hükmü rakamla
+python3 terim_kontrol.py < "$T" || HATA=1   # K7 (Enes 06.12): teknik terimde sade "yani" cümlesi
 grep -qi "@EnesInvestUS" "$T" && { echo "  KULLANICI ADI HATA: doğrusu @eufinans"; HATA=1; }   # kural 150 silinmeden yeniden atma yok
 echo "  KUTU (185): $(GORUS=$(grep -qiE "beğendim|beğenmedim|bence|bana göre|mantıklı değil|abartılı" "$T" && echo 1) python3 olcum.py matris "$1")  [OTOMATIK=at | KUCUK=seri kaydıyla az at | KANIT=2 kaynak+kapı | ENES=Enes karar verir]"
 O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
