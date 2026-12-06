@@ -171,11 +171,6 @@
    "sonraki": "2026-12-11T23:00",
    "ne": "G14 Haftalık opsiyon kartı: haftanın en büyük 5 opsiyon bahsi (UW flow, prim, açılış ağırlıklı, tek hisse), sade_kart opsiyon + kısa metin."
   },
-  "ornek_havuzu": {
-   "kural": "tek",
-   "sonraki": "2026-12-06T11:15",
-   "ne": "Yaz-ses 3.1-A: Buffer list_posts includeMetrics (sent, son 30 gün, yalnız sistem) en çok görüntülenen 10 tweet SES_ORNEKLERI.md '## AYLIK EN İYİLER <ay>' bölümüne türüyle. Ardından `python3 invest/ogren.py konu_agirlik`. Bitince bir sonraki ayın 1'i 11:15 için takvim.py ekle ile yeniden kur."
-  },
   "oi_birikim": {
    "kural": "haftaici 18:15",
    "sonraki": "2026-12-07T18:15",
@@ -210,6 +205,11 @@
    "kural": "haftalik 5 21:30",
    "sonraki": "2026-12-12T21:30",
    "ne": "U14 Tahmin piyasası balinaları, Cumartesi."
+  },
+  "ornek_havuzu": {
+   "kural": "tek",
+   "sonraki": "2027-01-01T11:15",
+   "ne": "Yaz-ses 3.1-A: Buffer list_posts includeMetrics (sent, son 30 gün, yalnız sistem) en çok görüntülenen 10 tweet SES_ORNEKLERI.md '## AYLIK EN İYİLER <ay>' bölümüne türüyle. Ardından `python3 invest/ogren.py konu_agirlik`. Bitince bir sonraki ayın 1'i 11:15 için takvim.py ekle ile yeniden kur."
   }
  }
 }

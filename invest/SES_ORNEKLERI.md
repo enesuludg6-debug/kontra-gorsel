@@ -86,3 +86,90 @@ Ortak: her türde ÖNCE OLGU, SONRA ENES'İN HÜKMÜ/YORUMU; hüküm "bence / be
 - KURAL 180-C DÜZELTME (Enes 11:07 'hep -mış'lı olmasın, arada bir uygun yerde'): '-mış' aktarımı ZORUNLU DEĞİL, varsayılan da değil. Yalnız uygun yerde arada bir: görüşmeden/haberden duyduğumuz bir şeyi ilk kez aktarırken ('sebebi şuymuş'), günde en çok 2-3 tweette, aynı tweette en çok 1 kez. Kendi gördüğümüz rakam, kesin bilgi ve görüş cümleleri düz geçmiş/şimdiki zamanla yazılır. ses_kontrol 'netleşti' uyarısı yalnız öneri; '-mış' yazmaya zorlamaz. Genel ilke: Enes'in tek bir el düzeltmesi her tweete kalıp olarak uygulanmaz, çeşitlilik korunur.
 - KURAL 181 KORKU-AÇGÖZLÜLÜK GÖRSELİ = YARIM DAİRE GÖSTERGE (Enes 03.12 11:07, kendi attığı tweetin ekran görüntüsü ornek_stil/enes_korku_gosterge_0312.png): çizgi grafikli koyu kart (korku.py kart) yerine açık zeminli yarım daire ibreli gösterge: 5 dilim (aşırı korku / korku / nötr / açgözlülük / aşırı açgözlülük), değerin dilimi turuncu-pembe vurgulu, siyah ibre, ortada büyük sayı, 0-25-50-75-100 ölçek, başka yazı yok. Üretim: python3 invest/kart_gosterge.py <değer> g/YYYYMMDD_1040_korku.jpg (kendi çizimimiz; CNN'in görseli kopyalanmaz). Aynı tweette metin düzeltmesi de vardı: 'bana alan bırakıyor' -> 'bana hareket için alan bırakıyor': soyut 'alan/fırsat/yer' kelimesi neyin alanı olduğu söylenmeden bırakılmaz.
 - KURAL 183 BASİT MEKANİZMA CÜMLESİ (Enes 03.12 12:22 'böyle bağdaştırmalar, basit mekanizmalar çok işe yarıyor, sıklaştıralım'; örnek $SNDK 02.12 6,7 bin: 'Bellekte fiyatı her döngüde yeni kapasite bozar. Kâr artar, herkes fabrika kurar, fiyat çöker.'): Haber, bilanço, alıntı, akış ve açıklayıcı tweetlerin ÇOĞUNDA (günde en az 5 tweette) olayın arkasındaki ekonomik/sektörel mekanizma 3-4 kelimelik zincir halinde tek cümleyle verilir: sebep -> sonuç -> sonuç ('Faiz düşer, borçlanma ucuzlar, veri merkezi yatırımı hızlanır.', 'Sözleşme uzar, gelir görünürlüğü artar, çarpan genişler.', 'Bellek ucuzlar, PC maliyeti düşer, marj toparlanır.'). Kurallar: (a) virgülle ayrılmış kısa fiil cümleleri, her halka 2-4 kelime, en çok 4 halka; (b) mekanizma ardından olayı ona bağlar ('Yeni oyuncu yoksa döngünün bu yarısı kalkıyor.'); (c) her tweette farklı mekanizma, aynı zincir aynı hafta tekrar edilmez (tekrar_kontrol); (d) mecaz ve süs yok, düz ekonomi; (e) doğru olmalı: mekanizma tartışmalıysa yazma. Kaydı: kalite.py kaydet sonrası DONGU satırına 'MEKANIZMA' etiketi; perfogren mekanizmalı/mekanizmasız görüntülenmeyi kıyaslar.
+
+
+## AYLIK EN İYİLER Aralık 2026 (06.12 ornek_havuzu; Buffer sent 16.11-06.12, 528 sistem tweeti, görüntülenme sırası)
+
+### 1. [CEO-SÖZÜ] 2026-12-02 — 8335 görüntülenme, 57 beğeni, 4 yanıt (Buffer 6b105e7031ffad8380f88072)
+$SNDK CEO'su: son bir yılda yeni NAND projesi açıklayan yok. Arz sıkıntısına rağmen kimse bu işe girmiyor, teknolojiyi kopyalamak çok zor.
+
+Bellekte fiyatı her döngüde yeni kapasite bozar. Kâr artar, herkes fabrika kurar, fiyat çöker.
+
+Yeni oyuncu yoksa döngünün bu yarısı kalkıyor. $SNDK'yı bu yüzden klasik bellek hissesi gibi görmüyorum.
+
+### 2. [SEKTÖR-AYRIŞMA] 2026-11-23 — 4008 görüntülenme, 16 beğeni, 1 yanıt (Buffer 6b047fc00720ccb673fd4e36)
+Bellek hisselerini tek bir grup gibi değerlendirmek hata. Geçen hafta $MU %23,6, $SNDK %28,4 düştü ama iki şirketin taşıdığı risk aynı değil.
+
+Micron'un ana işi DRAM ve yapay zekâ çiplerinin yanında çalışan yüksek kapasiteli bellek; şirket 2027 üretiminin %75'inden fazlasını şimdiden sattı. SanDisk ise depolamada kullanılan NAND belleğe dayanan saf bir NAND şirketi. Araştırma şirketi TrendForce NAND fiyatlarının 2027 başında zayıflayacağını öngörüyor.
+
+Yapay zekâ talebi en doğrudan yüksek kapasiteli belleğe akıyor. NAND tarafında fiyatı hâlâ genel arz ve talep dengesi belirliyor. Bu iki hisseyi aynı haberle aynı yöne bakarak değerlendirmem.
+
+### 3. [OPSİYON-AKIŞ] 2026-12-04 — 3825 görüntülenme, 7 beğeni, 0 yanıt (Buffer 6b131d7f1925655da3bee48c)
+$NVDA bugün %8 düşerken biri 7,7 milyon dolarlık call aldı.
+
+Haziran 2027 vadeli, 145 dolar kullanım fiyatlı 4.050 kontrat, tanesi 19 dolar. Alıcı satış fiyatından toplamış, beklemeye niyeti yok.
+
+Hisse 138 dolarda. Bu pozisyon vadeye kadar 164 doların üstünü görürse kâra geçiyor.
+
+### 4. [BİLANÇO-ÖNCESİ OPSİYON] 2026-11-29 — 3167 görüntülenme, 24 beğeni, 3 yanıt (Buffer 6b0be5525d138ae0a84fb9cc)
+$MRVL bilançosu Salı gecesi. Opsiyon tarafında yön belli olmaya başladı.
+
+Cuma'nın yarım seansında 4 Aralık vadeli 160 dolarlık call'da 2.002 kontrat döndü, kontrat fiyatı 1,66'dan 3,00'a çıktı. Aynı vadede 130 ve 120 dolarlık put'larda toplam hacim 1.198'de kaldı.
+
+140 dolarlık call ve put'u birlikte almak 20 dolar civarı tutuyor. Yani bilanço haftası için %14 civarı bir hareket bekleniyor.
+
+Kasım'da %28 düşmüş bir hisse için bu kadar yukarı yönlü pozisyon az görülür. Bizim FY28 için 18 milyar dolarlık gelir beklentimiz duruyor, rehber bu yolu bozmadıkça yukarı tarafı daha güçlü görüyorum.
+
+### 5. [FİYAT-KIYAS] 2026-11-23 — 3167 görüntülenme, 19 beğeni, 0 yanıt (Buffer 6b0479bcff0a846b7faca7a9)
+$AVGO bugün yalnız %1,6 yukarıda, çip endeksleri ise %14-15 yükseliyor. Cuma günkü %12'lik düşüşün çok küçük bir kısmı geri alındı.
+
+Ayrışma Broadcom'a özgü. Analist Ming-Chi Kuo'nun saha araştırmasına göre Google, Broadcom'un tasarladığı TPU 8i serisinin 2027 sevkiyatını yaklaşık 1 milyon adet, yani %20 civarı azalttı ve MediaTek'in tasarladığı 8t serisine ağırlık verecek. Google ve Broadcom bu bilgiyi doğrulamadı.
+
+Burada talep düşüşü görmüyorum, ürün karması değişiyor. Kuo da kaymayı Google'ın hesaplama gücünü öncelikle öncü model geliştirmeye ayırmasına bağlıyor. Broadcom için mesele MediaTek'e kayan pay. Aralık'taki bilançoda yönetimin 2027 için çizeceği tablo bu sorunun cevabı olacak.
+
+### 6. [OPSİYON-AÇIK POZİSYON] 2026-12-02 — 2865 görüntülenme, 19 beğeni, 0 yanıt (Buffer 6b1028a267b1ec920283235e)
+$SNDK'da büyük para 2027 için yükseliş tarafına yerleşiyor gibi.
+
+Şubat vadeli 105 dolarlık call'larda açık pozisyon bir günde 914'ten 20.120'ye çıktı. Toplam 23 milyon dolar civarı. En büyük parça tek bir 15.000 kontratlık blok, yönü net değil.
+
+Aynı gün Nisan vadeli 118,75 dolarlık call'lara 2,5 milyon dolarlık alım geldi. İki vade de 4 Şubat bilançosunu kapsıyor.
+
+Açık pozisyon 20 kat arttı. Yani yeni pozisyon açılmış. Hepsi bilançodaki NAND fiyatlarına dayanır.
+
+### 7. [TEKNİK] 2026-11-18 — 2753 görüntülenme, 23 beğeni, 1 yanıt (Buffer 6afdda4f1ac79ffc3fc32afd)
+Rocket Lab grafiğinde bilanço sonrası çok net bir yapı oluştu. Hisse bugün %3,7 düşüşle 53 $ civarında.
+
+Haftalık grafikte hisse 2025'ten beri süren yükselen kanalın altına bu yaz düştü ve 145 $ civarındaki zirveden sonra düşüş trendine girdi. Bu düşüş boyunca her tepki yükselişi bir önceki tepenin altında kaldı, yani büyük resimde yapı hâlâ aşağı yönlü.
+
+Günlük grafikte ise kasım başındaki bilançoyla bir değişiklik oldu. Fiyat bilanço günü 51 $'ın altındaki eski dipleri kırıp 43,9 $'a kadar indi, orada birikmiş zarar kes emirlerini topladı ve aynı gün sert şekilde geri döndü. Ardından 57-60 $ bölgesini yukarı kırarak 67 $ civarına çıktı. Bu, günlük grafikte aylardır süren düşüş yapısında ilk yukarı yönlü kırılım.
+
+Şimdi fiyat o yükselişin yarısından fazlasını geri verdi ve bilanço günü oluşan alım bölgesine, yani 51-44 $ aralığına yaklaşıyor. Grafikteki mavi kutu bu bölge.
+
+İki senaryo var. Fiyat bu bölgede tutunup 43,9 $'ın üstünde daha yüksek bir dip yaparsa, yeni yukarı yapı korunmuş olur. Bu durumda önce 57,2 $, sonra 60-62 $ arasındaki boşluk bölgesi hedeflenir; bu bölge ekimdeki sert düşüşte fiyatın hızla geçtiği ve hiç geri test edilmemiş alan. Onun da üstünde 70-75 $ arası, satıcıların daha önce yoğunlaştığı bölge.
+
+43,9 $'ın altında günlük kapanış gelirse bilanço günündeki geri dönüş geçersiz olur ve sıradaki destek 37,9 $.
+
+Göstergeler şu an kararsız. Para akışı endeksi 47-54 aralığında, yani ne aşırı alım ne aşırı satım var; Fisher göstergesi ise yukarıdan aşağı dönüyor, bu da kısa vadede düşüşün birkaç gün daha sürebileceğine işaret ediyor.
+
+Bence bu grafikte en önemli seviye 43,9 $. Bilanço günü alıcıların fiyatı geri çevirdiği yer orası ve yeni yükseliş yapısının geçerli kalması bu seviyenin korunmasına bağlı.
+
+### 8. [ENDEKS-EŞİK] 2026-11-25 — 2630 görüntülenme, 14 beğeni, 0 yanıt (Buffer 6b07218d52de4830633e1512)
+Nasdaq 100 bugün ayı piyasası çizgisine dokunup döndü.
+
+Endeks gün içinde ekim zirvesinin yüzde 20 altına indi; alıcılar tam bu eşikte geldi ve günlük kaybın yarısından fazlası geri alındı. Oynaklık endeksi VIX de gün içi zirvesinden yaklaşık 5 puan geriledi.
+
+Bence dönüş satışın bittiğini göstermiyor, eşiğin savunulduğunu gösteriyor. Kırılma noktası belli, endeks şu an çizginin yüzde 3 üstünde. Perşembe borsalar kapalı, cuma yarım gün; ince hacimde bu mesafe kapanış bazında kapanırsa düşüş resmen ayı piyasasına döner.
+
+### 9. [TEMA] 2026-11-29 — 2266 görüntülenme, 16 beğeni, 1 yanıt (Buffer 6b0be9e216ff01c0e50ffda9)
+Sabah neocloud tezini konuşmuştuk, Kasım bu tarafa çok sert geçti.
+
+$NBIS ayı %42 civarı, $CRWV %20 civarı kayıpla kapatıyor.
+
+Bu iki şirket kapasiteyi önce kurup sonra kiralıyor, yani finansman maliyetini en çok taşıyan grup. 10 yıllık tahvil faizi %4,94'te durdukça bu baskının kolay kalkacağını düşünmüyorum.
+
+### 10. [BİLANÇO-BEKLENTİ] 2026-12-01 — 2244 görüntülenme, 14 beğeni, 2 yanıt (Buffer 6b0ee41fc4b03d54f5023809)
+$CRDO bu gece kapanıştan sonra bilanço açıklıyor.
+
+Beklenti gelirde 532 milyon dolar, hisse başı kârda 1,29 dolar. Bu, geçen yılın neredeyse iki katı bir gelir demek.
+
+Son bilançoda beklentiyi geçmesine rağmen hisse sert düştü. Bu yüzden bence rakamdan çok bir sonraki çeyrek rehberi belirleyici olacak. Opsiyonlar ±%12 hareket biçiyor.
