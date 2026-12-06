@@ -5,8 +5,8 @@
 KURAL 202 YENİ HESAP/SOHBET: önce invest/YENI_HESAP_KURULUM.md (GitHub, Buffer, Unusual Whales, Apify, Alpha Vantage, twitterapi.io, ağ izinleri, bellek, görevler) kontrol; eksikleri Enes'e tek mesajla, bağlıysa sorma.
 KURAL 196 X OKUMA BAĞLANTISI: yeni sohbet/hesapta bu dosyadan sonra invest/x_api/BAGLANTI.md oku (anahtar dosyası + ağ izni kontrolü, yoksa Enes'e tek satır sor).
 
-AKTIF: H
-OTURUM: session_01BnXvKSkZVzDeNb4E34ZRwR
+AKTIF: I
+OTURUM: session_01JKiyui9K26n9j9VM5S6RxY
 
 Etiketler:
 - A = Enes'in kendi Claude hesabı (enesuludg6). 17.11.2026'dan beri aktif.
@@ -52,3 +52,4 @@ Geçmiş:
 - G = yeni Claude hesabı, YEDEK/HAZIRLIK (04.12 21:30): yalnız HAZIRLIK.md kontrolleri; devralana kadar çalışmaz, AKTIF F kalır.
 - 04.12.2026 23:34 oturum devri: session_01EmZ47ptDs6neaQcHdxg8NF -> session_01BnXvKRFNJPDLebxWgRP1Lh
 - 06.12.2026 10:57 oturum devri: session_01BnXvKRFNJPDLebxWgRP1Lh -> session_01BnXvKSkZVzDeNb4E34ZRwR
+- 06.12.2026 17:58 oturum devri: session_01BnXvKSkZVzDeNb4E34ZRwR -> session_01JKiyui9K26n9j9VM5S6RxY
