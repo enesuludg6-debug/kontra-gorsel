@@ -144,8 +144,9 @@
   },
   "seri_tez": {
    "kural": "haftalik 6 20:00",
-   "sonraki": "2026-12-06T20:00",
-   "ne": "SERİ 10 Pazar 'Bir tez': haftanın temasını 4-5 paragraf uzun anlatım (UZUN=1), sade dil, rakam kaynaklı; uzman taraması (arama_ozet UZMAN-TARAMA) şartı varsa yapılır."
+   "sonraki": "2026-12-13T20:00",
+   "ne": "SERİ 10 Pazar 'Bir tez': haftanın temasını 4-5 paragraf uzun anlatım (UZUN=1), sade dil, rakam kaynaklı; uzman taraması (arama_ozet UZMAN-TARAMA) şartı varsa yapılır.",
+   "son": "2026-12-06T20:08"
   },
   "seri_karne": {
    "kural": "tek",
