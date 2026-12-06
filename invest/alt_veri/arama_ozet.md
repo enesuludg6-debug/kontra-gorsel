@@ -690,3 +690,8 @@ ikinci derece: talkmarkets.com
 - Jin10 (06.12, Maeil Business / 매일경제 kaynaklı): SK hynix 2023'te dünyada ilk seri ürettiği 24GB LPDDR5X'i gelecek yıl üretmeyecek; DRAM fiyatı yükselince müşteriler 24GB RAM'li pahalı telefonlardan vazgeçti; ana akım 12-16GB; müşteri isterse üretime dönebilir.
 - Cryptobriefing 06.12 ve Tokenpost 06.12: aynı haber; odak 16GB, 12-16GB aralık; kapasite AI/HBM'e kayıyor.
 - @jukan05 06.12 (tweet 2129495312511492597).
+
+## 06.12 16:10 AWS-INSA-SURESI
+- tbreak (Matt Wood, AWS): kira imzasından sahanın hazır olmasına süre ~30 aydan ~12 aya indi; daha küçük modüllerle yeniden yarıya indirmeyi hedefliyorlar; tipik bir haftada 20'den fazla veri merkezi odası, on binlerce hızlandırıcı ve sunucu, yüz binlerce optik parça; Trainium 3 rampası Trainium 2'den %30 hızlı.
+- DCD re:Invent 2026 analizi: haftada 20 oda; bir veri merkezi tipik 60-70 MW, odalara bölünüyor.
+- @wallstengine 06.12. Bağlam: Amazon 2026 capex 220 mlr $ (Data Center Knowledge).
