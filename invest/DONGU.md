@@ -360,4 +360,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 23:30 (06.12) ENES 23:27 teklif 1 değişik kabul: uzun tweet günde EN AZ 2, üst sınır yok (gunluk-isler 5.8; kalite.py DERIN_GUNLUK 2->99; gun_ozet 'en az 2').
 - 23:53 (06.12) ENES 23:51: ticker günlük 3 sınırı bilanço günlerinde (açıklama günü + ertesi sabah) geçerli değil (gunluk-isler SERİLER, NABIZ 6-B).
 - 00:08 (07.12) NABIZ + GECE: kilit I DEVAM, sonraki 01:05 (trig_01Ep1Ln6LKu8aHNCegxN8S1h). GECE SESSİZ (tweet yok). 06.12 özeti: ~12 sistem tweeti (H 5, I 7: CRWV/NBIS/IREN faiz, MPWR balina, NBIS ön ödeme, haftalık takvim, CRWV tez, SPCX Ship 43, NVDA DOJ), 2 konu kapıda atlandı. Bilanço takvimi: AVGO/ADBE 09.12 beklenti 18:00 + açıklama 10.12 00:05, CIEN 10.12 14:30 mevcut; G12 eklendi: fed_karar_0912 21:50, tufe_kasim_1012 16:20. Pazartesi bilanço yok.
-- 01:07 (07.12) NABIZ boş: kilit I DEVAM, GECE SESSİZ, takvim yok. Sonraki 10:05 (trig_01X).
+- 01:07 (07.12) NABIZ boş: kilit I DEVAM, GECE SESSİZ, takvim yok. Sonraki 10:05 (trig_01653TCeXwsad4xxtVi7puYa).
