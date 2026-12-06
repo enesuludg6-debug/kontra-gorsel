@@ -19,7 +19,7 @@ Ne zaman: Takvimdeki rutin işleri (sabah dörtlüsü, vadeli, GEX, sektör, haf
 - Haftalık: Pzt 19:00 Kongre ne aldı · Salı 19:00 İçeriden alım · Çarşamba 19:00 Bellek ve çip nabzı · Perşembe 19:00 Açığa satış listesi · Cuma 23:30 Haftanın kazanan ve kaybedenleri · Cmt 20:00 Haftanın yanlışı · Pazar 20:00 Bir tez (uzun).
 - Ek (Enes 15:44): Salı 21:30 Analist ne dedi? · Çarşamba 21:30 Fon ne aldı? (13F, 45 gün gecikme notu) · Cuma 13:30 Hafta sonu öncesi pozisyon (vade, max pain, GEX).
 - Aylık: ayın ilk Pazar'ı 20:30 Sezon karnesi.
-- Seri tweetleri de kapı, doğrulama, görsel kurallarına tabi; veri yoksa o gün atlanır, takvim.py bitti + DONGU notu. Aynı gün aynı ticker en çok 2 tweet (seri dahil).
+- Seri tweetleri de kapı, doğrulama, görsel kurallarına tabi; veri yoksa o gün atlanır, takvim.py bitti + DONGU notu. Aynı gün aynı ticker en çok 3 tweet (seri dahil; Enes 06.12 19:51, eski 2).
 - Pazar 19:00 haftalık takvim tweeti, Cumartesi 'gelecek hafta bilançolar' atıldıysa ekonomik veri/Fed takvimi açısından yapılır.
 
 ## BRİF SCRİPTLERİ (KITAP3)
