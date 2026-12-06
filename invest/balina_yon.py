@@ -115,7 +115,8 @@ def analiz(liste, aid=None, oi_sonraki=None):
         etiket = "YONLU_ZAYIF"
     else:
         etiket = "BELIRSIZ"
-    bilgi = {"kontrat": ana.get("option_chain"), "prim": f(ana.get("total_premium")), "yon": yon, "skor": skor, "dte": dte}
+    uzak = (strike / spot - 1) * 100 if spot else None
+    bilgi = {"kontrat": ana.get("option_chain"), "prim": f(ana.get("total_premium")), "yon": yon, "skor": skor, "dte": dte, "uzaklik": uzak}
     return etiket, neden + engel, bilgi
 
 
@@ -148,6 +149,8 @@ if __name__ == "__main__":
         veri = veri.get("data", [veri])
     etiket, nedenler, bilgi = analiz(veri, aid, oi)
     print(f"{bilgi.get('kontrat')}  prim {bilgi.get('prim', 0):,.0f} $  yön adayı: {bilgi.get('yon')}  skor {bilgi.get('skor')}")
+    if bilgi.get("uzaklik") is not None:  # T3 (Enes 06.12 11:12): bahsin iddiası tek bakışta
+        print(f"  KART/METİN: kullanım fiyatı hissenin %{bilgi['uzaklik']:+.1f} {'üstünde' if bilgi['uzaklik']>0 else 'altında'}, vade {bilgi.get('dte')} gün")
     for n in nedenler:
         print("  -", n)
     print(f"ETIKET={etiket}")

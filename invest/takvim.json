@@ -210,6 +210,16 @@
    "kural": "tek",
    "sonraki": "2027-01-01T11:15",
    "ne": "Yaz-ses 3.1-A: Buffer list_posts includeMetrics (sent, son 30 gün, yalnız sistem) en çok görüntülenen 10 tweet SES_ORNEKLERI.md '## AYLIK EN İYİLER <ay>' bölümüne türüyle. Ardından `python3 invest/ogren.py konu_agirlik`. Bitince bir sonraki ayın 1'i 11:15 için takvim.py ekle ile yeniden kur."
+  },
+  "aksam_besli": {
+   "kural": "haftaici 22:15",
+   "sonraki": "2026-12-07T22:15",
+   "ne": "T1 Akşam beşlisi (gunluk-isler 5.20): günün en önemli 5 olayı tek tweet, her olay tek satır, sabit kart."
+  },
+  "dusus_kontrol": {
+   "kural": "haftaici 23:10",
+   "sonraki": "2026-12-07T23:10",
+   "ne": "T9 (gunluk-isler 5.20): $QQQ ya da $SPY gün içi %2,5+ düşüşteyse geçmiş benzer düşüşler sonrası 1 hafta/1 ay medyan getiri tweeti (yalnız veri, tavsiye yok); değilse yalnız bitti."
   }
  }
 }
