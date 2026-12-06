@@ -1,8 +1,52 @@
 [
 {
+"id": "2129481819791798652",
+"tarih": "Sun Dec 06 07:43:24 +0000 2026",
+"gor": 237,
+"begeni": 2,
+"yanit": 1,
+"rt": 3,
+"alinti": 0,
+"yer_imi": 2,
+"metin": "672 sayfalık temel ve teknik analiz eğitim setimiz grubumuzda yayında.\nSıfırdan başlıyor: hisse nedir, emir nasıl verilir. En ince detaylara"
+},
+{
+"id": "2129472792173125985",
+"tarih": "Sun Dec 06 07:07:32 +0000 2026",
+"gor": 238,
+"begeni": 1,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Günaydın, keyifli bir pazar dileriz. Yeni haftaya hazırlık sürüyor."
+},
+{
+"id": "2129309845312430219",
+"tarih": "Sat Dec 05 20:20:02 +0000 2026",
+"gor": 439,
+"begeni": 3,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 1,
+"metin": "$TSLA robotaksiyi Waymo'nun yarısından ucuza üretebilir.\n\nUBS hesabına göre bir $TSLA robotaksisi yaklaşık 30 bin dolar, $GOOGL Waymo aracı "
+},
+{
+"id": "2129297276925264157",
+"tarih": "Sat Dec 05 19:30:05 +0000 2026",
+"gor": 621,
+"begeni": 1,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "$NVDA bir yılın zirvesinden %43 aşağıda.\n\nBüyük ve kaliteli diye bilinen şirketlerde 52 haftalık zirveye göre uzaklık, 4 Aralık kapanışı\n$FI"
+},
+{
 "id": "2129279663453225323",
 "tarih": "Sat Dec 05 18:20:06 +0000 2026",
-"gor": 176,
+"gor": 343,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -13,7 +57,7 @@
 {
 "id": "2129273354683052394",
 "tarih": "Sat Dec 05 17:55:02 +0000 2026",
-"gor": 238,
+"gor": 394,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -24,8 +68,8 @@
 {
 "id": "2129267116687716550",
 "tarih": "Sat Dec 05 17:30:15 +0000 2026",
-"gor": 218,
-"begeni": 1,
+"gor": 655,
+"begeni": 3,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -35,8 +79,8 @@
 {
 "id": "2129261143243817009",
 "tarih": "Sat Dec 05 17:06:30 +0000 2026",
-"gor": 599,
-"begeni": 3,
+"gor": 1111,
+"begeni": 8,
 "yanit": 0,
 "rt": 1,
 "alinti": 0,
@@ -46,7 +90,7 @@
 {
 "id": "2129252011698753649",
 "tarih": "Sat Dec 05 16:30:13 +0000 2026",
-"gor": 234,
+"gor": 302,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -57,8 +101,8 @@
 {
 "id": "2129246228869152933",
 "tarih": "Sat Dec 05 16:07:15 +0000 2026",
-"gor": 519,
-"begeni": 1,
+"gor": 889,
+"begeni": 2,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -68,8 +112,8 @@
 {
 "id": "2129240650344181935",
 "tarih": "Sat Dec 05 15:45:05 +0000 2026",
-"gor": 740,
-"begeni": 12,
+"gor": 1103,
+"begeni": 20,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -79,8 +123,8 @@
 {
 "id": "2129233105449812002",
 "tarih": "Sat Dec 05 15:15:06 +0000 2026",
-"gor": 473,
-"begeni": 6,
+"gor": 656,
+"begeni": 12,
 "yanit": 0,
 "rt": 1,
 "alinti": 0,
@@ -90,7 +134,7 @@
 {
 "id": "2129225580885205482",
 "tarih": "Sat Dec 05 14:45:12 +0000 2026",
-"gor": 220,
+"gor": 255,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -101,8 +145,8 @@
 {
 "id": "2129218002453192725",
 "tarih": "Sat Dec 05 14:15:05 +0000 2026",
-"gor": 359,
-"begeni": 0,
+"gor": 500,
+"begeni": 1,
 "yanit": 2,
 "rt": 0,
 "alinti": 0,
@@ -112,8 +156,8 @@
 {
 "id": "2129210464370413951",
 "tarih": "Sat Dec 05 13:45:08 +0000 2026",
-"gor": 443,
-"begeni": 2,
+"gor": 603,
+"begeni": 4,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -123,8 +167,8 @@
 {
 "id": "2129202912760934588",
 "tarih": "Sat Dec 05 13:15:07 +0000 2026",
-"gor": 745,
-"begeni": 2,
+"gor": 1029,
+"begeni": 3,
 "yanit": 1,
 "rt": 0,
 "alinti": 0,
@@ -134,7 +178,7 @@
 {
 "id": "2129199129695809928",
 "tarih": "Sat Dec 05 13:00:05 +0000 2026",
-"gor": 316,
+"gor": 381,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -145,7 +189,7 @@
 {
 "id": "2129197503308321047",
 "tarih": "Sat Dec 05 12:53:38 +0000 2026",
-"gor": 278,
+"gor": 306,
 "begeni": 1,
 "yanit": 0,
 "rt": 0,
@@ -156,7 +200,7 @@
 {
 "id": "2129195397285343655",
 "tarih": "Sat Dec 05 12:45:15 +0000 2026",
-"gor": 270,
+"gor": 315,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -167,56 +211,12 @@
 {
 "id": "2129187829234237827",
 "tarih": "Sat Dec 05 12:15:11 +0000 2026",
-"gor": 750,
-"begeni": 5,
+"gor": 874,
+"begeni": 8,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
 "yer_imi": 2,
 "metin": "$IONQ'da kuantum söylentisinin olduğu gün 8,9 milyon dolarlık put geldi.\n\nOcak 2027 vadeli, 30 dolarlık 20.067 kontrat. Önce süpürme emirler"
-},
-{
-"id": "2129185594236350794",
-"tarih": "Sat Dec 05 12:06:18 +0000 2026",
-"gor": 649,
-"begeni": 2,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "Elon Musk, Tyler Winklevoss'a destek verdi: BTC'nin bir ayda ~%40 düşmesi, ancak yatırımcılar 6–12 ayda kuantuma dayanıklı hale gelemeyeceği"
-},
-{
-"id": "2129180436353998910",
-"tarih": "Sat Dec 05 11:45:48 +0000 2026",
-"gor": 1329,
-"begeni": 9,
-"yanit": 2,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "Bellek rallisinin ortasında büyük oyuncular sigorta alıyor.\n\n$MU'da Mart 2027 vadeli 750 dolarlık put'a Cuma iki seferde 11,4 milyon dolar g"
-},
-{
-"id": "2129172699981250833",
-"tarih": "Sat Dec 05 11:15:04 +0000 2026",
-"gor": 357,
-"begeni": 0,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "Haftanın kaybedenleri kripto ve yazılım tarafında.\n\n$MSTR %21, $COIN %15, $ORCL %9 ve $MSFT %9 düştü. Optik kablo tarafında $CRDO da %12 kay"
-},
-{
-"id": "2129167654686437687",
-"tarih": "Sat Dec 05 10:55:01 +0000 2026",
-"gor": 942,
-"begeni": 3,
-"yanit": 1,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "$NVDA 10-Q raporunu geciktirdiğini SEC'e resmen bildirdi, sebepler beklenenden ağır.\n\nŞirket Tayvan'daki bazı sevkiyatları ihracat kuralları"
 }
 ]

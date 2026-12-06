@@ -678,3 +678,10 @@ ikinci derece: talkmarkets.com
 
 ## 05.12 21:10 BELLEK-UZMAN (alıntı)
 - @pequityresearch 05.12 'Expert Takeaways: Memory, works at Samsung' (tweet 2129214208009183651): 4Q26 sunucu DRAM/eSSD sözleşme fiyatı çeyreklik +%0-5; 2027 sabit (LTA tavanı); 4 Kuzey Amerika hiper ölçekleyiciden müşteri başı ort. 10 mlr $ iade edilebilir depozito (~40 mlr $); 2028-2030 asgari alım 2027'den az değil, taban fiyat DRAM 0,7 $/Gb; veri merkezi talep karşılama oranı %70 altı; 2027 NAND net kapasite artışı yok. Uzman görüşmesi, doğrulanmamış (kaynak da uyarıyor).
+
+## 06.12 12:15 NVDA-SEVKIYAT-YALANLAMA
+- @jukan05 06.12 (tweet 2129465904568394083): ASUS ve Compal, Nikkei'nin 'Nvidia Tayvanlı ortaklarından AI sunucu sevkiyatını durdurmasını istedi' haberini borsa bildirimiyle yalanladı.
+- TipRanks (Compal TW:2324 duyurusu): Compal, Nvidia'nın gelişmiş çipli AI sunucu sevkiyatını durdurmasını istediği haberlerinin doğru olmadığını, ihracat kontrol kurallarına uyduğunu ve sunucu işinin duyuru itibarıyla normal çalıştığını söyledi.
+- TipRanks (ASUS TW:2357 duyurusu): ASUS, sunucu işinin ve sevkiyatların olağan şekilde sürdüğünü, yabancı basındaki durumun mevcut olmadığını; Tayvan borsasının sorusuna yanıt olarak açıkladı.
+- BigGo Finance: iki şirket de bildirimi Pazar 6 Aralık'ta yaptı (olağan dışı).
+- Bizim 05.12 tweetimiz: Buffer 6b13d41d (Nikkei/Benzinga durdurma haberi). 19 Kasım lisans şartı (Malezya, Singapur, Tayland, Endonezya, Brezilya) FT/Reuters.
