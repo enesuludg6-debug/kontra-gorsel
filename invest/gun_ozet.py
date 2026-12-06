@@ -38,7 +38,7 @@ if gg == '01.12': ust = 50  # Enes 01.12 22:48: bugünlük hak 50 (yalnız bugü
 ts_hedef = 2 if pazar else 3 if haftasonu else 6
 print(f"GÜN {gg} ({'hafta sonu' if haftasonu else 'hafta içi'}) | sistem tweeti {len(R)} (eski hedef {alt}-{ust}, geçerli hedef PLAN satırında{', ÜST SINIR DOLDU' if len(R) >= ust else ''})")
 print(f"  TEMEL-FİKİR (K107) {temel}/1+ | PATLAMA (K111) {patlama}/2+ (TA-STİL kotası kaldırıldı, kural 153){'  <- EKSİK' if temel < 1 or patlama < 2 else ''}")
-print(f"  AÇIKLAYICI {acik}/{0 if haftasonu else 5}{'(hafta sonu 2)' if haftasonu else ''} | ENES-TASLAK {taslak}/{ts_hedef} | EGITICI {egit}/1 | UZUN {uzun}/2 | TEZ {tez}/1 | AKIS {akis}/1 | TARIHSEL {tar}/1-2 | kartsız {kartsiz}/3 | tartışma görüşü {gorus}/2")
+print(f"  AÇIKLAYICI {acik}/{0 if haftasonu else 5}{'(hafta sonu 2)' if haftasonu else ''} | ENES-TASLAK {taslak}/{ts_hedef} | EGITICI {egit}/1 | UZUN {uzun}/en az 2 | TEZ {tez}/1 | AKIS {akis}/1 | TARIHSEL {tar}/1-2 | kartsız {kartsiz}/3 | tartışma görüşü {gorus}/2")
 if R:
     s = R[-1]; st = dt.datetime.fromisoformat(f"{s['tarih']}T{s['saat']}").replace(tzinfo=n.tzinfo)
     en_erken = st + dt.timedelta(minutes=20); fark = int((n - st).total_seconds() // 60)
