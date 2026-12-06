@@ -685,3 +685,8 @@ ikinci derece: talkmarkets.com
 - TipRanks (ASUS TW:2357 duyurusu): ASUS, sunucu işinin ve sevkiyatların olağan şekilde sürdüğünü, yabancı basındaki durumun mevcut olmadığını; Tayvan borsasının sorusuna yanıt olarak açıkladı.
 - BigGo Finance: iki şirket de bildirimi Pazar 6 Aralık'ta yaptı (olağan dışı).
 - Bizim 05.12 tweetimiz: Buffer 6b13d41d (Nikkei/Benzinga durdurma haberi). 19 Kasım lisans şartı (Malezya, Singapur, Tayland, Endonezya, Brezilya) FT/Reuters.
+
+## 06.12 12:20 SKHYNIX-24GB-LPDDR5X
+- Jin10 (06.12, Maeil Business / 매일경제 kaynaklı): SK hynix 2023'te dünyada ilk seri ürettiği 24GB LPDDR5X'i gelecek yıl üretmeyecek; DRAM fiyatı yükselince müşteriler 24GB RAM'li pahalı telefonlardan vazgeçti; ana akım 12-16GB; müşteri isterse üretime dönebilir.
+- Cryptobriefing 06.12 ve Tokenpost 06.12: aynı haber; odak 16GB, 12-16GB aralık; kapasite AI/HBM'e kayıyor.
+- @jukan05 06.12 (tweet 2129495312511492597).
