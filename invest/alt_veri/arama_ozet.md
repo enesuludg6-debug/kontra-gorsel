@@ -700,3 +700,11 @@ ikinci derece: talkmarkets.com
 - @aleabitoreddit 06.12 (2129570968603656671) Digitimes alıntısı: lazer kıtlığı 2027'de optik alıcı-verici sevkiyatının ana kısıtı; arzın 2029'dan önce belirgin gevşemesi beklenmiyor; 2027 takılabilir optik alıcı-verici sevkiyatı 166 milyon adet, 800G ve 1.6T öncülüğünde.
 - Digitimes 12.10.2026: Lumentum yapay zeka lazer kapasitesinin 2029 başına kadar satıldığını söyledi.
 - Yole Group: lazer ışık kaynağı en görünür kısıt; 2026-2027 için 800G ve üstü ~150 milyon adet.
+
+## 06.12 18:15 NEOCLOUD-FINANSMAN
+- @StockSavvyShay 06.12 (2129584033822826599, 21,7 bin görüntülenme): borç maliyeti CoreWeave ~%8, Nebius ~%4 (çoğu dönüştürülebilir tahvil), IREN ~%4 (en yeni GPU kredileri ~%9); 10 milyar $ borçta yıllık ~400 milyon $ faiz farkı (10.000 x 0,04 = 400, kendi hesabımız). CRWV en büyük sipariş defteri, IREN veri merkezi arazisinin çoğuna sahip.
+- @StockSavvyShay 17.09 (2100381985663570386): CoreWeave net faiz gideri bir çeyrekte 640 milyon $.
+
+## 06.12 18:15 X-GORUS $CRWV
+- İyimser: @StockSavvyShay en büyük sipariş defteri CRWV'de; talep arzdan hızlı (17.09 NBIS GPU fiyat artışı).
+- Kötümser: @StockSavvyShay 17.09 yüksek faiz CRWV için gerçek baskı, kapasite gelirden önce kuruluyor; dönüştürülebilir tahvil (NBIS) hisse sulanması riski taşır.
