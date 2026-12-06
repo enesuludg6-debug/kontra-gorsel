@@ -29,3 +29,16 @@ EN İYİ 3 (oran): 12.2x "$SNDK CEO'su: son bir yılda yeni NAND projesi açık"
 EN KÖTÜ 3 (oran): 0.4x "$MDB geçici CEO'su Dev Ittycheria, Atlas'ın son 4 " / 0.4x 'Vadeliler teknoloji öncülüğünde ekside, Nasdaq 100' / 0.4x 'Yüksek getirili tahvil primi geçen haftaki %3,77 z'
 
 Genel oran medyanı 0.92. ADAY satırları Pazar rüyasında önceki haftayla karşılaştırılır; iki hafta aynı yönde kalan Enes'e KURAL TEKLİFİ olarak gider (kendiliğinden uygulanmaz).
+
+## TR HESAPLAR — onlarda ne tuttu (06.12 23:05; 60 hesap, son 7 gün 574 tweet, en çok görüntülenen 10)
+Yalnız biçim; içerik kopyalanmaz (G11). Bizim ADAY satırlarıyla yan yana okunur.
+
+- uzunluk: kısa (<=30) 4/10, uzun (>60) 4/10, orta (31-60) 2/10
+- paragraf: 4+ paragraf 4/10, 1 paragraf 3/10, 2 paragraf 2/10, 3 paragraf 1/10
+- gorsel: görselsiz 6/10, görselli 4/10
+- ilk_satir: ilk satır sözle 9/10, ilk satır rakamla 1/10
+- saat: 09-12 TSİ 3/10, 18-21 TSİ 2/10, 12-15 TSİ 2/10, 21-24 TSİ 1/10, 06-09 TSİ 1/10, 15-18 TSİ 1/10
+- ticker: 0 ticker 10/10
+- konu: diğer 6/10, kripto 2/10, makro/fed 1/10, opsiyon 1/10
+- alinti: kendi tweeti 8/10, alıntı 2/10
+- görüntülenme aralığı: 135,766 - 870,206; hesaplar: @BATUHANDURAN35, @FinansProfesor, @TanerGenek, @TuncSatiroglu, @ibrahim___ethem, @kursadbucak

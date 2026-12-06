@@ -9,7 +9,6 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [05.12 BUGÜN] Enes 13:27: bugün EN AZ 20 sistem tweeti. 13:35 itibarıyla 6 atıldı + 10 planlı (son planlı 18:30) = 16; kalan 4+ akşam nabızlarından (18:05-00:05 taramaları). Kapı ve doğrulama aynen.
 - [08.12+ her Cuma kapanış] $S 30,76 kırılımı (TA 05.12, Buffer 6b1408f8): haftalık kapanış 30,76 üstünde kaldıkça takip tweeti adayı; altında haftalık kapanış -> iç not.
 - [31.01.2027] $BTC kuantum imza takvimi (Buffer 6b13e885, 17:15): imza sistemi zamanında geldi mi + $BTC 42 bin üstünde mi -> takip tweeti.
-- [06.12 22:00 önce] G11 kodu: ogren.py 'tr' komutu (x_api/tr_finans.json hesaplarının 7 günlük en iyi 10 tweeti, biçim karşılaştırması ogrenme_aday.md sonuna). Pazar öğrenme turunda ilk çalıştırma.
 - [07.12 Pazartesi 17:30 öncesi] $ANT Ocak 2027 130 call (05.12 balina kartı, Buffer 6b1436b2): 04.12'de 6,07 mn $ alıştan 23 sn sonra aynı kontratta 6,5 mn $ satış var (balina_yon.py BELIRSIZ). Pazartesi açık pozisyon (OI 25.558'den) bak: arttıysa yeni pozisyon, artmadıysa kart yanıltıcıydı -> açık düzeltme gerekip gerekmediğini Enes'e sor.
 - [07.12 Pazartesi açılış] $MPWR Haziran 2027 1330 call (04.12, 2,86 mn $, Buffer 6b1588a8, YONLU_ZAYIF): OI 0'dan arttı mı bak; arttıysa yeni pozisyon teyidi, artmadıysa tweette 'bakacağım' dediğimiz için kısa düzeltme/takip.
 - [CRWV 4Ç 2026 bilançosu, ~Şubat 2027] $CRWV tez (Buffer 6b159680): net faiz gideri / gelir %23,1 eşiği. Üstündeyse 'hisse sahibine kalan pay küçülüyor' tutar, altındaysa 'ölçek faizi yeniyor'; sonuç tweeti (kural 66).

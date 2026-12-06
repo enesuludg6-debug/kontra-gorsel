@@ -3,3 +3,9 @@
 - [doğrulanmadı 06.12] Bilanço konusu iki haftadır -%45 civarı; 00-03 TSİ saati -%37/-%39.
 - [doğrulanmadı 06.12] Görselsiz tweetler +%50/+%67 görünüyor ama görselsizlerin çoğu günaydın/kısa haber olabilir; kural 4.1-A2 (görselsiz tweet yok) ile çelişir, Enes kararı.
 - [doğrulanmadı 06.12] Kapı 3. denemede tek mekanik hata (tek -mış, 'ateşle' mecaz listesi, rehber netliği) yüzünden iyi konuları düşürüyordu; 8.2-A eklendi. 'ateşle' kalıbı 'statik ateşleme' gibi teknik terimi de yakalıyor.
+- [ses testi 06.12] örnek 7 (181): Enes'e benzerlik %70; fark (bizim, Enes): {'kelime': (3, 6)} [doğrulanmadı]
+- [ses testi 06.12] örnek 6 (180d): Enes'e benzerlik %100; fark (bizim, Enes): yok [doğrulanmadı]
+- [ses testi 06.12] örnek 5 (180c): Enes'e benzerlik %64; fark (bizim, Enes): {'mis': (0, 1)} [doğrulanmadı]
+- [ses testi 06.12] örnek 1 (122): Enes'e benzerlik %43; fark (bizim, Enes): {'kelime': (19, 21), 'cumle_ort': (6.3, 10.5)} [doğrulanmadı]
+- [ses testi 06.12] örnek 4 (180b): Enes'e benzerlik %80; fark (bizim, Enes): yok [doğrulanmadı]
+- [doğrulanmadı 06.12] Ses testi ortalaması %71: sistem fazla kısaltıyor (Enes cümle ort. 10,5, sistem 6,3) ve iki veriyi karşılaştırma ('bakır eridi, faiz kıpırdamıyor') yerine tek veriyi açıklıyor; Enes 'asıl' ve '-mış'ı yerinde kullanıyor.

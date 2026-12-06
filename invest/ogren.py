@@ -157,9 +157,44 @@ def konu_agirlik():
     json.dump(out, open(os.path.join(A, 'konu_agirlik.json'), 'w'), ensure_ascii=False, indent=1)
     print('konu_agirlik:', out['n'], 'tweet;', 'tür', out['tur']); print('ticker (ilk 10):', sorted(out['ticker'].items(), key=lambda x: -x[1])[:10])
 
+def tr(gun=7, n=10):
+    """G11 (Enes 05.12): x_api/tr_finans.json hesaplarının son 7 günde en çok görüntülenen 10 tweetinin BİÇİMİ.
+    İçerik kopyalanmaz; yalnız uzunluk, paragraf, görsel, ilk satır, saat, ticker. Sonuç ogrenme_aday.md sonuna."""
+    import xapi, concurrent.futures as cf, collections
+    H = json.load(open(os.path.join(D, 'x_api', 'tr_finans.json')))
+    sinir = datetime.now(TSI) - timedelta(days=int(gun))
+    def tek(u):
+        try: d = xapi.get('/twitter/user/last_tweets', userName=u, includeReplies='false')
+        except Exception: return []
+        return (d.get('data') or {}).get('tweets') or d.get('tweets') or []
+    R = []
+    with cf.ThreadPoolExecutor(8) as ex:
+        for u, tw in zip(H, ex.map(tek, H)):
+            for t in tw:
+                if t.get('isRetweet') or t.get('retweeted_tweet'): continue
+                try: dt = datetime.strptime(t['createdAt'], '%a %b %d %H:%M:%S %z %Y')
+                except Exception: continue
+                if dt < sinir: continue
+                m = (t.get('extendedEntities') or {}).get('media') or []
+                R.append({'id': t['id'], 'u': u, 'tarih': t['createdAt'], 'metin': t.get('text', ''), 'gor': t.get('viewCount') or 0,
+                          'medya': (m[0].get('type') if m else 'yok'), 'alintili': bool(t.get('isQuote'))})
+    R.sort(key=lambda r: -r['gor']); top = R[:int(n)]
+    if not top: print('tr: veri yok'); return
+    say = collections.defaultdict(collections.Counter)
+    for r in top:
+        f, _ = ozellik(r)
+        for k in ('uzunluk', 'paragraf', 'gorsel', 'ilk_satir', 'saat', 'ticker', 'konu', 'alinti'): say[k][f[k]] += 1
+    out = [f"\n## TR HESAPLAR — onlarda ne tuttu ({datetime.now(TSI):%d.%m %H:%M}; {len(H)} hesap, son {gun} gün {len(R)} tweet, en çok görüntülenen {len(top)})",
+           'Yalnız biçim; içerik kopyalanmaz (G11). Bizim ADAY satırlarıyla yan yana okunur.', '']
+    for k, c in say.items(): out.append(f"- {k}: " + ', '.join(f"{a} {b}/{len(top)}" for a, b in c.most_common()))
+    out.append(f"- görüntülenme aralığı: {top[-1]['gor']:,} - {top[0]['gor']:,}; hesaplar: " + ', '.join(sorted(set('@' + r['u'] for r in top))))
+    open(os.path.join(D, 'alt_veri', 'ogrenme_aday.md'), 'a', encoding='utf-8').write('\n'.join(out) + '\n')
+    print('\n'.join(out)); print('kredi ~', len(H) * 20 * 15)
+
 if __name__ == '__main__':
     a = sys.argv[1:] or ['analiz']
     if a[0] == 'topla': topla(*a[1:2])
     elif a[0] == 'analiz': analiz()
     elif a[0] == 'meta': meta(*a[1:6])
     elif a[0] == 'konu_agirlik': konu_agirlik()
+    elif a[0] == 'tr': tr(*a[1:3])
