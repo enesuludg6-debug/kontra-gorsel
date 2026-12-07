@@ -747,3 +747,11 @@ ikinci derece: talkmarkets.com
 ## 07.12 11:00 KARANLIK $BE (Unusual Whales verisi)
 - UW get_dark_pool_trades: 04.12 21:00 UTC (00:00 TSİ 05.12) BE 1.155.260 hisse x 215,51 $ = 248.970.083 $, kod average_price_trade (ortalama fiyat bloğu, yön belirsiz), günlük hacim 15.022.601 (%7,7, kendi hesap), 30 günlük ort. hacim 19,2 mn. Bir haftanın ikinci büyüğü 02.12 61,7 mn $ (225,79 $) -> 4 kat (kendi hesap).
 - UW OHLC: 04.12 kapanış 215,51 $ (bloğun fiyatıyla aynı), 03.12 kapanış 227,18 $ / zirve 234,15; 07.12 gece seansı 209,79 $ (-%2,7 bloğa göre, kendi hesap). IV 30 gün %90, iv_rank 14.
+
+## 07.12 11:20 CIN-NAND-YAPISTIRMA
+- @superalesha 06.12 10:14 UTC (2129519786505785448): Nikkei 25.11 Samsung ve SK hynix YMTC Xtacking hibrit levha yapıştırma patentleri için çapraz lisans imzaladı; Economy Tribune (Kore) 06.12: Çin Ticaret Bakanlığı levha yapıştırmalı 3D NAND tasarım teknolojisine ihracat kısıtı getiriyor; Çin kuralında yurtdışı patent lisansı teknoloji ihracatı sayılır. 300-400 katman üstü hücre/CMOS ayrı levhada üretilip yapıştırılır; SK hynix 375 katman V10 2027 1. yarı, Samsung 400 katman V10. Hibrit yapıştırma patentleri YMTC 119, Samsung 83, SK hynix 11.
+- TrendForce 07.12 (@miraclemasui alıntı, 2129842548428644404): 'China Weighs 3D NAND Bonding Tech Export Curbs, Potentially Affecting Samsung, SK hynix's YMTC Patent Deals'. @carrioresearch 07.12 (Morgan Stanley notu): Pekin YMTC hibrit yapıştırma ihracat kontrolü taslağı, Samsung ve SK hynix 300+ katman için lisansladıktan hemen sonra. @NuryVittachi 07.12 (Economic Tribune).
+- Kioxia/SanDisk BiCS8 CBA (CMOS doğrudan diziye yapıştırma) kendi teknolojisi, 2023 duyurusu (genel bilgi; SanDisk-Kioxia ortak üretim).
+## 07.12 11:20 X-GORUS $SNDK
+- Kötümser (Kore için): @superalesha (Pekin anlaşmaları dondurabilir), @carrioresearch (küresel DRAM açığı %15-17, kısıt taslağı). İyimser/ayrışma: @NuryVittachi (ABD yöntemiyle karşılık, Kore üreticileri hedefte).
+- UW flow alert 04.12 (SNDK270521P): SNDK marketcap 116.631.746.703 $ (~117 mlr $).
