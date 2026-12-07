@@ -755,3 +755,10 @@ ikinci derece: talkmarkets.com
 ## 07.12 11:20 X-GORUS $SNDK
 - Kötümser (Kore için): @superalesha (Pekin anlaşmaları dondurabilir), @carrioresearch (küresel DRAM açığı %15-17, kısıt taslağı). İyimser/ayrışma: @NuryVittachi (ABD yöntemiyle karşılık, Kore üreticileri hedefte).
 - UW flow alert 04.12 (SNDK270521P): SNDK marketcap 116.631.746.703 $ (~117 mlr $).
+
+## 07.12 11:45 SITM-BOLUNME (Enes 11:37 ekran: 141,43 $ -%10,20, işlem durduruldu)
+- @Nodus42 05.12 (2129317487586214165): 3'e 1 bölünme, 8-K Cuma, 04.12 16:01 ET yürürlükte; Cuma kapanışı 424,31 $ -> ~141,44 $; hisse 24.11 378,29 $ -> 03.12 472,50 $, Cuma -%10,2. Kayıt tarihi 03.12, yetkili hisse 200 mn -> 600 mn. CEO Vashist UBS 02.12: veri merkezi işinin yarısı optik modül; payı 400G'de %10-20, 1,6T'de %70-75 bekleniyor.
+- @TheBullished 04.12: bölünme planı 04.11 duyuruldu, Pazartesi Nasdaq açılışında bölünmüş fiyatla işlem. @sertoken888, @AuditTheHerd ('3-1 split goes into effect mañana'), @sithetrader (Cuma -%10,20, 424,31 $). Ekrandaki 157,50 $ = 472,50/3 (Perşembe kapanışı, kendi hesap).
+- İşlem durması: ilk 23/5 gece seansında şirket olaylarında işlem durduruluyor (@BearBullTraders 07.12); SITM için özel durdurma haberi bulunamadı.
+## 07.12 11:48 X-GORUS $SITM
+- İyimser: @Nodus42 (1,6T'de pay %70-75, Dell'Oro 1,6T 800G'den 5 kat hızlı), @AuditTheHerd (Apple ilişkisi gelirin %17'si, artacak). Kötümser: @spilicon (Kasım'da SITM azalttı), Form 4 Bonnot Lionel 1.000 hisse 450 $ satış (@nomasfyi).
