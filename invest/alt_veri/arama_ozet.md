@@ -814,3 +814,7 @@ ikinci derece: talkmarkets.com
 ## 07.12 15:10 ANALIST RMBS (Unusual Whales verisi)
 - UW get_analyst_ratings 07.12 11:27 UTC: Susquehanna (Mehdi Hosseini) RMBS 'upgraded', öneri buy, hedef 135 $. Gerekçe metni bulunamadı (X araması boş).
 - UW OHLC: 04.12 kapanış 77,62 $; 07.12 gece/açılış öncesi 79,25 $ (dip 75,6). 135/79,25 = +%70,3 (kendi hesap). 30 günlük örtük hareket %15,1 (11,94 $), iv_rank 41,7.
+
+## 07.12 16:08 TSLA-SPCX-BIRLESME-BITTI
+- Tesla SEC bildirimi: SpaceX ile birleşme görüşmeleri değerlemede anlaşılamadığı için sona erdi; Tesla özel komitesini dağıttı, danışmanların işine son verdi (@StockSavvyShay, @wallstengine, @amitisinvesting 163 bin). SpaceX de SEC bildirimiyle değerlendirmeyi resmen sonlandırdı (@DeItaone). TSLA açılış öncesi -%8/-%9 (@Mr_Derivatives, @garyblack00), SPCX +%1,1 (@garyblack00).
+- CRWV karma raf kaydı (hisse ya da borç ihracı esnekliği) (@StockSavvyShay, @wallstengine 07.12).
