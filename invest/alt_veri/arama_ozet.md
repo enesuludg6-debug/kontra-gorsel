@@ -835,3 +835,6 @@ ikinci derece: talkmarkets.com
 - @wallstengine 07.12: Verizon CEO, SpaceX'in mobile girmesi için spektrum ve omurga (backhaul) için 5-7 yılda 300-500 mlr $ gerektiğini söyledi; "karasal ağ olmadan rekabet edemez", Verizon kentsel/banliyöde 100-1.000 kat daha verimli; "Elon 2-3 yıl diyor, ben 4-6 diyorum".
 ## 07.12 18:52 X-GORUS $SPCX
 - Kötümser: Verizon CEO (wallstengine). İyimser: @StockSavvyShay: Verizon'un ağını kopyalamak gerekmez; büyük üç operatörün gelirinin %5'i ~18 mlr $ iş eder, Starlink'in geçen yılki toplam işinden büyük.
+
+## 07.12 19:08 NBIS-BALINA (UW get_flow_alerts 07.12, Unusual Whales verisi)
+- NBIS 17.09.2027 90 call, RepeatedHits, 69 işlem, 764 kontrat, prim 2.788.580 $, alış tarafı 2.730.190 $ (%98), OI 187 (hacim/OI 4,1), fiyat 36,5 $, hisse 94,33 $ (kullanım %4,6 altında, paranın içinde, delta 0,71), vade 284 gün. balina_yon: YONLU_ZAYIF (alış tarafı %98, açılış teyitsiz). Başa baş 126,5 $ = +%34. NBIS 6 Ekim'den -%61,6 (UW screener), bugün -%5,6.
