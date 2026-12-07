@@ -800,3 +800,10 @@ ikinci derece: talkmarkets.com
 - ikinci derece: Cignal AI CPO yaygınlaşması 3-5 yıl, Vera Rubin rafı bakır (Enes); COHR işletme nakdi negatif, stok 15 ayda 2x+ (Enes).
 ## 07.12 13:40 X-GORUS $CRDO
 - İyimser: @EndicottInvests, @KairosPraxis, @Ej03__ (100/90 $ alım emirleri). Kötümser: @DeepValueBagger, @DudeWhoInvests.
+
+## 07.12 14:10 MU-BERNSTEIN / NEOCLOUD-BI / BLUE-ORIGIN
+- @wallstengine 07.12 (2129872608627937563): Bernstein MU'yu piyasa performansına indirdi, hedef 1.300 $ -> 760 $; Micron rakiplere göre daha çok konvansiyonel DRAM'e dayanıyor, konvansiyonel DRAM fiyat/hacim 2027'ye doğru HBM'den kötü; Çinli bulut sağlayıcılar son haftalarda sıkılaşan ihracat kontrolleri yüzünden bellek siparişlerini kesti. MU 04.12 kapanış civarı 727,08 $ (UW karanlık havuz 21:00 UTC); 760/727 = +%4,5 (kendi hesap).
+- @wallstengine 07.12 (2129891459189055525): Bloomberg Intelligence 2027-2030 neocloud yatırım harcaması tahminini %40 kesti, 1,27 trilyon $ -> 754,8 mlr $; Microsoft tahmini -%11, Amazon -%2.
+- @wallstengine 07.12 (2129888458433024273): Blue Origin ilk dış fonlamada 10 mlr $+ topladı, değerleme 140 mlr $+; Amazon, Nvidia, OpenAI, Coatue, Accel; Bezos 2 mlr $ (+2000'den beri 28 mlr $+).
+## 07.12 14:10 X-GORUS $MU
+- Kötümser: Bernstein (@wallstengine), @superalesha (Çin CXMT). İyimser: @jukan05 (Samsung 4Ç %20 zam, büyük müşterilerle sözleşme imzalandı, @wallstengine), @carrioresearch (DRAM açığı %15-17).
