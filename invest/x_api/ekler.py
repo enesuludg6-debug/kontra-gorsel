@@ -67,7 +67,7 @@ if __name__ == '__main__':
     k = sys.argv[1] if len(sys.argv) > 1 else 'tur'
     if k == 'tur':   # her saatlik taramanın sonunda
         if not xapi.butce_ok(1500): print('BUTCE (206): ekler atlandı'); sys.exit(0)
-        yanitlar(); gundem()
+        # Enes 07.12 20:38: yanıtlar ve gündem sorguları kapatıldı ('bunları yapma')
         from datetime import timezone, timedelta
         h = datetime.now(timezone(timedelta(hours=3))).hour
         # Enes 07.12 20:29: Türkçe tarama günde yalnız 2 kez (TSİ 12:xx ve 22:xx ilk tur), son 3 saat
