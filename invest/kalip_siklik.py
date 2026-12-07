@@ -25,6 +25,21 @@ def dortlu(ws): return {" ".join(ws[i:i + 4]) for i in range(len(ws) - 3)}
 bul = [k for k, r in KALIP.items() if re.search(r, t)]
 gorus = [k for k, r in GORUS.items() if re.search(r, t)]
 if sys.argv[1:2] == ["kaydet"]:
+    # Enes 07.12 15:56: aynı tweetin düzeltilmiş hali kaydedilince önceki taslak silinir (taslak kendi kendine 'tekrar' sayılmasın)
+    if os.path.exists(P):
+        _ws = kelimeler(raw); _d = dortlu(_ws); _L = [json.loads(x) for x in open(P)]; _keep = []; _drop_k = 0
+        for x in reversed(_L):
+            if x["k"] == "_tweet" and x.get("g") == bugun and x.get("metin"):
+                _o = dortlu(kelimeler(x["metin"]))
+                _j = len(_d & _o) / max(1, min(len(_d), len(_o)))
+                if _j >= 0.4 or (len(_ws) >= 3 and kelimeler(x["metin"])[:3] == _ws[:3]):
+                    _drop_k = 1; continue      # eski taslak: at, hemen önündeki kalıp satırlarını da at
+                _drop_k = 0
+            elif x["k"] != "_tweet" and _drop_k: continue
+            else: _drop_k = 0
+            _keep.append(x)
+        if len(_keep) != len(_L):
+            open(P, "w").write("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in reversed(_keep)))
     with open(P, "a") as f:
         for k in bul: f.write(json.dumps({"g": bugun, "k": k}, ensure_ascii=False) + "\n")
         f.write(json.dumps({"g": bugun, "k": "_tweet", "bence": int("bence" in gorus), "gorus": gorus, "metin": raw[:600]}, ensure_ascii=False) + "\n")
