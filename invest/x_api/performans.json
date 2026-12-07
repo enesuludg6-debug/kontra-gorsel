@@ -1,8 +1,19 @@
 [
 {
+"id": "2130016245491605982",
+"tarih": "Mon Dec 07 19:07:01 +0000 2026",
+"gor": 154,
+"begeni": 0,
+"yanit": 1,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Jensen Huang soruşturma altında olmadığını ABD Başkan Yardımcısı Vance'ten duydu.\n\nVance kararın kanıtla verileceğini söyledi. Adalet Bakanl"
+},
+{
 "id": "2130001262213001669",
 "tarih": "Mon Dec 07 18:07:29 +0000 2026",
-"gor": 167,
+"gor": 187,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -13,7 +24,7 @@
 {
 "id": "2130001063575007329",
 "tarih": "Mon Dec 07 18:06:41 +0000 2026",
-"gor": 179,
+"gor": 205,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -24,7 +35,7 @@
 {
 "id": "2129993765699960970",
 "tarih": "Mon Dec 07 17:37:41 +0000 2026",
-"gor": 518,
+"gor": 561,
 "begeni": 4,
 "yanit": 0,
 "rt": 0,
@@ -35,8 +46,8 @@
 {
 "id": "2129986205378883609",
 "tarih": "Mon Dec 07 17:07:39 +0000 2026",
-"gor": 273,
-"begeni": 1,
+"gor": 290,
+"begeni": 2,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -46,7 +57,7 @@
 {
 "id": "2129971082799038730",
 "tarih": "Mon Dec 07 16:07:33 +0000 2026",
-"gor": 514,
+"gor": 531,
 "begeni": 5,
 "yanit": 0,
 "rt": 0,
@@ -57,7 +68,7 @@
 {
 "id": "2129967072121622808",
 "tarih": "Mon Dec 07 15:51:37 +0000 2026",
-"gor": 388,
+"gor": 392,
 "begeni": 2,
 "yanit": 0,
 "rt": 1,
@@ -68,7 +79,7 @@
 {
 "id": "2129956058361708782",
 "tarih": "Mon Dec 07 15:07:51 +0000 2026",
-"gor": 236,
+"gor": 237,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -79,7 +90,7 @@
 {
 "id": "2129941260844581220",
 "tarih": "Mon Dec 07 14:09:03 +0000 2026",
-"gor": 498,
+"gor": 504,
 "begeni": 5,
 "yanit": 0,
 "rt": 0,
@@ -90,7 +101,7 @@
 {
 "id": "2129930183473783181",
 "tarih": "Mon Dec 07 13:25:02 +0000 2026",
-"gor": 529,
+"gor": 531,
 "begeni": 4,
 "yanit": 0,
 "rt": 0,
@@ -101,7 +112,7 @@
 {
 "id": "2129925814330225091",
 "tarih": "Mon Dec 07 13:07:40 +0000 2026",
-"gor": 354,
+"gor": 357,
 "begeni": 0,
 "yanit": 1,
 "rt": 0,
@@ -112,7 +123,7 @@
 {
 "id": "2129913823796543959",
 "tarih": "Mon Dec 07 12:20:02 +0000 2026",
-"gor": 374,
+"gor": 381,
 "begeni": 3,
 "yanit": 0,
 "rt": 0,
@@ -123,7 +134,7 @@
 {
 "id": "2129905028701778169",
 "tarih": "Mon Dec 07 11:45:05 +0000 2026",
-"gor": 339,
+"gor": 341,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -134,7 +145,7 @@
 {
 "id": "2129900882523246760",
 "tarih": "Mon Dec 07 11:28:36 +0000 2026",
-"gor": 268,
+"gor": 269,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -145,7 +156,7 @@
 {
 "id": "2129899990319312952",
 "tarih": "Mon Dec 07 11:25:03 +0000 2026",
-"gor": 1187,
+"gor": 1192,
 "begeni": 3,
 "yanit": 1,
 "rt": 0,
@@ -156,7 +167,7 @@
 {
 "id": "2129895732492599751",
 "tarih": "Mon Dec 07 11:08:08 +0000 2026",
-"gor": 3141,
+"gor": 3168,
 "begeni": 14,
 "yanit": 1,
 "rt": 0,
@@ -167,7 +178,7 @@
 {
 "id": "2129888666973540801",
 "tarih": "Mon Dec 07 10:40:04 +0000 2026",
-"gor": 613,
+"gor": 615,
 "begeni": 5,
 "yanit": 0,
 "rt": 0,
@@ -178,7 +189,7 @@
 {
 "id": "2129885663654789374",
 "tarih": "Mon Dec 07 10:28:08 +0000 2026",
-"gor": 2189,
+"gor": 2216,
 "begeni": 15,
 "yanit": 2,
 "rt": 0,
@@ -189,7 +200,7 @@
 {
 "id": "2129883636270854207",
 "tarih": "Mon Dec 07 10:20:04 +0000 2026",
-"gor": 441,
+"gor": 442,
 "begeni": 2,
 "yanit": 0,
 "rt": 0,
@@ -200,23 +211,12 @@
 {
 "id": "2129869788067283125",
 "tarih": "Mon Dec 07 09:25:03 +0000 2026",
-"gor": 989,
+"gor": 993,
 "begeni": 10,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
 "yer_imi": 0,
 "metin": "Samsung DRAM fiyatlarını 4. çeyrekte de %20 artırdı.\n\nYılın ilk çeyreğinde %100, ikincide %30, üçüncüde %20 zam yapmıştı. Hepsi üst üste bin"
-},
-{
-"id": "2129865762483409044",
-"tarih": "Mon Dec 07 09:09:03 +0000 2026",
-"gor": 848,
-"begeni": 2,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "Gece -%1,1'e kadar inen Nasdaq vadelileri şimdi -%0,39'da.\n\nS&P 500 -%0,09, Dow -%0,04, Russell 2000 -%0,09. Gece seansındaki satış Avrupa a"
 }
 ]
