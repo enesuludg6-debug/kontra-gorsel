@@ -743,3 +743,7 @@ ikinci derece: talkmarkets.com
 ## 07.12 10:15 ABD-23/5-ILK-SEANS
 - Nasdaq ve NYSE Arca 23 saat/5 gün işlem 06.12 21:00 ET (07.12 05:00 TSİ) başladı (@WhaleNewsDaily, @traderTVLIVE canlı yayın, @WhaleFactor, brif/sabah.py '23/5: gece seansı 05:00 TSİ'). @BearBullTraders 05:41 UTC: ilk gece seansında likidite ve derinlik çok düşük, şirket haberinde işlem durduruluyor.
 - Vadeli: @FirstSquawk 01:08 UTC Nasdaq -%1,1, S&P -%0,5; 01:13 UTC Nasdaq -%0,8; @LarkDavisShorts (Yahoo) 23:54 ET Nasdaq 100 vadeli 26.783,75 (-%0,57), S&P 7.280,5 (Cuma 7.305). brif/sabah.py 26.769 (-%1,10). Almanya fabrika siparişleri aylık -%3,1 (beklenti +%1,0) (@FirstSquawk 07:03 UTC).
+
+## 07.12 11:00 KARANLIK $BE (Unusual Whales verisi)
+- UW get_dark_pool_trades: 04.12 21:00 UTC (00:00 TSİ 05.12) BE 1.155.260 hisse x 215,51 $ = 248.970.083 $, kod average_price_trade (ortalama fiyat bloğu, yön belirsiz), günlük hacim 15.022.601 (%7,7, kendi hesap), 30 günlük ort. hacim 19,2 mn. Bir haftanın ikinci büyüğü 02.12 61,7 mn $ (225,79 $) -> 4 kat (kendi hesap).
+- UW OHLC: 04.12 kapanış 215,51 $ (bloğun fiyatıyla aynı), 03.12 kapanış 227,18 $ / zirve 234,15; 07.12 gece seansı 209,79 $ (-%2,7 bloğa göre, kendi hesap). IV 30 gün %90, iv_rank 14.
