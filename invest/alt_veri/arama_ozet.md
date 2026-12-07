@@ -841,3 +841,8 @@ ikinci derece: talkmarkets.com
 
 ## 07.12 20:08 SEKTOR-AKIS (UW get_market_sector_tide 07.12, 17:06 UTC itibarıyla, Unusual Whales verisi)
 - Technology: net call primi -57,7 mn $, net put primi -87,0 mn $ (put'lar alınmaktan çok satılıyor), sektör fiyatı açılıştan 158,32 -> 156,85 (-%0,9). Communication Services: net call +13,7 mn $, net put -0,6 mn $, fiyat 109,84 -> 110,29. Financial Services: net call -10,0 mn $, net put +1,9 mn $ (United Fidelity Bank batışı günü), fiyat ~56,8 -> 56,4. Consumer Cyclical: net call -10,8 mn $, net put -3,1 mn $. Energy: net call -1,36 mn $, net put +0,24 mn $.
+
+## 07.12 20:40 NVDA-UYUM-PEKIN
+- @KobeissiLetter (Bloomberg) 07.12: NVDA ilk kez Uyum Direktörü (Chief Compliance Officer) arıyor, Russell Reynolds ile; Huang'a ve yönetim kuruluna doğrudan bağlı olacak. Ayrıca Güvenlik Direktörü ve Küresel İstihbarat/Ulusal Güvenlik başkan yardımcısı arıyor.
+- @unusual_whales (CBS) 07.12: NVDA 2020'de Pekin'le "gizli anlaşma" yaptı; Çin devlet şirketlerinin ihracat kontrollerini aşıp binlerce çip almasına yardım etti; anlaşma Çin'in 7 mlr $'lık Mellanox satın alımını onaylamasına bağlıydı.
+- Bağlam: aynı gün NVDA -%7-8, 10-Q gecikmesi, zirveden -%46.

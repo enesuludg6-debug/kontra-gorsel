@@ -1,72 +1,92 @@
 {
-"zaman": "2026-12-07T17:20:57.059134+00:00",
-"tweet": 21,
+"zaman": "2026-12-07T17:30:46.150935+00:00",
+"tweet": 37,
 "tickerlar": [
 [
 "$MU",
-2
+3
+],
+[
+"$TSLA",
+1
+],
+[
+"$CRWV",
+1
+],
+[
+"$GSP",
+1
+],
+[
+"$YZH",
+1
+],
+[
+"$TYH",
+1
 ]
 ],
 "en_iyi": [
 {
 "hesap": "Lion__1905007",
-"begeni": 66,
-"gor": 2911,
+"begeni": 75,
+"gor": 3281,
 "metin": "Yüksek karlı gizli fon' dolandırıcılığı davasında Seçil Erzan'a mahkeme:  48 yıl 2 ay 5 gün hapis cezası verdi."
 },
 {
-"hesap": "ilkerkulaksiz",
-"begeni": 42,
-"gor": 3659,
-"metin": "İz süren stop nedir, neden kullanmalısınız? Herkes anlasın diye basitçe anlatayım.\n\nNormal stop sabittir. Hisseyi 100 liradan aldınız, stopu 95'e koydunuz. Hisse 130'a da çıksa stop 95'te bekler. Sonr"
-},
-{
-"hesap": "AkannBerkant",
-"begeni": 26,
-"gor": 3124,
-"metin": "Dostlar, herkese iyi akşamlar.\n\nYine kıpkırmızı bir gündeyiz, kendi fikirlerimi kısaca paylaşmak istiyorum.\n\nÖncelikle sevgili Cuma Hoca'ya 2018 karşılaştırmasını paylaştığı için teşekkürler. Ben de 2"
-},
-{
-"hesap": "aras_024",
-"begeni": 24,
-"gor": 1358,
-"metin": "Bugün Borsa İstanbul’da 226mr ₺ para silindi. \n\nKomedi gibi #bist100"
-},
-{
-"hesap": "fbafinance",
-"begeni": 24,
-"gor": 1466,
-"metin": "Elon Musk dahil herkes $MU kapısında sırada bekliyor?\n \nCem Yılmaz repliği gibi...\nMarketin gerçekleri\n\nEğer çok fazla bir şirketin haberine yükseliyorsanız orda birazcık durup düşünmekte fayda var..\n"
+"hesap": "ProKayaFinance",
+"begeni": 75,
+"gor": 8029,
+"metin": "Bir şeyler yapmamak için kendimi zor tutuyorum. 😅🤦"
 },
 {
 "hesap": "Lion__1905007",
-"begeni": 20,
-"gor": 966,
+"begeni": 53,
+"gor": 1977,
 "metin": "U şeklinde döneceğiz 3. dip geldi son bir ayı tuzağı atılıp zik zak ile yeni trend için bir hikaye lazım"
 },
 {
-"hesap": "BloombergHT",
-"begeni": 20,
-"gor": 12630,
-"metin": "Erdoğan: İhracatımızı 300 milyar dolar sınırına yaklaştırdık https://t.co/9px2eqE7W2"
+"hesap": "ilkerkulaksiz",
+"begeni": 44,
+"gor": 3865,
+"metin": "İz süren stop nedir, neden kullanmalısınız? Herkes anlasın diye basitçe anlatayım.\n\nNormal stop sabittir. Hisseyi 100 liradan aldınız, stopu 95'e koydunuz. Hisse 130'a da çıksa stop 95'te bekler. Sonr"
 },
 {
 "hesap": "ProKayaFinance",
-"begeni": 15,
-"gor": 1425,
+"begeni": 40,
+"gor": 4596,
+"metin": "Çarşamba ve Perşembe günü artık kefemizde ne olduğunu göreceğiz.\n\nBüyük ihtimalle seneyi 3 aşağı 5 yukarı şeklinde bitireceğiz. Kevin Warsh'ın daha sakin, enflasyon tarafında da olumlu bir veri alırsa"
+},
+{
+"hesap": "aras_024",
+"begeni": 34,
+"gor": 1679,
+"metin": "Bugün Borsa İstanbul’da 226mr ₺ para silindi. \n\nKomedi gibi #bist100"
+},
+{
+"hesap": "Nigdelibalci",
+"begeni": 29,
+"gor": 2318,
+"metin": "İyiki donanım ağırlıkta portföyümüz var... dayak atmaktan bıkmadılar... https://t.co/DpZLSrAdnb"
+},
+{
+"hesap": "AkannBerkant",
+"begeni": 28,
+"gor": 3568,
+"metin": "Dostlar, herkese iyi akşamlar.\n\nYine kıpkırmızı bir gündeyiz, kendi fikirlerimi kısaca paylaşmak istiyorum.\n\nÖncelikle sevgili Cuma Hoca'ya 2018 karşılaştırmasını paylaştığı için teşekkürler. Ben de 2"
+},
+{
+"hesap": "fbafinance",
+"begeni": 25,
+"gor": 1702,
+"metin": "Elon Musk dahil herkes $MU kapısında sırada bekliyor?\n \nCem Yılmaz repliği gibi...\nMarketin gerçekleri\n\nEğer çok fazla bir şirketin haberine yükseliyorsanız orda birazcık durup düşünmekte fayda var..\n"
+},
+{
+"hesap": "ProKayaFinance",
+"begeni": 22,
+"gor": 2025,
 "metin": "$MU | Micron bilançosunda bakacağınız ana konu, çizdiğim yerler.\nKırmızı çizgi daha önemli guncel durumda.\n\nTalep tarafında kısa ve orta vadede bir sorun yok, gelen hyperscaler bilançolarında gördüğüm"
-},
-{
-"hesap": "BloombergHT",
-"begeni": 10,
-"gor": 9352,
-"metin": "LG Energy Solution, siber saldırının ardından üretime yeniden başladı https://t.co/i3lePXUlPs"
-},
-{
-"hesap": "finozg",
-"begeni": 8,
-"gor": 1714,
-"metin": "5 yıl önce 2022 de ülke risk pirimi CDS 800 civarındaydı, elindeki 100.000$ ile, o zamanki %10 kupon ödemeli Eurobond alanın parası 173.000$ oldu. İşte hesap 👇\n\n5 yılda kuponların bileşik değeri: +61."
 }
 ]
 }
