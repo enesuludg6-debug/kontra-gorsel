@@ -807,3 +807,6 @@ ikinci derece: talkmarkets.com
 - @wallstengine 07.12 (2129888458433024273): Blue Origin ilk dış fonlamada 10 mlr $+ topladı, değerleme 140 mlr $+; Amazon, Nvidia, OpenAI, Coatue, Accel; Bezos 2 mlr $ (+2000'den beri 28 mlr $+).
 ## 07.12 14:10 X-GORUS $MU
 - Kötümser: Bernstein (@wallstengine), @superalesha (Çin CXMT). İyimser: @jukan05 (Samsung 4Ç %20 zam, büyük müşterilerle sözleşme imzalandı, @wallstengine), @carrioresearch (DRAM açığı %15-17).
+
+## 07.12 14:35 CHYM-HAFTALIK (Enes 14:26 istek, @Dorman06 günlük grafik)
+- Yahoo haftalık (tv_grafik.yahoo CHYM 1wk): 30.11 haftası A 33,83 Y 36,29 D 33,50 K 35,24 (+%4,73). Halka arzdan beri en yüksek haftalık kapanış; önceki en yüksek 34,79 (09.06.2025 ilk hafta), 34,55 (21.07.2025). Tepeler: 31.08.2026 34,44, 14.09 34,58, 16.11 34,63; 07.09 fitil 35,55. EMA10 haftalık 31,59, EMA21 29,43. Son haftalık dip 33,50.
