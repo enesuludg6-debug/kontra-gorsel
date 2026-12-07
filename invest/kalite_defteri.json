@@ -1,23 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "çip tarafından çıkan paranın",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-rakam",
-"kalip": "BAGLAM",
-"tur": "BAGLAM",
-"zaman": "29.11 12:01",
-"gun": "29.11",
-"uzunluk": 322,
-"metin": "$PLTR haftayı %12 yükselişle kapattı, Kasım kaybını %6,5 civarına indirdi.\n\nAynı hafta $AVGO %10 civarı düştü.\n\nÇip tarafından çıkan paranın bir kısmı yazılıma geçiyor. Yazılım şirketleri donanım siparişine bağlı değil, gelirleri abonelikten geliyor, bu tür bir satış dalgasında yatırımcının sığındığı yer de orası oluyor."
-},
-{
 "jargon": {
 "iskonto": 1,
 "katalizör": 1,
@@ -1230,5 +1212,23 @@
 "gun": "07.12",
 "uzunluk": 536,
 "metin": "$MSFT Şubat 490 call'una 41 milyon dolar girdi.\n\nCuma 18:00'de tek seferde 22 bin kontrat alındı, neredeyse tamamı satıcının fiyatından. Önceki gün 4 bin olan açık pozisyon bugün 26 bine çıktı, yani bu yeni pozisyon. Hisse 456 dolarda, başa baş 507 dolar, %11 yukarıda. 27 Ocak bilançosu vadeden önce geliyor. Süre kısa.\n\nİşlemin büyük kısmı çok bacaklı geçti, karşısında satılmış bir call olabilir. O durumda kazancın tavanı var. Ben eşik olarak 490'ı izliyorum, hisse bilançoya kadar oraya yaklaşmazsa bu bahis her gün değer kaybeder."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "ben karşı hesabı daha",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-cerceve",
+"kalip": "",
+"tur": "SONDAKIKA",
+"zaman": "07.12 18:51",
+"gun": "07.12",
+"uzunluk": 534,
+"metin": "Verizon ($VZ) patronu $SPCX'in mobile girişine 300-500 milyar dolar biçti.\n\nOna göre bu para 5-7 yıl içinde spektrum ve yer ağına gidecek, uydu tek başına yetmiyor. Verizon şehirde 100 ila 1.000 kat daha verimli. Elon 2-3 yıl diyor, $VZ CEO'su 4-6 yıl.\n\nBen karşı hesabı daha ikna edici buluyorum. $SPCX'in Verizon'u kopyalaması gerekmiyor. Büyük üç operatörün gelirinin %5'i bile yaklaşık 18 milyar dolarlık bir iş, Starlink'in geçen yılki toplam işinden büyük. Rakibin bu kadar net rakam vermesi tehdidi ciddiye aldığını gösteriyor."
 }
 ]
