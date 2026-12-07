@@ -762,3 +762,9 @@ ikinci derece: talkmarkets.com
 - İşlem durması: ilk 23/5 gece seansında şirket olaylarında işlem durduruluyor (@BearBullTraders 07.12); SITM için özel durdurma haberi bulunamadı.
 ## 07.12 11:48 X-GORUS $SITM
 - İyimser: @Nodus42 (1,6T'de pay %70-75, Dell'Oro 1,6T 800G'den 5 kat hızlı), @AuditTheHerd (Apple ilişkisi gelirin %17'si, artacak). Kötümser: @spilicon (Kasım'da SITM azalttı), Form 4 Bonnot Lionel 1.000 hisse 450 $ satış (@nomasfyi).
+
+## 07.12 12:10 LGES-SIBER
+- @wallstengine 07.12 08:35 UTC (2129857216614449392, 232 bin takipçi): LG Energy Solution Pazar sabahı dış siber saldırı tespit etti, ağını kapattı, Güney Kore/ABD/Kanada/Çin/Polonya/Endonezya'daki 15 tesisin tamamında üretim durdu (düzenleyici bildirim). LG CNS diğer LG iştiraklerinde şüpheli sızma buldu; LG Electronics çalışanı JoongAng Ilbo'ya iş 'fiilen felç' dedi. Samsung Securities: enerji depolama bataryası satış kaybı günde ~33 mn $. News1: kişisel bilgi sızıntısı tespit edildi.
+- @joy555leung 09:04 UTC: durdurulan üretim 7,66 trilyon won = 2025 konsolide gelirin %32,4'ü; NHN Cloud'un işlettiği Kore ulusal YZ veri merkezi de saldırıya uğradı, saldırganlar NVIDIA GPU sürücüsü açığını kullandı, kişisel veri sızıntısı teyit edilmedi. @Moneypressgr: tüm tesislerde üretim askıya alındı.
+## 07.12 12:10 X-GORUS $CRWD
+- İyimser (siber güvenlik talebi): @ICPLEGEND1966 ('artık sanayi dayanıklılığı sorunu'), @wallstengine (maliyet birikiyor). Kötümser: @joy555leung (saldırgan kimliği belirsiz, teyit eksik), LG Electronics 'henüz teyit edemiyoruz' (@wallstengine).
