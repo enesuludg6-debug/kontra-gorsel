@@ -42,7 +42,7 @@ if sys.argv[1:2] == ["kaydet"]:
             open(P, "w").write("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in reversed(_keep)))
     with open(P, "a") as f:
         for k in bul: f.write(json.dumps({"g": bugun, "k": k}, ensure_ascii=False) + "\n")
-        f.write(json.dumps({"g": bugun, "k": "_tweet", "bence": int("bence" in gorus), "gorus": gorus, "metin": raw[:600]}, ensure_ascii=False) + "\n")
+        f.write(json.dumps({"g": bugun, "z": __import__("datetime").datetime.now().strftime("%H:%M"), "k": "_tweet", "bence": int("bence" in gorus), "gorus": gorus, "metin": raw[:600]}, ensure_ascii=False) + "\n")
     sys.exit()
 L = [json.loads(x) for x in open(P)] if os.path.exists(P) else []
 hata = 0
@@ -55,7 +55,16 @@ if len(gorus) > 1 or len(re.findall(GORUS["bence"], t)) > 1:
 for g in gorus:
     if any(g in (x.get("gorus") or (["bence"] if x.get("bence") else [])) for x in TW[-3:]):
         print(f"TEKRAR: '{g}' son 3 tweetten birinde var. Başka biçim kullan ya da hükmü işaretsiz yaz."); hata = 1
-son = [x for x in TW if x.get("metin")][-20:]
+# Enes 07.12: son 45 dk içinde kaydedilmiş ve bu metinle >=%40 örtüşen kayıt aynı tweetin önceki taslağıdır, karşılaştırmaya girmez
+import datetime as _dt
+_now = _dt.datetime.now(); _d4 = dortlu(kelimeler(raw))
+def _taslak(x):
+    if x.get("g") != bugun or not x.get("z"): return False
+    try: _t = _dt.datetime.combine(_now.date(), _dt.datetime.strptime(x["z"], "%H:%M").time())
+    except Exception: return False
+    if (_now - _t).total_seconds() > 2700: return False
+    _o = dortlu(kelimeler(x["metin"])); return len(_d4 & _o) / max(1, min(len(_d4), len(_o))) >= 0.4
+son = [x for x in TW if x.get("metin") and not _taslak(x)][-20:]
 ws = kelimeler(raw)
 if len(ws) >= 3:
     ac = " ".join(ws[:3])

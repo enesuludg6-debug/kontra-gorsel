@@ -822,3 +822,8 @@ ikinci derece: talkmarkets.com
 ## 07.12 16:15 GEX QQQ (Unusual Whales verisi)
 - UW get_gex_levels QQQ (oi, 04.12 21:15 UTC): call wall 715, put wall 653, gamma flip 653,02, gamma magnet 650. SPY: call wall 775, put wall 722, flip 733,69, magnet 728.
 - UW OHLC QQQ 07.12 açılış öncesi 647,96 (yüksek 655,25), 04.12 kapanış 654,41; 30 gün örtük hareket %5,5.
+
+## 07.12 17:08 CRWV-3MLR-HISSE
+- @wallstengine 07.12: CRWV 3 mlr $ hisse + varant satışı, birim 60 $ (Cuma kapanışına %25 prim), 50 mn birim = 7 mn hisse + 43 mn önceden fonlanmış varant, her birim ayrıca varant içeriyor. Yeni müşteriden 1,5 mlr $'dan fazla ön ödeme bekliyor, 2026 rehberine giden yolda; gelecek yıl ana şirket düzeyinde yeni sermaye 'fırsatçı' olur. @DeItaone: SEC başvurusu 100 mn'a kadar hisse ve varant; CRWV açılış öncesi -%10. @StockSavvyShay: varant değeri katılınca efektif fiyat ~36 $, olası sulanma ~%18.
+## 07.12 17:08 X-GORUS $CRWV
+- Kötümser: @StockSavvyShay (efektif 36 $, %18 sulanma), @DeItaone (-%10). İyimser: @wallstengine (1,5 mlr $+ ön ödeme, rehber yolunda).
