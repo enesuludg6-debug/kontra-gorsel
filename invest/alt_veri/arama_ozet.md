@@ -783,3 +783,20 @@ ikinci derece: talkmarkets.com
 - Morgan Stanley (kanal kontrolü): CXMT HBM3E seri üretim Kasım'da, ilk verim ~%40, piyasa beklentisi %20-30 (@dnystedt 06.12 01:36 UTC 2129389432948302256, @zephyr_z9 05.12 04:30 UTC, @superalesha 05.12); hedef 2027 2Ç %50-70 verim (@dnystedt, @zephyr_z9). Nomura nihai test verimi ~%25 (@carrioresearch 07.12). Çin yerli HBM3E 2027'de ~800 bin hızlandırıcıya yeter, Çin YZ çiplerinin %80'den fazlası açıkta; küresel DRAM arz açığı bu yıl %17, gelecek yıl %15 (@carrioresearch, MS).
 ## 07.12 13:15 X-GORUS $MU
 - İyimser ($MU/$SKHY için): @carrioresearch (DRAM açığı %15-17 sürüyor, Çin kendi talebini bile karşılayamıyor). Kötümser: @superalesha ('ABD bellek ablukası başarısız'), @HealthRanger (CXMT 2027'de ucuz HBM ile dünyayı doldurur).
+
+## 07.12 13:30 ENES-CRDO (Enes'in kendi 10 adımlı incelemesi, 13:25 mesajı; rakamlar Enes'in kaynakları ve kendi hesabı)
+- Gelir 2026 MY %206 artışla 1,3 mlr $; Ekim çeyreği 540,2 mn $ (+%102); Mart çeyreği beklentisi 645-655 mn $. Son çeyrekte gelirin yaklaşık yarısı xAI; xAI dışı müşteri geliri çeyreklik geriledi.
+- Brüt marj 2026 MY %68, son çeyrek GAAP %63,9, Mart çeyreği düzeltilmiş %65-67; faaliyet marjı nisan çeyreği %36 -> %27.
+- Son 12 ay serbest nakit akışı 522 mn $ (net kârın ~%85'i); borç yok; nakit+kısa vadeli 0,87 mlr $; DustPhotonics mayıs: 750 mn $ nakit + ~0,92 mn hisse; her 100 $ sermayeye ~21 $ faaliyet kârı.
+- Hisse bazlı ödeme son 12 ay gelirin %16'sı, son çeyrek %19'u; hisse sayısı 2022'den beri yılda ort. %7 artış.
+- Yönetim: bu MY %85+ büyüme, en az 2,47 mlr $ gelir; optik 600 mn $+; 1,6 Tb belirgin artış 2028 MY. Nvidia 2028 optik; Vera Rubin rafı bakır; Cignal AI CPO yaygınlaşması 3-5 yıl. Model: AEC 2029 sonrası yavaşlar, 2031 sonrası sabit.
+- JPMorgan, Rosenblatt, Roth, TD Cowen hedef düşürdü; Jefferies xAI talebi tahmine girmedi. Hisse haziran zirvesinin %60+ altında; mart-ekim içeriden alım yok.
+- Şirket değeri/faaliyet kârı: CRDO 28, ALAB 47, MRVL 36, COHR 24. Tersine hesap: yılda %10,5 için 2031 HBK 7,8 $; baz 9,4 $, kötü 2,1 $; fiyat kötü senaryoya ~%40 olasılık; COHR'da %12 (işletme nakdi negatif, stok 15 ayda 2 kat+). Güvenlik payı ~%10, kötü senaryo yılda -%17. 7,8/9,4 = %83.
+## 07.12 13:40 UZMAN-TARAMA $CRDO
+- transkript: Q2 FY27 çağrısı (02.12): gelir 540,2 mn $ (+%102), 3Ç rehber orta nokta 650 mn $ (@jpinsights transkript notu); CEO 'FY28 için özel rehber veremem' (@ProKayaFinance). Yönetim: xAI son çeyrek gelirin ~yarısı; MY %85+ büyüme, en az 2,47 mlr $; optik 600 mn $+ (Enes incelemesi 13:25).
+- manşet: JPMorgan, Rosenblatt, Roth, TD Cowen hedef düşürdü; Jefferies xAI talebi tahmine girmedi (Enes incelemesi). Hisse ~102 $, 6 ay önce 300 $ üstü (@Ej03__).
+- iyimser: @EndicottInvests (üçlü beat, bu yıl 17x, gelecek yıl 11x kazanç), @KairosPraxis (872 mn $ nakit, 2027'de yeni alım), @outliercapx (SBC sorun değil, ~262 mn $ düzeltmeli faaliyet kârı), @enrichtrades (0 borç, +%100 büyüme).
+- kötümser: @DeepValueBagger (SBC GAAP faaliyet kârının %71'i), @DudeWhoInvests (yüksek SBC), @ProKayaFinance (FY28 rehbersizliği).
+- ikinci derece: Cignal AI CPO yaygınlaşması 3-5 yıl, Vera Rubin rafı bakır (Enes); COHR işletme nakdi negatif, stok 15 ayda 2x+ (Enes).
+## 07.12 13:40 X-GORUS $CRDO
+- İyimser: @EndicottInvests, @KairosPraxis, @Ej03__ (100/90 $ alım emirleri). Kötümser: @DeepValueBagger, @DudeWhoInvests.
