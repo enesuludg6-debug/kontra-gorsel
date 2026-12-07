@@ -830,3 +830,8 @@ ikinci derece: talkmarkets.com
 
 ## 07.12 18:10 MSFT-OI-BIRIKIM (UW get_open_interest_changes, Unusual Whales verisi)
 - MSFT 19.02.2027 490 call: OI 4.168 -> 26.353 (+22.185, 07.12 güncel OI, 04.12 işlemleri), 9 gün üst üste OI artışı. 04.12 hacim 23.572, toplam prim 41,4 mn $, ortalama fiyat 17,55 $. Alış tarafı (ask) 22.504 kontrat = %95; 22.315 kontrat tek seferde 15:00 UTC (18:00 TSİ). Hisse 456,42 $. Bilanço 27.01.2027 (vadeden önce). Başa baş 490+17,55=507,55 $ = hisseden %11,2 yukarı. Kontrat bazlı tek alım; yön bahsi (spread bacağı olabilir: prev_multi_leg_volume 23.011).
+
+## 07.12 18:52 VZ-SPCX-MOBIL
+- @wallstengine 07.12: Verizon CEO, SpaceX'in mobile girmesi için spektrum ve omurga (backhaul) için 5-7 yılda 300-500 mlr $ gerektiğini söyledi; "karasal ağ olmadan rekabet edemez", Verizon kentsel/banliyöde 100-1.000 kat daha verimli; "Elon 2-3 yıl diyor, ben 4-6 diyorum".
+## 07.12 18:52 X-GORUS $SPCX
+- Kötümser: Verizon CEO (wallstengine). İyimser: @StockSavvyShay: Verizon'un ağını kopyalamak gerekmez; büyük üç operatörün gelirinin %5'i ~18 mlr $ iş eder, Starlink'in geçen yılki toplam işinden büyük.
