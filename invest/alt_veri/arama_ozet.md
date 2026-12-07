@@ -739,3 +739,7 @@ ikinci derece: talkmarkets.com
 
 ## 06.12 21:10 SPCX-STARSHIP43
 - @SawyerMerritt 06.12 17:18 UTC (2129626437145489469), @XFreeze 17:24 UTC, @SpaceInvestor_D: Ship 43 altı motorlu tam süreli statik ateşleme tamamlandı; Flight 16 en erken 16 Aralık (@SpaceInvestor_D, @wvmattz NET). @NASASpaceflight 05.12: önceki gün tek motorlu test. Gemi testleri bitti (@SpaceInvestor_D).
+
+## 07.12 10:15 ABD-23/5-ILK-SEANS
+- Nasdaq ve NYSE Arca 23 saat/5 gün işlem 06.12 21:00 ET (07.12 05:00 TSİ) başladı (@WhaleNewsDaily, @traderTVLIVE canlı yayın, @WhaleFactor, brif/sabah.py '23/5: gece seansı 05:00 TSİ'). @BearBullTraders 05:41 UTC: ilk gece seansında likidite ve derinlik çok düşük, şirket haberinde işlem durduruluyor.
+- Vadeli: @FirstSquawk 01:08 UTC Nasdaq -%1,1, S&P -%0,5; 01:13 UTC Nasdaq -%0,8; @LarkDavisShorts (Yahoo) 23:54 ET Nasdaq 100 vadeli 26.783,75 (-%0,57), S&P 7.280,5 (Cuma 7.305). brif/sabah.py 26.769 (-%1,10). Almanya fabrika siparişleri aylık -%3,1 (beklenti +%1,0) (@FirstSquawk 07:03 UTC).

@@ -111,5 +111,7 @@
  "COST": "png",
  "LULU": "png",
  "NFLX": "tam",
- "FICO": "png"
+ "FICO": "png",
+ "NDAQ": "png",
+ "ICE": "png"
 }
