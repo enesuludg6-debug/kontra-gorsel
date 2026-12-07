@@ -774,3 +774,7 @@ ikinci derece: talkmarkets.com
 
 ## 07.12 12:12 VADELI (vadeli_panel.py, Yahoo, 11:58 TSİ)
 - S&P 500 7.298,50 (-%0,09), Nasdaq 100 26.833,75 (-%0,39, -104), Dow 50.790 (-%0,04), Russell 2000 2.771 (-%0,09). Gece en kötü Nasdaq -%1,1 (@FirstSquawk 01:08 UTC) -> kayıp büyük ölçüde geri alındı.
+
+## 07.12 13:10 MEVSIM ARALIK (Unusual Whales verisi)
+- UW get_market_seasonality: QQQ Aralık 19 yıl ort +%0,29, medyan +%0,39, 11/19 pozitif (%57,9); QQQ Temmuz ort +%3,40 (17/20), Nisan +%3,04. SPY Aralık ort +%0,17, 12/19 pozitif.
+- UW get_average_return_per_month_by_ticker SMH: Aralık 14 yıl ort -%0,06, medyan +%0,86, 9/14 pozitif; Ocak 15 yıl medyan +%6,09, 11/15 pozitif (ort +%9,45, en yüksek +%78 uç değer, medyan kullanıldı).
