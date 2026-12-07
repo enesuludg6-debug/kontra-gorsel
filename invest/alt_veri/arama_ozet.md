@@ -778,3 +778,8 @@ ikinci derece: talkmarkets.com
 ## 07.12 13:10 MEVSIM ARALIK (Unusual Whales verisi)
 - UW get_market_seasonality: QQQ Aralık 19 yıl ort +%0,29, medyan +%0,39, 11/19 pozitif (%57,9); QQQ Temmuz ort +%3,40 (17/20), Nisan +%3,04. SPY Aralık ort +%0,17, 12/19 pozitif.
 - UW get_average_return_per_month_by_ticker SMH: Aralık 14 yıl ort -%0,06, medyan +%0,86, 9/14 pozitif; Ocak 15 yıl medyan +%6,09, 11/15 pozitif (ort +%9,45, en yüksek +%78 uç değer, medyan kullanıldı).
+
+## 07.12 13:15 CXMT-HBM3E
+- Morgan Stanley (kanal kontrolü): CXMT HBM3E seri üretim Kasım'da, ilk verim ~%40, piyasa beklentisi %20-30 (@dnystedt 06.12 01:36 UTC 2129389432948302256, @zephyr_z9 05.12 04:30 UTC, @superalesha 05.12); hedef 2027 2Ç %50-70 verim (@dnystedt, @zephyr_z9). Nomura nihai test verimi ~%25 (@carrioresearch 07.12). Çin yerli HBM3E 2027'de ~800 bin hızlandırıcıya yeter, Çin YZ çiplerinin %80'den fazlası açıkta; küresel DRAM arz açığı bu yıl %17, gelecek yıl %15 (@carrioresearch, MS).
+## 07.12 13:15 X-GORUS $MU
+- İyimser ($MU/$SKHY için): @carrioresearch (DRAM açığı %15-17 sürüyor, Çin kendi talebini bile karşılayamıyor). Kötümser: @superalesha ('ABD bellek ablukası başarısız'), @HealthRanger (CXMT 2027'de ucuz HBM ile dünyayı doldurur).

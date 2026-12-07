@@ -197,11 +197,6 @@
    "sonraki": "2026-12-07T21:30",
    "ne": "U6 Oynaklık sıralaması: takip evreninde IV rank en uç hisseler."
   },
-  "mevsim": {
-   "kural": "tek",
-   "sonraki": "2026-12-07T12:30",
-   "ne": "U10 Mevsimsellik: get_market_seasonality, bu ayın 20 yıllık ortalaması (Aralık QQQ ort %0,29, %58 artı). Bitince bir sonraki ayın ilk iş günü 12:30 için yeniden kur."
-  },
   "tahmin_piyasasi": {
    "kural": "haftalik 2 20:30",
    "sonraki": "2026-12-09T20:30",
@@ -247,6 +242,11 @@
    "kural": "tek",
    "sonraki": "2026-12-10T16:20",
    "ne": "G12 Kasım TÜFE 16:30 TSİ: beklenti yıllık %3,7, çekirdek yıllık %2,9, çekirdek aylık %0,3 (UW get_market_events). Açıklanınca gelen + beklenti kartı shareNow."
+  },
+  "mevsim": {
+   "kural": "tek",
+   "sonraki": "2027-01-04T12:30",
+   "ne": "U10 Mevsimsellik: get_market_seasonality + SMH get_average_return_per_month_by_ticker, bu ayın 20 yıllık ortalaması (Ocak: QQQ ort %0,89 13/20, SMH medyan %6,1 11/15). Bitince bir sonraki ayın ilk iş günü 12:30 için yeniden kur."
   }
  }
 }
