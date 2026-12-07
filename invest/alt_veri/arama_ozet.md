@@ -810,3 +810,7 @@ ikinci derece: talkmarkets.com
 
 ## 07.12 14:35 CHYM-HAFTALIK (Enes 14:26 istek, @Dorman06 günlük grafik)
 - Yahoo haftalık (tv_grafik.yahoo CHYM 1wk): 30.11 haftası A 33,83 Y 36,29 D 33,50 K 35,24 (+%4,73). Halka arzdan beri en yüksek haftalık kapanış; önceki en yüksek 34,79 (09.06.2025 ilk hafta), 34,55 (21.07.2025). Tepeler: 31.08.2026 34,44, 14.09 34,58, 16.11 34,63; 07.09 fitil 35,55. EMA10 haftalık 31,59, EMA21 29,43. Son haftalık dip 33,50.
+
+## 07.12 15:10 ANALIST RMBS (Unusual Whales verisi)
+- UW get_analyst_ratings 07.12 11:27 UTC: Susquehanna (Mehdi Hosseini) RMBS 'upgraded', öneri buy, hedef 135 $. Gerekçe metni bulunamadı (X araması boş).
+- UW OHLC: 04.12 kapanış 77,62 $; 07.12 gece/açılış öncesi 79,25 $ (dip 75,6). 135/79,25 = +%70,3 (kendi hesap). 30 günlük örtük hareket %15,1 (11,94 $), iv_rank 41,7.
