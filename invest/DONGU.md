@@ -410,3 +410,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 23:21 (07.12) HIZLI 23:20: kilit I DEVAM, sonraki 23:35 (trig_012jxQZgE7RwRqJS5tchn7yN). HEMEN yok (NFLX Sarandos, ilgi dışı).
 - 23:36 (07.12) HIZLI 23:35: kilit I DEVAM, sonraki 23:50 (trig_012f7odYdiFTRWr5UUiFyGrU). HEMEN yok.
 - 23:51 (07.12) HIZLI 23:50: kilit I DEVAM, günün son hızlı taraması; sonraki 08.12 16:35 (trig_01CaCEjZvJQhcva89BxSXJSq). HEMEN yok.
+- 00:08 (08.12) NABIZ 00:05: kilit I DEVAM, sonraki 01:05 (trig_01GtrKzbfojv8B3K6x7VjYLs). GECE SESSİZ: seri_karanlik/tide (23:30/23:40) tweetsiz kapandı; bu iki iş ve dusus_kontrol 23:00'e alındı (23:05 nabzında yakalanır). sail_bilanco 08.12 14:05 takvime eklendi. GECE ÖZETİ 07.12: 30 sistem tweeti (performans kaydı), NVDA 5/5, en çok UW+haber; Enes kararları: hisse sınırı 5, TR tarama günde 2, yanıt/gündem kapalı. Bakiye 1.768.602.

@@ -39,9 +39,9 @@
   },
   "gece": {
    "kural": "gunluk 00:00",
-   "sonraki": "2026-12-08T00:00",
+   "sonraki": "2026-12-09T00:00",
    "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz",
-   "son": "2026-12-07T00:05"
+   "son": "2026-12-08T00:05"
   },
   "ne_demistik": {
    "kural": "haftalik 5 19:00",
@@ -116,9 +116,10 @@
    "son": "2026-12-07T21:07"
   },
   "seri_karanlik": {
-   "kural": "haftaici 23:30",
-   "sonraki": "2026-12-07T23:30",
-   "ne": "SERİ 3 Karanlık havuzun en büyüğü: günün en büyük blok işlemi (UW get_dark_pool_trades, endeks/ETF hariç), sade_kart blok kartı. Yön veride yoksa 'alım' denmez; QCT/ortalama fiyat işlemi korunma olabilir notu."
+   "kural": "haftaici 23:00",
+   "sonraki": "2026-12-08T23:00",
+   "ne": "SERİ 3 Karanlık havuzun en büyüğü: günün en büyük blok işlemi (UW get_dark_pool_trades, endeks/ETF hariç), sade_kart blok kartı. Yön veride yoksa 'alım' denmez; QCT/ortalama fiyat işlemi korunma olabilir notu.",
+   "son": "2026-12-08T00:05"
   },
   "seri_kongre": {
    "kural": "haftalik 0 19:00",
@@ -190,9 +191,10 @@
    "son": "2026-12-07T18:07"
   },
   "tide": {
-   "kural": "haftaici 23:40",
-   "sonraki": "2026-12-07T23:40",
-   "ne": "U3 Piyasa gelgiti: net call/put primi gün sonu, tek tweet 'para hangi yöne aktı'."
+   "kural": "haftaici 23:00",
+   "sonraki": "2026-12-08T23:00",
+   "ne": "U3 Piyasa gelgiti: net call/put primi gün sonu, tek tweet 'para hangi yöne aktı'. | Enes yok, Claude 08.12: 23:30/23:40 saatleri nabız aralığına (23:05->00:05) düşüp gece sessize kalıyordu; 23:00'e alındı.",
+   "son": "2026-12-08T00:05"
   },
   "sektor_tide": {
    "kural": "haftalik 3 21:30",
@@ -227,8 +229,8 @@
    "son": "2026-12-07T22:21"
   },
   "dusus_kontrol": {
-   "kural": "haftaici 23:10",
-   "sonraki": "2026-12-08T23:10",
+   "kural": "haftaici 23:00",
+   "sonraki": "2026-12-08T23:00",
    "ne": "T9 (gunluk-isler 5.20): $QQQ ya da $SPY gün içi %2,5+ düşüşteyse geçmiş benzer düşüşler sonrası 1 hafta/1 ay medyan getiri tweeti (yalnız veri, tavsiye yok); değilse yalnız bitti.",
    "son": "2026-12-07T23:06"
   },
@@ -262,6 +264,11 @@
    "kural": "tek",
    "sonraki": "2026-12-14T19:30",
    "ne": "K8 O BAHİS NE OLDU: $NBIS NBIS270917C00090000 (07.12 balina kartı, Buffer 6b16d9c4d2b93f464ce38164, giriş primi 2,788,580 $, yön etiketi YONLU_ZAYIF). UW'den bugünkü değer + açık pozisyon; kazanç da kayıp da yazılır, sade_kart opsiyon (giriş/bugün). Yön tahmini tuttu mu -> alt_veri/bahis_takip.jsonl 'sonuc' alanı. Kapanmış/eşleşikse 'pozisyon kapanmış görünüyor' yazılır."
+  },
+  "sail_bilanco": {
+   "kural": "tek",
+   "sonraki": "2026-12-08T14:05",
+   "ne": "SAIL bilanço (açılış öncesi): rakam tweeti + 07.12 önizleme karşılaştırması (beklenen %13, son iki tepki -%15/-%11); sade_kart bilanco"
   }
  }
 }
