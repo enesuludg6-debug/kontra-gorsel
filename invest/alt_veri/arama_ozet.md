@@ -846,3 +846,9 @@ ikinci derece: talkmarkets.com
 - @KobeissiLetter (Bloomberg) 07.12: NVDA ilk kez Uyum Direktörü (Chief Compliance Officer) arıyor, Russell Reynolds ile; Huang'a ve yönetim kuruluna doğrudan bağlı olacak. Ayrıca Güvenlik Direktörü ve Küresel İstihbarat/Ulusal Güvenlik başkan yardımcısı arıyor.
 - @unusual_whales (CBS) 07.12: NVDA 2020'de Pekin'le "gizli anlaşma" yaptı; Çin devlet şirketlerinin ihracat kontrollerini aşıp binlerce çip almasına yardım etti; anlaşma Çin'in 7 mlr $'lık Mellanox satın alımını onaylamasına bağlıydı.
 - Bağlam: aynı gün NVDA -%7-8, 10-Q gecikmesi, zirveden -%46.
+
+## 07.12 21:08 YARIN-ONIZLEME 08.12 (UW get_market_events + get_upcoming_earnings, Unusual Whales verisi)
+- Makro: NFIB küçük işletme iyimserliği 14:00 TSİ (önceki 97,8), ABD dış ticaret dengesi Ekim 16:30 TSİ (beklenti -119,3 mlr $, önceki -105 mlr $). Fed/TÜFE yok.
+- SAIL açılış öncesi: beklenen hareket 3,34 $ / 24,87 $ = %13,4; son 4 bilanço tepkisi -1,9 / -15,2 / -11,5 / -1,2 (ort mutlak %7,4); hisse 6 Ekim'den +%30.
+- SNPS kapanış sonrası: beklenen hareket 31,66 $ / 399,68 $ = %7,9; son 4: +0,3 / -5,2 / -8,6 / +13,4 (ort mutlak %6,9); EPS beklentisi 3,09 (UW) / street 4,12.
+- AVAV kapanış sonrası: beklenen %11,6; son 4: -12,9 / -6,2 / +18,8 / +4,4 (ort mutlak %10,6).
