@@ -21,6 +21,17 @@
    "tarih": "2026-12-04",
    "esik": 2.01,
    "durum": "acik"
+  },
+  {
+   "etf": "XLK",
+   "yon": "yukari",
+   "fiyat": 156.85,
+   "buffer": "6b16e7daab7aa782acb3e7ec",
+   "x": "",
+   "ozet": "Tech net put -87 mn$ satış, call -58 mn$, sektör -%0,9; yorgunluk/dip yakın",
+   "tarih": "2026-12-07",
+   "esik": 4.03,
+   "durum": "acik"
   }
  ]
 }

@@ -391,3 +391,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 19:21 (07.12) HIZLI 19:20: kilit I DEVAM, sonraki 19:35 (trig_01NGmAh5NeGh76AhwQxNwu5H). HEMEN yok (United Fidelity Bank batışı 5,9 mlr$, kredilerin %89'u apartman, 2024'ten beri en büyük; nabıza aday).
 - 19:36 (07.12) HIZLI 19:35: kilit I DEVAM, sonraki 19:50 (trig_01TJ8fcFuYtK4PSCnyn83UiC). HEMEN yok.
 - 19:51 (07.12) HIZLI 19:50: kilit I DEVAM, sonraki 20:20 (trig_01CvTYQVriuFZNW4tWTxTSMj). HEMEN yok.
+- 20:10 (07.12) NABIZ 20:05: kilit I DEVAM, sonraki 21:05 (trig_01Nk9CJYsGyzxo2jsKvh2r6U). TAKVİM sektor: UW sector tide 6 sektör; Tech net put -87 mn$ / call -58 mn$ (put satışı, yorgunluk), İletişim call +13,7 mn$, Finans put +1,9 mn$ (banka batışı günü). Buffer 6b16e7da UW B, sade_kart NDAQ logosu (XLK logosu yok), sektor_akis kaydet XLK yukari 156,85 (10 işlem günü sonra kontrol). Tarama: NVDA 3/3 (Huang 26 mlr$ vergi stratejisi atlandı). Bugün 28 tweet.

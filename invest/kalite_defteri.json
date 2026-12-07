@@ -1,27 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "hisse bugün 12 civarı",
-"rekor": 0,
-"k89": [
-"katalizor",
-"esik",
-"fark"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-o-rakam",
-"kalip": "AKIS",
-"tur": "TUR-3011-2045",
-"zaman": "30.11 20:28",
-"gun": "30.11",
-"uzunluk": 500,
-"metin": "$LUNR'da bugün yükselişe yaklaşık 270 bin dolarlık bahis açıldı.\n\nKontrat 19 Mart 2027 vadeli 12 dolarlık call, yani hisse o tarihe kadar 12 doların üstüne çıkarsa kazandıran bir hak. Alıcı seans açılır açılmaz 1.200'den fazla kontratı satıcının istediği fiyattan, ortalama 2,23 dolardan topladı. Bu kontratta günlük hacim normalde 100'ün altında, bugün 1.700'ü geçti.\n\nHisse bugün %12 civarı yukarıda. Bence bu bir günlük kumar değil. Vade 3,5 ay, alıcı yükselişin bahara kadar süreceğini düşünüyor."
-},
-{
 "jargon": {
 "prim": 1
 },
@@ -1223,5 +1201,27 @@
 "gun": "07.12",
 "uzunluk": 499,
 "metin": "Hisse 6 Ekim'den beri %62 aşağıda ve biri $NBIS'e 2,8 milyon dolarlık uzun vadeli call aldı.\n\nEylül 2027 vadeli 90 call, 69 parçada 764 kontrat. Primin %98'i satıcının fiyatından ödendi, kontratta önceki açık pozisyon yalnızca 187'ydi. Kullanım fiyatı hissenin %5 altında, vadeye 284 gün var, başa baş 126,5 dolar, bugünkü fiyatın %34 üstü. Dipte uzun vadeli bir yükseliş bahsi gibi duruyor. Acele yok. Yeni pozisyon olup olmadığı yarınki açık pozisyon verisiyle netleşir, ben yarın sabah bakacağım."
+},
+{
+"jargon": {
+"prim": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "düşüş derinleşirse bu satıcılar",
+"rekor": 0,
+"k89": [
+"fark"
+],
+"k89_son": "fark",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "",
+"tur": "UW",
+"zaman": "07.12 20:07",
+"gun": "07.12",
+"uzunluk": 448,
+"metin": "87 milyon dolar. Çipler sert düşerken teknoloji opsiyonlarında bu kadar put satıldı.\n\nPut satan kişi düşüşe karşı sigorta satıyor. Normalde böyle bir günde sigorta alınır, bu kez satılıyor. Sektör açılıştan beri %0,9 aşağıda, call'larda da 58 milyon dolar satış var. Yön bahsi azalıyor, prim toplayan çoğalıyor.\n\nDüşüş derinleşirse bu satıcılar korunmak için hisse satmak zorunda kalır ve düşüşü hızlandırabilir. Bence tablo korkudan çok yorgunluk."
 }
 ]
