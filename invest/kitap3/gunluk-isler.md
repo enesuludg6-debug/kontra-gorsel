@@ -16,6 +16,7 @@ Ne zaman: Takvimdeki rutin işleri (sabah dörtlüsü, vadeli, GEX, sektör, haf
 ## SERİLER (Enes 05.12 15:15 onay; takvimde seri_* işleri, açıklama takvim.json'da)
 - SERİ BAŞLIĞI YOK (Enes 15:45): seri adları yalnız iç takvim adıdır. Tweette 'Günün balinası:', 'Ne demiştik', 'Kongre ne aldı' gibi başlık/etiket yazılmaz; tweet doğrudan konunun kendisiyle başlar (kapı yasak.py'de durdurur). 5.9'daki 'ilk satır aynen' alıntısı da başlıksız yapılır.
 - Günlük: 19:00 Günün balinası (en büyük opsiyon işlemi, kart) · Hafta içi 21:00 '1 dakikada 1 kavram' (sade, örnekli; kavramlar alt_veri/kavramlar.md, tekrar yok) · Hafta içi 23:30 Karanlık havuzun en büyüğü (blok kart).
+- KONGRE SERİSİ GEÇERLİ (Enes 07.12 10:53 'atılsın'): skill enes-uw-icerik (kural 142) HARİÇ listesindeki get_recent_congress_trades yasağı bu seri için kalkar; yalnız işlem verisi (kim, hangi hisse, tutar aralığı, tarih), parti/siyaset yorumu yok. get_politics_flow/get_trump_activity/get_midterms_ratings hariç kalır.
 - Haftalık: Pzt 19:00 Kongre ne aldı · Salı 19:00 İçeriden alım · Çarşamba 19:00 Bellek ve çip nabzı · Perşembe 19:00 Açığa satış listesi · Cuma 23:30 Haftanın kazanan ve kaybedenleri · Cmt 20:00 Haftanın yanlışı · Pazar 20:00 Bir tez (uzun).
 - Ek (Enes 15:44): Salı 21:30 Analist ne dedi? · Çarşamba 21:30 Fon ne aldı? (13F, 45 gün gecikme notu) · Cuma 13:30 Hafta sonu öncesi pozisyon (vade, max pain, GEX).
 - Aylık: ayın ilk Pazar'ı 20:30 Sezon karnesi.
