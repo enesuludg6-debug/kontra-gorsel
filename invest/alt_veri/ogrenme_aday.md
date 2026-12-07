@@ -1,4 +1,4 @@
-# ÖĞRENME ADAYLARI (ogren.py, 07.12 22:35) — 151 olgun SİSTEM tweeti (>=24 saat), ölçü: görüntülenme / önceki 14 gün medyanı (tüm hesap)
+# ÖĞRENME ADAYLARI (ogren.py, 07.12 22:50) — 151 olgun SİSTEM tweeti (>=24 saat), ölçü: görüntülenme / önceki 14 gün medyanı (tüm hesap)
 
 Enes'in elle attıkları ayrı tutuldu: 29 tweet, oran medyanı 0.99 (karşılaştırma için; sistemin hedefi bu ses).
 
