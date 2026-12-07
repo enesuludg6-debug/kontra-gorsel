@@ -3,24 +3,6 @@
 "jargon": {},
 "tarih": [],
 "terim": [],
-"acilis": "iddia",
-"kapanis": "bu iki şirket kapasiteyi",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-cerceve",
-"kalip": "TEZ",
-"tur": "TEZ",
-"zaman": "29.11 12:01",
-"gun": "29.11",
-"uzunluk": 311,
-"metin": "Sabah neocloud tezini konuşmuştuk, Kasım bu tarafa çok sert geçti.\n\n$NBIS ayı %42 civarı, $CRWV %20 civarı kayıpla kapatıyor.\n\nBu iki şirket kapasiteyi önce kurup sonra kiralıyor, yani finansman maliyetini en çok taşıyan grup. 10 yıllık tahvil faizi %4,94'te durdukça bu baskının kolay kalkacağını düşünmüyorum."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
 "acilis": "normal",
 "kapanis": "çip tarafından çıkan paranın",
 "rekor": 0,
@@ -1225,5 +1207,28 @@
 "gun": "03.12",
 "uzunluk": 473,
 "metin": "$ONDS, Omnisys'in savaş alanı planlama yazılımına yapay zeka ekledi.\n\nModeller hükümetlerin kendi sunucularında ve internetsiz ortamlarda çalışabiliyor, yani verinin dışarı çıkması gerekmiyor. Altyapıyı $PLTR'ın platformu üzerine kurulan Regna AI sağlıyor.\n\nBence bu doğru hamle çünkü $ONDS Eylül 2026 çeyreğinde brüt marjı %43,1'den %21,8'e düşüren donanım satışından yazılıma kayıyor. Müşteri adı da gelir rakamı da yok. Etkisini önümüzdeki çeyrek rakamlarında göreceğiz."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [
+"açık pozisyon"
+],
+"acilis": "normal",
+"kapanis": "i şlemin büyük kısmı",
+"rekor": 0,
+"k89": [
+"katalizor",
+"esik"
+],
+"k89_son": "esik",
+"k89_hazir": [],
+"imza": "3p-duz-o-rakam",
+"kalip": "",
+"tur": "OI",
+"zaman": "07.12 18:07",
+"gun": "07.12",
+"uzunluk": 536,
+"metin": "$MSFT Şubat 490 call'una 41 milyon dolar girdi.\n\nCuma 18:00'de tek seferde 22 bin kontrat alındı, neredeyse tamamı satıcının fiyatından. Önceki gün 4 bin olan açık pozisyon bugün 26 bine çıktı, yani bu yeni pozisyon. Hisse 456 dolarda, başa baş 507 dolar, %11 yukarıda. 27 Ocak bilançosu vadeden önce geliyor. Süre kısa.\n\nİşlemin büyük kısmı çok bacaklı geçti, karşısında satılmış bir call olabilir. O durumda kazancın tavanı var. Ben eşik olarak 490'ı izliyorum, hisse bilançoya kadar oraya yaklaşmazsa bu bahis her gün değer kaybeder."
 }
 ]
