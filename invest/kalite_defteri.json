@@ -4,24 +4,6 @@
 "tarih": [],
 "terim": [],
 "acilis": "normal",
-"kapanis": "bu hafta 734 5",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-rakam",
-"kalip": "TEKNIK",
-"tur": "TUR-3011-2045",
-"zaman": "30.11 20:48",
-"gun": "30.11",
-"uzunluk": 372,
-"metin": "$SPY 40 haftalık ortalamanın hemen altında duruyor.\nOrtalama 734,5'te, fiyat 733. İki hafta önce 687'ye kadar inip geri döndü.\n\nHaftalık RSI 50'nin altında ve tepeden gelen düşen çizginin altında. Aylıkta da Kasım ikinci kırmızı mum oluyor.\n\nBu hafta 734,5 üstünde haftalık kapanış gelirse düşüş bir sarsıntı olarak kalır. Altında kapanışta 687 dibi yeniden gündeme gelir."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
 "kapanis": "6 ekim de 239",
 "rekor": 0,
 "k89": [
@@ -1220,5 +1202,23 @@
 "gun": "07.12",
 "uzunluk": 541,
 "metin": "$NVDA tarihinde ilk kez uyum direktörü arıyor.\n\nBloomberg'e göre yeni yönetici doğrudan Jensen Huang'a ve yönetim kuruluna bağlı olacak. Yanında bir güvenlik direktörü ve ulusal güvenlik başkan yardımcısı da aranıyor. Haber CBS'in Pekin iddiasıyla aynı akşama denk geldi. CBS'e göre 2020'de gizli bir anlaşma vardı, Çin devlet şirketleri ihracat kontrollerini aşıp çip aldı. Karşılığında Çin 7 milyarlık Mellanox alımını onayladı.\n\nÖnceden bu üç koltuk yoktu. Şimdi hepsi aynı anda açılıyor. Gecikmiş çeyrek raporu daha da önemli hale geldi."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "sail de beklenen hareket",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-cerceve",
+"kalip": "",
+"tur": "BEKLENTI",
+"zaman": "07.12 21:06",
+"gun": "07.12",
+"uzunluk": 404,
+"metin": "Yarın makro sakin, asıl iş bilançolarda.\n\nSailPoint ($SAIL) açılış öncesi açıklıyor. Opsiyonlar %13 hareket bekliyor, son 4 bilançonun ortalaması %7. Hisse Ekim zirvesinden bu yana %30 artıda. Synopsys ($SNPS) kapanıştan sonra geliyor, beklenen hareket %8, geçmiş ortalama %7.\n\n$SAIL'de beklenen hareket geçmişin neredeyse iki katı. Ben son iki bilançoya bakıyorum. İkisinde de hisse düştü, -%15 ve -%11."
 }
 ]

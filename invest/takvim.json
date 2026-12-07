@@ -229,9 +229,9 @@
   },
   "yarin_onizleme": {
    "kural": "gunluk 20:30",
-   "sonraki": "2026-12-07T20:30",
+   "sonraki": "2026-12-08T20:30",
    "ne": "T7 (gunluk-isler 5.12): yarın Fed/TÜFE/ÜFE/istihdam/PCE ya da büyük bilanço varsa tek önizleme tweeti (saat TSİ, beklenti, fiyatlanan hareket; UW get_upcoming_earnings + get_market_events). Yoksa yalnız bitti.",
-   "son": "2026-12-06T21:06"
+   "son": "2026-12-07T21:06"
   },
   "bahis_mpwr_1206": {
    "kural": "tek",
