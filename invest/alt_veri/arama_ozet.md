@@ -818,3 +818,7 @@ ikinci derece: talkmarkets.com
 ## 07.12 16:08 TSLA-SPCX-BIRLESME-BITTI
 - Tesla SEC bildirimi: SpaceX ile birleşme görüşmeleri değerlemede anlaşılamadığı için sona erdi; Tesla özel komitesini dağıttı, danışmanların işine son verdi (@StockSavvyShay, @wallstengine, @amitisinvesting 163 bin). SpaceX de SEC bildirimiyle değerlendirmeyi resmen sonlandırdı (@DeItaone). TSLA açılış öncesi -%8/-%9 (@Mr_Derivatives, @garyblack00), SPCX +%1,1 (@garyblack00).
 - CRWV karma raf kaydı (hisse ya da borç ihracı esnekliği) (@StockSavvyShay, @wallstengine 07.12).
+
+## 07.12 16:15 GEX QQQ (Unusual Whales verisi)
+- UW get_gex_levels QQQ (oi, 04.12 21:15 UTC): call wall 715, put wall 653, gamma flip 653,02, gamma magnet 650. SPY: call wall 775, put wall 722, flip 733,69, magnet 728.
+- UW OHLC QQQ 07.12 açılış öncesi 647,96 (yüksek 655,25), 04.12 kapanış 654,41; 30 gün örtük hareket %5,5.
