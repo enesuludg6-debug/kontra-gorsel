@@ -127,3 +127,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 188 (Enes 03.12 13:28): 04-06.12 Opus, 07.12'den Sonnet + derin işler Opus yardımcısı; 11.12 veriyle kıyas.
 - 188-B (Enes 03.12 13:30): Sonnet bugünden; derin analiz Opus yardımcı; 07.12 aşaması iptal.
 - 212 (Enes 04.12 17:05): 188/188-B iptal, bütün işler Opus (üç hesap).
+- 07.12 20:27 ENES: 'sınır 5 olsun' -> aynı ticker günde en çok 5 tweet (seri dahil; bilanço günü sınırsız kalır). gunluk-isler.md + NABIZ.md 6-B güncellendi.
