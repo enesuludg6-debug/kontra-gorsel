@@ -67,9 +67,14 @@ if __name__ == '__main__':
     k = sys.argv[1] if len(sys.argv) > 1 else 'tur'
     if k == 'tur':   # her saatlik taramanın sonunda
         if not xapi.butce_ok(1500): print('BUTCE (206): ekler atlandı'); sys.exit(0)
-        yanitlar(); tr(); gundem()
+        yanitlar(); gundem()
         from datetime import timezone, timedelta
-        h = datetime.now(timezone(timedelta(hours=3))).hour   # TSİ (05.12 düzeltme: eskiden UTC'ye bakıyordu, 15:00/01:00'de çalışıyordu)
+        h = datetime.now(timezone(timedelta(hours=3))).hour
+        # Enes 07.12 20:29: Türkçe tarama günde yalnız 2 kez (TSİ 12:xx ve 22:xx ilk tur), son 3 saat
+        _tr_d = f'{D}/tr_son.txt'; _anahtar = datetime.now(timezone(timedelta(hours=3))).strftime('%Y-%m-%d') + f'-{h}'
+        if h in (12, 22) and (not os.path.exists(_tr_d) or open(_tr_d).read().strip() != _anahtar):
+            tr(3); open(_tr_d, 'w').write(_anahtar)
+        else: print('TR tarama atlandı (Enes 07.12: günde 2 kez, 12:xx ve 22:xx)')   # TSİ (05.12 düzeltme: eskiden UTC'ye bakıyordu, 15:00/01:00'de çalışıyordu)
         if h in (12, 22) or not os.path.exists(f'{D}/performans.json'):
             performans(); takipci()
             import subprocess, sys as _s   # Enes 05.12 12:49: öğrenme modülü (ogren.py) her 12:00 ve 22:00
