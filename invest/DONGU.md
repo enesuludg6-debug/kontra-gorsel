@@ -395,3 +395,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 20:21 (07.12) HIZLI 20:20: kilit I DEVAM, sonraki 20:35 (trig_01WhVr9KUF6Syw4VHXNUyDxw). HEMEN yok. Nabız adayı: WSJ OpenAI gelir hızı ~50 mlr$'da 2 aydır yatay, iç hedefin %20 altı (unusual_whales 0,1 s); NVDA-Pekin 2020 gizli anlaşma CBS (NVDA 3/3).
 - 20:28 (07.12) ENES: hisse başı günlük sınır 3 -> 5 (gunluk-isler, NABIZ 6-B, TERCIHLER).
 - 20:31 (07.12) ENES: TR tarama günde 2 (12:xx, 22:xx) ekler.py; beklenen tasarruf ~12-14 bin kredi/gün.
+- 20:38 (07.12) HIZLI 20:35: kilit I DEVAM, sonraki 20:50 (trig_015KVSyiqjCN7iG7W8uZnkgs). HEMEN NVDA ilk uyum direktörü (Bloomberg) + CBS 2020 Pekin gizli anlaşma Buffer 6b16eee4 SONDAKIKA B, logo. NVDA 4/5. Bugün 29 tweet.
