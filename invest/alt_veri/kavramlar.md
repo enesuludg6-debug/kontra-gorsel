@@ -3,7 +3,7 @@
 - [x] Galaktik algoritma / DRAM (05.12)
 - [ ] VIX nedir
 - [ ] Put/call oranı
-- [ ] Beklenen hareket (implied move)
+- [x] Beklenen hareket (implied move) (07.12, SAIL örneği)
 - [ ] GEX / gama pozisyonu
 - [ ] Max pain
 - [ ] Açığa satış oranı ve sıkışma
