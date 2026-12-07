@@ -50,6 +50,19 @@ def bugun_kredi():
             if l.startswith(g) and '~' in l: s += int(l.split('~')[1].split()[0])
     except FileNotFoundError: pass
     return s
+def gercek_hiz(saat=48):
+    """Bakiye kaydından gerçek günlük harcama (tüm araçlar dahil). Enes 07.12: eski 'bu hızla' yalnız tara.py çağrılarını sayıyordu."""
+    import datetime as _d
+    R = []
+    for l in open(os.path.join(os.path.dirname(__file__), 'kredi_log.txt')):
+        if 'BAKIYE' in l:
+            try: R.append((_d.datetime.fromisoformat(l.split()[0]), int(l.split('BAKIYE')[1].split()[0])))
+            except Exception: pass
+    if len(R) < 2: return None
+    son = R[-1]; sinir = son[0] - _d.timedelta(hours=saat)
+    ilk = next((r for r in R if r[0] >= sinir), R[0])
+    gun = (son[0] - ilk[0]).total_seconds() / 86400
+    return int((ilk[1] - son[1]) / gun) if gun > 0.2 and ilk[1] > son[1] else None
 def bakiye():
     d = get('/oapi/my/info'); return (d.get('recharge_credits') or 0) + (d.get('total_bonus_credits') or 0)
 def butce_ok(ek=0):

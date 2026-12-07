@@ -119,7 +119,8 @@ else:
 try:
     bk = xapi.bakiye(); gun = bk / max(xapi.bugun_kredi(), 1)
     open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} BAKIYE {bk}\n")
-    print(f'BAKIYE {bk} kredi | bugün {xapi.bugun_kredi()} | bu hızla ~{int(bk/max(xapi.bugun_kredi(),1))} gün' + ('  !!! 90 GÜN ALTI' if bk / max(xapi.bugun_kredi(), 1) < 90 and now.hour >= 20 else ''))
+    _h = xapi.gercek_hiz() or xapi.bugun_kredi()
+    print(f'BAKIYE {bk} kredi | bugün tarama {xapi.bugun_kredi()} | gerçek günlük harcama (son 48 s, tüm araçlar) ~{_h} | bu hızla ~{int(bk/max(_h,1))} gün' + ('  !!! 60 GÜN ALTI' if bk / max(_h, 1) < 60 else ''))
 except Exception as e: print('bakiye okunamadı', e)
 
 # KURAL 207: ekler (yanıtlar, TR finans, gündem; 12:00 ve 22:00 performans + takipçi)
