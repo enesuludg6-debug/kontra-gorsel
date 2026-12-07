@@ -827,3 +827,6 @@ ikinci derece: talkmarkets.com
 - @wallstengine 07.12: CRWV 3 mlr $ hisse + varant satışı, birim 60 $ (Cuma kapanışına %25 prim), 50 mn birim = 7 mn hisse + 43 mn önceden fonlanmış varant, her birim ayrıca varant içeriyor. Yeni müşteriden 1,5 mlr $'dan fazla ön ödeme bekliyor, 2026 rehberine giden yolda; gelecek yıl ana şirket düzeyinde yeni sermaye 'fırsatçı' olur. @DeItaone: SEC başvurusu 100 mn'a kadar hisse ve varant; CRWV açılış öncesi -%10. @StockSavvyShay: varant değeri katılınca efektif fiyat ~36 $, olası sulanma ~%18.
 ## 07.12 17:08 X-GORUS $CRWV
 - Kötümser: @StockSavvyShay (efektif 36 $, %18 sulanma), @DeItaone (-%10). İyimser: @wallstengine (1,5 mlr $+ ön ödeme, rehber yolunda).
+
+## 07.12 18:10 MSFT-OI-BIRIKIM (UW get_open_interest_changes, Unusual Whales verisi)
+- MSFT 19.02.2027 490 call: OI 4.168 -> 26.353 (+22.185, 07.12 güncel OI, 04.12 işlemleri), 9 gün üst üste OI artışı. 04.12 hacim 23.572, toplam prim 41,4 mn $, ortalama fiyat 17,55 $. Alış tarafı (ask) 22.504 kontrat = %95; 22.315 kontrat tek seferde 15:00 UTC (18:00 TSİ). Hisse 456,42 $. Bilanço 27.01.2027 (vadeden önce). Başa baş 490+17,55=507,55 $ = hisseden %11,2 yukarı. Kontrat bazlı tek alım; yön bahsi (spread bacağı olabilir: prev_multi_leg_volume 23.011).
