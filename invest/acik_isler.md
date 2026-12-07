@@ -14,3 +14,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [CRWV 4Ç 2026 bilançosu, ~Şubat 2027] $CRWV tez (Buffer 6b159680): net faiz gideri / gelir %23,1 eşiği. Üstündeyse 'hisse sahibine kalan pay küçülüyor' tutar, altındaysa 'ölçek faizi yeniyor'; sonuç tweeti (kural 66).
 - [07.12 17:45] $BE karanlık havuz (Buffer 6b166501): 215,51 $ eşiği. Açılışta altındaysa 'satıcı çıkışı' teyidi, üstüne çıktıysa düzeltme/takip tweeti.
 - [07.12 12:00] $MPWR Haz27 1330C OI: UW get_open_interest_changes 10:50'de 04.12 verisi (Cuma işlemi henüz yok); 12:00'de tekrar bak.
+- [CRDO Mart 2027 bilançosu] Enes CRDO incelemesi (Buffer 6b168a37): xAI dışı gelir 2 çeyrek üst üste düşüyor mu + optik gelir 600 mn $ hedefi; 2031 HBK eşiği 7,8 $ (baz 9,4). Sonuç tweeti (kural 66).
