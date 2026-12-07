@@ -1,25 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "bence bu uyarı önümüzdeki",
-"rekor": 0,
-"k89": [
-"fark"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "4p-duz-o-rakam",
-"kalip": "TARIHSEL",
-"tur": "TUR-3011-2115",
-"zaman": "30.11 21:13",
-"gun": "30.11",
-"uzunluk": 576,
-"metin": "Deutsche Bank son 200 yılın 19 büyük teknoloji devrimine baktı. Çıkan sonuç yapay zeka hisseleri için bir takvim.\n\nGeçmişte bilgi teknolojisi hisseleri, teknoloji ticarileştikten 5,5 yıl civarı sonra en iyi dönemlerinin zirvesini gördü. Yapay zeka dördüncü yılını yeni bitirdi.\n\nBankanın izlediği beş tarihsel uyarı göstergesinden üçü kırmızı. Ama not bir çöküş beklemiyor. Geçmişte büyük temizlik resesyon ya da finansman sıkışmasıyla geldi.\n\nBence bu uyarı önümüzdeki 18 ay için geçerli. Teknoloji onlarca yıl sürecek, hisselerin olağanüstü getiri dönemi daha kısa olabilir."
-},
-{
 "jargon": {
 "prim": 1
 },
@@ -1229,5 +1209,25 @@
 "gun": "07.12",
 "uzunluk": 557,
 "metin": "Bugün piyasada öne çıkan 5 olay\n\n$NBIS zirveden %62 aşağıdayken Eylül 2027 vadeli call'lara 2,8 milyon dolar girdi.\n$TSLA %12 düştü, $SPCX ile birleşme görüşmeleri değerleme yüzünden bitti.\n$CRWV 3 milyar dolarlık hisse ve varant sattı, alıcının efektif fiyatı 36 dolar civarı.\n$MSFT için Şubat vadeli 490 call'a (yükseliş opsiyonu) 41 milyon dolar girdi ve yeni pozisyon olarak kayda geçti.\nTeknoloji opsiyonlarında 87 milyon dolarlık put (düşüş sigortası) satıldı.\n\nBen yarın sabah 8 Aralık'ta $SAIL bilançosuna bakacağım, opsiyonlar %13 hareket bekliyor."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "takip ettiğim 92 hisseye",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "2p-duz-k-cerceve",
+"kalip": "",
+"tur": "UW",
+"zaman": "07.12 23:06",
+"gun": "07.12",
+"uzunluk": 419,
+"metin": "Siber güvenlik hisseleri yükselirken opsiyonları da pahalanıyor.\n\nTakip ettiğim 92 hisseye baktım. Opsiyon fiyatını son bir yılla kıyaslayan sıralamada (0-100) üstte $TENB 79, $PANW 74, $QLYS 73, $NET 68 var. Dördü de 6 Ekim'den beri artıda. Hiçbirinin bilançosu Şubat'tan önce değil.\nNormalde opsiyon düşüşte pahalanır. Bu kez yükselen hissede pahalanıyor. Piyasa bu yükselişte sert bir kırılma ihtimaline para ödüyor."
 }
 ]

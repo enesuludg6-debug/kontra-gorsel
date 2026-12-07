@@ -33,8 +33,9 @@
   },
   "kapanis_notu": {
    "kural": "haftaici 23:00",
-   "sonraki": "2026-12-07T23:00",
-   "ne": "Enes'e 'ben olsam' (kapanış-30 dk) + açık işlerden kapanış kontrolleri"
+   "sonraki": "2026-12-08T23:00",
+   "ne": "Enes'e 'ben olsam' (kapanış-30 dk) + açık işlerden kapanış kontrolleri",
+   "son": "2026-12-07T23:06"
   },
   "gece": {
    "kural": "gunluk 00:00",
@@ -200,8 +201,9 @@
   },
   "iv_sira": {
    "kural": "haftalik 0 21:30",
-   "sonraki": "2026-12-07T21:30",
-   "ne": "U6 Oynaklık sıralaması: takip evreninde IV rank en uç hisseler."
+   "sonraki": "2026-12-14T21:30",
+   "ne": "U6 Oynaklık sıralaması: takip evreninde IV rank en uç hisseler.",
+   "son": "2026-12-07T23:06"
   },
   "tahmin_piyasasi": {
    "kural": "haftalik 2 20:30",
@@ -226,8 +228,9 @@
   },
   "dusus_kontrol": {
    "kural": "haftaici 23:10",
-   "sonraki": "2026-12-07T23:10",
-   "ne": "T9 (gunluk-isler 5.20): $QQQ ya da $SPY gün içi %2,5+ düşüşteyse geçmiş benzer düşüşler sonrası 1 hafta/1 ay medyan getiri tweeti (yalnız veri, tavsiye yok); değilse yalnız bitti."
+   "sonraki": "2026-12-08T23:10",
+   "ne": "T9 (gunluk-isler 5.20): $QQQ ya da $SPY gün içi %2,5+ düşüşteyse geçmiş benzer düşüşler sonrası 1 hafta/1 ay medyan getiri tweeti (yalnız veri, tavsiye yok); değilse yalnız bitti.",
+   "son": "2026-12-07T23:06"
   },
   "yarin_onizleme": {
    "kural": "gunluk 20:30",
