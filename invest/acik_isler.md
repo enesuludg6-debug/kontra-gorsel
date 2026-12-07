@@ -12,3 +12,5 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [07.12 Pazartesi 17:30 öncesi] $ANT Ocak 2027 130 call (05.12 balina kartı, Buffer 6b1436b2): 04.12'de 6,07 mn $ alıştan 23 sn sonra aynı kontratta 6,5 mn $ satış var (balina_yon.py BELIRSIZ). Pazartesi açık pozisyon (OI 25.558'den) bak: arttıysa yeni pozisyon, artmadıysa kart yanıltıcıydı -> açık düzeltme gerekip gerekmediğini Enes'e sor.
 - [07.12 Pazartesi açılış] $MPWR Haziran 2027 1330 call (04.12, 2,86 mn $, Buffer 6b1588a8, YONLU_ZAYIF): OI 0'dan arttı mı bak; arttıysa yeni pozisyon teyidi, artmadıysa tweette 'bakacağım' dediğimiz için kısa düzeltme/takip.
 - [CRWV 4Ç 2026 bilançosu, ~Şubat 2027] $CRWV tez (Buffer 6b159680): net faiz gideri / gelir %23,1 eşiği. Üstündeyse 'hisse sahibine kalan pay küçülüyor' tutar, altındaysa 'ölçek faizi yeniyor'; sonuç tweeti (kural 66).
+- [07.12 17:45] $BE karanlık havuz (Buffer 6b166501): 215,51 $ eşiği. Açılışta altındaysa 'satıcı çıkışı' teyidi, üstüne çıktıysa düzeltme/takip tweeti.
+- [07.12 12:00] $MPWR Haz27 1330C OI: UW get_open_interest_changes 10:50'de 04.12 verisi (Cuma işlemi henüz yok); 12:00'de tekrar bak.
