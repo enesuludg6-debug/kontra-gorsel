@@ -407,3 +407,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 22:36 (07.12) HIZLI 22:35: kilit I DEVAM, sonraki 22:50 (trig_01AP1FPjNZJmpGaQcEFR9vpV). HEMEN yok (NVDA GEX -386 mn$, NVDA 5/5).
 - 22:51 (07.12) HIZLI 22:50: kilit I DEVAM, sonraki 23:20 (trig_017s6454xVwEkvUNTKVVXQAp). HEMEN yok.
 - 23:08 (07.12) NABIZ 23:05: kilit I DEVAM, sonraki 00:05 (trig_015SciPJZ9cmSxgoJkNsD1cp). TAKVİM iv_sira: siber güvenlik IV rank yüksek (TENB 79, PANW 74, QLYS 73, NET 68) yükselişte; ORCL 93 Buffer 6b1711b7 UW B, sade_kart. dusus_kontrol: QQQ -%1,9 / SPY -%1,2 (<%2,5), tweet yok. kapanis_notu: Enes'e kısa not. Bugün 34 tweet.
+- 23:21 (07.12) HIZLI 23:20: kilit I DEVAM, sonraki 23:35 (trig_012jxQZgE7RwRqJS5tchn7yN). HEMEN yok (NFLX Sarandos, ilgi dışı).
