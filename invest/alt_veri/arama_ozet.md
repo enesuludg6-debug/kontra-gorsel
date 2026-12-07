@@ -771,3 +771,6 @@ ikinci derece: talkmarkets.com
 
 ## 07.12 12:20 SAMSUNG-DRAM-ZAM
 - @jukan05 07.12 08:46 UTC (2129860175633043552, 230 bin takipçi): Samsung 4Ç DRAM fiyatlarını %20 artırdı (3Ç ile aynı); önceki zamlar 1Ç ~%100, 2Ç %30, 3Ç %20. Kümülatif 2,0x1,3x1,2x1,2 = 3,74 kat (kendi hesap). UW: MU bilanço 17.12 (next_earnings_date 2026-12-17, flow alert 04.12).
+
+## 07.12 12:12 VADELI (vadeli_panel.py, Yahoo, 11:58 TSİ)
+- S&P 500 7.298,50 (-%0,09), Nasdaq 100 26.833,75 (-%0,39, -104), Dow 50.790 (-%0,04), Russell 2000 2.771 (-%0,09). Gece en kötü Nasdaq -%1,1 (@FirstSquawk 01:08 UTC) -> kayıp büyük ölçüde geri alındı.
