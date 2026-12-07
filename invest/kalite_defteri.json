@@ -4,24 +4,6 @@
 "tarih": [],
 "terim": [],
 "acilis": "iddia",
-"kapanis": "bu 2 trilyon dolar",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-cerceve",
-"kalip": "SORU",
-"tur": "TUR-3011-2110",
-"zaman": "30.11 21:10",
-"gun": "30.11",
-"uzunluk": 243,
-"metin": "Belki saçma bir soru ama aklımdan çıkmıyor.\n\nNvidia ($NVDA) iki ayda 2 trilyon dolar değer kaybetti diyorlar. Ama o süre boyunca kimse bir yerden 2 trilyon dolar çekmedi. Her satanın karşısında bir alan vardı.\n\nBu 2 trilyon dolar şimdi nerede?"
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
 "kapanis": "o para şimdi nerede",
 "rekor": 0,
 "k89": [],
@@ -1220,5 +1202,28 @@
 "gun": "07.12",
 "uzunluk": 522,
 "metin": "Opsiyon piyasası bir bilançodan önce ne kadar hareket beklediğini rakamla söyler.\n\nAçıklamaya en yakın vadede, hisse fiyatına en yakın call (yükseliş opsiyonu) ve put (düşüş opsiyonu) birlikte alınır. Hisse 100 dolar olsun. İkisi toplam 10 dolarsa piyasa yaklaşık %10'luk bir hareket bekliyor. Yön belli değil.\n\nBen bu rakamı hep geçmişle kıyaslarım. $SAIL 8 Aralık sabahı açıklıyor. Piyasanın beklediği %13, hissenin geçmiş 4 bilançodaki ortalama oynaması %7. Hareket %13'ün altında kalırsa opsiyon alıcısı zararda kalır."
+},
+{
+"jargon": {},
+"tarih": [
+"2021"
+],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "satışı büyüten yönetim riskiydi",
+"rekor": 0,
+"k89": [
+"katalizor",
+"esik"
+],
+"k89_son": "esik",
+"k89_hazir": [],
+"imza": "3p-duz-k-cerceve",
+"kalip": "",
+"tur": "SONDAKIKA",
+"zaman": "07.12 22:07",
+"gun": "07.12",
+"uzunluk": 399,
+"metin": "Jensen Huang soruşturma altında olmadığını ABD Başkan Yardımcısı Vance'ten duydu.\n\nVance kararın kanıtla verileceğini söyledi. Adalet Bakanlığı da bugün suç kanıtı olmadığını açıkladı. Hisse yine de %7 düşüşte, zirvesinin yaklaşık %50 altında. Önceki büyük düşüş 2021-22'de %69'du.\n\nSatışı büyüten yönetim riskiydi. Bu iki açıklama o riski azaltıyor. $NVDA için sıradaki eşik gecikmiş çeyrek raporu."
 }
 ]

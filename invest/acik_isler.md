@@ -19,3 +19,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [07.12 17:10] Buffer görselli shareNow 2 kez unknown error (CRWV). Sonraki görselli tweette tekrar ederse görselsiz at, durumu Enes'e bildir.
 - [08.12 10:30] $NBIS Eyl27 90C (07.12 balina, OI önce 187, 764 kontrat) OI teyidi: get_open_interest_changes ticker NBIS; arttıysa yeni pozisyon kısa takip, artmadıysa düzeltme.
 - [08.12 ~15:30] $SAIL bilanço (açılış öncesi): sonuç tweeti, 07.12 önizlemedeki %13 beklenen hareket ve son iki düşüşle karşılaştır (kural 66).
+- [07.12 22:20] aksam_besli (22:15 vadeli) 22:20 hızlı taramada yap (aralık kuralı için nabızda atılmadı); iv_sira (21:30 vadeli) 23:05 nabzına kaldı.
