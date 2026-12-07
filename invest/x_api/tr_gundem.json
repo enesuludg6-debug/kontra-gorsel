@@ -1,92 +1,112 @@
 {
-"zaman": "2026-12-07T17:30:46.150935+00:00",
-"tweet": 37,
+"zaman": "2026-12-07T19:06:12.258747+00:00",
+"tweet": 31,
 "tickerlar": [
 [
+"$NVDA",
+2
+],
+[
+"$NVDL",
+1
+],
+[
+"$SNDK",
+1
+],
+[
+"$ANT",
+1
+],
+[
+"$IBB",
+1
+],
+[
+"$GOOGL",
+1
+],
+[
+"$MSFT",
+1
+],
+[
+"$AMZN",
+1
+],
+[
+"$AXON",
+1
+],
+[
+"$META",
+1
+],
+[
 "$MU",
-3
-],
-[
-"$TSLA",
-1
-],
-[
-"$CRWV",
-1
-],
-[
-"$GSP",
-1
-],
-[
-"$YZH",
-1
-],
-[
-"$TYH",
 1
 ]
 ],
 "en_iyi": [
 {
 "hesap": "Lion__1905007",
-"begeni": 75,
-"gor": 3281,
-"metin": "Yüksek karlı gizli fon' dolandırıcılığı davasında Seçil Erzan'a mahkeme:  48 yıl 2 ay 5 gün hapis cezası verdi."
-},
-{
-"hesap": "ProKayaFinance",
-"begeni": 75,
-"gor": 8029,
-"metin": "Bir şeyler yapmamak için kendimi zor tutuyorum. 😅🤦"
-},
-{
-"hesap": "Lion__1905007",
-"begeni": 53,
-"gor": 1977,
+"begeni": 190,
+"gor": 6915,
 "metin": "U şeklinde döneceğiz 3. dip geldi son bir ayı tuzağı atılıp zik zak ile yeni trend için bir hikaye lazım"
 },
 {
-"hesap": "ilkerkulaksiz",
-"begeni": 44,
-"gor": 3865,
-"metin": "İz süren stop nedir, neden kullanmalısınız? Herkes anlasın diye basitçe anlatayım.\n\nNormal stop sabittir. Hisseyi 100 liradan aldınız, stopu 95'e koydunuz. Hisse 130'a da çıksa stop 95'te bekler. Sonr"
-},
-{
-"hesap": "ProKayaFinance",
-"begeni": 40,
-"gor": 4596,
-"metin": "Çarşamba ve Perşembe günü artık kefemizde ne olduğunu göreceğiz.\n\nBüyük ihtimalle seneyi 3 aşağı 5 yukarı şeklinde bitireceğiz. Kevin Warsh'ın daha sakin, enflasyon tarafında da olumlu bir veri alırsa"
+"hesap": "Lion__1905007",
+"begeni": 116,
+"gor": 4705,
+"metin": "Yüksek karlı gizli fon' dolandırıcılığı davasında Seçil Erzan'a mahkeme:  48 yıl 2 ay 5 gün hapis cezası verdi."
 },
 {
 "hesap": "aras_024",
-"begeni": 34,
-"gor": 1679,
+"begeni": 78,
+"gor": 3069,
 "metin": "Bugün Borsa İstanbul’da 226mr ₺ para silindi. \n\nKomedi gibi #bist100"
 },
 {
-"hesap": "Nigdelibalci",
-"begeni": 29,
-"gor": 2318,
-"metin": "İyiki donanım ağırlıkta portföyümüz var... dayak atmaktan bıkmadılar... https://t.co/DpZLSrAdnb"
+"hesap": "korkmazali08",
+"begeni": 56,
+"gor": 6025,
+"metin": "🚨🚨 CBS’in haberine göre Nvidia $NVDA, ABD’nin çip ihracat kısıtlamalarını aşmak amacıyla 2020 yılında Çin hükümetiyle “gizli bir anlaşma” yaptı.\n\nHer gün daha ne olabilir derken piyasa negatif haberle"
 },
 {
 "hesap": "AkannBerkant",
-"begeni": 28,
-"gor": 3568,
+"begeni": 54,
+"gor": 7463,
 "metin": "Dostlar, herkese iyi akşamlar.\n\nYine kıpkırmızı bir gündeyiz, kendi fikirlerimi kısaca paylaşmak istiyorum.\n\nÖncelikle sevgili Cuma Hoca'ya 2018 karşılaştırmasını paylaştığı için teşekkürler. Ben de 2"
 },
 {
-"hesap": "fbafinance",
-"begeni": 25,
-"gor": 1702,
-"metin": "Elon Musk dahil herkes $MU kapısında sırada bekliyor?\n \nCem Yılmaz repliği gibi...\nMarketin gerçekleri\n\nEğer çok fazla bir şirketin haberine yükseliyorsanız orda birazcık durup düşünmekte fayda var..\n"
+"hesap": "ProKayaFinance",
+"begeni": 46,
+"gor": 4372,
+"metin": "$MU | Micron bilançosunda bakacağınız ana konu, çizdiğim yerler.\nKırmızı çizgi daha önemli guncel durumda.\n\nTalep tarafında kısa ve orta vadede bir sorun yok, gelen hyperscaler bilançolarında gördüğüm"
+},
+{
+"hesap": "AkannBerkant",
+"begeni": 43,
+"gor": 3176,
+"metin": "Trump'ın arka planda $NVDA için pazarlık yaptığına yemin edebilirim ama kanıtlayamam. Fiyatı düşür, ucuzdan al. Bu adam bir inşaatçı. Bütün iş hayatı batık, metruk yerleri ucuza alıp daha yüksek fiyat"
+},
+{
+"hesap": "BloombergHT",
+"begeni": 34,
+"gor": 14636,
+"metin": "Audi, 12 bin 500 kişiyi daha işten çıkarmayı planlıyor https://t.co/mn8DjZnhVA"
+},
+{
+"hesap": "korkmazali08",
+"begeni": 33,
+"gor": 3699,
+"metin": "Şarlatan kime denir 👇\n\nŞarlatan, kendi bilgi, beceri veya mallarını abartarak överek karşısındakini kandıran, dolandıran ya da bilir geçinen kimse demektir\n\nBunlardan çok var :) https://t.co/mD4OOLQug"
 },
 {
 "hesap": "ProKayaFinance",
-"begeni": 22,
-"gor": 2025,
-"metin": "$MU | Micron bilançosunda bakacağınız ana konu, çizdiğim yerler.\nKırmızı çizgi daha önemli guncel durumda.\n\nTalep tarafında kısa ve orta vadede bir sorun yok, gelen hyperscaler bilançolarında gördüğüm"
+"begeni": 32,
+"gor": 3473,
+"metin": "Semiconductor tarafı sert satılırken para bugün hyperscaler'lara akıyor.\n\n$META %4, $AMZN %0.2, $GOOGL %1.3, $MSFT %0.2\n\nTabi $AXON %3.7 unutmamak gerekiyor. 👀 https://t.co/SR7DE3MNkL"
 }
 ]
 }

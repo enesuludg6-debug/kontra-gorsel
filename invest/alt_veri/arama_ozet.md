@@ -852,3 +852,8 @@ ikinci derece: talkmarkets.com
 - SAIL açılış öncesi: beklenen hareket 3,34 $ / 24,87 $ = %13,4; son 4 bilanço tepkisi -1,9 / -15,2 / -11,5 / -1,2 (ort mutlak %7,4); hisse 6 Ekim'den +%30.
 - SNPS kapanış sonrası: beklenen hareket 31,66 $ / 399,68 $ = %7,9; son 4: +0,3 / -5,2 / -8,6 / +13,4 (ort mutlak %6,9); EPS beklentisi 3,09 (UW) / street 4,12.
 - AVAV kapanış sonrası: beklenen %11,6; son 4: -12,9 / -6,2 / +18,8 / +4,4 (ort mutlak %10,6).
+
+## 07.12 22:08 NVDA-VANCE
+- @KobeissiLetter 07.12: ABD Başkan Yardımcısı JD Vance, Nvidia CEO'su Jensen Huang'ın soruşturma altında olmadığını söyledi ("he is not under investigation, because he's not").
+- @Mr_Derivatives 07.12: NVDA zirveden ~%50 aşağıda; son 8 yılın en büyük düşüşü değil: 2018 -%58, 2021-22 -%69.
+- Bağlam: aynı gün DOJ'dan Blanche "suç kanıtı yok" (StockSavvyShay), CBS 2020 Pekin iddiası, ilk uyum direktörü araması (Bloomberg).
