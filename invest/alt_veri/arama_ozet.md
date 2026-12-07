@@ -857,3 +857,8 @@ ikinci derece: talkmarkets.com
 - @KobeissiLetter 07.12: ABD Başkan Yardımcısı JD Vance, Nvidia CEO'su Jensen Huang'ın soruşturma altında olmadığını söyledi ("he is not under investigation, because he's not").
 - @Mr_Derivatives 07.12: NVDA zirveden ~%50 aşağıda; son 8 yılın en büyük düşüşü değil: 2018 -%58, 2021-22 -%69.
 - Bağlam: aynı gün DOJ'dan Blanche "suç kanıtı yok" (StockSavvyShay), CBS 2020 Pekin iddiası, ilk uyum direktörü araması (Bloomberg).
+
+## 07.12 23:08 IV-SIRA (UW get_stock_screener 07.12 ~17:55 TSİ anlık, evren 92 hisse, Unusual Whales verisi)
+- IV rank en yüksek: ORCL 93 (bilanço 14.12), TENB 79, SAIL 79 (bilanço 08.12), NVDA 76, PANW 74, QLYS 73, CIEN 71 (bilanço 10.12), CBRS 69, CLS 68, NET 68.
+- En düşük: BKSY 0, VRNS 2, RDW 11, BE 18, IRDM 19, FLY 24, APP 27.
+- Siber güvenlikte TENB/PANW/QLYS/NET 6 Ekim'den bu yana +%5 ile +%40 arası yükselirken IV rank 68-79 (bilanço yakın değil, Şubat).
