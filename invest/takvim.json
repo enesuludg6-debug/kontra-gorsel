@@ -103,9 +103,9 @@
   },
   "seri_balina": {
    "kural": "gunluk 19:00",
-   "sonraki": "2026-12-07T19:00",
+   "sonraki": "2026-12-08T19:00",
    "ne": "SERİ 1 Günün balinası: son işlem gününün en büyük tek opsiyon işlemi (UW get_flow_alerts, prim sırası, ask tarafı ağırlıklı), sade_kart opsiyon kartı. Hafta sonu Cuma verisi; o gün tweetlenmemiş ticker. | Enes 06.12: ÖNCE balina_yon.py etiketi (gunluk-isler 5.18), yayından SONRA balina_yon.py takip (5.19).",
-   "son": "2026-12-06T19:09"
+   "son": "2026-12-07T19:07"
   },
   "seri_kavram": {
    "kural": "haftaici 21:00",
@@ -119,8 +119,9 @@
   },
   "seri_kongre": {
    "kural": "haftalik 0 19:00",
-   "sonraki": "2026-12-07T19:00",
-   "ne": "SERİ 4 Pazartesi 'Kongre ne aldı': geçen haftanın en büyük Kongre işlemleri (UW get_politics_flow amounts_desc / get_recent_congress_trades). Alım ve satım ayrı belirtilir, bildirim gecikmesi yazılır. Siyasi yorum yok. | U8: ayın ilk Pazartesi'si get_politics_overview most_held listesi."
+   "sonraki": "2026-12-14T19:00",
+   "ne": "SERİ 4 Pazartesi 'Kongre ne aldı': geçen haftanın en büyük Kongre işlemleri (UW get_politics_flow amounts_desc / get_recent_congress_trades). Alım ve satım ayrı belirtilir, bildirim gecikmesi yazılır. Siyasi yorum yok. | U8: ayın ilk Pazartesi'si get_politics_overview most_held listesi.",
+   "son": "2026-12-07T19:07"
   },
   "seri_iceriden": {
    "kural": "haftalik 1 19:00",
@@ -250,6 +251,11 @@
    "kural": "tek",
    "sonraki": "2027-01-04T12:30",
    "ne": "U10 Mevsimsellik: get_market_seasonality + SMH get_average_return_per_month_by_ticker, bu ayın 20 yıllık ortalaması (Ocak: QQQ ort %0,89 13/20, SMH medyan %6,1 11/15). Bitince bir sonraki ayın ilk iş günü 12:30 için yeniden kur."
+  },
+  "bahis_nbis_1207": {
+   "kural": "tek",
+   "sonraki": "2026-12-14T19:30",
+   "ne": "K8 O BAHİS NE OLDU: $NBIS NBIS270917C00090000 (07.12 balina kartı, Buffer 6b16d9c4d2b93f464ce38164, giriş primi 2,788,580 $, yön etiketi YONLU_ZAYIF). UW'den bugünkü değer + açık pozisyon; kazanç da kayıp da yazılır, sade_kart opsiyon (giriş/bugün). Yön tahmini tuttu mu -> alt_veri/bahis_takip.jsonl 'sonuc' alanı. Kapanmış/eşleşikse 'pozisyon kapanmış görünüyor' yazılır."
   }
  }
 }

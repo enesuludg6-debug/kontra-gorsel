@@ -17,3 +17,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [CRDO Mart 2027 bilançosu] Enes CRDO incelemesi (Buffer 6b168a37): xAI dışı gelir 2 çeyrek üst üste düşüyor mu + optik gelir 600 mn $ hedefi; 2031 HBK eşiği 7,8 $ (baz 9,4). Sonuç tweeti (kural 66).
 - [11.12 Cuma kapanış] $CHYM haftalık (Buffer 6b169863): 34,5 kırılım testi / haftalık kapanış 33,5 altı mı; sonuç tweeti (Enes onayıyla, TA).
 - [07.12 17:10] Buffer görselli shareNow 2 kez unknown error (CRWV). Sonraki görselli tweette tekrar ederse görselsiz at, durumu Enes'e bildir.
+- [08.12 10:30] $NBIS Eyl27 90C (07.12 balina, OI önce 187, 764 kontrat) OI teyidi: get_open_interest_changes ticker NBIS; arttıysa yeni pozisyon kısa takip, artmadıysa düzeltme.
