@@ -161,7 +161,7 @@ def tr(gun=7, n=10):
     """G11 (Enes 05.12): x_api/tr_finans.json hesaplarının son 7 günde en çok görüntülenen 10 tweetinin BİÇİMİ.
     İçerik kopyalanmaz; yalnız uzunluk, paragraf, görsel, ilk satır, saat, ticker. Sonuç ogrenme_aday.md sonuna."""
     import xapi, concurrent.futures as cf, collections
-    H = json.load(open(os.path.join(D, 'x_api', 'tr_finans.json')))
+    H = json.load(open(os.path.join(D, 'x_api', 'tr_haftalik.json')))['hesaplar']  # Enes 07.12: 20 hesap (eski tr_finans 60)
     sinir = datetime.now(TSI) - timedelta(days=int(gun))
     def tek(u):
         try: d = xapi.get('/twitter/user/last_tweets', userName=u, includeReplies='false')
