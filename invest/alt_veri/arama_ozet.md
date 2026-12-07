@@ -768,3 +768,6 @@ ikinci derece: talkmarkets.com
 - @joy555leung 09:04 UTC: durdurulan üretim 7,66 trilyon won = 2025 konsolide gelirin %32,4'ü; NHN Cloud'un işlettiği Kore ulusal YZ veri merkezi de saldırıya uğradı, saldırganlar NVIDIA GPU sürücüsü açığını kullandı, kişisel veri sızıntısı teyit edilmedi. @Moneypressgr: tüm tesislerde üretim askıya alındı.
 ## 07.12 12:10 X-GORUS $CRWD
 - İyimser (siber güvenlik talebi): @ICPLEGEND1966 ('artık sanayi dayanıklılığı sorunu'), @wallstengine (maliyet birikiyor). Kötümser: @joy555leung (saldırgan kimliği belirsiz, teyit eksik), LG Electronics 'henüz teyit edemiyoruz' (@wallstengine).
+
+## 07.12 12:20 SAMSUNG-DRAM-ZAM
+- @jukan05 07.12 08:46 UTC (2129860175633043552, 230 bin takipçi): Samsung 4Ç DRAM fiyatlarını %20 artırdı (3Ç ile aynı); önceki zamlar 1Ç ~%100, 2Ç %30, 3Ç %20. Kümülatif 2,0x1,3x1,2x1,2 = 3,74 kat (kendi hesap). UW: MU bilanço 17.12 (next_earnings_date 2026-12-17, flow alert 04.12).
