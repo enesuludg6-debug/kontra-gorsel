@@ -403,3 +403,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 21:36 (07.12) HIZLI 21:35: kilit I DEVAM, sonraki 21:50 (trig_01DxwRvG8w1FwM21x88DQnhk). HEMEN yok.
 - 21:51 (07.12) HIZLI 21:50: kilit I DEVAM, sonraki 22:20 (trig_013WYjk3cG5C29YZqhWHCiAJ). HEMEN yok.
 - 22:09 (07.12) NABIZ 22:05: kilit I DEVAM, sonraki 23:05 (trig_01A9k7ZvWH7BoibsHHwp7RG4). HEMEN Vance: Huang soruşturma altında değil + DOJ kanıt yok, NVDA zirveden -%50 (2021-22 -%69) Buffer 6b1703d4 SONDAKIKA B, logo. NVDA 5/5. Takvim: aksam_besli 22:20'ye, iv_sira 23:05'e (10-20 dk aralık). Bugün 32 tweet.
+- 22:22 (07.12) HIZLI 22:20: kilit I DEVAM, sonraki 22:35 (trig_015U5mouaQ1rU8jrWupXuRuV). HEMEN yok. TAKVİM aksam_besli: NBIS/TSLA/CRWV/MSFT/tech put + yarın SAIL, NVDA 5/5 olduğu için çıkarıldı, Buffer 6b17073c HABER M, logo bandı. Bugün 33 tweet.
