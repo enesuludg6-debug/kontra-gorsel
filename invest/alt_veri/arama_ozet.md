@@ -838,3 +838,6 @@ ikinci derece: talkmarkets.com
 
 ## 07.12 19:08 NBIS-BALINA (UW get_flow_alerts 07.12, Unusual Whales verisi)
 - NBIS 17.09.2027 90 call, RepeatedHits, 69 işlem, 764 kontrat, prim 2.788.580 $, alış tarafı 2.730.190 $ (%98), OI 187 (hacim/OI 4,1), fiyat 36,5 $, hisse 94,33 $ (kullanım %4,6 altında, paranın içinde, delta 0,71), vade 284 gün. balina_yon: YONLU_ZAYIF (alış tarafı %98, açılış teyitsiz). Başa baş 126,5 $ = +%34. NBIS 6 Ekim'den -%61,6 (UW screener), bugün -%5,6.
+
+## 07.12 20:08 SEKTOR-AKIS (UW get_market_sector_tide 07.12, 17:06 UTC itibarıyla, Unusual Whales verisi)
+- Technology: net call primi -57,7 mn $, net put primi -87,0 mn $ (put'lar alınmaktan çok satılıyor), sektör fiyatı açılıştan 158,32 -> 156,85 (-%0,9). Communication Services: net call +13,7 mn $, net put -0,6 mn $, fiyat 109,84 -> 110,29. Financial Services: net call -10,0 mn $, net put +1,9 mn $ (United Fidelity Bank batışı günü), fiyat ~56,8 -> 56,4. Consumer Cyclical: net call -10,8 mn $, net put -3,1 mn $. Energy: net call -1,36 mn $, net put +0,24 mn $.
