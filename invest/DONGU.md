@@ -401,3 +401,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 21:10 (07.12) NABIZ 21:05: kilit I DEVAM, sonraki 22:05 (trig_01PEy7sN6PUAuqJvvcNv8152). TAKVİM yarin_onizleme: makro sakin (NFIB, dış ticaret), SAIL açılış öncesi %13 beklenen vs %7 geçmiş, SNPS %8 vs %7; Buffer 6b16f5b0 BEKLENTI B, sade_kart bilanco. TAKVİM seri_kavram: beklenen hareket (SAIL örneği) Buffer 6b16f5e0 EGITICI M, SAIL logo. Not: iki tweet 47 sn arayla gitti (5.16'ya göre 10-20 dk olmalıydı). Tarama atlandı (saatlik 2 dolu, 21:20 hızlı tarama kapsar). SAIL 2/5. Bugün 31 tweet.
 - 21:21 (07.12) HIZLI 21:20: kilit I DEVAM, sonraki 21:35 (trig_01RsveAbREbiD8NjY7SeqtTW). HEMEN yok (LLY 30 mlr$ geri alım + temettü %15, ilgi alanı dışı; saat 21 dolu).
 - 21:36 (07.12) HIZLI 21:35: kilit I DEVAM, sonraki 21:50 (trig_01DxwRvG8w1FwM21x88DQnhk). HEMEN yok.
+- 21:51 (07.12) HIZLI 21:50: kilit I DEVAM, sonraki 22:20 (trig_013WYjk3cG5C29YZqhWHCiAJ). HEMEN yok.
