@@ -1,26 +1,5 @@
 [
 {
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "bu hisselerdeki satışın sebebi",
-"rekor": 0,
-"k89": [
-"fiyatlanan",
-"fark"
-],
-"k89_son": "fark",
-"k89_hazir": [],
-"imza": "4p-duz-o-rakam",
-"kalip": "VERI",
-"tur": "VERI",
-"zaman": "30.11 23:09",
-"gun": "30.11",
-"uzunluk": 577,
-"metin": "Bugünkü %6-12'lik yükselişten sonra bile bu dört hisse 52 haftalık aralıklarının en altında duruyor.\n\n$CIFR aralığın %4'ünde, $IREN %6'sında, $CRWV %8'inde, $NBIS %10'unda.\n\n$IREN'in 52 haftalık tepesi 67,84, bugün 14,96. Tepeye dönmek için fiyatın 4,5 katına çıkması gerekiyor.\n\nBu hisselerdeki satışın sebebi borçla büyüyen veri merkezi yatırımlarına dair endişeydi. Fiyatlar aralığın dibinde kaldıkça piyasa bu endişeden henüz vazgeçmemiş demektir. Bence tek günlük yükseliş bunu değiştirmiyor; dönüş için birkaç hafta üst üste yükselip aralığın ortasına yaklaşmaları lazım."
-},
-{
 "jargon": {
 "prim": 2
 },
@@ -1218,5 +1197,25 @@
 "gun": "08.12",
 "uzunluk": 473,
 "metin": "Toparlanma çiplere uğruyor.\n\nSaat 12:10'da \"çiplere uğramazsa kalıcı değil\" demiştim. Açılış öncesi $CRWV %3,6, $NBIS %3,3, $AMD %2,9, $NVDA %2,2, $MU %2,1 yukarıda. Nasdaq ise %0,7. Dün satışın merkezi olan isimler bugün endeksten hızlı dönüyor.\n\n$CRWV, eski $NVDA GPU'larının kiralama fiyatının bir çeyrekte %40 arttığını söyledi. Eski çipe bu fiyat ödeniyorsa kapasite sıkıntısı sürüyor. Risk ise açılış öncesi hacmin ince olması, ilk yarım saat bu artışı taşımayabilir."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "not düştü ama hedefler",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "fiyatlanan",
+"k89_hazir": [],
+"imza": "3p-duz-o-rakam",
+"kalip": "",
+"tur": "UW",
+"zaman": "08.12 15:06",
+"gun": "08.12",
+"uzunluk": 511,
+"metin": "%16, %15, %11.\n\nBaird bu sabah çip ekipman zincirinde üç hisseyi \"tut\"a indirdi ama hedefleri hâlâ fiyatın bu kadar üstünde. Keysight ($KEYS) test cihazı, Cohu ($COHU) çip test makinesi, $AEIS üretim hatlarına güç sistemi yapıyor. Dün aynı kurum $NVDA hedefini de kırpmıştı.\n\nNot düştü ama hedefler fiyatın üstünde kaldı. Yani Baird düşüş beklemiyor, yükseliş payını sınırlı görüyor. $COHU tarafında ayrı bir sinyal var. Opsiyonları son bir yılın neredeyse en pahalı seviyesinde, sert hareket beklentisi yüksek."
 }
 ]
