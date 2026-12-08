@@ -17,5 +17,3 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [CRDO Mart 2027 bilançosu] Enes CRDO incelemesi (Buffer 6b168a37): xAI dışı gelir 2 çeyrek üst üste düşüyor mu + optik gelir 600 mn $ hedefi; 2031 HBK eşiği 7,8 $ (baz 9,4). Sonuç tweeti (kural 66).
 - [11.12 Cuma kapanış] $CHYM haftalık (Buffer 6b169863): 34,5 kırılım testi / haftalık kapanış 33,5 altı mı; sonuç tweeti (Enes onayıyla, TA).
 - [07.12 17:10] Buffer görselli shareNow 2 kez unknown error (CRWV). Sonraki görselli tweette tekrar ederse görselsiz at, durumu Enes'e bildir.
-- [08.12 22:05 nabız] Fed 9 Aralık kararı önizlemesi (artırım %95, 10 yıllık %4,998) 22:xx'te; yarin_onizleme 20:30 kaçtı. SNPS/AVAV bilançoları 00:10/00:20.
-- [08.12 22:05 nabız, HEMEN] Anthropic ($ANT) kullanım politikası: Claude ile yaygın şifrelemeyi (kuantum sonrası dahil) kırma yöntemi geliştirmek yasak (KobeissiLetter, wallstengine, unusual_whales; 3 hesap). 21:xx dolu → 22:05'te ilk tweet; arastir + post-kuantum şifreleme teması (LSCC, Venu_7_). Fed önizlemesi ikinci.

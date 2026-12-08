@@ -954,3 +954,10 @@ ikinci derece: talkmarkets.com
 - Goldman: 17 Aralık bilançosunda 1Ç27 gelir 61,5 mr $, brüt marj %86,4, HBS 38,05 $; Şubat çeyreği gelir 66,7 mr $
 - Karşı: 2 kurum 2 günde hedef fiyat düşürdü (@MentoviaX)
 - MU 08.12 669,14 $ (önceki 678,12, -%1,3); 30 günlük beklenen hareket %16,2
+
+## ANT-SIFRELEME (08.12 22:07; unusual_whales, KobeissiLetter, wallstengine, zerohedge, Polymarket, WatcherGuru, BitcoinMagazine; arastir.py)
+- Anthropic kullanım politikası: Claude ile yaygın şifrelemeyi (kuantum sonrası dahil) kırmaya yönelik yeni/gelişmiş yöntem geliştirmek yasak; siber güvenlik önlemlerinin genişletilmesi
+- Haberi en çok yayan hesaplar kripto odaklı (WatcherGuru 4,9 mn takipçi, AshCrypto, BitcoinMagazine)
+- 08.12 FED-YON ek: karar 9 Aralık 19:00 UTC = 22:00 TSİ; 25 bp artırım 4,00-4,25'e; yeni tahminler (nokta grafiği) aynı gün (marketintellabs); Kasım tarım dışı istihdam -6 bin (beklenti +90 bin), Eylül-Ekim toplam -78 bin revize (tokenpost, 05.12)
+- 08.12 FED-YON ek2: vadeli piyasa toplam ~71 bp sıkılaştırma fiyatlıyor (marketintellabs, 08.12); Ocak'a kadar toplam 50 bp olasılığı %67,6 (phemex, 04.12)
+- 08.12 VIX opsiyonları 30 günlük örtük oynaklık %95,9 (dün %101), IV rank 45,7 (UW OHLC VIX)

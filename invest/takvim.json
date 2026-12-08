@@ -167,8 +167,9 @@
   },
   "seri_analist": {
    "kural": "haftalik 1 21:30",
-   "sonraki": "2026-12-08T21:30",
-   "ne": "SERİ 12 Salı 'Analist ne dedi?': haftanın en çok ses getiren hedef fiyat / not değişikliği (UW get_analyst_ratings), katılıp katılmadığımız tek cümle gerekçeyle; şirket logosu. | U12: get_analyst_ratings büyük kurum değişiklikleri."
+   "sonraki": "2026-12-15T21:30",
+   "ne": "SERİ 12 Salı 'Analist ne dedi?': haftanın en çok ses getiren hedef fiyat / not değişikliği (UW get_analyst_ratings), katılıp katılmadığımız tek cümle gerekçeyle; şirket logosu. | U12: get_analyst_ratings büyük kurum değişiklikleri.",
+   "son": "2026-12-08T22:07"
   },
   "seri_fon": {
    "kural": "haftalik 2 21:30",
@@ -225,9 +226,9 @@
   },
   "aksam_besli": {
    "kural": "haftaici 22:15",
-   "sonraki": "2026-12-08T22:15",
+   "sonraki": "2026-12-09T22:15",
    "ne": "T1 Akşam beşlisi (gunluk-isler 5.20): günün en önemli 5 olayı tek tweet, her olay tek satır, sabit kart.",
-   "son": "2026-12-07T22:21"
+   "son": "2026-12-08T22:07"
   },
   "dusus_kontrol": {
    "kural": "haftaici 23:00",
