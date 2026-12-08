@@ -17,4 +17,3 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [CRDO Mart 2027 bilançosu] Enes CRDO incelemesi (Buffer 6b168a37): xAI dışı gelir 2 çeyrek üst üste düşüyor mu + optik gelir 600 mn $ hedefi; 2031 HBK eşiği 7,8 $ (baz 9,4). Sonuç tweeti (kural 66).
 - [11.12 Cuma kapanış] $CHYM haftalık (Buffer 6b169863): 34,5 kırılım testi / haftalık kapanış 33,5 altı mı; sonuç tweeti (Enes onayıyla, TA).
 - [07.12 17:10] Buffer görselli shareNow 2 kez unknown error (CRWV). Sonraki görselli tweette tekrar ederse görselsiz at, durumu Enes'e bildir.
-- [08.12 18:05 nabız] MRVL aktif elektrik kablosu (AEC) pazarına girdi, CRDO -%3 (wallstengine 17:00 TSİ). 17:xx kotası dolu olduğu için bekliyor; 18:xx'te 18:00/18:15 takvim işleriyle çakışmıyorsa doğrula + yaz (CRDO açık iş satırıyla bağla: xAI dışı gelir riski).

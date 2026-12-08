@@ -2,24 +2,6 @@
 {
 "jargon": {},
 "tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "yine de son 5",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-cerceve",
-"kalip": "C",
-"tur": "VERI-KORELASYON",
-"zaman": "02.12 16:12",
-"gun": "02.12",
-"uzunluk": 365,
-"metin": "Nasdaq ile uzun vadeli tahvil arasındaki 60 günlük korelasyon -0,19'a indi.\n\nEksi korelasyon, hisse düşerken tahvilin yükseldiğini, yani portföyü koruduğunu gösterir. Bir ay önce -0,08'di. Kasım satışında tahvil bu görevi kısmen yaptı.\n\nYine de son 5 yılın en düşüğü -0,30. 10 yıllık faiz %5'in üstündeyken 60/40 portföyde tahvil tek başına yeterli koruma sağlamaz."
-},
-{
-"jargon": {},
-"tarih": [],
 "terim": [
 "açık pozisyon"
 ],
@@ -1222,5 +1204,23 @@
 "gun": "08.12",
 "uzunluk": 598,
 "metin": "$U aylık grafikte 4 yıllık bandın tavanına dayandı.\n\nTemelde dönüş rakamlara yansıdı. 3. çeyrekte gelir %32 arttı, reklam platformu Vector %126 büyüdü. Şirket halka arzdan beri ilk kez GAAP bazında kâr etti, 122 milyon dolar. Serbest nakit akışı 220 milyon dolar. 4. çeyrek için stratejik gelirde %65-67 büyüme bekliyor.\n\n2022'deki çöküş 4. aşamaydı. O günden beri hisse 1. aşamada taban yapıyor, fiyat aylık 9 EMA'nın, 40,47'nin, epey üstünde. Bandın tavanı 53 dolar civarı, eşik orası. Ben burada aylık kapanışla bir kırılım görmek isterim. Gelirse hisse 2. aşamaya, yani yükseliş trendine geçer."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "mrvl yıllardır bu kabloların",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "2p-duz-o-cerceve",
+"kalip": "",
+"tur": "SONDAKIKA",
+"zaman": "08.12 18:07",
+"gun": "08.12",
+"uzunluk": 514,
+"metin": "Marvell ($MRVL), Credo'nun ($CRDO) pazarına kendi kablosuyla girdi.\n\n$MRVL yıllardır bu kabloların içindeki DSP çipini Amphenol, Molex ve TE gibi üreticilere satıyordu. Bugün aktif elektrik kablosunun kendisini satmaya başladı. $CRDO ise kablonun tamamını satıyor, yani iki şirket artık aynı ürünle aynı bulut müşterisinin kapısında. $CRDO %4,4 düşüşle 90,8 dolarda. Ben bundan sonra fiyat savaşına bakarım. $MRVL daha ucuz kablo sunarsa $CRDO'nun marjı daralır, ilk iz bir sonraki bilançodaki brüt marjda görünür."
 }
 ]

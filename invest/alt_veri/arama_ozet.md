@@ -914,3 +914,9 @@ ikinci derece: talkmarkets.com
 - Marvell kendi AI veri merkezi aktif elektrik kablolarını (AEC) satışa çıkardı (wallstengine, 9 AM ET)
 - Marvell daha önce AEC DSP çipini kablo üreticilerine satıyordu: Amphenol, Molex, TE Connectivity (marvell.com 2022); Golden Cable girişimi 9 Aralık 2025
 - CRDO 08.12 seans içi 90,80 $, önceki kapanış 94,99 $ → -%4,4
+
+## NVDA-OI-BIRIKIM (08.12 18:15; UW get_open_interest_changes, curr_date 08.12, işlem günü 07.12)
+- NVDA270219C00145000: OI 18.345 -> 70.247 (+51.902), prim 50,37 mn $, ask %97, OI artış günü 8, çok bacaklı hacim 54.655
+- NVDA270219C00185000: OI 111.998 -> 165.966, prim 11,19 mn $, ask %2 (bid ağırlıklı = satış), çok bacaklı 53.918 -> 145/185 call spread olasılığı
+- NVDA270319C00145000: OI 6.418 -> 49.481 (+43.063), prim 48,31 mn $, ask %95, artış günü 9
+- Hisse 131,02; 145 hisseden %10,7 yukarıda; sonraki bilanço 24.02.2027
