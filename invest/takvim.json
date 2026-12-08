@@ -111,9 +111,9 @@
   },
   "seri_kavram": {
    "kural": "haftaici 21:00",
-   "sonraki": "2026-12-08T21:00",
+   "sonraki": "2026-12-09T21:00",
    "ne": "SERİ 2 '1 dakikada 1 kavram': tek finans kavramı sade dille (VIX, put/call, beklenen hareket, GEX, açığa satış...), 3-4 paragraf, örnekli; kavram listesi alt_veri/kavramlar.md'de, aynısı tekrar etmez. Görsel: konuyla ilgili logo ya da sabit kart.",
-   "son": "2026-12-07T21:07"
+   "son": "2026-12-08T21:07"
   },
   "seri_karanlik": {
    "kural": "haftaici 23:00",
@@ -237,9 +237,9 @@
   },
   "yarin_onizleme": {
    "kural": "gunluk 20:30",
-   "sonraki": "2026-12-08T20:30",
+   "sonraki": "2026-12-09T20:30",
    "ne": "T7 (gunluk-isler 5.12): yarın Fed/TÜFE/ÜFE/istihdam/PCE ya da büyük bilanço varsa tek önizleme tweeti (saat TSİ, beklenti, fiyatlanan hareket; UW get_upcoming_earnings + get_market_events). Yoksa yalnız bitti.",
-   "son": "2026-12-07T21:06"
+   "son": "2026-12-08T21:07"
   },
   "bahis_mpwr_1206": {
    "kural": "tek",

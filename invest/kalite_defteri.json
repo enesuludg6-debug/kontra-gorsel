@@ -3,44 +3,6 @@
 "jargon": {},
 "tarih": [],
 "terim": [],
-"acilis": "iddia",
-"kapanis": "bugün qqq da eşik",
-"rekor": 0,
-"k89": [
-"esik"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-cerceve",
-"kalip": "E",
-"tur": "EGITICI",
-"zaman": "02.12 20:06",
-"gun": "02.12",
-"uzunluk": 386,
-"metin": "Opsiyon piyasasında endeksin hızını belirleyen eşiği her gün izliyorum.\n\nOpsiyon satan kurumlar riski dengelemek için hisse alıp satar. Fiyat eşiğin üstündeyken yükselişte satar, düşüşte alırlar. Hareket küçülür. Eşiğin altında tersini yaparlar, hareket büyür.\n\nBugün $QQQ'da eşik 662,5 $ civarı. Gün içi dip 662 $'da geldi ve alıcı çıktı. Kapanış üstündeyse yarın sakin seans beklerim."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "yeni oyuncu yoksa döngünün",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "3p-duz-k-ticker",
-"kalip": "B",
-"tur": "ENES-HABER",
-"zaman": "02.12 21:07",
-"gun": "02.12",
-"uzunluk": 340,
-"metin": "$SNDK CEO'su: son bir yılda yeni NAND projesi açıklayan yok. Arz sıkıntısına rağmen kimse bu işe girmiyor, teknolojiyi kopyalamak çok zor.\n\nBellekte fiyatı her döngüde yeni kapasite bozar. Kâr artar, herkes fabrika kurar, fiyat çöker.\n\nYeni oyuncu yoksa döngünün bu yarısı kalkıyor. $SNDK'yı bu yüzden klasik bellek hissesi gibi görmüyorum."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
 "acilis": "normal",
 "kapanis": "yöneticilerden açık piyasa alımı",
 "rekor": 0,
@@ -1220,5 +1182,46 @@
 "gun": "08.12",
 "uzunluk": 441,
 "metin": "51 milyon dolar. Teknolojide opsiyon parası iki buçuk saatte bu kadar döndü.\n\nSeansın ilk yarım saatinde call'lara (yükselişe oynayan opsiyon) net 27,3 milyon dolar girmişti.\nŞimdi bu rakam eksi 24 milyon dolar.\nPut'lara (düşüşe oynayan opsiyon) 18,4 milyon dolar net para girdi.\nSektör ETF'i ise açılıştan bu yana %0,25 artıda, yatay.\n\nPara savunmaya geçti, fiyat henüz geçmedi. Dönüş, NVDA iddianamesi haberiyle aynı saatlere denk geliyor."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "bir hacker karanlık ağda",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "2p-duz-o-cerceve",
+"kalip": "",
+"tur": "SONDAKIKA",
+"zaman": "08.12 21:07",
+"gun": "08.12",
+"uzunluk": 487,
+"metin": "JPMorgan ($JPM) sızıntı iddiasına \"kanıt bulmadık\" diye cevap verdi.\n\nBir hacker karanlık ağda 2,7 milyar kayıt, 38 milyon müşteri profili sattığını iddia ediyor. Banka iddiadan haberdar ama doğrulamıyor.\nOpsiyon tarafı yine de korunmaya koştu. Put hacmi 62.128 kontrat, son bir ayın günlük ortalamasının 2,5 katı. Put'a, yani hisse düşerse kazandıran opsiyona dün 11,5 milyon dolar ödenmişti, bugün 28,8 milyon. Hisse %1,7 düşüşle 309 dolarda. İddia boş çıkarsa bu sigorta parası yanar."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [
+"brüt marj",
+"hisse geri alımı"
+],
+"acilis": "iddia",
+"kapanis": "nakit buna yetebilir goldman",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-rakam",
+"kalip": "",
+"tur": "SONDAKIKA",
+"zaman": "08.12 21:07",
+"gun": "08.12",
+"uzunluk": 480,
+"metin": "Micron ($MU) için 125 milyar dolarlık geri alım hesabı geldi.\n\nHesap Melius'un. CHIPS Act desteği yüzünden şirkete hisse geri alımı yasaktı, yasak yarın kalkıyor. Rakam, 830 milyar dolarlık piyasa değerinin %15'i. Mevcut yetki ise 35 milyar dolar (Goldman notu, @carrioresearch). Senaryo için yetkinin 3,6 katına çıkması lazım.\n\nNakit buna yetebilir. Goldman 17 Aralık'ta 61,5 milyar dolar gelir, %86,4 brüt marj bekliyor. İki kurum ise iki günde hedef düşürdü. Hisse 669 dolarda."
 }
 ]

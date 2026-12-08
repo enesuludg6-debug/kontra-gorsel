@@ -441,3 +441,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 08.12 20:20 hızlı tarama: 9 tweet, HEMEN yok; JPM sızıntı iddiasına şirket açıklaması geldi (21:05). Bakiye 1.762.473.
 - 08.12 20:35 hızlı tarama: 6 tweet, HEMEN yok (DOW, PYPL, C alan dışı). yarin_onizleme 21:05'e. Bakiye 1.762.323.
 - 08.12 20:50 hızlı tarama: 8 tweet, HEMEN yok (Citi 4Ç rehberi, hükümet kapanma tarihi 12 Aralık, Kasım işe alım planı); 20:xx dolu. Bakiye 1.762.218. Enes'in araştırma kuralı sorusu cevap bekliyor.
+- 08.12 21:08 NABIZ 21:05: JPM sızıntı (arastir ilk kullanım, @jpmorgan 'kanıt yok') 21:06; MU Melius geri alım (Enes isteği, arastir) 21:24 zamanlı. yarin_onizleme ve seri_kavram 21:xx dolu olduğu için bitti; Fed önizlemesi 22:xx'e. seri_analist 21:30 da sığmaz.
