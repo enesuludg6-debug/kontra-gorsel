@@ -961,3 +961,14 @@ ikinci derece: talkmarkets.com
 - 08.12 FED-YON ek: karar 9 Aralık 19:00 UTC = 22:00 TSİ; 25 bp artırım 4,00-4,25'e; yeni tahminler (nokta grafiği) aynı gün (marketintellabs); Kasım tarım dışı istihdam -6 bin (beklenti +90 bin), Eylül-Ekim toplam -78 bin revize (tokenpost, 05.12)
 - 08.12 FED-YON ek2: vadeli piyasa toplam ~71 bp sıkılaştırma fiyatlıyor (marketintellabs, 08.12); Ocak'a kadar toplam 50 bp olasılığı %67,6 (phemex, 04.12)
 - 08.12 VIX opsiyonları 30 günlük örtük oynaklık %95,9 (dün %101), IV rank 45,7 (UW OHLC VIX)
+
+## BURRY-SIBER (08.12 23:15; wallstengine, amitisinvesting, stocktwits, asktraders, tikr, UW OHLC)
+- 08.12: Burry, $PANW ve $CRWD'de açığa satışta olduğunu söyledi; gerekçe değerleme ve kuantum sonrası şifreleme korkusunun hisseleri şişirmesi (wallstengine, amitisinvesting)
+- 30.11 Substack: 'PANW ve CRWD'yi açığa satmayı planlıyorum, daha iyi giriş bekliyorum' (stocktwits, asktraders)
+- PANW 2025 sonu 184,20 -> 08.12 467,3 = +%153,7 (kendi hesap); CRWD 117,19 (bölünme düzeltmeli) -> 253,79 = +%116,6 (kendi hesap)
+- PANW 08.12 467,3 (önceki 455,14, +%2,7); CRWD 253,79 (önceki 245,47, +%3,4) (UW OHLC)
+- 02.12 itibarıyla ileriye dönük F/K: CRWD 155x (5 yıl ort 108x), PANW 93x (57x) (tikr)
+
+## 08.12 23:15 X-GORUS $PANW
+- kötümser: Burry, değerleme fazla agresif, kuantum sonrası şifreleme korkusu hisseleri şişirdi (@wallstengine, @amitisinvesting)
+- iyimser: NSA şifreleme uyarısı sonrası siber güvenlik harcaması beklentisi; 23,7 mn $ Ocak 2028 450 call alımı (@unusual_whales akışı, kendi 19:07 tweetimiz)
