@@ -274,6 +274,21 @@
    "kural": "tek",
    "sonraki": "2026-12-09T00:20",
    "ne": "AVAV bilanço (kapanış sonrası): drone/savunma; beklenen %11,6 vs geçmiş %10,6; tek rakam tweeti, güçlüyse"
+  },
+  "icerik_11": {
+   "kural": "haftaici 11:00",
+   "sonraki": "2026-12-09T11:00",
+   "ne": "İÇERİK 11 (Enes 08.12 16:03 onay): sabah boşluğu, X taraması YOK, yalnız UW verisi. Sıra: dünkü karanlık havuz bloğu (format 1) / OI teyidi (format 10) / göreceli güç-beta tablosu (günlük 1, UW screener). Kart zorunlu; saatte en çok 2."
+  },
+  "icerik_13": {
+   "kural": "haftaici 13:00",
+   "sonraki": "2026-12-09T13:00",
+   "ne": "İÇERİK 13 (Enes 08.12 onay): UW analist notu (format 9, get_analyst_ratings bugün) ya da yönetici alımı (format 6, get_insider_transactions, yalnız alım). Bizim evrende en olağandışı olan; zayıfsa sıradaki formata geç. Kart zorunlu."
+  },
+  "icerik_15": {
+   "kural": "haftaici 15:00",
+   "sonraki": "2026-12-09T15:00",
+   "ne": "İÇERİK 15 (Enes 08.12 onay): açılış öncesi kısa: premarket en çok hareket eden evren hissesi + nedeni (UW ohlc premarket / haber) ya da sezonsallık/açığa satış (format 7-8). Kart ya da logo."
   }
  }
 }

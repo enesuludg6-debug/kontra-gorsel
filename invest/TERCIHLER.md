@@ -131,3 +131,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 07.12 20:29 ENES: 'türkçe tarama sadece günde 2 kez olsun' -> ekler.py tr() yalnız TSİ 12:xx ve 22:xx ilk turda (son 3 saat, tr_son.txt ile günde slot başına 1); diğer turlarda atlanır. tr_bosluk.py (konu bazlı lang:tr kontrolü) ayrı, değişmedi.
 - 07.12 20:38 ENES: 'bunları yapma' -> ekler.py yanıtlar ve gündem (trends) sorguları tamamen kapatıldı. ekler artık yalnız TR (günde 2) + 12/22 performans/takipçi/öğrenme.
 - 08.12 12:09 ENES: 'snps avav dışında yapma' -> 08.12 bilanço içeriği yalnız SNPS ve AVAV; sail_bilanco takvimden ve açık işlerden kaldırıldı (LULU/GME zaten yok).
+- 08.12 16:03 ENES onay: 11:00, 13:00, 15:00 hafta içi sabit UW içerik işleri (icerik_11/13/15), X taraması yok, kredi artışı ~0.
