@@ -1,71 +1,6 @@
 [
 {
 "jargon": {
-"prim": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "bence fiyat birleşmeyi henüz",
-"rekor": 0,
-"k89": [
-"katalizor",
-"pozisyon",
-"fark"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "6p-duz-u-ticker",
-"kalip": "D",
-"tur": "UZUN",
-"zaman": "30.11 21:26",
-"gun": "30.11",
-"uzunluk": 1529,
-"metin": "$TSLA'da bu hafta dört farklı veri aynı yöne bakıyor. Hepsini tek yerde topladım.\n\nHaber. WSJ'e göre SpaceX ($SPCX) ile $TSLA hisse takasıyla birleşmeyi görüşüyor. İki şirketin toplam değeri 3,4 trilyon dolar civarı: $SPCX 1,8 trilyon, $TSLA 1,6 trilyon dolar civarında. Bu yüzden konuşulan senaryo, $SPCX'in $TSLA'yı kendi hissesiyle alması. Anlaşma yıl sonuna kadar ya da hemen ardından gelebilir. Çözülmemiş tek büyük konu takas oranı. Bir $TSLA hissesine kaç $SPCX hissesi verileceği henüz belli değil.\n\nTahmin piyasası. Polymarket'te \"yıl sonuna kadar resmi duyuru\" sözleşmesi 12 Kasım'da yüzde 29'du. Pazar günkü haberden hemen önce yüzde 35,5'ti, şimdi yüzde 50 civarında. Para koyan kalabalık yarı yarıya diyor ve bu sözleşmede 1,9 milyon dolarlık işlem var. Aynı sözleşmenin 2027 sonu vadesi ise çok daha yüksek.\n\nOpsiyon. Bugün 220 dolarlık Ocak call'larına 5,4 milyon dolar girdi. Kontrat derin içeride, alıcı hisseyi daha az nakitle tutmayı seçmiş. Birleşme duyurusundan önce pozisyon kurmak isteyen büyük bir oyuncunun yapacağı türden bir işlem.\n\nTeknik. Hisse 413 dolarla 20, 50 ve 200 günlük ortalamaların üstünde. Son 20 günün tepesi 417'yi zorluyor. Günlük RSI 61, aşırı alım bölgesinin altında. 52 haftalık zirve 499.\n\nBence fiyat birleşmeyi henüz tam yansıtmıyor. Polymarket yarı yarıya diyor, hisse ise zirvesinin yüzde 17 altında. Belirleyici nokta takas oranı. $TSLA hissedarı yüzde 20 civarı prim bekliyor ve bu hafta Perşembe günü hissedar toplantısı var. Oran bu primin altında gelirse sevinç kısa sürer."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "stok bu kadar azken",
-"rekor": 0,
-"k89": [
-"fiyatlanan",
-"fark"
-],
-"k89_son": "fark",
-"k89_hazir": [],
-"imza": "3p-duz-k-rakam",
-"kalip": "C",
-"tur": "HABER",
-"zaman": "30.11 21:37",
-"gun": "30.11",
-"uzunluk": 399,
-"metin": "$MU bugün yüzde 8 yukarıda.\nArkasında Koreli KB Securities'in bellek notu var.\n\nSamsung ve SK Hynix ($SKHY) bellek stoku 10 günlük ihtiyacın altına inmiş. KB'ye göre gelecek yıl DRAM fiyatları yüzde 40, NAND yüzde 30 civarı artabilir. Sözleşme fiyatları yükselmeye devam ediyor, düşen yalnız anlık piyasa fiyatı.\n\nStok bu kadar azken fiyatı satıcı belirliyor. Bence bu tablo 2027'ye kadar sürebilir."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "kodlama ajanları tek bir",
-"rekor": 0,
-"k89": [
-"fark"
-],
-"k89_son": "fark",
-"k89_hazir": [],
-"imza": "3p-duz-o-rakam",
-"kalip": "D",
-"tur": "HABER",
-"zaman": "30.11 21:45",
-"gun": "30.11",
-"uzunluk": 576,
-"metin": "Alphabet ($GOOGL) bugün yüzde 6 yukarıda. Nedeni tek bir karşılaştırmada.\n\n$GOOGL'un yeni modeli Gemini 4 Neon, standart bir kodlama testinde görevlerin yüzde 12,8'ini çözüyor. Aynı model şirketin kendi ajan platformu Antigravity içinde çalışınca oran yüzde 39'a çıkıyor. Model aynı, üç katlık farkı etrafındaki yazılım yaratıyor.\n\nKodlama ajanları tek bir görev için modeli defalarca çalıştırıyor. $GOOGL bu yükü kendi TPU çiplerinde karşılayabiliyor. Ajan kullanımı arttıkça bu maliyet farkı da büyür. Bence yapay zeka hizmetini en düşük maliyetle sunabilecek şirket $GOOGL."
-},
-{
-"jargon": {
 "fiyatlama": 1
 },
 "tarih": [],
@@ -1229,5 +1164,65 @@
 "gun": "07.12",
 "uzunluk": 419,
 "metin": "Siber güvenlik hisseleri yükselirken opsiyonları da pahalanıyor.\n\nTakip ettiğim 92 hisseye baktım. Opsiyon fiyatını son bir yılla kıyaslayan sıralamada (0-100) üstte $TENB 79, $PANW 74, $QLYS 73, $NET 68 var. Dördü de 6 Ekim'den beri artıda. Hiçbirinin bilançosu Şubat'tan önce değil.\nNormalde opsiyon düşüşte pahalanır. Bu kez yükselen hissede pahalanıyor. Piyasa bu yükselişte sert bir kırılma ihtimaline para ödüyor."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "güzel bir salı olsun",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "1p-duz-k-cerceve",
+"kalip": "",
+"tur": "GUNAYDIN",
+"zaman": "08.12 10:07",
+"gun": "08.12",
+"uzunluk": 39,
+"metin": "Güzel bir salı olsun, herkese günaydın."
+},
+{
+"jargon": {
+"fiyatlama": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "ben en çok sail",
+"rekor": 0,
+"k89": [
+"fiyatlanan"
+],
+"k89_son": "fiyatlanan",
+"k89_hazir": [],
+"imza": "3p-satir-k-cerceve",
+"kalip": "",
+"tur": "OLAYLAR",
+"zaman": "08.12 10:07",
+"gun": "08.12",
+"uzunluk": 295,
+"metin": "Bugünün önemli olayları (TSİ)\n\nAçılıştan önce $SAIL bilançosu\n14:00 ABD küçük işletme güven endeksi\n16:30 ABD dış ticaret dengesi\n17:30 ABD borsaları açılıyor\nKapanıştan sonra $SNPS, $LULU ve $AVAV bilançoları\n\nBen en çok $SAIL'e bakıyorum. Opsiyonlar %13 hareket fiyatlıyor, geçmiş ortalama %7."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "ben 25 i eşik",
+"rekor": 0,
+"k89": [
+"esik"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "",
+"tur": "HABER",
+"zaman": "08.12 10:07",
+"gun": "08.12",
+"uzunluk": 315,
+"metin": "VIX 23,26'ya çıktı, Pazartesi tek günde %7,3 arttı.\n\nBir haftalık artış %5,9. Seviye son bir yılın %87'lik diliminde, yani bir yıl içindeki günlerin çoğunda korku bundan düşüktü. Dün Nasdaq %1,9 düştü, satış çiplerde yoğunlaştı.\n\nBen 25'i eşik olarak izliyorum. Üstünde kalıcı olursa opsiyonla korunmak pahalılaşır."
 }
 ]

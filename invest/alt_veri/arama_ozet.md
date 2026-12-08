@@ -862,3 +862,7 @@ ikinci derece: talkmarkets.com
 - IV rank en yüksek: ORCL 93 (bilanço 14.12), TENB 79, SAIL 79 (bilanço 08.12), NVDA 76, PANW 74, QLYS 73, CIEN 71 (bilanço 10.12), CBRS 69, CLS 68, NET 68.
 - En düşük: BKSY 0, VRNS 2, RDW 11, BE 18, IRDM 19, FLY 24, APP 27.
 - Siber güvenlikte TENB/PANW/QLYS/NET 6 Ekim'den bu yana +%5 ile +%40 arası yükselirken IV rank 68-79 (bilanço yakın değil, Şubat).
+
+## 08.12 10:12 SABAH-BRIF (brif/sabah.py, 08.12 10:08)
+- VIX 23,26 (07.12 kapanış), günlük +%7,3, haftalık +%5,9, 1 yılın %87 dilimi. Nasdaq vadeli 26.699, önceki güne +%1,02. BTC 47.635 $, 7 gün -%20,1. CNN korku-açgözlülük son veri 40 (04.12), güncel veri alınamadı.
+- 07.12 kapanış: QQQ -%1,86, SPY -%1,16 (UW screener).
