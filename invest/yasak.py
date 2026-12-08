@@ -180,6 +180,8 @@ YZ114 += [
     (r"(tepkisine|tepkiye|seyrine) bakaca|(açılışta|kapanışta|yarın|bugün)[^.\n]{0,40}(bakacağım|izleyeceğim|takip edeceğim)", "yapay zeka kapanışı: 'açılışta X'in tepkisine bakacağım' (Enes 08.12)"),
     # Enes 08.12 18:11: "Ben bundan sonra X'e bakarım" da yapay zeka gibi
     (r"\bben\b[^.\n]{0,60}\b(bakarım|bakacağım|bakıyorum|izlerim|izleyeceğim|izliyorum|takip ederim|takip edeceğim|takip ediyorum)\b|benim (ölçütüm|ölçüm|takip ettiğim|izlediğim|baktığım)|(izlenecek|bakılacak) (yer|nokta|şey|seviye)", "yapay zeka kapanışı: 'Ben X'e bakarım/bakıyorum/izliyorum', 'benim ölçütüm', 'izlenecek nokta' (Enes 08.12: benzer ibareler yok)"),
+    # Enes 08.12 21:26: alıntı verme (tırnaklı söz ve @hesap kaynağı yok)
+    (r"(?<![\w.])@[A-Za-z0-9_]{2,}|[\"“](?:[^\s\"”]+[ \t]+){3,}[^\"”\n]*[\"”]", "alıntı/@hesap yok (Enes 08.12 21:26: 'alıntı verme'); kendi sözünle yaz"),
     (r"kendi ölçeğim", "'kendi ölçeğimde' imza tiki (kartın kaynak satırında kalsın)"),
     # 2) borsa gazetesi klişeleri
     (r"yön arayış|soluklan|nefes al(ıyor|dı|ma)|yatay seyir|(satıcılı|alıcılı) seyir|risk iştah|(pozitif|negatif) ayrış|tepki alım|kâr satış(ı|ları) gel|kar satış(ı|ları) gel|güne (yükselişle|düşüşle|başladı|başlad)", "borsa gazetesi klişesi (yön arayışı, soluklanma, risk iştahı, tepki alımı...)"),

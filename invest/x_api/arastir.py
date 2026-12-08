@@ -4,8 +4,8 @@ Opsiyon/balina/GEX/içeriden gibi kendi veri tweetlerinde KULLANILMAZ.
 Kullanım: python3 invest/x_api/arastir.py "<sorgu>" [saat=24]
   sorgu örn: '$NVDA Megaspeed' ya da '(Marvell OR $MRVL) (Credo OR $CRDO) cable'
 Çıktı: en çok etkileşim alan, uzun ve rakamlı tweetler (uzman adayları) + karşı görüş adayları.
-Yazarken: en sağlam 2-3 görüşü kendi sözümüzle, kendi verimizle birleştir; görüş alınan hesabı @ ile kaynak göster;
-en güçlü karşı görüşü de tek cümleyle ver. Kopya yok, 1 alıntı en çok 15 kelime."""
+Yazarken: en sağlam 2-3 görüşü kendi sözümüzle, kendi verimizle birleştir; ALINTI YOK, @ ile hesap/kurum adı verme (Enes 08.12 21:26: 'alıntı verme');
+en güçlü karşı görüşü de tek cümleyle kendi sözümüzle ver. Kopya yok."""
 import json, os, re, sys
 from datetime import datetime, timezone, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
