@@ -423,3 +423,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 16:04 (08.12) ENES onay: icerik_11/13/15 takvime eklendi (09.12'den itibaren).
 - 08.12 16:35 hızlı tarama: 12 tweet, HEMEN yok. Adaylar (ABD Ekim dış ticaret açığı 120,3 mr$, Q3 verimlilik +%4,9 / birim işgücü maliyeti -%2,0, INTU Claude eklentisi) 16:xx ve 17:xx saat kotası dolu olduğu için atılmadı (16:06 NBIS, 16:16 NVDA, 17:00 GEX, 17:12 ADP). Bakiye 1.766.406.
 - 08.12 16:45 kredi: 12/22 performans+ogren bloğu saatteki her turda tekrar çalışıyordu (22:xx'te 4 kez, tur ~1.250 kredi, ogren topla hiç loglanmıyordu). Saatte 1 keze indirildi, ogren loglanıyor.
+- 08.12 16:50 hızlı tarama: 10 tweet, HEMEN yok (AWS/Azure AB DMA geçit bekçisi, IEA veri merkezi enerji; 16:xx ve 17:xx saat kotası dolu). Bakiye 1.766.211.
