@@ -436,3 +436,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 08.12 19:08 NABIZ 19:05: kilit I DEVAM, sonraki 20:05. seri_balina PANW Oca28 450C 23,7 mn$ OI 672->2.508 19:07 (6b182b3a). seri_iceriden GLXY Novogratz 2 mn$ 19:25 zamanlı (6b182b60). JPM sızıntı iddiası 20:05'e (19:xx dolu). balina_yon etiketi atlandı (komut stdin bekleyip asılıyor, 08.12 16:06 gözlem).
 - 08.12 19:20 hızlı tarama: 7 tweet, HEMEN yok; NVDA-Megaspeed iddianamesi 20:05'e öncelikli (19:xx dolu). Bakiye 1.762.848.
 - 08.12 19:35 hızlı tarama: 9 tweet, HEMEN yok; NVDA/SMCI-Megaspeed iddianamesine 2. kaynak geldi (20:05); META Muse Ember 1.1 API -%30 aday. Bakiye 1.762.728.
+- 08.12 19:50 hızlı tarama: 6 tweet, HEMEN yok; NVDA 129 altı + Megaspeed iddianamesi 20:05'e. Bakiye 1.762.578.
