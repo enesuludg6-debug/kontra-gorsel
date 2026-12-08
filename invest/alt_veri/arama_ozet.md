@@ -903,3 +903,9 @@ ikinci derece: talkmarkets.com
 - Yayın her Salı 8:15 ET; mevsimsellikten arındırılmış 4 haftalık hareketli ortalama
 - 08.12 FED-YON: CME FedWatch 25 bp artırım olasılığı %95 (CNBC 08.12; coingabbar 08.12 09:45 UTC %94,9); yön ARTIRIM; toplantı 8-9 Aralık, karar 9 Aralık; 10 yıllık faiz %4,998 (CNBC 08.12)
 - 08.12 Ekim TÜFE aylık %0,4, çekirdek %0,3 (govtschemes.org, 10 Kasım açıklaması); Fed Eylül'de 3,75-4,00'e artırdı (CNBC 08.12)
+
+## U-AYLIK (08.12 16:55; Unity 3Ç 2026 8-K sec.gov, mobilegamer.biz, Zacks; grafik Enes'in aylık ekranı)
+- 3Ç gelir 622 mn $ (+%32), stratejik gelir 597 mn $ (+%59), Vector +%126 yıllık / +%40 çeyreklik
+- GAAP net kâr 122 mn $ (geçen yıl 127 mn $ zarar), halka arzdan beri ilk GAAP kârlı çeyrek; serbest nakit akışı 220 mn $
+- 4Ç rehber stratejik gelir 683-691 mn $, +%65-67
+- Aylık grafik: kapanış 50,45; VWAP 53,03; aylık 9 EMA 40,47; 2022'den beri bant, üst sınır ~53
