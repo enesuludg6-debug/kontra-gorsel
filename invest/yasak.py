@@ -177,7 +177,7 @@ YZ114 += [
     # Enes 08.12 16:17: yapay zeka gibi duruyor
     (r"tablo (iyi|kötü|pek iyi|hiç iyi)? ?(görünmüyor|görünüyor|durmuyor|duruyor)|resim (iyi|kötü) (görünmüyor|görünüyor)|risk (orada|burada|şurada)\b", "yapay zeka kalıbı: 'tablo iyi görünmüyor' / 'risk orada' (Enes 08.12)"),
     # Enes 08.12 16:20: kapanışta "X'e/tepkisine bakacağım/izleyeceğim" yapay zeka gibi
-    (r"(tepkisine|tepkiye|seyrine) bakaca|(açılışta|kapanışta|yarın|bugün)[^.\n]{0,40}(bakacağım|izleyeceğim|takip edeceğim)|\b(izliyorum|bakıyorum)\.?$", "yapay zeka kapanışı: 'açılışta X'in tepkisine bakacağım' / '... izliyorum' (Enes 08.12)"),
+    (r"(tepkisine|tepkiye|seyrine) bakaca|(açılışta|kapanışta|yarın|bugün)[^.\n]{0,40}(bakacağım|izleyeceğim|takip edeceğim)", "yapay zeka kapanışı: 'açılışta X'in tepkisine bakacağım' (Enes 08.12)"),
     (r"kendi ölçeğim", "'kendi ölçeğimde' imza tiki (kartın kaynak satırında kalsın)"),
     # 2) borsa gazetesi klişeleri
     (r"yön arayış|soluklan|nefes al(ıyor|dı|ma)|yatay seyir|(satıcılı|alıcılı) seyir|risk iştah|(pozitif|negatif) ayrış|tepki alım|kâr satış(ı|ları) gel|kar satış(ı|ları) gel|güne (yükselişle|düşüşle|başladı|başlad)", "borsa gazetesi klişesi (yön arayışı, soluklanma, risk iştahı, tepki alımı...)"),
