@@ -936,3 +936,8 @@ ikinci derece: talkmarkets.com
 - ABD Adalet Bakanlığı Çinli elektronik şirketi CEO'su Shuwei "Sam" Shao'yu Megaspeed ve Super Micro bağlantılı 2 kişiyle çalışıp NVDA çiplerini Çin'e kaydırmakla suçladı (wallstengine, unusual_whales)
 - Megaspeed: Singapur merkezli bulut şirketi, NVDA müşterisi; DOJ cezai soruşturma; NVDA Mayıs 2025'te kayıt istendi, Haziran 2025'te "satma" listesine aldı (SCMP)
 - NVDA 08.12 seans içi 129,82 $, gün dibi 128,75; 20 Kasım dibi 124,5 → %4,1 aşağıda (129,82'ye göre), gün dibine göre %3,3
+
+## SEKTOR-TEKNOLOJI (08.12 20:10; UW get_market_sector_tide Technology, 14:30-17:06 UTC)
+- Net call primi seans başında 14:52 UTC zirve +27,27 mn $, 17:06 UTC -24,02 mn $ (fark ~51,3 mn $)
+- Net put primi 17:06 UTC +18,43 mn $
+- Sektör ETF fiyatı 158,30 (açılış) → 158,70 (17:06 UTC), +%0,25
