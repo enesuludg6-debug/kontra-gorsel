@@ -18,3 +18,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [11.12 Cuma kapanış] $CHYM haftalık (Buffer 6b169863): 34,5 kırılım testi / haftalık kapanış 33,5 altı mı; sonuç tweeti (Enes onayıyla, TA).
 - [07.12 17:10] Buffer görselli shareNow 2 kez unknown error (CRWV). Sonraki görselli tweette tekrar ederse görselsiz at, durumu Enes'e bildir.
 - [08.12 21:05 nabız] JPM: bir hacker 2,7 mr kayıt / 38 mn müşteri profili sattığını iddia ediyor (wallstengine, karanlık ağ izleyicileri; DOĞRULANMADI). İkinci kaynak/JPM açıklaması varsa siber güvenlik açısıyla (CRWD/PANW/ZS) yaz; yoksa atma. EK 20:20: JPM açıklama yaptı, X'te karanlık ağda şirket bilgisi sızıntısı iddialarından haberdar olduğunu söyledi (DeItaone). 2 kaynak: iddia + şirket teyidi. 21:05'te yaz.
+- [08.12 21:05 nabız] yarin_onizleme vadesi geçti (20:30, 20:xx dolu): Fed kararı 9 Aralık (artırım %95) önizlemesi 21:xx'te JPM ile birlikte; seri_kavram/seri_analist 21:xx'e sığmazsa bitti + not.
