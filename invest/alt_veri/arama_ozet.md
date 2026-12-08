@@ -880,3 +880,6 @@ ikinci derece: talkmarkets.com
 - @StockSavvyShay 08.12: CRWV, eski NVDA GPU'larında fiyatın çeyreklik ~%40 arttığını söyledi; 2027/28'de sözleşmesi biten 300 bin GPU ~10 mlr $ yıllık gelir fırsatı; CFO "Nvidia ile veri merkezi geri alım garantimiz yok"; nitelikli talep kalan 2027 kapasitesinin 10 katı.
 ## 08.12 14:08 X-GORUS $CRWV
 - İyimser: @StockSavvyShay (eski GPU fiyatı +%40, talep kapasitenin 10 katı). Kötümser/temkinli: dün @StockSavvyShay efektif hisse fiyatı ~36 $, %18 sulanma (07.12 kaydı); @TheTechInvest kısa vadeli sözleşmeler MW başına 40 mn $'a yaklaşıyor (fiyat yüksek, sürdürülebilirlik sorusu).
+
+## 08.12 15:08 ANALIST-BAIRD (UW get_analyst_ratings 08.12 + get_ticker_ohlc premarket, Unusual Whales verisi)
+- Baird 08.12 ~14:55-15:02 TSİ üç not düşürme (tut'a): KEYS (Keysight, test/ölçüm) hedef 340 $, açılış öncesi 293,06 $ (+%16); COHU (Cohu, çip test ekipmanı) hedef 49 $, 42,57 $ (+%15); AEIS (Advanced Energy, çip üretim güç sistemleri) hedef 240 $, 215,70 $ (+%11). Dün Baird NVDA hedefini de düşürmüştü (07.12 tarama). IV rank: COHU 95, AEIS 64, KEYS 59.
