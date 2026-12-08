@@ -869,3 +869,8 @@ ikinci derece: talkmarkets.com
 
 ## 08.12 12:08 VADELI (vadeli_panel.py, 11:55 TSİ)
 - S&P 500 vadeli 7.264,25 +%0,46; Nasdaq 100 26.677,75 +%0,71; Dow 50.598 +%0,23; Russell 2.737,80 +%0,32. Dün QQQ -%1,86 (UW).
+
+## 08.12 13:58 BETA-GG (UW get_stock_screener 07.12 kapanış + 06.10 zirve, Unusual Whales verisi)
+- SPY: 1 ay -%2,13, 3 ay -%6,56, 1 hafta -%1,81, 06.10 zirvesinden -%7,65. Alfa = getiri - beta x SPY getirisi; puan = 0,4x1a + 0,4x3a + 0,2x1h.
+- LSCC beta 3,07 puan 37,8 (1a alfa +39,8, 3a +40,9; gerçek zirveden +%4,0). ANET beta 2,38 puan 14,4 (zirveden -%11,2). PLTR 1,89 / 13,4 (-%7,6). APP 1,40 / 12,7 (zirveden +%39,5). META 1,39 / 10,7. FLY 3,67 / 14,7 (gerçek -%7,5, beta beklentisi ~-%28). NVDA 2,45 / -22,7 (zirveden -%45,3).
+- LSCC açığa satış oranı %5,7 (halka açık hisse), IV rank 64; FLY açığa satış %7,7, IV rank 18 (UW screener 07.12).
