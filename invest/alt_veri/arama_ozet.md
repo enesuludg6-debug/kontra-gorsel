@@ -920,3 +920,12 @@ ikinci derece: talkmarkets.com
 - NVDA270219C00185000: OI 111.998 -> 165.966, prim 11,19 mn $, ask %2 (bid ağırlıklı = satış), çok bacaklı 53.918 -> 145/185 call spread olasılığı
 - NVDA270319C00145000: OI 6.418 -> 49.481 (+43.063), prim 48,31 mn $, ask %95, artış günü 9
 - Hisse 131,02; 145 hisseden %10,7 yukarıda; sonraki bilanço 24.02.2027
+
+## PANW-BALINA (08.12 19:08; UW get_flow_alerts 07.12 + get_open_interest_changes curr_date 08.12)
+- PANW280121C00450000 (Ocak 2028 450 call): 07.12 hacim 1.894, 1.862 ask (%98), prim 23,67 mn $, ort fiyat ~125
+- OI 672 -> 2.508 (+1.836) teyitli yeni pozisyon
+- Alarm sırasında hisse ~453; 08.12 474,62 (+%4,7 civarı); sonraki bilanço 16.02.2027
+## GLXY-ICERIDEN (UW insider, Form 4 07.12)
+- Michael Novogratz (CEO) 07.12 202.000 hisse alım, 9,92 $ (~2,0 mn $), 10b5-1 değil; dolaylı (Galaxy Group Funding ECI U LLC) 1.261.913 -> 1.463.913
+- GLXY 08.12 9,635 $
+- Başa baş (kendi hesap): 450 + ~125 = ~575 $; hisseye göre %21 yukarıda (575/474,62)
