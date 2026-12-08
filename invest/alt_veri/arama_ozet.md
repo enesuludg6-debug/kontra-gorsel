@@ -866,3 +866,6 @@ ikinci derece: talkmarkets.com
 ## 08.12 10:12 SABAH-BRIF (brif/sabah.py, 08.12 10:08)
 - VIX 23,26 (07.12 kapanış), günlük +%7,3, haftalık +%5,9, 1 yılın %87 dilimi. Nasdaq vadeli 26.699, önceki güne +%1,02. BTC 47.635 $, 7 gün -%20,1. CNN korku-açgözlülük son veri 40 (04.12), güncel veri alınamadı.
 - 07.12 kapanış: QQQ -%1,86, SPY -%1,16 (UW screener).
+
+## 08.12 12:08 VADELI (vadeli_panel.py, 11:55 TSİ)
+- S&P 500 vadeli 7.264,25 +%0,46; Nasdaq 100 26.677,75 +%0,71; Dow 50.598 +%0,23; Russell 2.737,80 +%0,32. Dün QQQ -%1,86 (UW).
