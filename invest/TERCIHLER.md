@@ -140,3 +140,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 08.12 20:50 Enes: 'en profesyonel bakış açısını bulan uzmanları araştırıp öyle yaz' → seçenek 1: yalnız büyük haber/bilanço konularında, günde en çok 10 konu (kural 220, x_api/arastir.py, NABIZ 6-C).
 - 08.12 21:26 Enes: 'alıntı verme' → (21:51 DÜZELTME: yalnız alıntı tweet/quote tweet yasak; tırnaklı söz ve @kaynak serbest, yasak.py satırı geri alındı) arastir.py ve NABIZ 6-C güncellendi. Regresyon tabanı yenilendi (03.12 NET ve NVDA CEO alıntılı tweetler). Not: yasak regex'i ilk halinde aşırı geri izleme yaptı, düzeltildi.
 - 08.12 21:51 Enes: 'Alıntı tweet de atmayacağım — bunu yap diğerlerini yapma' → yalnız quote tweet (G1) iptal; tırnak ve @ kaynak kullanılabilir.
+- 08.12 21:53 Enes DÜZELTME: alıntı tweet (G1, günde en az 2) DEVAM; tweet METNİNDE alıntılama yok: tırnaklı söz, @hesap, kaynak hesap adı koyma (yasak.py).
