@@ -931,3 +931,8 @@ ikinci derece: talkmarkets.com
 - Başa baş (kendi hesap): 450 + ~125 = ~575 $; hisseye göre %21 yukarıda (575/474,62)
 - GLXY 9,635 / 9,92 = -%2,9 (kendi hesap)
 - GLXY IV rank 08.12 92,1 (07.12 100), 30 günlük örtük oynaklık %114,7 (UW OHLC)
+
+## NVDA-MEGASPEED (08.12 20:10; wallstengine + unusual_whales 19:xx TSİ, SCMP, UW OHLC)
+- ABD Adalet Bakanlığı Çinli elektronik şirketi CEO'su Shuwei "Sam" Shao'yu Megaspeed ve Super Micro bağlantılı 2 kişiyle çalışıp NVDA çiplerini Çin'e kaydırmakla suçladı (wallstengine, unusual_whales)
+- Megaspeed: Singapur merkezli bulut şirketi, NVDA müşterisi; DOJ cezai soruşturma; NVDA Mayıs 2025'te kayıt istendi, Haziran 2025'te "satma" listesine aldı (SCMP)
+- NVDA 08.12 seans içi 129,82 $, gün dibi 128,75; 20 Kasım dibi 124,5 → %4,1 aşağıda (129,82'ye göre), gün dibine göre %3,3
