@@ -2,48 +2,6 @@
 {
 "jargon": {},
 "tarih": [],
-"terim": [
-"gamma"
-],
-"acilis": "normal",
-"kapanis": "kapanış 27 200 üstünde",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "4p-duz-o-rakam",
-"kalip": "N",
-"tur": "TA",
-"zaman": "02.12 18:53",
-"gun": "02.12",
-"uzunluk": 563,
-"metin": "$NDX sabah çizdiğim 27.200 seviyesini bugün test etti. Gün içi dip 27.205, şu an 27.290 civarında.\n\nKırılan trend çizgisi ilk testte destek olarak çalıştı, alıcı tam o bölgede geldi. Gün içi ufak bir test, tek başına bir şey kanıtlamaz. Ama az da olsa iyi bir gösterge.\n\n$QQQ'da gamma dönüş noktası 662,5'te, endekste yine 27.200 civarı. Fiyat bunun üstünde kaldıkça opsiyon tarafı hareketi büyütmüyor, sönümlüyor.\n\nKapanış 27.200 üstünde gelirse kırılım ilk testi geçmiş olur. Altında kapanış ise sabahki üçüncü senaryoyu, 26.250 testini yeniden gündeme getirir."
-},
-{
-"jargon": {},
-"tarih": [
-"2022"
-],
-"terim": [],
-"acilis": "normal",
-"kapanis": "iren aralık ı 14",
-"rekor": 0,
-"k89": [
-"pozisyon"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "5p-duz-o-rakam",
-"kalip": "D",
-"tur": "ENES-ISTEGI",
-"zaman": "02.12 19:59",
-"gun": "02.12",
-"uzunluk": 631,
-"metin": "$IREN aylık grafikte 14-16 $ bandını korudu.\n\nBu bantta üç seviye üst üste geliyor. 2022 dibinden çekilen yükselen destek çizgisi şu an 16 $ civarından geçiyor. 1 $'dan 77 $'a çıkışın %38,2 geri çekilmesi log ölçekte 14,8 $. 68-77 $ ikili tepesinin ölçülen hedefi de 12-13 $ civarı.\n\nKasım mumu 11,34 $'a kadar sarktı ama 14,89 $'dan kapattı. Alıcı aşağıdaydı.\n\nBen ikinci katman olarak açığa satışa bakıyorum. Halka açık hissenin %21-25'i civarı açıkta. Destek tutarsa bu pozisyonların kapanması yükselişi hızlandırır.\n\n$IREN Aralık'ı 14 $ üstünde kapatırsa dip bölgesi teyit edilir. 14 $ altında aylık kapanış bu senaryoyu bozar."
-},
-{
-"jargon": {},
-"tarih": [],
 "terim": [],
 "acilis": "iddia",
 "kapanis": "bugün qqq da eşik",
@@ -1224,5 +1182,43 @@
 "gun": "08.12",
 "uzunluk": 503,
 "metin": "Galaxy ($GLXY) CEO'su Mike Novogratz kendi hissesinden 2 milyon dolarlık aldı.\n\n7 Aralık'ta 202.000 hisse, ortalama 9,92 dolardan. Alım önceden takvime bağlanmış 10b5-1 programının dışında, kendi kararı. Şirket aracılığıyla tuttuğu pay 1,26 milyondan 1,46 milyon hisseye çıktı.\n\nHisse bugün 9,64 dolarda, alış fiyatının %3 altında. Opsiyon tarafı sert hareket bekliyor. Örtük oynaklık (opsiyonların fiyatladığı beklenen hareket) sıralaması dün 100'dü, bugün 92. CEO, son bir yılın en gergin anında aldı."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "hisse 129 8 dolarda",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "katalizor",
+"k89_hazir": [],
+"imza": "3p-duz-o-cerceve",
+"kalip": "",
+"tur": "SONDAKIKA",
+"zaman": "08.12 20:07",
+"gun": "08.12",
+"uzunluk": 541,
+"metin": "Çip kaçakçılığı iddianamesi Nvidia ($NVDA) satışını derinleştirdi, hisse 129 doları gördü.\n\nABD Adalet Bakanlığı, Çinli bir elektronik şirketinin CEO'su Shuwei Shao'yu suçladı. İddiaya göre Shao, Singapurlu bulut şirketi Megaspeed ve $SMCI bağlantılı iki kişiyle bu çipleri Çin'e kaydırdı. $NVDA, Megaspeed'i Haziran 2025'te \"satış yok\" listesine almıştı. Şirketin kendisi suçlanmıyor, ama Çin kısıtı riski fiyata yeniden giriyor.\n\nHisse 129,8 dolarda, gün dibi 128,75. Öğleden sonra yazdığım 124,5 dolarlık 20 Kasım dibi artık %3,3 aşağıda."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "para savunmaya geçti fiyat",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-satir-k-rakam",
+"kalip": "",
+"tur": "UW",
+"zaman": "08.12 20:07",
+"gun": "08.12",
+"uzunluk": 441,
+"metin": "51 milyon dolar. Teknolojide opsiyon parası iki buçuk saatte bu kadar döndü.\n\nSeansın ilk yarım saatinde call'lara (yükselişe oynayan opsiyon) net 27,3 milyon dolar girmişti.\nŞimdi bu rakam eksi 24 milyon dolar.\nPut'lara (düşüşe oynayan opsiyon) 18,4 milyon dolar net para girdi.\nSektör ETF'i ise açılıştan bu yana %0,25 artıda, yatay.\n\nPara savunmaya geçti, fiyat henüz geçmedi. Dönüş, NVDA iddianamesi haberiyle aynı saatlere denk geliyor."
 }
 ]
