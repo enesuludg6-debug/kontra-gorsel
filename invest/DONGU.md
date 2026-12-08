@@ -416,3 +416,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11:06 (08.12) NABIZ 11:05: kilit I DEVAM, sonraki 12:05 (trig_01GMzuUWjttw5ueSjnCmyqjc). Takvim vadesi yok; 11:xx SEYREK tarama atlandı (206-C).
 - 12:10 (08.12) NABIZ 12:05: kilit I DEVAM, sonraki 13:05 (trig_01TWjmVEUdjUTXnqF2N7DL1R). TAKVİM vadeli: NQ +%0,71, ES +%0,46 (11:55) Buffer 6b17c880 12:10 HABER B, vadeli_panel. Tarama: HEMEN yok; TR 33 tweet (12:xx slotu çalıştı). PERF: en iyi dünkü NVDA-Vance 1.723 görüntülenme, akşam beşlisi 1.190. Takipçi 2.213. Bakiye 1.768.392 (10:10'dan beri -150).
 - 12:12 (08.12) ENES: bugün yalnız SNPS+AVAV bilançosu; sail_bilanco kaldırıldı.
+- 13:07 (08.12) NABIZ 13:05: kilit I DEVAM, sonraki 14:05 (trig_01VrTq325f39iYLwwHXVtMdb). Takvim vadesi yok; 13:xx SEYREK tarama atlandı. NBIS OI teyidi: UW verisi hâlâ 04.12 işlemleri, 16:05'e ertelendi. Enes'e beta düzeltmeli göreceli güç tablosu verildi (YZ: LSCC/ANET/PLTR/META/APP; uzay: FLY/IRDM).
