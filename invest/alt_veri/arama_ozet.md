@@ -874,3 +874,9 @@ ikinci derece: talkmarkets.com
 - SPY: 1 ay -%2,13, 3 ay -%6,56, 1 hafta -%1,81, 06.10 zirvesinden -%7,65. Alfa = getiri - beta x SPY getirisi; puan = 0,4x1a + 0,4x3a + 0,2x1h.
 - LSCC beta 3,07 puan 37,8 (1a alfa +39,8, 3a +40,9; gerçek zirveden +%4,0). ANET beta 2,38 puan 14,4 (zirveden -%11,2). PLTR 1,89 / 13,4 (-%7,6). APP 1,40 / 12,7 (zirveden +%39,5). META 1,39 / 10,7. FLY 3,67 / 14,7 (gerçek -%7,5, beta beklentisi ~-%28). NVDA 2,45 / -22,7 (zirveden -%45,3).
 - LSCC açığa satış oranı %5,7 (halka açık hisse), IV rank 64; FLY açığa satış %7,7, IV rank 18 (UW screener 07.12).
+
+## 08.12 14:08 PREMARKET-CIP + CRWV-GPU-FIYAT
+- @DeItaone 08.12 ~13:00 TSİ: ABD açılış öncesi CRWV +%3,56, NBIS +%3,28, AMD +%2,87, IREN +%2,86, INTC +%2,44, NVDA +%2,16, MU +%2,06, SPCX +%2,03, ORCL +%1,74, META +%1,03; QQQ +%0,68, SPY +%0,45, TSLA -%1,80.
+- @StockSavvyShay 08.12: CRWV, eski NVDA GPU'larında fiyatın çeyreklik ~%40 arttığını söyledi; 2027/28'de sözleşmesi biten 300 bin GPU ~10 mlr $ yıllık gelir fırsatı; CFO "Nvidia ile veri merkezi geri alım garantimiz yok"; nitelikli talep kalan 2027 kapasitesinin 10 katı.
+## 08.12 14:08 X-GORUS $CRWV
+- İyimser: @StockSavvyShay (eski GPU fiyatı +%40, talep kapasitenin 10 katı). Kötümser/temkinli: dün @StockSavvyShay efektif hisse fiyatı ~36 $, %18 sulanma (07.12 kaydı); @TheTechInvest kısa vadeli sözleşmeler MW başına 40 mn $'a yaklaşıyor (fiyat yüksek, sürdürülebilirlik sorusu).
