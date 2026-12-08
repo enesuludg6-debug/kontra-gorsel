@@ -929,3 +929,5 @@ ikinci derece: talkmarkets.com
 - Michael Novogratz (CEO) 07.12 202.000 hisse alım, 9,92 $ (~2,0 mn $), 10b5-1 değil; dolaylı (Galaxy Group Funding ECI U LLC) 1.261.913 -> 1.463.913
 - GLXY 08.12 9,635 $
 - Başa baş (kendi hesap): 450 + ~125 = ~575 $; hisseye göre %21 yukarıda (575/474,62)
+- GLXY 9,635 / 9,92 = -%2,9 (kendi hesap)
+- GLXY IV rank 08.12 92,1 (07.12 100), 30 günlük örtük oynaklık %114,7 (UW OHLC)
