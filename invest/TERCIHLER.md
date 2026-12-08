@@ -137,3 +137,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 08.12 16:20 Enes: 'Ben açılışta X'in tepkisine bakacağım' kapanışı yapay zeka gibi; yasak.py'ye eklendi, ADP tweetinden çıkarıldı.
 - 08.12 18:11 Enes: 'Ben bundan sonra X'e bakarım' yapay zeka gibi; yasak.py'ye 'ben ... bakarım/bakacağım/izlerim/izleyeceğim/takip ederim' kalıbı eklendi. Atılmış MRVL tweeti yeniden atılmadı.
 - 08.12 18:12 Enes: 'buna benzer ibareler kullanmanı istemiyorum' → yasak genişletildi (bakıyorum/izliyorum/benim ölçütüm/izlenecek nokta); regresyon tabanı Enes onayıyla yenilendi (NTSK 03.12 ve Fed 03.12 altın tweetleri bu kalıpları içeriyordu).
+- 08.12 20:50 Enes: 'en profesyonel bakış açısını bulan uzmanları araştırıp öyle yaz' → seçenek 1: yalnız büyük haber/bilanço konularında, günde en çok 10 konu (kural 220, x_api/arastir.py, NABIZ 6-C).

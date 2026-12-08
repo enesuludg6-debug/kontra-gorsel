@@ -15,3 +15,4 @@ Ek kurallar: kitap3/gelistirme.md (G1-G18 + UW U1-U14, Enes 05.12; G4 reddedildi
 8. KAYIT: DONGU.md tek satır, commit + push.
 9. ENES'E: tweet başına mesaj yok; yalnız önemli olay ya da eksik bağlantı. 00:05 nabzı günün 2 satır özetini gönderir.
 Hata: o adımı atla, DONGU'ya yaz, devam et.
+6-C. UZMAN ARAŞTIRMASI (kural 220, Enes 08.12 20:50 seçenek 1): BÜYÜK konuda (son dakika haber, bilanço, büyük şirket olayı) yazmadan önce `python3 invest/x_api/arastir.py "<sorgu>"` (günde en çok 10 konu, konu başı ~300 kredi). En sağlam 2-3 uzman görüşünü kendi sözümüzle + kendi verimizle birleştir, görüş alınan hesabı @ ile kaynak göster, en güçlü karşı görüşü tek cümleyle ver. Veri tweetlerinde (opsiyon, balina, GEX, içeriden, sektör) kullanılmaz.
