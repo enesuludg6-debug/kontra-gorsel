@@ -426,3 +426,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 08.12 16:50 hızlı tarama: 10 tweet, HEMEN yok (AWS/Azure AB DMA geçit bekçisi, IEA veri merkezi enerji; 16:xx ve 17:xx saat kotası dolu). Bakiye 1.766.211.
 - 08.12 16:53 U aylık TA tweeti Enes'in 'hemen at' talimatıyla 16:xx'in 3. tweeti olarak atıldı; GEX 17:10'a, ADP 17:25'e kaydırıldı.
 - 08.12 17:05 nabız: takvim boş, 17:xx kotası dolu (17:10 GEX, 17:25 ADP), tarama kredi tasarrufu için atlandı (hızlı tarama 17:20'de).
+- 08.12 17:20 hızlı tarama: 7 tweet, HEMEN yok; MRVL-CRDO kablo haberi 18:05 nabzına bırakıldı (17:xx dolu). Bakiye 1.763.598.
