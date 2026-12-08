@@ -428,3 +428,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 08.12 17:05 nabız: takvim boş, 17:xx kotası dolu (17:10 GEX, 17:25 ADP), tarama kredi tasarrufu için atlandı (hızlı tarama 17:20'de).
 - 08.12 17:20 hızlı tarama: 7 tweet, HEMEN yok; MRVL-CRDO kablo haberi 18:05 nabzına bırakıldı (17:xx dolu). Bakiye 1.763.598.
 - 08.12 17:35 hızlı tarama: 4 tweet, HEMEN yok (MRVL-CRDO zaten 18:05'e bekliyor; Çin MB Kasım +20 ton altın, 18:xx adayı). Bakiye 1.763.478.
+- 08.12 17:50 hızlı tarama: 10 tweet, HEMEN yok; 18:xx adayları MRVL-CRDO, Çin altın, ALAB Scorpio X 2026 çıkışı 1 mr$ üstü yıllık hız. Bakiye 1.763.403.
