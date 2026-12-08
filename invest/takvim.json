@@ -269,6 +269,16 @@
    "kural": "tek",
    "sonraki": "2026-12-08T14:05",
    "ne": "SAIL bilanço (açılış öncesi): rakam tweeti + 07.12 önizleme karşılaştırması (beklenen %13, son iki tepki -%15/-%11); sade_kart bilanco"
+  },
+  "snps_bilanco": {
+   "kural": "tek",
+   "sonraki": "2026-12-09T00:10",
+   "ne": "SNPS bilanço (kapanış sonrası, gece sessiz istisnası): rakam tweeti + 07.12 önizleme (beklenen %8, geçmiş %7); YZ çip tasarım talebi açısı; sade_kart bilanco"
+  },
+  "avav_bilanco": {
+   "kural": "tek",
+   "sonraki": "2026-12-09T00:20",
+   "ne": "AVAV bilanço (kapanış sonrası): drone/savunma; beklenen %11,6 vs geçmiş %10,6; tek rakam tweeti, güçlüyse"
   }
  }
 }
