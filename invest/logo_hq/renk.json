@@ -410,5 +410,9 @@
  "MPWR": {
   "renk": "#1A4BF5"
  },
- "GDDY": "#111111"
+ "GDDY": "#111111",
+ "AVAV": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ }
 }

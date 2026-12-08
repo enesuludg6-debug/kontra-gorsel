@@ -998,3 +998,18 @@ ikinci derece: talkmarkets.com
 ## 09.12 00:20 X-GORUS $SNPS
 - iyimser: @RealNickMugalli, @LiveSquawk rehber farkı
 - kötümser: 247wallst sıçramayı geri verme geçmişi, GAAP kâr zayıf (@Kalshi_Finance yalnız rakam)
+
+## AVAV-BILANCO (09.12 00:20; SEC 8-K ex99.1/99.2 (birincil), wiseek, panabee, el-fondo, longbridge, defenseworld)
+- Mali 2027 2Ç (31.10.2026 biten): gelir 549,5 mn $ (geçen yıl 472,5, +%16); düzeltilmiş HBK 0,89 $ (geçen yıl 0,44); GAAP HBK 0,25 $
+- Beklenti: gelir ~510 mn $ (longbridge 510, defenseworld 509,79; el-fondo 519,9), HBK 0,42 $ (longbridge 0,42, defenseworld 0,4171; el-fondo 0,40)
+- Sipariş 1,2 mr $, sipariş/fatura oranı 2,2x; fonlanmış birikim rekor 2,0 mr $ (çeyrekte +%35, yıllık +%80) (8-K sunum, wiseek)
+- Otonom Sistemler (AxS) gelir 395,2 mn $ (+%31); düzeltilmiş FAVÖK 80,4 mn $
+- Mali 2027 rehberi yükseltildi: gelir 2,175-2,275 mr $ (orta nokta +50 mn $, panabee), düz. FAVÖK 315-335 mn $, düz. HBK 3,50-3,82 $ (önceki 3,02-3,34, defenseworld/watchlistnews)
+
+## 09.12 00:25 UZMAN-TARAMA $AVAV
+- transkript: 8-K bülten + yatırımcı sunumu (ex99.1/99.2): rekor çeyrek geliri, fonlanmış birikim 2,0 mr $, sipariş/fatura 2,2x, tüm mali 2027 aralıkları yükseltildi
+- manşet: @wallstengine: gelir 549,5 (bkl 510), HBK 0,89 (bkl 0,39), FAVÖK 80,4 (bkl 56,7); mali 2027 gelir 2.175-2.275 (bkl 2,2 mr), HBK 3,50-3,82 (bkl 3,26); brüt marj %27 (bkl %27,6) kaçtı; @WOLF_Financial aynı rakamlar
+- iyimser: @Kaizen_Investor: iki çeyrektir beklenti aşımı, savunma ihaleleri marja yansıyor mu testi; birikim yıllık +%80
+- kötümser: brüt marj beklentinin altında (%27 vs %27,6, @wallstengine); yıllık gelir rehberi orta noktası 2,225 mr $ beklentiyle (2,2) neredeyse aynı; 2. yarı için 1,15-1,25 mr $ gelir gerekiyor (panabee)
+- ikinci derece: AxS (Switchblade/drone) +%31, Pentagon drone bütçesi; SCDE 154,2 mn $ (bkl 137)
+- sınandı: HBK sürprizi bülten ve 2 hesapta aynı (0,89); gelir rehberi artışı küçük (orta nokta +50 mn $, beklentiye göre +%1,1) -> asıl yükseliş HBK rehberinde (orta 3,66 vs 3,26, +%12,3, kendi hesap)
