@@ -1,27 +1,5 @@
 [
 {
-"jargon": {
-"fiyatlama": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "rakiplerle arada birkaç ay",
-"rekor": 0,
-"k89": [
-"fiyatlanan"
-],
-"k89_son": "fiyatlanan",
-"k89_hazir": [],
-"imza": "3p-duz-o-cerceve",
-"kalip": "C",
-"tur": "HABER",
-"zaman": "30.11 22:05",
-"gun": "30.11",
-"uzunluk": 612,
-"metin": "Anthropic ($ANT) sıradaki büyük modelinin eğitimini en az 6 hafta erteledi. Hisse bugün yüzde 11 civarı yukarıda.\n\nCEO Dario Amodei bugünkü yazısında eğitimi Kasım'dan Ocak'a kaydırdıklarını açıkladı. Gerekçe model ağırlıklarının güvenliği ve hizalama kalitesi. Bunu bir güvenlik olayının tetiklemediğini de not etmiş. Gelişmiş bir model artık kendi halefini geliştirmekte kullanılmadan önce 14 gün bekletilecek. Amodei yapay zekanın yapay zekayı geliştirme hızına yasayla sınır konmasını istiyor.\n\nRakiplerle arada birkaç ay olan bir yarışta 6 hafta uzun bir süre. Piyasa ise bugün bunu ceza olarak fiyatlamadı."
-},
-{
 "jargon": {},
 "tarih": [],
 "terim": [],
@@ -1224,5 +1202,23 @@
 "gun": "08.12",
 "uzunluk": 315,
 "metin": "VIX 23,26'ya çıktı, Pazartesi tek günde %7,3 arttı.\n\nBir haftalık artış %5,9. Seviye son bir yılın %87'lik diliminde, yani bir yıl içindeki günlerin çoğunda korku bundan düşüktü. Dün Nasdaq %1,9 düştü, satış çiplerde yoğunlaştı.\n\nBen 25'i eşik olarak izliyorum. Üstünde kalıcı olursa opsiyonla korunmak pahalılaşır."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "dünkü satışın merkezi çiplerdi",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-cerceve",
+"kalip": "",
+"tur": "HABER",
+"zaman": "08.12 12:06",
+"gun": "08.12",
+"uzunluk": 284,
+"metin": "Dünkü satıştan sonra vadeliler toparlanıyor.\n\nNasdaq 100 vadelisi %0,71, S&P 500 vadelisi %0,46 yukarıda. Dün Nasdaq %1,9 düştü, bugünkü artış bunun yarısını bile geri almıyor. Henüz küçük.\n\nDünkü satışın merkezi çiplerdi. Ben toparlanma çiplere uğramazsa bu artışı kalıcı görmüyorum."
 }
 ]
