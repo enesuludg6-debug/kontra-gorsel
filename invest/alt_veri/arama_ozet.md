@@ -890,3 +890,10 @@ ikinci derece: talkmarkets.com
 
 ## 08.12 16:10 NBIS-OI-TEYIT (UW get_open_interest_changes, curr_date 08.12, Unusual Whales verisi)
 - NBIS 17.09.2027 90 call: OI 187 -> 868 (+681), 07.12 hacim 775, %97 ask (749/775), toplam prim 2.829.565 $, ort. fiyat 36,51 $. Hacmin ~%88'i yeni açık pozisyon. 3 gündür OI artışı. Açılış öncesi NBIS +%3,3 (DeItaone).
+
+## NVDA-HACIM (08.12 16:15, Alpha Vantage günlük OHLCV + UW kapanışlar)
+- 6 Ekim zirve kapanış 239,24; 7 Aralık kapanış 130,87; 20 Kasım dip 124,5 (low), kapanış 125,53
+- Zirveden beri (07.10-07.12) 31 düşüş günü toplam 7,87 mr adet (ort 254 mn), 12 yükseliş günü 2,54 mr adet (ort 212 mn)
+- 27 Kas-1 Ara 3 yükseliş günü hacim 186/283/233 mn, ort 234 mn; 4 Ara 346 mn, 7 Ara 327 mn, ort 336 mn
+- OBV (3 Ağu=0) 20 Kas -4,03 mr, 7 Ara -4,44 mr
+- EMA20 157,7; EMA50 180,5; SMA200 201,5; premarket 08.12 132,56

@@ -1,26 +1,6 @@
 [
 {
 "jargon": {
-"prim": 2
-},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "hisse tarafında korku endeksi",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "2p-duz-k-cerceve",
-"kalip": "",
-"tur": "VERI-KREDI",
-"zaman": "02.12 12:19",
-"gun": "02.12",
-"uzunluk": 239,
-"metin": "Yüksek getirili tahvil primi geçen haftaki %3,77 zirvesinden %3,60'a indi.\n\nHisse tarafında korku endeksi dipten toparlanırken kredi piyasası da sakinleşiyor. Prim %4'ün altında kaldıkça hisselerdeki satış krediye sıçramış bir stres değil."
-},
-{
-"jargon": {
 "izleme kapanışı": 1
 },
 "tarih": [],
@@ -1217,5 +1197,25 @@
 "gun": "08.12",
 "uzunluk": 511,
 "metin": "%16, %15, %11.\n\nBaird bu sabah çip ekipman zincirinde üç hisseyi \"tut\"a indirdi ama hedefleri hâlâ fiyatın bu kadar üstünde. Keysight ($KEYS) test cihazı, Cohu ($COHU) çip test makinesi, $AEIS üretim hatlarına güç sistemi yapıyor. Dün aynı kurum $NVDA hedefini de kırpmıştı.\n\nNot düştü ama hedefler fiyatın üstünde kaldı. Yani Baird düşüş beklemiyor, yükseliş payını sınırlı görüyor. $COHU tarafında ayrı bir sinyal var. Opsiyonları son bir yılın neredeyse en pahalı seviyesinde, sert hareket beklentisi yüksek."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [
+"açık pozisyon"
+],
+"acilis": "normal",
+"kapanis": "hisse açılış öncesi 3",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-k-rakam",
+"kalip": "",
+"tur": "AKIS",
+"zaman": "08.12 16:06",
+"gun": "08.12",
+"uzunluk": 423,
+"metin": "Dün $NBIS'te 2,8 milyon dolarlık call alımı için \"yeni pozisyon mu, yarın netleşir\" demiştim. Netleşti.\n\nKontratta açık pozisyon 187'den 868'e çıktı. Dün alınan 775 kontratın yaklaşık 681'i yeni pozisyon olarak kayda geçti, yani %88'i. Alıcı kapatmadı, açtı. Eylül 2027 vadeli 90 call, başa baş 126,5 dolar.\n\nHisse açılış öncesi %3,3 yukarıda. Vadeye 284 gün var, benim ölçütüm fiyatın 126,5'e ne kadar zamanda yaklaşacağı."
 }
 ]
