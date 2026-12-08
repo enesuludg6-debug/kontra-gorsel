@@ -883,3 +883,7 @@ ikinci derece: talkmarkets.com
 
 ## 08.12 15:08 ANALIST-BAIRD (UW get_analyst_ratings 08.12 + get_ticker_ohlc premarket, Unusual Whales verisi)
 - Baird 08.12 ~14:55-15:02 TSİ üç not düşürme (tut'a): KEYS (Keysight, test/ölçüm) hedef 340 $, açılış öncesi 293,06 $ (+%16); COHU (Cohu, çip test ekipmanı) hedef 49 $, 42,57 $ (+%15); AEIS (Advanced Energy, çip üretim güç sistemleri) hedef 240 $, 215,70 $ (+%11). Dün Baird NVDA hedefini de düşürmüştü (07.12 tarama). IV rank: COHU 95, AEIS 64, KEYS 59.
+
+## 08.12 16:08 GEX (UW get_gex_levels source=oi, 07.12 21:15 UTC hesap, Unusual Whales verisi)
+- QQQ: gamma flip 651,0, gamma mıknatısı 645, call duvarı 680, put duvarı 549,78. QQQ 07.12 kapanış ~642,2 (UW screener), 08.12 açılış öncesi +%0,7 (~646).
+- SPY: gamma flip 730,97, mıknatıs 720, call duvarı 775, put duvarı 629. SPY 07.12 ~719,6.
