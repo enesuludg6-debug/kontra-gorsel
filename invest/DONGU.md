@@ -445,3 +445,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 08.12 21:20 hızlı tarama: 14 tweet, HEMEN $ANT şifreleme yasağı (3 hesap) ama 21:xx dolu → 22:05. Bakiye kaydı tara.py'de.
 - 08.12 21:50 hızlı tarama: 4 tweet, HEMEN yok; NVDA iddianamesi 2,5 mr$ ayrıntısı (DeItaone), NVDA 5/5 dolu. Bakiye 1.761.588.
 - 08.12 22:08 NABIZ 22:05: ANT şifreleme yasağı alıntı tweet 22:06 (bugünkü 1. alıntı; G1 en az 2 → yarın sabah öncelik), Fed önizlemesi 22:25 zamanlı. seri_analist ve aksam_besli 22:xx dolu → bitti. 23:00 kapanış/dusus/karanlik/tide 23:xx'te.
+- 08.12 22:16 Enes: oturum I tamamen duruyor, yeni sohbet devralacak (DEVRAL.md). I'nin bekleyen 22:20 hızlı tarama ve 23:05 nabız görevleri kilit/talimat gereği iş yapmayacak. Buffer'da zamanlı: Fed önizleme 22:25 (6b185556). Gece: SNPS 00:10, AVAV 00:20 bilançoları yeni sohbete.
