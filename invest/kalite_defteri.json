@@ -3,27 +3,6 @@
 "jargon": {},
 "tarih": [],
 "terim": [],
-"acilis": "normal",
-"kapanis": "temel tarafta bir not",
-"rekor": 0,
-"k89": [
-"katalizor",
-"esik"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "5p-satir-o-rakam",
-"kalip": "TEKNIK",
-"tur": "TA-STIL",
-"zaman": "30.11 22:39",
-"gun": "30.11",
-"uzunluk": 655,
-"metin": "$COHR iki günde %23 yükseldi ve şu an Kasım'ın tavanına dayandı.\n\nGrafikte gördüğüm:\n- 5 Kasım dibi 160, 25 Kasım dibi 175. İkinci satış dalgası fiyatı ilk dibe kadar indiremedi.\n- 241-247 arası Kasım'da üç kez satış gelen bölge. Bugünkü tepe 247.\n- 50 günlük ortalama 249 civarında, bu bölgenin hemen üstünde.\n\nBenim eşiğim 249 üstünde günlük kapanış. Gelirse sıradaki direnç 263 civarındaki 200 günlük üssel ortalama, ardından Ekim'de aşağı kırıldığı 288-290.\n\nGelmezse ilk destek bugün açılan 230-232 boşluğu, altında 207-210.\n\nTemel tarafta bir not: CEO Kasım'da 199 dolar civarından hisse aldı. Fiyat şu an onun alım seviyesinin yaklaşık %20 üstünde."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
 "acilis": "iddia",
 "kapanis": "bence bu bir dip",
 "rekor": 0,
@@ -1220,5 +1199,26 @@
 "gun": "08.12",
 "uzunluk": 284,
 "metin": "Dünkü satıştan sonra vadeliler toparlanıyor.\n\nNasdaq 100 vadelisi %0,71, S&P 500 vadelisi %0,46 yukarıda. Dün Nasdaq %1,9 düştü, bugünkü artış bunun yarısını bile geri almıyor. Henüz küçük.\n\nDünkü satışın merkezi çiplerdi. Ben toparlanma çiplere uğramazsa bu artışı kalıcı görmüyorum."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "nvda ise betaya göre",
+"rekor": 0,
+"k89": [
+"katalizor",
+"pozisyon"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-cerceve",
+"kalip": "",
+"tur": "UW",
+"zaman": "08.12 13:57",
+"gun": "08.12",
+"uzunluk": 584,
+"metin": "Endeks düşerken asıl güçlü hisseyi bulmak için betaya bakmak gerekiyor.\n\nBeta, hissenin piyasaya göre ne kadar sert oynadığını gösterir. Ben 6 Ekim'den beri her yapay zekâ hissesinin getirisinden betasına göre beklenen düşüşü çıkardım. Bu dönemde S&P 500 %7,7 düştü. Betası 3 olan $LSCC ise %4 yukarıda, kalan fark 27 puan. Açığa satış oranı da yalnız %5,7, yani düşüşe oynayan az. Arkasında $ANET, $PLTR, $APP ve $META var.\n\n$NVDA ise betaya göre de 27 puan geride. Riski de söyleyeyim. Beta geçmişe bakar. 3'ün üstündeki betalar düşen piyasada hisseyi olduğundan güçlü gösterebilir."
 }
 ]
