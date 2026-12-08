@@ -36,6 +36,7 @@ def topla(sayfa=5):
                 rt=t.get('retweetCount') or 0, alinti=t.get('quoteCount') or 0, yer_imi=t.get('bookmarkCount') or 0,
                 medya=(m[0].get('type') if m else 'yok'), alintili=bool(t.get('isQuote')), olcum=datetime.now(TSI).isoformat(timespec='minutes'))
             eski[t['id']] = r; n += 1
+        open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'x_api', 'kredi_log.txt'), 'a').write(f"{datetime.now(TSI).astimezone().isoformat()} ogren_topla {len(tw)} ~{max(len(tw), 1) * 15} kredi\n")   # 08.12: eskiden loglanmıyordu
         if not d.get('has_next_page') or not d.get('next_cursor'): break
         cur = d['next_cursor']
     with open(VERI, 'w') as f:

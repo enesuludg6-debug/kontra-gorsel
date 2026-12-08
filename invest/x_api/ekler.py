@@ -75,8 +75,10 @@ if __name__ == '__main__':
         if h in (12, 22) and (not os.path.exists(_tr_d) or open(_tr_d).read().strip() != _anahtar):
             tr(3); open(_tr_d, 'w').write(_anahtar)
         else: print('TR tarama atlandı (Enes 07.12: günde 2 kez, 12:xx ve 22:xx)')   # TSİ (05.12 düzeltme: eskiden UTC'ye bakıyordu, 15:00/01:00'de çalışıyordu)
-        if h in (12, 22) or not os.path.exists(f'{D}/performans.json'):
-            performans(); takipci()
+        # 08.12 düzeltme: blok saatte yalnız 1 kez (eskiden 12:xx/22:xx'teki her turda tekrar çalışıyordu, tur başına ~1.250 kredi)
+        _pf_d = f'{D}/perf_son.txt'
+        if (h in (12, 22) and (not os.path.exists(_pf_d) or open(_pf_d).read().strip() != _anahtar)) or not os.path.exists(f'{D}/performans.json'):
+            open(_pf_d, 'w').write(_anahtar); performans(); takipci()
             import subprocess, sys as _s   # Enes 05.12 12:49: öğrenme modülü (ogren.py) her 12:00 ve 22:00
             subprocess.run([_s.executable, os.path.join(os.path.dirname(D), 'ogren.py'), 'topla', '3'])
             subprocess.run([_s.executable, os.path.join(os.path.dirname(D), 'ogren.py'), 'analiz'])

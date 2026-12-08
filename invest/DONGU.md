@@ -422,3 +422,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 15:08 (08.12) NABIZ 15:05: kilit I DEVAM, sonraki 16:05 (trig_01DjrJGfCRmPV8hhFzcyASNZ). Takvim boş, 15:xx SEYREK; boşluk doldurma: UW analist (format 9) Baird KEYS/COHU/AEIS not düşürme, hedefler fiyatın +%16/+%15/+%11 üstü, Buffer 6b17f2d9 UW M, sade_kart (KEYS logosu X profilinden logo_orj'a eklendi). Bugün 9 tweet.
 - 16:04 (08.12) ENES onay: icerik_11/13/15 takvime eklendi (09.12'den itibaren).
 - 08.12 16:35 hızlı tarama: 12 tweet, HEMEN yok. Adaylar (ABD Ekim dış ticaret açığı 120,3 mr$, Q3 verimlilik +%4,9 / birim işgücü maliyeti -%2,0, INTU Claude eklentisi) 16:xx ve 17:xx saat kotası dolu olduğu için atılmadı (16:06 NBIS, 16:16 NVDA, 17:00 GEX, 17:12 ADP). Bakiye 1.766.406.
+- 08.12 16:45 kredi: 12/22 performans+ogren bloğu saatteki her turda tekrar çalışıyordu (22:xx'te 4 kez, tur ~1.250 kredi, ogren topla hiç loglanmıyordu). Saatte 1 keze indirildi, ogren loglanıyor.
