@@ -909,3 +909,8 @@ ikinci derece: talkmarkets.com
 - GAAP net kâr 122 mn $ (geçen yıl 127 mn $ zarar), halka arzdan beri ilk GAAP kârlı çeyrek; serbest nakit akışı 220 mn $
 - 4Ç rehber stratejik gelir 683-691 mn $, +%65-67
 - Aylık grafik: kapanış 50,45; VWAP 53,03; aylık 9 EMA 40,47; 2022'den beri bant, üst sınır ~53
+
+## MRVL-CRDO-AEC (08.12 18:10; wallstengine 17:00 TSİ, UW OHLC, marvell.com basın arşivi)
+- Marvell kendi AI veri merkezi aktif elektrik kablolarını (AEC) satışa çıkardı (wallstengine, 9 AM ET)
+- Marvell daha önce AEC DSP çipini kablo üreticilerine satıyordu: Amphenol, Molex, TE Connectivity (marvell.com 2022); Golden Cable girişimi 9 Aralık 2025
+- CRDO 08.12 seans içi 90,80 $, önceki kapanış 94,99 $ → -%4,4
