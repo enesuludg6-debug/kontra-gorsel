@@ -135,3 +135,5 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 08.12 16:16 Enes: TA görseli gerçek veriyle birebir olmalı (göstergeler veriden hesaplanır, uydurma çizgi yok); NVDA hacim tweeti onayıyla atıldı.
 - 08.12 16:17 Enes: 'tablo iyi görünmüyor', 'risk orada' gibi ifadeler yapay zeka gibi; yasak.py'ye eklendi. NVDA tweeti yeniden atılmayacak.
 - 08.12 16:20 Enes: 'Ben açılışta X'in tepkisine bakacağım' kapanışı yapay zeka gibi; yasak.py'ye eklendi, ADP tweetinden çıkarıldı.
+- 08.12 18:11 Enes: 'Ben bundan sonra X'e bakarım' yapay zeka gibi; yasak.py'ye 'ben ... bakarım/bakacağım/izlerim/izleyeceğim/takip ederim' kalıbı eklendi. Atılmış MRVL tweeti yeniden atılmadı.
+- 08.12 18:12 Enes: 'buna benzer ibareler kullanmanı istemiyorum' → yasak genişletildi (bakıyorum/izliyorum/benim ölçütüm/izlenecek nokta); regresyon tabanı Enes onayıyla yenilendi (NTSK 03.12 ve Fed 03.12 altın tweetleri bu kalıpları içeriyordu).
