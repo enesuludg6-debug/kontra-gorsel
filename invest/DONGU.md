@@ -430,3 +430,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 08.12 17:35 hızlı tarama: 4 tweet, HEMEN yok (MRVL-CRDO zaten 18:05'e bekliyor; Çin MB Kasım +20 ton altın, 18:xx adayı). Bakiye 1.763.478.
 - 08.12 17:50 hızlı tarama: 10 tweet, HEMEN yok; 18:xx adayları MRVL-CRDO, Çin altın, ALAB Scorpio X 2026 çıkışı 1 mr$ üstü yıllık hız. Bakiye 1.763.403.
 - 08.12 18:10 NABIZ 18:05: kilit I DEVAM, sonraki 19:05. MRVL-CRDO AEC tweeti 18:07 (logo, 6b181d1d). oi_birikim: NVDA Şubat27 145C OI +51.902, 50,4 mn$ %97 ask, 185C satış ile spread; Mart 145C +43.063 → 18:24 zamanlı (6b181dc6). Buffer 2 kez Bad Gateway, liste ile kontrol edildi, çift gönderim yok. acilis_notu: portföy değişikliği yok, kısa not Enes'e. NVDA bugün 4/5.
+- 08.12 18:20 hızlı tarama: 11 tweet, HEMEN yok (MANU Suudi teklifi, GRND, Evercore M&A; alan dışı); 18:xx dolu. Bakiye 1.763.238.
