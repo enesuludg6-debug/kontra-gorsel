@@ -887,3 +887,6 @@ ikinci derece: talkmarkets.com
 ## 08.12 16:08 GEX (UW get_gex_levels source=oi, 07.12 21:15 UTC hesap, Unusual Whales verisi)
 - QQQ: gamma flip 651,0, gamma mıknatısı 645, call duvarı 680, put duvarı 549,78. QQQ 07.12 kapanış ~642,2 (UW screener), 08.12 açılış öncesi +%0,7 (~646).
 - SPY: gamma flip 730,97, mıknatıs 720, call duvarı 775, put duvarı 629. SPY 07.12 ~719,6.
+
+## 08.12 16:10 NBIS-OI-TEYIT (UW get_open_interest_changes, curr_date 08.12, Unusual Whales verisi)
+- NBIS 17.09.2027 90 call: OI 187 -> 868 (+681), 07.12 hacim 775, %97 ask (749/775), toplam prim 2.829.565 $, ort. fiyat 36,51 $. Hacmin ~%88'i yeni açık pozisyon. 3 gündür OI artışı. Açılış öncesi NBIS +%3,3 (DeItaone).
