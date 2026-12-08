@@ -3,26 +3,6 @@
 "jargon": {},
 "tarih": [],
 "terim": [],
-"acilis": "iddia",
-"kapanis": "bence bu bir dip",
-"rekor": 0,
-"k89": [
-"fark"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "4p-duz-o-cerceve",
-"kalip": "VERI",
-"tur": "HABER",
-"zaman": "30.11 23:09",
-"gun": "30.11",
-"uzunluk": 485,
-"metin": "Bugün yapay zeka altyapısında para en çok düşenlere gitti.\n\n$CIFR %11,6, $IREN %10 yukarıda. İkisi de yılbaşından beri %58-61 aşağıdaydı. $CRWV %8, $NBIS %6. Optik tarafında $COHR %8,4, $LITE %6,7.\n\nAynı saatlerde $NVDA yatay, $MSFT %1 ekside.\n\nBence bu bir dip alımı. Satış en sert neocloud ve eski madencilerde olmuştu, geri dönüş de en sert orada geliyor. Devamı için $NVDA'nın da yükselişe katılması lazım. O yatay kaldıkça bu hareket kalıcı bir dönüşten çok kısa vadeli bir tepki."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
 "acilis": "normal",
 "kapanis": "bu hisselerdeki satışın sebebi",
 "rekor": 0,
@@ -1220,5 +1200,23 @@
 "gun": "08.12",
 "uzunluk": 584,
 "metin": "Endeks düşerken asıl güçlü hisseyi bulmak için betaya bakmak gerekiyor.\n\nBeta, hissenin piyasaya göre ne kadar sert oynadığını gösterir. Ben 6 Ekim'den beri her yapay zekâ hissesinin getirisinden betasına göre beklenen düşüşü çıkardım. Bu dönemde S&P 500 %7,7 düştü. Betası 3 olan $LSCC ise %4 yukarıda, kalan fark 27 puan. Açığa satış oranı da yalnız %5,7, yani düşüşe oynayan az. Arkasında $ANET, $PLTR, $APP ve $META var.\n\n$NVDA ise betaya göre de 27 puan geride. Riski de söyleyeyim. Beta geçmişe bakar. 3'ün üstündeki betalar düşen piyasada hisseyi olduğundan güçlü gösterebilir."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "crwv eski nvda gpu",
+"rekor": 0,
+"k89": [],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-cerceve",
+"kalip": "",
+"tur": "SONDAKIKA",
+"zaman": "08.12 14:06",
+"gun": "08.12",
+"uzunluk": 473,
+"metin": "Toparlanma çiplere uğruyor.\n\nSaat 12:10'da \"çiplere uğramazsa kalıcı değil\" demiştim. Açılış öncesi $CRWV %3,6, $NBIS %3,3, $AMD %2,9, $NVDA %2,2, $MU %2,1 yukarıda. Nasdaq ise %0,7. Dün satışın merkezi olan isimler bugün endeksten hızlı dönüyor.\n\n$CRWV, eski $NVDA GPU'larının kiralama fiyatının bir çeyrekte %40 arttığını söyledi. Eski çipe bu fiyat ödeniyorsa kapasite sıkıntısı sürüyor. Risk ise açılış öncesi hacmin ince olması, ilk yarım saat bu artışı taşımayabilir."
 }
 ]
