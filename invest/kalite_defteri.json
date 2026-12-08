@@ -2,26 +2,6 @@
 {
 "jargon": {},
 "tarih": [],
-"terim": [
-"faaliyet marjı"
-],
-"acilis": "normal",
-"kapanis": "her helios rafı düşük",
-"rekor": 0,
-"k89": [],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "4p-duz-u-ticker",
-"kalip": "J",
-"tur": "ENES-HABER",
-"zaman": "02.12 15:03",
-"gun": "02.12",
-"uzunluk": 765,
-"metin": "$AMD ve $HPE ortaklığı büyüyor. $HPE, $AMD'nin 72 GPU'lu Helios raflarını ilk satan şirketlerden biri oluyor. Sadece işlemcili Helion rafı da 2027'nin ikinci çeyreğinde geliyor.\n\nGözden kaçan kısım Juniper. Helios rafında GPU'ları birbirine bağlayan anahtarlar $HPE'nin Juniper ağ ürünleri.\n\nBu önemli çünkü $HPE'de ağ işi sunucudan çok daha kârlı. Juniper'ın katıldığı ilk çeyrekte sunucu faaliyet marjı %6,4, ağ marjı %20,8'di. Şirket 2027 için ağ tarafında %20'lerin ortası ile üstü arasında marj hedefliyor.\n\nHer Helios rafı düşük marjlı sunucu gelirinin yanında yüksek marjlı ağ geliri de getiriyor. İlk büyük sipariş Eylül'de geldi, Vultr 1,2 milyar dolarlık Helios rafı aldı. Raf sayısı arttıkça ağın kâra katkısının sunucudan hızlı büyüyeceğini düşünüyorum."
-},
-{
-"jargon": {},
-"tarih": [],
 "terim": [],
 "acilis": "iddia",
 "kapanis": "yine de son 5",
@@ -1218,5 +1198,29 @@
 "gun": "08.12",
 "uzunluk": 507,
 "metin": "ABD'de özel sektörün işe alım hızı yarıdan fazla düştü.\n\nADP'nin haftalık verisine göre 21 Kasım'a kadarki dört haftada şirketler haftada ortalama 9 bin kişi işe aldı. Önceki dönemde bu sayı 21 bindi. Dört haftanın toplamı 36 bin kişi ediyor.\n\nVeri Fed toplantısının ilk gününe denk geldi. Vadeli piyasa yarın 25 baz puanlık artırıma %95 olasılık veriyor. İstihdam zayıflarken artırım fiyatlaması bu kadar yüksek kalırsa hisse tarafındaki baskı da sürer. Ben açılışta tahvil faizlerinin tepkisine bakacağım."
+},
+{
+"jargon": {},
+"tarih": [
+"2022"
+],
+"terim": [
+"serbest nakit akışı"
+],
+"acilis": "normal",
+"kapanis": "2022 deki çöküş 4",
+"rekor": 1,
+"k89": [
+"esik"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-rakam",
+"kalip": "",
+"tur": "TEKNIK",
+"zaman": "08.12 16:53",
+"gun": "08.12",
+"uzunluk": 598,
+"metin": "$U aylık grafikte 4 yıllık bandın tavanına dayandı.\n\nTemelde dönüş rakamlara yansıdı. 3. çeyrekte gelir %32 arttı, reklam platformu Vector %126 büyüdü. Şirket halka arzdan beri ilk kez GAAP bazında kâr etti, 122 milyon dolar. Serbest nakit akışı 220 milyon dolar. 4. çeyrek için stratejik gelirde %65-67 büyüme bekliyor.\n\n2022'deki çöküş 4. aşamaydı. O günden beri hisse 1. aşamada taban yapıyor, fiyat aylık 9 EMA'nın, 40,47'nin, epey üstünde. Bandın tavanı 53 dolar civarı, eşik orası. Ben burada aylık kapanışla bir kırılım görmek isterim. Gelirse hisse 2. aşamaya, yani yükseliş trendine geçer."
 }
 ]
