@@ -1013,3 +1013,10 @@ ikinci derece: talkmarkets.com
 - kötümser: brüt marj beklentinin altında (%27 vs %27,6, @wallstengine); yıllık gelir rehberi orta noktası 2,225 mr $ beklentiyle (2,2) neredeyse aynı; 2. yarı için 1,15-1,25 mr $ gelir gerekiyor (panabee)
 - ikinci derece: AxS (Switchblade/drone) +%31, Pentagon drone bütçesi; SCDE 154,2 mn $ (bkl 137)
 - sınandı: HBK sürprizi bülten ve 2 hesapta aynı (0,89); gelir rehberi artışı küçük (orta nokta +50 mn $, beklentiye göre +%1,1) -> asıl yükseliş HBK rehberinde (orta 3,66 vs 3,26, +%12,3, kendi hesap)
+
+## 09.12 00:32 SNPS/AVAV TEPKI + sınandı
+- SNPS normal kapanış 419,81 (UW), mesai sonrası 447,75 (UW 30 dk mum 21:00-21:30 UTC) = +%6,7; investing.com 'shares rose 7%' (2. kaynak); opsiyon beklenen hareket %7,7 (UW)
+- SNPS önceki tepkiler: 2Ç mesai sonrası -%2,2, 3Ç -%4 (seekingalpha); 3Ç birikim 10,9 mr $ (Processor IP satışı nedeniyle hafif düşüş, investing.com transkript)
+- SNPS sınandı (kendi hesap): yıllık HBK rehberi orta 19,08 - Ocak çeyreği orta 5,27 = 13,81 / 3 = 4,60 $ kalan çeyrek ortalaması (Ocak'tan düşük); gelir 11,15 - 2,85 = 8,30 / 3 = 2,77 mr $ (Ocak 2,85'ten düşük) -> güç öne çekilmiş olabilir
+- AVAV normal kapanış 104,64 (UW), mesai sonrası 116,26 (UW) = +%11,1; opsiyon beklenen hareket %10,9 (UW)
+- AVAV sınandı: yıllık gelir rehberi 2,125-2,225 -> 2,175-2,275 (panabee); 2. yarı 1,15-1,25 mr $ gerekiyor, ilk yarı 1,03 (panabee); birikim 2,0 mr $ ikinci yarıyı karşılıyor; brüt marj %27 beklenti %27,6 altında (@wallstengine); RBC hedefi 180 -> 150 (stocktwits, bilanço öncesi)
