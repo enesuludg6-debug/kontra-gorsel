@@ -18,3 +18,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [11.12 Cuma kapanış] $CHYM haftalık (Buffer 6b169863): 34,5 kırılım testi / haftalık kapanış 33,5 altı mı; sonuç tweeti (Enes onayıyla, TA).
 - [07.12 17:10] Buffer görselli shareNow 2 kez unknown error (CRWV). Sonraki görselli tweette tekrar ederse görselsiz at, durumu Enes'e bildir.
 - [08.12 20:05 nabız] JPM: bir hacker 2,7 mr kayıt / 38 mn müşteri profili sattığını iddia ediyor (wallstengine, karanlık ağ izleyicileri; DOĞRULANMADI). İkinci kaynak/JPM açıklaması varsa siber güvenlik açısıyla (CRWD/PANW/ZS) yaz; yoksa atma.
+- [08.12 20:05 nabız, ÖNCELİK] NVDA: ABD Megaspeed adına NVDA çiplerini Çin'e kaydırmakla suçlanan Çinli CEO'yu iddianameyle suçladı (unusual_whales 19:00 TSİ civarı; SMCI de etiketli) + CNBC: satıcılar yeni ihracat denetiminden kaçmak için sunucuları ABD veri merkezlerine yönlendiriyor. İki kaynakla doğrula (DOJ/CNBC), NVDA bugün 4/5 → son hak bu.
