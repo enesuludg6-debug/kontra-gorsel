@@ -265,11 +265,6 @@
    "sonraki": "2026-12-14T19:30",
    "ne": "K8 O BAHİS NE OLDU: $NBIS NBIS270917C00090000 (07.12 balina kartı, Buffer 6b16d9c4d2b93f464ce38164, giriş primi 2,788,580 $, yön etiketi YONLU_ZAYIF). UW'den bugünkü değer + açık pozisyon; kazanç da kayıp da yazılır, sade_kart opsiyon (giriş/bugün). Yön tahmini tuttu mu -> alt_veri/bahis_takip.jsonl 'sonuc' alanı. Kapanmış/eşleşikse 'pozisyon kapanmış görünüyor' yazılır."
   },
-  "sail_bilanco": {
-   "kural": "tek",
-   "sonraki": "2026-12-08T14:05",
-   "ne": "SAIL bilanço (açılış öncesi): rakam tweeti + 07.12 önizleme karşılaştırması (beklenen %13, son iki tepki -%15/-%11); sade_kart bilanco"
-  },
   "snps_bilanco": {
    "kural": "tek",
    "sonraki": "2026-12-09T00:10",

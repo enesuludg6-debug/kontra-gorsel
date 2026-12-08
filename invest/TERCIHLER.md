@@ -130,3 +130,4 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 07.12 20:27 ENES: 'sınır 5 olsun' -> aynı ticker günde en çok 5 tweet (seri dahil; bilanço günü sınırsız kalır). gunluk-isler.md + NABIZ.md 6-B güncellendi.
 - 07.12 20:29 ENES: 'türkçe tarama sadece günde 2 kez olsun' -> ekler.py tr() yalnız TSİ 12:xx ve 22:xx ilk turda (son 3 saat, tr_son.txt ile günde slot başına 1); diğer turlarda atlanır. tr_bosluk.py (konu bazlı lang:tr kontrolü) ayrı, değişmedi.
 - 07.12 20:38 ENES: 'bunları yapma' -> ekler.py yanıtlar ve gündem (trends) sorguları tamamen kapatıldı. ekler artık yalnız TR (günde 2) + 12/22 performans/takipçi/öğrenme.
+- 08.12 12:09 ENES: 'snps avav dışında yapma' -> 08.12 bilanço içeriği yalnız SNPS ve AVAV; sail_bilanco takvimden ve açık işlerden kaldırıldı (LULU/GME zaten yok).
