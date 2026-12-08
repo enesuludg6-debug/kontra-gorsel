@@ -443,3 +443,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 08.12 20:50 hızlı tarama: 8 tweet, HEMEN yok (Citi 4Ç rehberi, hükümet kapanma tarihi 12 Aralık, Kasım işe alım planı); 20:xx dolu. Bakiye 1.762.218. Enes'in araştırma kuralı sorusu cevap bekliyor.
 - 08.12 21:08 NABIZ 21:05: JPM sızıntı (arastir ilk kullanım, @jpmorgan 'kanıt yok') 21:06; MU Melius geri alım (Enes isteği, arastir) 21:24 zamanlı. yarin_onizleme ve seri_kavram 21:xx dolu olduğu için bitti; Fed önizlemesi 22:xx'e. seri_analist 21:30 da sığmaz.
 - 08.12 21:20 hızlı tarama: 14 tweet, HEMEN $ANT şifreleme yasağı (3 hesap) ama 21:xx dolu → 22:05. Bakiye kaydı tara.py'de.
+- 08.12 21:50 hızlı tarama: 4 tweet, HEMEN yok; NVDA iddianamesi 2,5 mr$ ayrıntısı (DeItaone), NVDA 5/5 dolu. Bakiye 1.761.588.
