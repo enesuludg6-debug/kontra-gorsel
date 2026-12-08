@@ -897,3 +897,9 @@ ikinci derece: talkmarkets.com
 - 27 Kas-1 Ara 3 yükseliş günü hacim 186/283/233 mn, ort 234 mn; 4 Ara 346 mn, 7 Ara 327 mn, ort 336 mn
 - OBV (3 Ağu=0) 20 Kas -4,03 mr, 7 Ara -4,44 mr
 - EMA20 157,7; EMA50 180,5; SMA200 201,5; premarket 08.12 132,56
+
+## ADP-HAFTALIK (08.12 16:15 TSİ açıklama, Enes'in ilettiği başlık + mediacenter.adp.com NER Pulse formatı)
+- 4 haftalık ortalama (21 Kasım'a kadar) +9 bin (9.0K); önceki +21 bin (21.0K); 4 hafta toplam 36 bin
+- Yayın her Salı 8:15 ET; mevsimsellikten arındırılmış 4 haftalık hareketli ortalama
+- 08.12 FED-YON: CME FedWatch 25 bp artırım olasılığı %95 (CNBC 08.12; coingabbar 08.12 09:45 UTC %94,9); yön ARTIRIM; toplantı 8-9 Aralık, karar 9 Aralık; 10 yıllık faiz %4,998 (CNBC 08.12)
+- 08.12 Ekim TÜFE aylık %0,4, çekirdek %0,3 (govtschemes.org, 10 Kasım açıklaması); Fed Eylül'de 3,75-4,00'e artırdı (CNBC 08.12)

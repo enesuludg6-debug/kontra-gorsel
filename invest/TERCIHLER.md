@@ -132,3 +132,6 @@ Yeni Claude hesabında kullanıcı hafızası BOŞTUR. Bu dosya, eski hesabın h
 - 07.12 20:38 ENES: 'bunları yapma' -> ekler.py yanıtlar ve gündem (trends) sorguları tamamen kapatıldı. ekler artık yalnız TR (günde 2) + 12/22 performans/takipçi/öğrenme.
 - 08.12 12:09 ENES: 'snps avav dışında yapma' -> 08.12 bilanço içeriği yalnız SNPS ve AVAV; sail_bilanco takvimden ve açık işlerden kaldırıldı (LULU/GME zaten yok).
 - 08.12 16:03 ENES onay: 11:00, 13:00, 15:00 hafta içi sabit UW içerik işleri (icerik_11/13/15), X taraması yok, kredi artışı ~0.
+- 08.12 16:16 Enes: TA görseli gerçek veriyle birebir olmalı (göstergeler veriden hesaplanır, uydurma çizgi yok); NVDA hacim tweeti onayıyla atıldı.
+- 08.12 16:17 Enes: 'tablo iyi görünmüyor', 'risk orada' gibi ifadeler yapay zeka gibi; yasak.py'ye eklendi. NVDA tweeti yeniden atılmayacak.
+- 08.12 16:20 Enes: 'Ben açılışta X'in tepkisine bakacağım' kapanışı yapay zeka gibi; yasak.py'ye eklendi, ADP tweetinden çıkarıldı.

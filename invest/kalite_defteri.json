@@ -1,48 +1,5 @@
 [
 {
-"jargon": {
-"izleme kapanışı": 1
-},
-"tarih": [],
-"terim": [],
-"acilis": "iddia",
-"kapanis": "dip için 27 000",
-"rekor": 0,
-"k89": [
-"esik",
-"katalizor"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "12p-satir-u-rakam",
-"kalip": "C",
-"tur": "UZUN",
-"zaman": "02.12 13:32",
-"gun": "02.12",
-"uzunluk": 1823,
-"metin": "Nasdaq 100 Düşen Trendi Kırdı, Asıl Eşik 28.100\n\n$NDX 20 Kasım'da 24.910'a kadar indi, dün 27.524'ten kapattı. 7 işlem gününde dipten %10,5 toparlandı.\n\nDünkü kapanışla 31.361'lik Ekim zirvesinden beri inen trend çizgisinin üstüne çıktı. Bu çizgi bugün 27.200 civarından geçiyor. 20 günlük ortalama da aynı yerde.\n\nBugün Nasdaq vadelileri %1 eksi, 27.250 civarında. Açılış tam kırılan trendin üstüne geliyor. Benim ilk bakacağım yer bu. Kırılan direnç desteğe dönecek mi, ilk cevap bugün.\n\nKasım'da 25.000 civarında iki dip oluştu. 20 Kasım'da 24.910, 25 Kasım'da 24.971. İkinci günde uzun bir alt fitil vardı, alıcı aşağıda bekliyordu.\n\nİki dibin arasındaki tepe 27.019'du ve dün bu seviyenin üstünde kapanış geldi. Klasik ikili dip hesabıyla hedef 29.100 civarı. Alıcı geri döndü.\n\nFibonacci da aynı bölgeleri gösteriyor. 30 Mart'taki 22.841 dibi ile 6 Ekim'deki 31.361 zirvesi arasındaki yükselişin yarısı 27.100'e denk geliyor. %38,2'lik geri çekilme seviyesi ise 28.100.\n\nYukarıda 28.100-28.200 bandı var. 50 ve 200 günlük ortalamalar burada üst üste duruyor. Fiyat bu bandın üstüne çıkmadıkça orta vadeli trend aşağı sayılır.\n\nOpsiyon tarafında $QQQ'da en büyük put yığılması 670'te, dünkü kapanışın tam üstünde. Call duvarı 680'de, endekste yaklaşık 27.950. 663'ün altında, yani endekste 27.240 civarının altında opsiyon piyasası hareketi büyütmeye başlar.\n\nRSI 50 civarında. Ne aşırı alım ne aşırı satım var. Yer var.\n\nÜç ihtimal görüyorum.\n• 27.200 üstünde kalıcılık sürdükçe hedef 28.100-28.200\n• Bu bandın üstünde haftalık kapanış gelirse düşüş trendi biter, 28.750-29.100 açılır\n• 27.200 altında kapanış gelirse kırılım başarısız sayılır, 26.250 yeniden test edilir\n\nDip için 27.000 üstünde kalıcılık lazım demiştim. Aralık'ın ilk kapanışı 27.524. Cuma kapanışı da 27.000 üstünde gelirse dip teyit edilmiş olur."
-},
-{
-"jargon": {},
-"tarih": [],
-"terim": [],
-"acilis": "normal",
-"kapanis": "piyasa bu varsayımı olumsuz",
-"rekor": 0,
-"k89": [
-"fiyatlanan"
-],
-"k89_son": "",
-"k89_hazir": [],
-"imza": "5p-satir-u-ticker",
-"kalip": "A",
-"tur": "CAGRI",
-"zaman": "02.12 13:49",
-"gun": "02.12",
-"uzunluk": 1000,
-"metin": "$MRVL görüşmesinde manşete takılacak cümle şu: plan, 2028'den itibaren hiperscaler yatırım büyümesinin %15-20'ye yavaşladığını varsayıyor.\n\nAynı varsayım Ekim'deki yatırımcı gününde de vardı. Buna rağmen 2028 mali yılı gelir hedefi 20 milyar dolardan 22 milyar doların üstüne çıktı.\n\nÖnemli olan optik tarafı. Bakırdan optiğe geçiş, toplam yatırım yavaşlasa bile optik pazarını büyütüyor.\n• Scale-out bağlantı geliri 2026'da ve 2027'de ikiye katlanıyor\n• Scale-up optik bu yıl neredeyse sıfır, 2028 mali yılı sonunda 1 milyar dolar yıllık hıza çıkıyor\n• 800G beklenenden uzun yaşadı, 1.6T yüksek hacimde\n\nYani harcama yavaşlasa da sistem başına optik içeriği artıyor. Bu $LITE, $COHR ve $CRDO gibi optik tedarikçileri için de geçerli. Şirket kapasitenin hâlâ sıkışık olduğunu söylüyor.\n\nPiyasa bu varsayımı olumsuz fiyatlarsa yanlış okumuş olur. Risk tarafında iki çekince var. Scale-out tarafı yatırım döngüsüne bağlı kalıyor. Özel UALink anahtarlarına pazar kalmadığı yorumu da sektörde tartışmalı."
-},
-{
 "jargon": {},
 "tarih": [],
 "terim": [
@@ -1217,5 +1174,49 @@
 "gun": "08.12",
 "uzunluk": 423,
 "metin": "Dün $NBIS'te 2,8 milyon dolarlık call alımı için \"yeni pozisyon mu, yarın netleşir\" demiştim. Netleşti.\n\nKontratta açık pozisyon 187'den 868'e çıktı. Dün alınan 775 kontratın yaklaşık 681'i yeni pozisyon olarak kayda geçti, yani %88'i. Alıcı kapatmadı, açtı. Eylül 2027 vadeli 90 call, başa baş 126,5 dolar.\n\nHisse açılış öncesi %3,3 yukarıda. Vadeye 284 gün var, benim ölçütüm fiyatın 126,5'e ne kadar zamanda yaklaşacağı."
+},
+{
+"jargon": {},
+"tarih": [],
+"terim": [],
+"acilis": "normal",
+"kapanis": "denge hacmi 20 kasım",
+"rekor": 0,
+"k89": [
+"katalizor"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-ticker",
+"kalip": "",
+"tur": "TEKNIK",
+"zaman": "08.12 16:16",
+"gun": "08.12",
+"uzunluk": 623,
+"metin": "$NVDA'da düşüşler hacimli, yükselişler hacimsiz. Tablo iyi görünmüyor.\n\n6 Ekim'deki 239 dolarlık zirveden beri 31 düşüş gününde 7,9 milyar adet hisse el değiştirdi. 12 yükseliş gününde bu sayı 2,5 milyar. 27 Kasım-1 Aralık tepkisi günde ortalama 234 milyon adetle geldi. 4 ve 7 Aralık düşüşleri ise günde 336 milyon adetle. Alıcı yükselişi taşımıyor, satıcı her tepkiyi kullanıyor.\n\nDenge hacmi 20 Kasım'ın altına indi, fiyat o günün dibinin hâlâ üstünde. Hisse 20, 50 ve 200 günlük ortalamaların altında. Ben 124,5 dolardaki 20 Kasım dibini izliyorum, risk orada. Orası da giderse hacimdeki zayıflık fiyata da geçmiş olur."
+},
+{
+"jargon": {
+"fiyatlama": 1,
+"izleme kapanışı": 1
+},
+"tarih": [],
+"terim": [],
+"acilis": "iddia",
+"kapanis": "veri fed toplantısının ilk",
+"rekor": 0,
+"k89": [
+"katalizor",
+"fiyatlanan"
+],
+"k89_son": "",
+"k89_hazir": [],
+"imza": "3p-duz-o-cerceve",
+"kalip": "",
+"tur": "SONDAKIKA",
+"zaman": "08.12 16:19",
+"gun": "08.12",
+"uzunluk": 507,
+"metin": "ABD'de özel sektörün işe alım hızı yarıdan fazla düştü.\n\nADP'nin haftalık verisine göre 21 Kasım'a kadarki dört haftada şirketler haftada ortalama 9 bin kişi işe aldı. Önceki dönemde bu sayı 21 bindi. Dört haftanın toplamı 36 bin kişi ediyor.\n\nVeri Fed toplantısının ilk gününe denk geldi. Vadeli piyasa yarın 25 baz puanlık artırıma %95 olasılık veriyor. İstihdam zayıflarken artırım fiyatlaması bu kadar yüksek kalırsa hisse tarafındaki baskı da sürer. Ben açılışta tahvil faizlerinin tepkisine bakacağım."
 }
 ]
