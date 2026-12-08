@@ -452,3 +452,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 08.12 23:20 hızlı tarama (J): 3 tweet, HEMEN yok (FRHC SEC iddiası, CRM fatura pazarlığı - The Information; yarın adayı). Bakiye 1.758.900, hızla ~53 gün (60 gün altı uyarısı).
 - 08.12 23:35 hızlı tarama (J): 4 tweet, HEMEN yok (AAPL robotik HomeView 2027 - Bloomberg; Kalshi Fed artırım %99, Ocak %57; Wilson düzeltme bitti). Bakiye 1.758.840.
 - 08.12 23:50 hızlı tarama (J): 4 tweet, HEMEN yok (NY Fed iş kaybı beklentisi %15,4, Mart 2025'ten beri en yüksek). Son hızlı tarama; sonraki 09.12 16:35. Bakiye 1.758.765.
+- 09.12 00:06 NABIZ 00:05 (J) GECE: 08.12 ~22 sistem tweeti (devirden sonra Burry 23:08, GDDY blok 23:25). Bekleyen tek seferlik: SNPS 00:10, AVAV 00:20, Fed 09.12 21:50, CIEN 10.12 14:30, TÜFE 10.12 16:20 (send_later kuruldu); AVGO/ADBE beklenti 09.12 18:00 ve bilanço 10.12 00:05 nabızda. Sonraki nabız 01:05.

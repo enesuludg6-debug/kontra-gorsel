@@ -39,9 +39,9 @@
   },
   "gece": {
    "kural": "gunluk 00:00",
-   "sonraki": "2026-12-09T00:00",
+   "sonraki": "2026-12-10T00:00",
    "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz",
-   "son": "2026-12-08T00:05"
+   "son": "2026-12-09T00:06"
   },
   "ne_demistik": {
    "kural": "haftalik 5 19:00",
