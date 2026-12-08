@@ -438,3 +438,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 08.12 19:35 hızlı tarama: 9 tweet, HEMEN yok; NVDA/SMCI-Megaspeed iddianamesine 2. kaynak geldi (20:05); META Muse Ember 1.1 API -%30 aday. Bakiye 1.762.728.
 - 08.12 19:50 hızlı tarama: 6 tweet, HEMEN yok; NVDA 129 altı + Megaspeed iddianamesi 20:05'e. Bakiye 1.762.578.
 - 08.12 20:08 NABIZ 20:05: kilit I DEVAM, sonraki 21:05. NVDA Megaspeed iddianamesi 20:06 (6b18391a, NVDA 5/5 doldu). sektor: teknoloji net call +27,3→-24 mn$, put +18,4, ETF yatay → 20:25 zamanlı (6b18395e). JPM 21:05'e. 20:30 yarin_onizleme bekliyor.
+- 08.12 20:20 hızlı tarama: 9 tweet, HEMEN yok; JPM sızıntı iddiasına şirket açıklaması geldi (21:05). Bakiye 1.762.473.
