@@ -45,5 +45,13 @@
   "puan": 2,
   "hisse": "%+12.3",
   "tarih": "2026-12-04"
+ },
+ "SNPS": {
+  "gelir": "hafif üstünde (%+2.0)",
+  "eps": "net üstünde (%+7.3)",
+  "rehber": "orta nokta 5.27 vs tahmin 4.47: net üstünde (%+17.9)",
+  "sirket_hukmu": "iyi",
+  "puan": 4,
+  "tarih": "2026-12-09"
  }
 }

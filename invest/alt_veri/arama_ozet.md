@@ -978,3 +978,23 @@ ikinci derece: talkmarkets.com
 - 100,47 = 07.12 kapanışı; 30 gün ort günlük hacim 1.432.289 -> blok 2,4 kat (kendi hesap)
 - GDDY put hacmi 4.440 (30 gün ort 443, 10 kat); 08.12 fiyat 101,59 (+%1,1)
 - Yön (alım/satım) veride yok
+
+## SNPS-BILANCO (09.12 00:15; prnewswire SNPS basın bülteni 08.12, wiseek, kalkine, alphastreet, 247wallst, tickeron)
+- Ekim 2026 çeyreği (mali 2026 4Ç): gelir 2,612 mr $ (geçen yıl 2,255); düzeltilmiş HBK 4,42 $ (geçen yıl 2,90); GAAP HBK 0,84 $
+- Beklenti: gelir 2,56 mr $, HBK 4,12 (kalkine, UW) / 4,13 (alphastreet, 17 analist); şirket rehberi 2,53-2,58 mr $, 4,10-4,16 $
+- Sipariş birikimi ~14 mr $, çeyrekte 3 mr $+ artış (basın bülteni); önceki çeyrek 10,9 mr $ (247wallst)
+- Rehber: Ocak 2027 çeyreği gelir 2,825-2,875 mr $, düzeltilmiş HBK 5,24-5,30 $; mali 2027 gelir 11,10-11,20 mr $, HBK 19,04-19,12 $ (Yatırımcı Günü 30.09'daki rehberle aynı)
+- Mali 2026 gelir 9,774 mr $ (+%39), Ansys katkısı 3,030 mr $
+- Hisse 08.12 normal seans 410,80 $ (+%2,7); opsiyonlar ~%7,8 hareket fiyatlıyordu
+- HBK sapma 4,42/4,12 = +%7,3; gelir sapma 2,612/2,56 = +%2,0 (kendi hesap)
+
+## 09.12 00:20 UZMAN-TARAMA $SNPS
+- transkript: basın bülteni (prnewswire 08.12): rekor çeyrek, sipariş birikimi ~14 mr $ (+3 mr $), mali 2027 rehberi korundu; ihracat kısıtı değişmezse varsayımı
+- manşet: @LiveSquawk: Ocak çeyreği HBK rehberi 5,24-5,30 $ (beklenti 4,47), gelir 2,83-2,88 mr $ (beklenti 2,64); mali 2027 HBK 19,04-19,12 (beklenti 18,80), gelir 11,10-11,20 mr $ (beklenti 10,96). @Kalshi_Finance: gelir 2,61 vs 2,56, HBK 4,42 vs 4,13
+- iyimser: @RealNickMugalli (Overweight, 600 $ hedef): her yapay zekâ çipi tasarlanıp doğrulanmadan üretilemez, her nesil daha zor; Design IP -%6'dan +%11'e
+- kötümser: 247wallst: hisse son bilançolarda ilk sıçramayı geri verdi (3Ç sonrası +%13,4, ertesi hafta -%10,5); ~10 mr $ borç, GAAP HBK 0,84 $ (amortisman yükü)
+- ikinci derece: çeyreklik rehber beklentinin %18 üstünde (5,27/4,47, kendi hesap); EDA talebi NVDA/AVGO/MRVL tasarım döngüsünün öncü göstergesi
+
+## 09.12 00:20 X-GORUS $SNPS
+- iyimser: @RealNickMugalli, @LiveSquawk rehber farkı
+- kötümser: 247wallst sıçramayı geri verme geçmişi, GAAP kâr zayıf (@Kalshi_Finance yalnız rakam)
