@@ -972,3 +972,9 @@ ikinci derece: talkmarkets.com
 ## 08.12 23:15 X-GORUS $PANW
 - kötümser: Burry, değerleme fazla agresif, kuantum sonrası şifreleme korkusu hisseleri şişirdi (@wallstengine, @amitisinvesting)
 - iyimser: NSA şifreleme uyarısı sonrası siber güvenlik harcaması beklentisi; 23,7 mn $ Ocak 2028 450 call alımı (@unusual_whales akışı, kendi 19:07 tweetimiz)
+
+## GDDY-BLOK (08.12 23:20; UW get_dark_pool_trades + OHLC GDDY)
+- 08.12 en büyük blok (endeks/ETF hariç): GDDY 3.410.366 hisse @100,47 $ = 342,6 mn $; TRF 14:05 UTC (17:05 TSİ, açılış öncesi), bantta 14:30:58 UTC geç bildirim
+- 100,47 = 07.12 kapanışı; 30 gün ort günlük hacim 1.432.289 -> blok 2,4 kat (kendi hesap)
+- GDDY put hacmi 4.440 (30 gün ort 443, 10 kat); 08.12 fiyat 101,59 (+%1,1)
+- Yön (alım/satım) veride yok
