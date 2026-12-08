@@ -941,3 +941,16 @@ ikinci derece: talkmarkets.com
 - Net call primi seans başında 14:52 UTC zirve +27,27 mn $, 17:06 UTC -24,02 mn $ (fark ~51,3 mn $)
 - Net put primi 17:06 UTC +18,43 mn $
 - Sektör ETF fiyatı 158,30 (açılış) → 158,70 (17:06 UTC), +%0,25
+
+## JPM-SIZINTI (08.12 21:08; wallstengine, @jpmorgan, DeItaone, InterceptorNews(BBG), UW OHLC; arastir.py)
+- Hacker 2,7 mr kayıt, 38 mn müşteri profili sattığını iddia ediyor (karanlık ağ izleyicileri, wallstengine)
+- @jpmorgan: X'teki iddialardan haberdarız, bunun doğru olduğuna dair kanıt bulmadık
+- JPM 08.12 309,35 (önceki kapanış 314,78, -%1,7); gün dibi 305,4
+- Put hacmi 62.128 (30 gün ort 24.731, 2,5 kat); put primi 28,8 mn $ (dün 11,5 mn $)
+
+## MU-GERI-ALIM (08.12 21:12; Enes'in ilettiği Melius başlığı, @carrioresearch (Goldman notu), @MentoviaX, UW OHLC; arastir.py)
+- Melius: MU, CHIPS Act geri alım yasağı Çarşamba (9 Aralık) kalkınca ~830 mr $ piyasa değerinin %15'ini 1 yılda geri alabilir (~124,5 mr $, kendi hesap 830x0,15)
+- Mevcut geri alım yetkisi 35 mr $ (Goldman notu, @carrioresearch); 124,5/35 = 3,6 kat (kendi hesap)
+- Goldman: 17 Aralık bilançosunda 1Ç27 gelir 61,5 mr $, brüt marj %86,4, HBS 38,05 $; Şubat çeyreği gelir 66,7 mr $
+- Karşı: 2 kurum 2 günde hedef fiyat düşürdü (@MentoviaX)
+- MU 08.12 669,14 $ (önceki 678,12, -%1,3); 30 günlük beklenen hareket %16,2
