@@ -1115,3 +1115,5 @@ ikinci derece: talkmarkets.com
 
 ## 09.12 22:10 FED-KARAR
 - @wallstengine: +25 bp 4,00-4,25, oy birliği, 2027 için 2 artırım daha, enflasyon "yüksek". @StockSavvyShay: 25 bp artırım teyit. Beklenti 11-1 Waller 50 bp karşı oy (fxbrokertrust). FedWatch 
+## 09.12 22:10 FED-KARAR
+- @wallstengine: +25 bp 4,00-4,25, oy birliği, 2027 için 2 artırım daha, enflasyon 'yüksek'. @StockSavvyShay: 25 bp artırım teyit. Beklenti 11-1, Waller 50 bp karşı oy (fxbrokertrust). FedWatch %95+ (FED-YON).
