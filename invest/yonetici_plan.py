@@ -25,7 +25,7 @@ def oku(gun=21):
 
 def plan():
     R = oku()
-    if len(R) < 20: return {"not": "veri az, varsayılan plan", "hedef": 40, "enes_araligi": "30-50"}
+    if len(R) < 20: return {"not": "veri az, varsayılan plan", "hedef": 25, "enes_araligi": "20-30"}
     gunluk = defaultdict(list)
     for r in R: gunluk[r["t"]].append(r["g"])
     # hacim kovaları: o gün kaç tweet -> tweet başı medyan ve günlük toplam
@@ -41,7 +41,7 @@ def plan():
     if random.random() < 0.2:  # keşif: komşu kova
         sira = ["2-6", "7-12", "13-20", "21-35", "36+"]; i = sira.index(secilen)
         secilen = random.choice([sira[max(0, i - 1)], sira[min(4, i + 1)]]); orta = {"2-6": 5, "7-12": 10, "13-20": 16, "21-35": 26, "36+": 40}[secilen]
-    orta = max(30, min(50, orta))  # Enes 04.12 15:18: günde toplam 30-50 tweet (kural 198)
+    orta = max(20, min(30, orta))  # Enes 09.12 13:37: günde toplam 20-30 tweet (kural 5.14)
     # saatler: 3 saatlik dilim medyanı
     dil = defaultdict(list)
     for r in R:

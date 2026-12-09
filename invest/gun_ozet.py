@@ -32,7 +32,7 @@ def _oran(k):
 patlama = sum(1 for r in R if "K111" in r["konu"].upper() and _oran(r["konu"]) >= 5)  # kural 111-T: yalnız takipçi oranı ≥5x doğrulananlar  # kural 111-Y: yabancı patlayan tweet uyarlaması, en az 2
 kartsiz = sum(1 for r in R if not r["duzen"] or r["duzen"] in ("yok", "kartsiz"))
 gorus = sum(1 for l in dongu if "biçim: görüş" in l or "bicim: gorus" in l)
-ust = 40; alt = 20  # kural 112 (Enes 28.11 12:20): her gün 20-40
+ust = 30; alt = 20  # Enes 09.12 13:37: günde 20-30 sistem tweeti (kural 5.14)
 import datetime as _d
 if gg == '01.12': ust = 50  # Enes 01.12 22:48: bugünlük hak 50 (yalnız bugün; yarın 40)
 ts_hedef = 2 if pazar else 3 if haftasonu else 6
