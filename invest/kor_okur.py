@@ -4,8 +4,9 @@ Kapı mekanik kalıpları yakalar; Enes'in 'çok ai' dediği cümleler ise çoğ
 yazım sürecini HİÇ görmemiş ayrı bir okuyucuya (Agent, bağlamsız) gider: 'hangi cümle yapay zekâ gibi?'.
 
   python3 invest/kor_okur.py istem < metin       -> Agent'a verilecek istem (Enes'in işaretlediği örneklerle ayarlı)
-  python3 invest/kor_okur.py kaydet TEMIZ < metin             -> okur temiz dedi
-  python3 invest/kor_okur.py kaydet "SILINDI: <cümle>" < son_metin -> işaretli cümle SİLİNDİ, son metin kaydedilir
+  python3 invest/kor_okur.py kaydet "TEMIZ BEGENI:EVET" < metin              -> okur temiz ve beğenir dedi
+  python3 invest/kor_okur.py kaydet "SILINDI: <cümle> BEGENI:EVET" < son_metin -> işaretli cümle SİLİNDİ, son metin kaydedilir
+  BEGENI:HAYIR -> kapı DUR (B, Enes 09.12 13:57). Yeniden yazılırsa yeni metin yeniden okutulur.
   python3 invest/kor_okur.py kontrol < metin     -> yayin_kontrol.sh çağırır; bu metin için 2 saat içinde kayıt yoksa HATA
 
 AKIŞ: taslak -> istem -> Agent(general-purpose, yeni) -> işaretli cümle varsa SİL (eşanlamlı/başka kalıp KOYMA,
@@ -45,15 +46,18 @@ gereksiz özetleyen son cümle, insanların konuşurken kurmayacağı resmi yap�
 
 Rakamları, olguları ve görüşü YARGILAMA; yalnız sesi yargıla. Gerçekten insan gibi duran cümleyi işaretleme.
 
+İKİNCİ SORU (BEĞENİ TESTİ): Bu hesabın takipçisi ABD borsası, yapay zekâ ve teknoloji hisselerine yatırım yapan Türk bireysel
+yatırımcı. Akışında bu tweeti görünce durup BEĞENİR mi? Beğeni sebebi olur: net ve cesur bir görüş, işine yarayan yeni bir bilgi,
+kendi parasıyla ilgili bir karar, şaşırtan bir rakam. Olmaz: zaten bildiği haberin özeti, görüşsüz veri dökümü, kurumsal rapor tonu.
+
 TWEET:
 <<<
 {metin.strip()}
 >>>
 
 Cevap biçimi (başka bir şey yazma):
-TEMIZ
-ya da her işaretli cümle için bir satır:
-AI: <cümlenin birebir kendisi> | <neden, en çok 8 kelime>"""
+TEMIZ   (ya da her işaretli cümle için bir satır: AI: <cümlenin birebir kendisi> | <neden, en çok 8 kelime>)
+BEGENI: EVET | <neden, en çok 10 kelime>   ya da   BEGENI: HAYIR | <neden>"""
 
 
 def kaydet(sonuc, metin):
@@ -66,11 +70,14 @@ def kaydet(sonuc, metin):
 
 def kontrol(metin):
     if os.environ.get("REGRESYON") == "1" or os.environ.get("TUR") in MUAF: return 0
+    # B (Enes 09.12 13:57): beğeni testi; HAYIR alan tweet atılmaz (ilk 2 saat beğeni oranı keşfi belirler, eşik ~%1,5)
     o = ozet(metin)
     try:
         for l in open(KAYIT):
             j = json.loads(l)
             if j["ozet"] == o and time.time() - j["t"] < 2 * 3600:
+                if "BEGENI:EVET" not in j["sonuc"].replace(" ", "").upper():
+                    print(f"  BEĞENİ TESTİ HATA: kör okur 'BEGENI: EVET' demedi ({j['sonuc'][:60]}). Görüşü netleştir ya da konuyu atla."); return 1
                 print(f"  KÖR OKUR: {j['sonuc'][:50]}"); return 0
     except FileNotFoundError: pass
     print("  KÖR OKUR HATA: bu metin bağlamsız okuyucudan geçmedi. `python3 kor_okur.py istem < metin` -> Agent -> "

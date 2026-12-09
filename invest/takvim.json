@@ -118,7 +118,7 @@
   "seri_karanlik": {
    "kural": "haftaici 23:00",
    "sonraki": "2026-12-09T23:00",
-   "ne": "SERİ 3 Karanlık havuzun en büyüğü: günün en büyük blok işlemi (UW get_dark_pool_trades, endeks/ETF hariç), sade_kart blok kartı. Yön veride yoksa 'alım' denmez; QCT/ortalama fiyat işlemi korunma olabilir notu.",
+   "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | SERİ 3 Karanlık havuzun en büyüğü: günün en büyük blok işlemi (UW get_dark_pool_trades, endeks/ETF hariç), sade_kart blok kartı. Yön veride yoksa 'alım' denmez; QCT/ortalama fiyat işlemi korunma olabilir notu.",
    "son": "2026-12-08T23:09"
   },
   "seri_kongre": {
@@ -146,7 +146,7 @@
   "seri_hafta_kazanan": {
    "kural": "haftalik 4 23:30",
    "sonraki": "2026-12-11T23:30",
-   "ne": "SERİ 8 Cuma akşamı 'Haftanın kazanan ve kaybedenleri': takip evreninde haftalık % (Yahoo, önceki Cuma kapanışından), iki ayrı tweet, logolar."
+   "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | SERİ 8 Cuma akşamı 'Haftanın kazanan ve kaybedenleri': takip evreninde haftalık % (Yahoo, önceki Cuma kapanışından), iki ayrı tweet, logolar."
   },
   "seri_yanlis": {
    "kural": "haftalik 5 20:00",
@@ -184,7 +184,7 @@
   "opsiyon_haftalik": {
    "kural": "haftalik 4 23:00",
    "sonraki": "2026-12-11T23:00",
-   "ne": "G14 Haftalık opsiyon kartı: haftanın en büyük 5 opsiyon bahsi (UW flow, prim, açılış ağırlıklı, tek hisse), sade_kart opsiyon + kısa metin."
+   "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | G14 Haftalık opsiyon kartı: haftanın en büyük 5 opsiyon bahsi (UW flow, prim, açılış ağırlıklı, tek hisse), sade_kart opsiyon + kısa metin."
   },
   "oi_birikim": {
    "kural": "haftaici 18:15",
@@ -195,7 +195,7 @@
   "tide": {
    "kural": "haftaici 23:00",
    "sonraki": "2026-12-09T23:00",
-   "ne": "U3 Piyasa gelgiti: net call/put primi gün sonu, tek tweet 'para hangi yöne aktı'. | Enes yok, Claude 08.12: 23:30/23:40 saatleri nabız aralığına (23:05->00:05) düşüp gece sessize kalıyordu; 23:00'e alındı.",
+   "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | U3 Piyasa gelgiti: net call/put primi gün sonu, tek tweet 'para hangi yöne aktı'. | Enes yok, Claude 08.12: 23:30/23:40 saatleri nabız aralığına (23:05->00:05) düşüp gece sessize kalıyordu; 23:00'e alındı.",
    "son": "2026-12-08T23:09"
   },
   "sektor_tide": {
@@ -227,7 +227,7 @@
   "aksam_besli": {
    "kural": "haftaici 22:15",
    "sonraki": "2026-12-09T22:15",
-   "ne": "T1 Akşam beşlisi (gunluk-isler 5.20): günün en önemli 5 olayı tek tweet, her olay tek satır, sabit kart.",
+   "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | T1 Akşam beşlisi (gunluk-isler 5.20): günün en önemli 5 olayı tek tweet, her olay tek satır, sabit kart.",
    "son": "2026-12-08T22:07"
   },
   "dusus_kontrol": {
@@ -270,7 +270,7 @@
   "icerik_11": {
    "kural": "haftaici 11:00",
    "sonraki": "2026-12-10T11:00",
-   "ne": "İÇERİK 11 (Enes 08.12 16:03 onay): sabah boşluğu, X taraması YOK, yalnız UW verisi. Sıra: dünkü karanlık havuz bloğu (format 1) / OI teyidi (format 10) / göreceli güç-beta tablosu (günlük 1, UW screener). Kart zorunlu; saatte en çok 2.",
+   "ne": "DENEY 10-12 (09-23.12, G penceresi dışı 11:00): yalnız gerçekten güçlü bir konu varsa hazırla ve 12:05'e zamanla, yoksa ATLANDI (deney). | İÇERİK 11 (Enes 08.12 16:03 onay): sabah boşluğu, X taraması YOK, yalnız UW verisi. Sıra: dünkü karanlık havuz bloğu (format 1) / OI teyidi (format 10) / göreceli güç-beta tablosu (günlük 1, UW screener). Kart zorunlu; saatte en çok 2.",
    "son": "2026-12-09T11:07"
   },
   "icerik_13": {
@@ -303,6 +303,21 @@
    "kural": "haftalik 0 10:15",
    "sonraki": "2026-12-14T10:15",
    "ne": "HAFTALIK SES ÖLÇÜMÜ (Enes 09.12 12:59): `python3 invest/gunluk_karne.py ses 7` -> geçen haftaki oranla kıyasla (DONGU'da 'SES ÖLÇÜMÜ' satırı); oran düşüyorsa 'çok ai' dersleri tutuyor. Enes'e karne mesajına tek satır ekle. Taban 09.12: 186 tweetin %29'u takılıyor (kapı sonradan sıkılaştı, eski tweetler). Ardından `python3 invest/ogren.py topla 2 && python3 invest/ses_ornek.py kur` (ses örnek bankası tazelenir) ve alt_veri/kor_okur.jsonl'da 2+ kez işaretlenen kalıp yasak.py'ye eklenir."
+  },
+  "uzun_yazi": {
+   "kural": "gunluk 20:05",
+   "sonraki": "2026-12-09T20:05",
+   "ne": "D UZUN YAZI (Enes 09.12 13:57; X kodu: gönderiye girip okuma 0.385 = akışta okumanın 50 katı; bizde >1000 kr x1,37, emsal AkannBerkant x1,38): günün en önemli konusu (bilanço, Fed, portföy hissesi, büyük hareket) üstüne 1.500-3.000 karakter TEK tweet, TUR=UZUN. Birinci tekil, kendi hesabımız, 3.3-A anlam + 'ben ne yapıyorum' sonucu; ilk satır akışta durduracak net iddia (Daha fazla göster'e tıklatmalı); paragraflar kısa; tablo/madde yığını yok; görsel ancak gerçek veri gösteriyorsa. Önce `ses_ornek.py getir UZUN` + X-GORUS (en iyi görüş, sınandı). Kör okuyucu + BEGENI:EVET şart. Seri_tez (Pazar) ile aynı gün ise tek uzun yazı yeter."
+  },
+  "soru_tartisma": {
+   "kural": "gunluk 13:35",
+   "sonraki": "2026-12-09T13:35",
+   "ne": "E GERÇEK SORU (Enes 09.12 13:57; X kodu yanıt 5 puan = beğeninin 7 katı; bizde ≥2 yanıt alan tweet x2,44, medyan yanıt oranımız 0): günün gündeminden takipçinin GERÇEKTEN cevabı olan tek soru, TUR=SORU (≤400 kr). Önce kendi kısa net görüşümüz (1-2 cümle, rakamlı), sonra soru. Örnek biçim: 'Ben $NVDA'da 10-Q gelene kadar ekleme yapmıyorum. Siz bu düşüşte ekleyen mi oldunuz, bekleyen mi?' YEM YOK (yasak.py ETKİLEŞİM YEMİ: 'yorumlara yazın', 'RT'le'; X bunu PROMOTES_REPLIES etiketiyle sıfırlar). Anket/emoji yok. Görselsiz. Atıldıktan sonra send_later 30 dk: 'SORU YANITLARI: <tweet id>' -> x_api ile yanıtları çek (/twitter/tweet/replies), her anlamlı yanıta insan gibi kısa cevap taslağı yaz ve Enes'e TEK SendUserMessage (Enes kendi atar; yanıtlara 30 dk içinde dönmek yanıt zincirini büyütür). Sonraki gün aynı soru tipi tekrarlanmaz."
+  },
+  "deney_10_12_rapor": {
+   "kural": "tek",
+   "sonraki": "2026-12-23T14:05",
+   "ne": "DENEY 10-12 BİTİŞİ (Enes 09.12 13:57-13:59): `python3 invest/ogren.py topla 3 && python3 invest/deney.py rapor` -> alt_veri/deney_10_12_rapor.md. ÇOK DETAYLI: tablo + p değerleri + iki dönemin piyasa olayları yan yana + emsal hesapların aynı dönemdeki değişimi (sec50.py ya da hesap_ozet.json, piyasa geneli mi bizim mi) + en iyi/en kötü tweetler + 'ATLANDI (deney)' sayısı. Enes'e rapor özeti + net öneri + SORU: 'Gözle görülür fark var/yok, 10-12'de kalalım mı yoksa eski sıklığa mı dönelim?' (SendUserMessage + PushNotification), `deney.py sordum`. KARAR ENES'İN: cevap gelmezse her nabızda 1 saat arayla yeniden sor (deney.py durum söyler), EN FAZLA 20 KEZ; cevap yokken 10-12 sürer. Cevap gelince `deney.py karar ONAY|RED \"<cevap>\"`: ONAY -> kalıcı; RED -> sinir() otomatik 20-30 + tüm kota/seri kuralları eskisi gibi."
   }
  }
 }

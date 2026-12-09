@@ -1,6 +1,6 @@
 # NABIZ — saatlik tek görev (KITAP3)
 Ek kurallar: kitap3/gelistirme.md (G1-G18 + UW U1-U14, Enes 05.12; G4 reddedildi). Her nabız 6. adımdan önce G6 tazelik kontrolünü yapar.
-0. HIZLI KAPANIŞ (Enes 05.12 18:39, kullanım tasarrufu): kilit + `takvim.py vadesi` + `tara.py 1.5` önce çalışır. Takvim boş VE tarama çıktısında HEMEN/YANIT satırı yok VE puanı 12 ve üstü (ATILDI olmayan) konu yoksa: BASLA, açık işler ve diğer dosyalar OKUNMAZ, DONGU.md'ye tek satır ('HH:MM NABIZ boş: takvim yok, eşik üstü konu yok'), commit + push, kapan. Bu durumda 6-B boş nabız veri tweeti de yapılmaz (en son söz bu). Kuyruk tazeliği (G6) yalnız kuyrukta fiyatlı tweet varsa çalışır.
+0. HIZLI KAPANIŞ (Enes 05.12 18:39, kullanım tasarrufu): kilit + `takvim.py vadesi` + `deney.py durum` (DENEY 10-12; 'SOR' derse hızlı kapanışta bile Enes'e sorulur, en fazla 20 kez) + `tara.py 1.5` önce çalışır. Takvim boş VE tarama çıktısında HEMEN/YANIT satırı yok VE puanı 12 ve üstü (ATILDI olmayan) konu yoksa: BASLA, açık işler ve diğer dosyalar OKUNMAZ, DONGU.md'ye tek satır ('HH:MM NABIZ boş: takvim yok, eşik üstü konu yok'), commit + push, kapan. Bu durumda 6-B boş nabız veri tweeti de yapılmaz (en son söz bu). Kuyruk tazeliği (G6) yalnız kuyrukta fiyatlı tweet varsa çalışır.
 1. `cd` repo, `git pull --rebase` (yoksa klonla).
 2. KİLİT: invest/AKTIF_HESAP.md `AKTIF:` görev mesajındaki HESAP değilse hiçbir şey yapma, kapat.
 3. KURULUM: `python3 invest/kurulum_kontrol.py`; eksik olan yalnız bağlı işi atlatır, Enes'e günde 1 satır.

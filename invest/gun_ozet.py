@@ -32,11 +32,12 @@ def _oran(k):
 patlama = sum(1 for r in R if "K111" in r["konu"].upper() and _oran(r["konu"]) >= 5)  # kural 111-T: yalnız takipçi oranı ≥5x doğrulananlar  # kural 111-Y: yabancı patlayan tweet uyarlaması, en az 2
 kartsiz = sum(1 for r in R if not r["duzen"] or r["duzen"] in ("yok", "kartsiz"))
 gorus = sum(1 for l in dongu if "biçim: görüş" in l or "bicim: gorus" in l)
-ust = 30; alt = 20  # Enes 09.12 13:37: günde 20-30 sistem tweeti (kural 5.14)
+import deney as _deney; alt, ust, _kota_muaf = _deney.sinir()  # Enes 09.12 13:57-13:59 DENEY 10-12: deney/onay -> 10-12 + kota muaf; RED -> 20-30 (deney.py)
 import datetime as _d
 if gg == '01.12': ust = 50  # Enes 01.12 22:48: bugünlük hak 50 (yalnız bugün; yarın 40)
 ts_hedef = 2 if pazar else 3 if haftasonu else 6
 print(f"GÜN {gg} ({'hafta sonu' if haftasonu else 'hafta içi'}) | sistem tweeti {len(R)} (eski hedef {alt}-{ust}, geçerli hedef PLAN satırında{', ÜST SINIR DOLDU' if len(R) >= ust else ''})")
+if _kota_muaf: print("  KOTA MUAF (DENEY 10-12, Enes 09.12 13:59): aşağıdaki kotalar zorunlu değil; az tutacak tweet atlanır, DONGU'ya 'ATLANDI (deney)'")
 print(f"  TEMEL-FİKİR (K107) {temel}/1+ | PATLAMA (K111) {patlama}/2+ (TA-STİL kotası kaldırıldı, kural 153){'  <- EKSİK' if temel < 1 or patlama < 2 else ''}")
 print(f"  AÇIKLAYICI {acik}/{0 if haftasonu else 5}{'(hafta sonu 2)' if haftasonu else ''} | ENES-TASLAK {taslak}/{ts_hedef} | EGITICI {egit}/1 | UZUN {uzun}/en az 2 | TEZ {tez}/1 | AKIS {akis}/1 | TARIHSEL {tar}/1-2 | kartsız {kartsiz}/3 | tartışma görüşü {gorus}/2")
 if R:

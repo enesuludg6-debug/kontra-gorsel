@@ -1,0 +1,28 @@
+{
+ "ad": "DENEY 10-12",
+ "baslangic": "2026-12-09T14:00",
+ "bitis": "2026-12-23T14:00",
+ "onceki_bas": "2026-11-25T00:00",
+ "onceki_bit": "2026-12-09T14:00",
+ "kural": "günde 10-12 sistem tweeti; gözle görülür iyileşme yoksa daha sık tweete dönülür, karar Enes'e sorulmadan verilmez",
+ "rapor_yapildi": null,
+ "soru_sayisi": 0,
+ "son_soru": null,
+ "karar": null,
+ "onceki_ozet": {
+  "ad": "ÖNCE",
+  "n": 279,
+  "gunluk_tweet": 24.086379069502538,
+  "medyan_gor": 619,
+  "ort_gor": 900.4121863799284,
+  "gunluk_toplam_gor": 21687.66923994652,
+  "medyan_begeni_orani": 0.5738880918220948,
+  "begeni_orani_1_5_ustu": 1.7921146953405016,
+  "yanit_alan": 24.014336917562723,
+  "yer_imi_toplam_gunluk": 16.489241585214998,
+  "takipci_ustu_tweet": 14,
+  "en_iyi": 9119,
+  "takipci_artis": 69,
+  "gunluk_takipci_artis": 16.063907742386743
+ }
+}

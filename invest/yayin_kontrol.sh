@@ -23,6 +23,8 @@ python3 bilanco_hukum.py kontrol < "$T" || HATA=1   # kural 164 bilanço hükmü
 python3 terim_kontrol.py < "$T" || HATA=1   # K7 (Enes 06.12): teknik terimde sade "yani" cümlesi
 grep -qi "@EnesInvestUS" "$T" && { echo "  KULLANICI ADI HATA: doğrusu @eufinans"; HATA=1; }   # kural 150 silinmeden yeniden atma yok
 echo "  KUTU (185): $(GORUS=$(grep -qiE "beğendim|beğenmedim|bence|bana göre|mantıklı değil|abartılı" "$T" && echo 1) python3 olcum.py matris "$1")  [OTOMATIK=at | KUCUK=seri kaydıyla az at | KANIT=2 kaynak+kapı | ENES=Enes karar verir]"
+python3 deney.py durum   # DENEY 10-12 (Enes 09.12 13:58): hesap/sohbet değişse de 23.12 kararı burada hatırlatılır
+python3 pencere.py "$1"   # G (Enes 09.12 13:57) yayın penceresi
 O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
 echo "$O" | grep -q "ÜST SINIR DOLDU" && { echo "  günlük üst sınır doldu"; HATA=1; }
 # 30.11 Enes 20:28: tweetler arası sabit aralık kuralı kaldırıldı (5 dk da olur 1 saat de); karar tur yöneticisinde
