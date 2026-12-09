@@ -506,3 +506,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 09.12 21:36 HIZLI 21:35: Anduril-ACHR İngiliz ordusu dronu (küçük), Temsilciler Meclisi hisse alım yasağı oylaması (haber değeri var ama tavan Fed/AVGO'ya ayrılı) -> iş yok.
 - 09.12 21:51 HIZLI 21:50: Meclis kapanmayı önleyen yasayı geçirdi (rakamsız, Fed 22:00 öncelikli) -> iş yok.
 - 22:04 (09.12) AUTO (FED): g/20261203_1240_fed_foto.jpg (foto) - 22:04 FED tweeti (kör okur 4 tur; fark turu; kapı GEÇTİ). Bugün 16/20. Buffer 6b19a6315a3ac088e65ccc5b. Son 3 duzen: kart, logo, foto.
+- 09.12 22:10 NABIZ 22:05 (J): sonraki 23:05. FED tweeti 22:04 atıldı (16/20). seri_fon, aksam_besli ATLANDI (tavan; kalan 4 hak AVGO rakam/analiz). Tarama: eşik üstü yeni yok. AVGO+ADBE 00:05 takvimde.

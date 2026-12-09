@@ -123,3 +123,9 @@
 2026-12-09T19:02:19+00:00	ogren.py	/twitter/user/last_tweets	20	300
 2026-12-09T19:02:20+00:00	ogren.py	/twitter/user/last_tweets	20	300
 2026-12-09T19:02:21+00:00	ogren.py	/twitter/user/last_tweets	20	300
+2026-12-09T19:05:55+00:00	tara.py	/twitter/tweet/advanced_search	11	165
+2026-12-09T19:05:57+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-09T19:05:59+00:00	tara.py	/twitter/tweet/advanced_search	3	45
+2026-12-09T19:06:03+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-09T19:06:04+00:00	tara.py	/twitter/tweet/advanced_search	1	15
+2026-12-09T19:06:05+00:00	tara.py	/twitter/tweet/advanced_search	0	15
