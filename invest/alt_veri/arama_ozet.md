@@ -1075,3 +1075,10 @@ ikinci derece: talkmarkets.com
 - Boyun çizgisi (log): 2000 Eyl tepe 27,45 $ (düz.) + 2025 Oca tepe 127,48 $ -> 2006 Oca 38,4 (tepe 36,8 dokunuş), bugün ~143,7 $.
 - 2026 Haz tepe 329,88 $, Kasım dibi 117,80 $, 08.12 kapanış 146,79 $ (tepeden -%55). 8 çeyrek ort. 139,49, 20 çeyrek ort. 92,60. Çeyreklik RSI14: 2026Ç2 84,3 -> şimdi 56,2.
 - İlham: @MarketMaestro1 aylık grafik (Enes gönderdi); bizim grafik çeyreklik, farklı göstergeler (2/5 yıllık ort., RSI, hacim).
+## 09.12 16:38 WFC-AI-KREDI
+- @wallstengine 16:20 (0,3 s): WFC CEO Scharf, AI buildout = YTD kurumsal/toptan kredi büyümesinin %10-12'si; AI kredisine limit ('the story isn't written yet'). İkinci kaynak bekleniyor (Reuters/Bloomberg); güvenilir hesap açık alıntı, T5 kısa tweet.
+
+## 09.12 16:40 X-GORUS $CRWV
+- kötümser: @RealJimChanos (553b): asıl ölçü yeni gelir başına gereken sermaye, yeni teminatlı borcun marjinal faizi değil. @wallstengine: CRWV karma raf kaydı (hisse ya da borç satabilir).
+- iyimser: @blockspace: $NBIS BofA kaldıraçlı finansman konferansı: 40-45 mr$ yatırım, 17-20 mr$ müşteri ön ödemesi, 2027 4Ç başabaş yolu. @jdchilders57 NBIS pozisyon artırdı.
+- en iyi: @RealJimChanos (sermaye yoğunluğu ölçüsü, ikinci derece etki) / sınandı: CRWV karma raf kaydı 07.12 DONGU'da doğrulanmış (Buffer 6b16afb9); NBIS ön ödeme rakamı tek kaynak -> tweette kullanılmadı. Bizim WFC tweetimiz kredi tarafı: banka limiti -> tahvil/hisse ihracına kayış, Chanos'un ölçüsüyle uyumlu.
