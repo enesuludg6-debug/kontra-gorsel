@@ -11,7 +11,7 @@ for m in M:
     if not re.search(m["desen"], t): continue
     if m.get("yasak"):
         print(f"BAĞLAM HATA [{m['ad']}]: {m['yasak']} ({m['bilgi']})"); hata = 1
-    if m.get("gerek"):
+    if m.get("gerek") and os.environ.get("REGRESYON") != "1":  # gerileme testi tarihe bağlı satırı aramaz (Enes 09.12)
         ok = any(m["gerek"] in s and bugun in s for s in oz.splitlines())
         if not ok:
             print(f"BAĞLAM HATA [{m['ad']}]: arama_ozet.md'de bugün ({bugun}) tarihli '{m['gerek']}' satırı yok. Önce güncel beklentiyi ve yönü kaynakla yaz, sonra tweeti yaz. Kalıcı bilgi: {m['bilgi']}"); hata = 1

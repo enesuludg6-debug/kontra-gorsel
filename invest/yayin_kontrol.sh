@@ -12,7 +12,7 @@ python3 insan_puan.py < "$T" | tee /tmp/yk_insan.txt; grep -q "YENİDEN YAZ" /tm
 python3 rakam_kontrol.py < "$T" | tee /tmp/yk_rakam.txt; grep -q "HATA" /tmp/yk_rakam.txt && HATA=1   # kural 136-A/B
 python3 duzeltme_kontrol.py < "$T" || HATA=1   # kural 147-1 Enes düzeltme dersleri
 python3 tekrar_kontrol.py < "$T" || HATA=1
-python3 kalip_siklik.py < "$T" || HATA=1   # kural 158 kalıp kapanış günde 1
+TUR="$1" python3 kalip_siklik.py < "$T" || HATA=1   # kural 158 kalıp kapanış günde 1
 python3 uzman_kontrol.py "$1" < "$T" || HATA=1   # kural 170 uzman taraması (derin türler)
 python3 ta_onay.py < "$T" || HATA=1   # kural 171 TA Enes onayı
 python3 gorus_x_kontrol.py < "$T" || HATA=1   # kural 177 görüş tweetinde X taraması

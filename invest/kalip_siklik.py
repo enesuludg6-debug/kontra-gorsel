@@ -66,6 +66,8 @@ def _taslak(x):
     _o = dortlu(kelimeler(x["metin"])); return len(_d4 & _o) / max(1, min(len(_d4), len(_o))) >= 0.4
 son = [x for x in TW if x.get("metin") and not _taslak(x)][-20:]
 ws = kelimeler(raw)
+SABLON = os.environ.get("TUR") in ("BILANCO-RAKAM", "GUNUN-OLAYLARI")  # Enes 09.12: sabit şablonlu türde açılış ve 4'lü tekrar sayılmaz
+if SABLON: ws = []
 if len(ws) >= 3:
     ac = " ".join(ws[:3])
     if any(" ".join(kelimeler(x["metin"])[:3]) == ac for x in son):

@@ -27,7 +27,7 @@ def calistir(metin):
     sonuc = {}
     for ad, (kom, isaret) in DENETIM.items():
         r = subprocess.run([sys.executable, os.path.join(D, kom[0])] + kom[1:], input=metin, capture_output=True,
-                           text=True, cwd=D, env={**os.environ, "KALIP": "D"})
+                           text=True, cwd=D, env={**os.environ, "KALIP": "D", "REGRESYON": "1"})
         sonuc[ad] = (isaret not in r.stdout) if isaret else (r.returncode == 0)
     return sonuc
 

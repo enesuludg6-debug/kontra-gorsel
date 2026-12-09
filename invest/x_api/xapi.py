@@ -3,12 +3,33 @@ import json, os, sys, time, urllib.request, urllib.parse
 _kf = os.path.expanduser('~/.gizli/twitterapi_key')
 KEY = open(_kf).read().strip() if os.path.exists(_kf) else os.environ.get('TWITTERAPI_KEY', '')  # yoksa anahtarsız: bulut ağ sırrı ekler
 BASE = 'https://api.twitterapi.io'
+def _kaydet(path, d):
+    """MERKEZİ KREDİ KAYDI (Enes 09.12 12:59): her çağrı x_api/kredi_ham.log'a script + uç + dönen öğe sayısı + tahmini kredi.
+    Tahmin: twitterapi.io öğe başı ~15 kredi, çağrı başı en az 15 (bakiye çağrısı ücretsiz sayılır)."""
+    try:
+        import datetime as _d
+        if path.startswith('/oapi/my'): return
+        n = 0
+        if isinstance(d, dict):
+            ic = d.get('data') if isinstance(d.get('data'), dict) else {}
+            for k in ('tweets', 'followings', 'followers', 'users', 'replies'):
+                for v in (d.get(k), ic.get(k)):
+                    if isinstance(v, list): n = max(n, len(v))
+            if isinstance(d.get('data'), list): n = max(n, len(d['data']))
+        kr = max(15, 15 * n)
+        betik = os.path.basename(sys.argv[0] or '?')
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kredi_ham.log'), 'a') as f:
+            f.write(f"{_d.datetime.now(_d.timezone.utc).isoformat(timespec='seconds')}\t{betik}\t{path}\t{n}\t{kr}\n")
+    except Exception:
+        pass
 def get(path, **p):
     u = BASE + path + '?' + urllib.parse.urlencode({k: v for k, v in p.items() if v is not None})
     for i in range(3):
         try:
             r = urllib.request.Request(u, headers=({'x-api-key': KEY} if KEY else {}))
-            return json.load(urllib.request.urlopen(r, timeout=30))
+            d = json.load(urllib.request.urlopen(r, timeout=30))
+            _kaydet(path, d)
+            return d
         except Exception as e:
             if i == 2: raise
             time.sleep(2)
