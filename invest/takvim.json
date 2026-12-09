@@ -282,6 +282,16 @@
    "kural": "haftaici 15:00",
    "sonraki": "2026-12-09T15:00",
    "ne": "İÇERİK 15 (Enes 08.12 onay): açılış öncesi kısa: premarket en çok hareket eden evren hissesi + nedeni (UW ohlc premarket / haber) ya da sezonsallık/açığa satış (format 7-8). Kart ya da logo."
+  },
+  "viral_benzer_1": {
+   "kural": "gunluk 14:00",
+   "sonraki": "2026-12-09T14:00",
+   "ne": "VİRAL BENZER (Enes 09.12 11:40, günde 2): önce `HIZLI=1 python3 invest/x_api/tara.py 3` (normal taramaya dahil, ek kredi yok), sonra `python3 invest/viral_bul.py 5`: takipçiye göre en çok beğeni alan tweetleri sırala. İlk 5'te bizim alana uyan (Bölüm 1.2), doğrulanabilir rakamı olan, son 24 saatte bizde aynı konu/rakam olmayan biri var mı bak. TUTMA İHTİMALİ: konu Türk X'inde konuşulmuyorsa (tr_bosluk.py BOŞ/KALABALIK), bizim veride benzer tür ortalamanın üstündeyse (performans_veri tur ortalaması) ve tahmin/söylenti değil de belgeye dayanıyorsa VAR. VARSA: konuyu 2 kaynakla doğrula, aynı açıyı kendi sözümüz + kendi hesabımızla yaz (kopya yok, 3.3-A anlam + sonuç), kapı GEÇTİ, görsel, Buffer. YOKSA: DONGU'ya 'viral: aday yok (neden)' yaz, zorla tweet yok. Söylenti/tahmin tweeti (ör. '10-Q gelmeyecek') viral olsa da atılmaz."
+  },
+  "viral_benzer_2": {
+   "kural": "gunluk 21:00",
+   "sonraki": "2026-12-09T21:00",
+   "ne": "VİRAL BENZER (Enes 09.12 11:40, günde 2): önce `HIZLI=1 python3 invest/x_api/tara.py 3` (normal taramaya dahil, ek kredi yok), sonra `python3 invest/viral_bul.py 5`: takipçiye göre en çok beğeni alan tweetleri sırala. İlk 5'te bizim alana uyan (Bölüm 1.2), doğrulanabilir rakamı olan, son 24 saatte bizde aynı konu/rakam olmayan biri var mı bak. TUTMA İHTİMALİ: konu Türk X'inde konuşulmuyorsa (tr_bosluk.py BOŞ/KALABALIK), bizim veride benzer tür ortalamanın üstündeyse (performans_veri tur ortalaması) ve tahmin/söylenti değil de belgeye dayanıyorsa VAR. VARSA: konuyu 2 kaynakla doğrula, aynı açıyı kendi sözümüz + kendi hesabımızla yaz (kopya yok, 3.3-A anlam + sonuç), kapı GEÇTİ, görsel, Buffer. YOKSA: DONGU'ya 'viral: aday yok (neden)' yaz, zorla tweet yok. Söylenti/tahmin tweeti (ör. '10-Q gelmeyecek') viral olsa da atılmaz."
   }
  }
 }
