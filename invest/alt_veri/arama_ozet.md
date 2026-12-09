@@ -1065,3 +1065,7 @@ ikinci derece: talkmarkets.com
 - Kaynak 1 (birincil): federalreserve.gov FOMC takvimi 2026: 27-28 Oca, 17-18 Mar, 28-29 Nis, 16-17 Haz, 28-29 Tem, 15-16 Eyl, 27-28 Eki, 8-9 Ara.
 - Kaynak 2 (veri): UW get_ticker_ohlc SPY günlük kapanış, karar günü / önceki gün: 28.01 -%0,01, 18.03 -%1,40, 29.04 -%0,02, 17.06 -%1,25, 29.07 -%1,54, 16.09 -%0,44, 28.10 +%0,34. 7'de 6 eksi, ortalama -%0,62 (kendi hesabımız).
 - Tetik: @Mr_Derivatives 'Of the 7 FOMC's in 2026, the $SPX closed red on 6' (19,5 bin gör, 0,6 s) -> kendi verimizle sınandı: TUTUYOR (SPY ile).
+
+## 09.12 16:15 GEX-QQQ
+- UW get_gex_levels QQQ oi (08.12 21:15Z): call duvarı 651, put duvarı 648, gamma dönüşü 649,2, mıknatıs 650. SPY: dönüş 724,29, put 723, call 750.
+- UW get_ticker_ohlc QQQ 09.12 premarket 646,45 (açılış 644,6, düşük 642,375). Fiyat dönüş ve put duvarının altında -> negatif gamma bölgesi.
