@@ -1056,3 +1056,7 @@ ikinci derece: talkmarkets.com
 - Mike Cannon-Brookes (CEO, kurucu) 11.11-07.12 arası 18 işlem gününde her gün 13.400 Class A hisse aldı = 241.200 hisse; ort 143,87 $, toplam ~34,7 mn $ (kendi hesap, UW fiyatları)
 - Alımlar 9 Ağustos 2026'da kurulan 10b5-1 planıyla, aile tröstü CBC Co Pty (Cannon-Brookes Head Trust) üzerinden (kalkine); tröstteki Class A 517.140'a çıktı
 - TEAM 08.12 kapanış 139,53 $; ortalama alış fiyatının %3 altında (kendi hesap)
+
+## 09.12 13:40 SNPS-TRANSKRIPT (bigdata: Quartr transkript DFDCD37BD8AB2967E87717B0C4784D8E) + AVGO-BEKLENTI (AV EARNINGS_ESTIMATES)
+- SNPS CFO: mali 2027'de beklenen bazı büyük müşteri ödemeleri mali 2026'nın son günlerinde alındı (serbest nakit 3 mr $, rehberden 400 mn $ fazla); yıllık rehber 'erken dönemde güncellemiyoruz' gerekçesiyle sabit; 1. yarı/2. yarı gelir dağılımı %49/%51; birikim artışı 3,1 mr $ (uygulamaya özel IP anlaşmaları + EDA); Vivek Arya (BofA) Q&A'da yıllık rehberin neden yükseltilmediğini sordu -> 09.12 00:32 'öne çekme' yorumumuz yönetim sözüyle uyumlu
+- AVGO Ekim 2026 çeyreği beklenti (AV): HBK 3,8279 $ (40 analist), gelir 34,89 mr $ (38 analist); Ocak 2027 çeyreği HBK 4,0961, gelir 36,95 mr $; son 30 gün HBK revizyonu 2 yukarı 0 aşağı
