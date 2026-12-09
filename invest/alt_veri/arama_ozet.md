@@ -1082,3 +1082,10 @@ ikinci derece: talkmarkets.com
 - kötümser: @RealJimChanos (553b): asıl ölçü yeni gelir başına gereken sermaye, yeni teminatlı borcun marjinal faizi değil. @wallstengine: CRWV karma raf kaydı (hisse ya da borç satabilir).
 - iyimser: @blockspace: $NBIS BofA kaldıraçlı finansman konferansı: 40-45 mr$ yatırım, 17-20 mr$ müşteri ön ödemesi, 2027 4Ç başabaş yolu. @jdchilders57 NBIS pozisyon artırdı.
 - en iyi: @RealJimChanos (sermaye yoğunluğu ölçüsü, ikinci derece etki) / sınandı: CRWV karma raf kaydı 07.12 DONGU'da doğrulanmış (Buffer 6b16afb9); NBIS ön ödeme rakamı tek kaynak -> tweette kullanılmadı. Bizim WFC tweetimiz kredi tarafı: banka limiti -> tahvil/hisse ihracına kayış, Chanos'un ölçüsüyle uyumlu.
+## 09.12 17:38 APO-SPCX-KREDI
+- @wallstengine 17:25 (0,2 s): Apollo CEO Marc Rowan: SpaceX 40 mr$ istedi, Apollo ve ortakları 44 mr$ verdi; çip teminatlı, SpaceX garantili krediler tahvillerden daha yüksek getiri. Bağlam: WFC AI kredi limiti (16:55 tweetimiz). Tek güvenilir hesap, açık alıntı (T5).
+
+## 09.12 17:42 X-GORUS $SPCX
+- iyimser: @wallstengine (Rowan): SpaceX 40 mr$ istedi, 44 mr$ talep geldi; çip teminatlı krediye iştah var.
+- kötümser: @spcxGOD (168b): analistlere göre SpaceX 2027 AI veri merkezi (13-20 GW, 325-552 mr$) için 1,4 milyar yeni hisseyle seyreltme yapabilir. @Bearlovesbull: TSLA-SPCX birleşme görüşmeleri bitti, değerleme farkı.
+- en iyi: seyreltme riski (finansmanın ikinci derece etkisi) / sınandı: 44 mr$ kredi tek kaynak (Rowan, açık alıntı); seyreltme sayısı tek kaynak -> tweette rakam kullanılmadı, yön verildi.
