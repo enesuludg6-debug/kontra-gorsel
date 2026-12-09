@@ -1112,3 +1112,6 @@ ikinci derece: talkmarkets.com
 ## 09.12 20:45 HAWLEY-VM-MORATORYUM
 - NBC (canlı blog, 09.12): Hawley, Moratorium on AI Data Centers Act, 1 yıl ulusal inşaat yasağı; gerekçe elektrik faturası. Teyit: businessupturn (FinancialJuice), chaincatcher. X: @wallstengine.
 - wisevoter 08.12: Massachusetts başsavcılığı 3 belediye yasağını onayladı, 10 incelemede.
+
+## 09.12 22:10 FED-KARAR
+- @wallstengine: +25 bp 4,00-4,25, oy birliği, 2027 için 2 artırım daha, enflasyon "yüksek". @StockSavvyShay: 25 bp artırım teyit. Beklenti 11-1 Waller 50 bp karşı oy (fxbrokertrust). FedWatch 
