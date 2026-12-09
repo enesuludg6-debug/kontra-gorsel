@@ -524,3 +524,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 00:02 ENES 00:00 portföy güncellemesi: BE girdi, Tesla (2x ETF) çıktı; görsel Enes'e gönderildi (taslak/portfoy/portfoy_gorsel.py), tweeti Enes atar.
 - 10.12 00:04 Enes 00:01 'daha prof, hedge fund gibi': fon raporu tarzı portföy görseli (taslak/portfoy/portfoy_rapor.py) Enes'e gönderildi; endeks ve hisse günlükleri Yahoo. NVDA 10-Q 00:02 itibarıyla yok.
 - 10.12 00:05 Enes 00:03: portföy raporunda hisse başı günlük getiri sütunu YOK (yalnız ağırlık); portfoy_rapor.py güncellendi.
+- 10.12 00:07 ENES 00:05 kural: portföy atıp görsel isterse hep aynı fon raporu tasarımı (ta-portfoy 6.4, ornek/portfoy_rapor.png).
