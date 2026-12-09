@@ -1040,3 +1040,14 @@ ikinci derece: talkmarkets.com
 - en iyi: @KobeissiLetter (habere CNBC kaynağı + karar öncesi zamanlama) / sınandı: CNBC, Reuters, Forbes aynı; fiyatlama FedWatch'ta değişmedi (%95-96)
 - iyimser: baskıya rağmen artırım Fed bağımsızlığını teyit eder (kendi okuma, FedWatch fiyatlaması)
 - kötümser: @RealSimpleAriel/@KobeissiLetter: siyasi baskı yükseliyor, bağımsızlık riski tahvil risk primini artırabilir; 10 yıllık ~%5 (wisevoter)
+
+## NVDA-10Q-IDDIA (09.12 11:50; @MrMikeInvesting 2130427199799071074, stockanalysis.com 04.12, fool.com 06.12, seekingalpha 04.12, UW OHLC)
+- İddia (@MrMikeInvesting, kaynaksız 'numerous sources'): 10-Q '%100 temiz', gecikme yalnız soruşturmanın son onayı + dış hukuk danışmanı; 196.361 gör, 2.521 beğeni
+- Doğrulanan: 04.12 NT 10-Q; Huang soruşturması finansal raporlama kontrollerinde 'önemli zayıflık' (material weakness) buldu (stockanalysis, fool); Tayvan sevkiyatlarında kontrollü ürün uyumu yeniden değerlendiriliyor (seekingalpha); 10-Q son gün 09.12 (fool)
+- sınandı: şirket önemli zayıflığı zaten NT 10-Q'da açıkladı -> 10-Q bunu içermek zorunda (SOX 302/404 beyanı); '%100 temiz' iddiası bu açıdan tutmaz; temiz olabilecek kısım rakamlarda yeniden düzenleme olmaması
+- NVDA 08.12 kapanış 129,86 (UW); zirve 239 (06.10, kendi önceki tweet 08.12) -> -%45,7
+
+## 09.12 11:52 X-GORUS $NVDA
+- iyimser: @MrMikeInvesting (10-Q temiz, kaynaksız), @MrMikeInvesting (Cramer gözyaşı = dip benzetmesi)
+- kötümser: @shallowdives1 (10-Q verilemez, 120 altı tahmini), @KobeissiLetter (04.12 'yeni Enron' anlatısı)
+- en iyi: hiçbiri belgeye dayanmıyor; sınandı: NT 10-Q'daki önemli zayıflık açıklaması 10-Q'ya girmek zorunda -> '%100 temiz' tutmaz
