@@ -1024,3 +1024,8 @@ ikinci derece: talkmarkets.com
 ## 09.12 10:15 FED-YON (kiplinger, finance.yahoo, time.news, gsmglobalnews, newslantern)
 - FED-YON 09.12: FedWatch 25 bp artırım %95-96,3 (yahoo %95, time.news %96,3), 50 bp %4-5; toplam artırım %100 (kiplinger); 3,75-4,00 -> 4,00-4,25; Ocak sonrası 4,25-4,50 olasılığı %67 (kiplinger). Karar 22:00 TSİ, Başkan Kevin Warsh basın toplantısı (gsmglobalnews). Yön: ARTIRIM.
 - 09.12 UW takvim: 18:00 ABD ikinci el konut satışları (beklenti 3,60 mn, önceki 3,80 mn); kapanış sonrası AVGO (HBK bkl 3,45, beklenen hareket ~27,9 $) ve ADBE (HBK bkl 5,11)
+
+## ORCL-OI (09.12 11:10; UW get_open_interest_changes + OHLC)
+- ORCL270319P00070000: açık kontrat 1.843 (07.12) -> 25.673 (08.12 sabah teyit), +23.830; 07.12 hacim 26.105, prim 12,54 mn $, alış tarafı 23.679 (%91), çok bacaklı 25.633 (%98); 14:40 UTC tek blok ~23.400
+- ORCL kapanış 08.12 97,18 $; kullanım fiyatı %28 aşağıda; vade 19.03.2027 (100 gün); bilanço 14.12 (UW next_earnings_date); IV sırası 92,9
+- Yön: çok bacaklı -> düz düşüş bahsi denemez (5.18 BELIRSIZ/KORUNMA_OLASI dili)
