@@ -1020,3 +1020,7 @@ ikinci derece: talkmarkets.com
 - SNPS sınandı (kendi hesap): yıllık HBK rehberi orta 19,08 - Ocak çeyreği orta 5,27 = 13,81 / 3 = 4,60 $ kalan çeyrek ortalaması (Ocak'tan düşük); gelir 11,15 - 2,85 = 8,30 / 3 = 2,77 mr $ (Ocak 2,85'ten düşük) -> güç öne çekilmiş olabilir
 - AVAV normal kapanış 104,64 (UW), mesai sonrası 116,26 (UW) = +%11,1; opsiyon beklenen hareket %10,9 (UW)
 - AVAV sınandı: yıllık gelir rehberi 2,125-2,225 -> 2,175-2,275 (panabee); 2. yarı 1,15-1,25 mr $ gerekiyor, ilk yarı 1,03 (panabee); birikim 2,0 mr $ ikinci yarıyı karşılıyor; brüt marj %27 beklenti %27,6 altında (@wallstengine); RBC hedefi 180 -> 150 (stocktwits, bilanço öncesi)
+
+## 09.12 10:15 FED-YON (kiplinger, finance.yahoo, time.news, gsmglobalnews, newslantern)
+- FED-YON 09.12: FedWatch 25 bp artırım %95-96,3 (yahoo %95, time.news %96,3), 50 bp %4-5; toplam artırım %100 (kiplinger); 3,75-4,00 -> 4,00-4,25; Ocak sonrası 4,25-4,50 olasılığı %67 (kiplinger). Karar 22:00 TSİ, Başkan Kevin Warsh basın toplantısı (gsmglobalnews). Yön: ARTIRIM.
+- 09.12 UW takvim: 18:00 ABD ikinci el konut satışları (beklenti 3,60 mn, önceki 3,80 mn); kapanış sonrası AVGO (HBK bkl 3,45, beklenen hareket ~27,9 $) ve ADBE (HBK bkl 5,11)
