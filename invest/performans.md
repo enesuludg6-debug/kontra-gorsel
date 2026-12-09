@@ -481,3 +481,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 10.12 | 00:17 | BILANCO-RAKAM | AVGO mali 2026 4C rakam | logo | 6b19c54eb612582ec323156b |
 | 10.12 | 00:23 | BILANCO-ANALIZ | ADBE 2027 ARR rehberi | logo | 6b19c6defc2463bb7bc26d9d |
 | 10.12 | 00:33 | BILANCO-ANALIZ | AVGO YZ rehberi ve alacaklar | logo | 6b19c90ffc2463bb7bc304f9 |
+| 10.12 | 00:47 | SONDAKIKA | NVDA 10-Q dosyalandi | logo | 6b19cc56a176b4051a368b91 |

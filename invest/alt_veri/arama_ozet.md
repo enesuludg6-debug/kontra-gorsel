@@ -1166,3 +1166,21 @@ ikinci derece: talkmarkets.com
 - en iyi: @JonkooTrades (rehberi yıllık hedefe bağlıyor, marjı ürün karmasıyla açıklıyor) / sınandı (8-K ex99, sec.gov): düzeltilmiş brüt marj %77,9 (4Ç25) -> %75,0 (3Ç26) -> %72,6; faaliyet marjı rehberi %66 korunuyor. Alacaklar 7,1 -> 19,9 Mr $ (mali yıl sonundan sonuna), çeyrekte 6,2 Mr $ arttı; stok 2,3 -> 5,7 Mr $. Alacak tahsil süresi 36 -> 51 gün (91 gün, kendi hesap).
 - 115 Mr $ için 1Ç 26,0 sonrası çeyreklik +%6,6 yetiyor (kendi hesap); 4Ç->1Ç rehberi +%16,6. Mali 2026 YZ çip geliri 8,4+10,8+16,7+22,3 = 58,2 Mr $ (8-K'lar).
 - Yazılım 8,9 Mr $ (+%28), geri alım yetkisi 20 Mr $ (31.12.2027'ye kadar), temettü 0,72 $. Kapanış 316,37; 00:31'de 318,34 = +%0,6. 318 / (3,91x4) = 20,3x (kendi hesap).
+
+## 10.12 00:46 NVDA-10Q-GELDI
+- Dosyalandı 00:42 TSİ: @LiveSquawk, @StockMKTNewz 00:42, @KobeissiLetter 00:43, @CNBC 00:45 (00:33'teki Reuters uyarısı yanlıştı, geri çekildi). Son saat 01:30 TSİ, yani 48 dakika kala.
+- Düzeltme (restatement) gerekmiyor; önceki iç kontrol sonuçları ve denetçinin iç kontrol raporu güvenilir değil: @tradfi (10-Q özeti) 00:42, @CheddarFlow 00:43. 04.12 NT 10-Q ile aynı (edgarstat.com, cellcog.ai).
+- Huang: 11 Kasım'da istifa, sonra göreve dönüş; mali 2028'e kadar yıllık maaş 1 $, nakit prim ve yeni hisse yok; 189 Mn $ kazanılmamış hisse hakkını kaybetti (@wallstengine, @FirstSquawk, @financialjuice; SEC belgesi).
+- Zayıflıkları gidermek için önlemlere başladı (@FirstSquawk). Yöneticilere 15'er Mn $ kalma hissesi (@StockMKTNewz, 8-K).
+- Fiyat: kapanış 132,82, 00:46'da 135,00 = +%1,6 (Yahoo).
+
+## 10.12 00:46 X-GORUS $NVDA
+- iyimser: @garyblack00 (04.12) 10-Q gecikmesini büyük risk görmüyordu; @ripster47 (09.12) değişiklik çıkmazsa önü açık
+- kötümser: @CheddarFlow: iç kontrol ve denetçi raporuna güvenilmiyor; unite.ai: yönetim kurulu soruşturması bitmedi
+- en iyi: edgarstat.com (kontrol zayıflığı ile rakam hatasını ayırıyor) / sınandı: 10-Q özeti düzeltme yok diyor, iki hesap aynı
+
+## 10.12 00:50 NVDA-10Q-AYRINTI
+- 10-Q (sec.gov nvda-20261025, arama özeti metni): bir müşteriye yapılan kontrollü ürün Tayvan teslimatları ABD ihracat kuralları açısından inceleniyor; ihlal varsa şirket kendisi bildirecek; ceza makul ölçüde mümkün ve önemli olabilir; tutar tahmin edilemiyor, erken aşama. Aynısı: @tradfi, @zerohedge, @faststocknewss, @econoar.
+- Rakamlar 17 Kasım bülteniyle aynı: gelir 115,84 Mr $, net kâr 65,29 Mr $, HBK 2,70 $, brüt marj %74,8 (@stockmom, @econoar).
+- Huang soruşturması sürüyor; 10.12'de Temsilciler Meclisi İstihbarat Komitesi'nde ifade (@faststocknewss; 06.12 KobeissiLetter). SEC, DOJ ve Ticaret Bakanlığı Megaspeed'i inceliyor (@zerohedge, @econoar).
+- 10-Q sayfası WebFetch ile açılmadı; Item 4 metni doğrudan okunamadı, ikincil kaynaklarla teyit.

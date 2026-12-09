@@ -533,3 +533,5 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 00:23 (10.12) AUTO (BILANCO-ANALIZ): 20261210_0025_adbe_analiz_logo.jpg (logo) - ADBE analiz; kapi GECTI Buffer 6b19c6defc2463bb7bc26d9d. Son 3 duzen: logo, logo, logo.
 - 10.12 00:34 AVGO ANALIZ 00:33 atıldı (Buffer 6b19c90f; 8-K rakamlarıyla; kör okur 2 cümle işaretledi, silindi, BEGENI EVET; uzun analiz Enes kuralı). Not: yasak.py 54-F 'dörtle' içindeki 'rtle'yi yem sanıyor (kelime sınırı eksik, düzeltme adayı). NVDA 10-Q 00:31 itibarıyla yok; 00:45 takipte.
 - 00:33 (10.12) AUTO (BILANCO-ANALIZ): 20261210_0025_avgo_analiz_logo.jpg (logo) - AVGO analiz; kapi GECTI Buffer 6b19c90ffc2463bb7bc304f9. Son 3 duzen: logo, logo, logo.
+- 10.12 00:47 NVDA 10-Q SONDAKIKA atıldı (Buffer 6b19cc56, dosyalamadan ~5 dk sonra; 20/20; kör okur 2 tur, işaretli cümle silindi). Ayrıntı (Tayvan ceza riski) takip tweeti hazırlanıyor.
+- 00:47 (10.12) AUTO (SONDAKIKA): 20261210_0100_nvda_10q_logo.jpg (logo) - NVDA 10-Q; kapi GECTI Buffer 6b19cc56a176b4051a368b91. Son 3 duzen: logo, logo, logo.
