@@ -522,3 +522,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 09.12 23:54 ENES 23:51: NVDA 10-Q açıklanana kadar tara ve tweet at; geç kalırsa 'paylaşılmadı'. Zincir 00:00'dan 10 dk'da bir (x_api/nvda_10q.py), 01:33 son saat kontrolü. EDGAR ağ izni yok, dosyalama X/web kaynaklarından.
 - 09.12 23:56 ENES 23:53 kredi sorusu: NVDA takibi 10 dk'lık ayrı zincir yerine mevcut işlere bindirildi; ek uyanma yalnız 00:45, 01:20, 01:33. nvda_10q.py yalnız son N dk'yı çeker.
 - 10.12 00:02 ENES 00:00 portföy güncellemesi: BE girdi, Tesla (2x ETF) çıktı; görsel Enes'e gönderildi (taslak/portfoy/portfoy_gorsel.py), tweeti Enes atar.
+- 10.12 00:04 Enes 00:01 'daha prof, hedge fund gibi': fon raporu tarzı portföy görseli (taslak/portfoy/portfoy_rapor.py) Enes'e gönderildi; endeks ve hisse günlükleri Yahoo. NVDA 10-Q 00:02 itibarıyla yok.
