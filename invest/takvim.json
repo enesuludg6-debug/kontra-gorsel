@@ -292,6 +292,16 @@
    "kural": "gunluk 21:05",
    "sonraki": "2026-12-09T21:05",
    "ne": "VİRAL BENZER (Enes 09.12 11:40, günde 2): nabızın kendi taramasından hemen sonra (AYRI TARAMA YOK, ek kredi 0; Enes 09.12 11:42) `python3 invest/viral_bul.py 5`: takipçiye göre en çok beğeni alan tweetleri sırala. İlk 5'te bizim alana uyan (Bölüm 1.2), doğrulanabilir rakamı olan, son 24 saatte bizde aynı konu/rakam olmayan biri var mı bak. TUTMA İHTİMALİ: konu Türk X'inde konuşulmuyorsa (tr_bosluk.py BOŞ/KALABALIK), bizim veride benzer tür ortalamanın üstündeyse (performans_veri tur ortalaması) ve tahmin/söylenti değil de belgeye dayanıyorsa VAR. VARSA: konuyu 2 kaynakla doğrula, aynı açıyı kendi sözümüz + kendi hesabımızla yaz (kopya yok, 3.3-A anlam + sonuç), kapı GEÇTİ, görsel, Buffer. YOKSA: DONGU'ya 'viral: aday yok (neden)' yaz, zorla tweet yok. SÖYLENTİ/İDDİA de seçilebilir (Enes 09.12 11:46 + 11:53): ALINTI YOK, kendi kısa tweetimiz; dikkat çeken şey iddianın kendisi, uzun analiz istenmez. Biçim: 1-3 kısa cümle, iddia açıkça 'iddia ediliyor / söyleniyor / X'te konuşuluyor' diye işaretlenir (doğrulanmış gibi yazılmaz, 'kesinleşti' denmez), varsa tek doğrulanmış bağlam rakamı. Kapı türü SONDAKIKA; görsel logo."
+  },
+  "gunluk_karne": {
+   "kural": "gunluk 09:45",
+   "sonraki": "2026-12-10T09:45",
+   "ne": "GÜNLÜK KARNE (Enes 09.12 12:59): `python3 invest/ogren.py topla 2` (tazele) sonra `python3 invest/gunluk_karne.py karne`; Enes'e TEK SendUserMessage: en iyi 3 / en kötü 3 (oran + bir cümle neden: tür, saat, görsel, açılış) + bugün neyi değiştiriyorum (1 satır). Tweet yok. DONGU tek satır."
+  },
+  "ses_olcum": {
+   "kural": "haftalik 0 10:15",
+   "sonraki": "2026-12-14T10:15",
+   "ne": "HAFTALIK SES ÖLÇÜMÜ (Enes 09.12 12:59): `python3 invest/gunluk_karne.py ses 7` -> geçen haftaki oranla kıyasla (DONGU'da 'SES ÖLÇÜMÜ' satırı); oran düşüyorsa 'çok ai' dersleri tutuyor. Enes'e karne mesajına tek satır ekle. Taban 09.12: 186 tweetin %29'u takılıyor (kapı sonradan sıkılaştı, eski tweetler)."
   }
  }
 }
