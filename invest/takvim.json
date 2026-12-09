@@ -281,8 +281,9 @@
   },
   "icerik_15": {
    "kural": "haftaici 15:00",
-   "sonraki": "2026-12-09T15:00",
-   "ne": "İÇERİK 15 (Enes 08.12 onay): açılış öncesi kısa: premarket en çok hareket eden evren hissesi + nedeni (UW ohlc premarket / haber) ya da sezonsallık/açığa satış (format 7-8). Kart ya da logo."
+   "sonraki": "2026-12-10T15:00",
+   "ne": "İÇERİK 15 (Enes 08.12 onay): açılış öncesi kısa: premarket en çok hareket eden evren hissesi + nedeni (UW ohlc premarket / haber) ya da sezonsallık/açığa satış (format 7-8). Kart ya da logo.",
+   "son": "2026-12-09T15:06"
   },
   "viral_benzer_1": {
    "kural": "gunluk 14:05",
