@@ -275,8 +275,9 @@
   },
   "icerik_13": {
    "kural": "haftaici 13:00",
-   "sonraki": "2026-12-09T13:00",
-   "ne": "İÇERİK 13 (Enes 08.12 onay): UW analist notu (format 9, get_analyst_ratings bugün) ya da yönetici alımı (format 6, get_insider_transactions, yalnız alım). Bizim evrende en olağandışı olan; zayıfsa sıradaki formata geç. Kart zorunlu."
+   "sonraki": "2026-12-10T13:00",
+   "ne": "İÇERİK 13 (Enes 08.12 onay): UW analist notu (format 9, get_analyst_ratings bugün) ya da yönetici alımı (format 6, get_insider_transactions, yalnız alım). Bizim evrende en olağandışı olan; zayıfsa sıradaki formata geç. Kart zorunlu.",
+   "son": "2026-12-09T13:07"
   },
   "icerik_15": {
    "kural": "haftaici 15:00",
