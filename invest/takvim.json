@@ -88,11 +88,6 @@
    "sonraki": "2027-02-15T09:05",
    "ne": "çeyreklik 13F serisi başlangıcı | G13 (gelistirme.md, Enes 05.12): 10 gün boyunca büyük fon yeni giriş/tam çıkış/%50+ değişim, günde en çok 3, seri başlığı yok; bitince 17.05, 16.08, 16.11 için yeniden kur."
   },
-  "avgo_adbe_beklenti": {
-   "kural": "tek",
-   "sonraki": "2026-12-09T18:00",
-   "ne": "AVGO + ADBE bilanço öncesi beklenti tweeti (sade_kart bilanco; AVGO HBK iki kaynakta farklı: UW street 3,82 / eps_mean 3,45, AV 3,83 -> teyitli olanı yaz)"
-  },
   "avgo_adbe_bilanco": {
    "kural": "tek",
    "sonraki": "2026-12-10T00:05",

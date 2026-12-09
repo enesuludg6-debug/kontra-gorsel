@@ -78,9 +78,12 @@ def kontrol(metin):
     # B (Enes 09.12 13:57): beğeni testi; HAYIR alan tweet atılmaz (ilk 2 saat beğeni oranı keşfi belirler, eşik ~%1,5)
     o = ozet(metin)
     try:
+        son = None
         for l in open(KAYIT):
-            j = json.loads(l)
-            if j["ozet"] == o and time.time() - j["t"] < 2 * 3600:
+            x = json.loads(l)
+            if x["ozet"] == o and time.time() - x["t"] < 2 * 3600: son = x  # en son kayıt geçerli
+        for j in ([son] if son else []):
+            if True:
                 if "YARIM" in j["sonuc"].upper() and "TAMAMLANDI" not in j["sonuc"].upper():
                     print("  YARIM ÇIKARIM HATA (Enes 09.12 17:01): sonucun hisseye/şirkete etkisi eksik; tamamla, yeniden okut, kaydet '... TAMAMLANDI'."); return 1
                 if "BEGENI:EVET" not in j["sonuc"].replace(" ", "").upper():
