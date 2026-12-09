@@ -1029,3 +1029,14 @@ ikinci derece: talkmarkets.com
 - ORCL270319P00070000: açık kontrat 1.843 (07.12) -> 25.673 (08.12 sabah teyit), +23.830; 07.12 hacim 26.105, prim 12,54 mn $, alış tarafı 23.679 (%91), çok bacaklı 25.633 (%98); 14:40 UTC tek blok ~23.400
 - ORCL kapanış 08.12 97,18 $; kullanım fiyatı %28 aşağıda; vade 19.03.2027 (100 gün); bilanço 14.12 (UW next_earnings_date); IV sırası 92,9
 - Yön: çok bacaklı -> düz düşüş bahsi denemez (5.18 BELIRSIZ/KORUNMA_OLASI dili)
+
+## TRUMP-FED-EPOSTA (09.12 11:50; CNBC 08.12 + 09.12, Reuters/streetinsider, wsls (CNBC+NYT), Forbes, investing.com)
+- Trump'ın yardımcısı Natalie Harp hafta sonu Fed Yönetim Kurulu üyelerine e-posta gönderip Trump'ın faiz indirimi talebini iletti; iki kaynak CNBC'ye doğruladı; NYT de yazdı
+- Trump 08.12 akşam Truth Social: 'To Members of the Federal Reserve Board', ABD dünyadaki en düşük faizi ödemeli
+- Fed bugün (09.12 22:00 TSİ) 25 bp artırım bekleniyor, FedWatch %95-96,3; Ocak sonrası 4,25-4,50 %67 (FED-YON 09.12)
+- Viral kaynak: @KobeissiLetter 2130497685920546990 (443-519 bin gör)
+
+## 09.12 11:50 X-GORUS $SPY
+- en iyi: @KobeissiLetter (habere CNBC kaynağı + karar öncesi zamanlama) / sınandı: CNBC, Reuters, Forbes aynı; fiyatlama FedWatch'ta değişmedi (%95-96)
+- iyimser: baskıya rağmen artırım Fed bağımsızlığını teyit eder (kendi okuma, FedWatch fiyatlaması)
+- kötümser: @RealSimpleAriel/@KobeissiLetter: siyasi baskı yükseliyor, bağımsızlık riski tahvil risk primini artırabilir; 10 yıllık ~%5 (wisevoter)
