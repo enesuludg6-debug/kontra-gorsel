@@ -21,9 +21,9 @@
   },
   "acilis_notu": {
    "kural": "haftaici 18:00",
-   "sonraki": "2026-12-09T18:00",
+   "sonraki": "2026-12-10T18:00",
    "ne": "Enes'e 'ben olsam': portföy + en iyi 3-4 aday (açılış+30 dk)",
-   "son": "2026-12-08T18:10"
+   "son": "2026-12-09T19:07"
   },
   "sektor": {
    "kural": "haftaici 20:00",
@@ -100,9 +100,9 @@
   },
   "seri_balina": {
    "kural": "gunluk 19:00",
-   "sonraki": "2026-12-09T19:00",
+   "sonraki": "2026-12-10T19:00",
    "ne": "SERİ 1 Günün balinası: son işlem gününün en büyük tek opsiyon işlemi (UW get_flow_alerts, prim sırası, ask tarafı ağırlıklı), sade_kart opsiyon kartı. Hafta sonu Cuma verisi; o gün tweetlenmemiş ticker. | Enes 06.12: ÖNCE balina_yon.py etiketi (gunluk-isler 5.18), yayından SONRA balina_yon.py takip (5.19).",
-   "son": "2026-12-08T19:07"
+   "son": "2026-12-09T19:07"
   },
   "seri_kavram": {
    "kural": "haftaici 21:00",
@@ -130,8 +130,9 @@
   },
   "seri_bellek": {
    "kural": "haftalik 2 19:00",
-   "sonraki": "2026-12-09T19:00",
-   "ne": "SERİ 6 Çarşamba 'Bellek ve çip nabzı': DRAM/NAND fiyat haberleri, MU/SNDK/SK Hynix/Samsung gelişmeleri, TrendForce verisi; haftanın tek en önemli bellek gelişmesi."
+   "sonraki": "2026-12-16T19:00",
+   "ne": "SERİ 6 Çarşamba 'Bellek ve çip nabzı': DRAM/NAND fiyat haberleri, MU/SNDK/SK Hynix/Samsung gelişmeleri, TrendForce verisi; haftanın tek en önemli bellek gelişmesi.",
+   "son": "2026-12-09T19:07"
   },
   "seri_aciga": {
    "kural": "haftalik 3 19:00",
@@ -183,9 +184,9 @@
   },
   "oi_birikim": {
    "kural": "haftaici 18:15",
-   "sonraki": "2026-12-09T18:15",
+   "sonraki": "2026-12-10T18:15",
    "ne": "U1 Biriken bahis (gelistirme.md): get_open_interest_changes min_days_of_oi_increases>=5, 10 mlr $+, prim 1 mn $+; bid ağırlıklıysa U2 satıcı hikâyesi. Günde 1.",
-   "son": "2026-12-08T18:10"
+   "son": "2026-12-09T19:07"
   },
   "tide": {
    "kural": "haftaici 23:00",
