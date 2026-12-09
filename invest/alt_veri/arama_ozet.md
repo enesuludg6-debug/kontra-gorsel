@@ -1117,3 +1117,11 @@ ikinci derece: talkmarkets.com
 - @wallstengine: +25 bp 4,00-4,25, oy birliği, 2027 için 2 artırım daha, enflasyon "yüksek". @StockSavvyShay: 25 bp artırım teyit. Beklenti 11-1 Waller 50 bp karşı oy (fxbrokertrust). FedWatch 
 ## 09.12 22:10 FED-KARAR
 - @wallstengine: +25 bp 4,00-4,25, oy birliği, 2027 için 2 artırım daha, enflasyon 'yüksek'. @StockSavvyShay: 25 bp artırım teyit. Beklenti 11-1, Waller 50 bp karşı oy (fxbrokertrust). FedWatch %95+ (FED-YON).
+
+## 09.12 23:12 BILANCO-HAZIRLIK $ADBE $AVGO
+- ADBE mali 2026 4Ç beklenti: gelir 6,83 Mr $ (AV 28 analist, Benzinga, MarketBeat), HBK 6,33 $ (AV 30 analist). Şirket rehberi gelir 6,80-6,85 Mr $, HBK 6,30-6,35 $, faaliyet marjı ~%44 (Yahoo/Zacks). Geçen yıl 6,19 Mr $ / 5,50 $.
+- ADBE ARR: mali 2026 hedefi yıllık +%10,2; bu ~28,28 Mr $ toplam ARR ve 4Ç'de ~0,78 Mr $ net yeni ARR demek (getcompound, trendandticker 777 Mn $); 3Ç net yeni ARR 0,40 Mr $.
+- ADBE 1Ç27 beklenti: gelir 7,07 Mr $ (AV) / 7,08 (FactSet), HBK 6,76 $ (AV). Mali 2027: gelir 29,04 Mr $ (AV), HBK 27,48 $ (AV).
+- ADBE opsiyon beklenen hareket ±17,36 $ (UW 23:06; fiyat 208,96 -> ±%8,3 kendi hesap). Son 4 bilanço tepkisi (UW): +%2,1, -%7,6, -%6,8, +%1,4. Bugün seans içi -%5,2.
+- AVGO: gelir 34,89 Mr $ / HBK 3,83 $ (AV, Yahoo, TipRanks). 1Ç27 gelir beklentisi ~37 Mr $ (Yahoo, narrowit; yuvarlak, kesin rakam yok). 3Ç: gelir 29,6 Mr $, AI 16,7 Mr $, HBK 3,32 (8-K).
+- AVGO opsiyon ±23,21 $ (UW 23:06; fiyat 312,34 -> ±%7,4 kendi hesap; 18:08 bloğundaki ±%9,1'in yerine güncel). Son 4 tepki: -%11,4, +%4,8, -%12,6, -%2,7.
