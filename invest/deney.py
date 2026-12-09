@@ -31,6 +31,9 @@ def sinir():
     """(alt, üst, kota_muaf). Deney sürerken ve karar beklerken 10-12 + kota muafiyeti; Enes ONAY -> kalıcı 10-12 + muafiyet;
     Enes RED -> eski düzen 20-30, tüm günlük kota/seri kuralları eskisi gibi (Enes 09.12 13:59)."""
     d = yukle(); k = (d.get("karar_tur") or "").upper()
+    bugun = (simdi() - dt.timedelta(hours=1)).date().isoformat()  # paylaşım günü 01:00'de biter
+    if bugun in (d.get("gun_istisna") or {}): u = d["gun_istisna"][bugun]; return min(10, u), u, False
+    if simdi() < t(d["baslangic"]): return 20, 30, False
     if k == "RED": return 20, 30, False
     return 10, 12, True
 
@@ -48,6 +51,8 @@ def simdi(): return dt.datetime.now(TZ)
 def durum():
     d = yukle(); n = simdi()
     if d["karar"]: print(f"  DENEY 10-12: KARAR VERİLDİ ({d['karar'][:60]})"); return
+    if n < t(d["baslangic"]):
+        print(f"  DENEY 10-12 henüz başlamadı ({d['baslangic'][:16]} başlar); bugün sınır {sinir()[1]} (Enes 09.12 15:06)"); return
     if n < t(d["bitis"]):
         kalan = (t(d["bitis"]) - n).days
         print(f"  DENEY 10-12 sürüyor ({kalan} gün kaldı, bitiş {d['bitis'][:10]}): günde 10-12 tweet, sıklık DEĞİŞMEZ"); return

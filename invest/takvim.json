@@ -319,8 +319,8 @@
   },
   "deney_10_12_rapor": {
    "kural": "tek",
-   "sonraki": "2026-12-23T14:05",
-   "ne": "DENEY 10-12 BİTİŞİ (Enes 09.12 13:57-13:59): `python3 invest/ogren.py topla 3 && python3 invest/deney.py rapor` -> alt_veri/deney_10_12_rapor.md. ÇOK DETAYLI: tablo + p değerleri + iki dönemin piyasa olayları yan yana + emsal hesapların aynı dönemdeki değişimi (sec50.py ya da hesap_ozet.json, piyasa geneli mi bizim mi) + en iyi/en kötü tweetler + 'ATLANDI (deney)' sayısı. Enes'e rapor özeti + net öneri + SORU: 'Gözle görülür fark var/yok, 10-12'de kalalım mı yoksa eski sıklığa mı dönelim?' (SendUserMessage + PushNotification), `deney.py sordum`. KARAR ENES'İN: cevap gelmezse her nabızda 1 saat arayla yeniden sor (deney.py durum söyler), EN FAZLA 20 KEZ; cevap yokken 10-12 sürer. Cevap gelince `deney.py karar ONAY|RED \"<cevap>\"`: ONAY -> kalıcı; RED -> sinir() otomatik 20-30 + tüm kota/seri kuralları eskisi gibi."
+   "sonraki": "2026-12-24T14:05",
+   "ne": "DENEY 10-12 BİTİŞİ (deney 10.12-24.12; Enes 09.12 15:06 bugünlük 20) (Enes 09.12 13:57-13:59): `python3 invest/ogren.py topla 3 && python3 invest/deney.py rapor` -> alt_veri/deney_10_12_rapor.md. ÇOK DETAYLI: tablo + p değerleri + iki dönemin piyasa olayları yan yana + emsal hesapların aynı dönemdeki değişimi (sec50.py ya da hesap_ozet.json, piyasa geneli mi bizim mi) + en iyi/en kötü tweetler + 'ATLANDI (deney)' sayısı. Enes'e rapor özeti + net öneri + SORU: 'Gözle görülür fark var/yok, 10-12'de kalalım mı yoksa eski sıklığa mı dönelim?' (SendUserMessage + PushNotification), `deney.py sordum`. KARAR ENES'İN: cevap gelmezse her nabızda 1 saat arayla yeniden sor (deney.py durum söyler), EN FAZLA 20 KEZ; cevap yokken 10-12 sürer. Cevap gelince `deney.py karar ONAY|RED \"<cevap>\"`: ONAY -> kalıcı; RED -> sinir() otomatik 20-30 + tüm kota/seri kuralları eskisi gibi."
   }
  }
 }
