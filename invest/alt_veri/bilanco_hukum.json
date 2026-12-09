@@ -69,5 +69,14 @@
   "sirket_hukmu": "karışık",
   "puan": 0,
   "tarih": "2026-12-10"
+ },
+ "AVGO": {
+  "gelir": "hafif üstünde (%+1.6)",
+  "eps": "hafif üstünde (%+2.1)",
+  "rehber": "orta nokta 38.7 vs tahmin 37.1: net üstünde (%+4.3)",
+  "brut_marj": "-2.4 puan, SEBEP YAZILMADI (yazmadan olumsuz hüküm yok)",
+  "sirket_hukmu": "iyi",
+  "puan": 3,
+  "tarih": "2026-12-10"
  }
 }

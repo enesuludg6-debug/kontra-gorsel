@@ -28,3 +28,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [07.12 17:10] Buffer görselli shareNow 2 kez unknown error (CRWV). Sonraki görselli tweette tekrar ederse görselsiz at, durumu Enes'e bildir.
 - [31.12 kapanış] $MRVL çeyreklik boyun çizgisi ~144 $ (TA 09.12, Buffer 6b195575): çeyrek 144 altında kapanırsa 'kırılıma güvenmiyorum' takip tweeti; üstündeyse 'kırılım tuttu' karne tweeti (Enes onayıyla, TA).
 - [Mart 2027 $ADBE 1Ç27 bilançosu] ADBE analizi (Buffer 6b19c6de, 10.12 00:23): net yeni ARR (2027 rehberi ~840 Mn $/yıl, kendi hesap) ve yaratıcılık geliri yatay mı; sonuç tweeti (kural 66).
+- [Mart 2027 $AVGO 1Ç27 bilançosu] AVGO analizi (Buffer 6b19c90f, 10.12 00:33): YZ çip geliri 26,0 Mr $ tuttu mu, alacaklar (19,9 Mr $) gelirden hızlı büyüdü mü, 115 Mr $ hedefi yükseldi mi; sonuç tweeti (kural 66).

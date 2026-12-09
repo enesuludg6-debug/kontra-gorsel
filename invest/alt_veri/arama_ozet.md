@@ -1150,6 +1150,7 @@ ikinci derece: talkmarkets.com
 - iyimser: @RealNickMugalli ocak çeyreği için gelir 37,5, YZ ~24 bekliyordu; rehber ikisinin üstünde; müşteri planı 2027'de ~10 GW, 115 Mr $ hedefi düşük buluyor
 - kötümser: financefeeds.com: şirket beklentiyi aşsa da son bilançolarda hisse düşüyor (UW son 4 tepki -%11,4, +%4,8, -%12,6, -%2,7); raf satışı arttıkça marj iniyor (rehber brüt marj %73, geçen yıl %78)
 - ikinci derece: financefeeds.com: 115 Mr $ mali 2027 hedefi için eşit tempoda 1Ç YZ geliri ~24,2 Mr $ gerekiyordu; rehber 26,0
+- sınandı: bkz. 10.12 00:33 X-GORUS $AVGO (8-K rakamlarıyla)
 
 ## 10.12 00:23 X-GORUS $ADBE
 - iyimser: @BellwetherFCF, @StuckInStock: faaliyet nakdi rekor 10,45 Mr $, 2027 hedefi ~11 Mr $, HBK rehberi beklenti üstü; YZ öncelikli gelir 450 Mn $ üstü
@@ -1158,3 +1159,10 @@ ikinci derece: talkmarkets.com
 - 1Ç27 53. hafta hariç: 7,30-7,35 eksi 0,52 = 6,78-6,83 Mr $ < 6,87. HBK 24,52 -> orta 28,10 = +%14,6. Faaliyet kârı 12,00 Mr $ -> %45 x 28,0 = 12,6, +%5 (kendi hesap). Geri alım 34,2 mn hisse.
 - Jefferies 2027 ARR büyümesi ~%8 (finexus, startupfortune); Citi sat, ~%5 (securityboulevard). Yaratıcılık 2026 11,89 Mr $, 4Ç +%6, 2027 yatay (TickersDotWatch, rmezamor, JohnnyNorthstar).
 - Kapanış 208,10 (Yahoo), mesai sonrası 00:22'de 194,22 = -%6,7. 194 / 28,10 = 6,9x (kendi hesap). CEO Chakravarthy 1 Aralık'ta başladı.
+
+## 10.12 00:33 X-GORUS $AVGO
+- iyimser: @JonkooTrades: 115 Mr $ hedef için 1Ç'de ~24 Mr $ gerekiyordu, 26 geldi, hedefin yükselmesi zaman meselesi; @RealNickMugalli: müşteri kapasitesi 2027'de ~10 GW, 125-130 Mr $ mümkün
+- kötümser: @wallstengine: serbest nakit 13,3 Mr $ (bkl 15,76) kaçtı; @nicosokufx: gelir çeyreklik +%20, serbest nakit -%3; @JonkooTrades: brüt marj %72,6, beklentinin biraz altında
+- en iyi: @JonkooTrades (rehberi yıllık hedefe bağlıyor, marjı ürün karmasıyla açıklıyor) / sınandı (8-K ex99, sec.gov): düzeltilmiş brüt marj %77,9 (4Ç25) -> %75,0 (3Ç26) -> %72,6; faaliyet marjı rehberi %66 korunuyor. Alacaklar 7,1 -> 19,9 Mr $ (mali yıl sonundan sonuna), çeyrekte 6,2 Mr $ arttı; stok 2,3 -> 5,7 Mr $. Alacak tahsil süresi 36 -> 51 gün (91 gün, kendi hesap).
+- 115 Mr $ için 1Ç 26,0 sonrası çeyreklik +%6,6 yetiyor (kendi hesap); 4Ç->1Ç rehberi +%16,6. Mali 2026 YZ çip geliri 8,4+10,8+16,7+22,3 = 58,2 Mr $ (8-K'lar).
+- Yazılım 8,9 Mr $ (+%28), geri alım yetkisi 20 Mr $ (31.12.2027'ye kadar), temettü 0,72 $. Kapanış 316,37; 00:31'de 318,34 = +%0,6. 318 / (3,91x4) = 20,3x (kendi hesap).
