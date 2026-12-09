@@ -1051,3 +1051,8 @@ ikinci derece: talkmarkets.com
 - iyimser: @MrMikeInvesting (10-Q temiz, kaynaksız), @MrMikeInvesting (Cramer gözyaşı = dip benzetmesi)
 - kötümser: @shallowdives1 (10-Q verilemez, 120 altı tahmini), @KobeissiLetter (04.12 'yeni Enron' anlatısı)
 - en iyi: hiçbiri belgeye dayanmıyor; sınandı: NT 10-Q'daki önemli zayıflık açıklaması 10-Q'ya girmek zorunda -> '%100 temiz' tutmaz
+
+## TEAM-CEO-ALIM (09.12 13:10; UW get_insider_transactions, kalkine 02-09.12, unusualwhales.com 25.11 + 03.12)
+- Mike Cannon-Brookes (CEO, kurucu) 11.11-07.12 arası 18 işlem gününde her gün 13.400 Class A hisse aldı = 241.200 hisse; ort 143,87 $, toplam ~34,7 mn $ (kendi hesap, UW fiyatları)
+- Alımlar 9 Ağustos 2026'da kurulan 10b5-1 planıyla, aile tröstü CBC Co Pty (Cannon-Brookes Head Trust) üzerinden (kalkine); tröstteki Class A 517.140'a çıktı
+- TEAM 08.12 kapanış 139,53 $; ortalama alış fiyatının %3 altında (kendi hesap)
