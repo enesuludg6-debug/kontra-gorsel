@@ -470,3 +470,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 04.12 | 10:47 | BILANCO-CAGRI | PATH gorusme: kur + uzayan satis suresi | logo, 2p | 6b126fdf8bc82fb2c615e846 |
 | 04.12 | 11:20 | BILANCO-CAGRI | S gorusme: sifreleme; uc nokta rolu | logo, 3p | 6b126fe2d6295805229a4b9d |
 | 09.12 | 14:07 | SORU | NVDA 10-Q son gün; eklediniz mi bekliyor musunuz [E soru] | yok | 6b1936810c15b93086664d00 |
+| 09.12 | 16:07 | TARIHSEL | Fed karar günleri 2026: 7'de 6 SPY eksi; ort -%0;62 [viral tetik Mr_Derivatives; kendi verimizle] | yok | 6b19527766e033f734f8b75a |

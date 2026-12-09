@@ -1060,3 +1060,8 @@ ikinci derece: talkmarkets.com
 ## 09.12 13:40 SNPS-TRANSKRIPT (bigdata: Quartr transkript DFDCD37BD8AB2967E87717B0C4784D8E) + AVGO-BEKLENTI (AV EARNINGS_ESTIMATES)
 - SNPS CFO: mali 2027'de beklenen bazı büyük müşteri ödemeleri mali 2026'nın son günlerinde alındı (serbest nakit 3 mr $, rehberden 400 mn $ fazla); yıllık rehber 'erken dönemde güncellemiyoruz' gerekçesiyle sabit; 1. yarı/2. yarı gelir dağılımı %49/%51; birikim artışı 3,1 mr $ (uygulamaya özel IP anlaşmaları + EDA); Vivek Arya (BofA) Q&A'da yıllık rehberin neden yükseltilmediğini sordu -> 09.12 00:32 'öne çekme' yorumumuz yönetim sözüyle uyumlu
 - AVGO Ekim 2026 çeyreği beklenti (AV): HBK 3,8279 $ (40 analist), gelir 34,89 mr $ (38 analist); Ocak 2027 çeyreği HBK 4,0961, gelir 36,95 mr $; son 30 gün HBK revizyonu 2 yukarı 0 aşağı
+
+## 09.12 16:10 FOMC-GUNU-SPY
+- Kaynak 1 (birincil): federalreserve.gov FOMC takvimi 2026: 27-28 Oca, 17-18 Mar, 28-29 Nis, 16-17 Haz, 28-29 Tem, 15-16 Eyl, 27-28 Eki, 8-9 Ara.
+- Kaynak 2 (veri): UW get_ticker_ohlc SPY günlük kapanış, karar günü / önceki gün: 28.01 -%0,01, 18.03 -%1,40, 29.04 -%0,02, 17.06 -%1,25, 29.07 -%1,54, 16.09 -%0,44, 28.10 +%0,34. 7'de 6 eksi, ortalama -%0,62 (kendi hesabımız).
+- Tetik: @Mr_Derivatives 'Of the 7 FOMC's in 2026, the $SPX closed red on 6' (19,5 bin gör, 0,6 s) -> kendi verimizle sınandı: TUTUYOR (SPY ile).
