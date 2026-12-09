@@ -9,9 +9,9 @@
   },
   "vadeli": {
    "kural": "haftaici 12:00",
-   "sonraki": "2026-12-09T12:00",
+   "sonraki": "2026-12-10T12:00",
    "ne": "12:10 vadeliler tweeti, o anın verisi (vadeli_panel.py)",
-   "son": "2026-12-08T12:06"
+   "son": "2026-12-09T12:06"
   },
   "gex": {
    "kural": "haftaici 16:00",
