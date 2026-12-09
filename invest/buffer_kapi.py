@@ -14,8 +14,14 @@ if __name__ == "__main__":
         sys.exit(2)
     try: j = json.load(sys.stdin)
     except Exception: sys.exit(0)
-    metin = (j.get("tool_input") or {}).get("text") or ""
+    ti = j.get("tool_input") or {}
+    metin = ti.get("text") or ""
     if not metin.strip(): sys.exit(0)
+    # Enes 09.12 17:01: tweetlerimiz GÖRSELLİ olmalı (alıntı tweet ve taslak hariç)
+    alinti = ((ti.get("metadata") or {}).get("twitter") or {}).get("retweet")
+    if not ti.get("assets") and not alinti and not ti.get("saveToDraft") and "edit_post" not in (j.get("tool_name") or ""):
+        print("GÖRSEL DUR (Enes 09.12 17:01): tweetlerimiz görselli olmalı. assets ile görsel ekle (logo/kart/fiyat; yayinla_gorsel.sh).", file=sys.stderr)
+        sys.exit(2)
     f = os.path.join(D, ozet(metin))
     if os.path.exists(f) and time.time() - float(open(f).read() or 0) < 3 * 3600: sys.exit(0)
     print("KURAL 100: bu metin yayin_kontrol.sh'tan GEÇTİ almadı (ya da metin kontrol edilenden farklı). "

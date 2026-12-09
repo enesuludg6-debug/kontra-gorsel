@@ -56,9 +56,13 @@ TWEET:
 {metin.strip()}
 >>>
 
+ÜÇÜNCÜ SORU (YARIM ÇIKARIM, Enes 09.12 17:01): 'X olursa Y olur' ya da 'şirket şu yolu seçer' diye bir sonuç yazılmış ama
+o sonucun şirkete/hisseye/okurun parasına ETKİSİ (sonra ne olur) söylenmemişse satır yaz: YARIM: <cümle> | <eksik olan>.
+
 Cevap biçimi (başka bir şey yazma):
 TEMIZ   (ya da her işaretli cümle için bir satır: AI: <cümlenin birebir kendisi> | <neden, en çok 8 kelime>)
-BEGENI: EVET | <neden, en çok 10 kelime>   ya da   BEGENI: HAYIR | <neden>"""
+BEGENI: EVET | <neden, en çok 10 kelime>   ya da   BEGENI: HAYIR | <neden>
+(varsa) YARIM: <cümle> | <eksik etki>"""
 
 
 def kaydet(sonuc, metin):
@@ -77,6 +81,8 @@ def kontrol(metin):
         for l in open(KAYIT):
             j = json.loads(l)
             if j["ozet"] == o and time.time() - j["t"] < 2 * 3600:
+                if "YARIM" in j["sonuc"].upper() and "TAMAMLANDI" not in j["sonuc"].upper():
+                    print("  YARIM ÇIKARIM HATA (Enes 09.12 17:01): sonucun hisseye/şirkete etkisi eksik; tamamla, yeniden okut, kaydet '... TAMAMLANDI'."); return 1
                 if "BEGENI:EVET" not in j["sonuc"].replace(" ", "").upper():
                     print(f"  BEĞENİ TESTİ HATA: kör okur 'BEGENI: EVET' demedi ({j['sonuc'][:60]}). Görüşü netleştir ya da konuyu atla."); return 1
                 print(f"  KÖR OKUR: {j['sonuc'][:50]}"); return 0
