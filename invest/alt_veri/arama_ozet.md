@@ -1089,3 +1089,12 @@ ikinci derece: talkmarkets.com
 - iyimser: @wallstengine (Rowan): SpaceX 40 mr$ istedi, 44 mr$ talep geldi; çip teminatlı krediye iştah var.
 - kötümser: @spcxGOD (168b): analistlere göre SpaceX 2027 AI veri merkezi (13-20 GW, 325-552 mr$) için 1,4 milyar yeni hisseyle seyreltme yapabilir. @Bearlovesbull: TSLA-SPCX birleşme görüşmeleri bitti, değerleme farkı.
 - en iyi: seyreltme riski (finansmanın ikinci derece etkisi) / sınandı: 44 mr$ kredi tek kaynak (Rowan, açık alıntı); seyreltme sayısı tek kaynak -> tweette rakam kullanılmadı, yön verildi.
+
+## 09.12 18:08 AVGO-REHBER (bigdata: Quartr 3Ç26 çağrı transkripti 02.09, EA18C42C / 27F723E8)
+- Şirket 4Ç26 rehberi: gelir 34,8 mr $ (+%93), YZ geliri 21,7 mr $ (+%236), YZ dışı yarı iletken 4,3 mr $, altyapı yazılımı 8,7 mr $, brüt marj ~%73 (geçen yıl %78; XPU bellek içeriği), faaliyet marjı ~%66, seyreltilmiş hisse 4,94 mr. Mali 2027 YZ geliri ~115 mr $, 2028 230 mr $ (çeyreklik güncellenmeyecek); 2027 için arz güvence altında, talep daha yüksek.
+- Beklenti (AV): HBK 3,83 $ (40 analist), gelir 34,89 mr $; UW street 3,82. Opsiyon beklenen hareket ±%9,1 (±28,88 $).
+
+## 09.12 18:12 X-GORUS $AVGO
+- iyimser: @TheLongInvest: 312 $ kapanış, Mayıs tepesi 446'dan -%30, 200 haftalık ort. 221'in %41 üstünde, 2020'den beri altında haftalık kapanış yok. @StockOptionCole: 1,5 yıl tutan seviyeye geri geldi.
+- kötümser: @retail_mourinho: ileri F/K AVGO 16-17x, NVDA 8-9x'ten pahalı; piyasa YZ capex zirvesini mi fiyatlıyor sorusu. @KGInvests_: bilanço hızlanmanın sürüp sürmediğini gösterecek.
+- en iyi: @retail_mourinho (değerleme kıyası, ikinci derece) / sınandı: rehber rakamları şirket transkriptinden (bigdata); F/K kıyası tek kaynak, tweette kullanılmadı.
