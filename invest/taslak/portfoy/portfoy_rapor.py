@@ -20,7 +20,7 @@ T = {}
 for t, v in P: T[B[t][1]] = T.get(B[t][1], 0) + v
 T = sorted(T.items(), key=lambda x: -x[1]); R = ["#DDE3EA", "#A9B6C6", "#7C8DA3", "#566981", "#3A4A60"]
 cl = lambda v: "n" if v < 0 else "p"; mx = max(v for _, v in P)
-sat = "".join(f'<tr><td class=t>{t}<td class=a>{B[t][0]}<td class=m>{B[t][1]}<td class=w>{tr(v)}<td class="d {cl(G[t])}">{im(G[t])}' for t, v in P)
+sat = "".join(f'<tr><td class=t>{t}<td class=a>{B[t][0]}<td class=m>{B[t][1]}<td class=w>{tr(v)}' for t, v in P)
 band = "".join(f'<i style="flex:{v};background:{c}"></i>' for (_, v), c in zip(T, R))
 lej = "".join(f'<div style="flex:{v}"><b>{tr(v, 1)}</b><span>{k}</span></div>' for k, v in T)
 h = f"""<meta charset=utf-8><style>
@@ -31,13 +31,13 @@ h = f"""<meta charset=utf-8><style>
 .l{{font-size:22px;color:#9AA7B6}}.y{{font:400 168px/.95 S;letter-spacing:-4px;margin-top:8px}}
 table{{border-collapse:collapse;width:100%}}.k{{align-self:end}}.k td,.k th{{font-size:23px;font-weight:400;text-align:right;padding:11px 0}}.k th{{color:#9AA7B6}}.k tr>*:first-child{{text-align:left}}.k tr+tr>*{{border-top:1px solid #1B2633}}.k .b td{{font-weight:700}}
 .h{{margin:24px 0 auto;border-bottom:1px solid #263342}}.h th{{font-size:20px;font-weight:400;color:#9AA7B6;text-align:left;padding-bottom:12px;height:auto}}.h td{{border-top:1px solid #1B2633;height:69px;font-size:25px}}
-.h .t{{font-weight:700;font-size:29px;width:122px}}.h .a{{width:232px}}.h .m{{color:#9AA7B6;font-size:22px}}.h .w,.h .d,.h th.r{{text-align:right}}.h .w{{width:150px;font-weight:700;font-size:27px}}.h .d{{width:160px;font-size:27px}}.p{{color:#6CCB9F}}.n{{color:#EE7C72}}
+.h .t{{font-weight:700;font-size:30px;width:170px}}.h .a{{width:300px}}.h .m{{color:#9AA7B6;font-size:22px}}.h .w,.h .d,.h th.r{{text-align:right}}.h .w{{width:170px;font-weight:700;font-size:29px}}.h .d{{width:160px;font-size:27px}}.p{{color:#6CCB9F}}.n{{color:#EE7C72}}
 .band{{display:flex;gap:4px;height:22px;margin-top:14px}}.lej{{display:flex;gap:4px;margin-top:14px}}.lej div{{min-width:0}}.lej b{{display:block;font-size:25px}}.lej span{{display:block;font-size:19px;line-height:1.25;color:#9AA7B6;margin-top:4px;padding-right:10px}}
 .alt{{display:flex;justify-content:space-between;font-size:21px;color:#9AA7B6;border-top:1px solid #263342;margin-top:26px;padding-top:20px}}</style>
 <div class=top><h1>Portföy Raporu</h1><span>{tarih} kapanışı</span></div>
 <div class=perf><div><div class=l>Yıl başından bu yana</div><div class=y>{tr(ytd)}</div></div>
 <table class=k><tr><th><th>Gün<th>YTD<tr class=b><td>Portföy<td class={cl(gg)}>{im(gg)}<td>{im(ytd)}<tr><td>S&amp;P 500<td>{im(sg)}<td>{im(sy)}<tr><td>Nasdaq 100<td>{im(ng)}<td>{im(ny)}</table></div>
-<table class=h><tr><th>Hisse<th>Şirket<th>Tema<th class=r>Ağırlık<th class=r>Gün{sat}</table>
+<table class=h><tr><th>Hisse<th>Şirket<th>Tema<th class=r>Ağırlık{sat}</table>
 <div class=l>Tema dağılımı</div><div class=band>{band}</div><div class=lej>{lej}</div>
 <div class=alt><span>{len(P)} pozisyon, ilk 3 hisse {tr(sum(sorted((v for _, v in P), reverse=True)[:3]))}</span><span>@eufinans</span></div>"""
 with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as f: f.write(h)
