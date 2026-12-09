@@ -1108,3 +1108,7 @@ ikinci derece: talkmarkets.com
 - kötümser (NVDA birim/marj): @MilkRoadStocks SemiAnalysis: Trainium3 token başı %51-57 ucuz (tek kaynak, tweette kullanılmadı).
 - en iyi: Morgan Stanley BOM (tomshardware + linkedin özetleri): VR200 NVL72 ~7,8 Mn $ vs GB300 ~4 Mn $; bellek 374 bin $ -> 2,0 Mn $ (+%435); bellek ~%25 maliyet.
 - sınandı: Bloomberg 22.08 (bgov) + hwbusters/36kr: Nvidia müşterilerine 2027 başı teslimatta >%15 zam, gerekçe bellek. AVGO AI rehberi 21,7 Mr $ (AVGO-REHBER bloğu).
+
+## 09.12 20:45 HAWLEY-VM-MORATORYUM
+- NBC (canlı blog, 09.12): Hawley, Moratorium on AI Data Centers Act, 1 yıl ulusal inşaat yasağı; gerekçe elektrik faturası. Teyit: businessupturn (FinancialJuice), chaincatcher. X: @wallstengine.
+- wisevoter 08.12: Massachusetts başsavcılığı 3 belediye yasağını onayladı, 10 incelemede.
