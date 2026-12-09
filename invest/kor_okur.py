@@ -33,7 +33,23 @@ def ornekler(n=8):
     return S[-n:]
 
 
-def istem(metin):
+def cumleler(t):
+    return [c.strip() for c in re.split(r"(?<=[.!?])\s+|\n+", t) if len(c.strip()) > 3]
+
+def fark_notu(metin, onceki):
+    # Enes 09.12 20:11 (B): 2. ve 3. turda AI sorusu yalnız yeni/değişen cümlelere; BEĞENİ ve YARIM yine tüm metne.
+    eski = set(cumleler(onceki))
+    yeni = [c for c in cumleler(metin) if c not in eski]
+    liste = "\n".join(f"- {c}" for c in yeni) or "(yok)"
+    return f"""
+FARK TURU: Bu metnin önceki sürümü zaten okundu, işaretlenen cümleler silindi. BİRİNCİ SORUDA YALNIZ aşağıdaki YENİ ya da
+DEĞİŞEN cümlelere bak; diğer cümleler önceki turda temiz bulundu, onları işaretleme. Liste '(yok)' ise birinci soruya TEMIZ yaz.
+YENİ/DEĞİŞEN CÜMLELER:
+{liste}
+İKİNCİ ve ÜÇÜNCÜ soru tüm metin için geçerlidir.
+"""
+
+def istem(metin, onceki=None):
     ex = "\n".join(f"- {s}" for s in ornekler())
     return f"""Türkçe bir borsa hesabının X tweetini oku. Hesap sahibi insan gibi, birinci tekil, sade ve somut yazar.
 Okurların 'bunu yapay zekâ yazmış' diyeceği cümleleri bul.
@@ -56,7 +72,7 @@ TWEET:
 <<<
 {metin.strip()}
 >>>
-
+{fark_notu(metin, onceki) if onceki else ""}
 ÜÇÜNCÜ SORU (YARIM ÇIKARIM, Enes 09.12 17:01): 'X olursa Y olur' ya da 'şirket şu yolu seçer' diye bir sonuç yazılmış ama
 o sonucun şirkete/hisseye/okurun parasına ETKİSİ (sonra ne olur) söylenmemişse satır yaz: YARIM: <cümle> | <eksik olan>.
 YALNIZ YORUM CÜMLELERİNE BAK (Enes 09.12 18:15 onay): madde işaretli rakam satırları, beklenti/rehber/gerçekleşen rakamları ve
@@ -101,7 +117,9 @@ def kontrol(metin):
 if __name__ == "__main__":
     a = sys.argv[1:] or ["?"]
     m = sys.stdin.read() if a[0] in ("istem", "kaydet", "kontrol") else ""
-    if a[0] == "istem": print(istem(m))
+    if a[0] == "istem":
+        on = open(a[a.index("--onceki") + 1], encoding="utf-8").read() if "--onceki" in a else None
+        print(istem(m, on))
     elif a[0] == "kaydet": kaydet(a[1] if len(a) > 1 else "TEMIZ", m)
     elif a[0] == "kontrol": sys.exit(kontrol(m))
     else: print(__doc__)
