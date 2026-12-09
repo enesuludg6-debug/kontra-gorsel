@@ -1069,3 +1069,9 @@ ikinci derece: talkmarkets.com
 ## 09.12 16:15 GEX-QQQ
 - UW get_gex_levels QQQ oi (08.12 21:15Z): call duvarı 651, put duvarı 648, gamma dönüşü 649,2, mıknatıs 650. SPY: dönüş 724,29, put 723, call 750.
 - UW get_ticker_ohlc QQQ 09.12 premarket 646,45 (açılış 644,6, düşük 642,375). Fiyat dönüş ve put duvarının altında -> negatif gamma bölgesi.
+
+## 09.12 16:35 MRVL-TA-CEYREKLIK (Enes 16:15 'bunu at, kendine özgü görsel, farklı indikatör ve zaman dilimi')
+- Kaynak: Alpha Vantage TIME_SERIES_MONTHLY MRVL (2000-07 -> 2026-12-08), bölünme düzeltmesi (2004 ve 2006 2'ye 1) kendi hesabımız; çeyreklik mumlar.
+- Boyun çizgisi (log): 2000 Eyl tepe 27,45 $ (düz.) + 2025 Oca tepe 127,48 $ -> 2006 Oca 38,4 (tepe 36,8 dokunuş), bugün ~143,7 $.
+- 2026 Haz tepe 329,88 $, Kasım dibi 117,80 $, 08.12 kapanış 146,79 $ (tepeden -%55). 8 çeyrek ort. 139,49, 20 çeyrek ort. 92,60. Çeyreklik RSI14: 2026Ç2 84,3 -> şimdi 56,2.
+- İlham: @MarketMaestro1 aylık grafik (Enes gönderdi); bizim grafik çeyreklik, farklı göstergeler (2/5 yıllık ort., RSI, hacim).
