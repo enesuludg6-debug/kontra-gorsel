@@ -492,3 +492,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 18:16 (09.12) AUTO (BILANCO-BEKLENTI): g/20261209_1815_avgo_beklenti.jpg (kart) - - 09.12 18:20 AVGO beklenti atıldı (Enes 18:15 onayı sonrası YARIM yalnız yorumda): veri satırları iki noktasız; kör okur TEMIZ/EVET; kapı GEÇTİ; Buffer 6b1970ce. Bugün 14/20. Buffer 6b1970ce4ea74a83e0025f5c. Son 3 duzen: fiyat, yok, kart.
 - 09.12 18:22 HIZLI 18:20: yeni son dakika yok (Fed öncesi korku, dolar pozisyonlanması); 18:16 AVGO beklentisi yeni atıldı. İş yok.
 - 09.12 18:37 HIZLI 18:35: AMZN Bee YZ giyilebilir (75 $) orta, oyun/reklam teknolojisi kırılım görüşü zayıf -> iş yok; 19:00 balina ve 19:05 nabız slotları korundu.
+- 09.12 18:52 HIZLI 18:50: MU sert yükseliş (geri alım günü; 08.12 21:24 geri alım tweeti var, tekrar yok), SPX 7.280 pozitif gamma reddi, Google-Salesforce Geminiforce -> iş yok.
