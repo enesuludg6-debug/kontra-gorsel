@@ -1098,3 +1098,7 @@ ikinci derece: talkmarkets.com
 - iyimser: @TheLongInvest: 312 $ kapanış, Mayıs tepesi 446'dan -%30, 200 haftalık ort. 221'in %41 üstünde, 2020'den beri altında haftalık kapanış yok. @StockOptionCole: 1,5 yıl tutan seviyeye geri geldi.
 - kötümser: @retail_mourinho: ileri F/K AVGO 16-17x, NVDA 8-9x'ten pahalı; piyasa YZ capex zirvesini mi fiyatlıyor sorusu. @KGInvests_: bilanço hızlanmanın sürüp sürmediğini gösterecek.
 - en iyi: @retail_mourinho (değerleme kıyası, ikinci derece) / sınandı: rehber rakamları şirket transkriptinden (bigdata); F/K kıyası tek kaynak, tweette kullanılmadı.
+
+## 09.12 19:10 MU-GERI-ALIM-GUNU
+- UW OHLC 09.12: MU 738,74 $ (önceki 665,15, +%11,1), gün içi 664,01-739,22; call primi 654 mn $, put primi 357 mn $, net prim +172 mn $.
+- @StockSavvyShay 09.12: 'Happy $MU buyback day' + '35 mr $ alıcı'; Melius (08.12 blok): geri alım yasağı 9 Aralık kalkıyor. Goldman: 17.12 bilanço 1Ç27 gelir 61,5 mr $.
