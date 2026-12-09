@@ -39,9 +39,9 @@
   },
   "gece": {
    "kural": "gunluk 00:00",
-   "sonraki": "2026-12-10T00:00",
+   "sonraki": "2026-12-11T00:00",
    "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz",
-   "son": "2026-12-09T00:06"
+   "son": "2026-12-10T00:17"
   },
   "ne_demistik": {
    "kural": "haftalik 5 19:00",
@@ -87,11 +87,6 @@
    "kural": "tek",
    "sonraki": "2027-02-15T09:05",
    "ne": "çeyreklik 13F serisi başlangıcı | G13 (gelistirme.md, Enes 05.12): 10 gün boyunca büyük fon yeni giriş/tam çıkış/%50+ değişim, günde en çok 3, seri başlığı yok; bitince 17.05, 16.08, 16.11 için yeniden kur."
-  },
-  "avgo_adbe_bilanco": {
-   "kural": "tek",
-   "sonraki": "2026-12-10T00:05",
-   "ne": "AVGO + ADBE bilanço açıklaması (kapanış sonrası): 5.13 akışı, +1/+6/+30 dk tarama"
   },
   "cien_bilanco": {
    "kural": "tek",

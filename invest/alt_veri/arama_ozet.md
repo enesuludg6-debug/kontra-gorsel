@@ -1137,3 +1137,16 @@ ikinci derece: talkmarkets.com
 - iyimser: çeyrek iki kalemde beklenti üstü, 2027 HBK rehberi beklentinin üstünde, YZ öncelikli gelir 450 Mn $ üstü (@wallstengine, @faststocknewss)
 - kötümser: 2027 gelir rehberi beklentinin ~1 Mr $ altında, ARR büyümesi %10,2 hedeften ~%3'e iniyor (@WOLF_Financial); bilanço öncesi put ağırlıklı akış (@RockyTSTH)
 - ikinci derece: 1Ç rehberindeki fazlalığın ~520 Mn $'ı 53. haftadan (@wallstengine); onsuz 1Ç gelir 6,78-6,83 Mr $ (kendi hesap), beklentinin altında
+
+## 10.12 00:17 AVGO-BILANCO (mali 2026 4Ç)
+- @faststocknewss 00:16: gelir 35,44 Mr $ (bkl 34,88), HBK 3,91 $ (bkl 3,81), YZ yarı iletken geliri 22,3 Mr $ (+%245), net kâr 15,72 Mr $; 1Ç27 rehberi gelir 38,7 Mr $, YZ geliri 26,0 Mr $; temettü +%11 ile 0,72 $.
+- @tradfi (FactSet): gelir 35,4 (bkl 34,9), 1Ç gelir rehberi 38,7 Mr $ (bkl 37,1), HBK 3,91 (bkl 3,83). @StockMKTNewz gelir 35,4, HBK 3,91.
+- bülten maddeleri (@zohmbastic): gelir +%97, GAAP HBK 3,22, düzeltilmiş faaliyet kârı 23,6 Mr $, faaliyet nakdi 14,3 Mr $, yatırım 0,9, serbest nakit 13,3 Mr $ (gelirin %38'i).
+- Şirketin 4Ç rehberi 34,8 Mr $ gelir, 21,7 Mr $ YZ geliri (AVGO-REHBER).
+
+## 10.12 00:17 UZMAN-TARAMA $AVGO
+- transkript: henüz yok, görüşme 01:00 TSİ (17:00 ET); bülten maddeleri @zohmbastic, @faststocknewss, @tradfi
+- manşet: gelir 35,44 (bkl 34,88), HBK 3,91 (bkl 3,83), YZ geliri 22,3 (rehber 21,7); 1Ç gelir rehberi 38,7 (bkl 37,1), YZ 26,0
+- iyimser: @RealNickMugalli ocak çeyreği için gelir 37,5, YZ ~24 bekliyordu; rehber ikisinin üstünde; müşteri planı 2027'de ~10 GW, 115 Mr $ hedefi düşük buluyor
+- kötümser: financefeeds.com: şirket beklentiyi aşsa da son bilançolarda hisse düşüyor (UW son 4 tepki -%11,4, +%4,8, -%12,6, -%2,7); raf satışı arttıkça marj iniyor (rehber brüt marj %73, geçen yıl %78)
+- ikinci derece: financefeeds.com: 115 Mr $ mali 2027 hedefi için eşit tempoda 1Ç YZ geliri ~24,2 Mr $ gerekiyordu; rehber 26,0

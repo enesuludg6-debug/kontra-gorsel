@@ -7,3 +7,5 @@
 {"z": "2026-12-09T23:20+03:00", "sorgu": "NVDA 10-Q filed", "n": 20, "kredi": 300}
 {"z": "2026-12-09T23:32+03:00", "sorgu": "$NVDA 10-Q", "n": 2, "kredi": 30}
 {"z": "2026-12-10T00:08+03:00", "sorgu": "$ADBE earnings", "n": 20, "kredi": 300}
+{"z": "2026-12-10T00:11+03:00", "sorgu": "(Adobe OR $ADBE) (ARR OR guide OR guidance OR FY27)", "n": 1, "kredi": 15}
+{"z": "2026-12-10T00:16+03:00", "sorgu": "(Broadcom OR $AVGO) (AI OR guidance OR Q1) (reports OR reported OR results OR earnings)", "n": 19, "kredi": 285}
