@@ -503,3 +503,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 09.12 20:51 HIZLI 20:50: NVDA GEX tekrar, FLUX 3.1 video (küçük), küçük hesaplar -> iş yok.
 - 09.12 21:10 NABIZ 21:05 (J): sonraki 22:05. viral_benzer_2: aday yok (ilk 5 oran ≤3,5 beğeni/1000; Fed önizleme 22:00 kararla çakışır, NATO DIANA rakamsız, Apple listesi zayıf). tahmin_piyasasi/yarin_onizleme/seri_kavram ATLANDI (tavan 20; kalan 5 hak Fed + AVGO rakam/analiz). Tarama: pdicarlo 'semis/neo cloud/bellek alım bölgesi' (görüş, tweet değil), Kobeissi Fed. Bugün 15/20.
 - 09.12 21:21 HIZLI 21:20: BAC yatırım bankacılığı (banka, alan dışı), HE 3 Mr $ kredi, BTC vadeli (kripto) -> iş yok.
+- 09.12 21:36 HIZLI 21:35: Anduril-ACHR İngiliz ordusu dronu (küçük), Temsilciler Meclisi hisse alım yasağı oylaması (haber değeri var ama tavan Fed/AVGO'ya ayrılı) -> iş yok.
