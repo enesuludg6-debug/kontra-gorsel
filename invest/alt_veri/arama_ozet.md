@@ -1102,3 +1102,9 @@ ikinci derece: talkmarkets.com
 ## 09.12 19:10 MU-GERI-ALIM-GUNU
 - UW OHLC 09.12: MU 738,74 $ (önceki 665,15, +%11,1), gün içi 664,01-739,22; call primi 654 mn $, put primi 357 mn $, net prim +172 mn $.
 - @StockSavvyShay 09.12: 'Happy $MU buyback day' + '35 mr $ alıcı'; Melius (08.12 blok): geri alım yasağı 9 Aralık kalkıyor. Goldman: 17.12 bilanço 1Ç27 gelir 61,5 mr $.
+
+## 09.12 20:10 X-GORUS $NVDA (UZUN: raf maliyeti / bellek payı)
+- iyimser (bellek): @wallstengine BI: Nvidia raf fiyatı +%50-80, 6-9 Mn $; AI sunucu fiyatı 2026 +%73.
+- kötümser (NVDA birim/marj): @MilkRoadStocks SemiAnalysis: Trainium3 token başı %51-57 ucuz (tek kaynak, tweette kullanılmadı).
+- en iyi: Morgan Stanley BOM (tomshardware + linkedin özetleri): VR200 NVL72 ~7,8 Mn $ vs GB300 ~4 Mn $; bellek 374 bin $ -> 2,0 Mn $ (+%435); bellek ~%25 maliyet.
+- sınandı: Bloomberg 22.08 (bgov) + hwbusters/36kr: Nvidia müşterilerine 2027 başı teslimatta >%15 zam, gerekçe bellek. AVGO AI rehberi 21,7 Mr $ (AVGO-REHBER bloğu).

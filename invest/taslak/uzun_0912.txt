@@ -1,0 +1,13 @@
+$NVDA'nın yeni rafında bellek faturası 374 bin dolardan 2 milyon dolara çıkıyor.
+
+Morgan Stanley'nin maliyet dökümüne göre bir Vera Rubin VR200 NVL72 rafı büyük bulut şirketlerine yaklaşık 7,8 milyon dolara mal olacak. Bugünkü GB300 rafı 4 milyon dolar civarında. Aradaki fark neredeyse iki kat.
+
+Farkın en büyük parçası bellek. Artış %435. Bellek artık rafın maliyetinin yaklaşık dörtte biri.
+
+Zam müşteriye de yansımaya başladı. Bloomberg ağustosta Nvidia'nın büyük müşterilerine, 2027 başında teslim edilecek sunucularda fiyatın birçok yapılandırmada %15'ten fazla artacağının bildirildiğini yazdı. Gerekçe bellek maliyeti.
+
+Yatırım bütçesi %30 artsa bile aynı paraya alınan raf sayısı %30 artmıyor. Bu yüzden bulut şirketlerinin 2027 harcama rehberi yükseldiğinde Nvidia gelir tahminini aynı oranda yükseltmiyorum. Artışın bir kısmı $MU, SK Hynix ve Samsung'a gidiyor. Micron bugün %11 yükseldi.
+
+Şimdilik Nvidia artışı müşteriye aktarabiliyor, çünkü talep arzın önünde. Talep yavaşlarsa bellek maliyetinin bir kısmını kendisi üstlenmek zorunda kalır.
+
+Google ve Meta kendi çiplerine yöneliyorsa, nedenlerinden biri raf başı maliyetin bu hızla artması. $AVGO bu gece açıklıyor. Yapay zekâ geliri şirketin 21,7 milyar dolarlık rehberini belirgin aşarsa özel çipe kayışın hızlandığını düşüneceğim.

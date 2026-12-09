@@ -497,3 +497,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 09.12 19:22 HIZLI 19:20: Kanada MB faiz artırımı %2,75 (alan dışı, Fed bağlamına 22:00'de), reklam tweeti -> iş yok.
 - 09.12 19:36 HIZLI 19:35: wallstengine BI 'Nvidia raf fiyatı +%50-80, 6-9 Mn $' (son dakika değil, tavan 20'de 5 hak Fed/AVGO/uzun'a ayrılı) -> 20:05 uzun yazıda/AVGO analizinde malzeme; UW reklam/Axios alan dışı -> iş yok.
 - 09.12 19:51 HIZLI 19:50: CHWY +%28 (perakende, alan dışı), konut satışları -%14,7 (makro, tavan ayrılı), ORCL/PLTR NATO DIANA (rakamsız) -> iş yok.
+- 09.12 20:30 NABIZ 20:05 (J): sonraki 21:05. sektor ATLANDI (tavan). uzun_yazi ATLANDI: NVDA raf maliyeti/bellek payı (MS VR200 7,8 Mn $, bellek +%435) 3 kez kör okura gitti, her turda yeni cümleler işaretlendi (11->6->5 AI + YARIM); 2 yeniden yazım sınırı doldu -> konu atlandı. Taslak taslak/uzun_0912.txt (AVGO analizinde malzeme). NOT: kör okur her turda sıkılaşıyor; Enes'e soruldu. Bugün 15/20.

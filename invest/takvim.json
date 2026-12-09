@@ -27,9 +27,9 @@
   },
   "sektor": {
    "kural": "haftaici 20:00",
-   "sonraki": "2026-12-09T20:00",
+   "sonraki": "2026-12-10T20:00",
    "ne": "UW sektör akışı, en dikkat çekeni 1 tweet; sektor_akis.py kaydet",
-   "son": "2026-12-08T20:07"
+   "son": "2026-12-09T20:05"
   },
   "kapanis_notu": {
    "kural": "haftaici 23:00",
@@ -304,8 +304,9 @@
   },
   "uzun_yazi": {
    "kural": "gunluk 20:05",
-   "sonraki": "2026-12-09T20:05",
-   "ne": "D UZUN YAZI (Enes 09.12 13:57; X kodu: gönderiye girip okuma 0.385 = akışta okumanın 50 katı; bizde >1000 kr x1,37, emsal AkannBerkant x1,38): günün en önemli konusu (bilanço, Fed, portföy hissesi, büyük hareket) üstüne 1.500-3.000 karakter TEK tweet, TUR=UZUN. Birinci tekil, kendi hesabımız, 3.3-A anlam + 'ben ne yapıyorum' sonucu; ilk satır akışta durduracak net iddia (Daha fazla göster'e tıklatmalı); paragraflar kısa; tablo/madde yığını yok; GÖRSEL ZORUNLU (Enes 09.12 17:01; veri varsa kart, yoksa logo). Önce `ses_ornek.py getir UZUN` + X-GORUS (en iyi görüş, sınandı). Kör okuyucu + BEGENI:EVET şart. Seri_tez (Pazar) ile aynı gün ise tek uzun yazı yeter."
+   "sonraki": "2026-12-10T20:05",
+   "ne": "D UZUN YAZI (Enes 09.12 13:57; X kodu: gönderiye girip okuma 0.385 = akışta okumanın 50 katı; bizde >1000 kr x1,37, emsal AkannBerkant x1,38): günün en önemli konusu (bilanço, Fed, portföy hissesi, büyük hareket) üstüne 1.500-3.000 karakter TEK tweet, TUR=UZUN. Birinci tekil, kendi hesabımız, 3.3-A anlam + 'ben ne yapıyorum' sonucu; ilk satır akışta durduracak net iddia (Daha fazla göster'e tıklatmalı); paragraflar kısa; tablo/madde yığını yok; GÖRSEL ZORUNLU (Enes 09.12 17:01; veri varsa kart, yoksa logo). Önce `ses_ornek.py getir UZUN` + X-GORUS (en iyi görüş, sınandı). Kör okuyucu + BEGENI:EVET şart. Seri_tez (Pazar) ile aynı gün ise tek uzun yazı yeter.",
+   "son": "2026-12-09T20:08"
   },
   "soru_tartisma": {
    "kural": "gunluk 13:35",
