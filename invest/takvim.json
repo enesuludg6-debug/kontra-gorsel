@@ -302,7 +302,7 @@
   "ses_olcum": {
    "kural": "haftalik 0 10:15",
    "sonraki": "2026-12-14T10:15",
-   "ne": "HAFTALIK SES ÖLÇÜMÜ (Enes 09.12 12:59): `python3 invest/gunluk_karne.py ses 7` -> geçen haftaki oranla kıyasla (DONGU'da 'SES ÖLÇÜMÜ' satırı); oran düşüyorsa 'çok ai' dersleri tutuyor. Enes'e karne mesajına tek satır ekle. Taban 09.12: 186 tweetin %29'u takılıyor (kapı sonradan sıkılaştı, eski tweetler)."
+   "ne": "HAFTALIK SES ÖLÇÜMÜ (Enes 09.12 12:59): `python3 invest/gunluk_karne.py ses 7` -> geçen haftaki oranla kıyasla (DONGU'da 'SES ÖLÇÜMÜ' satırı); oran düşüyorsa 'çok ai' dersleri tutuyor. Enes'e karne mesajına tek satır ekle. Taban 09.12: 186 tweetin %29'u takılıyor (kapı sonradan sıkılaştı, eski tweetler). Ardından `python3 invest/ogren.py topla 2 && python3 invest/ses_ornek.py kur` (ses örnek bankası tazelenir) ve alt_veri/kor_okur.jsonl'da 2+ kez işaretlenen kalıp yasak.py'ye eklenir."
   }
  }
 }

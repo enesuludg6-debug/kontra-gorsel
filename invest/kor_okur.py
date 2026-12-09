@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""KÖR OKUYUCU (Enes 09.12 13:43 '1-2 yap', fikir 1).
+Kapı mekanik kalıpları yakalar; Enes'in 'çok ai' dediği cümleler ise çoğu zaman yeni kalıptır. Bu yüzden her tweet
+yazım sürecini HİÇ görmemiş ayrı bir okuyucuya (Agent, bağlamsız) gider: 'hangi cümle yapay zekâ gibi?'.
+
+  python3 invest/kor_okur.py istem < metin       -> Agent'a verilecek istem (Enes'in işaretlediği örneklerle ayarlı)
+  python3 invest/kor_okur.py kaydet TEMIZ < metin             -> okur temiz dedi
+  python3 invest/kor_okur.py kaydet "SILINDI: <cümle>" < son_metin -> işaretli cümle SİLİNDİ, son metin kaydedilir
+  python3 invest/kor_okur.py kontrol < metin     -> yayin_kontrol.sh çağırır; bu metin için 2 saat içinde kayıt yoksa HATA
+
+AKIŞ: taslak -> istem -> Agent(general-purpose, yeni) -> işaretli cümle varsa SİL (eşanlamlı/başka kalıp KOYMA,
+ders 09.12) -> kaydet -> yayin_kontrol.sh. Muaf: BILANCO-RAKAM ve GUNUN-OLAYLARI (şablon), REGRESYON=1.
+İşaretlenen her cümle alt_veri/kor_okur.jsonl'a düşer; aynı kalıp 2 kez işaretlenirse yasak.py'ye aday olur."""
+import hashlib, json, os, re, sys, time
+
+D = os.path.dirname(os.path.abspath(__file__))
+KAYIT = os.path.join(D, "alt_veri", "kor_okur.jsonl")
+MUAF = {"BILANCO-RAKAM", "GUNUN-OLAYLARI"}
+
+
+def ozet(t): return hashlib.sha256(re.sub(r"\s+", " ", t).strip().encode()).hexdigest()[:20]
+
+
+def ornekler(n=8):
+    S = []
+    try:
+        for l in open(os.path.join(D, "alt_veri", "ses_testi.jsonl")):
+            j = json.loads(l)
+            if j.get("sistem"): S.append(j["sistem"])
+    except FileNotFoundError: pass
+    return S[-n:]
+
+
+def istem(metin):
+    ex = "\n".join(f"- {s}" for s in ornekler())
+    return f"""Türkçe bir borsa hesabının X tweetini oku. Hesap sahibi insan gibi, birinci tekil, sade ve somut yazar.
+Okurların 'bunu yapay zekâ yazmış' diyeceği cümleleri bul.
+
+Sahibinin daha önce 'çok yapay zekâ gibi' diye işaretlediği cümleler (bu tür kalıplara dikkat et):
+{ex}
+
+Tipik işaretler: kısa hüküm/merak cümlesi ('X'i Y belirler.', 'Bir kısmı tutmaz.'), 'mesele X değil Y' karşıtlığı,
+soyut kapanış ('risk primi ister', 'piyasa bunu fiyatlayacak'), mecaz/deyim, üçlü sıralama, cilalı geçiş cümlesi,
+gereksiz özetleyen son cümle, insanların konuşurken kurmayacağı resmi yapı.
+
+Rakamları, olguları ve görüşü YARGILAMA; yalnız sesi yargıla. Gerçekten insan gibi duran cümleyi işaretleme.
+
+TWEET:
+<<<
+{metin.strip()}
+>>>
+
+Cevap biçimi (başka bir şey yazma):
+TEMIZ
+ya da her işaretli cümle için bir satır:
+AI: <cümlenin birebir kendisi> | <neden, en çok 8 kelime>"""
+
+
+def kaydet(sonuc, metin):
+    os.makedirs(os.path.dirname(KAYIT), exist_ok=True)
+    with open(KAYIT, "a") as f:
+        f.write(json.dumps({"t": time.time(), "zaman": time.strftime("%d.%m %H:%M"), "ozet": ozet(metin),
+                            "sonuc": sonuc, "metin": metin.strip()[:300]}, ensure_ascii=False) + "\n")
+    print("kör okur kaydı", ozet(metin), sonuc[:60])
+
+
+def kontrol(metin):
+    if os.environ.get("REGRESYON") == "1" or os.environ.get("TUR") in MUAF: return 0
+    o = ozet(metin)
+    try:
+        for l in open(KAYIT):
+            j = json.loads(l)
+            if j["ozet"] == o and time.time() - j["t"] < 2 * 3600:
+                print(f"  KÖR OKUR: {j['sonuc'][:50]}"); return 0
+    except FileNotFoundError: pass
+    print("  KÖR OKUR HATA: bu metin bağlamsız okuyucudan geçmedi. `python3 kor_okur.py istem < metin` -> Agent -> "
+          "işaretli cümleyi SİL -> `kor_okur.py kaydet ... < son_metin`")
+    return 1
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:] or ["?"]
+    m = sys.stdin.read() if a[0] in ("istem", "kaydet", "kontrol") else ""
+    if a[0] == "istem": print(istem(m))
+    elif a[0] == "kaydet": kaydet(a[1] if len(a) > 1 else "TEMIZ", m)
+    elif a[0] == "kontrol": sys.exit(kontrol(m))
+    else: print(__doc__)

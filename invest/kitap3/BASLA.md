@@ -11,7 +11,7 @@ Bu dosya her oturumda okunur; ayrıntı ilgili skill dosyasında, yalnız o iş 
 - Yayın yalnız Buffer, yalnız X kanalı 6af99a1aece6dfde5fd109c7 (org 6af5719777bce44fa736607b). LinkedIn 6b1165f28541f09ecb2f4045 asla.
 - Portföy, pozisyon, alım-satım tweette yok; portföy tweetini ve yanıtları Enes atar. Okura tavsiye ve seviyede işlem fiili yok.
 - Atılmış tweet sorulmadan silinmez; Enes'in sildiği tweet "sildim" demeden yeniden atılmaz.
-- Her tweet `bash invest/yayin_kontrol.sh <TUR> <KALIP>` GEÇTİ olmadan atılmaz. En çok 2 yeniden yazım; geçmezse konu atlanır.
+- Her tweet `bash invest/yayin_kontrol.sh <TUR> <KALIP>` GEÇTİ olmadan atılmaz. YAZMADAN ÖNCE `python3 invest/ses_ornek.py getir <TUR>` (kendi en çok tutan tweetlerimiz; ses alınır, cümle kopyalanmaz). KAPIDAN ÖNCE KÖR OKUYUCU (Enes 09.12 13:43): `kor_okur.py istem < metin` çıktısı yeni bir Agent'a (general-purpose, bağlamsız) verilir; işaretlenen cümle SİLİNİR (eşanlamlı/başka kalıp konmaz), `kor_okur.py kaydet TEMIZ|"SILINDI: ..." < son_metin`; kayıt yoksa kapı DUR. Şablon türleri muaf. En çok 2 yeniden yazım; geçmezse konu atlanır.
 - Görsel yükleme `GORSEL_TUR=LOGO|KISI|FIYAT|HABER|SABIT|KART bash invest/yayinla_gorsel.sh <dosya>`; kendi yazı/rakam kartımız yok (tek istisna sade_kart.py: bilanço beklentisi, opsiyon akışı, blok işlem). Hiçbir görselde veri/kaynak yazısı yok (gorsel.md 4.1-B).
 
 ## Doğruluk
