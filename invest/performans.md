@@ -472,3 +472,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 09.12 | 14:07 | SORU | NVDA 10-Q son gün; eklediniz mi bekliyor musunuz [E soru] | yok | 6b1936810c15b93086664d00 |
 | 09.12 | 16:07 | TARIHSEL | Fed karar günleri 2026: 7'de 6 SPY eksi; ort -%0;62 [viral tetik Mr_Derivatives; kendi verimizle] | yok | 6b19527766e033f734f8b75a |
 | 09.12 | 16:09 | GEX | QQQ premarket 646;45 put duvarı 648 ve dönüş 649;2 altında; Fed günü | yok | 6b1952db79afa38de3096e0b |
+| 09.12 | 16:19 | TEKNIK | MRVL 26 yıllık boyun çizgisi geri testi ~144; çeyreklik grafik [Enes istedi; MarketMaestro1 ilhamı] | fiyat | 6b195575d0db9e9db4580de1 |
