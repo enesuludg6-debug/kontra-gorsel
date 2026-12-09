@@ -17,6 +17,7 @@ import hashlib, json, os, re, sys, time
 D = os.path.dirname(os.path.abspath(__file__))
 KAYIT = os.path.join(D, "alt_veri", "kor_okur.jsonl")
 MUAF = {"BILANCO-RAKAM", "GUNUN-OLAYLARI"}
+VERI_TURLERI = {"BEKLENTI", "BILANCO-RAKAM", "GUNUN-OLAYLARI", "VADELI", "KEYLEVELS"}  # Enes 09.12 18:15: YARIM yalnız yorumda
 
 
 def ozet(t): return hashlib.sha256(re.sub(r"\s+", " ", t).strip().encode()).hexdigest()[:20]
@@ -58,6 +59,8 @@ TWEET:
 
 ÜÇÜNCÜ SORU (YARIM ÇIKARIM, Enes 09.12 17:01): 'X olursa Y olur' ya da 'şirket şu yolu seçer' diye bir sonuç yazılmış ama
 o sonucun şirkete/hisseye/okurun parasına ETKİSİ (sonra ne olur) söylenmemişse satır yaz: YARIM: <cümle> | <eksik olan>.
+YALNIZ YORUM CÜMLELERİNE BAK (Enes 09.12 18:15 onay): madde işaretli rakam satırları, beklenti/rehber/gerçekleşen rakamları ve
+'hisse X'in %Y altında' gibi düz veri cümleleri YARIM sayılmaz; rakamın kendisi bilgidir.
 
 Cevap biçimi (başka bir şey yazma):
 TEMIZ   (ya da her işaretli cümle için bir satır: AI: <cümlenin birebir kendisi> | <neden, en çok 8 kelime>)
@@ -84,7 +87,7 @@ def kontrol(metin):
             if x["ozet"] == o and time.time() - x["t"] < 2 * 3600: son = x  # en son kayıt geçerli
         for j in ([son] if son else []):
             if True:
-                if "YARIM" in j["sonuc"].upper() and "TAMAMLANDI" not in j["sonuc"].upper():
+                if "YARIM" in j["sonuc"].upper() and "TAMAMLANDI" not in j["sonuc"].upper() and os.environ.get("TUR") not in VERI_TURLERI:
                     print("  YARIM ÇIKARIM HATA (Enes 09.12 17:01): sonucun hisseye/şirkete etkisi eksik; tamamla, yeniden okut, kaydet '... TAMAMLANDI'."); return 1
                 if "BEGENI:EVET" not in j["sonuc"].replace(" ", "").upper():
                     print(f"  BEĞENİ TESTİ HATA: kör okur 'BEGENI: EVET' demedi ({j['sonuc'][:60]}). Görüşü netleştir ya da konuyu atla."); return 1
