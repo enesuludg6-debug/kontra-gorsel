@@ -26,7 +26,8 @@ echo "  KUTU (185): $(GORUS=$(grep -qiE "beğendim|beğenmedim|bence|bana göre|
 python3 deney.py durum   # DENEY 10-12 (Enes 09.12 13:58): hesap/sohbet değişse de 23.12 kararı burada hatırlatılır
 python3 pencere.py "$1"   # G (Enes 09.12 13:57) yayın penceresi
 O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
-echo "$O" | grep -q "ÜST SINIR DOLDU" && { echo "  günlük üst sınır doldu"; HATA=1; }
+# ÖNEMLİ KONU PAYI (Enes 09.12 23:33): sınır dolduysa önemli konu ONEMLI="<sebep>" ile en çok 5 tweet aşabilir (deney.py onemli)
+echo "$O" | grep -q "ÜST SINIR DOLDU" && { python3 deney.py onemli "$(echo "$O" | grep -oE 'sistem tweeti [0-9]+' | head -1 | grep -oE '[0-9]+')" "$ONEMLI" || HATA=1; }
 # 30.11 Enes 20:28: tweetler arası sabit aralık kuralı kaldırıldı (5 dk da olur 1 saat de); karar tur yöneticisinde
 [ $HATA = 0 ] && python3 buffer_kapi.py onayla < "$T" >/dev/null; [ $HATA = 0 ] && python3 tekrar_kontrol.py kaydet < "$T"; [ $HATA = 0 ] && python3 kalip_siklik.py kaydet < "$T"; rm -f "$T"; [ $HATA = 0 ] && echo "GEÇTİ" || echo "DUR"
 

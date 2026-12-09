@@ -38,6 +38,17 @@ def sinir():
     return 10, 12, True
 
 
+ONEMLI_PAY = 5  # Enes 09.12 23:33: tweet hakkı dolmuşsa önemli konuda sınır 3-5 tweet geçilebilir
+
+
+def onemli(n, ust, sebep):
+    """Sınır doluyken (n >= ust) atılabilir mi: (izin, mesaj). Sebep yazılmadan ya da ust+5 dolunca izin yok."""
+    if n < ust: return True, f"sınır dolmadı ({n}/{ust})"
+    if n >= ust + ONEMLI_PAY: return False, f"günlük üst sınır + önemli konu payı doldu ({n}/{ust}+{ONEMLI_PAY})"
+    if len(sebep.strip()) < 10: return False, f"günlük üst sınır doldu ({n}/{ust}); konu ÖNEMLİyse ONEMLI=\"<sebep>\" ile yeniden çalıştır"
+    return True, f"ÖNEMLİ KONU PAYI {n - ust + 1}/{ONEMLI_PAY} ({sebep.strip()}); sebebi DONGU'ya yaz"
+
+
 def yukle():
     try: return {**VARSAYILAN, **json.load(open(P))}
     except FileNotFoundError: return dict(VARSAYILAN)
@@ -185,6 +196,8 @@ if __name__ == "__main__":
     a = sys.argv[1:] or ["durum"]
     if not os.path.exists(P): yaz(VARSAYILAN)
     if a[0] == "durum": durum()
+    elif a[0] == "onemli":  # deney.py onemli <bugünkü tweet> "<sebep>" (kapı çağırır)
+        izin, m = onemli(int(a[1]), sinir()[1], a[2] if len(a) > 2 else ""); print("  " + m); sys.exit(0 if izin else 1)
     elif a[0] == "rapor": rapor()
     elif a[0] == "taban":  # önceki dönemi bugün dondur (veri sonradan kaybolsa da kıyas yapılabilsin)
         d = yukle(); A = ozet(tweetler(), t(d["onceki_bas"]), t(d["onceki_bit"]), "ÖNCE")
