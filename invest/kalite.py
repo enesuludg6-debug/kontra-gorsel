@@ -22,7 +22,7 @@ SINIR = {
     'SONDAKIKA': 600, 'SORU': 400, 'UZUN': 4000, 'TEZ': 1500, 'HABER': 600, 'VADELI': 500, 'BEKLENTI': 500, 'OPSIYON': 600, 'KEYLEVELS': 700,
     'BILANCO-RAKAM': 700, 'GUNUN-OLAYLARI': 700, 'TAKIP': 700, 'ICERIDEN-ALIM': 700, 'FED-TAHVIL': 700, 'MAKRO': 700, 'KRIPTO': 700, 'TARIHSEL': 500,
     'BAGLAM-GORUS': 800, 'PORTFOY': 800, 'FIKIR': 800, 'SEKTOR': 800, 'ENES-HABER': 800, 'ENES-ISTEGI': 900,
-    'EGITICI': 900, 'UZUN': 4000, 'TEZ': 1100, 'AKIS': 900, 'DERIN-ANALIZ': 1200, '13F': 1000, 'ANALIST': 1000, 'BILANCO-ANALIZ': 1200, 'HAFTALIK-OZET': 1200, 'AYIN-OZETI': 1200,
+    'EGITICI': 900, 'UZUN': 4000, 'TEZ': 1100, 'AKIS': 900, 'DERIN-ANALIZ': 1200, '13F': 1000, 'ANALIST': 1000, 'BILANCO-ANALIZ': 4000, 'HAFTALIK-OZET': 1200, 'AYIN-OZETI': 1200,
 }
 VARSAYILAN = 800
 UZUN_UYARI = 700          # bu uzunluğu geçen her metin "kısa yazılınca değer kaybeder mi?" sorusunu cevaplar
@@ -257,6 +257,11 @@ def main():
         if _ort and _o.strip() != t.strip(): hata.append(f'127-B: bugün başka tweette de geçen kalıp: "{sorted(_ort)[0]}"; aynı ifadeyi iki tweette kullanma.'); break
     # 1) Uzunluk (bölüm 8-9: uzunluğu konu belirler, derinlik != kelime sayısı)
     sinir = SINIR.get(tur, VARSAYILAN)
+    # Enes 09.12 19:24: bilanço sonrası görüş/analiz tweeti uzun ve detaylı anlatılır
+    ALT_SINIR = {'BILANCO-ANALIZ': 1500}
+    if n < ALT_SINIR.get(tur, 0):
+        hata.append(f'uzunluk {n} < {tur} alt sınırı {ALT_SINIR[tur]}: bilanço analizi uzun anlatılır (Enes 09.12 19:24); '
+                    'X taramasından sınanmış görüşleri, rehberin dayanağını, segmentleri, marjı, nakdi, riski ve net görüşü aç.')
     if n > sinir:
         hata.append(f'uzunluk {n} > {tur} tavanı {sinir}. Kısalt: tekrar eden bağlamı, ikinci örneği, ikinci senaryoyu, '
                     f'terim açıklamasını at; derinliği Enes\'e "Ne anlama geliyor?" mesajına taşı.')
