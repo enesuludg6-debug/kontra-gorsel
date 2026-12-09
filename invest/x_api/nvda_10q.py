@@ -10,7 +10,7 @@ H = "wallstengine KobeissiLetter unusual_whales financialjuice DeItaone StockMKT
 q = "(" + " OR ".join("from:" + h for h in H) + ") (nvidia OR NVDA)"
 now = datetime.now(timezone.utc); gor = set(); n = 0
 for ad, s in (("GÜVENİLİR", q), ("GENEL", '(nvidia OR NVDA) (10-Q OR 10Q) (filed OR files OR filing OR misses OR missed OR restate) min_faves:20')):
-    for t in (xapi.get('/twitter/tweet/advanced_search', query=s, queryType='Latest').get('tweets') or []):
+    for t in (xapi.get('/twitter/tweet/advanced_search', query=f'{s} since_time:{int((now - timedelta(minutes=dk)).timestamp())}', queryType='Latest').get('tweets') or []):
         z = datetime.strptime(t['createdAt'], '%a %b %d %H:%M:%S %z %Y')
         if t['id'] in gor or now - z > timedelta(minutes=dk): continue
         gor.add(t['id']); n += 1
