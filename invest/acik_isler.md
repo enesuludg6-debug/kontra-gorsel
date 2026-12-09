@@ -1,3 +1,11 @@
+## DEVİR NOTU 09.12 22:10 (J -> yeni hesap)
+- BU GECE: AVGO + ADBE bilanço ~00:05-00:15 TSİ (takvim avgo_adbe_bilanco). Rakam tweeti CRWV şablonu (yorumsuz, beklenti arama_ozet AVGO-REHBER: Q4 gelir 34,8 Mr $, AI 21,7 Mr $, HBK bkl 3,83, opsiyon ±%9,1). 15 dk sonra BILANCO-ANALIZ: 1500-4000 karakter UZUN (Enes 09.12 19:24, kalite.py alt sınır), X taraması + sınanmış görüşler; malzeme taslak/uzun_0912.txt (NVDA raf maliyeti, bellek +%435).
+- Bugün 16/20 tweet (Fed 22:04 atıldı). Kalan 4 hak AVGO/ADBE. 01:00'de DENEY 10-12 başlar (deney.py).
+- Kör okur: 2. ve 3. turda `istem --onceki <eski> < yeni` (fark turu). En çok 2 yeniden yazım.
+- Buffer görsel: önce upload_asset(url=raw github) -> id, sonra create_post assets [{image:{id, metadata:{altText}}}].
+- Enes'in cevaplamadığı: FOMC/GEX/MRVL tweetlerini silme sorusu (izinsiz SİLME).
+- NVDA 10-Q son gün 09.12: gelince Emirozdvc yanıt taslağı.
+
 # AÇIK İŞLER (KITAP2 0.6) — her nabız ve her yeni sohbet ilk iş okur; biten iş SİLİNİR
 Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 
