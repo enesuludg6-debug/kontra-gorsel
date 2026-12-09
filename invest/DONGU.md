@@ -525,3 +525,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 00:04 Enes 00:01 'daha prof, hedge fund gibi': fon raporu tarzı portföy görseli (taslak/portfoy/portfoy_rapor.py) Enes'e gönderildi; endeks ve hisse günlükleri Yahoo. NVDA 10-Q 00:02 itibarıyla yok.
 - 10.12 00:05 Enes 00:03: portföy raporunda hisse başı günlük getiri sütunu YOK (yalnız ağırlık); portfoy_rapor.py güncellendi.
 - 10.12 00:07 ENES 00:05 kural: portföy atıp görsel isterse hep aynı fon raporu tasarımı (ta-portfoy 6.4, ornek/portfoy_rapor.png).
+- 10.12 00:09 ADBE RAKAM tweeti atıldı 00:08 (Buffer 6b19c35a, logo; BILANCO-RAKAM; kapı GEÇTİ; 4 kaynak). Analiz en erken 00:23. upload_asset izin hatası, image.url ham GitHub adresi çalıştı. ENES 00:09: portföy görseli yalnız Enes'e, sistem paylaşmaz (ta-portfoy 6.4).

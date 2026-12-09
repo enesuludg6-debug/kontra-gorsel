@@ -1125,3 +1125,15 @@ ikinci derece: talkmarkets.com
 - ADBE opsiyon beklenen hareket ±17,36 $ (UW 23:06; fiyat 208,96 -> ±%8,3 kendi hesap). Son 4 bilanço tepkisi (UW): +%2,1, -%7,6, -%6,8, +%1,4. Bugün seans içi -%5,2.
 - AVGO: gelir 34,89 Mr $ / HBK 3,83 $ (AV, Yahoo, TipRanks). 1Ç27 gelir beklentisi ~37 Mr $ (Yahoo, narrowit; yuvarlak, kesin rakam yok). 3Ç: gelir 29,6 Mr $, AI 16,7 Mr $, HBK 3,32 (8-K).
 - AVGO opsiyon ±23,21 $ (UW 23:06; fiyat 312,34 -> ±%7,4 kendi hesap; 18:08 bloğundaki ±%9,1'in yerine güncel). Son 4 tepki: -%11,4, +%4,8, -%12,6, -%2,7.
+
+## 10.12 00:08 ADBE-BILANCO (mali 2026 4Ç)
+- @wallstengine 00:07 (id 2130771303963435270): gelir 6,87 Mr $ (bkl 6,83; +%11), HBK 6,38 $ (bkl 6,33; +%16), toplam ARR 28,1 Mr $. Mali 2027 rehberi: gelir 27,9-28,1 Mr $ (bkl 29,02), HBK 28,00-28,20 $ (bkl 27,54), toplam ARR büyümesi ~%3, faaliyet marjı %45. 1Ç27 rehberi: gelir 7,30-7,35 Mr $ (bkl 7,1), HBK 7,30-7,35 $ (bkl 6,78). Mali 2027 53 haftalık yıl, ek hafta 1Ç ve yıla ~520 Mn $ ekliyor. YZ öncelikli gelir 2026'da 450 Mn $ üstü (3 kattan fazla). Kreatif +%6, üretkenlik +%14, CXO +%20. RPO 23,36 Mr $. Faaliyet nakdi hedefi ~11 Mr $.
+- Teyit (gelir/HBK): TapeDash 6,866 Mr $ ve 6,38 $; Kalshi_Finance 6,86 / 6,38. Beklenti ikinci kaynak: BILANCO-HAZIRLIK bloğu (AV).
+- ARR hedefi +%10,2 (~28,28 Mr $) idi, gelen 28,1 Mr $ yuvarlak -> analizden önce bültenden büyüme oranı doğrulanacak.
+
+## 10.12 00:10 UZMAN-TARAMA $ADBE
+- transkript: henüz yok, görüşme 01:00 TSİ (17:00 ET); bülten rakamları @wallstengine, @LiveSquawk, @WOLF_Financial, @faststocknewss dörtlüsünde aynı
+- manşet: gelir 6,87 (bkl 6,83), HBK 6,38 (bkl 6,33); mali 2027 gelir 27,9-28,1 (bkl 29,02-29,05), HBK 28,00-28,20 (bkl 27,51-27,54), ARR büyümesi ~%3; 1Ç gelir 7,30-7,35 (bkl 7,07-7,1), HBK 7,30-7,35 (bkl 6,77-6,78)
+- iyimser: çeyrek iki kalemde beklenti üstü, 2027 HBK rehberi beklentinin üstünde, YZ öncelikli gelir 450 Mn $ üstü (@wallstengine, @faststocknewss)
+- kötümser: 2027 gelir rehberi beklentinin ~1 Mr $ altında, ARR büyümesi %10,2 hedeften ~%3'e iniyor (@WOLF_Financial); bilanço öncesi put ağırlıklı akış (@RockyTSTH)
+- ikinci derece: 1Ç rehberindeki fazlalığın ~520 Mn $'ı 53. haftadan (@wallstengine); onsuz 1Ç gelir 6,78-6,83 Mr $ (kendi hesap), beklentinin altında
