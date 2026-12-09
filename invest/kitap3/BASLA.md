@@ -16,7 +16,7 @@ Bu dosya her oturumda okunur; ayrıntı ilgili skill dosyasında, yalnız o iş 
 
 ## Doğruluk
 - Her rakam doğrulanır; X'te güvenilir hesapta açıkça yazıyorsa tek kaynak yeter (bilanço dahil). Söylenti ya da çelişkide 2 kaynak.
-- Kaynak ve rakam tweetten önce alt_veri/arama_ozet.md'ye. Görüş tweetinden önce aynı dosyaya `## GG.AA SS:DD X-GORUS $T` bloğu (iyimser + kötümser, en az 2 @hesap).
+- Kaynak ve rakam tweetten önce alt_veri/arama_ozet.md'ye. Görüş tweetinden önce aynı dosyaya `## GG.AA SS:DD X-GORUS $T` bloğu (iyimser + kötümser, en az 2 @hesap). EN İYİ GÖRÜŞ (Enes 09.12 11:35, 5.13'ün tüm tweetlere genişlemesi): X taramasında yalnız ne olduğu değil, o konuda EN PROFESYONEL ve EN DOĞRU yorumu yapan tweetler de seçilir (rakamla gerekçelendiren, ikinci derece etkiyi gören, belgeye dayanan; tahmin ve slogan değil). Her iddia kendimiz belge/rakamla sınanır, tutmayan elenir; tutan en iyi görüşün düzeyinde ve benzer derinlikte, kendi sözümüzle ve kendi hesabımızla yazılır (kopya yok). X-GORUS bloğuna 'en iyi: @hesap (neden) / sınandı: ...' satırı eklenir.
 - Kişi/şirket durumu bellekten yazılmaz, bugün kontrol edilir. Yalnız bildiklerimizi yazarız; tutmayan eski tahminden bahsedilmez.
 
 ## Hangi iş, hangi dosya
