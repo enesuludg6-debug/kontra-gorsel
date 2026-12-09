@@ -5,6 +5,7 @@
 - Buffer görsel: önce upload_asset(url=raw github) -> id, sonra create_post assets [{image:{id, metadata:{altText}}}].
 - Enes'in cevaplamadığı: FOMC/GEX/MRVL tweetlerini silme sorusu (izinsiz SİLME).
 - NVDA 10-Q son gün 09.12: gelince Emirozdvc yanıt taslağı.
+- NVDA 10-Q GECE İZNİ (Enes 09.12 23:32, K sohbeti): 10-Q gelince NVDA tweeti gece sessizinde de HEMEN atılır (yalnız bu konu; doğrulama ve kapı aynen). 01:33 tek seferlik kontrol kurulu; hızlı tarama ve nabız daha erken yakalarsa o atar.
 
 # AÇIK İŞLER (KITAP2 0.6) — her nabız ve her yeni sohbet ilk iş okur; biten iş SİLİNİR
 Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)

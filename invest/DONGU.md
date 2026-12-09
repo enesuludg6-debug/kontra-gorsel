@@ -515,3 +515,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 09.12 23:24 HIZLI 23:20 (K): Warsh özeti (Fed işlendi), Artemis/Perplexity/OpenAI güvenlik küçük -> tweet yok. NVDA 10-Q henüz yok; Semafor: 17:30 ET (01:30 TSİ) son saatine yetişiyor (KobeissiLetter, wallstengine, financialjuice). Tek seferlik kontrol 01:33 kuruldu; gece sessizi nedeniyle tweet sabaha. arastir 4/10. Sonraki 23:35.
 - 23:31 (09.12) DEVRAL: AKTIF=L, oturum session_01JKiyuh7SszXUdeiwWBQHQr
 - 23:31 (09.12) DEVRAL GERİ: Enes 'alma' -> AKTIF=K, oturum session_01EmZ47kdyk31mbL476ZKH4P (J/L sohbeti yanlışlıkla 23:31'de almıştı)
+- 09.12 23:33 ENES 23:32: NVDA 10-Q tweeti gece atılabilir. 23:32 kontrolü: 10-Q henüz yok (X son 1 saat). arastir 5/10.
