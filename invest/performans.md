@@ -477,3 +477,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 09.12 | 18:16 | BILANCO-BEKLENTI | AVGO 4Ç beklenti: gelir 34;9; YZ 21;7 rehber; HBK 3;83; marj %73; opsiyon ±%9;1 | kart | 6b1970ce4ea74a83e0025f5c |
 | 09.12 | 19:07 | SEKTOR | MU +%11 geri alım yasağı kalktı; 35 mr$ yetki; call/put prim 654/357 [seri_bellek; dünkü tweetin takibi] | logo | 6b197cc20ec17deb39ec5630 |
 | 09.12 | 22:04 | FED | Fed +25 bp 4;00-4;25 oy birliği; 2027 iki artırım | foto | 6b19a6315a3ac088e65ccc5b |
+| 10.12 | 00:08 | BILANCO-RAKAM | ADBE mali 2026 4C rakam | logo | 6b19c35aa7edc30928c581bb |
