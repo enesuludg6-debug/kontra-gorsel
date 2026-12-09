@@ -39,7 +39,13 @@ if __name__ == "__main__":
     if a[0] == "vadesi":
         s = simdi() + dt.timedelta(minutes=10)
         for k, v in sorted(d["isler"].items(), key=lambda x: x[1]["sonraki"]):
-            if zaman(v["sonraki"]) <= s: print(f"VADE {k}\t{v['sonraki']}\t{v['ne']}")
+            if zaman(v["sonraki"]) <= s:
+                try:
+                    import deney; _muaf = deney.sinir()[2]
+                except Exception: _muaf = False
+                not_ = (" [DENEY 10-12: tweet işiyse SABİT DEĞİL -> `tutma.py <TUR>`; AT ya da ATLA (deney), Claude karar verir. "
+                        "RED kararından sonra sabit]") if _muaf else ""
+                print(f"VADE {k}\t{v['sonraki']}\t{v['ne']}{not_}")
     elif a[0] == "bitti":
         v = d["isler"][a[1]]
         if v["kural"] == "tek": del d["isler"][a[1]]; print("bitti (tek seferlik silindi)", a[1])

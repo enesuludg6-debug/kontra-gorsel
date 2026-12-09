@@ -2,8 +2,9 @@
 """DENEY 10-12 (Enes 09.12 13:57 + 13:58). Günde 10-12 tweet, 09.12-23.12 (2 hafta). Hangi hesap / hangi sohbet olursa olsun
 bu dosya + alt_veri/deney_10_12.json durumu taşır. Her nabız ve her yayın kapısı `deney.py durum` çalıştırır.
 
-KOTA MUAFİYETİ (Enes 09.12 13:59): deney süresince günlük kota/seri kurallarına (AÇIKLAYICI, ENES-TASLAK, UZUN en az 2,
-seri işleri, içerik_11/13/15 vb.) uyulmayabilir: az tutacağı düşünülen tweet atlanır, DONGU'ya 'ATLANDI (deney): <iş> <neden>'.
+KOTA MUAFİYETİ (Enes 09.12 13:59 + 14:04): deney süresince günlük kota/seri kurallarına ve SABİT TWEETLERE (VIX/korku endeksi,
+günaydın, vadeli, günün olayları, GEX, seri işleri, içerik_11/13/15, AÇIKLAYICI, ENES-TASLAK, UZUN en az 2 vb.) uyulmayabilir:
+her gün atıp atmamaya Claude `tutma.py <TUR>` puanıyla karar verir (ör. KORKU x0,57 düşük); yalnız tutma ihtimali en yüksekler atılır: az tutacağı düşünülen tweet atlanır, DONGU'ya 'ATLANDI (deney): <iş> <neden>'.
 ONAY -> 10-12 ve muafiyet kalıcı. RED -> sinir() otomatik 20-30'a döner, tüm kota ve seri kuralları eskisi gibi uygulanır.
 KURAL (Enes): 2 haftanın sonunda gözle görülür iyileşme YOKSA daha sık tweete dönülür. AMA karar vermeden önce
 MUTLAKA Enes'e sorulur. Cevap gelmezse her nabızda (en az 1 saat arayla) yeniden sorulur, EN FAZLA 20 KEZ.
@@ -82,6 +83,22 @@ def takipci(a, b):
     return L[-1][1] - L[0][1], (L[-1][1] - L[0][1]) / gun, L[-1][1]
 
 
+def takipci_seri():
+    L = []
+    for l in open(os.path.join(D, "x_api", "takipci_log.jsonl")):
+        x = json.loads(l); L.append((dt.datetime.fromisoformat(x["zaman"]).astimezone(TZ), x["takipci"]))
+    return sorted(L)
+
+
+def takipci_an(L, z):
+    """Tweet anındaki takipçi (doğrusal ara değer; uçlarda en yakın)."""
+    if not L: return 2221
+    if z <= L[0][0]: return L[0][1]
+    for (a, fa), (b, fb) in zip(L, L[1:]):
+        if a <= z <= b: return fa + (fb - fa) * ((z - a).total_seconds() / max((b - a).total_seconds(), 1))
+    return L[-1][1]
+
+
 def mw(a, b):
     """Mann-Whitney U, normal yaklaşımı -> iki yönlü p (scipy yoksa)."""
     try:
@@ -106,7 +123,9 @@ def ozet(T, a, b, ad):
     gunler = max((b - a).total_seconds() / 86400, 1)
     if not X: return {"ad": ad, "n": 0}
     v = [x["gor"] for x in X]; lr = [x.get("begeni", 0) / x["gor"] * 100 for x in X]
-    tk = takipci(a, b)
+    tk = takipci(a, b); TL = takipci_seri()
+    gt = [x["gor"] / takipci_an(TL, x["d"]) for x in X]  # TAKİPÇİYE GÖRE (Enes 09.12 14:04): hesap büyüdükçe görüntülenme doğal artar
+    bas_tk = takipci_an(TL, a)
     return {"ad": ad, "n": len(X), "gunluk_tweet": len(X) / gunler, "medyan_gor": st.median(v), "ort_gor": st.mean(v),
             "gunluk_toplam_gor": sum(v) / gunler, "medyan_begeni_orani": st.median(lr),
             "begeni_orani_1_5_ustu": sum(1 for z in lr if z >= 1.5) / len(X) * 100,
@@ -114,18 +133,23 @@ def ozet(T, a, b, ad):
             "yer_imi_toplam_gunluk": sum(x.get("yer_imi", 0) for x in X) / gunler,
             "takipci_ustu_tweet": sum(1 for x in v if x > (tk[2] if tk else 2221)),
             "en_iyi": max(v), "takipci_artis": tk[0] if tk else None, "gunluk_takipci_artis": tk[1] if tk else None,
-            "gor": v, "lr": lr, "X": X}
+            "medyan_gor_takipci": st.median(gt), "gunluk_toplam_gor_takipci": sum(v) / gunler / bas_tk,
+            "gunluk_takipci_artis_yuzde": (tk[1] / bas_tk * 100) if tk else None,
+            "gor": v, "lr": lr, "gt": gt, "X": X}
 
 
 def rapor():
     d = yukle(); T = tweetler()
     A = ozet(T, t(d["onceki_bas"]), t(d["onceki_bit"]), "ÖNCE (25.11-09.12, ~25/gün)")
     if A.get("n") and not d.get("onceki_ozet"):
-        d["onceki_ozet"] = {k: v for k, v in A.items() if k not in ("gor", "lr", "X")}; yaz(d)
+        d["onceki_ozet"] = {k: v for k, v in A.items() if k not in ("gor", "lr", "gt", "X")}; yaz(d)
     B = ozet(T, t(d["baslangic"]), min(t(d["bitis"]), simdi()), "DENEY (09.12-23.12, 10-12/gün)")
     sat = [f"# DENEY 10-12 RAPORU ({simdi():%d.%m.%Y %H:%M})", "", f"Kural: {d['kural']}", "",
            "| ölçü | önce | deney | fark |", "|---|---|---|---|"]
-    for k, ad in [("gunluk_tweet", "günlük tweet"), ("medyan_gor", "tweet başı medyan görüntülenme"), ("ort_gor", "tweet başı ortalama"),
+    for k, ad in [("medyan_gor_takipci", "TWEET BAŞI GÖRÜNTÜLENME / TAKİPÇİ (ana ölçü)"),
+                  ("gunluk_toplam_gor_takipci", "GÜNLÜK TOPLAM GÖRÜNTÜLENME / TAKİPÇİ"),
+                  ("gunluk_takipci_artis_yuzde", "GÜNLÜK TAKİPÇİ ARTIŞI % (takipçi sayısına göre)"),
+                  ("gunluk_tweet", "günlük tweet"), ("medyan_gor", "tweet başı medyan görüntülenme"), ("ort_gor", "tweet başı ortalama"),
                   ("gunluk_toplam_gor", "GÜNLÜK TOPLAM görüntülenme"), ("gunluk_takipci_artis", "GÜNLÜK TAKİPÇİ ARTIŞI"),
                   ("medyan_begeni_orani", "medyan beğeni oranı %"), ("begeni_orani_1_5_ustu", "beğeni oranı ≥%1,5 olan tweet %"),
                   ("yanit_alan", "yanıt alan tweet %"), ("yer_imi_toplam_gunluk", "günlük yer imi"),
@@ -134,7 +158,8 @@ def rapor():
         f = f"{(b / a - 1) * 100:+.0f}%" if isinstance(a, (int, float)) and isinstance(b, (int, float)) and a else "-"
         sat.append(f"| {ad} | {a if a is None else round(a, 2)} | {b if b is None else round(b, 2)} | {f} |")
     if A.get("n") and B.get("n"):
-        sat += ["", f"Tweet başı görüntülenme farkı anlamlı mı (Mann-Whitney p): {mw(A['gor'], B['gor']):.3f} (<0,05 anlamlı)",
+        sat += ["", f"Takipçiye göre tweet başı görüntülenme farkı p: {mw(A['gt'], B['gt']):.3f} (<0,05 anlamlı)",
+                f"Tweet başı görüntülenme farkı anlamlı mı (Mann-Whitney p): {mw(A['gor'], B['gor']):.3f} (<0,05 anlamlı)",
                 f"Beğeni oranı farkı p: {mw(A['lr'], B['lr']):.3f}"]
         sat += ["", "Not: piyasa gündemi (Fed, bilanço sezonu, düşüş günleri) iki dönemde farklıysa görüntülenme bundan da etkilenir; "
                 "rapor yazılırken iki dönemin büyük olayları yan yana yazılır ve emsal hesapların (x_api/hesap_ozet.json, sec50.py) aynı "
@@ -143,8 +168,9 @@ def rapor():
             sat += ["", f"## {ad}"] + [f"- {x['gor']} gör, {x.get('begeni', 0)} beğeni | {x['d']:%d.%m %H:%M} | {' '.join(x['metin'].split())[:110]}"
                                         for x in sorted(X, key=lambda x: -x["gor"])[:5]]
     sat += ["", "## KARAR ÖLÇÜTÜ (Enes'e sunulur, karar Enes'in)",
-            "Gözle görülür iyileşme = GÜNLÜK TAKİPÇİ ARTIŞI ya da GÜNLÜK TOPLAM görüntülenme önceki döneme göre düşmeden, tweet başı "
-            "medyan görüntülenme ve beğeni oranı belirgin artmış (p<0,05 ya da %+30 üstü). İkisi de yoksa öneri: daha sık tweete dönüş."]
+            "Tüm kıyas TAKİPÇİ SAYISINA GÖRE yapılır (Enes 09.12 14:04): hesap büyüdükçe görüntülenme kendiliğinden artar, ham sayı yanıltır. "
+            "Gözle görülür iyileşme = tweet başı görüntülenme/takipçi ve beğeni oranı belirgin artmış (p<0,05 ya da %+30 üstü) VE günlük takipçi "
+            "artışı % ile günlük toplam görüntülenme/takipçi önceki döneme göre düşmemiş. Yoksa öneri: daha sık tweete dönüş. Karar Enes'in."]
     yol = os.path.join(D, "alt_veri", "deney_10_12_rapor.md"); open(yol, "w").write("\n".join(sat) + "\n")
     d["rapor_yapildi"] = simdi().isoformat(timespec="minutes"); yaz(d)
     print("\n".join(sat[:22])); print(f"\n-> {yol}")
@@ -157,7 +183,7 @@ if __name__ == "__main__":
     elif a[0] == "rapor": rapor()
     elif a[0] == "taban":  # önceki dönemi bugün dondur (veri sonradan kaybolsa da kıyas yapılabilsin)
         d = yukle(); A = ozet(tweetler(), t(d["onceki_bas"]), t(d["onceki_bit"]), "ÖNCE")
-        d["onceki_ozet"] = {k: v for k, v in A.items() if k not in ("gor", "lr", "X")}; yaz(d); print(d["onceki_ozet"])
+        d["onceki_ozet"] = {k: v for k, v in A.items() if k not in ("gor", "lr", "gt", "X")}; yaz(d); print(d["onceki_ozet"])
     elif a[0] == "sordum":
         d = yukle(); d["soru_sayisi"] = min(20, d["soru_sayisi"] + 1); d["son_soru"] = simdi().isoformat(timespec="minutes"); yaz(d)
         print(f"soru {d['soru_sayisi']}/20 kaydedildi")

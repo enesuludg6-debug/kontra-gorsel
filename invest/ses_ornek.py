@@ -34,12 +34,25 @@ def norm(s): return re.sub(r"[^\w]", "", (s or "").lower())[:25]
 
 
 def turler():
-    """performans_veri.csv konu (metnin başı) -> tur eşlemesi."""
-    E = {}
+    """performans_veri.csv -> [(zaman, tur, konu)] ; tweet ile ±4 dk zaman eşleşmesi (konu metnin başı değil, özet olabiliyor)."""
+    E = []
     for r in csv.DictReader(open(os.path.join(D, "performans_veri.csv"))):
-        k = norm(r.get("konu"))
-        if len(k) >= 12: E[k] = r.get("tur", "")
+        try: z = dt.datetime.fromisoformat(f"{r['tarih']}T{r['saat']}").replace(tzinfo=TSI)
+        except Exception: continue
+        E.append((z, r.get("tur", ""), norm(r.get("konu"))))
     return E
+
+
+def tur_bul(E, t):
+    best = None
+    for z, tur, k in E:
+        f = abs((t["d"] - z).total_seconds())
+        if f <= 240 and (best is None or f < best[0]): best = (f, tur)
+    if best: return best[1]
+    k = norm(t["metin"])
+    for z, tur, kk in E:
+        if len(kk) >= 12 and kk == k: return tur
+    return ""
 
 
 def oku():
@@ -52,7 +65,7 @@ def oku():
     E = turler()
     simdi = dt.datetime.now(TSI)
     for t in T:
-        tur = E.get(norm(t["metin"]), "")
+        tur = tur_bul(E, t)
         t["tur"] = tur
         t["grup"] = grup(tur, t["metin"])
         onc = [u["gor"] for u in T if t["d"] - dt.timedelta(days=14) <= u["d"] < t["d"] - dt.timedelta(hours=1)]
