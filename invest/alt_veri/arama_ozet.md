@@ -1150,3 +1150,11 @@ ikinci derece: talkmarkets.com
 - iyimser: @RealNickMugalli ocak çeyreği için gelir 37,5, YZ ~24 bekliyordu; rehber ikisinin üstünde; müşteri planı 2027'de ~10 GW, 115 Mr $ hedefi düşük buluyor
 - kötümser: financefeeds.com: şirket beklentiyi aşsa da son bilançolarda hisse düşüyor (UW son 4 tepki -%11,4, +%4,8, -%12,6, -%2,7); raf satışı arttıkça marj iniyor (rehber brüt marj %73, geçen yıl %78)
 - ikinci derece: financefeeds.com: 115 Mr $ mali 2027 hedefi için eşit tempoda 1Ç YZ geliri ~24,2 Mr $ gerekiyordu; rehber 26,0
+
+## 10.12 00:23 X-GORUS $ADBE
+- iyimser: @BellwetherFCF, @StuckInStock: faaliyet nakdi rekor 10,45 Mr $, 2027 hedefi ~11 Mr $, HBK rehberi beklenti üstü; YZ öncelikli gelir 450 Mn $ üstü
+- kötümser: @RealNickMugalli: büyüme yarıya iniyor, HBK artışı geri alımdan; @k2__investment: yaratıcılık ve ARR yavaşlaması durmadan düşük çarpan yetmez
+- en iyi: @JohnnyNorthstar (53. hafta hariç büyüme ~%3,2; bölüm rehberi) / sınandı: 27,38-27,58 / 26,64 = +%2,8 ile +%3,5 (kendi hesap). ARR 2026 +%9,5 (hedef %10,2; Speedwell, PSInvestor, panabee). Net yeni ARR 2026: 28,10-25,66 = 2,44 Mr $ (Semrush ~480 Mn $, 10-Q); 2027: 28,10 x %3 = 843 Mn $ (kendi hesap), yani 2026'nın %35'i.
+- 1Ç27 53. hafta hariç: 7,30-7,35 eksi 0,52 = 6,78-6,83 Mr $ < 6,87. HBK 24,52 -> orta 28,10 = +%14,6. Faaliyet kârı 12,00 Mr $ -> %45 x 28,0 = 12,6, +%5 (kendi hesap). Geri alım 34,2 mn hisse.
+- Jefferies 2027 ARR büyümesi ~%8 (finexus, startupfortune); Citi sat, ~%5 (securityboulevard). Yaratıcılık 2026 11,89 Mr $, 4Ç +%6, 2027 yatay (TickersDotWatch, rmezamor, JohnnyNorthstar).
+- Kapanış 208,10 (Yahoo), mesai sonrası 00:22'de 194,22 = -%6,7. 194 / 28,10 = 6,9x (kendi hesap). CEO Chakravarthy 1 Aralık'ta başladı.

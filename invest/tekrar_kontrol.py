@@ -27,6 +27,8 @@ tk, rk = oz(t)
 for e in oku():
     if simdi - dt.datetime.fromisoformat(e["t"]) > dt.timedelta(hours=24): continue
     a, b = oz(e["m"])
+    # 5.13 (Enes 09.12 19:24 + 22:09): BILANCO-ANALIZ, 15 dk önceki rakam tweetinin devamıdır; yalnız aynı hissenin rakam tweeti tekrar sayılmaz, başka analiz/haber metni yine DUR
+    if os.environ.get("TUR") == "BILANCO-ANALIZ" and re.match(r"\$[A-Z]{1,5} MALİ \d{4} \d\. ÇEYREK BİLANÇOSU", e["m"].strip()): continue
     if (tk & a) and len(rk & b) >= 2 and os.environ.get("ESKI_SILINDI") != "1":
         print(f"TEKRAR DUR (kural 150): {e['t']} metniyle aynı konu ({', '.join(tk & a)}; ortak rakam {', '.join(sorted(rk & b)[:4])}). Enes eskisini sildiğini sohbette söylemeden atma; önce taslağı Enes'e gönder."); sys.exit(1)
 print("TEKRAR KONTROL TAMAM")

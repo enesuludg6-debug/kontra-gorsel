@@ -61,5 +61,13 @@
   "sirket_hukmu": "iyi",
   "puan": 4,
   "tarih": "2026-12-09"
+ },
+ "ADBE": {
+  "gelir": "hafif üstünde (%+0.6)",
+  "eps": "hafif üstünde (%+0.8)",
+  "rehber": "orta nokta 28 vs tahmin 29.02: net altında (%-3.5)",
+  "sirket_hukmu": "karışık",
+  "puan": 0,
+  "tarih": "2026-12-10"
  }
 }

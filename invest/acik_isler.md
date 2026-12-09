@@ -27,3 +27,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [11.12 Cuma kapanış] $CHYM haftalık (Buffer 6b169863): 34,5 kırılım testi / haftalık kapanış 33,5 altı mı; sonuç tweeti (Enes onayıyla, TA).
 - [07.12 17:10] Buffer görselli shareNow 2 kez unknown error (CRWV). Sonraki görselli tweette tekrar ederse görselsiz at, durumu Enes'e bildir.
 - [31.12 kapanış] $MRVL çeyreklik boyun çizgisi ~144 $ (TA 09.12, Buffer 6b195575): çeyrek 144 altında kapanırsa 'kırılıma güvenmiyorum' takip tweeti; üstündeyse 'kırılım tuttu' karne tweeti (Enes onayıyla, TA).
+- [Mart 2027 $ADBE 1Ç27 bilançosu] ADBE analizi (Buffer 6b19c6de, 10.12 00:23): net yeni ARR (2027 rehberi ~840 Mn $/yıl, kendi hesap) ve yaratıcılık geliri yatay mı; sonuç tweeti (kural 66).
