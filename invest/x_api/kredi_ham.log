@@ -23,3 +23,5 @@
 2026-12-09T11:06:22+00:00	tara.py	/twitter/tweet/advanced_search	1	15
 2026-12-09T11:06:23+00:00	tara.py	/twitter/tweet/advanced_search	0	15
 2026-12-09T11:06:24+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-09T11:38:41+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-09T11:38:42+00:00	-	/twitter/tweet/replies	4	60

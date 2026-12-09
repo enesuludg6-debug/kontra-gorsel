@@ -2,7 +2,7 @@
 Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 
 - [06.12 19:00 Ne demiştik] $CHYM 34,84 geri testi TUTTU: 04.12 kapanış 35,24 (Buffer 6b12e418) -> Cumartesi 'Ne demiştik' teknik adayı.
-- [09.12 Çarşamba] $NVDA 10-Q: NT 10-Q 04.12'de verildi (sebep: Tayvan sevkiyatlarının ihracat uyumu + muhasebe etkisi, kontrol zayıflıkları, yönetim kurulu soruşturması). 10-Q 09.12'ye kadar gelmeli; gelince yeniden düzenleme/rakam değişikliği var mı bak, tweet.
+- [09.12 akşam, 10-Q gelince] @Emirozdvc'ye söz: zayıflık bölümünde rakamlara dokunan var mı, yanıt taslağı Enes'e. | [09.12 Çarşamba] $NVDA 10-Q: NT 10-Q 04.12'de verildi (sebep: Tayvan sevkiyatlarının ihracat uyumu + muhasebe etkisi, kontrol zayıflıkları, yönetim kurulu soruşturması). 10-Q 09.12'ye kadar gelmeli; gelince yeniden düzenleme/rakam değişikliği var mı bak, tweet.
 - [her açılış] $LAES 4,29 direnç / 3,23 destek (Buffer 6b12c855): 4,29 üstü kapanışta takip tweeti; 3,23 altı kapanışta tweet yok.
 - [12.12 civarı] OpenAI gelir haberi sonrası $CRWV $NBIS $ORCL: yeni veri (OpenAI açıklaması, CDS) gelirse güncelleme tweeti.
 - [Enes] EU FİNANS sayfası: Enes herkese açık paylaşacak (Claude linki ya da Pages); SPK/vergi için müşavir-avukat önerildi.
