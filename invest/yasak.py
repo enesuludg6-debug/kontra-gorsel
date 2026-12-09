@@ -116,6 +116,7 @@ for r_, ad in [
     (r"\byönü(nü)? .{0,60}(belirler|belirleyecek|tayin eder|gösterecek)|(asıl )?(sözü|kararı|son sözü) .{0,30}(söyleyecek|verecek)|(belirleyici|kilit) (olacak|olan) (şey|gelişme)", "'Yönü X ve Y belirler' kehanet/sunucu kapanışı (Enes 28.11 13:03 'çok AI ibaresi'); düz yaz: 'Pazartesi 26.000 üstünde kalırsa ...', 'Salı gecesi $MRVL bilançosuna bakacağım'"),
     (r"ciddiye al(ıyorum|ırım|mak gerek|mak lazım|ınmalı)|\bbu yüzden ben\b", "'bu yüzden ben X'i ciddiye alıyorum' yapay kanaat kalıbı (Enes 28.11 11:46); kanaati düz söyle: 'kırılım geçerli', '390 altına dönmedikçe yukarı bakıyorum'"),
     (r"(perde|sahne)(si)? (aralan|kapan|açıl)|\bsahneye çık|\bsöz(ü)? (artık )?\w+(da|de)\b", "'perde aralandı / söz X'te' mecazı"),
+    (r"\b(risk|mesele|sorun|tehlike|asıl soru)\w* .{0,25}(da|de|ta|te) değil\b|risk prim(i|ini) (ister|isteyecek|talep)", "'risk X'te değil, Y'de' karşıtlık çerçevesi / soyut 'risk primi ister' kapanışı (Enes 09.12 11:47 'çok ai'); somut yaz: kim, ne zaman, hangi rakam"),
 ]:
     if re.search(r_, low):
         hata.append("54-H: " + ad)
