@@ -44,6 +44,7 @@ for c in re.split(r"(?<=[.!?;])\s+|\n+", t):
 for r_, ad in [
     (r"\basıl (sürpriz|soru|mesele|haber|risk|cevap|konu|fark|olay|sorun|nokta|kazanan|kaybeden|test|hamle|tehlike|neden)", "'asıl X' vurgu kalıbı"),
     (r"masadaki (soru|seçenek|konu|ihtimal)", "'masadaki soru' kalıbı"),
+    (r"\b(bu|o|şu) \w+(a|e|ya|ye|na|ne) (pek )?güven(mem|miyorum|irim|meyeceğim|mezdim|meyi bırakırım)\b|\bgüvenmem\.", "'bu X'e güvenmem' hüküm kapanışı (Enes 09.12 16:21 'çok ai')"),
     (r"yorum(lar)?(a|da) (yaz|belirt|paylaş)|yorumlara bırak|aşağıya yaz|rt'?(le|leyin|lemeyi)\b|retweet(le|leyin)|beğenip paylaş|paylaşmayı unutma|linki kopyala|kaydet(meyi)? unutma", "ETKİLEŞİM YEMİ (Enes 09.12 13:57 E; X kodu PROMOTES_REPLIES/SHARES/CLICKS: etiketlenen tweet o etkileşimden puan almaz)"),
     (r"(soru|tartışma) artık|artık tartışma konusu değil|tartışma konusu bile değil", "'soru artık / tartışma konusu değil' kalıbı"),
     (r"işin içi başka|işin rengi|işin aslı", "'işin içi başka' kalıbı"),

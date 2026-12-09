@@ -45,6 +45,7 @@ soyut kapanış ('risk primi ister', 'piyasa bunu fiyatlayacak'), mecaz/deyim, �
 gereksiz özetleyen son cümle, insanların konuşurken kurmayacağı resmi yapı.
 
 Rakamları, olguları ve görüşü YARGILAMA; yalnız sesi yargıla. Gerçekten insan gibi duran cümleyi işaretleme.
+DÜZELTME ÖNERME, yeniden yazma: yalnız işaretle (Enes 09.12 16:21: okurun önerdiği 'bu kırılıma güvenmem' de 'çok ai' bulundu).
 
 İKİNCİ SORU (BEĞENİ TESTİ): Bu hesabın takipçisi ABD borsası, yapay zekâ ve teknoloji hisselerine yatırım yapan Türk bireysel
 yatırımcı. Akışında bu tweeti görünce durup BEĞENİR mi? Beğeni sebebi olur: net ve cesur bir görüş, işine yarayan yeni bir bilgi,
