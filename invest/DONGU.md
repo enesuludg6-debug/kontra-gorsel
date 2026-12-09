@@ -519,3 +519,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 09.12 23:36 ENES 23:33 yeni kural: günlük hak dolmuşsa önemli konuda sınır 3-5 tweet geçilebilir. Kapıya eklendi (ONEMLI="<sebep>", deney.py onemli, en çok +5), gunluk-isler 5.14.
 - 09.12 23:37 HIZLI 23:35 (K): NVDA 10-Q 23:31 itibarıyla dosyalanmadı (X); JPM YZ piyasa laboratuvarı (banka, rakamsız), Gundlach FOMC yorumu -> iş yok. Sonraki 23:50.
 - 09.12 23:52 HIZLI 23:50 (K): GM Çin araç yasağı mektubu (alan dışı), Ocak artırım ihtimali %70 (Fed işlendi); NVDA 10-Q hâlâ yok -> iş yok. Sonraki hızlı tarama 10.12 16:35; 00:04 AVGO/ADBE rakam.
+- 09.12 23:54 ENES 23:51: NVDA 10-Q açıklanana kadar tara ve tweet at; geç kalırsa 'paylaşılmadı'. Zincir 00:00'dan 10 dk'da bir (x_api/nvda_10q.py), 01:33 son saat kontrolü. EDGAR ağ izni yok, dosyalama X/web kaynaklarından.
