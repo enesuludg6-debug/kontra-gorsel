@@ -508,3 +508,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 22:04 (09.12) AUTO (FED): g/20261203_1240_fed_foto.jpg (foto) - 22:04 FED tweeti (kör okur 4 tur; fark turu; kapı GEÇTİ). Bugün 16/20. Buffer 6b19a6315a3ac088e65ccc5b. Son 3 duzen: kart, logo, foto.
 - 09.12 22:10 NABIZ 22:05 (J): sonraki 23:05. FED tweeti 22:04 atıldı (16/20). seri_fon, aksam_besli ATLANDI (tavan; kalan 4 hak AVGO rakam/analiz). Tarama: eşik üstü yeni yok. AVGO+ADBE 00:05 takvimde.
 - 22:11 (09.12) DEVRAL: AKTIF=K, oturum session_01EmZ47kdyk31mbL476ZKH4P
+- 09.12 22:21 HIZLI 22:20 (K): akışın tamamı Fed kararı (+25 bp, 2027'de 2 artırım; 22:04 tweetimizde işlendi), Robostrategy NAV (rakamsız) -> iş yok; kalan 4 hak AVGO/ADBE. Sonraki 22:35.
