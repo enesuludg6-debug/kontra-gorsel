@@ -475,3 +475,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 09.12 | 16:19 | TEKNIK | MRVL 26 yıllık boyun çizgisi geri testi ~144; çeyreklik grafik [Enes istedi; MarketMaestro1 ilhamı] | fiyat | 6b195575d0db9e9db4580de1 |
 | 09.12 | 16:55 | SONDAKIKA | WFC AI kredi limiti; kredi büyümesinin %10-12'si AI; CRWV NBIS tahvil | yok | 6b19596c413e1cefeb0de3ae |
 | 09.12 | 18:16 | BILANCO-BEKLENTI | AVGO 4Ç beklenti: gelir 34;9; YZ 21;7 rehber; HBK 3;83; marj %73; opsiyon ±%9;1 | kart | 6b1970ce4ea74a83e0025f5c |
+| 09.12 | 19:07 | SEKTOR | MU +%11 geri alım yasağı kalktı; 35 mr$ yetki; call/put prim 654/357 [seri_bellek; dünkü tweetin takibi] | logo | 6b197cc20ec17deb39ec5630 |
