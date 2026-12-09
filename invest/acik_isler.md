@@ -1,17 +1,13 @@
 ## DEVİR NOTU 09.12 22:10 (J -> yeni hesap)
-- BU GECE: AVGO + ADBE bilanço ~00:05-00:15 TSİ (takvim avgo_adbe_bilanco). Rakam tweeti CRWV şablonu (yorumsuz, beklenti arama_ozet AVGO-REHBER: Q4 gelir 34,8 Mr $, AI 21,7 Mr $, HBK bkl 3,83, opsiyon ±%9,1). 15 dk sonra BILANCO-ANALIZ: 1500-4000 karakter UZUN (Enes 09.12 19:24, kalite.py alt sınır), X taraması + sınanmış görüşler; malzeme taslak/uzun_0912.txt (NVDA raf maliyeti, bellek +%435).
 - Bugün 16/20 tweet (Fed 22:04 atıldı). Kalan 4 hak AVGO/ADBE. 01:00'de DENEY 10-12 başlar (deney.py).
 - Kör okur: 2. ve 3. turda `istem --onceki <eski> < yeni` (fark turu). En çok 2 yeniden yazım.
 - Buffer görsel: önce upload_asset(url=raw github) -> id, sonra create_post assets [{image:{id, metadata:{altText}}}].
 - Enes'in cevaplamadığı: FOMC/GEX/MRVL tweetlerini silme sorusu (izinsiz SİLME).
-- NVDA 10-Q son gün 09.12: gelince Emirozdvc yanıt taslağı.
-- NVDA 10-Q GECE İZNİ (Enes 09.12 23:32, K sohbeti): 10-Q gelince NVDA tweeti gece sessizinde de HEMEN atılır (yalnız bu konu; doğrulama ve kapı aynen). 01:33 tek seferlik kontrol kurulu; hızlı tarama ve nabız daha erken yakalarsa o atar. Enes 23:51: açıklanana kadar tara (tasarruf, Enes 23:53: ayrı uyanma yok, zaten çalışan 00:04, 00:05 nabız, 00:21, 00:31, 01:05 işlerinde `x_api/nvda_10q.py 20`; ek olarak yalnız 00:45, 01:20, 01:33); son saate yetişmezse güvenilir kaynakla 'paylaşılmadı' tweeti.
 
 # AÇIK İŞLER (KITAP2 0.6) — her nabız ve her yeni sohbet ilk iş okur; biten iş SİLİNİR
 Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 
 - [06.12 19:00 Ne demiştik] $CHYM 34,84 geri testi TUTTU: 04.12 kapanış 35,24 (Buffer 6b12e418) -> Cumartesi 'Ne demiştik' teknik adayı.
-- [09.12 akşam, 10-Q gelince] @Emirozdvc'ye söz: zayıflık bölümünde rakamlara dokunan var mı, yanıt taslağı Enes'e. | [09.12 Çarşamba] $NVDA 10-Q: NT 10-Q 04.12'de verildi (sebep: Tayvan sevkiyatlarının ihracat uyumu + muhasebe etkisi, kontrol zayıflıkları, yönetim kurulu soruşturması). 10-Q 09.12'ye kadar gelmeli; gelince yeniden düzenleme/rakam değişikliği var mı bak, tweet.
 - [her açılış] $LAES 4,29 direnç / 3,23 destek (Buffer 6b12c855): 4,29 üstü kapanışta takip tweeti; 3,23 altı kapanışta tweet yok.
 - [12.12 civarı] OpenAI gelir haberi sonrası $CRWV $NBIS $ORCL: yeni veri (OpenAI açıklaması, CDS) gelirse güncelleme tweeti.
 - [Enes] EU FİNANS sayfası: Enes herkese açık paylaşacak (Claude linki ya da Pages); SPK/vergi için müşavir-avukat önerildi.
@@ -29,3 +25,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [31.12 kapanış] $MRVL çeyreklik boyun çizgisi ~144 $ (TA 09.12, Buffer 6b195575): çeyrek 144 altında kapanırsa 'kırılıma güvenmiyorum' takip tweeti; üstündeyse 'kırılım tuttu' karne tweeti (Enes onayıyla, TA).
 - [Mart 2027 $ADBE 1Ç27 bilançosu] ADBE analizi (Buffer 6b19c6de, 10.12 00:23): net yeni ARR (2027 rehberi ~840 Mn $/yıl, kendi hesap) ve yaratıcılık geliri yatay mı; sonuç tweeti (kural 66).
 - [Mart 2027 $AVGO 1Ç27 bilançosu] AVGO analizi (Buffer 6b19c90f, 10.12 00:33): YZ çip geliri 26,0 Mr $ tuttu mu, alacaklar (19,9 Mr $) gelirden hızlı büyüdü mü, 115 Mr $ hedefi yükseldi mi; sonuç tweeti (kural 66).
+- [10.12 akşam] $NVDA: Huang'ın Temsilciler Meclisi İstihbarat Komitesi ifadesi; ceza/Tayvan incelemesinde yeni bilgi çıkarsa takip tweeti (Buffer 6b19cca1).

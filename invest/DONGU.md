@@ -535,3 +535,5 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 00:33 (10.12) AUTO (BILANCO-ANALIZ): 20261210_0025_avgo_analiz_logo.jpg (logo) - AVGO analiz; kapi GECTI Buffer 6b19c90ffc2463bb7bc304f9. Son 3 duzen: logo, logo, logo.
 - 10.12 00:47 NVDA 10-Q SONDAKIKA atıldı (Buffer 6b19cc56, dosyalamadan ~5 dk sonra; 20/20; kör okur 2 tur, işaretli cümle silindi). Ayrıntı (Tayvan ceza riski) takip tweeti hazırlanıyor.
 - 00:47 (10.12) AUTO (SONDAKIKA): 20261210_0100_nvda_10q_logo.jpg (logo) - NVDA 10-Q; kapi GECTI Buffer 6b19cc56a176b4051a368b91. Son 3 duzen: logo, logo, logo.
+- 10.12 00:49 NVDA 10-Q ayrıntı (Tayvan ceza riski, rakamlar aynı) kendi tweetini alıntılayarak 00:48 atıldı (Buffer 6b19cca1; ÖNEMLİ KONU PAYI 1/5; kör okur 2 cümle silindi). 01:33 kontrolü kapatıldı, 10-Q zinciri bitti. Emirozdvc yanıt taslağı Enes'e.
+- 00:48 (10.12) AUTO (SONDAKIKA): yok (yok) - NVDA 10-Q ayrinti; onemli konu payi 1 Buffer 6b19cca1493e37a93400667b. Son 3 duzen: logo, logo, yok.
