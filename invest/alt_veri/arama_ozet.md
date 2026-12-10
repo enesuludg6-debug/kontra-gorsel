@@ -1298,3 +1298,25 @@ ikinci derece: talkmarkets.com
 - fiyat 19:50: S +%1,0, FTNT -%0,1, PANW -%1,2, NET -%1,4, ZS -%2,4, CRWD -%2,6, OKTA -%3,3; QQQ -%2,2.
 - iyimser: IBM CEO uyarısı, kamu harcaması; kötümser: hisseler endeksle düşüyor, haber tek kaynak NBC
 - en iyi: art arda ihlal kamu siber bütçesini destekler; sınandı: üç kurum iki haftada, S/FTNT/PANW endeksten iyi
+
+## 10.12 20:10 X-GORUS $CRWV (uzun yazı)
+- CRWV 3Ç26 (8-K 10.11, transkript, sec-api.io): gelir 3,66 Mr $ (+%168), düzeltilmiş faaliyet kârı 379 Mn (2Ç'nin neredeyse üç katı), faiz 846 Mn (geçen yıl 310), faiz/faaliyet kârı 2,2; 4Ç faiz tahmini 1,05-1,15 Mr; borç 46,9 Mr (31.12.2025: 21,4); ortalama borç maliyeti %7,9; birikmiş sipariş 132,5 Mr; taahhütlü yatırımın %75'ten fazlası kredi notu yüksek ve kurumsal müşterilere bağlı; 2026 yatırım 37-39 Mr. CRWV eski GPU fiyatı çeyreklik ~%40 arttı (@StockSavvyShay 08.12).
+- CNBC 10.12: Dow 1.200 puan aşağı; CAT -%6 üstü (Nscale'e gaz jeneratörü verecekti), CRWV -%3, NBIS -%7. Nscale: finansman 1Ç 2027'de kapanır, 'market conditions'. 10 yıllık %4,94 (@wallstengine 19:45).
+- iyimser: @ren_stocks (talep yerinde), @jiahanjimliu (sorun Nscale'e özel); kötümser: @Ric_RTP (borçla kuranlar ilk batar, Musk), @Zhou_financial (neocloud risk/getiri bozuldu), @matthew_sigel (NBIS Butler gecikebilir)
+- en iyi: @ren_stocks talep ile parayı ayırıyor; sınandı: CRWV faizi faaliyet kârının 2,2 katı ama kâr faizden hızlı artıyor
+
+## 10.12 20:10 UZMAN-TARAMA $CRWV
+- transkript: CRWV 3Ç26 görüşmesi (q4cdn pdf, fool.com): teminatlı krediler yatırımın %70-100'ünü karşılayabilir; teminatsız borç bu faizlerde kullanılmayacak
+- manşet: Nscale Anthropic merkezini durdurdu, Dow 1.200 puan aşağı (CNBC)
+- iyimser: @ren_stocks, @jiahanjimliu
+- kötümser: @Ric_RTP, @Zhou_financial, @matthew_sigel
+- ikinci derece: duran kapasite çip kirasını artırır; CAT -%6 (jeneratör siparişi)
+- sınandı: 846/379=2,2; borç 21,4 -> 46,9 Mr (2,2 kat)
+
+## 10.12 20:14 UZMAN-TARAMA $CAT
+- transkript: okunmadı; tweette CAT yalnız günün hareketi ve nedeniyle geçiyor
+- manşet: CNBC 10.12: CAT -%6,5, Nscale merkezine doğal gaz jeneratörü verecekti
+- iyimser: Nscale finansmanı 1Ç 2027'de kapatıp işe dönmeyi bekliyor (Yahoo Finance)
+- kötümser: Barclays, Nscale riski 'milyarlarca dolar olabilir' (@wallstengine 18:08)
+- ikinci derece: veri merkezi gecikmesi jeneratör siparişini vurur
+- sınandı: fiyat 541,8 (-%5,75, Yahoo 20:06)

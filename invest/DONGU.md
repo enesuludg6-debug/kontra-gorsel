@@ -572,3 +572,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 19:38 HIZLI 19:35 (K): sonraki 19:50. TSLA Cybercab atıldı. Bugün 11/10-12, son hak 20:05 uzun yazı.
 - 19:52 (10.12) AUTO (SONDAKIKA): g/20261210_1955_siber.jpg (logo) - NBC Siber Komutanlık haberi; kör okur TEMIZ; kapı GEÇTİ Buffer 6b1ad8ab7f20d0980dfd6340. Son 3 duzen: logo, logo, logo.
 - 10.12 19:53 HIZLI 19:50 (K): sonraki 20:20. Siber Komutanlık atıldı. Bugün 12/10-12 DOLDU; 20:05 uzun yazı günün ana konusu (piyasa -%2, veri merkezi borcu), önemli konu payıyla 1/5.
+- 10.12 20:15 NABIZ 20:05 (K): sonraki 21:05. UZUN hazır (kör okur TEMIZ) ama TEKRAR DUR 150 (12:20 Nscale tweetiyle aynı hisseler) -> Enes'e taslak, sistem atmadı. sektor ATLANDI (12/12 doldu). Bugün 12/10-12.

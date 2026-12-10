@@ -26,6 +26,6 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [10.12 akşam] $NVDA: Huang'ın Temsilciler Meclisi İstihbarat Komitesi ifadesi; ceza/Tayvan incelemesinde yeni bilgi çıkarsa takip tweeti (Buffer 6b19cca1).
 - [10.12 akşam nabızları] CIEN toplantısı 16:30 TSİ: yıl sonu sipariş birikimi (Eylül sözü 10 Mr $ üstü) açıklandıysa, sayı dikkat çekiciyse kısa takip.
 - [Mart 2027] CIEN 1Ç27: gelir 1,85 Mr ± 50 Mn, brüt marj %44-45, stok karşılığı tekrar var mı.
-- [10.12 20:05 UZUN adayı] Yapay zeka veri merkezlerinde borç bulma sorunu: Nscale durdu, Blue Owl 25 Mr $ satışı bekletti, Musk yatırım yapılabilir notu olmayanlara 'little hope' dedi (Kobeissi), Burry kredi sıkılaşması; NBIS/CRWV/ORCL borç rakamlarıyla. 12:20 NBIS tweetini tekrar etme.
 - [10.12 21:05 viral_benzer_2 adayı] KobeissiLetter 2131033158527123812: hedge fonların YZ ağırlığı ~%20, Ağustos 2025'ten beri en düşük (-11 puan); ABD çip %6. 2. kaynak (GS/MS prime) ara.
 - [Enes cevabı] AVGO 125 Mr takip taslağı Enes'e gitti (tekrar kapısı 150 DUR; alıntı 2130777776672170084). 'at' derse Enes onayıyla atılır; kendisi atarsa kapat.
+- [Enes cevabı] UZUN yazı taslak/uzun/20261210_borc.txt (veri merkezi borcu, CRWV): kapı 150 (12:20 NBIS/CRWV ile aynı konu) + CAT uzman bloğu eksik. Enes 'at' derse $CAT cümlesini düzelt (kaynak), kapıyı Enes onayıyla geçir, görsel g/20261210_2015_crwv_logo.jpg.
