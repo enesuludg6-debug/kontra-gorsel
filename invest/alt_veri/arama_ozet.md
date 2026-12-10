@@ -1259,3 +1259,10 @@ ikinci derece: talkmarkets.com
 - kötümser: @JungleReportFi 3Ç'de iki müşteri gelirin %41,7'si; @Earnings_Time stok karşılığı kârı düşürdü
 - ikinci derece: @JungleReportFi testi gelir 1,80 Mr $ üstü olmalıydı; gelen 1,798
 - sınandı: bkz. 10.12 X-GORUS $CIEN
+
+## 10.12 15:15 X-GORUS $CIEN
+- bülten (StockTitan/Business Wire): gelir 1.797,6 Mn (+%33), düz. brüt marj %41,5 (stok karşılığı ~3,4 puan, yönlendirme-anahtarlama ve eski 6500 ürünleri, nakit dışı), düz. faaliyet marjı %18,3 (rehber %20, geçen yıl %13,2); yıllık gelir 6.466,5 (+%35,6), düz. HBK 6,98; yıllık stok karşılığı 187,3 Mn (48,4). İki müşteri gelirin %42,0'ı (3Ç %41,7). Nakit+yatırım 2.635,6, borç 3.232,1. Yıllık faaliyet nakdi 943,9, yatırım 259,8, serbest nakit 684,1. 4Ç geri alım 115,2 Mn, yıl 450,5. Yeni geri alım yetkisi 5 Mr, süresiz. Sipariş birikimi rekor, rakam yok.
+- rehber: 1Ç27 gelir 1,85 ± 0,05, brüt marj %44-45, faaliyet marjı %22-23; mali 2027 gelir 8,6 ± 0,2, brüt marj %46 ± 1, faaliyet marjı %27 ± 1 (Eylül: 8,3-8,4; %45-46; %25-27). Beklenti 2027 HBK 10,36.
+- iyimser: @EmmanuelInvest (veri merkezleri arası optik talep, rehber yükseldi), earningswhispers (yıl içinde rehber dört kez yükseldi)
+- kötümser: @JungleReportFi (iki müşteriye bağımlılık), earningswhispers (arz kısıtı 2028'e sarkabilir, brüt marj %44'e inerse 2027 marj hedefi sorgulanır)
+- en iyi: stok karşılığı hariç marj %44,9 = rehber; sınandı: 41,5+3,4=44,9; 2027 hedefi için kalan üç çeyrek ortalama 2,25 Mr gelir ve %28,2 faaliyet marjı gerekir (kendi hesap)

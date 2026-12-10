@@ -78,5 +78,16 @@
   "sirket_hukmu": "iyi",
   "puan": 3,
   "tarih": "2026-12-10"
+ },
+ "CIEN": {
+  "gelir": "hafif üstünde (%+2.2)",
+  "eps": "net altında (%-9.1)",
+  "rehber": "orta nokta 8.6 vs tahmin 8.43: hafif üstünde (%+2.0)",
+  "brut_marj": "-1.9 puan, sebep: eski ürün stok karşılığı 3,4 puan",
+  "faaliyet_marj": "+5.1 puan",
+  "sirket_hukmu": "karışık",
+  "puan": 2,
+  "hisse": "%-5.8",
+  "tarih": "2026-12-10"
  }
 }
