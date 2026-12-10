@@ -562,3 +562,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 17:37 (10.12) AUTO (SONDAKIKA): g/20261210_1740_nvda_logo.jpg (logo) - Trump'ın Huang sözü; konuşmanın tamamıyla; kör okur TEMIZ; kapı GEÇTİ; 63-D/89 uyarısı: kısa haber Buffer 6b1ab906e8f515f509837d77. Son 3 duzen: logo, logo, logo.
 - 10.12 17:38 HIZLI 17:35 (K): sonraki 17:50. Trump-Huang atıldı. Bugün 10/10-12.
 - 10.12 17:51 HIZLI (K): sonraki 18:20 (18:05 nabız arada). Son dakika yok; Nasdaq 100 artıya döndü, DXY 105,37 (21 ayın zirvesi).
+- 10.12 18:10 NABIZ 18:05 (K): sonraki 19:05. acilis_notu Enes'e (portföy ~-%1,1; NBIS en zayıf, aday AVGO; grafikler). oi_birikim ATLANDI (deney; kalan 2 hak uzun yazı + sektör/viral). Bugün 10/10-12.
