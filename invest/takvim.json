@@ -90,9 +90,9 @@
   },
   "seri_balina": {
    "kural": "gunluk 19:00",
-   "sonraki": "2026-12-10T19:00",
+   "sonraki": "2026-12-11T19:00",
    "ne": "SERİ 1 Günün balinası: son işlem gününün en büyük tek opsiyon işlemi (UW get_flow_alerts, prim sırası, ask tarafı ağırlıklı), sade_kart opsiyon kartı. Hafta sonu Cuma verisi; o gün tweetlenmemiş ticker. | Enes 06.12: ÖNCE balina_yon.py etiketi (gunluk-isler 5.18), yayından SONRA balina_yon.py takip (5.19).",
-   "son": "2026-12-09T19:07"
+   "son": "2026-12-10T19:06"
   },
   "seri_kavram": {
    "kural": "haftaici 21:00",
@@ -126,8 +126,9 @@
   },
   "seri_aciga": {
    "kural": "haftalik 3 19:00",
-   "sonraki": "2026-12-10T19:00",
-   "ne": "SERİ 7 Perşembe 'Açığa satış listesi': en yüksek açığa satış oranlı hisseler (UW get_short_screener), sıkışma riski; 3-5 isim, görsel logolar. | U11: get_short_screener si_float + borç ücreti, güncel tarihli satırlar, sıkışma adayları."
+   "sonraki": "2026-12-17T19:00",
+   "ne": "SERİ 7 Perşembe 'Açığa satış listesi': en yüksek açığa satış oranlı hisseler (UW get_short_screener), sıkışma riski; 3-5 isim, görsel logolar. | U11: get_short_screener si_float + borç ücreti, güncel tarihli satırlar, sıkışma adayları.",
+   "son": "2026-12-10T19:06"
   },
   "seri_hafta_kazanan": {
    "kural": "haftalik 4 23:30",

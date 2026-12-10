@@ -1280,3 +1280,8 @@ ikinci derece: talkmarkets.com
 - iyimser: @atrupar videosundaki devam cümlesi; kötümser: @TAOQI88, @NextTrillion20 (destek koşulsuz değil)
 - en iyi: manşet konuşmanın yarısı; sınandı: iki ayrı video hesabı aynı cümleyi veriyor. NVDA 131,54 (-%0,96, 17:35).
 - KobeissiLetter 2131033158527123812 17:28: hedge fonların yapay zeka hisselerindeki ağırlığı ~%20, Ağustos 2025'ten beri en düşük, haftalar içinde -11 puan; ABD çip ağırlığı %6, Haziran tepesinin yarısından az, Ekim 2025'ten beri en düşük; Nisan 2025'te %2.
+
+## 10.12 19:08 X-GORUS $AVGO
+- Görüşmede (01:27 TSİ) mali 2027 YZ geliri hedefi 115 -> 125 Mr $ (@SpecialSitsNews, @Brian_Stoffel_, @saxena_puru, @wallstengine); 20 Mr $ geri alım. Bizim analiz 00:33'te 115'in aşılacağını yazdı (tweet 2130777776672170084).
+- iyimser: @saxena_puru (YZ balonu anlatısıyla uyumsuz); kötümser: alacaklar ve marj (kendi analizimiz)
+- en iyi: hedef hâlâ ihtiyatlı; sınandı: 26 ile başlayınca kalan üç çeyrekte ~%12,5 büyüme yeter, 1Ç tahmini %17 (26/22,3)

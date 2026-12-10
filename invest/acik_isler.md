@@ -28,4 +28,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [Mart 2027] CIEN 1Ç27: gelir 1,85 Mr ± 50 Mn, brüt marj %44-45, stok karşılığı tekrar var mı.
 - [10.12 20:05 UZUN adayı] Yapay zeka veri merkezlerinde borç bulma sorunu: Nscale durdu, Blue Owl 25 Mr $ satışı bekletti, Musk yatırım yapılabilir notu olmayanlara 'little hope' dedi (Kobeissi), Burry kredi sıkılaşması; NBIS/CRWV/ORCL borç rakamlarıyla. 12:20 NBIS tweetini tekrar etme.
 - [10.12 21:05 viral_benzer_2 adayı] KobeissiLetter 2131033158527123812: hedge fonların YZ ağırlığı ~%20, Ağustos 2025'ten beri en düşük (-11 puan); ABD çip %6. 2. kaynak (GS/MS prime) ara.
-- [10.12 19:05 nabzı] AVGO 2027 YZ hedefini 115'ten 125 Mr $'a yükseltti (wallstengine 2131040ish, görüşme gecesi): 00:33 analizimizde '115 milyarın aşılacağını düşünüyorum' demiştik -> kendi tweetimizi (Buffer 6b19c90f) alıntılayan kısa takip; 2. kaynakla doğrula, Anthropic en büyük müşteri olacak mı.
+- [Enes cevabı] AVGO 125 Mr takip taslağı Enes'e gitti (tekrar kapısı 150 DUR; alıntı 2130777776672170084). 'at' derse Enes onayıyla atılır; kendisi atarsa kapat.
