@@ -29,3 +29,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [10.12 21:05 viral_benzer_2 adayı] KobeissiLetter 2131033158527123812: hedge fonların YZ ağırlığı ~%20, Ağustos 2025'ten beri en düşük (-11 puan); ABD çip %6. 2. kaynak (GS/MS prime) ara.
 - [Enes cevabı] AVGO 125 Mr takip taslağı Enes'e gitti (tekrar kapısı 150 DUR; alıntı 2130777776672170084). 'at' derse Enes onayıyla atılır; kendisi atarsa kapat.
 - [Enes cevabı] UZUN yazı taslak/uzun/20261210_borc.txt (veri merkezi borcu, CRWV): kapı 150 (12:20 NBIS/CRWV ile aynı konu) + CAT uzman bloğu eksik. Enes 'at' derse $CAT cümlesini düzelt (kaynak), kapıyı Enes onayıyla geçir, görsel g/20261210_2015_crwv_logo.jpg.
+- [11.12 12:05] Aday: META'da ilk NVDA Vera Rubin NVL72 rafları üretimde, 4 kat hız, yarısı yazılımdan (StockSavvyShay 2131078767607153024); birincil kaynak META blogu.

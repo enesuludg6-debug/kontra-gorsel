@@ -574,3 +574,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 19:53 HIZLI 19:50 (K): sonraki 20:20. Siber Komutanlık atıldı. Bugün 12/10-12 DOLDU; 20:05 uzun yazı günün ana konusu (piyasa -%2, veri merkezi borcu), önemli konu payıyla 1/5.
 - 10.12 20:15 NABIZ 20:05 (K): sonraki 21:05. UZUN hazır (kör okur TEMIZ) ama TEKRAR DUR 150 (12:20 Nscale tweetiyle aynı hisseler) -> Enes'e taslak, sistem atmadı. sektor ATLANDI (12/12 doldu). Bugün 12/10-12.
 - 10.12 20:21 HIZLI (K): sonraki 20:35. Son dakika yok. CRWV Florida Indiantown'da ~193 MW merkez planladı (StockSavvyShay 2131075626501300520): uzun yazı atılırsa eklenebilir.
+- 10.12 20:36 HIZLI (K): sonraki 20:50. META'da ilk NVDA Vera Rubin rafları üretimde (wallstengine 2131077762802934092, StockSavvyShay 2131078767607153024): hak dolu (12/12), son dakika ölçüsünde değil; yarın öğlen adayı.
