@@ -486,3 +486,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 10.12 | 10:30 | GUNUN-OLAYLARI | gunun olaylari 10.12 | sabit | 6b1a4f8feaf8fcd7acadfe49 |
 | 10.12 | 12:05 | HABER | TSM Kasim satislari | logo | 6b1a5d9f563a660e27a73ce7 |
 | 10.12 | 12:20 | TEZ | Nscale durdu NBIS etkisi | logo | 6b1a6be965cd15da0353834d |
+| 10.12 | 13:10 | HABER | YMTC dort fabrika SNDK | logo | 6b1a7a7719d3d7db34a34e39 |
