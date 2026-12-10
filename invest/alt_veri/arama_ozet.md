@@ -1320,3 +1320,9 @@ ikinci derece: talkmarkets.com
 - kötümser: Barclays, Nscale riski 'milyarlarca dolar olabilir' (@wallstengine 18:08)
 - ikinci derece: veri merkezi gecikmesi jeneratör siparişini vurur
 - sınandı: fiyat 541,8 (-%5,75, Yahoo 20:06)
+
+## 10.12 21:24 X-GORUS $QQQ
+- Yahoo düzeltilmiş kapanış, kendi hesap: son 10 yılda (10.12.2016+) QQQ'nun %2,5+ düştüğü 109 gün (bugün hariç): 1 hafta 65/108 artı, medyan +%0,8; 1 ay 61/106, +%1,7; 3 ay 80/102, +%8,1. 2022: 29 gün, 1 ay 11/29, medyan -%1,6. 2026'da bugün 10. (05.06, 23.06, 16.10, 22.10, 30.10, 05.11, 16.11, 20.11, 04.12, 10.12). Anlık QQQ -%2,6 (21:21).
+- @KobeissiLetter 21:15: S&P ve Nasdaq 100 -%2,5, 1,5 trilyon $ silindi; VIX 25,45 (@DeItaone)
+- iyimser: Deutsche Bank S&P 9.000 (2027); kötümser: BofA iki artırım; FED-YON 10.12 ARTIRIM
+- en iyi: 3 ay sonrası güçlü, 1 ay zayıf; sınandı: 2022 alt kümesi negatif
