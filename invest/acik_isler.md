@@ -31,3 +31,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [11.12 12:05] Aday: META'da ilk NVDA Vera Rubin NVL72 rafları üretimde, 4 kat hız, yarısı yazılımdan (StockSavvyShay 2131078767607153024); birincil kaynak META blogu.
 - [11.12 öğlen] Aday: CRWD CFO 'kariyerimde böyle talep görmedim' (YZ ajanı güvenliği ürünü; wallstengine 2131082562143768698) + Platform One'da Çin kodu; siber takip.
 - [11.12 öğlen] Aday: DOCN CFO'su neocloud'larla aynı görülmekten şikayetçi; ilk 25 müşteri gelirin %27'si, bazı neocloud'larda 1-3 müşteri %60-80 (wallstengine 2131089924950745583).
+- [ ] 17.12 MU bilançosu: 10.12 22:30 tweetindeki 'MU ucuz, finansman aksamazsa' görüşünün takibi (2027 bağlı üretim %75+, 2028 siparişleri); 14.12 ORCL borçlanma maliyeti; Nscale finansmanı 1Ç27.
