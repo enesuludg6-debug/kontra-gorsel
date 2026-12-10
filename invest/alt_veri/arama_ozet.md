@@ -1274,3 +1274,9 @@ ikinci derece: talkmarkets.com
 - Kasım TÜFE: aylık -%0,1 (bkl -0,1; önceki 0,4), çekirdek aylık %0,2 (bkl 0,2; önceki 0,3), yıllık %3,7 (bkl 3,7; Eylül 3,7), çekirdek yıllık %2,9 (bkl 2,9; Eylül 2,6). @wallstengine, @DeItaone, @zerohedge, @financialjuice aynı.
 - iyimser: Citi (ocak artırımı sonra 2027'de 75 bp indirim); kötümser: BofA, UBS (ocak ve ilk yarıda ikinci artırım)
 - en iyi: yıllık çekirdek artışı düşük bazdan, aylık hız yavaşlıyor; sınandı: çekirdek aylık 0,3 -> 0,2
+
+## 10.12 17:38 X-GORUS $NVDA
+- Trump 17:22 TSİ (@zerohedge, @DeItaone, @financialjuice): Huang için 'there are always limits on support'. Aynı konuşma (@atrupar video, @BulwarkClips): ülke için çipten önemli şey yok, umarım yakında işine dönebilir.
+- iyimser: @atrupar videosundaki devam cümlesi; kötümser: @TAOQI88, @NextTrillion20 (destek koşulsuz değil)
+- en iyi: manşet konuşmanın yarısı; sınandı: iki ayrı video hesabı aynı cümleyi veriyor. NVDA 131,54 (-%0,96, 17:35).
+- KobeissiLetter 2131033158527123812 17:28: hedge fonların yapay zeka hisselerindeki ağırlığı ~%20, Ağustos 2025'ten beri en düşük, haftalar içinde -11 puan; ABD çip ağırlığı %6, Haziran tepesinin yarısından az, Ekim 2025'ten beri en düşük; Nisan 2025'te %2.
