@@ -263,9 +263,9 @@
   },
   "icerik_13": {
    "kural": "haftaici 13:00",
-   "sonraki": "2026-12-10T13:00",
+   "sonraki": "2026-12-11T13:00",
    "ne": "İÇERİK 13 (Enes 08.12 onay): UW analist notu (format 9, get_analyst_ratings bugün) ya da yönetici alımı (format 6, get_insider_transactions, yalnız alım). Bizim evrende en olağandışı olan; zayıfsa sıradaki formata geç. Kart zorunlu.",
-   "son": "2026-12-09T13:07"
+   "son": "2026-12-10T13:10"
   },
   "icerik_15": {
    "kural": "haftaici 15:00",
@@ -304,9 +304,9 @@
   },
   "soru_tartisma": {
    "kural": "gunluk 13:35",
-   "sonraki": "2026-12-10T13:35",
+   "sonraki": "2026-12-11T13:35",
    "ne": "E GERÇEK SORU (Enes 09.12 13:57; X kodu yanıt 5 puan = beğeninin 7 katı; bizde ≥2 yanıt alan tweet x2,44, medyan yanıt oranımız 0): günün gündeminden takipçinin GERÇEKTEN cevabı olan tek soru, TUR=SORU (≤400 kr). Önce kendi kısa net görüşümüz (1-2 cümle, rakamlı), sonra soru. Örnek biçim: 'Ben $NVDA'da 10-Q gelene kadar ekleme yapmıyorum. Siz bu düşüşte ekleyen mi oldunuz, bekleyen mi?' YEM YOK (yasak.py ETKİLEŞİM YEMİ: 'yorumlara yazın', 'RT'le'; X bunu PROMOTES_REPLIES etiketiyle sıfırlar). Anket/emoji yok. GÖRSELLİ (Enes 09.12 17:01: tweetlerimiz görselli olmalı; logo ya da kart). Atıldıktan sonra send_later 30 dk: 'SORU YANITLARI: <tweet id>' -> x_api ile yanıtları çek (/twitter/tweet/replies), her anlamlı yanıta insan gibi kısa cevap taslağı yaz ve Enes'e TEK SendUserMessage (Enes kendi atar; yanıtlara 30 dk içinde dönmek yanıt zincirini büyütür). Sonraki gün aynı soru tipi tekrarlanmaz.",
-   "son": "2026-12-09T14:08"
+   "son": "2026-12-10T13:10"
   },
   "deney_10_12_rapor": {
    "kural": "tek",

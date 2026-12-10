@@ -24,4 +24,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [Mart 2027 $ADBE 1Ç27 bilançosu] ADBE analizi (Buffer 6b19c6de, 10.12 00:23): net yeni ARR (2027 rehberi ~840 Mn $/yıl, kendi hesap) ve yaratıcılık geliri yatay mı; sonuç tweeti (kural 66).
 - [Mart 2027 $AVGO 1Ç27 bilançosu] AVGO analizi (Buffer 6b19c90f, 10.12 00:33): YZ çip geliri 26,0 Mr $ tuttu mu, alacaklar (19,9 Mr $) gelirden hızlı büyüdü mü, 115 Mr $ hedefi yükseldi mi; sonuç tweeti (kural 66).
 - [10.12 akşam] $NVDA: Huang'ın Temsilciler Meclisi İstihbarat Komitesi ifadesi; ceza/Tayvan incelemesinde yeni bilgi çıkarsa takip tweeti (Buffer 6b19cca1).
-- [10.12 13:05 nabzı] YMTC 4 yeni fabrika (Wuhan, toplam 7; DigiTimes, Jiji/@jukan05): NAND arzı, $SNDK $MU etkisi; tweet adayı.
+- [10.12 14:05 nabzı] SORU YANITLARI: Buffer 6b1a7a96b22625cef2b0f784 (13:35 Fed 2027 kaç artırım): gittiğini doğrula, yanıtları x_api ile çek, anlamlılara kısa cevap taslağı Enes'e tek mesaj.

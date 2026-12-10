@@ -546,3 +546,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12:20 (10.12) AUTO (TEZ): 20261210_1215_nbis_logo.jpg (logo) - Nscale NBIS; kapi GECTI Buffer 6b1a6be965cd15da0353834d. Son 3 duzen: sabit, logo, logo.
 - 13:10 (10.12) AUTO (HABER): g/20261210_1325_sndk_logo.jpg (logo) - YMTC 4 yeni fabrika; SNDK etkisi (Jiji; TrendForce); kör okur TEMIZ; kapı GEÇTİ. icerik_13 yerine. SNDK logosu vektörden yenilendi. Buffer 6b1a7a7719d3d7db34a34e39. Son 3 duzen: logo, logo, logo.
 - 13:35 (10.12) AUTO (SORU): - (foto) - Fed 2027 artırım sorusu; kör okur TEMIZ; kapı GEÇTİ; kural 65 uyarısı: kısa soru tweeti; ikinci katman gerekmedi; planlı 13:35 Buffer 6b1a7a96b22625cef2b0f784. Son 3 duzen: logo, logo, foto.
+- 10.12 13:12 NABIZ 13:05 (K): sonraki 14:05. X taraması SEYREK atlandı. YMTC/SNDK 13:10 atıldı, SORU (Fed 2027) 13:35 planlı. 12:20 NBIS gitti. Soru yanıtları ayrı uyanma yerine 14:05 nabzında (kredi). Bugün 5/10-12.
