@@ -484,3 +484,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 10.12 | 00:47 | SONDAKIKA | NVDA 10-Q dosyalandi | logo | 6b19cc56a176b4051a368b91 |
 | 10.12 | 00:48 | SONDAKIKA | NVDA 10-Q Tayvan ceza riski [alinti] | yok | 6b19cca1493e37a93400667b |
 | 10.12 | 10:30 | GUNUN-OLAYLARI | gunun olaylari 10.12 | sabit | 6b1a4f8feaf8fcd7acadfe49 |
+| 10.12 | 12:05 | HABER | TSM Kasim satislari | logo | 6b1a5d9f563a660e27a73ce7 |

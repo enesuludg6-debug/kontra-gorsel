@@ -540,3 +540,5 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 01:07 NABIZ 01:05 (K): takvim boş, gece sessizi (tarama yok). Sonraki nabız 10:05; CIEN 14:30 ve TÜFE 16:28 tek seferlik kuruldu. GÜN ÖZETİ 09.12: 21 sistem tweeti (ADBE rakam/analiz, AVGO rakam/analiz, NVDA 10-Q haber; ayrıntı önemli konu payından).
 - 10.12 10:09 NABIZ 10:05 (K): sonraki 11:05. Karne Enes'e. Günün olayları 10:30 planlı (Buffer 6b1a4f8f). Günaydın (pencere dışı, x0,89), korku endeksi (x0,57), VIX ATLANDI (deney 10-12). Tarama: 1 konu (TSM Kasım satışları, puan 11,9 <12) -> 11:05'te bak. TÜFE çekirdek aylık beklenti %0,2 (takvimdeki %0,3 eski).
 - 10:30 (10.12) AUTO (GUNUN-OLAYLARI): 20261210_1030_olaylar.jpg (sabit) - gunun olaylari; kapi GECTI Buffer 6b1a4f8feaf8fcd7acadfe49. Son 3 duzen: logo, yok, sabit.
+- 10.12 11:10 NABIZ 11:05 (K): sonraki 12:05. icerik_11 yerine TSM Kasım satışları (Buffer 6b1a5d9f, 12:05 planlı; kör okur TEMIZ, YARIM cümle silindi). X taraması SEYREK atlandı. Bugün 2/10-12.
+- 12:05 (10.12) AUTO (HABER): 20261210_1205_tsm_logo.jpg (logo) - TSM Kasim; kapi GECTI Buffer 6b1a5d9f563a660e27a73ce7. Son 3 duzen: yok, sabit, logo.
