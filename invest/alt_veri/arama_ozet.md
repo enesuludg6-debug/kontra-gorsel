@@ -1347,3 +1347,29 @@ ikinci derece: talkmarkets.com
 - MU mali 2027 arzının %75'inden fazlası bağlı (perplexity özeti, @TaliaGraceCavs); bilanço 17.12.
 - iyimser: Bernstein Mark Newman (SNDK en kötüye yakın fiyatlanıyor), RBC (arz fazlası riski sınırlı); kötümser: Bernstein Mark Li (NAND/DRAM fiyatı 6-12 ayda tepe)
 - en iyi: düşük F/K bellekte döngü tepesi işareti olabilir; sınandı: konsensüs SNDK kârını mali 2028'de 35,48'e çıkarıyor
+
+## 10.12 22:34 UZMAN-TARAMA $MU
+- transkript: Micron 4Ç26 görüşmesi 30.09 (stockanalysis.com, investing.com, fool.com): mali 2027 üretiminin %75'inden fazlası bağlı; 26 uzun vadeli anlaşma, al ya da öde, 2030'a kadar gelirin %35'i
+- manşet: Bernstein notu düşürdü, hedef 1.300 -> 760 $ (X, 07.12); bilanço 17.12
+- iyimser: @BySignalstreet, @gtlackey (kâr %40 eksik kalsa bile F/K 6'nın altında)
+- kötümser: Bernstein Mark Li (fiyat 6-12 ayda tepe); UBS DRAM tepesini bir çeyrek öne aldı (@newsinvesting)
+- ikinci derece: veri merkezi finansmanı durursa bellek siparişi azalır
+- sınandı: 721,79/175,08 = 4,1; kâr yarıya inerse 8,2
+
+## 10.12 22:34 UZMAN-TARAMA $SNDK
+- transkript: bu akşam okunmadı; tweette yalnız F/K ve sektör riski geçiyor
+- manşet: RBC arz fazlası riski sınırlı (Yahoo Finance 09.12); Bernstein notu sonrası 07.12'de -%11 (investing.com)
+- iyimser: Bernstein Mark Newman (en kötüye yakın fiyatlanıyor, tikr.com)
+- kötümser: Bernstein Mark Li; UBS 2027 NAND talep büyümesini %24'ten %21'e indirdi (@newsinvesting)
+- ikinci derece: YMTC'nin yeni fabrikaları NAND arzını artırır (bugünkü 13:10 tweeti)
+- sınandı: 86,53/28,40 = 3,0
+
+## 10.12 22:34 UZMAN-TARAMA $ORCL
+- transkript: bu akşam okunmadı; yalnız borçlanma maliyeti örneği olarak geçiyor, rakam yok
+- manşet: 5 yıllık CDS 420 baz puanla rekor (@zerohedge); bilanço 14.12
+- iyimser: @KrisPatel99 (tahviller toparlıyor)
+- kötümser: @NoLimitGains (CDS 2008'in üstünde), @rickjeff78
+- ikinci derece: borçlanma pahalanırsa veri merkezi yapımı yavaşlar
+- sınandı: hisse 96,93, 52 hafta dibi 94,8 (Yahoo 22:29)
+
+- 22:34 Nscale: finansman 1Ç 2027'de kapanır, sonra inşaat yeniden başlar (Yahoo/Bloomberg, stockanalysis.com şirket açıklaması).
