@@ -1251,3 +1251,11 @@ ikinci derece: talkmarkets.com
 - Gelir 1,798 Mr $ (+%33) / beklenti 1,76. Düzeltilmiş HBK 1,89 $ / beklenti 2,08 (geçen yıl 0,91). GAAP HBK 1,47, net kâr 213,7 Mn. Düzeltilmiş brüt marj %41,5 (rehber %45,0 ± 0,5; geçen yıl %43,4; 3Ç %46,4); fazla/eskimiş stok karşılığı ~3,4 puan düşürdü (@fmlybg). Optik ağ geliri 1,298 Mr (+%39,7).
 - Rehber 1Ç27 gelir 1,85 Mr ± 50 Mn (beklenti 1,84); brüt marj %44-45. Mali 2027 gelir 8,6 Mr ± 200 Mn (+%33; beklenti 8,43); faaliyet marjı %27 ± 1 (Eylül'de %25-27). Yeni geri alım en çok 5 Mr $.
 - Hisse açılış öncesi 253 $ civarı, -%4,3 (15:01).
+
+## 10.12 15:08 UZMAN-TARAMA $CIEN
+- transkript: henüz yok, görüşme 16:30 TSİ (08:30 ET); bülten maddeleri @fmlybg, @Earnings_Time, @S_NewsRoomCOM
+- manşet: gelir 1,80 (bkl 1,76), HBK 1,89 (bkl 2,08), brüt marj %41,5 (rehber %45); mali 2027 gelir 8,6 ± 0,2 (bkl 8,43), 5 Mr $ geri alım
+- iyimser: @Caspian36C bulut siparişi telekom harcamasından ayrıştı; Zacks yıl sonu sipariş birikimi 10 Mr $ üstü bekleniyor
+- kötümser: @JungleReportFi 3Ç'de iki müşteri gelirin %41,7'si; @Earnings_Time stok karşılığı kârı düşürdü
+- ikinci derece: @JungleReportFi testi gelir 1,80 Mr $ üstü olmalıydı; gelen 1,798
+- sınandı: bkz. 10.12 X-GORUS $CIEN

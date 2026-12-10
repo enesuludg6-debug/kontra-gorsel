@@ -489,3 +489,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 10.12 | 13:10 | HABER | YMTC dort fabrika SNDK | logo | 6b1a7a7719d3d7db34a34e39 |
 | 10.12 | 13:35 | SORU | Fed 2027 kac artirim [E soru] | foto | 6b1a7a96b22625cef2b0f784 |
 | 10.12 | 14:07 | VIRAL | NVDA Cin karaborsa B300 2.7 mn [alinti] oran 0.8 | yok | 6b1a87e082ad3202d45a1f33 |
+| 10.12 | 15:07 | BILANCO-RAKAM | CIEN mali 2026 4C rakam | logo | 6b1a95ed3abaaa22bacce91c |
