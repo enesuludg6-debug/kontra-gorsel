@@ -1291,3 +1291,10 @@ ikinci derece: talkmarkets.com
 - UBS (@StockSavvyShay 13:40): ağ 2028'de ~4.500 araçla kâra geçebilir; araç başı yıllık gider ~389 bin $'dan ~52 bin $'a; gelir 116 bin $'dan 2040'ta 143 bin $'a.
 - iyimser: @StockSavvyShay (46 bin $'lık araç yılda ~65 bin $ faaliyet kârı); kötümser: EVXL (filo sayısı hâlâ slayt)
 - en iyi: şehir değil araç sayısı önemli; sınandı: 116-389 = araç başı -273 bin $, gider düşüşü ölçekten
+
+## 10.12 19:55 X-GORUS $PANW $CRWD $S $FTNT
+- NBC 19:34 TSİ (iki kaynak; @DeItaone, @zerohedge, @financialjuice, nbcnews.com): ABD Siber Komutanlığı yabancı bir güç tarafından hacklendi, iki iç ağ, Pentagon yazılım platformları hedef. Son haftalarda Hava Kuvvetleri Cloud One (27.11, Reuters/NBC; ordu sorun yok dedi) ve Dışişleri ödeme sistemi (07.12 doğrulandı, AFP).
+- IBM CEO: siber güvenlik için endişelenme zamanı (@DeItaone, @wallstengine).
+- fiyat 19:50: S +%1,0, FTNT -%0,1, PANW -%1,2, NET -%1,4, ZS -%2,4, CRWD -%2,6, OKTA -%3,3; QQQ -%2,2.
+- iyimser: IBM CEO uyarısı, kamu harcaması; kötümser: hisseler endeksle düşüyor, haber tek kaynak NBC
+- en iyi: art arda ihlal kamu siber bütçesini destekler; sınandı: üç kurum iki haftada, S/FTNT/PANW endeksten iyi
