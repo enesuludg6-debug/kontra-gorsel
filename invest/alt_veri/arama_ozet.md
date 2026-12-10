@@ -1184,3 +1184,10 @@ ikinci derece: talkmarkets.com
 - Rakamlar 17 Kasım bülteniyle aynı: gelir 115,84 Mr $, net kâr 65,29 Mr $, HBK 2,70 $, brüt marj %74,8 (@stockmom, @econoar).
 - Huang soruşturması sürüyor; 10.12'de Temsilciler Meclisi İstihbarat Komitesi'nde ifade (@faststocknewss; 06.12 KobeissiLetter). SEC, DOJ ve Ticaret Bakanlığı Megaspeed'i inceliyor (@zerohedge, @econoar).
 - 10-Q sayfası WebFetch ile açılmadı; Item 4 metni doğrudan okunamadı, ikincil kaynaklarla teyit.
+
+## 10.12 10:10 GUNUN-OLAYLARI
+- TÜFE Kasım 16:30: yıllık %3,7 (Dow Jones/CNBC, WSJ, UW), çekirdek yıllık %2,9 (WSJ, UW), aylık -%0,1, çekirdek aylık %0,2 (WSJ, FinancialJuice, Kalshi; UW %0,3 diyor -> tweette %0,2). Önceki yıllık: Eylül %3,7, çekirdek %2,6 (Ekim yıllık yayınlanmadı). Önceki aylık %0,4, çekirdek %0,3. Yıllık çekirdek artışında düşük baz etkisi var (2025 kapanması, stocktitan).
+- İşsizlik başvuruları 16:30: beklenti 190-191 bin, önceki 181 bin (UW, wisevoter).
+- Huang: Temsilciler Meclisi İstihbarat Komitesi, kapalı/gizli oturum, 14:00 ET = 22:00 TSİ (Congress.gov aktaran neoteo; CNBC, CBS 10.12 teyit).
+- CIEN açılıştan önce: gelir 1,76 Mr $, HBK 2,08 $ (SeekingAlpha, MarketBeat, AlphaStreet; Benzinga 2,09). Şirket rehberi 1,75 Mr $ ± 50 Mn $ (8-K). Geçen yıl 1,35 Mr $ / 0,91 $. Yönetim mali 2027'de en az %30 büyüme hedefliyor (SeekingAlpha). Opsiyon ±28,68 $ (UW, fiyat 268 -> ±%10,7). Son 4 tepki +%9,2, -%12,9, -%13,7, -%10,4.
+- Kapanış sonrası: PL, COST (UW, şirket teyitli).
