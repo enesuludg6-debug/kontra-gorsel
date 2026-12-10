@@ -188,8 +188,9 @@
   },
   "sektor_tide": {
    "kural": "haftalik 3 21:30",
-   "sonraki": "2026-12-10T21:30",
-   "ne": "U4 Sektör ve ETF gelgiti haftalık: opsiyon parası hangi sektöre geçti."
+   "sonraki": "2026-12-17T21:30",
+   "ne": "U4 Sektör ve ETF gelgiti haftalık: opsiyon parası hangi sektöre geçti.",
+   "son": "2026-12-10T22:06"
   },
   "iv_sira": {
    "kural": "haftalik 0 21:30",
@@ -215,9 +216,9 @@
   },
   "aksam_besli": {
    "kural": "haftaici 22:15",
-   "sonraki": "2026-12-10T22:15",
+   "sonraki": "2026-12-11T22:15",
    "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | T1 Akşam beşlisi (gunluk-isler 5.20): günün en önemli 5 olayı tek tweet, her olay tek satır, sabit kart.",
-   "son": "2026-12-09T22:05"
+   "son": "2026-12-10T22:06"
   },
   "dusus_kontrol": {
    "kural": "haftaici 23:00",

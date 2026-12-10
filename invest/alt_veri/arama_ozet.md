@@ -1333,3 +1333,4 @@ ikinci derece: talkmarkets.com
 - FT (@CaktusJxck aktarımı): ABD'li büyük teknoloji müşterileri etkilenmiyor; gelir yazım zamanı değişebilir, amortisman NVDA'ya kalabilir. Fiyat 21:50 NVDA 126,79 (-%4,54).
 - iyimser: @logicrxt (ihracat uyumu, düzenli gelir); kötümser: FT (gelir zamanlaması, donanım amortismanı)
 - en iyi: FT'nin muhasebe etkisi; sınandı: mülkiyet NVDA'da kalırsa satış geliri peşin yazılamaz, varlık ve amortisman bilançosunda durur
+- 22:08 ek: FT'nin 'ABD'li büyük teknoloji müşterilerine uygulanmayacak' cümlesini @firesidealpha (52 bin), @MTSmkts, @choblin29 de aktarıyor; 21:52 tweetindeki ifade doğru. NBIS/CRWV/Nscale'in kapsamda olup olmadığı kaynaklarda yok. @KobeissiLetter ~21:58: NVDA ~-%6, 06.10 zirvesinden -%49.
