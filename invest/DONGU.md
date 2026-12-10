@@ -558,3 +558,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 16:36 HIZLI (K): sonraki 16:50. Yeni son dakika yok (işsizlik başvurusu 193 bin, bkl 191-192; TÜFE zaten atıldı).
 - 10.12 16:51 HIZLI (K): sonraki 17:20 (17:05 nabız arada). Son dakika yok. Not: bilgisayar fiyatları yıllık +%10,5 rekor (Kasım TÜFE, wallstengine) -> bellek/viral adayı; 10 yıllık %4,95.
 - 10.12 17:07 NABIZ 17:05 (K): sonraki 18:05. Takvim boş, HEMEN/YANIT yok, yayın penceresi kapalı (16-19): hızlı kapanış. Aday: bilgisayar fiyatı +%10,5 rekor (21:05 viral). Bugün 9/10-12.
+- 10.12 17:21 HIZLI (K): sonraki 17:35. Trump Fed'e 'hayal kırıklığı' dedi: rakam yok, dünkü Trump-Fed tweeti 272'de kalmıştı, atlandı.
