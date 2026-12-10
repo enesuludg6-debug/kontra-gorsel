@@ -581,3 +581,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 21:24 HIZLI 21:20 (K): sonraki 21:35. QQQ düşüş istatistiği atıldı (önemli konu payı 1/5). dusus_kontrol 23:00 yapıldı sayıldı; QQQ kapanışta -%2,5'in üstünde kalırsa '10. kez' ifadesi gün içi içindi. Bugün 13.
 - 10.12 21:37 HIZLI 21:35 (K): sonraki 21:50. HEMEN yok; Huang kapalı oturuma girdi (yeni bilgi yok), S&P/Nasdaq -%2,5 sürüyor (21:22'de atıldı). Tweet yok. Bugün 13.
 - 21:52 (10.12) AUTO (SONDAKIKA): g/20261210_2155_nvda_logo.jpg (logo) - FT/WSJ/Semafor; kör okur TEMIZ; kapı GEÇTİ; önemli konu payı 2/5: NVDA satış modeli değişiyor Buffer 6b1af501200229e2e5b35d54. Son 3 duzen: logo, logo, logo.
+- 10.12 21:54 HIZLI 21:50 (K): sonraki 22:20 (22:05 nabız arada). NVDA kiralama planı atıldı (6b1af501; önemli konu payı 2/5). Kalite uyarısı 63-B/89: son dakika haberi, risk ve etki yazıldı. Bugün 14.
