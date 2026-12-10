@@ -496,3 +496,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 10.12 | 19:37 | SONDAKIKA | TSLA Cybercab Miami UBS 4500 arac | logo | 6b1ad52a8ca816b7a6308778 |
 | 10.12 | 19:52 | SONDAKIKA | ABD Siber Komutanligi hacklendi S FTNT PANW | logo | 6b1ad8ab7f20d0980dfd6340 |
 | 10.12 | 21:22 | TARIHSEL | QQQ bu yil 10. kez -2.5 ustu dusus gunu sonrasi | logo | 6b1aedecab704ba41572c257 |
+| 10.12 | 21:52 | SONDAKIKA | NVDA yurt dışı bulut şirketlerine çipi satmayıp kiralamayı planlıyor; Huang ifadesi | logo | 6b1af501200229e2e5b35d54 |
