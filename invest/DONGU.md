@@ -565,3 +565,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 18:10 NABIZ 18:05 (K): sonraki 19:05. acilis_notu Enes'e (portföy ~-%1,1; NBIS en zayıf, aday AVGO; grafikler). oi_birikim ATLANDI (deney; kalan 2 hak uzun yazı + sektör/viral). Bugün 10/10-12.
 - 10.12 18:21 HIZLI (K): sonraki 18:35. Son dakika yok. CAT -%6 (Barclays: Nscale riski milyarlar) -> uzun yazıya; AVGO 125 Mr hedef -> 19:05 takip; NVDA -%3,5.
 - 10.12 18:36 HIZLI (K): sonraki 18:50. Son dakika yok. Aday: IBM kuantum 10 yılda yılda 30 Mr $ (wallstengine 2131049068235464914), akşam viral için.
+- 10.12 18:51 HIZLI (K): sonraki 19:20 (19:05 nabız arada). Dow -1.000 puan (Kobeissi); Hassett: böyle TÜFE gelirse iki artırım görmüyorum. Ayrı tweet yok, 19:05'te AVGO takibi.
