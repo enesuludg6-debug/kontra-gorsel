@@ -556,3 +556,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 16:32 (10.12) AUTO (SONDAKIKA): g/20261210_1632_bls_logo.jpg (logo) - Kasım TÜFE 4 rakam beklentiyle aynı; kör okur TEMIZ; kapı GEÇTİ; 63-B uyarısı: veri tweeti; kurum logosu logo_orj/BLS_KURUM.png Buffer 6b1aa9cb10743a008f02e77a. Son 3 duzen: logo, logo, logo.
 - 10.12 16:33 TÜFE (K): 16:32 atıldı. Bugün 9/10-12.
 - 10.12 16:36 HIZLI (K): sonraki 16:50. Yeni son dakika yok (işsizlik başvurusu 193 bin, bkl 191-192; TÜFE zaten atıldı).
+- 10.12 16:51 HIZLI (K): sonraki 17:20 (17:05 nabız arada). Son dakika yok. Not: bilgisayar fiyatları yıllık +%10,5 rekor (Kasım TÜFE, wallstengine) -> bellek/viral adayı; 10 yıllık %4,95.
