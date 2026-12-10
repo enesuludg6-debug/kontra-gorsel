@@ -563,3 +563,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 17:38 HIZLI 17:35 (K): sonraki 17:50. Trump-Huang atıldı. Bugün 10/10-12.
 - 10.12 17:51 HIZLI (K): sonraki 18:20 (18:05 nabız arada). Son dakika yok; Nasdaq 100 artıya döndü, DXY 105,37 (21 ayın zirvesi).
 - 10.12 18:10 NABIZ 18:05 (K): sonraki 19:05. acilis_notu Enes'e (portföy ~-%1,1; NBIS en zayıf, aday AVGO; grafikler). oi_birikim ATLANDI (deney; kalan 2 hak uzun yazı + sektör/viral). Bugün 10/10-12.
+- 10.12 18:21 HIZLI (K): sonraki 18:35. Son dakika yok. CAT -%6 (Barclays: Nscale riski milyarlar) -> uzun yazıya; AVGO 125 Mr hedef -> 19:05 takip; NVDA -%3,5.
