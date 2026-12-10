@@ -1201,3 +1201,23 @@ ikinci derece: talkmarkets.com
 - iyimser: @dnystedt: YZ çip üretim talebi güçlü, ekim tüm zamanların rekoruydu; @SemiconductorsX: 11 aylık büyüme yıl hedefinin (~%44) üstünde
 - kötümser: @Quan1M: büyümenin ne kadarı adet, ne kadarı fiyat artışı belli değil; @timwjp: kasım ekim temposunu geçemedi
 - en iyi: @SemiconductorsX (4Ç kuruyla rehbere bağlıyor) / sınandı: rehber aralığı için gereken aralık satışı hesaplandı (üst satır)
+
+## 10.12 12:10 NSCALE-ANTHROPIC
+- Nscale 09.12'de Monarch (West Virginia) inşaatını kademeli durdurdu, finansman 1Ç 2027'de bekleniyor (Yahoo/Investing, The Information, theedgesingapore/Bloomberg, FT, @wallstengine). Anthropic anlaşması 45 Mr $ / 6 yıl; tamamlamak için en az 30 Mr $ gerek; zamanında teslim edemezse Anthropic çıkabilir (runtimewire, AIStockSavvy, wallstengine). 1,65 Mr $ Anyscale alımı iptal.
+- S-1: 9 ay gelir 307,5 Mn $, net zarar 1,69 Mr $, nakit 3,58 Mr $; sözleşme 105,8 Mr $, aktif 6,4 Mr $ (runtimewire, BullTheoryio).
+- NBIS 3Ç26: gelir 980,8 Mn $, nakit 7,4 Mr $ (6-K, fool, investing); 3Ç'de alınan işlerin yatırımının %100'ünden fazlası karşılanıyor (Yahoo transkript), ön ödeme (tikr, 08.12 notu). 2027 yatırım 40-45 Mr $, %75-85'i ön ödeme ve varlık teminatlı borçla (sec-api.io) -> kalan 6-11 Mr $ (kendi hesap: 40x%15, 45x%25).
+- 12:06 açılış öncesi: NBIS -%2,6, CRWV -%2,5, IREN -%3,4, QQQ -%1,1 (Yahoo).
+
+## 10.12 12:10 X-GORUS $NBIS
+- iyimser: @jiahanjimliu: sorun Nscale'e özel (gaz motoru, emisyon izni), NBIS enerji işini önceden çözdü; @ren_stocks: talep var, para ve enerji yoksa işe yaramıyor
+- kötümser: @BullTheoryio: YZ balonunda ilk çatlak; @Geiger_Capital: bitti
+- en iyi: @ren_stocks (talep ile finansmanı ayırıyor) / sınandı: Nscale S-1 ile NBIS 3Ç rakamları yan yana (üst blok)
+
+## 10.12 12:14 UZMAN-TARAMA $NBIS
+- transkript: 3Ç26 görüşmesi (Yahoo, fool, investing 12.11): nakit 7,4 Mr $, 3Ç işlerinin yatırımı %100'den fazla karşılanıyor, 2026 yatırımı ~27 Mr $
+- manşet: Nscale Monarch inşaatını durdurdu (Bloomberg, FT, The Information)
+- iyimser: @jiahanjimliu (Nscale'e özel sorun), @ren_stocks (talep güçlü, darboğaz para ve enerji)
+- kötümser: @BullTheoryio, @Geiger_Capital (YZ finansmanında çatlak); The Information: kredi piyasası YZ projeleri için daralıyor
+- ikinci derece: Anthropic çıkarsa 45 Mr $/6 yıl = yılda 7,5 Mr $ iş açığa çıkar (kendi hesap)
+- sınandı: Nscale S-1 ve NBIS 6-K rakamları (NSCALE-ANTHROPIC bloğu)
+- 2027 gelir tahmini 12-13 Mr $ (NBIS 6-K hissedar mektubu, stocktwits, benzinga). 3Ç gelirinin ~325 Mn $'ı tek seferlik (stockanalysis).
