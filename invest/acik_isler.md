@@ -32,3 +32,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [11.12 öğlen] Aday: CRWD CFO 'kariyerimde böyle talep görmedim' (YZ ajanı güvenliği ürünü; wallstengine 2131082562143768698) + Platform One'da Çin kodu; siber takip.
 - [11.12 öğlen] Aday: DOCN CFO'su neocloud'larla aynı görülmekten şikayetçi; ilk 25 müşteri gelirin %27'si, bazı neocloud'larda 1-3 müşteri %60-80 (wallstengine 2131089924950745583).
 - [ ] 17.12 MU bilançosu: 10.12 22:30 tweetindeki 'MU ucuz, finansman aksamazsa' görüşünün takibi (2027 bağlı üretim %75+, 2028 siparişleri); 14.12 ORCL borçlanma maliyeti; Nscale finansmanı 1Ç27.
+- [ ] 11.12 sabah: SNDK 270319C105 açık pozisyon teyidi (10.12 OI 1.547, işlem 11.200 kontrat, 11,44 $). Enes 'hazırla' derse opsiyon tweeti taslağı.
