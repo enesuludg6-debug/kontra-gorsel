@@ -30,3 +30,4 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [Enes cevabı] UZUN yazı taslak/uzun/20261210_borc.txt (veri merkezi borcu, CRWV): kapı 150 (12:20 NBIS/CRWV ile aynı konu) + CAT uzman bloğu eksik. Enes 'at' derse $CAT cümlesini düzelt (kaynak), kapıyı Enes onayıyla geçir, görsel g/20261210_2015_crwv_logo.jpg.
 - [11.12 12:05] Aday: META'da ilk NVDA Vera Rubin NVL72 rafları üretimde, 4 kat hız, yarısı yazılımdan (StockSavvyShay 2131078767607153024); birincil kaynak META blogu.
 - [11.12 öğlen] Aday: CRWD CFO 'kariyerimde böyle talep görmedim' (YZ ajanı güvenliği ürünü; wallstengine 2131082562143768698) + Platform One'da Çin kodu; siber takip.
+- [11.12 öğlen] Aday: DOCN CFO'su neocloud'larla aynı görülmekten şikayetçi; ilk 25 müşteri gelirin %27'si, bazı neocloud'larda 1-3 müşteri %60-80 (wallstengine 2131089924950745583).
