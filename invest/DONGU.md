@@ -567,3 +567,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 18:36 HIZLI (K): sonraki 18:50. Son dakika yok. Aday: IBM kuantum 10 yılda yılda 30 Mr $ (wallstengine 2131049068235464914), akşam viral için.
 - 10.12 18:51 HIZLI (K): sonraki 19:20 (19:05 nabız arada). Dow -1.000 puan (Kobeissi); Hassett: böyle TÜFE gelirse iki artırım görmüyorum. Ayrı tweet yok, 19:05'te AVGO takibi.
 - 10.12 19:10 NABIZ 19:05 (K): sonraki 20:05. AVGO 125 Mr takibi kapıda TEKRAR DUR (150) -> taslak Enes'e, sistem atmadı. seri_balina, seri_aciga ATLANDI (deney; kalan 2 hak uzun yazı + sektör/viral). Enes'e yılbaşı üyelik kampanyası taslağı (18:52 isteği, Enes atar). Not: tekrar_kontrol takip/alıntı tweetini tekrar sayıyor, Enes'e sor. Bugün 10/10-12.
+- 10.12 19:21 HIZLI (K): sonraki 19:35. Son dakika yok. Uzun yazıya malzeme: SPCX yapay zeka merkezleri için 164 Mr $ bölge yatırımı öngörüyor (wallstengine 2131059449351815316); ocak artırım olasılığı CME ~%80.
