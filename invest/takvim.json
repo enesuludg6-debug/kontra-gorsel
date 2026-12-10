@@ -88,11 +88,6 @@
    "sonraki": "2027-02-15T09:05",
    "ne": "çeyreklik 13F serisi başlangıcı | G13 (gelistirme.md, Enes 05.12): 10 gün boyunca büyük fon yeni giriş/tam çıkış/%50+ değişim, günde en çok 3, seri başlığı yok; bitince 17.05, 16.08, 16.11 için yeniden kur."
   },
-  "cien_bilanco": {
-   "kural": "tek",
-   "sonraki": "2026-12-10T14:30",
-   "ne": "CIEN bilanço (açılış öncesi): beklenti 14:30, açıklama sonrası 5.13 akışı"
-  },
   "seri_balina": {
    "kural": "gunluk 19:00",
    "sonraki": "2026-12-10T19:00",
@@ -269,9 +264,9 @@
   },
   "icerik_15": {
    "kural": "haftaici 15:00",
-   "sonraki": "2026-12-10T15:00",
+   "sonraki": "2026-12-11T15:00",
    "ne": "İÇERİK 15 (Enes 08.12 onay): açılış öncesi kısa: premarket en çok hareket eden evren hissesi + nedeni (UW ohlc premarket / haber) ya da sezonsallık/açığa satış (format 7-8). Kart ya da logo.",
-   "son": "2026-12-09T15:06"
+   "son": "2026-12-10T15:10"
   },
   "viral_benzer_1": {
    "kural": "gunluk 14:05",

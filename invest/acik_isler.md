@@ -24,3 +24,5 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [Mart 2027 $ADBE 1Ç27 bilançosu] ADBE analizi (Buffer 6b19c6de, 10.12 00:23): net yeni ARR (2027 rehberi ~840 Mn $/yıl, kendi hesap) ve yaratıcılık geliri yatay mı; sonuç tweeti (kural 66).
 - [Mart 2027 $AVGO 1Ç27 bilançosu] AVGO analizi (Buffer 6b19c90f, 10.12 00:33): YZ çip geliri 26,0 Mr $ tuttu mu, alacaklar (19,9 Mr $) gelirden hızlı büyüdü mü, 115 Mr $ hedefi yükseldi mi; sonuç tweeti (kural 66).
 - [10.12 akşam] $NVDA: Huang'ın Temsilciler Meclisi İstihbarat Komitesi ifadesi; ceza/Tayvan incelemesinde yeni bilgi çıkarsa takip tweeti (Buffer 6b19cca1).
+- [10.12 akşam nabızları] CIEN toplantısı 16:30 TSİ: yıl sonu sipariş birikimi (Eylül sözü 10 Mr $ üstü) açıklandıysa, sayı dikkat çekiciyse kısa takip.
+- [Mart 2027] CIEN 1Ç27: gelir 1,85 Mr ± 50 Mn, brüt marj %44-45, stok karşılığı tekrar var mı.
