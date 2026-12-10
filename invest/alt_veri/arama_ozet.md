@@ -1285,3 +1285,9 @@ ikinci derece: talkmarkets.com
 - Görüşmede (01:27 TSİ) mali 2027 YZ geliri hedefi 115 -> 125 Mr $ (@SpecialSitsNews, @Brian_Stoffel_, @saxena_puru, @wallstengine); 20 Mr $ geri alım. Bizim analiz 00:33'te 115'in aşılacağını yazdı (tweet 2130777776672170084).
 - iyimser: @saxena_puru (YZ balonu anlatısıyla uyumsuz); kötümser: alacaklar ve marj (kendi analizimiz)
 - en iyi: hedef hâlâ ihtiyatlı; sınandı: 26 ile başlayınca kalan üç çeyrekte ~%12,5 büyüme yeter, 1Ç tahmini %17 (26/22,3)
+
+## 10.12 19:40 X-GORUS $TSLA
+- Cybercab Miami 19:00 TSİ (11:00 ET) açıldı: @SawyerMerritt, @wallstengine, @StockSavvyShay, EVXL. Austin ve Dallas'tan sonra üçüncü, Teksas dışında ilk şehir (EVXL). Araç sayısı Tesla tarafından açıklanmadı; tek sayı eğitim slaytı, en çok 250 (EVXL, eletric-vehicles). Lansman günü 5 $ sabit ücret (@niccruzpatane).
+- UBS (@StockSavvyShay 13:40): ağ 2028'de ~4.500 araçla kâra geçebilir; araç başı yıllık gider ~389 bin $'dan ~52 bin $'a; gelir 116 bin $'dan 2040'ta 143 bin $'a.
+- iyimser: @StockSavvyShay (46 bin $'lık araç yılda ~65 bin $ faaliyet kârı); kötümser: EVXL (filo sayısı hâlâ slayt)
+- en iyi: şehir değil araç sayısı önemli; sınandı: 116-389 = araç başı -273 bin $, gider düşüşü ölçekten
