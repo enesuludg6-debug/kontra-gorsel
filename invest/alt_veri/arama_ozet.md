@@ -1221,3 +1221,16 @@ ikinci derece: talkmarkets.com
 - ikinci derece: Anthropic çıkarsa 45 Mr $/6 yıl = yılda 7,5 Mr $ iş açığa çıkar (kendi hesap)
 - sınandı: Nscale S-1 ve NBIS 6-K rakamları (NSCALE-ANTHROPIC bloğu)
 - 2027 gelir tahmini 12-13 Mr $ (NBIS 6-K hissedar mektubu, stocktwits, benzinga). 3Ç gelirinin ~325 Mn $'ı tek seferlik (stockanalysis).
+
+## 10.12 13:15 X-GORUS $SNDK
+- haber: Jiji Press 10.12 (kaynaklara dayanarak; @jukan05 2130939296387649758, Newsquawk, DigiTimes, Stocktwits): YMTC Wuhan'da 4 fabrika daha, toplam 7; 2027'den itibaren sırayla. Şirket doğrulamadı.
+- YMTC mevcut iki fabrika ~200 bin levha/ay; 3., 4. ve 5. fabrika her biri ~100 bin levha/ay (Reuters aktaran eastasiabrief Kasım); 3. fabrika 2026 sonu başlar, 2027'de 50 bin levha/ay.
+- SNDK: 8 müşteriyle uzun vadeli anlaşma, mali 2027 NAND bitinin ~yarısı, mali 2028'in ~üçte ikisi; taban fiyatla 93,9 milyar $ (Yahoo Finance Ağustos, financefeeds Kasım); mali 2027 2 Temmuz 2027'de biter; mali 1Ç27 gelir 11,03 milyar $ (+%378).
+- TrendForce 19.11: NAND kontrat fiyatı 1Ç27 yatay/-%5, 2Ç'den itibaren genel düşüş; 2027 NAND bit arzı +%25-30.
+- iyimser: RBC (bellekte arz fazlası riski sınırlı, yapay zeka talebi), SNDK anlaşmalarındaki taban fiyat
+- kötümser: @jukan05 (dört fabrika çok fazla), DigiTimes (kapasite fiyatın düşeceği yıl geliyor, en açık Kioxia ve SK Hynix), TrendForce
+- en iyi: anlaşmalı kısım korunuyor, risk anlaşmasız kısımda ve yenilemede; sınandı: taban fiyat anlaşması var (8 müşteri), fabrikaların çoğu 2027 sonrası devrede
+
+## 10.12 13:20 FED-YON (TheStreet Pro, CNBC, Kiplinger, advisorperspectives)
+- FED-YON 10.12: Yön ARTIRIM. 09.12'de 25 bp, 4,00-4,25, 12-0. Ocak artırım olasılığı %77 (CME FedWatch, TheStreet). 2027 için 9 üye iki, 8 üye üç artırım, 1 üye iki indirim (CNBC, TheStreet; 18 tahmin). Vadeli 2027 sonuna 59 bp artırım fiyatlıyor. Medyan 2027 sonu %4,625.
+- Bugün 16:30 TSİ kasım TÜFE: yıllık %3,7, aylık -%0,1, çekirdek yıllık %2,9, çekirdek aylık %0,2 beklenti.
