@@ -542,3 +542,5 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10:30 (10.12) AUTO (GUNUN-OLAYLARI): 20261210_1030_olaylar.jpg (sabit) - gunun olaylari; kapi GECTI Buffer 6b1a4f8feaf8fcd7acadfe49. Son 3 duzen: logo, yok, sabit.
 - 10.12 11:10 NABIZ 11:05 (K): sonraki 12:05. icerik_11 yerine TSM Kasım satışları (Buffer 6b1a5d9f, 12:05 planlı; kör okur TEMIZ, YARIM cümle silindi). X taraması SEYREK atlandı. Bugün 2/10-12.
 - 12:05 (10.12) AUTO (HABER): 20261210_1205_tsm_logo.jpg (logo) - TSM Kasim; kapi GECTI Buffer 6b1a5d9f563a660e27a73ce7. Son 3 duzen: yok, sabit, logo.
+- 10.12 12:10 NABIZ 12:05 (K): sonraki 13:05. Nscale/Anthropic -> NBIS görüş tweeti (TEZ, Buffer 6b1a6be9, 12:20 planlı; kör okur TEMIZ, YARIM tamamlandı; uzunluk: 4+ paragraf iki kat iyi gidiyor). Vadeli ATLANDI (deney). SPCX Arizona YANIT taslağı Enes'e. Not: kart6.logo_cift beyaz logoyu açık zemine basıyor (NBIS+CRWV bozuk çıktı), logo_tek kullanıldı. Bugün 3/10-12.
+- 12:20 (10.12) AUTO (TEZ): 20261210_1215_nbis_logo.jpg (logo) - Nscale NBIS; kapi GECTI Buffer 6b1a6be965cd15da0353834d. Son 3 duzen: sabit, logo, logo.
