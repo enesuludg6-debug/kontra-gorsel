@@ -1246,3 +1246,8 @@ ikinci derece: talkmarkets.com
 - Mali 1Ç27 beklenti: gelir 1,84 Mr $, HBK 2,35 $. Mali 2027: gelir 8,43 Mr $, HBK 10,36 $ (Alpha Vantage, 16 ve 7 analist).
 - Yönetimin mali 2027 ön görüşü: en az %30 büyüme, 8,3-8,4 Mr $; brüt marj en az %45-46, faaliyet marjı %25-27.
 - Hisse 264,25 $ (10.12 14:07), 52 hafta tepe 627. Çağrı 16:30 TSİ; bülten genelde 15:00 TSİ civarı.
+
+## 10.12 15:06 BILANCO $CIEN mali 4Ç26 (@Earnings_Time, @EPSGUID, @fmlybg, @S_NewsRoomCOM, wiseek/Dow Jones)
+- Gelir 1,798 Mr $ (+%33) / beklenti 1,76. Düzeltilmiş HBK 1,89 $ / beklenti 2,08 (geçen yıl 0,91). GAAP HBK 1,47, net kâr 213,7 Mn. Düzeltilmiş brüt marj %41,5 (rehber %45,0 ± 0,5; geçen yıl %43,4; 3Ç %46,4); fazla/eskimiş stok karşılığı ~3,4 puan düşürdü (@fmlybg). Optik ağ geliri 1,298 Mr (+%39,7).
+- Rehber 1Ç27 gelir 1,85 Mr ± 50 Mn (beklenti 1,84); brüt marj %44-45. Mali 2027 gelir 8,6 Mr ± 200 Mn (+%33; beklenti 8,43); faaliyet marjı %27 ± 1 (Eylül'de %25-27). Yeni geri alım en çok 5 Mr $.
+- Hisse açılış öncesi 253 $ civarı, -%4,3 (15:01).
