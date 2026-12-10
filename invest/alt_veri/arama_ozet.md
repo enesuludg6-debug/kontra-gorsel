@@ -1340,3 +1340,10 @@ ikinci derece: talkmarkets.com
 - Fiyat 22:20 Yahoo: DIA -%2,83, SPY -%2,65, QQQ -%2,95. Fed 09.12 25 bp artırım %4,00-4,25; TÜFE yıllık %3,7; ocak artırım olasılığı %77 (FedWatch, TheStreet, sabah, TÜFE öncesi).
 - iyimser: @EricLDaugh (artırım ters tepiyor, indirim gerekir); kötümser: @amitisinvesting (düşüşte Nscale finansmanı da var)
 - en iyi: @amitisinvesting iki neden; sınandı: CAT ve neocloud'lar endeksten çok düştü (CNBC, 10.12 notları)
+
+## 10.12 22:30 X-GORUS $MU $SNDK
+- Musk yanıtı (Enes'in ekran görüntüsü 22:20; @logicrxt 22:12 aynı cümle): 'The PE ratios of memory makers suggest that will happen, but the market is often wrong' (soru: RAM fiyatı düşecek mi).
+- İleri F/K: MU mali 2027 HBK konsensüsü 175,08 (247wallst, 35 analist); 721,79/175,08 = 4,1. SNDK mali 2027 28,40 (Yahoo Finance 09.12); 86,53/28,40 = 3,0. S&P 500 17,6 (@YahooFinance 08.12).
+- MU mali 2027 arzının %75'inden fazlası bağlı (perplexity özeti, @TaliaGraceCavs); bilanço 17.12.
+- iyimser: Bernstein Mark Newman (SNDK en kötüye yakın fiyatlanıyor), RBC (arz fazlası riski sınırlı); kötümser: Bernstein Mark Li (NAND/DRAM fiyatı 6-12 ayda tepe)
+- en iyi: düşük F/K bellekte döngü tepesi işareti olabilir; sınandı: konsensüs SNDK kârını mali 2028'de 35,48'e çıkarıyor
