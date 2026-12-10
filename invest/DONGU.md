@@ -561,3 +561,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 17:21 HIZLI (K): sonraki 17:35. Trump Fed'e 'hayal kırıklığı' dedi: rakam yok, dünkü Trump-Fed tweeti 272'de kalmıştı, atlandı.
 - 17:37 (10.12) AUTO (SONDAKIKA): g/20261210_1740_nvda_logo.jpg (logo) - Trump'ın Huang sözü; konuşmanın tamamıyla; kör okur TEMIZ; kapı GEÇTİ; 63-D/89 uyarısı: kısa haber Buffer 6b1ab906e8f515f509837d77. Son 3 duzen: logo, logo, logo.
 - 10.12 17:38 HIZLI 17:35 (K): sonraki 17:50. Trump-Huang atıldı. Bugün 10/10-12.
+- 10.12 17:51 HIZLI (K): sonraki 18:20 (18:05 nabız arada). Son dakika yok; Nasdaq 100 artıya döndü, DXY 105,37 (21 ayın zirvesi).
