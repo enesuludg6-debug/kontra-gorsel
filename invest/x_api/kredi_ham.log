@@ -249,3 +249,11 @@
 2026-12-10T09:06:03+00:00	-	/twitter/tweet/advanced_search	3	45
 2026-12-10T09:06:15+00:00	arastir.py	/twitter/tweet/advanced_search	17	255
 2026-12-10T10:06:53+00:00	arastir.py	/twitter/tweet/advanced_search	13	195
+2026-12-10T11:05:40+00:00	tara.py	/twitter/tweet/advanced_search	7	105
+2026-12-10T11:05:41+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-10T11:05:42+00:00	tara.py	/twitter/tweet/advanced_search	2	30
+2026-12-10T11:05:43+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-10T11:05:48+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-10T11:06:01+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-10T11:06:03+00:00	arastir.py	/twitter/tweet/advanced_search	20	300
+2026-12-10T11:07:16+00:00	bilanco_hizli.py	/twitter/tweet/advanced_search	0	15

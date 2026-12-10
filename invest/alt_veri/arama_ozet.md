@@ -1234,3 +1234,15 @@ ikinci derece: talkmarkets.com
 ## 10.12 13:20 FED-YON (TheStreet Pro, CNBC, Kiplinger, advisorperspectives)
 - FED-YON 10.12: Yön ARTIRIM. 09.12'de 25 bp, 4,00-4,25, 12-0. Ocak artırım olasılığı %77 (CME FedWatch, TheStreet). 2027 için 9 üye iki, 8 üye üç artırım, 1 üye iki indirim (CNBC, TheStreet; 18 tahmin). Vadeli 2027 sonuna 59 bp artırım fiyatlıyor. Medyan 2027 sonu %4,625.
 - Bugün 16:30 TSİ kasım TÜFE: yıllık %3,7, aylık -%0,1, çekirdek yıllık %2,9, çekirdek aylık %0,2 beklenti.
+
+## 10.12 14:10 X-GORUS $NVDA
+- Bloomberg 10.12 (The Edge Singapore, Investing.com): Aralık başında WeChat'te B300 sunucu 2,7 milyon $'a ilan edildi, en az 32 adet; önceki karaborsa rekoru Mayıs 2,1 milyon $, ~%30 artış. ABD geçen ay yeni lisans kuralları getirdi. SCMP 02.12: B300 sunucu ~3 milyon $.
+- NVDA 10-Q (09.12): tek müşteri ve Tayvan teslimatları inceleniyor, 'material' ceza olabilir.
+- iyimser: @macroguru9 (talep güçlü), fiyatın artması talebin sürdüğünü gösterir; kötümser: @gnoble79 (Çin satışı giderse kâr orantısız düşer, açığa satışta), @CardDead1
+- en iyi: karaborsa geliri NVDA'ya yazılmaz, talep işareti; fiyat arttıkça kaçakçılık ve ceza riski artar; sınandı: 10-Q ceza uyarısı, Bloomberg fiyatları
+
+## 10.12 14:15 BEKLENTI $CIEN (Alpha Vantage, 8-K Eylül, Zacks, SeekingAlpha, trendandticker)
+- Mali 4Ç26: gelir 1,76 Mr $, HBK 2,08 $. Rehber gelir 1,75 Mr ± 50 Mn, faaliyet marjı %20 ± 0,5. Önceki çeyrek (3Ç) gelir 1,67 Mr (+%37), HBK 2,11, faaliyet marjı %22,5.
+- Mali 1Ç27 beklenti: gelir 1,84 Mr $, HBK 2,35 $. Mali 2027: gelir 8,43 Mr $, HBK 10,36 $ (Alpha Vantage, 16 ve 7 analist).
+- Yönetimin mali 2027 ön görüşü: en az %30 büyüme, 8,3-8,4 Mr $; brüt marj en az %45-46, faaliyet marjı %25-27.
+- Hisse 264,25 $ (10.12 14:07), 52 hafta tepe 627. Çağrı 16:30 TSİ; bülten genelde 15:00 TSİ civarı.
