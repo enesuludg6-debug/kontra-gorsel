@@ -1266,3 +1266,6 @@ ikinci derece: talkmarkets.com
 - iyimser: @EmmanuelInvest (veri merkezleri arası optik talep, rehber yükseldi), earningswhispers (yıl içinde rehber dört kez yükseldi)
 - kötümser: @JungleReportFi (iki müşteriye bağımlılık), earningswhispers (arz kısıtı 2028'e sarkabilir, brüt marj %44'e inerse 2027 marj hedefi sorgulanır)
 - en iyi: stok karşılığı hariç marj %44,9 = rehber; sınandı: 41,5+3,4=44,9; 2027 hedefi için kalan üç çeyrek ortalama 2,25 Mr gelir ve %28,2 faaliyet marjı gerekir (kendi hesap)
+
+## 10.12 16:08 TUFE-HAZIRLIK (@DeItaone 15:20-15:55)
+- Kalshi manşet yıllık %3,6; Wells Fargo, Deutsche, HSBC %3,60, Morgan Stanley %3,61, Citi/UBS %3,63; konsensüs %3,7. BofA ocak ve mart artırım; Citi ocak artırım, sonra 2027'de 75 bp indirim.
