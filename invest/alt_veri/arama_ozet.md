@@ -1269,3 +1269,8 @@ ikinci derece: talkmarkets.com
 
 ## 10.12 16:08 TUFE-HAZIRLIK (@DeItaone 15:20-15:55)
 - Kalshi manşet yıllık %3,6; Wells Fargo, Deutsche, HSBC %3,60, Morgan Stanley %3,61, Citi/UBS %3,63; konsensüs %3,7. BofA ocak ve mart artırım; Citi ocak artırım, sonra 2027'de 75 bp indirim.
+
+## 10.12 16:31 X-GORUS TUFE
+- Kasım TÜFE: aylık -%0,1 (bkl -0,1; önceki 0,4), çekirdek aylık %0,2 (bkl 0,2; önceki 0,3), yıllık %3,7 (bkl 3,7; Eylül 3,7), çekirdek yıllık %2,9 (bkl 2,9; Eylül 2,6). @wallstengine, @DeItaone, @zerohedge, @financialjuice aynı.
+- iyimser: Citi (ocak artırımı sonra 2027'de 75 bp indirim); kötümser: BofA, UBS (ocak ve ilk yarıda ikinci artırım)
+- en iyi: yıllık çekirdek artışı düşük bazdan, aylık hız yavaşlıyor; sınandı: çekirdek aylık 0,3 -> 0,2
