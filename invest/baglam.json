@@ -1,7 +1,7 @@
 {
  "_not": "Kural 210: kalıcı gerçekler (rejim). Burası güncel tutulur; Enes düzeltince ya da rejim değişince (örn. Fed artırımdan indirime) bu dosya İLK iş güncellenir. Her madde: ad, desen (regex), yasak (bu desen metinde varsa DUR) ya da gerek (desen varsa bugünün tarihli işaret satırı arama_ozet.md'de olmalı).",
  "maddeler": [
-  {"ad": "FED-YON", "bilgi": "Fed artırım döngüsünde: Eylül 2026'da artırdı, Ekim'de tuttu, faiz 3,75-4,00; Aralık toplantısı 8-9 Aralık, artırım beklentisi yüksekti.",
+  {"ad": "FED-YON", "bilgi": "Fed artırım döngüsünde: Eylül 2026 artırdı, Ekim tuttu, 09.12.2026 25 bp artırdı (12-0), faiz 4,00-4,25; 2027 için 9 üye iki, 8 üye üç artırım öngörüyor (CNBC, TheStreet).",
    "desen": "(?i)faiz indirim|indirime|indirim ihtimal|rate cut|faizi indir|faiz indir",
    "yasak": "Fed artırım döngüsünde; 'indirim' yazma. Yön değiştiyse baglam.json'u kaynakla güncelle."},
   {"ad": "FED-BEKLENTI", "bilgi": "Fed/FOMC/faiz kararı yazan her tweet için arama_ozet.md'de bugünün tarihli 'FED-YON' satırı olmalı: güncel FedWatch olasılığı + artırım/indirim yönü + kaynak.",
