@@ -559,3 +559,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 16:51 HIZLI (K): sonraki 17:20 (17:05 nabız arada). Son dakika yok. Not: bilgisayar fiyatları yıllık +%10,5 rekor (Kasım TÜFE, wallstengine) -> bellek/viral adayı; 10 yıllık %4,95.
 - 10.12 17:07 NABIZ 17:05 (K): sonraki 18:05. Takvim boş, HEMEN/YANIT yok, yayın penceresi kapalı (16-19): hızlı kapanış. Aday: bilgisayar fiyatı +%10,5 rekor (21:05 viral). Bugün 9/10-12.
 - 10.12 17:21 HIZLI (K): sonraki 17:35. Trump Fed'e 'hayal kırıklığı' dedi: rakam yok, dünkü Trump-Fed tweeti 272'de kalmıştı, atlandı.
+- 17:37 (10.12) AUTO (SONDAKIKA): g/20261210_1740_nvda_logo.jpg (logo) - Trump'ın Huang sözü; konuşmanın tamamıyla; kör okur TEMIZ; kapı GEÇTİ; 63-D/89 uyarısı: kısa haber Buffer 6b1ab906e8f515f509837d77. Son 3 duzen: logo, logo, logo.
