@@ -1191,3 +1191,13 @@ ikinci derece: talkmarkets.com
 - Huang: Temsilciler Meclisi İstihbarat Komitesi, kapalı/gizli oturum, 14:00 ET = 22:00 TSİ (Congress.gov aktaran neoteo; CNBC, CBS 10.12 teyit).
 - CIEN açılıştan önce: gelir 1,76 Mr $, HBK 2,08 $ (SeekingAlpha, MarketBeat, AlphaStreet; Benzinga 2,09). Şirket rehberi 1,75 Mr $ ± 50 Mn $ (8-K). Geçen yıl 1,35 Mr $ / 0,91 $. Yönetim mali 2027'de en az %30 büyüme hedefliyor (SeekingAlpha). Opsiyon ±28,68 $ (UW, fiyat 268 -> ±%10,7). Son 4 tepki +%9,2, -%12,9, -%13,7, -%10,4.
 - Kapanış sonrası: PL, COST (UW, şirket teyitli).
+
+## 10.12 11:08 TSM-KASIM
+- Kasım geliri 561,91 Mr NT$ (+%63,5 yıllık, -%4,3 aylık); 11 ay 5.047,5 Mr NT$ (+%45,3) (moomoo, SeekingAlpha, ijr, @jukan05, @dnystedt). Ekim 586,89 Mr NT$ rekor (+%59,7), Eylül 511,86 (+%54,6), Ağustos 514,81 (+%53,3) (6-K, sec.gov).
+- Şirketin 4Ç kuru 31,8 NT$ ve rehberi 52,3-54,3 Mr $ (@SemiconductorsX, @EmmanuelInvest; @dnystedt 17,7 Mr $ aynı kurla). Analist 4Ç büyüme beklentisi ~%63 (SeekingAlpha, gurufocus).
+- Kendi hesap: Ekim+Kasım 1.148,8 Mr NT$ = 36,1 Mr $. Alt sınır için Aralık 514 Mr NT$ (Kasımdan -%8,5), orta 546 (-%2,8), üst 578 (+%2,9).
+
+## 10.12 11:08 X-GORUS $TSM
+- iyimser: @dnystedt: YZ çip üretim talebi güçlü, ekim tüm zamanların rekoruydu; @SemiconductorsX: 11 aylık büyüme yıl hedefinin (~%44) üstünde
+- kötümser: @Quan1M: büyümenin ne kadarı adet, ne kadarı fiyat artışı belli değil; @timwjp: kasım ekim temposunu geçemedi
+- en iyi: @SemiconductorsX (4Ç kuruyla rehbere bağlıyor) / sınandı: rehber aralığı için gereken aralık satışı hesaplandı (üst satır)
