@@ -491,3 +491,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 10.12 | 14:07 | VIRAL | NVDA Cin karaborsa B300 2.7 mn [alinti] oran 0.8 | yok | 6b1a87e082ad3202d45a1f33 |
 | 10.12 | 15:07 | BILANCO-RAKAM | CIEN mali 2026 4C rakam | logo | 6b1a95ed3abaaa22bacce91c |
 | 10.12 | 15:22 | BILANCO-ANALIZ | CIEN stok zarari ve 2027 rehberi | logo | 6b1a969d3abaaa22bacd5226 |
+| 10.12 | 16:32 | SONDAKIKA | Kasim TUFE beklentiyle ayni | logo | 6b1aa9cb10743a008f02e77a |
