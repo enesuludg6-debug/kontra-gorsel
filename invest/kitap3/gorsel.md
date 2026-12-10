@@ -27,7 +27,7 @@ Onaylı örnekler: `invest/kitap3/ornek/` (numara = 4.2'deki tür). Yeni görsel
 - Kurumsal blok / karanlık havuz işlemi: blok kartı (`sade_kart.py akis <T> "BLOK İŞLEM · KARANLIK HAVUZ" "<tutar>" "<adet · tek işlem>" "Fiyat=.." "Saat=.."`; ornek/16). Yön (alım/satım) veride yoksa "alım" yazılmaz; QCT/ortalama fiyat işlemi korunma olabilir, tweet metninde belirtilir.
 - Bilanço öncesi: sade beklenti kartı (`sade_kart.py bilanco <T> "<gün · saat · çeyrek>" "Gelir=.." "Hisse başı kâr=.."`; ornek/06). Tablo yok, en çok 3 satır, alt satır "Analist ortalaması". Eski bilanco_kart.py kullanılmaz. Beklenti iki kaynakta farklıysa teyitli olan yazılır.
 - Bilanço rakamları ve tepki: renkli logo (grafik yok, 4.1-A).
-- Makro veri (istihdam, enflasyon, ISM, PCE): grafik yok (4.1-A); Enes'in sağladığı haber görüntüsü ya da ilgili kurum logosu (4.1-A2).
+- Makro veri (istihdam, enflasyon, ISM, PCE): grafik yok (4.1-A); Enes'in sağladığı haber görüntüsü ya da ilgili kurum logosu (4.1-A2). BLS logosu: logo_orj/BLS_KURUM.png (TÜFE, ÜFE, istihdam).
 - Fed kararı/konuşması: Enes'in Fed fotoğrafı; yoksa Fed logosu (4.1-A2).
 - Piyasa geneli/rotasyon: grafik yok (4.1-A); ilgili şirket logoları (gorsel_coklu).
 - Günaydın: GÖRSELSİZ (Enes 22:25 "logosuz olsun").

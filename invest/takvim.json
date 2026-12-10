@@ -235,11 +235,6 @@
    "sonraki": "2026-12-14T19:30",
    "ne": "K8 O BAHİS NE OLDU: $MPWR MPWR270617C01330000 (06.12 balina kartı, Buffer 6b1588a8, giriş primi 2,863,119 $, yön etiketi YONLU_ZAYIF). UW'den bugünkü değer + açık pozisyon; kazanç da kayıp da yazılır, sade_kart opsiyon (giriş/bugün). Yön tahmini tuttu mu -> alt_veri/bahis_takip.jsonl 'sonuc' alanı. Kapanmış/eşleşikse 'pozisyon kapanmış görünüyor' yazılır."
   },
-  "tufe_kasim_1012": {
-   "kural": "tek",
-   "sonraki": "2026-12-10T16:20",
-   "ne": "G12 Kasım TÜFE 16:30 TSİ: beklenti yıllık %3,7, çekirdek yıllık %2,9, çekirdek aylık %0,3 (UW get_market_events). Açıklanınca gelen + beklenti kartı shareNow."
-  },
   "mevsim": {
    "kural": "tek",
    "sonraki": "2027-01-04T12:30",

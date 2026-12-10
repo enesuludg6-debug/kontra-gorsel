@@ -554,3 +554,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 15:12 NABIZ 15:05 + CIEN (K): sonraki 16:05. CIEN rakam 15:07, analiz 15:22 planlı. icerik_15 ATLANDI (deney; açılış öncesi en çok konuşulan hareket zaten CIEN). Tarama SEYREK. CIEN ve SNDK logoları vektörden yenilendi. Enes'e iki yanıt taslağı (NVDA 2020, SNDK). Bugün 8/10-12.
 - 10.12 16:10 NABIZ 16:05 (K): sonraki 17:05. CIEN analiz 15:22 gitti. GEX ATLANDI (deney; 16:30 TÜFE seviyeleri bozar, kalan 4 hak TÜFE, uzun, sektör, viral 2). HEMEN yok. Bugün 8/10-12.
 - 16:32 (10.12) AUTO (SONDAKIKA): g/20261210_1632_bls_logo.jpg (logo) - Kasım TÜFE 4 rakam beklentiyle aynı; kör okur TEMIZ; kapı GEÇTİ; 63-B uyarısı: veri tweeti; kurum logosu logo_orj/BLS_KURUM.png Buffer 6b1aa9cb10743a008f02e77a. Son 3 duzen: logo, logo, logo.
+- 10.12 16:33 TÜFE (K): 16:32 atıldı. Bugün 9/10-12.
