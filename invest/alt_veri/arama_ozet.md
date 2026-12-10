@@ -1334,3 +1334,9 @@ ikinci derece: talkmarkets.com
 - iyimser: @logicrxt (ihracat uyumu, düzenli gelir); kötümser: FT (gelir zamanlaması, donanım amortismanı)
 - en iyi: FT'nin muhasebe etkisi; sınandı: mülkiyet NVDA'da kalırsa satış geliri peşin yazılamaz, varlık ve amortisman bilançosunda durur
 - 22:08 ek: FT'nin 'ABD'li büyük teknoloji müşterilerine uygulanmayacak' cümlesini @firesidealpha (52 bin), @MTSmkts, @choblin29 de aktarıyor; 21:52 tweetindeki ifade doğru. NBIS/CRWV/Nscale'in kapsamda olup olmadığı kaynaklarda yok. @KobeissiLetter ~21:58: NVDA ~-%6, 06.10 zirvesinden -%49.
+
+## 10.12 22:23 X-GORUS FED-TRUMP
+- Trump Truth Social 22:12 TSİ (@TrumpTruthOnX tam metin, @DeItaone, @financialjuice, @TrendSpider): Fed borsayı 1500 puan, 2,3 trilyon $ düşürdü; faiz politikası 'INSANE'; indirim istiyor, puan başına 660 Mr $ tasarruf iddiası (doğrulanmadı, kullanılmadı).
+- Fiyat 22:20 Yahoo: DIA -%2,83, SPY -%2,65, QQQ -%2,95. Fed 09.12 25 bp artırım %4,00-4,25; TÜFE yıllık %3,7; ocak artırım olasılığı %77 (FedWatch, TheStreet, sabah, TÜFE öncesi).
+- iyimser: @EricLDaugh (artırım ters tepiyor, indirim gerekir); kötümser: @amitisinvesting (düşüşte Nscale finansmanı da var)
+- en iyi: @amitisinvesting iki neden; sınandı: CAT ve neocloud'lar endeksten çok düştü (CNBC, 10.12 notları)
