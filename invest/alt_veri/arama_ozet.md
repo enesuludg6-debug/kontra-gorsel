@@ -1327,3 +1327,9 @@ ikinci derece: talkmarkets.com
 - iyimser: Deutsche Bank S&P 9.000 (2027); kötümser: BofA iki artırım; FED-YON 10.12 ARTIRIM
 - en iyi: 3 ay sonrası güçlü, 1 ay zayıf; sınandı: 2022 alt kümesi negatif
 - 2026 alt kümesi: 1 ay ölçülen 6 örnek, 1'i artı, medyan -%3,0 (kendi hesap).
+
+## 10.12 21:53 X-GORUS $NVDA
+- Huang'ın İstihbarat Komitesi için yazılı ifadesi (FT, WSJ, Semafor, Bloomberg; @DeItaone 21:46-21:47, @wallstengine 21:48, @EdLudlow, @FoxNews; metin byteseu.com/2579285): çipler 'Çin'e yönlendirildi'; yurt dışı bölgesel bulut şirketlerine tam sistem, mülkiyet kullanım ömrü boyunca NVDA'da; konum takibi, fiziksel denetim, son kullanıcı beyanı; Vera Rubin ile başlıyor; 'plan to adopt', model Kongre ve Ticaret Bakanlığı ile netleşecek.
+- FT (@CaktusJxck aktarımı): ABD'li büyük teknoloji müşterileri etkilenmiyor; gelir yazım zamanı değişebilir, amortisman NVDA'ya kalabilir. Fiyat 21:50 NVDA 126,79 (-%4,54).
+- iyimser: @logicrxt (ihracat uyumu, düzenli gelir); kötümser: FT (gelir zamanlaması, donanım amortismanı)
+- en iyi: FT'nin muhasebe etkisi; sınandı: mülkiyet NVDA'da kalırsa satış geliri peşin yazılamaz, varlık ve amortisman bilançosunda durur
