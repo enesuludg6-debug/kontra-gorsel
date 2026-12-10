@@ -1326,3 +1326,4 @@ ikinci derece: talkmarkets.com
 - @KobeissiLetter 21:15: S&P ve Nasdaq 100 -%2,5, 1,5 trilyon $ silindi; VIX 25,45 (@DeItaone)
 - iyimser: Deutsche Bank S&P 9.000 (2027); kötümser: BofA iki artırım; FED-YON 10.12 ARTIRIM
 - en iyi: 3 ay sonrası güçlü, 1 ay zayıf; sınandı: 2022 alt kümesi negatif
+- 2026 alt kümesi: 1 ay ölçülen 6 örnek, 1'i artı, medyan -%3,0 (kendi hesap).
