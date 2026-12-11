@@ -605,3 +605,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11.12 16:37 HIZLI 16:35 (K): sonraki 16:50. Son dakika yok.
 - 11.12 16:47 ENES (K): hafta sonu nabız 2 saatte bir (X kredisi). Bekleyen nabız görevinin mesajı güncellendi, NABIZ.md'ye yazıldı. Bakiye 1.706.457, ~75 gün.
 - 11.12 16:52 HIZLI 16:50 (K): sonraki 17:20 (17:05 nabız arada). Son dakika yok.
+- 11.12 17:07 NABIZ 17:05 (K): sonraki 18:05. HEMEN NVDA StoneX hedef 270->200 (Al korundu) + Karp yorumu: tweet yok, NVDA son 24 saatte 2 tweet (kiralama, Huang) ve tekrar kapısı riski; 18:05 açılış notunda Enes'e. Bugün 4.
