@@ -24,13 +24,24 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 8. Gelecek haftanın olayları; yeni bilanço tarihleri için görev gerekiyorsa kur ve kaydet.
 9. Enes'e tek mesaj: dönemin özeti, değişen tezler, öneri.
 
-## X taraması listesi (10 günde bir, "Portföy: X taraması" görevi)
+## X taraması listesi (10 günde bir, "Portföy: X taraması" görevi; Enes 11.12 16:48 genişletildi)
 
-1. 10 gün sonrası için aynı görevi kur ve `devir.py kaydet` ile kaydet.
-2. Her portföy hissesi, sektörü ve makro tezimiz için görüşümüze yakın ve karşıt görüşleri ayrı ayrı topla (07 C).
-3. Her görüş: dayandığı varsayım → test eden veri (birincil kaynak) → karar. X iddiası tek başına karar sebebi değil.
-4. 08 karar kurallarıyla tezlere karşı değerlendir; tez panosu ve günlük.
-5. Enes'e tek mesaj: en güçlü yakın ve en güçlü karşıt görüş, hangi tezi nasıl etkiledi, öneri.
+1. 10 gün sonrası için aynı görevi kur ve `devir.py kaydet` ile kaydet. Kredi: kural 206-C bütçesi; bütçe dar ise sıra 3 → 4 → 5 → 2 → 6 → 7.
+2. **Makro:** Fed, enflasyon, istihdam, faiz, dolar, petrol, kredi primleri hakkında son 10 günün en iyi yazıları (kaliteli makro hesaplar, ekonomistler, strateji ekipleri). Senaryo olasılıklarımızı destekleyen ve zayıflatan görüşler ayrı ayrı.
+3. **Kurumlar:** X'te paylaşılan kurum notları, strateji özetleri, fon mektupları, hedef fiyat değişiklikleri (makro + sektör + portföy hisseleri + rakipler). Her biri mümkünse kurumun kendi kaynağından teyit edilir; teyit edilemeyen "doğrulanamadı" olur.
+4. **Sektörler:** Her portföy sektörü ve portföy dışı sektörler (rotasyon, 08 §8) için olumlu ve olumsuz en güçlü yazılar yan yana: tedarik zinciri kontrolleri (Asya tedarikçi yorumları), sipariş ve fiyat söylentileri, kapasite haberleri, kalabalık/konumlanma yorumları.
+5. **Hisseler:** Her portföy hissesi ve 07 B rakipleri için iyi ve kötü yazılar yan yana: boğa tezleri, ayı tezleri, açığa satıcı raporları, yönetimin konferans/röportaj sözleri, bilanço önizlemeleri, opsiyon akışı ve olağandışı pozisyon yorumları.
+6. **Yeni fırsatlar:** Görüşümüze uyan ama evrenimizde olmayan hisseler ya da portföy dışı bir sektörde giriş kriterine (04 bölüm 1c) yaklaşan gelişmeler. Yalnız aday listesine girer; öneri için Aşama 3 analizi gerekir.
+7. **Erken uyarı ve aşırılık:** "Yanıldım" kriterlerine (04 bölüm 4) yaklaşan haberler; herkesin aynı yönde olduğu aşırı iyimserlik ya da aşırı kötümserlik (karşıt sinyal olarak not edilir, tek başına karar değildir); söylentiler (iddia olarak işaretlenir, birincil kaynakla teyit edilmeden kullanılmaz).
+
+**Her konuda muhakeme adımları (08'in tamamı uygulanır):**
+- Karşılaştırma: aynı konuda en güçlü olumlu ve en güçlü olumsuz görüş yan yana; her birinin dayandığı varsayım tek cümle.
+- Kendi teyidimiz: varsayımı test eden veri birincil kaynaktan (SEC, şirket, BLS/BEA/Fed, kurumun kendi raporu) bulunur. X iddiası tek başına karar sebebi değildir.
+- Kaynak değerlendirmesi: hesabın çıkarı (pozisyonu, ürünü), uzmanlık alanı ve geçmiş isabeti (`veri/x_hesap_karnesi.csv`); isabetli hesapların görüşü daha ağır basar.
+- Karar: hangi taraf veriyle daha güçlü, hangi tezimizi nasıl etkiliyor (olasılık ±, 08 §9), aksiyon gerekiyor mu.
+- Kayıt: ölçülebilir tahmin içeren önemli görüşler `veri/x_hesap_karnesi.csv`'ye yazılır (hesap, tarih, iddia, vade); vadesi gelince sonucu işlenir.
+
+**Enes'e mesaj:** makro, kurumlar, sektörler, hisseler ve yeni fırsatlar için en güçlü yakın ve en güçlü karşıt görüş; hangisine neden hak verdik; tez olasılıklarında değişiklik; öneri var mı.
 
 ## Görev listesi (11.12.2026'da kuruldu)
 
