@@ -25,13 +25,14 @@ Enes portföy görseli hazırlatmak için ekran görüntüsü attığında, gör
 1. Bilançolarda yalnız portföy hisselerine bakılmaz. 07 B'deki rakiplerin ve talep göstergelerinin (hiper ölçekliler, TSMC, NVDA, MU vb.) bilançoları da okunur ve **bizim hisselere pay çıkarılır**: talep, fiyatlama, sipariş/birikmiş sipariş, marj, kapasite, müşteri yorumları, rehber. Her rakip bilançosu için tek satır: "<rakip> şunu söyledi → <bizim hisse> için anlamı → tez olasılığı ±".
 2. Her genel kontrolde önümüzdeki 10 günün rakip bilançoları (Unusual Whales `get_upcoming_earnings`) listelenir; tezimizi etkileyecek olanlar için açıklamanın ertesi sabahına tek seferlik "Portföy: rakip bilanço <TICKER>" görevi kurulur ve `devir.py kaydet` ile kaydedilir (aynı adlı varsa kurulmaz). Birkaç rakip aynı güne düşerse tek görevde birleştirilir.
 3. Portföy hissesinin bilanço görevinde, aynı hafta açıklayan rakipler de birlikte değerlendirilir.
+4. **Bilanço görüşmesi dökümleri (Enes 11.12 16:51):** Portföy hisselerinin ve önemli rakiplerin bilanço görüşmesi dökümleri de okunur (Alpha Vantage EARNINGS_CALL_TRANSCRIPT, şirket yatırımcı ilişkileri webcast/döküm, Motley Fool, Quartr, Investing.com dökümleri; erişilemeyen "erişilemedi" yazılır, dolanılmaz). Bakılacaklar: rehberin ayrıntısı ve varsayımları, yönetimin tonu ve önceki çeyrekle farkı, soru-cevapta analistlerin üstüne gittiği riskler, müşteri ve sipariş yorumları, kapasite/arz ve fiyat sözleri, capex ve finansman planları, söylenmeyen ya da geçiştirilen konular. Önemli sözler kısa ve kendi cümlemizle karar kartına ve tez panosuna kanıt olarak girer (08 §9 kanıt gücü).
 
 ## Tweet fikri sunma (Enes 11.12 16:48)
 
 Portföy taramalarında (genel kontrol, X taraması, bilanço görevleri) çok önemli bir tweet fikri görülürse:
 1. `invest/fikir_havuzu.md`'ye o dosyanın biçimiyle bir satır eklenir: kaynak "portföy taraması", kendi cümlemizle fikir, ilgili ticker, durum "yeni".
 2. Enes'e giden mesajın sonuna "Tweet fikri" başlığıyla en fazla 2 fikir: tek cümle konu, neden şimdi, hangi veriyle (2 bağımsız kaynakla doğrulanmış).
-3. Tweet tarafının kuralları aynen geçerlidir: seçim filtresi (yapay zekayı toptan kötüleyen tez yok, Enes'in görüş profili), rakamlar 2 kaynak, metin kopyalanmaz. Portföy görevleri tweet atmaz, taslak yayınlamaz, Buffer'a dokunmaz; yalnız fikir sunar.
+3. Tweet tarafının kuralları aynen geçerlidir: seçim filtresi (yapay zekayı toptan kötüleyen tez yok, Enes'in görüş profili), rakamlar 2 kaynak, metin kopyalanmaz. Portföy görevleri tweet atmaz, taslak yayınlamaz, Buffer'a dokunmaz; yalnız fikir sunar. **Son kararı tweet tarafı (tweet kuralları ve Enes) verir:** fikir kullanılabilir de elenebilir de; portföy tarafı ısrar etmez, sonucu takip etmez.
 
 ## Karar çerçevesi: veri tezi destekliyor mu?
 

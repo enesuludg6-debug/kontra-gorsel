@@ -2,7 +2,7 @@
 Biçim: - GG.AA | kaynak (r/subreddit ya da Substack yazarı) | etkileşim (oy/yorum/beğeni) | fikir (KENDİ cümlemle, alıntı yok) | ilgili ticker | durum (yeni / kullanıldı GG.AA SS:DD / elendi: neden)
 Kurallar: yalnız fikir ve yaklaşım alınır; metin, cümle, grafik KOPYALANMAZ; içindeki her rakam tweete girmeden önce 2 bağımsız kaynakla doğrulanır (Reddit/Substack kaynak sayılmaz); kural 46 konu filtresi, 50-55 yazım kuralları aynen.
 
-KAYNAK 'portföy taraması' (Enes 11.12 16:48): portföy görevleri (portfoy/gorevler.md) çok önemli fikirleri buraya bu biçimle ekler; aynı kurallar geçerli, yalnız fikir sunar, tweet atmaz.
+KAYNAK 'portföy taraması' (Enes 11.12 16:48-16:51): portföy görevleri (portfoy/gorevler.md) çok önemli fikirleri buraya bu biçimle ekler; aynı kurallar geçerli, yalnız fikir sunar, tweet atmaz. Kullanıp kullanmama kararı tamamen tweet tarafının (tweet kuralları ve Enes).
 
 - 20.11 | Substack (Michael Burry, WSJ haberine atıf) | 253 beğeni / 38 yorum | Wall Street'in Nvidia müşterilerinin çip alımını finanse etmek için söz verdiği 500 milyar dolarlık fonun henüz hiç kullanılmadığı iddiası; | NVDA | şüpheli: "YZ talebi finansmana bağlı" tezi Enes görüşüne ters; ancak "fon gelmese de talep sağlam" açısıyla ve 2 kaynakla kullanılabilir (WSJ + 2. kaynakla doğrula)
 - 20.11 | Substack (Oracle bilanço derin analizi, paylaşan Leyla Kunimoto) | düşük etkileşim | Oracle'ın yatırım notu ile borç yükü arasındaki makas | ORCL | kullanıldı 20.11 12:46 — SADECE "Oracle'a özgü borç sorunu; YZ talebini temsil etmez" açısıyla (borç/nakit rakamlarını 10-Q + haberle doğrula)
