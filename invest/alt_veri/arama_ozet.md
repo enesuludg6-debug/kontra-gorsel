@@ -1407,3 +1407,8 @@ ikinci derece: talkmarkets.com
 - iyimser: Karp (PLTR): NVDA'nın yeri doldurulamaz (@StockSavvyShay, @wallstengine); StoneX hedef 270->200 ama Al korundu (@DeItaone); @Mr_Derivatives çift dip arıyor
 - kötümser: @KobeissiLetter (06.10 zirvesinden -%49, 66 günde 2,9 trilyon $ kayıp); Kongre soruşturmayı Trump yönetimine genişletti (@DeItaone)
 ## 11.12 18:30 TARIHSEL NVDA: Yahoo günlük 2000-2026 kendi hesap; zirveden -%45 olayları 2000-03, 2000-11, 2001-09, 2002-04, 2008-02, 2018-11, 2022-05; 1 yıl sonra 69, 205, -67, -65, -64, 46, 70 (ortanca 46); 3 ay ortanca 9.
+
+## 11.12 19:10 X-GORUS YZ-CAPEX
+- J.P. Morgan notu (@pequityresearch 74 bin, 2131403643840569589): 2027 toplam YZ yatırımı ~1,4 trilyon $ (2026: 753 Mr $); 757 Mr $ GPU+ASIC, 612 Mr $ veri merkezi; veri merkezi harcaması 37 GW'a denk, çoğu 2028-29 teslimatı.
+- kötümser: Bloomberg Intelligence neocloud capex 2027-30 tahminini %40,6 indirdi (@DanaOwenDO, 43 takipçi, doğrulanmadı, kullanılmadı); Nscale finansman sorunu
+- iyimser: JPM; ERCOT 234/252 onay
