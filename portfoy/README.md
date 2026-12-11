@@ -50,7 +50,7 @@ Portföy sabit değil, yaşayan bir tez. Makro, sektör ve hisse görüşleri he
 - Her değişiklik önce `05_karar_gunlugu.md`'ye eklenir, eski kayıt silinmez. Böylece geçmiş fikirler her zaman okunabilir.
 - Son kararı Enes verir; Claude "ben olsam" diliyle önerir. Onaylanmayan öneri günlükte "öneri" olarak kalır.
 - Çıktının sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
-- Bu klasör dışındaki dosyalara (invest/, g/, arac/, DEVIR.md vb.) bu iş için dokunulmaz.
+- Bu klasör dışındaki dosyalara bu iş için dokunulmaz. İstisna (Enes 11.12 15:51): devir sistemine bağlantı için `invest/AKTIF_HESAP.md` (kural 203), `invest/YENI_HESAP_KURULUM.md` (satır 10) ve görev kaydı `invest/alt_veri/zamanli_isler.json` ("Portföy:" görevleri). Görevler: `gorevler.md`.
 
 ## Güncel tercihler (11.12.2026 itibarıyla, veriyle değişebilir)
 
