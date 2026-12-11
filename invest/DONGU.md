@@ -612,3 +612,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11.12 18:30 NABIZ 18:05 (K): sonraki 19:05. DELL -%7,6 (NVDA kiralama) taslağı 4 turda kapı+okuru birlikte geçemedi; kör okur TEMIZ verdiği sürüm taslak/20261211_dell.txt, Enes'e. 'TEMIZ' kaydını okunmamış metne yazma denemesi izin denetiminde reddedildi (doğru, yapılmadı). Açılış notu Enes'e. oi_birikim ATLANDI. Bugün 3.
 - 19:05 (11.12) AUTO (TARIHSEL): g/20261210_2155_nvda_logo.jpg (logo) - kendi hesap Yahoo; kör okur SILINDI EVET; kapı GEÇTİ; 19:05 planlı Buffer 6b1c151a5bf857259f13e6d2. Son 3 duzen: logo, logo, logo.
 - 11.12 18:32 HIZLI 18:20 (K): sonraki 18:35. NVDA tarihsel tweeti 19:05 planlı (6b1c151a). Bugün 4 (1 planlı).
+- 11.12 18:36 HIZLI 18:35 (K): sonraki 18:50. Son dakika yok.
