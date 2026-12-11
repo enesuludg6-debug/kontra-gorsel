@@ -1,0 +1,26 @@
+# 05 · Karar günlüğü
+
+Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da değiştirilmez. En yeni kayıt en altta. Her kayıtta tarih ve saat (İstanbul), ne değişti, neden, kim karar verdi, hangi veri.
+
+---
+
+## 11.12.2026
+
+- 01:26 · Enes kendi "PORTFÖY KOMUTU: MAKRO → SEKTÖR → HİSSE → PORTFÖY" komutunu başlattı. Evren 36 hisse; HPSA (ABD listesi yok) ve DATA (eşleşme yok) çıkarıldı, kalan 34.
+- 02:04 · Aşama 1 (makro) tamamlandı → `01_asama1_makro.md`. Senaryolar: baz %50 (S&P ~8.060), boğa %20 (~9.450), ayı %30 (~5.700).
+- 02:24 · Enes: tema tanımı = alt sektör (öneri kabul). DATA evrenden çıkarıldı.
+- 13:40 · Enes: komuttan beta ≥3 şartı kaldırıldı → `komutlar/PORTFOY_KOMUTU_betasiz.txt`.
+- 13:44 · Enes: Aşama 2 tamamen Aşama 1 görüşleriyle uyumlu olacak; **yazılım ve bellek portföyde istenmiyor**.
+- 13:48 · Enes: aralık yerine tek sektör ağırlığı. Karar: bağlantı %20, optik %20, elektrik %18, AI hesaplama %16 (AVGO ağırlıklı), sunucu %15, platform %11 (puan × görüş katsayısı: darboğaz ×1,25, sunucu ×0,85, AI ×1,0, platform ×0,8) → `02_asama2_sektor.md` 7B.4.
+- 13:56 · Enes: hisse sıralaması kalite değil, "olacağını düşündüğümüz şeye" göre olsun → senaryo uygunluk puanı (/50) → `03_hisse_karnesi.md` A.
+- 14:13 · `komutlar/PORTFOY_KURMA_KOMUTU.txt` uygulandı. Aşama A: COHR ayı 4→3, PENG ayı 3→2. Kalite <10: COHR, PENG, CBRS, FPS (kitaba uygun portföye giremez).
+- 14:33 · Enes "devam" → kitaba uygun portföyde optik açığı %10 nakit, AI açığı (6 puan) diğer sektörlere dağıtıldı (öneri kabul sayıldı).
+- 14:35 · 2×200.000 simülasyon. Aşırı uyum testi başarısız → nihai seçim %55 uygunluk + %45 temel; fiyat yalnız eleme kuralı (yükseliş/β ≥0,90, düşüş/β ≤0,90).
+- 14:36 · Aşama C: (a) portföyden MELI ve VICR çıkarıldı (en iyi %1'de skoru düşürüyorlardı). CIEN 10.12 bilançosu: gelir 1,80 mr $ (+%33), FY27 hedefi 8,6 mr $, birikmiş sipariş 10,9 mr $, 128 mn $ stok değer düşüklüğü, hisse −%11,6.
+- 14:39 · Claude önerisi (b) portföy: AVGO 16, CIEN 16, ALAB 13, VRT 12,5, DELL 10,5, CRDO 7, AMZN 6, NVT 5,5, META 5, CLS 4,5, COHR 4.
+- 14:55 · Enes kendi %80'ini belirledi: AVGO 15, AMZN 15, COHR 10, VRT 10, DELL 10, RKLB 10, SITM 10. Kalan %20 için öneri: ALAB 10 + CIEN 10.
+- 14:58 · Enes: CIEN 10, ALAB 5, NVT 5. Kontrol: uygunluk 33,4, beta 2,79; çelişkiler RKLB %10 ve COHR %10 (bilerek kabul).
+- 15:14 · Kurum uyum kontrolü: ortak görüşlere uyuyor; endeks görüşü temkinli ama portföy iyimser (çelişki).
+- 15:17 · Enes: COHR ve RKLB'ye dokunmadan betayı ve capex bağımlılığını temkinli tarafa yaklaştır; **yeni hisse eklenmez**.
+- 15:23 · **Nihai portföy (Enes):** AMZN 18, AVGO 15, COHR 10, CIEN 10, VRT 10, DELL 10, RKLB 10, SITM 7, ALAB 5, NVT 5. Beta 2,72, yükseliş/β 0,96, düşüş/β 0,74, ayı −%41, %40+ düşüş olasılığı %32 → `04_portfoy_ve_tezler.md`.
+- 15:30 · Enes: her şey kayıt altında olsun, farklı Claude hesaplarından erişilsin, mevcut kurallara dokunulmasın → bu `portfoy/` klasörü açıldı.

@@ -1,0 +1,49 @@
+# portfoy/ · Enes'in 2027 portföyü: makro, sektör, hisse ve karar kaydı
+
+Bu klasör `invest/` ve KONTRA kurallarından **ayrıdır**. Oradaki hiçbir dosyaya dokunulmaz; buradaki çalışma da oradaki kuralları değiştirmez. Amaç: hangi Claude hesabından açılırsa açılsın, portföy konuşmasının kaldığı yerden devam etmesi.
+
+## Yeni sohbette / yeni hesapta ilk iş
+
+Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey dediğinde:
+
+1. Depoyu klonla ya da güncelle: `git -C /home/claude/kontra-gorsel pull` (yoksa `add_repo` ile `enesuludg6-debug/kontra-gorsel`, push erişimi, sonra klon).
+2. Sırayla oku: bu README → `04_portfoy_ve_tezler.md` → `05_karar_gunlugu.md` (son 20 kayıt) → `06_guncelleme_protokolu.md`.
+3. Ayrıntı gerekirse: `01_asama1_makro.md` (kurum matrisi, Fed, enflasyon, AI finansmanı, senaryolar), `02_asama2_sektor.md` (13 alt sektör, sepet ölçümleri, ağırlık yöntemi), `03_hisse_karnesi.md` (34 hissenin uygunluk puanı, 19 hissenin bileşik karnesi).
+4. Enes'e cevap vermeden önce son kayıttan bu yana olan gelişmeleri (veri, Fed, bilanço, haber) kontrol et.
+
+## Dosyalar
+
+| Dosya | İçerik |
+|---|---|
+| `01_asama1_makro.md` | Aşama 1 belgesi (11.12.2026, tam metin) |
+| `02_asama2_sektor.md` | Aşama 2 belgesi (sektör ağırlıkları dahil) |
+| `03_hisse_karnesi.md` | Senaryo uygunluk puanları, bileşik karne, eleme |
+| `04_portfoy_ve_tezler.md` | Güncel portföy, ölçüler, hisse tezleri, tetikleyiciler, alım planı |
+| `05_karar_gunlugu.md` | Tarihli karar kaydı (yalnızca ekleme) |
+| `06_guncelleme_protokolu.md` | Ne zaman, neye bakılır, nasıl güncellenir |
+| `komutlar/` | Enes'in portföy komutu (beta şartsız) ve portföy kurma komutu |
+| `veri/` | Fiyatlar (closes.csv), sektör haritası, puanlar, ölçümler, simülasyon sonuçları |
+| `kod/` | Hesap ve simülasyon kodları |
+| `gorsel/` | Yukarı-aşağı haritası |
+
+## Kodları çalıştırmak
+
+Kodlar `/home/claude/data/` ve `/home/claude/sim/` yollarını bekler:
+
+```bash
+mkdir -p /home/claude/data /home/claude/sim
+cp /home/claude/kontra-gorsel/portfoy/veri/* /home/claude/data/
+cp /home/claude/kontra-gorsel/portfoy/kod/sim.py /home/claude/kontra-gorsel/portfoy/kod/evalp.py /home/claude/sim/
+cd /home/claude/sim && python3 -c "import evalp"   # örnek: evalp.stats({'AMZN':18,...})
+```
+
+Fiyat verisini yenilemek için Unusual Whales `get_ticker_ohlc_latest_or_date` (limit 300) ile kapanışlar çekilip `closes.csv`'ye eklenir.
+
+## Değişmez kurallar
+
+- Ana hedef: yükselişte betasının ima ettiğinden fazla, düşüşte az. Mutlak kayıp her zaman yazılır.
+- Yazılım, bellek, neocloud yok. COHR ve RKLB'ye Enes sormadan dokunulmaz. Öneride yeni hisse eklenmez, önce mevcut ağırlıklarla çözülür.
+- Her rakam birincil kaynaktan; doğrulanamayan işaretlenir. Öneriler "ben olsam" diliyle.
+- Her değişiklik önce `05_karar_gunlugu.md`'ye eklenir. Eski kayıt silinmez.
+- Çıktının sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
+- Bu klasör dışındaki dosyalara (invest/, g/, arac/, DEVIR.md vb.) bu iş için dokunulmaz.

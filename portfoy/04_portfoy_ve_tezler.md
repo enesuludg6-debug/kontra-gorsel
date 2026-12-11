@@ -1,0 +1,102 @@
+# 04 · Güncel portföy, hisse tezleri ve tetikleyiciler
+
+Son güncelleme: 11 Aralık 2026 (İstanbul). Her değişiklik önce `05_karar_gunlugu.md`'ye yazılır, sonra bu dosya güncellenir.
+
+## 1. Güncel portföy (Enes'in onayladığı son hal)
+
+| Hisse | Sektör | Ağırlık | Rol |
+|---|---|---|---|
+| AMZN | Büyük platform | %18 | Düşüş dengeleyicisi (düşüş β 0,44) |
+| AVGO | AI hesaplama | %15 | Çekirdek, kendi nakdiyle büyüyen |
+| COHR | Optik | %10 | Asimetri (yükseliş β 4,83 / düşüş β 2,50), finansman riski var |
+| CIEN | Optik | %10 | Çekirdek, birikmiş sipariş 10,9 mr $ |
+| VRT | Elektrik/soğutma | %10 | Çekirdek, güç darboğazı |
+| DELL | Sunucu | %10 | Ucuz, ama montajcı + müşteri finansmanı riski |
+| RKLB | Uzay | %10 | Enes'in bilinçli risk pozisyonu (makro tezin dışında) |
+| SITM | Bağlantı | %7 | Asimetri, değerleme pahalı |
+| ALAB | Bağlantı | %5 | Kalite |
+| NVT | Elektrik/soğutma | %5 | Düşük beta, çeşitli gelir |
+
+Sektör: optik %20 (hedef 20), platform %18 (11), AI hesaplama %15 (16), elektrik %15 (18), bağlantı %12 (20), sunucu %10 (15), uzay %10 (0).
+
+Enes'in kesin kuralları (bu portföy için):
+- Yazılım, bellek ve neocloud hissesi portföyde **yok**.
+- COHR ve RKLB ağırlıklarına Enes sormadan dokunulmaz.
+- Önerilerde yeni hisse eklenmez; önce mevcut ağırlıklarla çözüm aranır (Enes 11.12 15:18: "hisse ekleyemezsin").
+- Öneriler "ben olsam ..." diliyle yazılır.
+
+## 2. Ölçüler (6 Şubat – 10 Aralık 2026, haftalık; kaynak: Unusual Whales, kendi hesap)
+
+| Ölçü | Değer |
+|---|---|
+| Medyan beta (6 pencere) | 2,72 |
+| Yükselişte yakalama ÷ beta | 0,96 |
+| Düşüşte yakalama ÷ beta | 0,74 |
+| Asimetri | 1,29 |
+| Endeks −%10 olursa | ≈ −%27 |
+| Baz / Boğa / Ayı | +%34 / +%83 / −%41 |
+| Olasılık ağırlıklı beklenti | +%21 |
+| %40'tan sert düşüş olasılığı (bootstrap) | %32 |
+| Yapay zeka harcamasına bağlı kısım | %72 |
+| Ağırlıklı senaryo uygunluk puanı | 33,5 / 50 |
+
+Eski portföy (CBRS, RKLB, VRT, DOCN, BE, COHR, SITM eşit): beta 3,46, ayı −%60, %40+ düşüş olasılığı %74.
+
+Aşırı uyum testi başarısız oldu (fiyata göre en iyi portföyler test dışı dönemde ortalamanın gerisinde). Bu yüzden fiyat istatistikleri garanti değildir; seçim makro + temele dayanır.
+
+## 3. Makro görüşle uyum kontrolü (11.12, dürüst sonuç)
+
+Uyuşan: Fed 1-2 artış tarafı, bellek/yazılım/neocloud dışarıda, platform dengeleyici, inşa edenler (sözleşmeli + kendi nakdi).
+Çelişen ve bilerek kabul edilen:
+1. RKLB %10: Aşama 1-2 verisi uzayın beta kaynağı olduğunu gösterdi (tavan %5 önerilmişti).
+2. COHR %10: finansman uyarımızla çelişiyor (biz %4 önermiştik). Siparişleri 2027 boyunca dolu olduğu için kısmen savunuluyor.
+3. Endeks görüşümüz temkinli (baz 8.060, kurum ortalaması 8.460) ama portföy yüksek betalı. 11.12'de SITM 10→7, AMZN 15→18 ile beta 2,79→2,72'ye çekildi.
+4. Darboğazlarda "değerleme yavaşlamayı iskonto etmiş olsun" şartı yarı yarıya tutuyor (ALAB, CIEN, SITM pahalı).
+
+## 4. Hisse tezleri ve tezi bozacak gelişmeler
+
+| Hisse | Tez (neden portföyde) | Tezi bozacak / yeniden tartıştıracak gelişme |
+|---|---|---|
+| AMZN | Ayıda dayanan platform; harcama kesilirse nakit akışı rahatlar; AWS +%39, birikmiş gelir 578 mr $ | AWS büyümesi %30 altına inerse; 2028 capex rehberi yükselirken serbest nakit akışı daha da derin negatife giderse |
+| AVGO | Özel çip + ağ, büyümeyi kendi nakdiyle finanse ediyor (yıllık FCF 45,3 mr $); yükseliş β 2,64 / düşüş β 1,39 | 2027 yapay zeka geliri için 115 mr $ hedefinin geri çekilmesi; özel çip müşterisi kaybı |
+| COHR | InP darboğazı, kapasite 2 katı, FY27 takvim 2027 sonuna kadar siparişle dolu | İşletme nakdi 2 çeyrek daha negatif kalırsa; yeni hisse ihracı ya da borç artışı; brüt marj rehberi düşerse |
+| CIEN | Optik darboğaz, birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ gelir, %46 brüt marj | Çeyrek rehberi 1,80 mr $ altı; sipariş/fatura oranında düşüş; yeni stok değer düşüklüğü |
+| VRT | Güç ve soğutma darboğazının merkezi, siparişler +%100 | Veri merkezi izin siyaseti (Texas vb.) yayılırsa; organik büyüme rehberi düşerse (sipariş verisi artık paylaşılmıyor) |
+| DELL | AI birikmiş siparişi 132,3 mr $, FY27 gelir rehberi 202 mr $, ucuz | Müşteri finansmanı yüzünden sipariş iptali/erteleme; AI sunucu marjı düşüşü |
+| RKLB | Enes'in uzun vade inancı (gelir +%73, birikmiş sipariş 3,57 mr $) | Neutron takvimi 2027'den daha da kayarsa; yeni hisse ihracı |
+| SITM | Wafer kısıtı 2027 boyunca; veri merkezi geliri +%202; borç vadesi 2031 | Renesas entegrasyon sorunu; kısıtın erken çözülüp fiyat düşmesi |
+| ALAB | Gelir +%115 (12 ay), borçsuz, 1,4 mr $ nakit | Tek müşteri bağımlılığı artışı; Q4 rehberinin (730-750 mn $) altında sonuç |
+| NVT | Düşük beta, çeşitli gelir, sıvı soğutma | Organik sipariş artışının satışların daha da gerisine düşmesi |
+
+## 5. Makro tetikleyiciler (senaryo olasılıklarını değiştirir)
+
+Mevcut olasılıklar: baz %50, boğa %20, ayı %30.
+
+| Tarih | Olay | Ne olursa ne değişir |
+|---|---|---|
+| 15.12.2026 | Kasım ÜFE | Mallarda yeniden hızlanma → ayı ↑ |
+| 23.12.2026 | Kasım PCE | Çekirdek ≥%0,3 → ayı ↑ |
+| 13.01.2027 | Aralık TÜFE | Çekirdek %0,2 devam → boğa ↑ |
+| 26-27.01.2027 | FOMC | Duraklama → boğa ↑; 50 bp artış → ayı ≈%40, alım planının 2. parçası bekletilir |
+| 27.01.2027 | META bilançosu (+ CLS) | 2028 capex rehberi |
+| 03.02.2027 | COHR, SITM | COHR işletme nakdi; SITM entegrasyon |
+| 04.02.2027 | AMZN | 2028 capex rehberi: %15 üstü → boğa ↑; kesinti → ayı ↑, ALAB/CIEN/COHR 3. parça iptal |
+| 05/09/10.02.2027 | NVT / ALAB / VRT | Sektör siparişleri |
+| 25.02.2027 | DELL | AI siparişleri, müşteri finansmanı |
+| 01.03 / 03.03.2027 | CRDO / AVGO | Bağlantı ve özel çip |
+| Sürekli | CoreWeave tahvil getirisi >%20 ya da HY primi >%4 | Ayı ↑; COHR ve DELL gözden geçirilir |
+| Sürekli | Brent >100 $ (Hürmüz) | Enerji şoku, ayı ↑ |
+
+Bilanço tarihlerinin çoğu tahmini (Unusual Whales); yaklaştıkça şirketten teyit edilir.
+
+## 6. Alım planı (11.12 kararı)
+
+- %40 şimdi: AVGO, CIEN, DELL (yakın bilançosu yok).
+- Diğerleri: şimdi hedefin %20'si, kalanı 27 Ocak – 10 Şubat bilançolarından sonra.
+- Son parça: META ve AMZN'ın 2028 capex rehberi %15 üstüyse tamamlanır, kesinti sinyalinde beklenir.
+
+## 7. Açık riskler
+
+- Portföyün %72'si (RKLB ile ~%82'si) tek kaynağa bağlı: hiper ölçeklilerin harcaması.
+- 6 Ekim – 10 Aralık'ta endeks −%9,7 iken altyapı hisseleri −%35-40: kredi stresi senaryosunda gerçek koruma yalnızca AMZN ve AVGO.
+- Kalite kartı sadeleştirildi; veri dönemi kısa (44 hafta).

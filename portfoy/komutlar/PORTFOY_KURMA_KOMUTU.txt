@@ -1,0 +1,258 @@
+# PORTFÖY KURMA KOMUTU: SABİT SEKTÖR HEDEFİ + SENARYO UYGUNLUĞU + SİMÜLASYON
+
+Hazırlanma: 11 Aralık 2026. Bu komut, Makro (Aşama 1) ve Sektör (Aşama 2) çalışmasının sonuçlarını sabit girdi olarak alır ve tek bir işi yapar: bu girdilere en uygun portföyü simülasyonla kurmak.
+
+Sen kıdemli bir portföy yöneticisi ve risk analistisin. Aşağıdaki girdileri yeniden tartışma, onları kullan. Ama her rakamı (fiyat, bilanço, beta) kendin ölç ve kaynağını yaz.
+
+---
+
+## 0. ANA HEDEF
+
+Endeks yükselirken betasının ima ettiğinden **fazla** kazanan, endeks düşerken betasının ima ettiğinden **az** kaybeden bir portföy. Biri diğeri için feda edilmez. Beta için alt ya da üst sınır yok; ortanca betayı raporla. Her tabloda mutlak kaybı da yaz (örnek: beta 3 ile endeks −%10 → portföy kabaca −%30).
+
+---
+
+## 1. SABİT GİRDİ A: MAKRO SENARYOLAR (2027)
+
+| Senaryo | Olasılık | Ne oluyor | S&P 2027 sonu | Kim kazanır |
+|---|---|---|---|---|
+| Baz | %50 | Yapay zeka yatırımı 2027'de +%35-45 sürüyor, 2028 için yavaşlama sinyali geliyor; Fed Ocak-Mart'ta 1-2 artışla %4,50-4,75'te duruyor; 10 yıllık %4,6-5,0; çarpanlar sıkışıyor | ~8.060 (+%14) | Sözleşmeli talebi olan darboğazlar, platformlar, nakit üreten altyapı |
+| Boğa | %20 | Fed erken duruyor, 2027'de 1-2 indirim; harcamalar yukarı revize, 2028 rehberi +%15-20 | ~9.450 (+%34) | Tüm yüksek betalı yapay zeka altyapısı |
+| Ayı | %30 | Yapay zeka borcunda kredi kazası ya da aşırı sıkılaştırma; hiper ölçekliler 2028 harcamasını kesiyor; 10 yıllık %5,25-6 | ~5.700 (−%19) | Nakit ve kısa vadeli tahvil; altyapı hisseleri için en kötü durum |
+
+Ortak görüşlerimiz:
+- En güçlü risk: dış finansmana, teminatsız borca ya da müşterisinin borcuna bağlı büyüme.
+- Darboğaz değerini 2027'de korur, ama tema kalabalık ve 2028 kapasite riski fiyatlanmaya başladı. Altyapıda yalnız sözleşmeli talebi olan ve değerlemesi yavaşlamayı kısmen iskonto eden isimler tercih edilir.
+- Uzay yapay zeka sepetiyle birlikte hareket ediyor: çeşitlendirici değil, beta kaynağı.
+- Platformlar düşüş ayağının dengeleyicisi.
+- Yazılım ve bellek portföyde **yok** (Enes'in kararı; ayrıca bellek döngü zirvesi, yazılım çarpan normalleşmesi riski).
+
+---
+
+## 2. SABİT GİRDİ B: SEKTÖR HEDEF AĞIRLIKLARI
+
+Bu ağırlıklar **sabittir**. Simülasyon sektör ağırlığını değiştirmez, yalnız sektör içindeki hisse ağırlıklarını değiştirir. Tolerans: her sektör hedefinin ±1 puanı (yuvarlama için).
+
+| Sektör | Hedef | Bu sektördeki hisseler |
+|---|---|---|
+| Bağlantı çipleri | %20 | ALAB, CRDO, SITM, SMTC |
+| Optik ağ | %20 | COHR, CIEN |
+| Elektrik, enerji, soğutma | %18 | VRT, BE, FPS, VICR, NVT |
+| AI hesaplama ve özel çip | %16 | AVGO, CBRS (AVGO ağırlıklı: CBRS en fazla %4) |
+| Sunucu ve üretim hizmeti | %15 | DELL, CLS, PENG |
+| Büyük platformlar | %11 | AMZN, META, MELI |
+| **Toplam** | **%100** | |
+
+**Seçilmeyen sektörlerden istisna:** Bir hisse hisse analizinde "Güçlü aday" çıktıysa şu tavanla girebilir; girerse payı altı sektörden orantılı olarak düşülür:
+- ASML (yarı iletken ekipman): en fazla %5
+- RKLB, SPCX (uzay): toplam en fazla %5
+- AXON (savunma): en fazla %3
+- TEM (sağlıkta AI): en fazla %3
+- NBIS, DOCN (neocloud), PLTR, NET, CRWD (yazılım), MU, SNDK, SIMO (bellek): **%0**, portföye girmez
+- AMKR, ASTS: hisse analizinde Güçlü aday çıkmadıkça %0
+
+---
+
+## 3. SABİT GİRDİ C: SENARYO UYGUNLUK PUANI (/50)
+
+Her hisseye her senaryo için 0-10 puan verildi: "Bu senaryo gerçekleşirse bu hisse ne kadar kazanır?"
+Uygunluk puanı = 5 × (0,5 × Baz + 0,3 × Ayı + 0,2 × Boğa)
+
+| # | Hisse (sektör) | Baz | Ayı | Boğa | Puan /50 |
+|---|---|---|---|---|---|
+| 1 | AVGO (AI hesaplama) | 9 | 5 | 7 | 37,0 |
+| 2 | AMZN (Platform) | 8 | 8 | 5 | 37,0 |
+| 3 | VRT (Elektrik/soğutma) | 9 | 4 | 8 | 36,5 |
+| 4 | COHR (Optik) | 8 | 4 | 9 | 35,0 |
+| 5 | CIEN (Optik) | 8 | 4 | 9 | 35,0 |
+| 6 | SITM (Bağlantı) | 8 | 4 | 8 | 34,0 |
+| 7 | NVT (Elektrik/soğutma) | 8 | 5 | 6 | 33,5 |
+| 8 | ALAB (Bağlantı) | 8 | 3 | 9 | 33,5 |
+| 9 | META (Platform) | 7 | 7 | 5 | 33,0 |
+| 10 | CRDO (Bağlantı) | 7 | 2 | 10 | 30,5 |
+| 11 | FPS (Elektrik/soğutma) | 7 | 3 | 8 | 30,0 |
+| 12 | ASML (Ekipman) | 6 | 5 | 7 | 29,5 |
+| 13 | AXON (Savunma) | 6 | 6 | 5 | 29,0 |
+| 14 | DELL (Sunucu) | 6 | 4 | 7 | 28,0 |
+| 15 | VICR (Elektrik/soğutma) | 6 | 3 | 8 | 27,5 |
+| 16 | CLS (Sunucu) | 6 | 3 | 8 | 27,5 |
+| 17 | BE (Elektrik/soğutma) | 6 | 2 | 9 | 27,0 |
+| 18 | CRWD (Yazılım) | 5 | 5 | 6 | 26,0 |
+| 19 | PLTR (Yazılım) | 5 | 4 | 7 | 25,5 |
+| 20 | SPCX (Uzay) | 5 | 4 | 7 | 25,5 |
+| 21 | PENG (Sunucu) | 5 | 3 | 8 | 25,0 |
+| 22 | MELI (Platform) | 5 | 5 | 5 | 25,0 |
+| 23 | AMKR (Ekipman) | 5 | 3 | 8 | 25,0 |
+| 24 | MU (Bellek) | 5 | 2 | 9 | 24,5 |
+| 25 | SMTC (Bağlantı) | 5 | 2 | 8 | 23,5 |
+| 26 | RKLB (Uzay) | 4 | 3 | 8 | 22,5 |
+| 27 | SNDK (Bellek) | 4 | 1 | 10 | 21,5 |
+| 28 | SIMO (Bellek) | 4 | 2 | 8 | 21,0 |
+| 29 | CBRS (AI hesaplama) | 4 | 1 | 9 | 20,5 |
+| 30 | NET (Yazılım) | 3 | 3 | 7 | 19,0 |
+| 31 | DOCN (Neocloud) | 3 | 2 | 8 | 18,5 |
+| 32 | TEM (Sağlıkta AI) | 3 | 3 | 6 | 18,0 |
+| 33 | ASTS (Uzay) | 3 | 1 | 8 | 17,0 |
+| 34 | NBIS (Neocloud) | 2 | 0 | 10 | 15,0 |
+
+Bu puanlar bir yargıdır. Hisse analizindeki veri (sipariş birikimi, müşteri yoğunlaşması, 2028 hassasiyeti, borç vadesi) bir puanla açıkça çelişiyorsa o senaryo puanını en fazla ±2 değiştirebilirsin. Her değişikliği eski puan, yeni puan ve kanıtla tabloya yaz. Sektör hedeflerini değiştiremezsin.
+
+---
+
+## 4. ÇALIŞMA KURALLARI
+
+1. Her rakam için birincil kaynak: SEC dosyası ve yatırımcı ilişkileri > resmi kurum > transkript > büyük haber ajansı > veri sitesi. Kritik rakamlarda iki kaynak.
+2. Her tabloda kaynak sütunu: link ya da "hesapladım (formül)".
+3. Doğrulayamadığını "doğrulanamadı" diye işaretle; asla rakam uydurma.
+4. Kod çalıştıramıyorsan bunu açıkça söyle; simülasyon yapmış gibi sonuç yazma.
+5. Tarayıcıda giriş isteyen sitelerde yalnız okuma yap, hiçbir hesapta işlem yapma.
+6. Alıntılar 15 kelimenin altında; raporları kendi cümlenle özetle.
+7. Her aşamanın sonunda: "Eksikler" listesi, 5 rakamlık doğrulama döngüsü (rakam, ilk kaynak, ikinci kontrol, sonuç), bir sonraki aşamaya devir paragrafı. Sonra dur ve "devam" yazmamı bekle.
+
+---
+
+## 5. AŞAMA A: VERİ, ELEME VE HİSSE PUANI
+
+### A.1 Veri
+- Aday havuzu: altı sektördeki 19 hisse (ALAB, CRDO, SITM, SMTC, COHR, CIEN, VRT, BE, FPS, VICR, NVT, AVGO, CBRS, DELL, CLS, PENG, AMZN, META, MELI) ve istisna adayları (ASML, RKLB, SPCX, AXON, TEM).
+- Fiyat: en az son 10 aylık günlük kapanış, SPY ve QQQ ile birlikte. Kaynak: bağlı veri aracı (Unusual Whales) ya da Yahoo Finance.
+- Temel: son 8 çeyrek gelir, brüt ve faaliyet marjı, işletme nakdi, yatırım harcaması, serbest nakit akışı, nakit, borç, hisse sayısı. SEC 10-Q/10-K ile doğrula.
+- Likidite: son 30 günün ortalama günlük işlem tutarı.
+
+### A.2 Eleme (veto, hiçbir gerekçeyle aşılmaz)
+- **Hayatta kalma:** Altman Z skoru, 24 aylık borç vadesi duvarı (vadesi gelen borç ÷ nakit + kullanılabilir kredi limiti > 1 ise piyasaya muhtaç), stres testi (döngüselde gelir −%25). Kalan hisse portföye girmez.
+- **Kırmızı bayraklar:** kitabın on bayrağı; 3 ve üstü bayrak → elenir.
+- **Likidite:** günlük işlem tutarı 20 milyon doların altı → elenir; 20-50 milyon arası → en fazla %8.
+- Bir sektörde elenmeyen hisse kalmazsa sektör hedefini koru ve durumu bana sor; başka sektöre kendiliğinden kaydırma.
+
+### A.3 Ölçümler (her hisse için)
+- Ortanca beta: 1, 2, 3, 5, 7, 10 aylık dönemlerde ayrı ayrı, ortancası.
+- Haftalık yukarı ve aşağı yakalama (10 ay ve 3 ay), asimetri = yukarı ÷ aşağı.
+- **Yukarı beta ve aşağı beta ayrı ayrı:** endeksin yükseldiği haftalar ve düştüğü haftalar için ayrı regresyon.
+- Düşüş bacağı testi: 6 Ekim 2026 zirvesinden bugüne getiri − (beta × SPY getirisi).
+- Yükseliş bacağı testi: 30 Mart – 6 Ekim 2026 getirisi − (beta × SPY getirisi).
+- En sert düşüş, betaya göre düzeltilmiş göreceli güç (1, 3, 6 ay).
+
+### A.4 Hisse bileşik puanı (/100)
+
+| Bileşen | Ağırlık | Nereden |
+|---|---|---|
+| Senaryo uygunluk puanı (Girdi C, varsa veriyle düzeltilmiş) | %40 | Bölüm 3 |
+| Temel karne (kitap: kalite /20 + fiyat /20) | %30 | A.1 ham veri tablosu |
+| Asimetri (düşüş bacağı fazlası, 10 ay ve 3 ay asimetri) | %20 | A.3 |
+| Göreceli güç | %10 | A.3 |
+
+Kitap kuralları geçerli: göreceli güç "hayır"ı "evet"e çevirmez; kalite /20'nin altında 10 alan hisse en fazla "İzle".
+
+**Aşama A çıktısı:** elenenler tablosu (neden ile), hisse karnesi tablosu (bileşik puan, alt puanlar, beta, yukarı/aşağı beta, yakalama, finansman bağımlılığı, kaynak). Sonra dur.
+
+---
+
+## 6. AŞAMA B: SİMÜLASYON
+
+### B.1 İki portföy, ayrı sınırlar
+
+| | (a) Kitaba uygun | (b) Yüksek riskli |
+|---|---|---|
+| Hisse sayısı | 8-20 | 7-12 |
+| Tek hisse | kitabın sınıf ve büyüklük tablosu, en fazla %10 | %4-20 |
+| Sektör | Bölüm 2'deki sabit hedefler | Bölüm 2'deki sabit hedefler |
+| Çok riskli hisseler toplamı | %5 | sınır yok, "risk pozisyonu" etiketiyle raporla |
+| Nakit | %0-10 (nakit, sektörlerden orantılı düşülür) | %0-10 |
+
+Optik sektöründe iki hisse var: (a)'da ikisi de %10'da olmak zorunda. Bir sınır başka bir sınırla matematiksel olarak çelişirse sessizce gevşetme; hangisini nasıl gevşettiğini yaz.
+
+### B.2 200.000 portföy × 2 (zorunlu)
+- Her portföyde önce sektör içinde hangi hisselerin yer alacağı rastgele seçilir, sonra sektör içi ağırlıklar Dirichlet dağılımıyla dağıtılır; sektör toplamı her zaman hedefe eşittir.
+- Ortak ölçüm dönemi en az 6 ay. Kısa geçmişli hisseler (CBRS, FPS, SPCX gibi) ana simülasyona girerse eksik dönem, sektör sepetinin getirisi o hissenin ortanca betasıyla ölçeklenerek doldurulur; bunu açıkça yaz. Ayrıca bu hisseler olmadan ikinci bir simülasyon çalıştır ve sonuçları kıyasla. Her simülasyonun tarih aralığını ve gün sayısını yaz.
+- **Korelasyon kuralı simülasyonun içinde uygulanır:** haftalık getiri korelasyonu 0,80'i geçen hisse çiftlerinin toplam ağırlığı en fazla %25. Bağlantı ve sunucu sepetlerinin korelasyonu 0,81; bu iki sektörde birbirine en az bağlı hisseleri tercih eden portföyler bu kuralı geçer. Kuralı ihlal eden portföy atılır, atılan sayısını raporla.
+- Her portföy için hesapla:
+  - ortanca beta (6 dönem), yukarı ve aşağı beta
+  - 10 ay ve 3 ay haftalık yukarı/aşağı yakalama ve asimetri
+  - yükseliş bacağı ve düşüş bacağı fazlası (betaya göre)
+  - en sert düşüş
+  - ağırlıklı senaryo uygunluk puanı ve ağırlıklı bileşik puan
+  - **senaryo getirisi:** her senaryoda portföy getirisi = Σ ağırlık × (hisse yukarı betası × endeks getirisi, endeks yükseliyorsa; aşağı betası × endeks getirisi, düşüyorsa). Endeks getirileri Bölüm 1'deki gibi baz +%14, boğa +%34, ayı −%19. Olasılık ağırlıklı beklenen getiriyi ve ayıdaki mutlak kaybı yaz. Bu kaba bir hesaptır; öyle etiketle.
+
+### B.3 Hedef fonksiyonu
+Portföy skoru (her bileşen 0-1 arası normalize edilir):
+- %40 ağırlıklı senaryo uygunluk puanı
+- %25 asimetri: 10 ay asimetri ve düşüş bacağı fazlası (ikisi eşit)
+- %20 ağırlıklı temel karne
+- %15 ayı senaryosundaki mutlak kayıp (az kayıp = yüksek puan)
+
+**Geçme şartı:** Önerilecek portföyde yukarı yakalama ÷ beta ≥ 0,90 ve aşağı yakalama ÷ beta ≤ 0,90 olmalı (yükselişte geride kalmayan, düşüşte daha az kaybeden). Bu şartı sağlayan portföy yoksa bunu açıkça yaz ve şarta en yakın olanları göster.
+
+### B.4 En iyi %1 analizi
+- Tek bir "en iyi" portföye bakma; en iyi %1'i (yaklaşık 2.000 portföy) incele.
+- Her hisse için: en iyi %1'de görülme sıklığı, ortalama ağırlığı, "olduğu portföyler − olmadığı portföyler" ortalama skor farkı. Sonucu sistematik olarak bozan hisseleri işaretle.
+- Önerilen portföy = en iyi %1'in ortalama ağırlıkları, sınırlara göre yuvarlanmış hali (tek bir şanslı portföy değil).
+- Yukarı-aşağı haritası: dikey eksen yukarı yakalama ÷ beta, yatay eksen aşağı yakalama ÷ beta. Sol üst hedef. Önerilen portföyü, Enes'in mevcut portföyünü ve eşit ağırlıklı sektör hedef portföyünü haritada göster.
+- Enes'in mevcut portföyü: CBRS, RKLB, VRT, DOCN, BE, COHR, SITM. Ağırlıkları verilmezse eşit ağırlık kullan ve bunu yaz.
+
+### B.5 Aşırı uyum testi (zorunlu)
+Veriyi ikiye böl. İlk yarıda en iyi %1'i seç, ikinci yarıda tüm portföylerin ortalamasıyla kıyasla. Yükseliş tarafı ve düşüş tarafı ayrı ayrı korunuyor mu? Korunmuyorsa fiyat verisinin ağırlığını düşür; seçimi senaryo uygunluğu ve temel karneye göre yap, fiyat verisini yalnız risk kontrolü için kullan.
+
+### B.6 Bootstrap (dağılım)
+Önerilen (a) ve (b) portföyleri için haftalık getirilerden 4 haftalık bloklarla 10.000 adet 12 aylık yol üret. Getirinin %5, %25, %50, %75 ve %95'lik dilimlerini ve %40'tan sert düşüş olasılığını raporla. Bunun geçmişe dayandığını ve bir tahmin olmadığını yaz.
+
+**Aşama B çıktısı:** iki simülasyonun özeti, en iyi %1 tablosu, önerilen (a) ve (b) portföy tabloları, yukarı-aşağı haritası (grafik), aşırı uyum ve bootstrap sonuçları. Sonra dur.
+
+---
+
+## 7. AŞAMA C: SINAMA VE UYGULAMA
+
+1. **Senaryo tablosu:** (a), (b) ve mevcut portföy için baz, boğa ve ayıda kaba getiri ve mutlak kayıp. Ek olarak şu iki şok: "enflasyon yeniden hızlanır, Fed iki kez daha artırır" ve "büyük bir yapay zeka borçlusunda temerrüt".
+2. **Risk katkısı:** her hissenin portföy dalgalanmasına katkısı; %25'i geçen hisseyi işaretle.
+3. **Korelasyon matrisi:** en yüksek 5 çift ve toplam ağırlıkları.
+4. **Pre-mortem:** "6 ay sonra portföy %40 düştü" için en olası 3 neden (olasılık, vurduğu hisseler, bugün izlenecek erken sinyal); tersini de yap: "endeksi betasının çok üstünde geçti", 3 neden. Gerekirse portföyü değiştir ve değişikliği yaz.
+5. **Şeytanın avukatı:** açığa satış yapan kıdemli analist rolünde en zayıf 5 noktayı sert biçimde eleştir (değerleme, finansman, kalabalık pozisyon, makro, veri hatası). Sonra portföy yöneticisi olarak her birine cevap ver: kabul et ve değiştir ya da veriyle reddet. Cevapsız kalanları "açık risk" diye yaz.
+6. **Alım planı:** her pozisyon üç parçada (şimdi / sonraki bilançodan sonra / daha ucuz ya da tez güçlenince). Yaklaşan bilanço tarihlerini ve 26-27 Ocak 2027 FOMC'yi takvime koy.
+7. **Kararı değiştirecek tetikleyiciler:** her ana pozisyon için ölçülebilir eşik. Ortak tetikleyiciler: hiper ölçeklilerin 4. çeyrek bilançolarındaki 2027-28 harcama rehberi (2028 için %15 üstü boğaya, kesinti ayıya kaydırır), CoreWeave tahvil getirisinin %20'yi ya da yüksek getirili tahvil priminin %4'ü aşması, Brent'in 100 doları aşması, Ocak FOMC'de 50 bp artış.
+
+---
+
+## 8. ÇIKTI FORMATI
+
+Türkçe, sade, kısa paragraflar ve tablolar.
+
+1. Tek paragraflık karar: önerilen portföy ve ANA HEDEF'e nasıl ulaştığı (yukarı/beta, aşağı/beta, asimetri, ayıda mutlak kayıp).
+2. Portföy tablosu (a) ve (b): Hisse (sektör) | Ağırlık | Sektör hedefi içindeki payı | Uygunluk puanı | Bileşik puan | Rolü (çekirdek / büyüme / asimetri / denge) | Neden | Kaynak.
+3. Sektör kontrolü: her sektörün gerçekleşen ağırlığı hedefle yan yana.
+4. Portföy istatistikleri: (a), (b), mevcut portföy ve eşit ağırlıklı hedef portföy yan yana.
+5. Simülasyon özeti, en iyi %1 tablosu, yukarı-aşağı haritası.
+6. Aşırı uyum ve bootstrap sonucu.
+7. Senaryo tablosu, risk katkısı, korelasyon.
+8. Pre-mortem ve şeytanın avukatı.
+9. Alım planı ve tetikleyiciler.
+10. Puan değişiklikleri (Girdi C'de verilen ±2 düzeltmeler ve kanıtları).
+11. Eksikler, doğrulayamadıklarım, en zayıf varsayımım.
+12. Kaynaklar.
+
+Sonunda yalnız şunu ekle: "Bu bir analiz, yatırım tavsiyesi değildir."
+
+---
+
+## 9. SON KONTROL
+
+- [ ] Sektör ağırlıkları her iki portföyde de hedefin ±1 puanı içinde mi?
+- [ ] Yazılım, bellek ve neocloud hissesi portföyde yok mu? İstisna hisseler tavanlarının altında mı?
+- [ ] Hayatta kalma testinden kalan hiçbir hisse portföyde değil mi?
+- [ ] 200.000 × 2 simülasyonu gerçekten çalıştırdım mı, tarih aralıklarını yazdım mı?
+- [ ] Korelasyon kuralı simülasyonun içinde uygulandı mı?
+- [ ] Geçme şartını (yukarı/beta ≥ 0,90, aşağı/beta ≤ 0,90) rakamla gösterdim mi?
+- [ ] Önerilen portföy tek bir şanslı portföy değil, en iyi %1'in ortalaması mı?
+- [ ] Aşırı uyum testi yapıldı ve sonucu seçimi etkiledi mi?
+- [ ] Mutlak kayıp her senaryoda yazıldı mı?
+- [ ] Girdi C'deki her puan değişikliğinin kanıtı var mı?
+- [ ] Her tabloda kaynak sütunu var mı, doğrulayamadıklarım işaretli mi?
+
+---
+
+## GÖREV
+
+1. Bugünün tarihini ve sahip olduğun araçları yaz (kod çalıştırma, veri araçları, tarayıcı).
+2. ANA HEDEF'i ve sabit girdileri (sektör hedefleri, senaryo olasılıkları) kendi cümlenle tek paragrafta özetle.
+3. **Aşama A** ile başla. Aşama sonunda Eksikler, doğrulama döngüsü ve devir paragrafını yaz, sonra dur ve "devam" yazmamı bekle.
+
+KOMUT SONU
