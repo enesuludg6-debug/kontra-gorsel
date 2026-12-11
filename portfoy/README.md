@@ -20,7 +20,9 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 | `03_hisse_karnesi.md` | Senaryo uygunluk puanları, bileşik karne, eleme |
 | `04_portfoy_ve_tezler.md` | Güncel portföy, ölçüler, hisse tezleri, tetikleyiciler, alım planı |
 | `05_karar_gunlugu.md` | Tarihli karar kaydı (yalnızca ekleme) |
-| `06_guncelleme_protokolu.md` | Ne zaman, neye bakılır, nasıl güncellenir |
+| `06_guncelleme_protokolu.md` | Ne zaman, neye bakılır, nasıl güncellenir (bilgi kaynakları, karar çerçevesi) |
+| `07_izleme_listesi.md` | Kurumlar, sektör rakipleri, X hesapları ve karşıt görüş araması |
+| `gorevler.md` | Zamanlanmış kontroller ve haftalık kontrol listesi |
 | `komutlar/` | Enes'in portföy komutu (beta şartsız) ve portföy kurma komutu |
 | `veri/` | Fiyatlar (closes.csv), sektör haritası, puanlar, ölçümler, simülasyon sonuçları |
 | `kod/` | Hesap ve simülasyon kodları |

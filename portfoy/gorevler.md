@@ -10,6 +10,18 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 
 > Kilit: invest/AKTIF_HESAP.md içindeki AKTIF satırı bu mesajdaki HESAP etiketiyle aynı değilse hiçbir şey yapma ve görevi kapat (portföy görevlerinde kural 146 oturum kilidi uygulanmaz). git -C /home/claude/kontra-gorsel pull (depo yoksa add_repo enesuludg6-debug/kontra-gorsel push erişimi ve klon). portfoy/README.md, portfoy/04_portfoy_ve_tezler.md, portfoy/05_karar_gunlugu.md (son kayıtlar) ve portfoy/06_guncelleme_protokolu.md oku. Veriyi birincil kaynaktan doğrula; ilgili makro, sektör ve hisse tezlerini 06'daki karar çerçevesiyle değerlendir (destekliyor / nötr / zayıflatıyor / bozuyor). 04'teki tez durum panosunu ve 05 karar günlüğünü güncelle; değişiklik gerekiyorsa "ben olsam" önerisi yaz ve portfoy/kod/evalp.py ile önce/sonra ölçülerini ver. Yalnız portfoy/ klasörünü commit + push et. Enes'e tek kısa mesaj (SendUserMessage): ne geldi, hangi tez ne oldu, öneri var mı. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 
+## Haftalık kontrol listesi (Cumartesi görevi bunu eksiksiz uygular)
+
+1. Bir sonraki Cumartesi görevini kur ve `devir.py kaydet` ile kaydet.
+2. Kurumsal raporlar: son haftada çıkan makro, sektör ve hisse notları (07 A), portföy hisselerinin ve rakiplerinin analist not/hedef değişiklikleri.
+3. Sektör rakipleri: haftanın bilançoları, rehberleri, sipariş ve capex haberleri (07 B).
+4. X taraması: yakın görüşler ve karşıt görüşler ayrı ayrı, her portföy hissesi ve sektör için (07 C).
+5. Makro: haftanın verileri, Fed konuşmaları, piyasa fiyatlaması, kredi primleri.
+6. Ölçüler: fiyatları güncelle, beta, yükseliş/düşüş ÷ beta, ayı kaybı (`kod/evalp.py`).
+7. Hepsini makro, sektör ve hisse tezlerine karşı yeniden değerlendir (06 karar çerçevesi), tez panosunu ve günlüğü güncelle, gerekiyorsa "ben olsam" önerisi.
+8. Gelecek haftanın olayları; yeni bilanço tarihleri için görev gerekiyorsa kur ve kaydet.
+9. Enes'e tek mesaj: haftanın özeti, değişen tezler, yakın ve karşıt en güçlü görüş, öneri.
+
 ## Görev listesi (11.12.2026'da kuruldu)
 
 | Ad | Zaman (TSİ) | Özel iş |
