@@ -1,8 +1,41 @@
 [
 {
+"id": "2131314309418369033",
+"tarih": "Fri Dec 11 09:05:03 +0000 2026",
+"gor": 22,
+"begeni": 1,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Korku endeksi VIX dün 26,23'te kapandı.\n\nVIX, yani opsiyon fiyatlarından hesaplanan ve önümüzdeki 30 günde beklenen oynaklığı gösteren endek"
+},
+{
+"id": "2131284800937804040",
+"tarih": "Fri Dec 11 07:07:48 +0000 2026",
+"gor": 363,
+"begeni": 5,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Herkese günaydın, dünkü satışı abartılı buluyorum, yapay zeka hikayesi bozulmadı."
+},
+{
+"id": "2131109357425135993",
+"tarih": "Thu Dec 10 19:30:39 +0000 2026",
+"gor": 16202,
+"begeni": 41,
+"yanit": 2,
+"rt": 2,
+"alinti": 0,
+"yer_imi": 7,
+"metin": "Elon Musk, RAM fiyatları düşer mi sorusuna bellek hisselerini gösterdi.\n\nÜreticilerin F/K'sına göre fiyatlar düşecek ama piyasa sık sık yanı"
+},
+{
 "id": "2131099840964653278",
 "tarih": "Thu Dec 10 18:52:50 +0000 2026",
-"gor": 155,
+"gor": 443,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -13,8 +46,8 @@
 {
 "id": "2131092234183344531",
 "tarih": "Thu Dec 10 18:22:37 +0000 2026",
-"gor": 307,
-"begeni": 2,
+"gor": 1029,
+"begeni": 6,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -24,7 +57,7 @@
 {
 "id": "2131069412367118521",
 "tarih": "Thu Dec 10 16:51:55 +0000 2026",
-"gor": 368,
+"gor": 472,
 "begeni": 4,
 "yanit": 0,
 "rt": 0,
@@ -35,7 +68,7 @@
 {
 "id": "2131065651338842494",
 "tarih": "Thu Dec 10 16:36:59 +0000 2026",
-"gor": 309,
+"gor": 395,
 "begeni": 3,
 "yanit": 0,
 "rt": 0,
@@ -46,7 +79,7 @@
 {
 "id": "2131055250312225239",
 "tarih": "Thu Dec 10 15:55:39 +0000 2026",
-"gor": 388,
+"gor": 475,
 "begeni": 3,
 "yanit": 0,
 "rt": 1,
@@ -57,9 +90,9 @@
 {
 "id": "2131035436654977120",
 "tarih": "Thu Dec 10 14:36:55 +0000 2026",
-"gor": 4328,
-"begeni": 10,
-"yanit": 0,
+"gor": 5783,
+"begeni": 15,
+"yanit": 1,
 "rt": 0,
 "alinti": 0,
 "yer_imi": 0,
@@ -68,7 +101,7 @@
 {
 "id": "2131019083743215849",
 "tarih": "Thu Dec 10 13:31:56 +0000 2026",
-"gor": 746,
+"gor": 776,
 "begeni": 5,
 "yanit": 1,
 "rt": 0,
@@ -79,7 +112,7 @@
 {
 "id": "2131001487480234381",
 "tarih": "Thu Dec 10 12:22:01 +0000 2026",
-"gor": 524,
+"gor": 594,
 "begeni": 3,
 "yanit": 2,
 "rt": 0,
@@ -90,7 +123,7 @@
 {
 "id": "2130997750888079553",
 "tarih": "Thu Dec 10 12:07:10 +0000 2026",
-"gor": 518,
+"gor": 558,
 "begeni": 3,
 "yanit": 0,
 "rt": 0,
@@ -101,8 +134,8 @@
 {
 "id": "2130982660486922521",
 "tarih": "Thu Dec 10 11:07:12 +0000 2026",
-"gor": 1389,
-"begeni": 8,
+"gor": 1447,
+"begeni": 9,
 "yanit": 2,
 "rt": 0,
 "alinti": 0,
@@ -112,7 +145,7 @@
 {
 "id": "2130974565039808693",
 "tarih": "Thu Dec 10 10:35:02 +0000 2026",
-"gor": 545,
+"gor": 572,
 "begeni": 4,
 "yanit": 0,
 "rt": 0,
@@ -123,8 +156,8 @@
 {
 "id": "2130968263341359443",
 "tarih": "Thu Dec 10 10:10:00 +0000 2026",
-"gor": 1840,
-"begeni": 16,
+"gor": 3541,
+"begeni": 21,
 "yanit": 1,
 "rt": 0,
 "alinti": 0,
@@ -134,8 +167,8 @@
 {
 "id": "2130955706710860056",
 "tarih": "Thu Dec 10 09:20:06 +0000 2026",
-"gor": 1787,
-"begeni": 19,
+"gor": 1984,
+"begeni": 21,
 "yanit": 1,
 "rt": 0,
 "alinti": 0,
@@ -145,7 +178,7 @@
 {
 "id": "2130951924543357297",
 "tarih": "Thu Dec 10 09:05:04 +0000 2026",
-"gor": 608,
+"gor": 640,
 "begeni": 9,
 "yanit": 0,
 "rt": 1,
@@ -156,7 +189,7 @@
 {
 "id": "2130928032399429804",
 "tarih": "Thu Dec 10 07:30:08 +0000 2026",
-"gor": 392,
+"gor": 410,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -167,7 +200,7 @@
 {
 "id": "2130781607191626083",
 "tarih": "Wed Dec 09 21:48:17 +0000 2026",
-"gor": 688,
+"gor": 698,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -178,45 +211,12 @@
 {
 "id": "2130781293247901983",
 "tarih": "Wed Dec 09 21:47:02 +0000 2026",
-"gor": 1871,
+"gor": 1917,
 "begeni": 6,
 "yanit": 0,
 "rt": 0,
 "alinti": 1,
 "yer_imi": 0,
 "metin": "$NVDA geciken 10-Q raporunu son saate 48 dakika kala verdi.\n\nŞirket önceki bilançolarda düzeltme gerekmediğini yazıyor. İç kontrollerin sağl"
-},
-{
-"id": "2130777781071937742",
-"tarih": "Wed Dec 09 21:33:05 +0000 2026",
-"gor": 578,
-"begeni": 3,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 1,
-"metin": "https://t.co/ayARtyn46L"
-},
-{
-"id": "2130777776672170084",
-"tarih": "Wed Dec 09 21:33:04 +0000 2026",
-"gor": 729,
-"begeni": 9,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 1,
-"metin": "$AVGO bilançosunu beğendim.\n\nŞirket ocak çeyreğinde (mali 2027 1. çeyrek) 26 milyar dolarlık yapay zeka çipi satmayı bekliyor. Ekimde biten "
-},
-{
-"id": "2130775423390785908",
-"tarih": "Wed Dec 09 21:23:43 +0000 2026",
-"gor": 351,
-"begeni": 0,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "$ADBE bilançosunu beğenmedim.\n\nŞirket 2027 mali yılında abonelik gelirinin yalnız %3 civarı büyümesini bekliyor.\n\nKasım 2026 çeyreğinde (mal"
 }
 ]

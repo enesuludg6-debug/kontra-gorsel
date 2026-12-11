@@ -1376,3 +1376,13 @@ ikinci derece: talkmarkets.com
 
 ## 11.12 10:20 FED-YON
 - Ocak toplantısında 25 bp artırım olasılığı: Kalshi %70 (09.12 kararı sonrası, news.kalshi.com), Polymarket %67 (09.12, UW). Yön: ARTIRIM. Faiz 4,00-4,25. İndirim yok. 11.12 konuşmacılar: Goolsbee 17:40 TSİ, Cook 22:15 TSİ (UW takvim).
+
+## 11.12 12:10 X-GORUS ERCOT
+- ERCOT Batch Zero denetim raporu 10.12 (Reuters, Bloomberg, UBS notu; @wallstengine 2131306807880814899, @KCapitalx, @Orkanomics, @RoPotoski): 252 projeden 234'ü geçti (155,6 GW), 18'i kaldı (11,2 GW; saha kontrolü, ekipman siparişi, müşteri sözleşmesi, finansal teminat); 110 çalışan sahayla 344 proje 180 GW, Teksas rekor tepe tüketimi 91,1 GW. Geliştiriciler 14.12'de bildirim alır, PUC 17.12 inceler. Ayrı anket: 48 saha 15,2 GW yerinde gaz motoru (l_m_s15).
+- iyimser: UBS (düzenleme belirsizliği azalıyor), @KCapitalx; kötümser: Bloomberg başlığı (18 projenin ertelenmesi kaygıyı artırıyor)
+- en iyi: kalan 18'in sorunu finansman/evrak; sınandı: Nscale haberleriyle aynı hafta, finansmanı olan projeler geçiyor
+
+## 11.12 12:20 X-GORUS $NBIS
+- iyimser: @FonsieTrader (ERCOT: iptal değil şebeke darboğazı; NBIS gibi neocloud'larda manşet korkusu), @mvcinvesting (Pennsylvania merkezi 2027 rehberini etkilemez)
+- kötümser: @jiahanjimliu (Nscale sorunu finansmandan derin), Bloomberg başlığı
+- en iyi: ERCOT raporu finansmanı hazır projelerin geçtiğini gösteriyor; sınandı: elenen 18 projenin sebebi teminat/sözleşme/arazi (Reuters aktarımı @Orkanomics)
