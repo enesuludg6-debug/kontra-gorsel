@@ -19,11 +19,27 @@ Son güncelleme: 11 Aralık 2026 (İstanbul). Her değişiklik önce `05_karar_g
 
 Sektör: optik %20 (hedef 20), platform %18 (11), AI hesaplama %15 (16), elektrik %15 (18), bağlantı %12 (20), sunucu %10 (15), uzay %10 (0).
 
-Enes'in kesin kuralları (bu portföy için):
-- Yazılım, bellek ve neocloud hissesi portföyde **yok**.
-- COHR ve RKLB ağırlıklarına Enes sormadan dokunulmaz.
-- Önerilerde yeni hisse eklenmez; önce mevcut ağırlıklarla çözüm aranır (Enes 11.12 15:18: "hisse ekleyemezsin").
+Güncel tercihler (veriyle değişebilir, bkz. README):
+- Yazılım, bellek ve neocloud şu an portföy dışında.
+- COHR ve RKLB Enes'in bilinçli tercihi; değişiklik ancak veriyle önerilir.
+- 11.12 ayarında yeni hisse eklenmedi (Enes 15:18). Tez bozulursa ya da makro değişirse yeni hisse/sektör önerilebilir.
 - Öneriler "ben olsam ..." diliyle yazılır.
+
+## 1b. Tez durum panosu
+
+Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfladı / Bozuldu.
+
+| Tez | Durum | Son kontrol | Son kanıt |
+|---|---|---|---|
+| Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır), baz %50 · boğa %20 · ayı %30 | Destekleniyor | 11.12.2026 | Kasım çekirdek TÜFE %0,2; Fed 9.12'de %4,00-4,25 |
+| Makro: Fed 1-2 artışla durur | Destekleniyor | 11.12.2026 | SEP 2027 medyan %4,6; istihdam −6 bin |
+| Makro: kredi stresi neocloud ile sınırlı | İzlemede | 11.12.2026 | CoreWeave teminatsız +557 bp; hiper ölçekliler +15 bp |
+| Sektör: optik darboğaz | Destekleniyor | 11.12.2026 | CIEN birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ |
+| Sektör: güç ve soğutma darboğazı | İzlemede | 11.12.2026 | Siparişler güçlü, ama veri merkezi izin siyaseti ve VRT'nin sipariş verisini kesmesi |
+| Sektör: bağlantı çipleri | Destekleniyor | 11.12.2026 | ALAB Q4 rehberi 730-750 mn $; SITM wafer kısıtı 2027 |
+| Sektör: sunucu | İzlemede | 11.12.2026 | DELL siparişleri müşteri finansmanına göre süzüyor |
+| Sektör: platform (düşüş dengeleyicisi) | Destekleniyor | 11.12.2026 | 6 Ekim'den beri sepet −%12,6 |
+| Her hisse | Destekleniyor (COHR: İzlemede, nakit akışı) | 11.12.2026 | Bölüm 4 |
 
 ## 2. Ölçüler (6 Şubat – 10 Aralık 2026, haftalık; kaynak: Unusual Whales, kendi hesap)
 

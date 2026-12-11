@@ -25,3 +25,4 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
 - 15:23 · **Nihai portföy (Enes):** AMZN 18, AVGO 15, COHR 10, CIEN 10, VRT 10, DELL 10, RKLB 10, SITM 7, ALAB 5, NVT 5. Beta 2,72, yükseliş/β 0,96, düşüş/β 0,74, ayı −%41, %40+ düşüş olasılığı %32 → `04_portfoy_ve_tezler.md`.
 - 15:30 · Enes: her şey kayıt altında olsun, farklı Claude hesaplarından erişilsin, mevcut kurallara dokunulmasın → bu `portfoy/` klasörü açıldı.
 - 15:42 · Enes: klasörün şifresiz olarak herkese açık kontra-gorsel deposuna konmasını onayladı (seçenek 2). İlk kayıt gönderildi.
+- 15:45 · Enes: sabit kurallar yerine veriye dayalı sürekli güncelleme. Makro, sektör ve hisse tezleri her veriyle sınanacak; destekliyorsa devam, desteklemiyorsa aksiyon değişir (olasılık, sektör ağırlığı, hisse ağırlığı, gerekirse yeni hisse/sektör). README'deki 'değişmez kurallar' → 'güncel tercihler'; 06'ya karar çerçevesi, 04'e tez durum panosu eklendi.

@@ -39,11 +39,21 @@ cd /home/claude/sim && python3 -c "import evalp"   # örnek: evalp.stats({'AMZN'
 
 Fiyat verisini yenilemek için Unusual Whales `get_ticker_ohlc_latest_or_date` (limit 300) ile kapanışlar çekilip `closes.csv`'ye eklenir.
 
-## Değişmez kurallar
+## Bu sistemin mantığı (Enes 11.12 15:45)
+
+Portföy sabit değil, yaşayan bir tez. Makro, sektör ve hisse görüşleri her yeni veriyle sınanır. Veri tezi destekliyorsa devam edilir; desteklemiyorsa aksiyon değişir: senaryo olasılığı, sektör ağırlığı, hisse ağırlığı, gerekirse yeni sektör ya da yeni hisse. Karar çerçevesi `06_guncelleme_protokolu.md`'de.
+
+## Sabit ilkeler (yalnız bunlar değişmez)
 
 - Ana hedef: yükselişte betasının ima ettiğinden fazla, düşüşte az. Mutlak kayıp her zaman yazılır.
-- Yazılım, bellek, neocloud yok. COHR ve RKLB'ye Enes sormadan dokunulmaz. Öneride yeni hisse eklenmez, önce mevcut ağırlıklarla çözülür.
-- Her rakam birincil kaynaktan; doğrulanamayan işaretlenir. Öneriler "ben olsam" diliyle.
-- Her değişiklik önce `05_karar_gunlugu.md`'ye eklenir. Eski kayıt silinmez.
+- Her karar veriye dayanır; her rakam birincil kaynaktan, doğrulanamayan işaretlenir.
+- Her değişiklik önce `05_karar_gunlugu.md`'ye eklenir, eski kayıt silinmez. Böylece geçmiş fikirler her zaman okunabilir.
+- Son kararı Enes verir; Claude "ben olsam" diliyle önerir. Onaylanmayan öneri günlükte "öneri" olarak kalır.
 - Çıktının sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 - Bu klasör dışındaki dosyalara (invest/, g/, arac/, DEVIR.md vb.) bu iş için dokunulmaz.
+
+## Güncel tercihler (11.12.2026 itibarıyla, veriyle değişebilir)
+
+- Yazılım, bellek ve neocloud şu an portföy dışında (yazılımda çarpan normalleşmesi, bellekte döngü zirvesi, neocloud'da dış finansman riski). Bu gerekçeleri ortadan kaldıran veri gelirse yeniden değerlendirilir.
+- COHR ve RKLB ağırlıkları Enes'in bilinçli tercihi. Veri tezlerini bozarsa değişiklik önerilir, karar Enes'in.
+- Öneri yaparken önce mevcut hisselerin ağırlıklarıyla çözüm denenir. Bir tez bozulursa ya da makro değişirse yeni hisse veya sektör önerilebilir; aday evreni `03_hisse_karnesi.md`'deki 34 hisse ve Enes'in eklediği hisselerdir.

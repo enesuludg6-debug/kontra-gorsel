@@ -7,6 +7,26 @@
 - **Aylık:** senaryo olasılıkları ve kurum görüşleri gözden geçirilir; yeni kurum notları `01` dosyasına değil, günlüğe özet olarak eklenir.
 - **Enes istediğinde:** her zaman.
 
+## Karar çerçevesi: veri tezi destekliyor mu?
+
+Her yeni veri (makro veri, Fed, bilanço, rehber, haber, Enes'in gönderdiği bir şey) için:
+
+1. **Hangi tezle ilgili?** Makro (senaryo, Fed, kredi), sektör (darboğaz, talep, fiyatlama gücü) ya da hisse (bölüm 4'teki tez).
+2. **Tezi ne yapıyor?** Destekliyor / nötr / zayıflatıyor / bozuyor. Gerekçesi bir cümleyle, rakamla yazılır.
+3. **Aksiyon (seviyeye göre):**
+
+| Sonuç | Makro | Sektör | Hisse |
+|---|---|---|---|
+| Destekliyor | Olasılıklar korunur ya da ilgili senaryo ↑ | Ağırlık korunur, gerekirse ↑ önerisi | Devam; alım planının sıradaki parçası |
+| Nötr | Değişiklik yok, günlüğe not | Değişiklik yok | Değişiklik yok |
+| Zayıflatıyor | Olasılık ayarı (en fazla ±10 puan) | Ağırlık ↓ önerisi, "İzlemede" | Senaryo puanı en fazla −2, ağırlık ↓ önerisi, "İzlemede" |
+| Bozuyor | Senaryo yeniden kurulur, sektör ağırlıkları yeniden hesaplanır | Sektör çıkarılır ya da yeni sektör eklenir | Hisse çıkarılır; yerine önce mevcut hisseler, sonra aday evreninden en uygun hisse önerilir |
+
+4. **Zincir etkisi:** Makro değişirse sektörlere, sektör değişirse hisselere bakılır (Aşama 1 → 2 → 3 → 4 mantığı). Büyük değişiklikte `kod/sim.py` ile simülasyon yeniden çalıştırılır.
+5. **Tez durum panosu** (`04` bölüm 1b) ve günlük güncellenir.
+
+Hiçbir tercih kalıcı değil: bugün dışarıda tutulan bir sektör ya da hisse, onu dışarıda tutan gerekçe veriyle ortadan kalkarsa yeniden değerlendirilir.
+
 ## Nasıl bakılır (sıra)
 
 1. **Makro:** Yeni veri hangi senaryoyu güçlendiriyor? Baz/boğa/ayı olasılıkları değişmeli mi? (en fazla ±10 puan bir seferde, gerekçeli)
