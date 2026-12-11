@@ -618,3 +618,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11.12 19:10 NABIZ 19:05 (K): sonraki 20:05. NVDA tarihsel 19:05 gitti (planlı). JPM 2027 capex 1,4 trilyon tweeti (6b1c1fa1, görüş cümleleri okur işaretiyle silindi, veri tweeti). seri_balina ATLANDI. Bugün 5.
 - 19:21 (11.12) AUTO (HABER): g/20261211_1930_cme_logo.jpg (logo) - Venu makro fikri; kör okur SILINDI EVET; kapı GEÇTİ Buffer 6b1c23042db604a5088d4094. Son 3 duzen: logo, logo, logo.
 - 11.12 19:23 HIZLI 19:20 (K): sonraki 19:35. Petrol/faiz tweeti (6b1c2304, Venu fikri, günün analist minimumu). Bugün 6.
+- 11.12 19:36 HIZLI 19:35 (K): sonraki 19:50. Son dakika yok.
