@@ -600,3 +600,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11.12 13:08 NABIZ 13:05 (K): sonraki 14:05. icerik_13 ATLANDI (deney, kredi). Tarama: yeni güçlü konu yok. Bugün 2.
 - 14:09 (11.12) AUTO (HABER): g/20261211_1410_net_logo.jpg (logo) - analist notu + opsiyon akışı; kör okur SILINDI EVET; kapı GEÇTİ Buffer 6b1bd9d3baead1aa1bfea507. Son 3 duzen: yok, logo, logo.
 - 11.12 14:12 NABIZ 14:05 (K): sonraki 15:05. NET Jefferies Al/500 + dünkü 430 call tweeti (6b1bd9d3; günün analist ve opsiyon tweeti). seri_vade_cuma, soru_tartisma, viral_benzer_1 ATLANDI (deney, kredi). Not: kapı ve kör okur çelişkisi 5-6 tur yiyor, ERCOT bırakıldı; kalite.py kısa vurucu cümle isteği ile okurun 'kısa hüküm' işareti çakışıyor -> Enes'e bildirildi. Bugün 4.
+- 11.12 15:07 NABIZ 15:05 (K): sonraki 16:05. icerik_15 ATLANDI (deney, kredi). Tarama boş. Enes'e kapı/okur çelişkisi sorusu cevapsız. Bugün 4.
