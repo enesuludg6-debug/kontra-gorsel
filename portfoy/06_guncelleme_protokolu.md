@@ -5,9 +5,13 @@
 ## Ne zaman bakılır
 
 - **Olay bazlı (zorunlu):** `04_portfoy_ve_tezler.md` bölüm 5'teki her tarih (ÜFE, PCE, TÜFE, FOMC, portföy hisselerinin bilançosu), CoreWeave/HY primi eşikleri, Brent 100 $.
-- **Genel kontrol (5 günde bir) ve X taraması (10 günde bir):** ayrıntı `gorevler.md`.
+- **Genel kontrol (5 günde bir, hafif), derin kontrol (15 günde bir), X taraması (10 günde bir):** ayrıntı `gorevler.md`. Görevler önce `DURUM.md` okur.
 - **Aylık:** senaryo olasılıkları ve kurum görüşleri gözden geçirilir; yeni kurum notları `01` dosyasına değil, günlüğe özet olarak eklenir.
 - **Enes istediğinde:** her zaman.
+
+## İşlem günlüğü (Enes 11.12 16:52)
+
+Enes bir alım ya da satış yaptığını söylediğinde `veri/islem_gunlugu.csv`'ye yazılır (tarih, hisse, işlem, adet, fiyat, tutar, alım planının hangi parçası). Karar karnesi "önerilen" ile "yapılanı" bu kayıtla ayırır; DURUM.md'deki alım planı durumu güncellenir.
 
 ## Gerçek portföy ağırlıkları (Enes 11.12 16:19)
 

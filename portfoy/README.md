@@ -7,7 +7,7 @@ Bu klasör `invest/` ve KONTRA kurallarından **ayrıdır**. Oradaki hiçbir dos
 Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey dediğinde:
 
 1. Depoyu klonla ya da güncelle: `git -C /home/claude/kontra-gorsel pull` (yoksa `add_repo` ile `enesuludg6-debug/kontra-gorsel`, push erişimi, sonra klon).
-2. Sırayla oku: bu README → `04_portfoy_ve_tezler.md` → `05_karar_gunlugu.md` (son 20 kayıt) → `06_guncelleme_protokolu.md` → `08_karar_kurallari.md`.
+2. Önce `DURUM.md` (tek sayfa güncel durum). Ayrıntı gerekirse sırayla: bu README → `04_portfoy_ve_tezler.md` → `05_karar_gunlugu.md` (son 20 kayıt) → `06_guncelleme_protokolu.md` → `08_karar_kurallari.md`.
 3. Ayrıntı gerekirse: `01_asama1_makro.md` (kurum matrisi, Fed, enflasyon, AI finansmanı, senaryolar), `02_asama2_sektor.md` (13 alt sektör, sepet ölçümleri, ağırlık yöntemi), `03_hisse_karnesi.md` (34 hissenin uygunluk puanı, 19 hissenin bileşik karnesi).
 4. Enes'e cevap vermeden önce son kayıttan bu yana olan gelişmeleri (veri, Fed, bilanço, haber) kontrol et.
 
@@ -15,6 +15,7 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 
 | Dosya | İçerik |
 |---|---|
+| `DURUM.md` | Tek sayfa güncel durum: portföy, olasılıklar, riskler, yaklaşan olaylar, son değişenler (görevler önce bunu okur) |
 | `01_asama1_makro.md` | Aşama 1 belgesi (11.12.2026, tam metin) |
 | `02_asama2_sektor.md` | Aşama 2 belgesi (sektör ağırlıkları dahil) |
 | `03_hisse_karnesi.md` | Senaryo uygunluk puanları, bileşik karne, eleme |
@@ -49,6 +50,10 @@ Fiyat verisini yenilemek için Unusual Whales `get_ticker_ohlc_latest_or_date` (
 ## Bu sistemin mantığı (Enes 11.12 15:45)
 
 Portföy sabit değil, yaşayan bir tez. Makro, sektör ve hisse görüşleri her yeni veriyle sınanır. Veri tezi destekliyorsa devam edilir; desteklemiyorsa aksiyon değişir: senaryo olasılığı, sektör ağırlığı, hisse ağırlığı, gerekirse yeni sektör ya da yeni hisse. Karar çerçevesi `06_guncelleme_protokolu.md`'de.
+
+## Ayrı sohbet
+
+Portföy işleri ve mesajları tweet sohbetinden ayrı bir sohbette yürür (Enes 11.12 16:53); devirde nasıl kurulacağı `gorevler.md` "Ayrı sohbet".
 
 ## Sabit ilkeler (yalnız bunlar değişmez)
 

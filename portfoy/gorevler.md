@@ -2,6 +2,10 @@
 
 Enes 11.12.2026 15:51: portföy kontrolleri de Twitter devir sistemine bağlı. Hesap ya da sohbet devrinde (`invest/devir.py hazirla`) bu görevler, `invest/alt_veri/zamanli_isler.json`'a kayıtlı oldukları için otomatik olarak yeni hesaba/sohbete taşınır. Her görev kurulduktan sonra `python3 invest/devir.py kaydet "<ad>" "<at>" "<mesaj>"` ile kaydedilir.
 
+## Ayrı sohbet (Enes 11.12 16:53)
+
+Portföy görevleri ve mesajları tweet sohbetinden **ayrı** bir sohbette çalışır; tweet sohbetine portföy mesajı gelmez. Şu an görevler 11.12.2026'da açılan portföy sohbetinde. Hesap/sohbet devrinde `devir.py hazirla` listesindeki "Portföy:" satırları tweet sohbetinde send_later ile kurulmaz; `create_trigger` ile (run_once_at = listedeki zaman, prompt = listedeki mesaj) kurulur ve her biri tweet sohbetinden bağımsız bir oturumda çalışır. Zincir görevler (genel, derin, X, çeyreklik) bir sonrakini kendi oturumlarında `send_later` ile kurar. Enes yeni hesapta ayrı bir portföy sohbeti açıp "portföy görevlerini kur" derse görevler o sohbette send_later ile kurulur.
+
 ## Kilit
 
 Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; mesajdaki `HESAP=` etiketiyle aynı değilse hiçbir şey yapmaz ve kendini kapatır. Portföy görevlerinde kural 146 oturum kilidi uygulanmaz (görevler tweet zincirinden ayrı bir sohbette çalışabilir); yalnız AKTIF etiketi kontrol edilir.
@@ -10,19 +14,31 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 
 > Kilit: invest/AKTIF_HESAP.md içindeki AKTIF satırı bu mesajdaki HESAP etiketiyle aynı değilse hiçbir şey yapma ve görevi kapat (portföy görevlerinde kural 146 oturum kilidi uygulanmaz). git -C /home/claude/kontra-gorsel pull (depo yoksa add_repo enesuludg6-debug/kontra-gorsel push erişimi ve klon). portfoy/README.md, portfoy/04_portfoy_ve_tezler.md, portfoy/05_karar_gunlugu.md (son kayıtlar) ve portfoy/06_guncelleme_protokolu.md oku. Veriyi birincil kaynaktan doğrula; ilgili makro, sektör ve hisse tezlerini 06'daki karar çerçevesiyle değerlendir (destekliyor / nötr / zayıflatıyor / bozuyor). 04'teki tez durum panosunu ve 05 karar günlüğünü güncelle; değişiklik gerekiyorsa "ben olsam" önerisi yaz ve portfoy/kod/evalp.py ile önce/sonra ölçülerini ver. Yalnız portfoy/ klasörünü commit + push et. Enes'e tek kısa mesaj (SendUserMessage): ne geldi, hangi tez ne oldu, öneri var mı. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 
-## Genel kontrol listesi (5 günde bir, "Portföy: genel kontrol" görevi bunu eksiksiz uygular; Enes 11.12 16:15)
+## Genel kontrol listesi (5 günde bir, hafif; "Portföy: genel kontrol"; Enes 11.12 16:52)
+
+Soru: son kontrolden bu yana ne değişti, bir tetikleyici çalıştı mı? Önce yalnız `DURUM.md` okunur; diğer dosyalara yalnız gerekince bakılır.
 
 1. 5 gün sonrası için aynı görevi kur ve `devir.py kaydet` ile kaydet.
-2. Kurumsal raporlar: son haftada çıkan makro, sektör ve hisse notları (07 A), portföy hisselerinin ve rakiplerinin analist not/hedef değişiklikleri.
-3. Sektör rakipleri: dönemin bilançoları, rehberleri, sipariş ve capex haberleri (07 B); her rakip bilançosundan bizim hisselere pay çıkar (06 "Rakip bilançoları"); önümüzdeki 10 günün rakip bilançoları için tek seferlik görev kur ve kaydet.
-5. Makro: haftanın verileri, Fed konuşmaları, piyasa fiyatlaması, kredi primleri.
-6. Ölçüler: fiyatları güncelle, beta, yükseliş/düşüş ÷ beta, ayı kaybı (`kod/evalp.py`).
-6b. Konsensüs revizyonları (30/90 gün) portföy hisseleri ve rakipler için `veri/revizyon.csv`'ye; içeriden işlemler (yönetici alış/satış); değerleme bandı (08 §7-5) ve yeniden dengeleme alarmı.
-6c. Ayın ilk genel kontrolünde: aylık şeytanın avukatı turu, tahmin karnesinin aylık isabet hesabı (09) ve 13 alt sektörün hepsinin yeniden puanlanması (08 §8; portföy dışındakiler dahil, 04 bölüm 1c giriş/çıkış kriterleri). Bilanço sezonu sonrası ilk genel kontrol: Aşama 2 tam yenileme.
-7. Hepsini makro, sektör ve hisse tezlerine karşı yeniden değerlendir (06 karar çerçevesi + 08 karar kuralları: yanıldım kriterleri, sahip çıkma testi, önyargı listesi, en az dört senaryo), tez panosunu, günlüğü ve tahmin karnesini güncelle, gerekiyorsa "ben olsam" önerisi (güven yüzdesiyle).
-7b. Karar karnesi: `python3 portfoy/kod/golge.py` ile gölge portföyleri güncelle (10), vadesi gelen karar kartlarının (1/3/6 ay) sonuç bölümünü doldur; tez olasılıklarını 08 §9'a göre güncelle; büyük karar önerisi varsa önce ajansız hakem katmanları: kriterler, kör ters analiz, karşıt görüşler (08 §10); her öneri için karar kartı aç (kararlar/SABLON.md).
-8. Gelecek haftanın olayları; yeni bilanço tarihleri için görev gerekiyorsa kur ve kaydet.
-9. Enes'e tek mesaj: dönemin özeti, değişen tezler, öneri; çok önemli tweet fikri varsa sonda "Tweet fikri" (06, en fazla 2; ayrıca invest/fikir_havuzu.md).
+2. Fiyatları güncelle (Unusual Whales kapanışları → veri/closes.csv), ölçüler (`kod/evalp.py`), gölge portföyler (`kod/golge.py`), yeniden dengeleme alarmı (son gerçek ağırlık kaydı ve işlem günlüğüyle).
+3. Son 5 günün önemli gelişmeleri: makro veriler, Fed, portföy hisseleri ve rakiplerin haberleri/bilançoları (pay çıkar), yeni kurum notları. Yalnız tezleri etkileyenler.
+4. Tetikleyiciler: "yanıldım/haklıydım" kriterleri (04 §4), sektör giriş/çıkış kriterleri (04 §1c), kredi primi, Brent. Çalışan varsa 06 karar çerçevesi + 08 karar kuralları.
+5. Tez olasılıklarını kanıta göre güncelle (08 §9); vadesi gelen karar kartlarını doldur.
+6. Önümüzdeki 10 günün rakip bilançoları için tek seferlik görev kur ve kaydet.
+7. `DURUM.md`'yi güncelle (özellikle "Son kontrolden bu yana değişenler"), 05 günlüğe kısa kayıt, gerekiyorsa 04 panosu.
+8. Enes'e tek kısa mesaj: ne değişti, tetikleyici var mı, öneri (karar kartıyla), varsa "Tweet fikri" (en fazla 2).
+
+## Derin kontrol listesi (15 günde bir; "Portföy: derin kontrol"; Enes 11.12 16:52)
+
+1. 15 gün sonrası için aynı görevi kur ve `devir.py kaydet` ile kaydet.
+2. Kurumsal raporlar: son 15 günün makro, sektör, portföy hisseleri ve rakipler hakkındaki notları (07 A), isabete göre ağırlıklı.
+3. Konsensüs revizyonları (30/90 gün) portföy hisseleri ve rakipler → `veri/revizyon.csv`. Önce Unusual Whales; Alpha Vantage yalnız eksikler için (günlük 25 istek tweet tarafıyla ortak).
+4. İçeriden işlemler (yönetici alış/satış) ve kurumsal sahiplik değişimi.
+5. Değerleme bandı (08 §7-5): her hisse için pahalı/ucuz fiyat seviyesi.
+6. 13 alt sektörün hepsinin yeniden puanlanması (08 §8; portföy dışındakiler dahil), giriş/çıkış kriterleri (04 §1c).
+7. Şeytanın avukatı turu (08 §7-6) ve tahmin karnesi isabeti (09).
+8. Hepsini 06 + 08 ile tezlere karşı değerlendir; tez panosu, DURUM.md, günlük, karar kartları; gerekiyorsa "ben olsam" önerisi (büyük kararda 08 §10 ajansız hakem).
+9. Bilanço sezonu sonrası ilk derin kontrol: Aşama 2 tam yenileme (sektör hedef ağırlıkları).
+10. Enes'e tek mesaj: özet, sektör sıralamasındaki değişim, en güçlü karşıt argümanlar, öneri, varsa "Tweet fikri".
 
 ## X taraması listesi (10 günde bir, "Portföy: X taraması" görevi; Enes 11.12 16:48 genişletildi)
 
@@ -47,7 +63,8 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 
 | Ad | Zaman (TSİ) | Özel iş |
 |---|---|---|
-| Portföy: genel kontrol | 5 günde bir 12:47 (zincir; ilki 12.12.2026) | Genel kontrol listesi |
+| Portföy: genel kontrol | 5 günde bir 12:47 (zincir; ilki 12.12.2026) | Genel kontrol listesi (hafif) |
+| Portföy: derin kontrol | 15 günde bir 13:17 (zincir; ilki 14.12.2026) | Derin kontrol listesi |
 | Portföy: X taraması | 10 günde bir 15:47 (zincir; ilki 12.12.2026) | X taraması listesi |
 | Portföy: Kasım ÜFE | 15.12.2026 17:15 | Kasım ÜFE (BLS) → enflasyon ve Fed tezi |
 | Portföy: Kasım PCE | 23.12.2026 17:15 | Kasım PCE (BEA) → çekirdek PCE, Fed tezi |
