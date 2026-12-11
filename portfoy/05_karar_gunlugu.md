@@ -24,3 +24,4 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
 - 15:17 · Enes: COHR ve RKLB'ye dokunmadan betayı ve capex bağımlılığını temkinli tarafa yaklaştır; **yeni hisse eklenmez**.
 - 15:23 · **Nihai portföy (Enes):** AMZN 18, AVGO 15, COHR 10, CIEN 10, VRT 10, DELL 10, RKLB 10, SITM 7, ALAB 5, NVT 5. Beta 2,72, yükseliş/β 0,96, düşüş/β 0,74, ayı −%41, %40+ düşüş olasılığı %32 → `04_portfoy_ve_tezler.md`.
 - 15:30 · Enes: her şey kayıt altında olsun, farklı Claude hesaplarından erişilsin, mevcut kurallara dokunulmasın → bu `portfoy/` klasörü açıldı.
+- 15:42 · Enes: klasörün şifresiz olarak herkese açık kontra-gorsel deposuna konmasını onayladı (seçenek 2). İlk kayıt gönderildi.
