@@ -90,9 +90,9 @@
   },
   "seri_balina": {
    "kural": "gunluk 19:00",
-   "sonraki": "2026-12-11T19:00",
+   "sonraki": "2026-12-12T19:00",
    "ne": "SERİ 1 Günün balinası: son işlem gününün en büyük tek opsiyon işlemi (UW get_flow_alerts, prim sırası, ask tarafı ağırlıklı), sade_kart opsiyon kartı. Hafta sonu Cuma verisi; o gün tweetlenmemiş ticker. | Enes 06.12: ÖNCE balina_yon.py etiketi (gunluk-isler 5.18), yayından SONRA balina_yon.py takip (5.19).",
-   "son": "2026-12-10T19:06"
+   "son": "2026-12-11T19:07"
   },
   "seri_kavram": {
    "kural": "haftaici 21:00",
