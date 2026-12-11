@@ -498,3 +498,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 10.12 | 21:22 | TARIHSEL | QQQ bu yil 10. kez -2.5 ustu dusus gunu sonrasi | logo | 6b1aedecab704ba41572c257 |
 | 10.12 | 21:52 | SONDAKIKA | NVDA yurt dışı bulut şirketlerine çipi satmayıp kiralamayı planlıyor; Huang ifadesi | logo | 6b1af501200229e2e5b35d54 |
 | 10.12 | 22:30 | TEZ | Musk bellek F/K yorumu; MU ve SNDK ucuzluğu; veri merkezi finansman riski | logo | 6b1afdde625585b8a1c91363 |
+| 11.12 | 10:07 | GUNAYDIN | Günaydın; dünkü satış abartılı | yok | 6b1ba144623bb28540523397 |
