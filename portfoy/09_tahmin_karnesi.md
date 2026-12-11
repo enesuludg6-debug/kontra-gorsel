@@ -1,0 +1,16 @@
+# 09 · Tahmin karnesi
+
+Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlenir. Tahminler silinmez, değiştirilmez. Ayda bir isabet (Brier skoru = (olasılık − sonuç)², sonuç 1 ya da 0; düşük iyi) hesaplanır.
+
+| # | Tarih | Tahmin | Olasılık | Kontrol tarihi | Sonuç | Not |
+|---|---|---|---|---|---|---|
+| 1 | 11.12.2026 | Fed 2027'de en fazla 2 artış yapıp durur (üst sınır ≤ %4,75) | %70 | 31.12.2027 | | Baz + boğa |
+| 2 | 11.12.2026 | 27 Ocak 2027 FOMC'de 50 bp artış olmaz | %90 | 27.01.2027 | | |
+| 3 | 11.12.2026 | S&P 500 2027 sonu 7.000-9.000 arasında | %55 | 31.12.2027 | | Baz senaryo bandı |
+| 4 | 11.12.2026 | S&P 500 2027 sonu 5.700'ün altında (ayı) | %10 | 31.12.2027 | | Ayı senaryosunun uç hali |
+| 5 | 11.12.2026 | En az bir büyük hiper ölçekli 2028 için %15 üstü capex büyümesi rehberi verir | %35 | 28.02.2027 | | Boğa tetikleyicisi |
+| 6 | 11.12.2026 | CoreWeave teminatsız tahvil getirisi 2027 ilk yarısında %20'yi aşar | %30 | 30.06.2027 | | Ayı tetikleyicisi |
+| 7 | 11.12.2026 | Kasım çekirdek PCE aylık ≤ %0,2 | %55 | 23.12.2026 | | Kasım çekirdek TÜFE %0,2 |
+| 8 | 11.12.2026 | CIEN mali 2027 1. çeyrek geliri ≥ 1,80 mr $ (rehber 1,85 ± 0,05) | %80 | Mart 2027 | | |
+| 9 | 11.12.2026 | COHR'un işletme nakdi Aralık çeyreğinde pozitife döner | %50 | 03.02.2027 | | Finansman tezi |
+| 10 | 11.12.2026 | Portföy 12 ayda S&P 500'ü geçer | %60 | 11.12.2027 | | Beta 2,72, beklenti +%21 |

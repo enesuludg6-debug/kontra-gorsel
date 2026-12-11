@@ -1,5 +1,7 @@
 # 06 · Güncelleme protokolü
 
+> Her kontrolde ve her öneriden önce `08_karar_kurallari.md` uygulanır (körü körüne inanmama, her ihtimal, fikir değiştirme ve sahip çıkma ölçütleri, önyargı listesi). Ölçülebilir her yeni tahmin `09_tahmin_karnesi.md`'ye yazılır, vadesi gelenlerin sonucu işlenir. Her kontrolde yeniden dengeleme alarmı (ağırlık hedeften >3 puan sapma ya da portföy zirveden −%15) kontrol edilir.
+
 ## Ne zaman bakılır
 
 - **Olay bazlı (zorunlu):** `04_portfoy_ve_tezler.md` bölüm 5'teki her tarih (ÜFE, PCE, TÜFE, FOMC, portföy hisselerinin bilançosu), CoreWeave/HY primi eşikleri, Brent 100 $.

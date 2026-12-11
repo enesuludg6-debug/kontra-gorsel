@@ -7,7 +7,7 @@ Bu klasör `invest/` ve KONTRA kurallarından **ayrıdır**. Oradaki hiçbir dos
 Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey dediğinde:
 
 1. Depoyu klonla ya da güncelle: `git -C /home/claude/kontra-gorsel pull` (yoksa `add_repo` ile `enesuludg6-debug/kontra-gorsel`, push erişimi, sonra klon).
-2. Sırayla oku: bu README → `04_portfoy_ve_tezler.md` → `05_karar_gunlugu.md` (son 20 kayıt) → `06_guncelleme_protokolu.md`.
+2. Sırayla oku: bu README → `04_portfoy_ve_tezler.md` → `05_karar_gunlugu.md` (son 20 kayıt) → `06_guncelleme_protokolu.md` → `08_karar_kurallari.md`.
 3. Ayrıntı gerekirse: `01_asama1_makro.md` (kurum matrisi, Fed, enflasyon, AI finansmanı, senaryolar), `02_asama2_sektor.md` (13 alt sektör, sepet ölçümleri, ağırlık yöntemi), `03_hisse_karnesi.md` (34 hissenin uygunluk puanı, 19 hissenin bileşik karnesi).
 4. Enes'e cevap vermeden önce son kayıttan bu yana olan gelişmeleri (veri, Fed, bilanço, haber) kontrol et.
 
@@ -23,6 +23,8 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 | `06_guncelleme_protokolu.md` | Ne zaman, neye bakılır, nasıl güncellenir (bilgi kaynakları, karar çerçevesi) |
 | `07_izleme_listesi.md` | Kurumlar, sektör rakipleri, X hesapları ve karşıt görüş araması |
 | `gorevler.md` | Zamanlanmış kontroller ve haftalık kontrol listesi |
+| `08_karar_kurallari.md` | Körü körüne inanmama, her ihtimal, fikir değiştirme/sahip çıkma ölçütleri, önyargı listesi, ek takip kuralları |
+| `09_tahmin_karnesi.md` | Ölçülebilir tahminler, olasılıklar ve sonuçlar (isabet takibi) |
 | `komutlar/` | Enes'in portföy komutu (beta şartsız) ve portföy kurma komutu |
 | `veri/` | Fiyatlar (closes.csv), sektör haritası, puanlar, ölçümler, simülasyon sonuçları |
 | `kod/` | Hesap ve simülasyon kodları |
