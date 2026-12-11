@@ -593,3 +593,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 10.12 23:22 HIZLI 23:20 (K): sonraki 23:35. Son dakika yok. Bugün 15.
 - 11.12 01:08 GECE (K): kullanım hakkı bitti (Enes 01:05), 23:35 tarama ve 00:05 nabız gecikti, zincir koptu; yeniden kuruldu: nabız 10:05, hızlı tarama 16:35. Kapanış: QQQ -%3,23 (10. %2,5+ düşüş günü sayımı geçerli), SPY -%2,93; AVGO 322,66 (326 altı, NBIS->AVGO fikri bekler); portföy ~-%5,4; NBIS 90,2 (75,6 sağlam), VRT 170,5 (160 sağlam). Bugün 15 tweet.
 - 10:07 (11.12) AUTO (GUNAYDIN): yok (yok) - kör okur TEMIZ EVET; kapı GEÇTİ Buffer 6b1ba144623bb28540523397. Son 3 duzen: logo, logo, yok.
+- 12:05 (11.12) AUTO (TARIHSEL): g/20261211_1205_cboe_logo.jpg (logo) - Yahoo VIX yıl sonu kapanışları 2006-2026 kendi hesap; kör okur TEMIZ EVET; kapı GEÇTİ; customScheduled 12:05 Buffer 6b1ba230f8a960ad80f3d0e2. Son 3 duzen: logo, yok, logo.
