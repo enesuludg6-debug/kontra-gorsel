@@ -33,4 +33,5 @@ Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nak
 11.12 derin (test): Ana hikâye ayakta ama baskı arttı. Talep tarafının birincil verisi (AVGO rehberi, CIEN birikmiş siparişi) güçlü ve bu hafta yeni bir talep bozulması gelmedi; düşüşü faiz (Ocak artışı ~%76) ve finansman (Nscale'in saha duraklaması, bankaların ayı eşiğine gelmesi) taşıyor. Çatışma "talep sağlam" ile "finansman ve faiz sıkışıyor" arasında; belirleyici değişkenler hiper ölçeklilerin capex rehberleri (27.01-04.02) ve kredi primlerinin neocloud dışına yayılıp yayılmadığı. Ayı %30 → %33; pozisyon değişikliği yok.
 
 ## Son kontrolden bu yana değişenler
+11.12 19:50 (Enes sorusu): Nvidia'nın yurt dışı bölgesel bulutlara sistemleri kendi mülkiyetinde vermesi → DELL ve sunucu tezi 60→57, zayıfladı ama bozulmadı (bozma koşulu: sipariş iptali/marj düşüşü). İşlem yok.
 11.12 derin (test): hedef portföy 1 hafta −%10,5 (SPY −%4,8; oran 2,2, beta 2,72'nin altında), 1 ay −%6,0 (SPY −%6,2). Olasılık: ayı +3, kredi −3, güç/soğutma −3. AVGO ve CIEN analist notları bilançoyla aynı kökten: çifte sayılmadı.

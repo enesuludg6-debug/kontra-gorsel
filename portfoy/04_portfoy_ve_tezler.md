@@ -38,14 +38,14 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 | Sektör: bağlantı çiplerinde kısıt ve fiyatlama gücü sürer | %70 | Destekleniyor | 11.12.2026 | ALAB Q4 rehberi 730-750 mn $; SITM wafer kısıtı 2027 |
 | Sektör: güç ve soğutma darboğazı sürer | %62 | İzlemede | 11.12.2026 derin | Finansmansız neocloud sahaları fiziksel inşaatı erteliyor (Nscale 460 MW) −3; VRT haftada −%17 |
 | Sektör: AI hesaplamada kendi nakdiyle büyüyen kazanır | %75 | Destekleniyor | 11.12.2026 | AVGO yıllık FCF 45,3 mr $ |
-| Sektör: sunucu (AI siparişleri gelire döner) | %60 | İzlemede | 11.12.2026 | DELL siparişleri müşteri finansmanına göre süzüyor |
+| Sektör: sunucu (AI siparişleri gelire döner) | %57 | İzlemede | 11.12.2026 19:50 | Nvidia yurt dışı bölgesel bulutlara sistemleri kendisi verecek (aracı riski); kapsam dar, −3 |
 | Sektör: platformlar düşüşte dengeleyici | %70 | Destekleniyor | 11.12.2026 | 6 Ekim'den beri sepet −%12,6 |
 | AMZN | %70 | Destekleniyor | 11.12.2026 | AWS +%39, birikmiş gelir 578 mr $ |
 | AVGO | %75 | Destekleniyor | 11.12.2026 | AI yarı iletken geliri 22,3 mr $ (+%245) |
 | CIEN | %75 | Destekleniyor | 11.12.2026 | 10.12 bilançosu, birikmiş sipariş 10,9 mr $ |
 | COHR | %55 | İzlemede | 11.12.2026 | İşletme nakdi −92,7 mn $; sipariş takvimi 2027 sonuna dolu |
 | VRT | %65 | Destekleniyor | 11.12.2026 | Organik sipariş +%100 üstü |
-| DELL | %60 | Destekleniyor | 11.12.2026 | AI birikmiş siparişi 132,3 mr $ |
+| DELL | %57 | Zayıfladı (bozulmadı) | 11.12.2026 19:50 | Nvidia mülkiyet modeli yalnız yurt dışı bölgesel bulutlar ve Vera Rubin'den itibaren; 132,3 mr $ birikmiş siparişin bu segmentteki payı bilinmiyor (25.02 bilançoda sorulacak) |
 | SITM | %60 | Destekleniyor | 11.12.2026 | Veri merkezi geliri +%202; 2031 vadeli tahvil |
 | ALAB | %70 | Destekleniyor | 11.12.2026 | 12 ay gelir +%115, borçsuz |
 | NVT | %65 | Destekleniyor | 11.12.2026 | Satış +%44, organik sipariş düşük çift hane |
