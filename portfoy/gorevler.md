@@ -20,6 +20,7 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 6b. Konsensüs revizyonları (30/90 gün) portföy hisseleri ve rakipler için `veri/revizyon.csv`'ye; içeriden işlemler (yönetici alış/satış); değerleme bandı (08 §7-5) ve yeniden dengeleme alarmı.
 6c. Ayın ilk genel kontrolünde: aylık şeytanın avukatı turu, tahmin karnesinin aylık isabet hesabı (09) ve 13 alt sektörün hepsinin yeniden puanlanması (08 §8; portföy dışındakiler dahil, 04 bölüm 1c giriş/çıkış kriterleri). Bilanço sezonu sonrası ilk genel kontrol: Aşama 2 tam yenileme.
 7. Hepsini makro, sektör ve hisse tezlerine karşı yeniden değerlendir (06 karar çerçevesi + 08 karar kuralları: yanıldım kriterleri, sahip çıkma testi, önyargı listesi, en az dört senaryo), tez panosunu, günlüğü ve tahmin karnesini güncelle, gerekiyorsa "ben olsam" önerisi (güven yüzdesiyle).
+7b. Karar karnesi: `python3 portfoy/kod/golge.py` ile gölge portföyleri güncelle (10), vadesi gelen karar kartlarının (1/3/6 ay) sonuç bölümünü doldur; tez olasılıklarını 08 §9'a göre güncelle; büyük karar önerisi varsa önce ajansız hakem katmanları: kriterler, kör ters analiz, karşıt görüşler (08 §10); her öneri için karar kartı aç (kararlar/SABLON.md).
 8. Gelecek haftanın olayları; yeni bilanço tarihleri için görev gerekiyorsa kur ve kaydet.
 9. Enes'e tek mesaj: dönemin özeti, değişen tezler, öneri.
 
@@ -45,6 +46,7 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 | Portföy: NVT, ALAB, VRT | 11.02.2027 09:35 | Elektrik/soğutma siparişleri; ALAB rehberi |
 | Portföy: DELL | 26.02.2027 09:35 | AI siparişleri, birikmiş sipariş, müşteri finansmanı |
 | Portföy: CRDO ve AVGO | 04.03.2027 09:35 | Bağlantı ve özel çip; AVGO 2027 AI gelir hedefi |
+| Portföy: çeyreklik inceleme | 08.03.2027 10:35, sonra her 3 ayda bir (zincir) | 08 §11: en iyi/en kötü 3 karar, dersler (11), karne ve eşik ayarı (10), Aşama 2 tam yenileme |
 | Portföy: 13F dosyaları | 17.02.2027 10:35 | 4. çeyrek 13F: büyük fonların portföy hisselerimizde ve rakiplerde pozisyon değişiklikleri |
 
 Bilanço tarihlerinin çoğu tahmini. Görev çalıştığında bilanço henüz açıklanmamışsa, gerçek tarihin ertesi sabahına yeniden kurulur ve kaydedilir. Yeni portföy hissesi eklenirse bilanço görevi de bu tabloya ve sisteme eklenir.

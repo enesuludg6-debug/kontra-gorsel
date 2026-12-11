@@ -27,19 +27,29 @@ Güncel tercihler (veriyle değişebilir, bkz. README):
 
 ## 1b. Tez durum panosu
 
-Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfladı / Bozuldu.
+Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfladı / Bozuldu. Olasılık 08 §9'a göre güncellenir; eşikler: ≥%80 artır, %50-80 tut, <%50 azalt, <%30 çık.
 
-| Tez | Durum | Son kontrol | Son kanıt |
-|---|---|---|---|
-| Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır), baz %50 · boğa %20 · ayı %30 | Destekleniyor | 11.12.2026 | Kasım çekirdek TÜFE %0,2; Fed 9.12'de %4,00-4,25 |
-| Makro: Fed 1-2 artışla durur | Destekleniyor | 11.12.2026 | SEP 2027 medyan %4,6; istihdam −6 bin |
-| Makro: kredi stresi neocloud ile sınırlı | İzlemede | 11.12.2026 | CoreWeave teminatsız +557 bp; hiper ölçekliler +15 bp |
-| Sektör: optik darboğaz | Destekleniyor | 11.12.2026 | CIEN birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ |
-| Sektör: güç ve soğutma darboğazı | İzlemede | 11.12.2026 | Siparişler güçlü, ama veri merkezi izin siyaseti ve VRT'nin sipariş verisini kesmesi |
-| Sektör: bağlantı çipleri | Destekleniyor | 11.12.2026 | ALAB Q4 rehberi 730-750 mn $; SITM wafer kısıtı 2027 |
-| Sektör: sunucu | İzlemede | 11.12.2026 | DELL siparişleri müşteri finansmanına göre süzüyor |
-| Sektör: platform (düşüş dengeleyicisi) | Destekleniyor | 11.12.2026 | 6 Ekim'den beri sepet −%12,6 |
-| Her hisse | Destekleniyor (COHR: İzlemede, nakit akışı) | 11.12.2026 | Bölüm 4 |
+| Tez | Olasılık | Durum | Son kontrol | Son kanıt |
+|---|---|---|---|---|
+| Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır) — baz %50 · boğa %20 · ayı %30 | %50 (baz) | Destekleniyor | 11.12.2026 | Kasım çekirdek TÜFE %0,2; Fed 9.12'de %4,00-4,25 |
+| Makro: Fed 1-2 artışla durur | %70 | Destekleniyor | 11.12.2026 | SEP 2027 medyan %4,6; istihdam −6 bin |
+| Makro: kredi stresi neocloud ile sınırlı kalır | %65 | İzlemede | 11.12.2026 | CoreWeave teminatsız +557 bp; hiper ölçekliler +15 bp |
+| Sektör: optik darboğaz 2027 boyunca sürer | %75 | Destekleniyor | 11.12.2026 | CIEN birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ |
+| Sektör: bağlantı çiplerinde kısıt ve fiyatlama gücü sürer | %70 | Destekleniyor | 11.12.2026 | ALAB Q4 rehberi 730-750 mn $; SITM wafer kısıtı 2027 |
+| Sektör: güç ve soğutma darboğazı sürer | %65 | İzlemede | 11.12.2026 | Siparişler güçlü; izin siyaseti, VRT sipariş verisini kesti |
+| Sektör: AI hesaplamada kendi nakdiyle büyüyen kazanır | %75 | Destekleniyor | 11.12.2026 | AVGO yıllık FCF 45,3 mr $ |
+| Sektör: sunucu (AI siparişleri gelire döner) | %60 | İzlemede | 11.12.2026 | DELL siparişleri müşteri finansmanına göre süzüyor |
+| Sektör: platformlar düşüşte dengeleyici | %70 | Destekleniyor | 11.12.2026 | 6 Ekim'den beri sepet −%12,6 |
+| AMZN | %70 | Destekleniyor | 11.12.2026 | AWS +%39, birikmiş gelir 578 mr $ |
+| AVGO | %75 | Destekleniyor | 11.12.2026 | AI yarı iletken geliri 22,3 mr $ (+%245) |
+| CIEN | %75 | Destekleniyor | 11.12.2026 | 10.12 bilançosu, birikmiş sipariş 10,9 mr $ |
+| COHR | %55 | İzlemede | 11.12.2026 | İşletme nakdi −92,7 mn $; sipariş takvimi 2027 sonuna dolu |
+| VRT | %65 | Destekleniyor | 11.12.2026 | Organik sipariş +%100 üstü |
+| DELL | %60 | Destekleniyor | 11.12.2026 | AI birikmiş siparişi 132,3 mr $ |
+| SITM | %60 | Destekleniyor | 11.12.2026 | Veri merkezi geliri +%202; 2031 vadeli tahvil |
+| ALAB | %70 | Destekleniyor | 11.12.2026 | 12 ay gelir +%115, borçsuz |
+| NVT | %65 | Destekleniyor | 11.12.2026 | Satış +%44, organik sipariş düşük çift hane |
+| RKLB (Enes'in tezi) | %50 | İzlemede | 11.12.2026 | Eşikte; Enes'in bilinçli tercihi (K-002), karnede izleniyor |
 
 ## 1c. Sektör giriş ve çıkış kriterleri (08 §8; aylık yeniden bakılır)
 

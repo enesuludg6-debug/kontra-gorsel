@@ -74,3 +74,31 @@ Sahip çıkarken de karşı görüşün en güçlü hali yazılır ve neden redd
 4. **Önceden yazılmış giriş ve çıkış kriterleri:** Her sektör için `04_portfoy_ve_tezler.md` bölüm 1c'de "portföyden çıkma" ya da "portföye geri girme" kriteri vardır. Kriter gerçekleşince sektör değerlendirmesi beklemeden yapılır.
 5. **Rotasyon sinyalleri (erken uyarı):** Bir sektörde betaya göre göreceli güç dönerse, kâr tahmini revizyonları yön değiştirirse, kalabalık boşalırsa ya da makro senaryo değişirse (ör. Fed indirimine geçiş, capex rehberi değişimi) bu sinyaller tek başına karar değil ama o sektörün öne alınıp incelenmesi için yeterli sebeptir.
 6. **Değişim hızı:** Sektör ağırlığı ayda en fazla 5 puan değişir; yalnız çıkış ya da giriş kriteri gerçekleştiğinde daha hızlı hareket önerilir. Yeni bir sektöre girişte önce hisse analizi (Aşama 3 yöntemi) yapılır.
+
+## 9. Olasılıkla güncelleme (Enes 11.12 16:42)
+
+1. Her tezin bir olasılığı vardır (04 bölüm 1b "Olasılık" sütunu). Yeni her kanıt şu ölçekle tartılır ve olasılık güncellenir:
+   - **Zayıf kanıt** (tek kaynak, dolaylı, kısa vadeli): ±3 puan
+   - **Orta kanıt** (iki kaynak ya da şirket verisi): ±7 puan
+   - **Güçlü kanıt** (şirketin rehberi/sipariş verisi, birden çok bağımsız birincil kaynak, "yanıldım" ya da "haklıydım" kriterine yakın): ±15 puan
+   - Aynı yöndeki ardışık kanıtlar toplanır; tek bir haber olasılığı 15 puandan fazla değiştiremez, yalnız önceden yazılmış kriter gerçekleşirse doğrudan karar verilir.
+2. **Aksiyon eşikleri:** olasılık ≥ %80 → ağırlık artırılabilir; %50-80 → tut; < %50 → ağırlık azaltma önerisi (bir seferde ≤ 5 puan); < %30 → çıkış önerisi. Eşikler 10_karar_karnesi.md'deki çeyreklik ayarla değişebilir.
+3. Her güncelleme günlüğe "tez, eski %, kanıt (zayıf/orta/güçlü, +/−), yeni %" biçiminde yazılır.
+
+## 10. Bağımsız hakem (ajansız; Enes 11.12 16:44: ajan kullanım hakkını çok yer)
+
+Varsayılan olarak ayrı ajan çalıştırılmaz. Bağımsız bakışın yerine şu dört katman kullanılır:
+
+1. **Önceden yazılmış kriterler hakemdir.** Karar önce kart ve 04'teki "yanıldım/haklıydım" kriterleri ile olasılık eşiklerine göre mekanik olarak verilir; gerekçe sonradan yazılır. Kriter ile yorum çelişirse kriter kazanır, çelişki ayrıca yazılır.
+2. **Kör ters analiz (aynı sohbette, ek maliyet yok).** Büyük karar önerisinden önce: 04, kararlar/ ve günlükteki gerekçemiz okunmadan, yalnız ham veriyle (fiyat, bilanço, rehber, makro veri) önce tersi savunulur: "Bu hisseyi/sektörü bugün sıfırdan almaz mıydım?" ya da "Bugün sıfırdan bakan biri bunu satar mıydı?" Sonra gerekçemizle kıyaslanır; ayrışma karta yazılır.
+3. **Dış bağımsız görüşler.** Kurumsal raporlar ve X taramasındaki karşıt görüşler bedava hakemdir: büyük kararda en güçlü iki karşıt görüş karta adıyla yazılır ve neden reddedildiği/kabul edildiği rakamla gösterilir.
+4. **Enes son hakem.** Büyük karar önerisi Enes'e ayrışmalarla birlikte (kriter ne diyor, ters analiz ne diyor, karşıt görüşler ne diyor) gider.
+
+**Büyük karar:** bir hissede ya da sektörde ≥ 10 puan değişiklik, hisse veya sektör çıkışı/girişi, bir senaryo olasılığında ≥ 10 puan değişiklik.
+
+**Ajan yalnız çok seyrek:** çeyrekte en fazla 1 kez ve yalnız portföyün ≥ %15'ini değiştiren bir kararda ya da Enes açıkça "hakem çalıştır" derse. O durumda tek bir ajan, gerekçemizi görmeden yalnız ham veriyle karar verir.
+
+## 11. Geriye dönük inceleme ve Enes'in kararları
+
+1. **Çeyreklik inceleme** (her bilanço sezonundan sonra, görev: "Portföy: çeyreklik inceleme"): en iyi ve en kötü 3 karar incelenir. Süreç mi doğruydu yoksa sonuç şans mıydı? Dersler `11_dersler.md`'ye yazılır, gerekiyorsa kurallar güncellenir. Karar karnesine göre eşik ayarı (10) yapılır.
+2. **Enes'in kararları:** Enes bir öneriyi reddettiğinde ya da kendi kararını verdiğinde ayrı bir karar kartı açılır (gerekçesiyle) ve Claude'un önerisi gölge portföy olarak izlenir. Karnede "Enes ile Claude" isabeti ayrı tutulur; Enes'in haklı çıktığı türden durumlar `11_dersler.md`'ye işlenir ve sonraki önerilerde dikkate alınır.

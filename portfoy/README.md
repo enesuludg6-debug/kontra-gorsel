@@ -25,6 +25,9 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 | `gorevler.md` | Zamanlanmış kontroller: genel kontrol (5 günde bir), X taraması (10 günde bir), veri ve bilanço görevleri |
 | `08_karar_kurallari.md` | Körü körüne inanmama, her ihtimal, fikir değiştirme/sahip çıkma ölçütleri, önyargı listesi, ek takip kuralları |
 | `09_tahmin_karnesi.md` | Ölçülebilir tahminler, olasılıklar ve sonuçlar (isabet takibi) |
+| `10_karar_karnesi.md` | Karar karnesi, gölge portföyler, eşik ayarı |
+| `11_dersler.md` | Çeyreklik incelemelerden çıkan dersler |
+| `kararlar/` | Karar kartları (şablon + her karar) |
 | `komutlar/` | Enes'in portföy komutu (beta şartsız) ve portföy kurma komutu |
 | `veri/` | Fiyatlar (closes.csv), sektör haritası, puanlar, ölçümler, simülasyon sonuçları |
 | `kod/` | Hesap ve simülasyon kodları |

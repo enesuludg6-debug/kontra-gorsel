@@ -1,0 +1,88 @@
+{
+ "baslangic": "2026-12-10",
+ "portfoyler": {
+  "gercek_hedef": {
+   "AMZN": 18,
+   "AVGO": 15,
+   "COHR": 10,
+   "CIEN": 10,
+   "VRT": 10,
+   "DELL": 10,
+   "RKLB": 10,
+   "SITM": 7,
+   "ALAB": 5,
+   "NVT": 5
+  },
+  "enes_ilk_hali": {
+   "AMZN": 15,
+   "AVGO": 15,
+   "COHR": 10,
+   "CIEN": 10,
+   "VRT": 10,
+   "DELL": 10,
+   "RKLB": 10,
+   "SITM": 10,
+   "ALAB": 5,
+   "NVT": 5
+  },
+  "claude_b_onerisi": {
+   "ALAB": 13,
+   "CRDO": 7,
+   "COHR": 4,
+   "CIEN": 16,
+   "VRT": 12.5,
+   "NVT": 5.5,
+   "AVGO": 16,
+   "DELL": 10.5,
+   "CLS": 4.5,
+   "AMZN": 6,
+   "META": 5
+  },
+  "enes_rklb_cohr_vs_claude": {
+   "AMZN": 23,
+   "AVGO": 15,
+   "COHR": 4,
+   "CIEN": 16,
+   "VRT": 10,
+   "DELL": 10,
+   "RKLB": 5,
+   "SITM": 7,
+   "ALAB": 5,
+   "NVT": 5,
+   "_not": "gercek_hedef'ten tek fark: RKLB 10->5 ve COHR 10->4 (Claude önerisi); boşalan 5 puan AMZN'a, 6 puan CIEN'e (optik %20 korunur)"
+  },
+  "esit_hedef": {
+   "ALAB": 5,
+   "CRDO": 5,
+   "SITM": 5,
+   "SMTC": 5,
+   "COHR": 10,
+   "CIEN": 10,
+   "VRT": 3.6,
+   "BE": 3.6,
+   "FPS": 3.6,
+   "VICR": 3.6,
+   "NVT": 3.6,
+   "AVGO": 12,
+   "CBRS": 4,
+   "DELL": 5,
+   "CLS": 5,
+   "PENG": 5,
+   "AMZN": 3.667,
+   "META": 3.667,
+   "MELI": 3.666
+  },
+  "eski_portfoy": {
+   "CBRS": 14.286,
+   "RKLB": 14.286,
+   "VRT": 14.286,
+   "DOCN": 14.286,
+   "BE": 14.286,
+   "COHR": 14.285,
+   "SITM": 14.285
+  },
+  "SPY": {
+   "SPY": 100
+  }
+ }
+}
