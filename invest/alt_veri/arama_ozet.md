@@ -1406,3 +1406,4 @@ ikinci derece: talkmarkets.com
 ## 11.12 18:15 X-GORUS $NVDA
 - iyimser: Karp (PLTR): NVDA'nın yeri doldurulamaz (@StockSavvyShay, @wallstengine); StoneX hedef 270->200 ama Al korundu (@DeItaone); @Mr_Derivatives çift dip arıyor
 - kötümser: @KobeissiLetter (06.10 zirvesinden -%49, 66 günde 2,9 trilyon $ kayıp); Kongre soruşturmayı Trump yönetimine genişletti (@DeItaone)
+## 11.12 18:30 TARIHSEL NVDA: Yahoo günlük 2000-2026 kendi hesap; zirveden -%45 olayları 2000-03, 2000-11, 2001-09, 2002-04, 2008-02, 2018-11, 2022-05; 1 yıl sonra 69, 205, -67, -65, -64, 46, 70 (ortanca 46); 3 ay ortanca 9.
