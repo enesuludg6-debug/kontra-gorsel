@@ -1412,3 +1412,7 @@ ikinci derece: talkmarkets.com
 - J.P. Morgan notu (@pequityresearch 74 bin, 2131403643840569589): 2027 toplam YZ yatırımı ~1,4 trilyon $ (2026: 753 Mr $); 757 Mr $ GPU+ASIC, 612 Mr $ veri merkezi; veri merkezi harcaması 37 GW'a denk, çoğu 2028-29 teslimatı.
 - kötümser: Bloomberg Intelligence neocloud capex 2027-30 tahminini %40,6 indirdi (@DanaOwenDO, 43 takipçi, doğrulanmadı, kullanılmadı); Nscale finansman sorunu
 - iyimser: JPM; ERCOT 234/252 onay
+
+## 11.12 19:25 X-GORUS PETROL-FAIZ
+- WTI vadeli 76,92 $ (-%6,1), 07.08'den beri en düşük (@KobeissiLetter 77 altı; @wallstengine: İran savaşında gerilim azalması umudu, ABD Temsilciler Meclisi oylaması, Netanyahu görevden alındı). 10 yıllık ABD faizi %4,86 (-%1,3). (Yahoo 19:20)
+- iyimser: @Venu_7_ (izlediği makro grafiklerden ikisi doğru yöne dönüyor); kötümser: Fed ocak artırım olasılığı Kalshi %70 (FED-YON 11.12)
