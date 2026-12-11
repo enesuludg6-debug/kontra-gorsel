@@ -3,9 +3,9 @@
  "isler": {
   "sabah_dortlu": {
    "kural": "gunluk 10:00",
-   "sonraki": "2026-12-11T10:00",
+   "sonraki": "2026-12-12T10:00",
    "ne": "ÖNCE `python3 invest/brif/sabah.py [--korku X] [--kripto Y]` (Enes 05.12). 10:05 günaydın (görselsiz) hemen; 10:30 olaylar (gorsel_olaylar.py), 10:40 korku-açgözlülük, 10:50 VIX Buffer customScheduled | HAFTA SONU (Enes 05.12): 10:40 korku endeksi yerine haftalık değişim, 10:50 VIX yerine kripto korku-açgözlülük endeksi (gunluk-isler 5.1).",
-   "son": "2026-12-10T10:07"
+   "son": "2026-12-11T10:12"
   },
   "vadeli": {
    "kural": "haftaici 12:00",
@@ -279,9 +279,9 @@
   },
   "gunluk_karne": {
    "kural": "gunluk 09:45",
-   "sonraki": "2026-12-11T09:45",
+   "sonraki": "2026-12-12T09:45",
    "ne": "GÜNLÜK KARNE (Enes 09.12 12:59): `python3 invest/ogren.py topla 2` (tazele) sonra `python3 invest/gunluk_karne.py karne`; Enes'e TEK SendUserMessage: en iyi 3 / en kötü 3 (oran + bir cümle neden: tür, saat, görsel, açılış) + bugün neyi değiştiriyorum (1 satır). Tweet yok. DONGU tek satır.",
-   "son": "2026-12-10T10:07"
+   "son": "2026-12-11T10:12"
   },
   "ses_olcum": {
    "kural": "haftalik 0 10:15",
