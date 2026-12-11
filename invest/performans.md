@@ -500,3 +500,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 10.12 | 22:30 | TEZ | Musk bellek F/K yorumu; MU ve SNDK ucuzluğu; veri merkezi finansman riski | logo | 6b1afdde625585b8a1c91363 |
 | 11.12 | 10:07 | GUNAYDIN | Günaydın; dünkü satış abartılı | yok | 6b1ba144623bb28540523397 |
 | 11.12 | 12:05 | TARIHSEL | VIX 26;23; 2008'den beri en yüksek yıl sonu kapanışı adayı; 2018 sonrası QQQ +%39 | logo | 6b1ba230f8a960ad80f3d0e2 |
+| 11.12 | 14:09 | HABER | Jefferies NET Al; hedef 500; 430 call 3;9 Mn; düşüş yönetim kaynaklı | logo | 6b1bd9d3baead1aa1bfea507 |

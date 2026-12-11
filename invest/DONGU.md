@@ -598,3 +598,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11.12 11:08 NABIZ 11:05 (K): sonraki 12:05. icerik_11 ATLANDI (deney; 12:05 VIX zaten planlı). Tarama: puan 12+ konu yok. Bugün 2 (1 planlı).
 - 11.12 12:25 NABIZ 12:05 (K): sonraki 13:05. VIX 12:05 gitti (planlı). ERCOT denetimi (252'nin 234'ü onaylı, 180 GW) taslağı 5 turda kapı ve kör okuru birlikte geçemedi (kısa cümle/bağlaç istekleri ile okur işaretleri çelişti); kredi için bırakıldı, taslak/20261211_ercot.txt, Enes'e verildi. vadeli ATLANDI (deney). Bugün 2.
 - 11.12 13:08 NABIZ 13:05 (K): sonraki 14:05. icerik_13 ATLANDI (deney, kredi). Tarama: yeni güçlü konu yok. Bugün 2.
+- 14:09 (11.12) AUTO (HABER): g/20261211_1410_net_logo.jpg (logo) - analist notu + opsiyon akışı; kör okur SILINDI EVET; kapı GEÇTİ Buffer 6b1bd9d3baead1aa1bfea507. Son 3 duzen: yok, logo, logo.
