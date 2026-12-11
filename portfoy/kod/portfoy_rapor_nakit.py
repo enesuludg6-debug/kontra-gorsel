@@ -26,7 +26,7 @@ for t, v in W: T[B[t][1]] = T.get(B[t][1], 0) + v
 T = sorted(T.items(), key=lambda x: -x[1]) + [("Nakit", nw)]
 R = ["#DDE3EA", "#C3CCD7", "#A9B6C6", "#8F9FB4", "#7C8DA3", "#667890", "#566981", "#2A3646"]
 sat = "".join(f'<tr><td class=t>{t}<td class=a>{B[t][0]}<td class=m>{B[t][1]}<td class=w>{tr(v)}' for t, v in sorted(W, key=lambda x: -x[1]))
-sat += f'<tr class=nk><td class=t>Nakit<td class=a>$ ve ₺<td class=m>${para(d["nakit_usd"])} + ₺{para(d["nakit_tl_usd"] * d["kur"])}<td class=w>{tr(nw)}'
+sat += f'<tr class=nk><td class=t>Nakit<td class=a>Dolar ve TL<td class=m>Bekleyen<td class=w>{tr(nw)}'  # Enes 11.12 18:15: görselde para tutarı YOK, yalnız yüzde
 band = "".join(f'<i style="flex:{v};background:{c}"></i>' for (_, v), c in zip(T, R))
 lej = "".join(f'<div><b><i style="background:{c}"></i>{tr(v, 1)}</b><span>{k}</span></div>' for (k, v), c in zip(T, R))
 b = d["buyuk"]

@@ -77,4 +77,4 @@ git -c push.negotiate=true push -q origin main
 
 Push öncesi `git pull --rebase` (başka hesaplar da aynı depoya yazıyor). Yalnızca `portfoy/` klasörü eklenir.
 
-- Portföy görseli (Enes 11.12 18:12): aynı fon raporu tasarımı, nakit satırıyla: `python3 portfoy/kod/portfoy_rapor_nakit.py veri.json cikti.png` (endeks rakamları Unusual Whales SPY/QQQ'dan elle; Yahoo erişimi gerekmez). Nakit ($ + ₺) her görselde ayrı satır ve dağılımda yer alır. Görsel yalnız Enes'e gider.
+- Portföy görseli (Enes 11.12 18:12): aynı fon raporu tasarımı, nakit satırıyla: `python3 portfoy/kod/portfoy_rapor_nakit.py veri.json cikti.png` (endeks rakamları Unusual Whales SPY/QQQ'dan elle; Yahoo erişimi gerekmez). Nakit her görselde ayrı satır ve dağılımda yer alır. Görselde hiçbir para tutarı yazılmaz, yalnız yüzdeler (Enes 11.12 18:15). Görsel yalnız Enes'e gider.
