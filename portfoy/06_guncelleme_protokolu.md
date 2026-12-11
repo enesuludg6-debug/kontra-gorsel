@@ -20,6 +20,19 @@ Enes portföy görseli hazırlatmak için ekran görüntüsü attığında, gör
 3. **X taraması (10 günde bir, ayrı görev; Enes 11.12 16:15):** Görüşümüze yakın ve karşıt görüşler ayrı ayrı toplanır (07 C). Her biri için dayandığı varsayım → onu test eden veri → karar (Aşama 1'deki çelişki protokolü). X'teki iddia tek başına karar sebebi değildir, birincil kaynakla doğrulanır.
 4. **Her şey yeniden tartılır:** Yeni bilgi makro, sektör ve hisse tezlerinin hepsine karşı değerlendirilir; yalnız ilgili tek tez değil.
 
+## Rakip bilançoları (Enes 11.12 16:48)
+
+1. Bilançolarda yalnız portföy hisselerine bakılmaz. 07 B'deki rakiplerin ve talep göstergelerinin (hiper ölçekliler, TSMC, NVDA, MU vb.) bilançoları da okunur ve **bizim hisselere pay çıkarılır**: talep, fiyatlama, sipariş/birikmiş sipariş, marj, kapasite, müşteri yorumları, rehber. Her rakip bilançosu için tek satır: "<rakip> şunu söyledi → <bizim hisse> için anlamı → tez olasılığı ±".
+2. Her genel kontrolde önümüzdeki 10 günün rakip bilançoları (Unusual Whales `get_upcoming_earnings`) listelenir; tezimizi etkileyecek olanlar için açıklamanın ertesi sabahına tek seferlik "Portföy: rakip bilanço <TICKER>" görevi kurulur ve `devir.py kaydet` ile kaydedilir (aynı adlı varsa kurulmaz). Birkaç rakip aynı güne düşerse tek görevde birleştirilir.
+3. Portföy hissesinin bilanço görevinde, aynı hafta açıklayan rakipler de birlikte değerlendirilir.
+
+## Tweet fikri sunma (Enes 11.12 16:48)
+
+Portföy taramalarında (genel kontrol, X taraması, bilanço görevleri) çok önemli bir tweet fikri görülürse:
+1. `invest/fikir_havuzu.md`'ye o dosyanın biçimiyle bir satır eklenir: kaynak "portföy taraması", kendi cümlemizle fikir, ilgili ticker, durum "yeni".
+2. Enes'e giden mesajın sonuna "Tweet fikri" başlığıyla en fazla 2 fikir: tek cümle konu, neden şimdi, hangi veriyle (2 bağımsız kaynakla doğrulanmış).
+3. Tweet tarafının kuralları aynen geçerlidir: seçim filtresi (yapay zekayı toptan kötüleyen tez yok, Enes'in görüş profili), rakamlar 2 kaynak, metin kopyalanmaz. Portföy görevleri tweet atmaz, taslak yayınlamaz, Buffer'a dokunmaz; yalnız fikir sunar.
+
 ## Karar çerçevesi: veri tezi destekliyor mu?
 
 Her yeni veri (makro veri, Fed, bilanço, rehber, haber, Enes'in gönderdiği bir şey) için:

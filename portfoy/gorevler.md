@@ -14,7 +14,7 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 
 1. 5 gün sonrası için aynı görevi kur ve `devir.py kaydet` ile kaydet.
 2. Kurumsal raporlar: son haftada çıkan makro, sektör ve hisse notları (07 A), portföy hisselerinin ve rakiplerinin analist not/hedef değişiklikleri.
-3. Sektör rakipleri: haftanın bilançoları, rehberleri, sipariş ve capex haberleri (07 B).
+3. Sektör rakipleri: dönemin bilançoları, rehberleri, sipariş ve capex haberleri (07 B); her rakip bilançosundan bizim hisselere pay çıkar (06 "Rakip bilançoları"); önümüzdeki 10 günün rakip bilançoları için tek seferlik görev kur ve kaydet.
 5. Makro: haftanın verileri, Fed konuşmaları, piyasa fiyatlaması, kredi primleri.
 6. Ölçüler: fiyatları güncelle, beta, yükseliş/düşüş ÷ beta, ayı kaybı (`kod/evalp.py`).
 6b. Konsensüs revizyonları (30/90 gün) portföy hisseleri ve rakipler için `veri/revizyon.csv`'ye; içeriden işlemler (yönetici alış/satış); değerleme bandı (08 §7-5) ve yeniden dengeleme alarmı.
@@ -22,7 +22,7 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 7. Hepsini makro, sektör ve hisse tezlerine karşı yeniden değerlendir (06 karar çerçevesi + 08 karar kuralları: yanıldım kriterleri, sahip çıkma testi, önyargı listesi, en az dört senaryo), tez panosunu, günlüğü ve tahmin karnesini güncelle, gerekiyorsa "ben olsam" önerisi (güven yüzdesiyle).
 7b. Karar karnesi: `python3 portfoy/kod/golge.py` ile gölge portföyleri güncelle (10), vadesi gelen karar kartlarının (1/3/6 ay) sonuç bölümünü doldur; tez olasılıklarını 08 §9'a göre güncelle; büyük karar önerisi varsa önce ajansız hakem katmanları: kriterler, kör ters analiz, karşıt görüşler (08 §10); her öneri için karar kartı aç (kararlar/SABLON.md).
 8. Gelecek haftanın olayları; yeni bilanço tarihleri için görev gerekiyorsa kur ve kaydet.
-9. Enes'e tek mesaj: dönemin özeti, değişen tezler, öneri.
+9. Enes'e tek mesaj: dönemin özeti, değişen tezler, öneri; çok önemli tweet fikri varsa sonda "Tweet fikri" (06, en fazla 2; ayrıca invest/fikir_havuzu.md).
 
 ## X taraması listesi (10 günde bir, "Portföy: X taraması" görevi; Enes 11.12 16:48 genişletildi)
 
@@ -41,7 +41,7 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 - Karar: hangi taraf veriyle daha güçlü, hangi tezimizi nasıl etkiliyor (olasılık ±, 08 §9), aksiyon gerekiyor mu.
 - Kayıt: ölçülebilir tahmin içeren önemli görüşler `veri/x_hesap_karnesi.csv`'ye yazılır (hesap, tarih, iddia, vade); vadesi gelince sonucu işlenir.
 
-**Enes'e mesaj:** makro, kurumlar, sektörler, hisseler ve yeni fırsatlar için en güçlü yakın ve en güçlü karşıt görüş; hangisine neden hak verdik; tez olasılıklarında değişiklik; öneri var mı.
+**Enes'e mesaj:** çok önemli tweet fikri varsa sonda "Tweet fikri" (06; ayrıca invest/fikir_havuzu.md). Makro, kurumlar, sektörler, hisseler ve yeni fırsatlar için en güçlü yakın ve en güçlü karşıt görüş; hangisine neden hak verdik; tez olasılıklarında değişiklik; öneri var mı.
 
 ## Görev listesi (11.12.2026'da kuruldu)
 
