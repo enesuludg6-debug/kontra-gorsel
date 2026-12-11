@@ -6,7 +6,8 @@ Son güncelleme: 11.12.2026 17:40 TSİ (derin kontrol, test). Her kontrolün son
 AMZN 18 · AVGO 15 · COHR 10 · CIEN 10 · VRT 10 · DELL 10 · RKLB 10 · SITM 7 · ALAB 5 · NVT 5
 Beta 2,72 · yükseliş/β 0,96 · düşüş/β 0,74 · ayı −%41 · %40+ düşüş olasılığı %32 · uygunluk 33,5/50
 Son gerçek ağırlık kaydı: yok (veri/gercek_agirliklar.csv) · Son işlem kaydı: yok (veri/islem_gunlugu.csv)
-Alım planı: AVGO, CIEN, DELL %40 şimdi; diğerleri %20 şimdi, kalanı 27.01-10.02 bilançolarından sonra.
+Sermaye (11.12 18:06, Enes): toplam ₺113.686 (₺18.424 TL + $1.860,30; kur ~51,21). Enes kararı: %60 (~$1.332) şimdi hedef ağırlıklarla, %40 nakit (₺18.424 + ~$528) bekler. Ayrıntı veri/alim_plani.csv. Gerçekleşen alımlar Enes'in ekran görüntüsüyle islem_gunlugu.csv ve gercek_agirliklar.csv'ye.
+Eski kademeli plan (AVGO/CIEN/DELL %40, diğerleri %20 şimdi) Enes'in %60/%40 kararıyla değişti; kalan %40'ın kullanımı 27.01-10.02 bilançolarından sonra değerlendirilir.
 
 ## Senaryolar
 Baz %48 (S&P ~8.060) · Boğa %19 (~9.450) · Ayı %33 (~5.700) · portföy beklentisi ~+%18 (önce +%21)
