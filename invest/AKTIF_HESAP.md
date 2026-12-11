@@ -4,7 +4,7 @@
 
 KURAL 202 YENİ HESAP/SOHBET: önce invest/YENI_HESAP_KURULUM.md (GitHub, Buffer, Unusual Whales, Apify, Alpha Vantage, twitterapi.io, ağ izinleri, bellek, görevler) kontrol; eksikleri Enes'e tek mesajla, bağlıysa sorma.
 KURAL 196 X OKUMA BAĞLANTISI: yeni sohbet/hesapta bu dosyadan sonra invest/x_api/BAGLANTI.md oku (anahtar dosyası + ağ izni kontrolü, yoksa Enes'e tek satır sor).
-KURAL 203 PORTFÖY (Enes 11.12 15:51): her hesap/sohbet devrinde portföy sistemi de kurulur. portfoy/README.md oku; "Portföy:" adlı görevler alt_veri/zamanli_isler.json'da kayıtlı, devir.py hazirla onları da taşır (ayrıntı portfoy/gorevler.md). Portföy görevlerinde yalnız AKTIF etiketi kontrol edilir, kural 146 oturum kilidi uygulanmaz. Enes portföyle ilgili bir şey sorduğunda önce portfoy/ klasörü okunur.
+KURAL 203 PORTFÖY (Enes 11.12 15:51): her hesap/sohbet devrinde portföy sistemi de kurulur. portfoy/README.md oku; "Portföy:" adlı görevler alt_veri/zamanli_isler.json'da kayıtlı, devir.py hazirla onları da taşır (ayrıntı portfoy/gorevler.md). Portföy görevlerinde yalnız AKTIF etiketi kontrol edilir, kural 146 oturum kilidi uygulanmaz. Enes portföyle ilgili bir şey sorduğunda önce portfoy/ klasörü okunur. Enes portföy görseli için ekran görüntüsü attığında gerçek ağırlıklar portfoy/veri/gercek_agirliklar.csv'ye yazılır ve hedeften sapma kontrol edilir (portfoy/06).
 
 AKTIF: K
 OTURUM: session_01EmZ47kdyk31mbL476ZKH4P

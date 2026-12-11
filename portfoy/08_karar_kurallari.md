@@ -61,7 +61,7 @@ Sahip çıkarken de karşı görüşün en güçlü hali yazılır ve neden redd
 
 1. **Tahmin karnesi** (`09_tahmin_karnesi.md`): Her ölçülebilir tahmin olasılığı, kontrol tarihi ve sonucuyla kaydedilir. Ayda bir isabet (Brier skoru) hesaplanır; sistematik yanılgı varsa olasılıklar ona göre ayarlanır.
 2. **Konsensüs revizyon takibi:** Portföy hisseleri ve rakipler için 2026-2027 kâr tahminlerinin 30 ve 90 günlük değişimi her genel kontrolde kaydedilir (`veri/revizyon.csv`; Alpha Vantage EARNINGS_ESTIMATES, Unusual Whales). Tez bozulmadan önceki en erken uyarılardan biri.
-3. **Yeniden dengeleme alarmı:** Her kontrolde, bir hissenin ağırlığı hedeften 3 puandan fazla saptıysa ya da portföy zirveden %15 düştüyse özel kontrol yapılır ve Enes'e ayrıca bildirilir.
+3. **Yeniden dengeleme alarmı:** Her kontrolde ve Enes'in her portföy ekran görüntüsünde (gerçek ağırlıklar `veri/gercek_agirliklar.csv`), bir hissenin ağırlığı hedeften 3 puandan fazla saptıysa ya da portföy zirveden %15 düştüyse özel kontrol yapılır ve Enes'e ayrıca bildirilir.
 4. **İçeriden işlemler ve 13F:** Her genel kontrolde portföy hisselerinde yönetici satış/alışları; çeyreklik 13F dosyaları (sonraki: Şubat ortası) büyük fonların pozisyon değişiklikleri için okunur.
 5. **Değerleme bandı:** Her hisse için beklenen getirinin %7,5 çıtasının altına düştüğü fiyat (pahalı) ve kötü senaryoda bile çıtayı geçtiği fiyat (ucuz) tutulur. Bant çeyreklik rehber ve tahmin değişikliğiyle güncellenir. İlk hesap ilk genel kontrolde yapılır.
 6. **Aylık şeytanın avukatı:** Her ayın ilk genel kontrolünde portföye karşı en güçlü 5 argüman (değerleme, finansman, kalabalık, makro, veri hatası) kurulur ve her birine veriyle cevap verilir; cevapsız kalan "açık risk" olur.

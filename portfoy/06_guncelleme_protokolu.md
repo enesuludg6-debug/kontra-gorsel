@@ -9,6 +9,10 @@
 - **Aylık:** senaryo olasılıkları ve kurum görüşleri gözden geçirilir; yeni kurum notları `01` dosyasına değil, günlüğe özet olarak eklenir.
 - **Enes istediğinde:** her zaman.
 
+## Gerçek portföy ağırlıkları (Enes 11.12 16:19)
+
+Enes portföy görseli hazırlatmak için ekran görüntüsü attığında, görüntüdeki gerçek hisse ağırlıkları okunur ve `veri/gercek_agirliklar.csv`'ye tarihle yazılır (hisse, gerçek ağırlık, 04'teki hedef ağırlık, sapma). Hedeften 3 puandan fazla sapan hisse ya da hedefte olmayan bir hisse varsa yeniden dengeleme alarmı çalışır: Enes'e görselle birlikte ayrıca kısa not ("ben olsam ...") ve günlüğe kayıt. Alım planı parçaları (04 bölüm 6) nedeniyle beklenen sapmalar ayrıca belirtilir. Zamanlanmış kontroller sapma için önce bu dosyadaki en son kaydı kullanır; kayıt eskiyse fiyat hareketiyle tahmin eder ve bunu belirtir.
+
 ## Bilgi kaynakları (Enes 11.12 16:09) — her kontrolde
 
 1. **Kurumsal raporlar:** Makro görünüm, sektör notları, portföy hisseleri ve aynı sektördeki diğer hisseler hakkındaki notlar, hepsi okunur (liste: `07_izleme_listesi.md` A). Son kontrolden bu yana çıkanlar özetlenir; kurumun 2026 isabetine göre ağırlıklandırılır.
