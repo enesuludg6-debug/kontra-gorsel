@@ -428,3 +428,11 @@
 2026-12-11T09:05:53+00:00	ogren.py	/twitter/user/last_tweets	20	300
 2026-12-11T09:06:05+00:00	-	/twitter/tweet/advanced_search	7	105
 2026-12-11T09:06:06+00:00	-	/twitter/tweet/advanced_search	13	195
+2026-12-11T11:05:52+00:00	tara.py	/twitter/tweet/advanced_search	6	90
+2026-12-11T11:05:52+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-11T11:05:53+00:00	tara.py	/twitter/tweet/advanced_search	1	15
+2026-12-11T11:05:54+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-11T11:05:55+00:00	tara.py	/twitter/tweet/advanced_search	1	15
+2026-12-11T11:05:55+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-11T11:06:08+00:00	-	/twitter/tweet/advanced_search	4	60
+2026-12-11T11:06:10+00:00	-	/twitter/tweet/advanced_search	12	180

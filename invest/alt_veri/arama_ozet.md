@@ -1386,3 +1386,9 @@ ikinci derece: talkmarkets.com
 - iyimser: @FonsieTrader (ERCOT: iptal değil şebeke darboğazı; NBIS gibi neocloud'larda manşet korkusu), @mvcinvesting (Pennsylvania merkezi 2027 rehberini etkilemez)
 - kötümser: @jiahanjimliu (Nscale sorunu finansmandan derin), Bloomberg başlığı
 - en iyi: ERCOT raporu finansmanı hazır projelerin geçtiğini gösteriyor; sınandı: elenen 18 projenin sebebi teminat/sözleşme/arazi (Reuters aktarımı @Orkanomics)
+
+## 11.12 14:10 X-GORUS $NET
+- Jefferies notu Tut'tan Al'a, hedef 315 -> 500 $ (@wallstengine, @AIStockSavvy, @allday_stocks; gerekçe: Workers, YZ rüzgarı, satış verimliliği). Fiyat 330,87 (10.12 kapanış, -%5,4).
+- UW akış 10.12: NET 19.03.2027 430 $ call, 3,94 Mn $, ask tarafı ağırlıklı, 1.524 kontrat, OI 132 (açılış teyidi yok).
+- iyimser: Jefferies, @allday_stocks (%49,6 yükseliş payı); kötümser: @LeaveDelaware (Delaware kurucu oy yapısını ikinci kez engelledi), @Grittoshi / @proofofprice (CEO'nun kripto hesaplarıyla kavgası sonrası düşüş)
+- en iyi: büyüme tezi notla destekleniyor, düşüş yönetim kaynaklı; sınandı: Delaware kararı yönetişim, gelir değil
