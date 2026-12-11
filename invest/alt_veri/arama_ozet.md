@@ -1373,3 +1373,6 @@ ikinci derece: talkmarkets.com
 - sınandı: hisse 96,93, 52 hafta dibi 94,8 (Yahoo 22:29)
 
 - 22:34 Nscale: finansman 1Ç 2027'de kapanır, sonra inşaat yeniden başlar (Yahoo/Bloomberg, stockanalysis.com şirket açıklaması).
+
+## 11.12 10:20 FED-YON
+- Ocak toplantısında 25 bp artırım olasılığı: Kalshi %70 (09.12 kararı sonrası, news.kalshi.com), Polymarket %67 (09.12, UW). Yön: ARTIRIM. Faiz 4,00-4,25. İndirim yok. 11.12 konuşmacılar: Goolsbee 17:40 TSİ, Cook 22:15 TSİ (UW takvim).
