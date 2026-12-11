@@ -607,3 +607,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11.12 16:52 HIZLI 16:50 (K): sonraki 17:20 (17:05 nabız arada). Son dakika yok.
 - 11.12 17:07 NABIZ 17:05 (K): sonraki 18:05. HEMEN NVDA StoneX hedef 270->200 (Al korundu) + Karp yorumu: tweet yok, NVDA son 24 saatte 2 tweet (kiralama, Huang) ve tekrar kapısı riski; 18:05 açılış notunda Enes'e. Bugün 4.
 - 11.12 17:21 HIZLI 17:20 (K): sonraki 17:35. Son dakika yok.
+- 11.12 17:37 HIZLI 17:35 (K): sonraki 17:50. GS genç bankacı alımını YZ nedeniyle %10 kesmeyi düşünüyor (Kobeissi) - kapsam dışı/AI-negatif, tweet yok. Enes'e Nscale 'No scale' yorum yanıtı verildi.
