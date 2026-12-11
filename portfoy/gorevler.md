@@ -10,25 +10,33 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 
 > Kilit: invest/AKTIF_HESAP.md içindeki AKTIF satırı bu mesajdaki HESAP etiketiyle aynı değilse hiçbir şey yapma ve görevi kapat (portföy görevlerinde kural 146 oturum kilidi uygulanmaz). git -C /home/claude/kontra-gorsel pull (depo yoksa add_repo enesuludg6-debug/kontra-gorsel push erişimi ve klon). portfoy/README.md, portfoy/04_portfoy_ve_tezler.md, portfoy/05_karar_gunlugu.md (son kayıtlar) ve portfoy/06_guncelleme_protokolu.md oku. Veriyi birincil kaynaktan doğrula; ilgili makro, sektör ve hisse tezlerini 06'daki karar çerçevesiyle değerlendir (destekliyor / nötr / zayıflatıyor / bozuyor). 04'teki tez durum panosunu ve 05 karar günlüğünü güncelle; değişiklik gerekiyorsa "ben olsam" önerisi yaz ve portfoy/kod/evalp.py ile önce/sonra ölçülerini ver. Yalnız portfoy/ klasörünü commit + push et. Enes'e tek kısa mesaj (SendUserMessage): ne geldi, hangi tez ne oldu, öneri var mı. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 
-## Haftalık kontrol listesi (Cumartesi görevi bunu eksiksiz uygular)
+## Genel kontrol listesi (5 günde bir, "Portföy: genel kontrol" görevi bunu eksiksiz uygular; Enes 11.12 16:15)
 
-1. Bir sonraki Cumartesi görevini kur ve `devir.py kaydet` ile kaydet.
+1. 5 gün sonrası için aynı görevi kur ve `devir.py kaydet` ile kaydet.
 2. Kurumsal raporlar: son haftada çıkan makro, sektör ve hisse notları (07 A), portföy hisselerinin ve rakiplerinin analist not/hedef değişiklikleri.
 3. Sektör rakipleri: haftanın bilançoları, rehberleri, sipariş ve capex haberleri (07 B).
-4. X taraması: yakın görüşler ve karşıt görüşler ayrı ayrı, her portföy hissesi ve sektör için (07 C).
 5. Makro: haftanın verileri, Fed konuşmaları, piyasa fiyatlaması, kredi primleri.
 6. Ölçüler: fiyatları güncelle, beta, yükseliş/düşüş ÷ beta, ayı kaybı (`kod/evalp.py`).
 6b. Konsensüs revizyonları (30/90 gün) portföy hisseleri ve rakipler için `veri/revizyon.csv`'ye; içeriden işlemler (yönetici alış/satış); değerleme bandı (08 §7-5) ve yeniden dengeleme alarmı.
-6c. Ayın ilk Cumartesi: aylık şeytanın avukatı turu, tahmin karnesinin aylık isabet hesabı (09) ve 13 alt sektörün hepsinin yeniden puanlanması (08 §8; portföy dışındakiler dahil, 04 bölüm 1c giriş/çıkış kriterleri). Bilanço sezonu sonrası ilk Cumartesi: Aşama 2 tam yenileme.
+6c. Ayın ilk genel kontrolünde: aylık şeytanın avukatı turu, tahmin karnesinin aylık isabet hesabı (09) ve 13 alt sektörün hepsinin yeniden puanlanması (08 §8; portföy dışındakiler dahil, 04 bölüm 1c giriş/çıkış kriterleri). Bilanço sezonu sonrası ilk genel kontrol: Aşama 2 tam yenileme.
 7. Hepsini makro, sektör ve hisse tezlerine karşı yeniden değerlendir (06 karar çerçevesi + 08 karar kuralları: yanıldım kriterleri, sahip çıkma testi, önyargı listesi, en az dört senaryo), tez panosunu, günlüğü ve tahmin karnesini güncelle, gerekiyorsa "ben olsam" önerisi (güven yüzdesiyle).
 8. Gelecek haftanın olayları; yeni bilanço tarihleri için görev gerekiyorsa kur ve kaydet.
-9. Enes'e tek mesaj: haftanın özeti, değişen tezler, yakın ve karşıt en güçlü görüş, öneri.
+9. Enes'e tek mesaj: dönemin özeti, değişen tezler, öneri.
+
+## X taraması listesi (10 günde bir, "Portföy: X taraması" görevi)
+
+1. 10 gün sonrası için aynı görevi kur ve `devir.py kaydet` ile kaydet.
+2. Her portföy hissesi, sektörü ve makro tezimiz için görüşümüze yakın ve karşıt görüşleri ayrı ayrı topla (07 C).
+3. Her görüş: dayandığı varsayım → test eden veri (birincil kaynak) → karar. X iddiası tek başına karar sebebi değil.
+4. 08 karar kurallarıyla tezlere karşı değerlendir; tez panosu ve günlük.
+5. Enes'e tek mesaj: en güçlü yakın ve en güçlü karşıt görüş, hangi tezi nasıl etkiledi, öneri.
 
 ## Görev listesi (11.12.2026'da kuruldu)
 
 | Ad | Zaman (TSİ) | Özel iş |
 |---|---|---|
-| Portföy: haftalık kontrol | Her Cumartesi 12:47 (zincir) | Önce bir sonraki Cumartesi için aynı görevi kur ve kaydet. Haftanın fiyatları, portföy hisselerinin haberleri ve rehber değişiklikleri; ölçüler (beta, yükseliş/düşüş ÷ beta, ayı kaybı); gelecek haftanın olayları |
+| Portföy: genel kontrol | 5 günde bir 12:47 (zincir; ilki 12.12.2026) | Genel kontrol listesi |
+| Portföy: X taraması | 10 günde bir 15:47 (zincir; ilki 12.12.2026) | X taraması listesi |
 | Portföy: Kasım ÜFE | 15.12.2026 17:15 | Kasım ÜFE (BLS) → enflasyon ve Fed tezi |
 | Portföy: Kasım PCE | 23.12.2026 17:15 | Kasım PCE (BEA) → çekirdek PCE, Fed tezi |
 | Portföy: Aralık TÜFE | 13.01.2027 17:15 | Aralık TÜFE (BLS) → Ocak FOMC olasılığı |

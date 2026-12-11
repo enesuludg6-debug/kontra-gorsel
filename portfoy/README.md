@@ -22,7 +22,7 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 | `05_karar_gunlugu.md` | Tarihli karar kaydı (yalnızca ekleme) |
 | `06_guncelleme_protokolu.md` | Ne zaman, neye bakılır, nasıl güncellenir (bilgi kaynakları, karar çerçevesi) |
 | `07_izleme_listesi.md` | Kurumlar, sektör rakipleri, X hesapları ve karşıt görüş araması |
-| `gorevler.md` | Zamanlanmış kontroller ve haftalık kontrol listesi |
+| `gorevler.md` | Zamanlanmış kontroller: genel kontrol (5 günde bir), X taraması (10 günde bir), veri ve bilanço görevleri |
 | `08_karar_kurallari.md` | Körü körüne inanmama, her ihtimal, fikir değiştirme/sahip çıkma ölçütleri, önyargı listesi, ek takip kuralları |
 | `09_tahmin_karnesi.md` | Ölçülebilir tahminler, olasılıklar ve sonuçlar (isabet takibi) |
 | `komutlar/` | Enes'in portföy komutu (beta şartsız) ve portföy kurma komutu |

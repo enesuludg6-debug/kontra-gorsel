@@ -25,7 +25,7 @@ Her rapor için: ne diyor (tek cümle) → hangi tezimizle ilgili → destekliyo
 
 Rakip bir hisse bizimkinden açıkça daha iyi görünürse (senaryo uygunluk + temel + asimetri) değişim önerisi yapılır; kural: aday mevcut hisseden açıkça daha iyi değilse öneri yok.
 
-## C. X hesapları ve arama
+## C. X hesapları ve arama (10 günde bir)
 
 **Yakın görüş / temel analiz:** StockSavvyShay, aleabitoreddit, Venu_7_, DSAkdag, wallstengine, zephyr_z9 (invest/X_TAKIP.md listesi).
 

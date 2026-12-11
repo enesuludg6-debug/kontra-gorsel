@@ -14,7 +14,7 @@ Eksik olanları TEK MESAJDA, adım adım ve telefondan yapılabilir şekilde Ene
 | 7b | pbs.twimg.com (X'ten logo/görsel indirme, kural 208-5) | `curl -s -o /dev/null -w '%{http_code}' https://pbs.twimg.com/profile_images/1760589222111776768/2v9ecmue_400x400.jpg` 200 mü | Safari'den claude.ai > Ayarlar > Yetenekler > izinli alan adları: `pbs.twimg.com` (her Claude hesabında ayrı). api.twitterapi.io ile AYNI MESAJDA istenir |
 | 8 | Bellek (memory) | profil/tercihler görünüyor mu | Ayarlar > "Sohbetlerden bellek oluştur" açık olsun |
 | 9 | Zamanlanmış görevler | `list_triggers` -> blok zinciri, sonuç takipleri | Ben kurarım (devir.py dogrula), aynı adlı varsa kurmam |
-| 10 | Portföy sistemi (kural 203) | `portfoy/README.md` okundu mu; `list_triggers`'ta "Portföy: haftalık kontrol" ve bekleyen "Portföy:" görevleri var mı | Ben kurarım (devir.py hazirla listesinde gelir; portfoy/gorevler.md), aynı adlı varsa kurmam |
+| 10 | Portföy sistemi (kural 203) | `portfoy/README.md` okundu mu; `list_triggers`'ta "Portföy: genel kontrol", "Portföy: X taraması" ve bekleyen "Portföy:" görevleri var mı | Ben kurarım (devir.py hazirla listesinde gelir; portfoy/gorevler.md), aynı adlı varsa kurmam |
 
 Notlar:
 - İZİNLİ ALAN ADLARI HESABA ÖZELDİR (Enes 04.12 15:49): yeni Claude hesabına geçince api.twitterapi.io, pbs.twimg.com, query1.finance.yahoo.com, raw.githubusercontent.com tek tek test edilir; erişilemeyenlerin HEPSİ Enes'e tek mesajda, liste halinde istenir.

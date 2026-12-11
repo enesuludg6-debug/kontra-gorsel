@@ -5,7 +5,7 @@
 ## Ne zaman bakılır
 
 - **Olay bazlı (zorunlu):** `04_portfoy_ve_tezler.md` bölüm 5'teki her tarih (ÜFE, PCE, TÜFE, FOMC, portföy hisselerinin bilançosu), CoreWeave/HY primi eşikleri, Brent 100 $.
-- **Haftalık (Cumartesi):** portföy ölçüleri yeniden hesaplanır (beta, yükseliş/düşüş ÷ beta, ayı kaybı), son hafta haberleri hisse tezlerine karşı kontrol edilir.
+- **Genel kontrol (5 günde bir) ve X taraması (10 günde bir):** ayrıntı `gorevler.md`.
 - **Aylık:** senaryo olasılıkları ve kurum görüşleri gözden geçirilir; yeni kurum notları `01` dosyasına değil, günlüğe özet olarak eklenir.
 - **Enes istediğinde:** her zaman.
 
@@ -13,7 +13,7 @@
 
 1. **Kurumsal raporlar:** Makro görünüm, sektör notları, portföy hisseleri ve aynı sektördeki diğer hisseler hakkındaki notlar, hepsi okunur (liste: `07_izleme_listesi.md` A). Son kontrolden bu yana çıkanlar özetlenir; kurumun 2026 isabetine göre ağırlıklandırılır.
 2. **Sektör rakipleri:** Yalnız bizim hisseler değil, aynı sektördeki diğer hisselerin bilançoları, rehberleri ve haberleri de tezlere girdi olur (07 B). Bir rakip bizim hisseden açıkça daha iyiyse değişim önerilir.
-3. **X taraması (haftada bir, Cumartesi haftalık kontrolde):** Görüşümüze yakın ve karşıt görüşler ayrı ayrı toplanır (07 C). Her biri için dayandığı varsayım → onu test eden veri → karar (Aşama 1'deki çelişki protokolü). X'teki iddia tek başına karar sebebi değildir, birincil kaynakla doğrulanır.
+3. **X taraması (10 günde bir, ayrı görev; Enes 11.12 16:15):** Görüşümüze yakın ve karşıt görüşler ayrı ayrı toplanır (07 C). Her biri için dayandığı varsayım → onu test eden veri → karar (Aşama 1'deki çelişki protokolü). X'teki iddia tek başına karar sebebi değildir, birincil kaynakla doğrulanır.
 4. **Her şey yeniden tartılır:** Yeni bilgi makro, sektör ve hisse tezlerinin hepsine karşı değerlendirilir; yalnız ilgili tek tez değil.
 
 ## Karar çerçevesi: veri tezi destekliyor mu?
