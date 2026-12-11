@@ -1,4 +1,5 @@
 # NABIZ — saatlik tek görev (KITAP3)
+HAFTA SONU 2 SAAT (Enes 11.12 16:45, X kredisi tasarrufu): Cumartesi ve Pazar nabız 2 saatte bir (10:05, 12:05, 14:05 ...); sabah işleri ve takvim vadesi aynen, kaçan saatin işi sonraki nabızda yapılır. Zincir mesajı buna göre güncellendi.
 Ek kurallar: kitap3/gelistirme.md (G1-G18 + UW U1-U14, Enes 05.12; G4 reddedildi). Her nabız 6. adımdan önce G6 tazelik kontrolünü yapar.
 0. HIZLI KAPANIŞ (Enes 05.12 18:39, kullanım tasarrufu): kilit + `takvim.py vadesi` + `deney.py durum` (DENEY 10-12; 'SOR' derse hızlı kapanışta bile Enes'e sorulur, en fazla 20 kez) + `tara.py 1.5` önce çalışır. Takvim boş VE tarama çıktısında HEMEN/YANIT satırı yok VE puanı 12 ve üstü (ATILDI olmayan) konu yoksa: BASLA, açık işler ve diğer dosyalar OKUNMAZ, DONGU.md'ye tek satır ('HH:MM NABIZ boş: takvim yok, eşik üstü konu yok'), commit + push, kapan. Bu durumda 6-B boş nabız veri tweeti de yapılmaz (en son söz bu). Kuyruk tazeliği (G6) yalnız kuyrukta fiyatlı tweet varsa çalışır.
 1. `cd` repo, `git pull --rebase` (yoksa klonla).
