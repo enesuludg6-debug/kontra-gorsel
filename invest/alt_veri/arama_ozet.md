@@ -1392,3 +1392,8 @@ ikinci derece: talkmarkets.com
 - UW akış 10.12: NET 19.03.2027 430 $ call, 3,94 Mn $, ask tarafı ağırlıklı, 1.524 kontrat, OI 132 (açılış teyidi yok).
 - iyimser: Jefferies, @allday_stocks (%49,6 yükseliş payı); kötümser: @LeaveDelaware (Delaware kurucu oy yapısını ikinci kez engelledi), @Grittoshi / @proofofprice (CEO'nun kripto hesaplarıyla kavgası sonrası düşüş)
 - en iyi: büyüme tezi notla destekleniyor, düşüş yönetim kaynaklı; sınandı: Delaware kararı yönetişim, gelir değil
+
+## 11.12 16:10 X-GORUS NSCALE
+- Nscale açıklaması (Bloomberg; @wallstengine, @MTSmkts, @Newsquawk, @Trade_The_News): Monarch sahasını satma haberleri yanlış; inşaat finansman tamamlanana kadar geçici olarak durdu; 45 Mr $ 6 yıllık Anthropic anlaşması bu sahaya bağlı. Finansmanın nasıl bulunacağına dair ayrıntı yok (@AShmueil).
+- iyimser: @Banana3Stocks (korku abartılı); kötümser: @AShmueil (finansman planı yok)
+- Şubat 2027 finansman son tarihi, kaçarsa Anthropic 45 Mr $ anlaşmayı bitirebilir (FT aktarımı @CaktusJxck 10.12 22:35).
