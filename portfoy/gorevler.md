@@ -19,7 +19,7 @@ Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; me
 5. Makro: haftanın verileri, Fed konuşmaları, piyasa fiyatlaması, kredi primleri.
 6. Ölçüler: fiyatları güncelle, beta, yükseliş/düşüş ÷ beta, ayı kaybı (`kod/evalp.py`).
 6b. Konsensüs revizyonları (30/90 gün) portföy hisseleri ve rakipler için `veri/revizyon.csv`'ye; içeriden işlemler (yönetici alış/satış); değerleme bandı (08 §7-5) ve yeniden dengeleme alarmı.
-6c. Ayın ilk Cumartesi: aylık şeytanın avukatı turu ve tahmin karnesinin aylık isabet hesabı (09).
+6c. Ayın ilk Cumartesi: aylık şeytanın avukatı turu, tahmin karnesinin aylık isabet hesabı (09) ve 13 alt sektörün hepsinin yeniden puanlanması (08 §8; portföy dışındakiler dahil, 04 bölüm 1c giriş/çıkış kriterleri). Bilanço sezonu sonrası ilk Cumartesi: Aşama 2 tam yenileme.
 7. Hepsini makro, sektör ve hisse tezlerine karşı yeniden değerlendir (06 karar çerçevesi + 08 karar kuralları: yanıldım kriterleri, sahip çıkma testi, önyargı listesi, en az dört senaryo), tez panosunu, günlüğü ve tahmin karnesini güncelle, gerekiyorsa "ben olsam" önerisi (güven yüzdesiyle).
 8. Gelecek haftanın olayları; yeni bilanço tarihleri için görev gerekiyorsa kur ve kaydet.
 9. Enes'e tek mesaj: haftanın özeti, değişen tezler, yakın ve karşıt en güçlü görüş, öneri.

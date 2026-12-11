@@ -41,6 +41,24 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 | Sektör: platform (düşüş dengeleyicisi) | Destekleniyor | 11.12.2026 | 6 Ekim'den beri sepet −%12,6 |
 | Her hisse | Destekleniyor (COHR: İzlemede, nakit akışı) | 11.12.2026 | Bölüm 4 |
 
+## 1c. Sektör giriş ve çıkış kriterleri (08 §8; aylık yeniden bakılır)
+
+| Sektör | Durum | Çıkış / küçülme kriteri | Giriş / büyüme kriteri |
+|---|---|---|---|
+| Optik | Portföyde %20 | Hiper ölçekli capex kesintisi; 800G/1.6T fiyat savaşı; CPO ile pay kaybı | Birikmiş siparişin büyümeye devam etmesi, InP kısıtının sürmesi |
+| Bağlantı çipleri | Portföyde %12 | Wafer kısıtının çözülüp fiyat düşmesi; tek müşteri kaybı | Rehberlerin yükselmesi, 1.6T geçişinin hızlanması |
+| Elektrik/soğutma | Portföyde %15 | Fazla kapasite uyarısının siparişlere yansıması; izin siyasetinin yayılması | Sipariş ivmesi, değerlemenin tarihsel ortalamaya inmesi |
+| AI hesaplama | Portföyde %15 | Özel çip siparişlerinde iptal; 2027 AI gelir hedefinin düşmesi | Yeni özel çip müşterileri, FCF artışı |
+| Sunucu | Portföyde %10 | AI sunucu marjında düşüş; müşteri finansmanı kaynaklı iptaller | Marjın toparlanması, finansmanı sağlam müşteri payının artması |
+| Platform | Portföyde %18 | Capex yükselirken serbest nakit akışının derinleşen negatifi | Capex disiplini, FCF'nin pozitife dönmesi |
+| Uzay | Portföyde %10 (Enes'in risk pozisyonu) | Finansman ihtiyacı, takvim kayması | Yapay zeka sepetiyle korelasyonun düşmesi, nakit üretimi |
+| Bellek | Dışarıda | — | DRAM/NAND kontrat fiyatlarının dip yapıp dönmesi, üreticilerin kapasite kesmesi, stokların normale inmesi (döngü dibi) |
+| Yazılım ve siber | Dışarıda | — | Çarpanların normalleşmesi (EV/satış yarıya yakın) ya da büyümenin çarpanı haklı çıkaracak kadar hızlanması; "AI yazılımı yer" korkusunun verilerle çürümesi |
+| Neocloud | Dışarıda | — | Teminatsız kredi primlerinin normale dönmesi, sözleşmeli ve teminatlı finansmanın ana model olması, nakit üretimine geçiş |
+| Yarı iletken ekipman | Dışarıda (ASML tavan %5) | — | Bağlantı çipleriyle korelasyonun düşmesi; 2027-28 arz açığının fiyatlara yansıması |
+| Savunma | Dışarıda (AXON tavan %3) | — | Federal teslimat gecikmesinin çözülmesi; ayı senaryosunun güçlenmesi (çeşitlendirici rolü) |
+| Sağlıkta AI | Dışarıda (TEM tavan %3) | — | Nakit üretimine geçiş, ilişkili taraf gelirinin azalması |
+
 ## 2. Ölçüler (6 Şubat – 10 Aralık 2026, haftalık; kaynak: Unusual Whales, kendi hesap)
 
 | Ölçü | Değer |
