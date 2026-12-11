@@ -1,6 +1,6 @@
 # 06 · Güncelleme protokolü
 
-> Her kontrolde ve her öneriden önce `08_karar_kurallari.md` uygulanır (körü körüne inanmama, her ihtimal, fikir değiştirme ve sahip çıkma ölçütleri, önyargı listesi). Ölçülebilir her yeni tahmin `09_tahmin_karnesi.md`'ye yazılır, vadesi gelenlerin sonucu işlenir. Her öneri için karar kartı açılır (`kararlar/SABLON.md`), alternatifi gölge portföy olarak izlenir (`10_karar_karnesi.md`); tez olasılıkları 08 §9'a göre güncellenir; büyük kararda ajansız bağımsız hakem katmanları (08 §10). Her kontrolde yeniden dengeleme alarmı (ağırlık hedeften >3 puan sapma ya da portföy zirveden −%15) kontrol edilir.
+> Her kontrolde karardan önce büyük resim sentezi yapılır (08 §12: kanıt defteri, çifte sayım, belirleyici değişken, net etki, hüküm). Her kontrolde ve her öneriden önce `08_karar_kurallari.md` uygulanır (körü körüne inanmama, her ihtimal, fikir değiştirme ve sahip çıkma ölçütleri, önyargı listesi). Ölçülebilir her yeni tahmin `09_tahmin_karnesi.md`'ye yazılır, vadesi gelenlerin sonucu işlenir. Her öneri için karar kartı açılır (`kararlar/SABLON.md`), alternatifi gölge portföy olarak izlenir (`10_karar_karnesi.md`); tez olasılıkları 08 §9'a göre güncellenir; büyük kararda ajansız bağımsız hakem katmanları (08 §10). Her kontrolde yeniden dengeleme alarmı (ağırlık hedeften >3 puan sapma ya da portföy zirveden −%15) kontrol edilir.
 
 ## Ne zaman bakılır
 

@@ -102,3 +102,20 @@ Varsayılan olarak ayrı ajan çalıştırılmaz. Bağımsız bakışın yerine 
 
 1. **Çeyreklik inceleme** (her bilanço sezonundan sonra, görev: "Portföy: çeyreklik inceleme"): en iyi ve en kötü 3 karar incelenir. Süreç mi doğruydu yoksa sonuç şans mıydı? Dersler `11_dersler.md`'ye yazılır, gerekiyorsa kurallar güncellenir. Karar karnesine göre eşik ayarı (10) yapılır.
 2. **Enes'in kararları:** Enes bir öneriyi reddettiğinde ya da kendi kararını verdiğinde ayrı bir karar kartı açılır (gerekçesiyle) ve Claude'un önerisi gölge portföy olarak izlenir. Karnede "Enes ile Claude" isabeti ayrı tutulur; Enes'in haklı çıktığı türden durumlar `11_dersler.md`'ye işlenir ve sonraki önerilerde dikkate alınır.
+
+## 12. Büyük resim sentezi: olumlu ve olumsuz kanıtları birleştirip hüküm vermek (Enes 11.12 16:55)
+
+Çok kaynağa bakıldığı için her kontrolde hem olumlu hem olumsuz kanıt çıkar. Karar, kanıtları tek tek değil, büyük resimde birleştirerek verilir. Her kontrolde karardan önce şu adımlar sırayla uygulanır:
+
+1. **Kanıt defteri.** Her kanıt `veri/kanit_defteri.csv`'ye tek satır: tarih, kanıt (kendi cümlemizle), kaynak ve türü, ilgili tez(ler), yön (+/−), güç (zayıf/orta/güçlü, §9), zaman ufku (kısa: <3 ay, orta: 3-12 ay, uzun: >12 ay), sürpriz mi (beklentiye göre), kök kaynak.
+2. **Çifte sayım temizliği.** Aynı olaydan türeyen kanıtlar tek kanıt sayılır (bir bilançoyu yorumlayan 10 X paylaşımı ve 3 kurum notu = 1 kanıt; kök kaynak sütunu bunun için). Sayı değil bağımsız kanıt tartılır.
+3. **Kanıt ağırlığı.** Ağırlık sırası: birincil veri (resmi veri, SEC, şirket rakamı) > şirketin kendi rehberi ve sipariş verisi > görüşme dökümündeki somut söz > isabetli kurumun notu > diğer kurum notları > X ve haber yorumları. Ölçülebilir kanıt anlatıdan, sürpriz beklenenden, tezin merkezine dokunan çevresel olandan ağır basar.
+4. **Tezlere göre topla, sayma.** Kanıtlar tezlere göre gruplanır; her tez için "olumlu kanıtlar, olumsuz kanıtlar, net etki" yazılır. "5 olumlu, 3 olumsuz" bir sonuç değildir; net etki ağırlıklarla bulunur ve olasılık §9'a göre güncellenir.
+5. **Belirleyici değişkeni bul.** Aynı tezde olumlu ve olumsuz kanıt çatışıyorsa, tezin sonucunu asıl belirleyecek tek değişken yazılır (ör. "2028 hiper ölçekli capex rehberi", "COHR'un işletme nakdi", "Ocak FOMC kararı"). Hangi kanıtın bu değişkene doğrudan dokunduğuna bakılır; dokunmayanlar geri plana düşer. Bu değişkeni netleştirecek verinin tarihi takvime eklenir.
+6. **Hiyerarşi ve zincir.** Makro → sektör → hisse sırası korunur. Makrodaki güçlü bir olumsuz (ör. capex kesintisi, kredi kazası) çok sayıda hisse düzeyindeki olumluyu geçersiz kılabilir; tersi de geçerli. Bir kanıtın zincirleme etkisi (ikinci derece) ayrıca yazılır.
+7. **Ne fiyatlanmış?** Kanıt, piyasanın zaten beklediğiyle (konsensüs, fiyat tepkisi, opsiyon fiyatlaması) kıyaslanır. Beklenen bir kötü haber tezi zayıflatmayabilir, beklenmeyen küçük bir haber güçlendirebilir.
+8. **Zaman ufuklarını ayır.** Kısa vadeli olumsuz ile uzun vadeli olumlu aynı anda doğru olabilir; hangisinin bizim karar ufkumuza (12 ay) dokunduğu yazılır.
+9. **Çözülemeyen çatışma.** Kanıtlar gerçekten dengedeyse olasılık zorla bir yöne itilmez: tez "belirsizlik arttı" diye işaretlenir, pozisyon değiştirilmez, belirleyici değişkenin verisi beklenir ve izleme sıklaştırılır.
+10. **Büyük resim hükmü.** Her kontrolün sonunda 3-5 cümlelik hüküm: ana hikâye hâlâ geçerli mi; değiştiyse ne değişti ve hangi kanıt değiştirdi; en büyük olumlu ve en büyük olumsuz; belirleyici değişken ve tarihi. Ardından tablo: tez | olumlu | olumsuz | belirleyici değişken | net | olasılık önce → sonra.
+11. **Tutarlılık kontrolü.** Hüküm portföyle ve DURUM.md'yle karşılaştırılır: hüküm değiştiyse portföy önerisi de değişmeli; değişmiyorsa neden değişmediği yazılır. Kanıtlardan bağımsız bir sonuca (hisle, alışkanlıkla) varılmaz.
+12. **Enes'e mesaj sırası.** Önce büyük resim hükmü, sonra tablo, en son ayrıntılar ve öneri.

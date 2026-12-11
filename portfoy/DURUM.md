@@ -20,11 +20,14 @@ AMZN 70 · AVGO 75 · CIEN 75 · COHR 55 (izlemede) · VRT 65 · DELL 60 · SITM
 Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nakit yakımı · RKLB eşikte · tahmin verisi 44 hafta
 
 ## Bekleyen kararlar / açık işler
-- Değerleme bandı ilk hesabı (ilk derin kontrol)
+- Değerleme bandı ilk hesabı (ilk derin kontrol, 12.12 18:17)
 - K-001, K-002 sonuçları: 11.01 / 11.03 / 11.06.2027
 
 ## Yaklaşan olaylar
 15.12 ÜFE · 17.12 MU (rakip) · 23.12 PCE · 13.01 TÜFE · 26-27.01 FOMC · 27.01 META, CLS · 03.02 COHR, SITM · 04.02 AMZN · 05.02 NVT · 09.02 ALAB · 10.02 VRT · 17.02 13F · 25.02 DELL · 01.03 CRDO · 03.03 AVGO · 08.03 çeyreklik inceleme
+
+## Büyük resim hükmü (son)
+11.12: Ana hikâye kuruldu (baz senaryo: yatırım sürüyor, 2028 yavaşlaması 2027'de fiyatlanır). Belirleyici değişkenler: Ocak FOMC, hiper ölçeklilerin 2028 capex rehberi (27.01-04.02), kredi primleri.
 
 ## Son kontrolden bu yana değişenler
 (ilk kontrol 12.12.2026)

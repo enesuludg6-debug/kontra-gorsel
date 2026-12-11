@@ -22,10 +22,10 @@ Soru: son kontrolden bu yana ne değişti, bir tetikleyici çalıştı mı? Önc
 2. Fiyatları güncelle (Unusual Whales kapanışları → veri/closes.csv), ölçüler (`kod/evalp.py`), gölge portföyler (`kod/golge.py`), yeniden dengeleme alarmı (son gerçek ağırlık kaydı ve işlem günlüğüyle).
 3. Son 5 günün önemli gelişmeleri: makro veriler, Fed, portföy hisseleri ve rakiplerin haberleri/bilançoları (pay çıkar), yeni kurum notları. Yalnız tezleri etkileyenler.
 4. Tetikleyiciler: "yanıldım/haklıydım" kriterleri (04 §4), sektör giriş/çıkış kriterleri (04 §1c), kredi primi, Brent. Çalışan varsa 06 karar çerçevesi + 08 karar kuralları.
-5. Tez olasılıklarını kanıta göre güncelle (08 §9); vadesi gelen karar kartlarını doldur.
+5. Büyük resim sentezi (08 §12): kanıt defteri, çifte sayım temizliği, belirleyici değişken, tezlere göre net etki; sonra tez olasılıklarını güncelle (08 §9); vadesi gelen karar kartlarını doldur.
 6. Önümüzdeki 10 günün rakip bilançoları için tek seferlik görev kur ve kaydet.
 7. `DURUM.md`'yi güncelle (özellikle "Son kontrolden bu yana değişenler"), 05 günlüğe kısa kayıt, gerekiyorsa 04 panosu.
-8. Enes'e tek kısa mesaj: ne değişti, tetikleyici var mı, öneri (karar kartıyla), varsa "Tweet fikri" (en fazla 2).
+8. Enes'e tek kısa mesaj: önce büyük resim hükmü (08 §12-10), sonra ne değişti, tetikleyici var mı, öneri (karar kartıyla), varsa "Tweet fikri" (en fazla 2).
 
 ## Derin kontrol listesi (15 günde bir; "Portföy: derin kontrol"; Enes 11.12 16:52)
 
@@ -36,7 +36,7 @@ Soru: son kontrolden bu yana ne değişti, bir tetikleyici çalıştı mı? Önc
 5. Değerleme bandı (08 §7-5): her hisse için pahalı/ucuz fiyat seviyesi.
 6. 13 alt sektörün hepsinin yeniden puanlanması (08 §8; portföy dışındakiler dahil), giriş/çıkış kriterleri (04 §1c).
 7. Şeytanın avukatı turu (08 §7-6) ve tahmin karnesi isabeti (09).
-8. Hepsini 06 + 08 ile tezlere karşı değerlendir; tez panosu, DURUM.md, günlük, karar kartları; gerekiyorsa "ben olsam" önerisi (büyük kararda 08 §10 ajansız hakem).
+8. Büyük resim sentezi (08 §12) ve hüküm; sonra 06 + 08 ile tezlere karşı değerlendir; tez panosu, DURUM.md, günlük, karar kartları; gerekiyorsa "ben olsam" önerisi (büyük kararda 08 §10 ajansız hakem).
 9. Bilanço sezonu sonrası ilk derin kontrol: Aşama 2 tam yenileme (sektör hedef ağırlıkları).
 10. Enes'e tek mesaj: özet, sektör sıralamasındaki değişim, en güçlü karşıt argümanlar, öneri, varsa "Tweet fikri".
 
@@ -54,6 +54,7 @@ Soru: son kontrolden bu yana ne değişti, bir tetikleyici çalıştı mı? Önc
 - Karşılaştırma: aynı konuda en güçlü olumlu ve en güçlü olumsuz görüş yan yana; her birinin dayandığı varsayım tek cümle.
 - Kendi teyidimiz: varsayımı test eden veri birincil kaynaktan (SEC, şirket, BLS/BEA/Fed, kurumun kendi raporu) bulunur. X iddiası tek başına karar sebebi değildir.
 - Kaynak değerlendirmesi: hesabın çıkarı (pozisyonu, ürünü), uzmanlık alanı ve geçmiş isabeti (`veri/x_hesap_karnesi.csv`); isabetli hesapların görüşü daha ağır basar.
+- Sentez (08 §12): kanıtlar kanıt defterine; aynı olaydan türeyen paylaşımlar tek kanıt; belirleyici değişken; tez başına net etki.
 - Karar: hangi taraf veriyle daha güçlü, hangi tezimizi nasıl etkiliyor (olasılık ±, 08 §9), aksiyon gerekiyor mu.
 - Kayıt: ölçülebilir tahmin içeren önemli görüşler `veri/x_hesap_karnesi.csv`'ye yazılır (hesap, tarih, iddia, vade); vadesi gelince sonucu işlenir.
 
@@ -64,7 +65,7 @@ Soru: son kontrolden bu yana ne değişti, bir tetikleyici çalıştı mı? Önc
 | Ad | Zaman (TSİ) | Özel iş |
 |---|---|---|
 | Portföy: genel kontrol | 5 günde bir 12:47 (zincir; ilki 12.12.2026) | Genel kontrol listesi (hafif) |
-| Portföy: derin kontrol | 15 günde bir 13:17 (zincir; ilki 14.12.2026) | Derin kontrol listesi |
+| Portföy: derin kontrol | 15 günde bir 18:17 (zincir; ilki 12.12.2026) | Derin kontrol listesi |
 | Portföy: X taraması | 10 günde bir 15:47 (zincir; ilki 12.12.2026) | X taraması listesi |
 | Portföy: Kasım ÜFE | 15.12.2026 17:15 | Kasım ÜFE (BLS) → enflasyon ve Fed tezi |
 | Portföy: Kasım PCE | 23.12.2026 17:15 | Kasım PCE (BEA) → çekirdek PCE, Fed tezi |
