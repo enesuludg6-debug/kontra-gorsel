@@ -21,9 +21,9 @@
   },
   "acilis_notu": {
    "kural": "haftaici 18:00",
-   "sonraki": "2026-12-11T18:00",
+   "sonraki": "2026-12-14T18:00",
    "ne": "Enes'e 'ben olsam': portföy + en iyi 3-4 aday (açılış+30 dk)",
-   "son": "2026-12-10T18:06"
+   "son": "2026-12-11T18:07"
   },
   "sektor": {
    "kural": "haftaici 20:00",
@@ -177,9 +177,9 @@
   },
   "oi_birikim": {
    "kural": "haftaici 18:15",
-   "sonraki": "2026-12-11T18:15",
+   "sonraki": "2026-12-14T18:15",
    "ne": "U1 Biriken bahis (gelistirme.md): get_open_interest_changes min_days_of_oi_increases>=5, 10 mlr $+, prim 1 mn $+; bid ağırlıklıysa U2 satıcı hikâyesi. Günde 1.",
-   "son": "2026-12-10T18:06"
+   "son": "2026-12-11T18:07"
   },
   "tide": {
    "kural": "haftaici 23:00",

@@ -1,0 +1,5 @@
+$DELL açılışta %7,6 düştü, sebebi $NVDA'nın kiralama planı.
+
+Plan yürürlüğe girerse $NVDA yurt dışındaki bölgesel bulut şirketlerine sistemleri kendisi kiralayacak. Yatırımcı da sunucu üreticilerinin bu müşterilerde aradan çıkarılmasından korkuyor.
+
+Tepkiyi abartılı buluyorum. Plan dar. ABD'li büyük teknoloji şirketleri kapsamda değil, $DELL'in yapay zeka sunucu siparişlerinin çoğu da onlardan geliyor. Asıl risk, plan ABD'ye de genişlerse ortaya çıkar.

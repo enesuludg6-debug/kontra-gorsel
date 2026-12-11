@@ -1397,3 +1397,12 @@ ikinci derece: talkmarkets.com
 - Nscale açıklaması (Bloomberg; @wallstengine, @MTSmkts, @Newsquawk, @Trade_The_News): Monarch sahasını satma haberleri yanlış; inşaat finansman tamamlanana kadar geçici olarak durdu; 45 Mr $ 6 yıllık Anthropic anlaşması bu sahaya bağlı. Finansmanın nasıl bulunacağına dair ayrıntı yok (@AShmueil).
 - iyimser: @Banana3Stocks (korku abartılı); kötümser: @AShmueil (finansman planı yok)
 - Şubat 2027 finansman son tarihi, kaçarsa Anthropic 45 Mr $ anlaşmayı bitirebilir (FT aktarımı @CaktusJxck 10.12 22:35).
+
+## 11.12 18:10 X-GORUS $DELL
+- DELL açılışta -%7,6 (304,78), NVDA'nın bölgesel bulutlara verdiği sistemlerin sahipliğini elinde tutma planı sonrası (@wallstengine, @StockSavvyShay, @ClaudiaGadelha_; WSJ aktarımı @CyrusCapital_fr: zayıf PC tahmini ve finansman korkusu da var).
+- iyimser: talep sürüyor (Shay: talep artarken sunucu başı kâr düşebilir); kötümser: @AsherYang123 (NVDA aracıları atlıyor)
+- en iyi: risk sunucu başına marj; sınandı: plan yalnız bölgesel bulutlar, ABD'li büyükler hariç (FT, 10.12)
+
+## 11.12 18:15 X-GORUS $NVDA
+- iyimser: Karp (PLTR): NVDA'nın yeri doldurulamaz (@StockSavvyShay, @wallstengine); StoneX hedef 270->200 ama Al korundu (@DeItaone); @Mr_Derivatives çift dip arıyor
+- kötümser: @KobeissiLetter (06.10 zirvesinden -%49, 66 günde 2,9 trilyon $ kayıp); Kongre soruşturmayı Trump yönetimine genişletti (@DeItaone)
