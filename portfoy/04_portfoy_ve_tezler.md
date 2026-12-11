@@ -31,12 +31,12 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 
 | Tez | Olasılık | Durum | Son kontrol | Son kanıt |
 |---|---|---|---|---|
-| Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır) — baz %50 · boğa %20 · ayı %30 | %50 (baz) | Destekleniyor | 11.12.2026 | Kasım çekirdek TÜFE %0,2; Fed 9.12'de %4,00-4,25 |
-| Makro: Fed 1-2 artışla durur | %70 | Destekleniyor | 11.12.2026 | SEP 2027 medyan %4,6; istihdam −6 bin |
-| Makro: kredi stresi neocloud ile sınırlı kalır | %65 | İzlemede | 11.12.2026 | CoreWeave teminatsız +557 bp; hiper ölçekliler +15 bp |
+| Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır) — baz %48 · boğa %19 · ayı %33 | %48 (baz) | Destekleniyor (baskı arttı) | 11.12.2026 derin | 10.12 satışı: bankalar ayı eşiğinde, Nscale finansman duraklaması; ayı +3 |
+| Makro: Fed 1-2 artışla durur | %70 | Destekleniyor | 11.12.2026 derin | Ocak artış olasılığı ~%76: tezle tutarlı (1-2 artış); 50 bp fiyatlanmıyor |
+| Makro: kredi stresi neocloud ile sınırlı kalır | %62 | İzlemede · belirsizlik arttı | 11.12.2026 derin | Nscale saha duraklaması (neocloud içinde, tezle tutarlı) ama bankalar ayı eşiğinde (yayılma işareti mi, belirsiz) −3 |
 | Sektör: optik darboğaz 2027 boyunca sürer | %75 | Destekleniyor | 11.12.2026 | CIEN birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ |
 | Sektör: bağlantı çiplerinde kısıt ve fiyatlama gücü sürer | %70 | Destekleniyor | 11.12.2026 | ALAB Q4 rehberi 730-750 mn $; SITM wafer kısıtı 2027 |
-| Sektör: güç ve soğutma darboğazı sürer | %65 | İzlemede | 11.12.2026 | Siparişler güçlü; izin siyaseti, VRT sipariş verisini kesti |
+| Sektör: güç ve soğutma darboğazı sürer | %62 | İzlemede | 11.12.2026 derin | Finansmansız neocloud sahaları fiziksel inşaatı erteliyor (Nscale 460 MW) −3; VRT haftada −%17 |
 | Sektör: AI hesaplamada kendi nakdiyle büyüyen kazanır | %75 | Destekleniyor | 11.12.2026 | AVGO yıllık FCF 45,3 mr $ |
 | Sektör: sunucu (AI siparişleri gelire döner) | %60 | İzlemede | 11.12.2026 | DELL siparişleri müşteri finansmanına göre süzüyor |
 | Sektör: platformlar düşüşte dengeleyici | %70 | Destekleniyor | 11.12.2026 | 6 Ekim'den beri sepet −%12,6 |
@@ -68,6 +68,28 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 | Yarı iletken ekipman | Dışarıda (ASML tavan %5) | — | Bağlantı çipleriyle korelasyonun düşmesi; 2027-28 arz açığının fiyatlara yansıması |
 | Savunma | Dışarıda (AXON tavan %3) | — | Federal teslimat gecikmesinin çözülmesi; ayı senaryosunun güçlenmesi (çeşitlendirici rolü) |
 | Sağlıkta AI | Dışarıda (TEM tavan %3) | — | Nakit üretimine geçiş, ilişkili taraf gelirinin azalması |
+
+## 1d. Alt sektör taraması (son derin kontrol: 11.12.2026, test)
+
+1 aylık getiri (10.12 kapanışı, Unusual Whales), SPY −%6,2. Fiyat tek başına puan değiştirmez (08 §12-7); temel kanıt sütunu belirleyici.
+
+| Alt sektör | Temsilci | 1 ay | Temel kanıt (15 gün) | Yön | Giriş/çıkış kriteri tetiklendi mi |
+|---|---|---|---|---|---|
+| Optik | CIEN, COHR, LITE | −14 / +11 / −6 | CIEN birikmiş sipariş 10,9 mr $ (zaten sayıldı) | = | Hayır |
+| Bağlantı | ALAB, CRDO, SITM | −17 / −33 / −8 | Yeni temel veri yok; CRDO bilanço sonrası zayıf | = (izle) | Hayır |
+| Elektrik/soğutma | VRT, NVT, ETN, GEV | −12 / −3 / −10 / −13 | Nscale duraklaması (zayıf, tek kaynak) | ↓ küçük | Hayır (siparişe yansıma yok henüz) |
+| AI hesaplama | AVGO, NVDA | −3 / −26 | AVGO güçlü (zaten sayıldı); NVDA yönetim/ceza riski | = | Hayır |
+| Sunucu | DELL, SMCI | −1 / −20 | Yeni veri yok | = | Hayır |
+| Platform | AMZN, META, MSFT, GOOGL | −8 / +1 | Stifel AMZN al başlattı | = | Hayır |
+| Uzay | RKLB | −10 | Planlı yönetici satışları | = | Hayır |
+| Bellek (dışarıda) | MU | −2 | Kontrat fiyatı verisi yok | = | Hayır |
+| Yazılım/siber (dışarıda) | IGV, CRWD | −3 / +4 | Görece güçlü; çarpan normalleşmesi kanıtı yok | ↑ görece | Hayır |
+| Neocloud (dışarıda) | CRWV, NBIS | −10 / −33 | Finansman kapanıyor (Nscale) | ↓ | Hayır (dışarıda kalır) |
+| Yarı iletken ekipman (dışarıda) | ASML, AMAT | −17 / −20 | Yok | ↓ | Hayır |
+| Savunma (dışarıda) | AXON, LMT | +27 / +3 | Ayı ağırlığı arttı (çeşitlendirici kriterin yarısı); teslimat gecikmesi çözüldü mü doğrulanmadı | ↑ izle | Kısmen: izleme listesine, işlem yok |
+| Sağlıkta AI (dışarıda) | TEM | −32 | Yok | ↓ | Hayır |
+
+Değerleme bandı (ilk kaba hesap; ileri EPS yok, Alpha Vantage kotası doluydu): F/S ve analist hedef medyanı `veri/degerleme_bandi.csv`'de. Pahalı/ucuz fiyat seviyeleri ileri EPS gelince yazılacak.
 
 ## 2. Ölçüler (6 Şubat – 10 Aralık 2026, haftalık; kaynak: Unusual Whales, kendi hesap)
 

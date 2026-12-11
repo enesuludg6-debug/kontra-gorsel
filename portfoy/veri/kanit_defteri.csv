@@ -1,1 +1,10 @@
 tarih,kanit,kaynak,kaynak_turu,tezler,yon,guc,ufuk,surpriz,kok_kaynak
+2026-12-11,"Nscale, Anthropic için West Virginia sahasında finansman ararken işi durdurdu; 10.12 satışının nedenlerinden",Motley Fool piyasa özeti,haber,kredi_neocloud;guc_sogutma;VRT;NVT,-,zayif,orta,evet,Nscale finansman açığı (30+ mr $ ihtiyaç; Kasım'dan beri tahvil piyasası kapalı: Aşama 1'de var)
+2026-12-11,"Büyük bankalar sıkılaşan kredi koşulları ve şahin Fed projeksiyonuyla ayı piyasası eşiğine yaklaştı",Motley Fool piyasa özeti,haber,kredi_neocloud;makro_baz,-,zayif,orta,evet,10.12 piyasa fiyatlaması
+2026-12-11,"10.12'de S&P −%2,91, hisselerin ~%95'i düştü, VIX 26 üstü; neden: enflasyon + AI finansmanı",AP/CNBC/Fool,haber+fiyat,makro_baz,-,zayif,kisa,kismen,10.12 piyasa (Aşama 1'de fiyat vardı neden yoktu)
+2026-12-11,"Ocak artış olasılığı vadeli piyasada ~%76 (Fed sonrası %67'den)",CME aktarımı (kurs.com.ua),ikincil,fed_1_2_artis,0,zayif,kisa,hayir,Fed 9.12 kararı (Aşama 1'de var) — tezle tutarlı
+2026-12-11,"NVDA 10-Q: kontrol zayıflığı, olası 'önemli' ihracat cezaları, davalar, CEO kaybı risk faktörü; hisse −%5,5",SEC 10-Q + Kalkine/Investing,birincil,ai_hesaplama,0,zayif,orta,kismen,NVDA yönetim krizi (Aşama 1'de var); portföy hissesi değil
+2026-12-11,"AVGO bilanço sonrası 13 notun 12'si al, hedefler 350-690 $ (medyan 475)",Unusual Whales analist,kurum,AVGO,0,zayif,orta,hayir,AVGO 9.12 bilançosu (zaten sayıldı: çifte sayım)
+2026-12-11,"CIEN bilanço sonrası Needham 400, Rosenblatt 365 al korudu; hisse −%11,6 (stok gideri ve marj sorusu fiyatlandı)",Unusual Whales analist + fiyat,kurum+fiyat,CIEN,0,zayif,orta,kismen,CIEN 10.12 bilançosu (zaten sayıldı: çifte sayım)
+2026-12-11,"Stifel AMZN'yi al ile başlattı (325 $); Canaccord ALAB'ı al ile başlattı (300 $)",Unusual Whales analist,kurum,AMZN;ALAB,+,zayif,orta,hayir,yeni kapsama
+2026-12-11,"İçeriden yalnız satış: ALAB yönetim kurulu üyesi ~353 bin hisse (10b5-1, planlı), RKLB CFO 140 bin (planlı), COHR/DELL küçük; alım yok",Unusual Whales Form 4,birincil,ALAB;RKLB;COHR;DELL,0,zayif,orta,hayir,planlı satışlar
