@@ -502,3 +502,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 11.12 | 12:05 | TARIHSEL | VIX 26;23; 2008'den beri en yüksek yıl sonu kapanışı adayı; 2018 sonrası QQQ +%39 | logo | 6b1ba230f8a960ad80f3d0e2 |
 | 11.12 | 14:09 | HABER | Jefferies NET Al; hedef 500; 430 call 3;9 Mn; düşüş yönetim kaynaklı | logo | 6b1bd9d3baead1aa1bfea507 |
 | 11.12 | 19:05 | TARIHSEL | NVDA zirveden -%49; 8. %45+ düşüş; önceki 7'de 1 yıl sonra 4 yukarı; ortanca +%46 | logo | 6b1c151a5bf857259f13e6d2 |
+| 11.12 | 19:07 | HABER | JPM 2027 YZ capex 1;4 trilyon $ (2026 753 Mr) | logo | 6b1c1fa1493a6639d480d757 |
