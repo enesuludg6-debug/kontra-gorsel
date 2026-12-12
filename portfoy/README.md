@@ -60,6 +60,7 @@ Portföy işleri ve mesajları tweet sohbetinden ayrı bir sohbette yürür (Ene
 ## Sabit ilkeler (yalnız bunlar değişmez)
 
 - Ana hedef: yükselişte betasının ima ettiğinden fazla, düşüşte az. Mutlak kayıp her zaman yazılır.
+- PORTFÖY BETASI EN AZ 2 (Enes 12.12.2026 22:06): hisse portföyünün (hedef ağırlıklarla, SPY'ye karşı) betası 2'nin altına düşemez. Her öneri `kod/evalp.py` ile önce/sonra betayı gösterir; sonucu 2'nin altına indiren öneri yapılmaz (aynı amaca beta ≥2'yi koruyan başka yoldan ulaşılır). Her kontrolde beta ölçülür, 2,2'nin altına yaklaşırsa uyarı, 2'nin altındaysa düzeltme önerisi. Nakit dahil beta ayrıca raporlanır.
 - Her karar veriye dayanır; her rakam birincil kaynaktan, doğrulanamayan işaretlenir.
 - Her değişiklik önce `05_karar_gunlugu.md`'ye eklenir, eski kayıt silinmez. Böylece geçmiş fikirler her zaman okunabilir.
 - Son kararı Enes verir; Claude "ben olsam" diliyle önerir. Onaylanmayan öneri günlükte "öneri" olarak kalır.

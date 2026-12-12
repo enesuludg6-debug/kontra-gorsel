@@ -646,3 +646,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 22:00 Hakem ajanı testi (SNDK tartışması): 55.739 token, 41 sn, X 0; hüküm A %33, kanıt zayıf-orta.
 - 12.12 22:08 NABIZ 22:05 (L): sonraki 00:05. Pencere dışı (22:00 sonrası); HEMEN satırı NVDA şakası (haber değil). viral_benzer_2 ve tahmin_piyasasi_cmt ATLANDI (pencere dışı; tahmin piyasası kural 159 yasak bölümü). Bugün 2 (SNDK, ne demiştik).
 - 12.12 22:07 Enes: hakem ajanı yalnız büyük kararlarda (boğa-ayı tartışması + tek araçsız hakem, 3 rol) -> portfoy/13 §8-C, 08 §10.
+- 12.12 22:08 KURAL (Enes): portföy betası en az 2 (README sabit ilke, 08 §6-0, 12 §7-6). Şu an hedef beta 2,72.

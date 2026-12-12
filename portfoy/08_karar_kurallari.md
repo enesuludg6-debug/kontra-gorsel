@@ -51,6 +51,8 @@ Sahip çıkarken de karşı görüşün en güçlü hali yazılır ve neden redd
 
 ## 6. Karar kalitesi ve boyutu
 
+0. **Beta tabanı (Enes 12.12 22:06):** hisse portföyü betası ≥ 2 şartı her öneriden önce kontrol edilir (README sabit ilke); bu şartı bozan öneri yapılmaz.
+
 1. **Süreç ile sonuç ayrılır.** İyi bir karar kötü sonuç verebilir, kötü bir karar şanslı çıkabilir. Karnede sonuç kadar sürecin doğruluğu da değerlendirilir.
 2. **Kademeli değişiklik.** Tez zayıfladığında ağırlık bir seferde en fazla 5 puan değişir. Yalnız "yanıldım" kriteri gerçekleştiğinde tam çıkış önerilir.
 3. **Soğuma süresi.** Tek seferde 10 puandan büyük değişiklik ya da hisse çıkarma önerisinde, yanıldım kriteri yoksa, 24 saat sonra aynı veriyle yeniden kontrol edilir.
