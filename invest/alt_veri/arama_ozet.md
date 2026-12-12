@@ -1427,3 +1427,7 @@ ikinci derece: talkmarkets.com
 - iyimser: @TheNewMoney_app (100 $ Mart call'a 12,18 Mn $ alım, 12,30'dan; UW ile aynı); @belbeleggers (veri merkezi çeyrek geliri bir yılda 269 Mn $ -> 4,8 Mr $, doğrulanmadı, kullanılmadı)
 - kötümser: @the_chart_life 131 bin (hisse zirvesinden -%72, Haziran sonundan beri ~6 ay; CSCO 2000'de bu düşüşü 1 yılda yaptı); @Tesla_Tizzler (SK Hynix ekipman siparişlerini iptal ediyor iddiası, küçük hesap, doğrulanmadı, kullanılmadı)
 - en iyi: @the_chart_life (rakamla düşüş hızı kıyası) / sınandı: kapanış 85,59 (UW), yön tweette iddia edilmedi; bizim tweet yalnız akış verisi + 'yükseliş bahsi gibi duruyor'
+
+## 12.12 20:45 SONUC ne_demistik (Enes 20:43 'at')
+- $BE: 07.12 tweeti (215 $ eşik, blok 215,51); UW OHLC 07.12 açılış 201,49, 11.12 kapanış 175,94 (-%18,4).
+- $S: 05.12 tweeti (30,76 haftalık kapanış); UW OHLC 11.12 kapanış 31,07 (+%1,0); hafta içi en düşük kapanış 31,07.

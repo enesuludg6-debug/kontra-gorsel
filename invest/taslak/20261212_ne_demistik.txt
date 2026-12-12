@@ -1,3 +1,5 @@
-$BE'de 7 Aralık'ta 249 milyon dolarlık bloğu yazarken 215 doları eşik almıştım. Pazartesi hisse 201,49'dan açıldı, eşiğin altında. Hafta 175,94'te kapandı, bloğun fiyatından %18 aşağıda. Blok satıcının çıkışıymış.
+$BE için 7 Aralık'ta 215 doları eşik almıştım.
 
-$S'te 30,76 kırılımı ikinci haftayı da geçti. Haftalık kapanış 31,07, eşiğin %1 üstünde. Pay çok ince, gelecek hafta 30,76 altında haftalık kapanış gelirse kırılım bozulur.
+249 milyon dolarlık blok (borsa dışında el değiştiren tek büyük paket) bu fiyattan geçmişti. Aynı gün hisse 201,49'dan açıldı, eşiğin altında. Hafta 175,94'te kapandı, bloğun fiyatından %18 aşağıda.
+
+$S'te 30,76 kırılımı ikinci haftayı da geçti. Haftalık kapanış 31,07, eşiğin %1 üstünde.
