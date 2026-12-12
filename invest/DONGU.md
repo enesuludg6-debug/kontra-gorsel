@@ -619,3 +619,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 19:21 (11.12) AUTO (HABER): g/20261211_1930_cme_logo.jpg (logo) - Venu makro fikri; kör okur SILINDI EVET; kapı GEÇTİ Buffer 6b1c23042db604a5088d4094. Son 3 duzen: logo, logo, logo.
 - 11.12 19:23 HIZLI 19:20 (K): sonraki 19:35. Petrol/faiz tweeti (6b1c2304, Venu fikri, günün analist minimumu). Bugün 6.
 - 11.12 19:36 HIZLI 19:35 (K): sonraki 19:50. Son dakika yok.
+- 19:45 (12.12) DEVRAL: AKTIF=L, oturum b8f52391-ac22-58c3-96e2-b3fb73a87d0e
