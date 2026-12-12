@@ -40,6 +40,8 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 4. Rakip kıyası ve değerleme: en az 2 rakip + portföydeki ilgili hisse ile tablo; değerleme bandı (08 §7-5), senaryo bazlı beklenen getiri, beta ve yakalama.
 5. Hüküm: tez (3 varsayım), "yanıldım" kriterleri (önceden yazılır), olasılık, makroya uyum, portföydeki hisseyle "açıkça daha iyi mi" testi; öneri varsa karar kartı.
 
+**Adım 4-B, muhakeme (Enes 12.12 21:39; `13_muhakeme.md`, bu dosyanın üstündedir).** Makro, sektör ve her hisse için bugünün en önemli 1-3 çelişkisi 13'teki protokolden geçer (soru, anlaşmazlık türü, ayırt edici kanıt, belirleyici değişken, uzlaşıdan fark, ters sınama) ve muhakeme kartına yazılır. Kaynak sayısı muhakemenin yerini tutmaz.
+
 **Adım 5, birleştirme.** Bugünkü makro, sektör ve hisse bulguları birbirine bağlanır (08 §12 büyük resim sentezi). Makro görüş bir sektörü, sektör bulgusu bir hisseyi etkiliyorsa ilgili defterlere çapraz not düşülür. Portföy hisseleri için tez olasılıkları 08 §9'a göre güncellenir.
 
 **Adım 6, kayıt ve mesaj.** Defterler, `plan.json`, gerekiyorsa `DURUM.md`, `05_karar_gunlugu.md`, `09_tahmin_karnesi.md` (yeni ölçülebilir tahminler); yalnız `portfoy/` ve `invest/alt_veri/zamanli_isler.json` commit + push. Enes'e tek mesaj (SendUserMessage): önce makro görüş (3-5 cümle, değişti mi), sonra sektör sıralaması (ilk 5), bugün çalışılan sektör ve hisse(ler)de öğrenilen en önemli 3 şey ve oturum sayısı (ör. "VRT 3/5"), olgunlaşan konu varsa hüküm ve öneri (karar kartıyla), en sonda varsa "Tweet fikri" (en fazla 2; 06 kuralı). Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."

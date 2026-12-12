@@ -7,7 +7,7 @@ Bu klasör `invest/` ve KONTRA kurallarından **ayrıdır**. Oradaki hiçbir dos
 Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey dediğinde:
 
 1. Depoyu klonla ya da güncelle: `git -C /home/claude/kontra-gorsel pull` (yoksa `add_repo` ile `enesuludg6-debug/kontra-gorsel`, push erişimi, sonra klon).
-2. Önce `DURUM.md` (tek sayfa güncel durum). Ayrıntı gerekirse sırayla: bu README → `04_portfoy_ve_tezler.md` → `05_karar_gunlugu.md` (son 20 kayıt) → `06_guncelleme_protokolu.md` → `08_karar_kurallari.md`.
+2. Önce `DURUM.md` (tek sayfa güncel durum) ve her kararda `13_muhakeme.md`. Ayrıntı gerekirse sırayla: bu README → `04_portfoy_ve_tezler.md` → `05_karar_gunlugu.md` (son 20 kayıt) → `06_guncelleme_protokolu.md` → `08_karar_kurallari.md`.
 3. Ayrıntı gerekirse: `01_asama1_makro.md` (kurum matrisi, Fed, enflasyon, AI finansmanı, senaryolar), `02_asama2_sektor.md` (13 alt sektör, sepet ölçümleri, ağırlık yöntemi), `03_hisse_karnesi.md` (34 hissenin uygunluk puanı, 19 hissenin bileşik karnesi).
 4. Enes'e cevap vermeden önce son kayıttan bu yana olan gelişmeleri (veri, Fed, bilanço, haber) kontrol et.
 
@@ -29,6 +29,7 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 | `10_karar_karnesi.md` | Karar karnesi, gölge portföyler, eşik ayarı |
 | `11_dersler.md` | Çeyreklik incelemelerden çıkan dersler |
 | `12_gunluk_arastirma.md` | Günlük derin araştırma: makro → sektör → hisse, birikimli defterler (`arastirma/`), her konu en az 5 oturum (Enes 12.12 21:02) |
+| `13_muhakeme.md` | Muhakeme protokolü: çelişen görüşlerden en doğru karar (anlaşmazlık türü, ayırt edici kanıt, belirleyici değişken, muhakeme kartı, muhakemenin karnesi). Araştırmanın ve 08'in üstündedir (Enes 12.12 21:39) |
 | `kararlar/` | Karar kartları (şablon + her karar) |
 | `komutlar/` | Enes'in portföy komutu (beta şartsız) ve portföy kurma komutu |
 | `veri/` | Fiyatlar (closes.csv), sektör haritası, puanlar, ölçümler, simülasyon sonuçları |

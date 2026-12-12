@@ -637,3 +637,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 21:28 Enes: yalnız seçenek 2 -> günlük araştırma X tavanı 12.000, her gün 2 tam hisse oturumu (60 günlük tam yenileme aynen). Tahmini toplam ~23 bin/gün, bakiye ~2,5 ay.
 - 12.12 21:29 Enes: olgun hisselerde günlük tez sağlığı kontrolü ve yeniden analiz kararı (gerek yok / kısmi / tam) -> portfoy/12 §11.
 - 12.12 21:38 Enes: makroda her gün en az 3-4 farklı kurum görüşü; sektör/hisse 3. günde de 3-4 -> portfoy/12 §2.
+- 12.12 21:45 Enes: muhakeme protokolü portfoy/13_muhakeme.md (anlaşmazlık türü, ayırt edici kanıt, bağımsız hat, X/kurum eğilimleri, ortadan bölme yasağı, belirleyici değişken, uzlaşıdan fark, katman tutarlılığı, muhakeme kartı, muhakeme hatası karnesi).

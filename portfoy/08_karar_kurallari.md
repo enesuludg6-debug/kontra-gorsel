@@ -1,6 +1,6 @@
 # 08 · Karar kuralları: körü körüne inanmamak, doğru yerde fikir değiştirmek, doğru yerde fikre sahip çıkmak
 
-Enes 11.12.2026 16:12. Bu kurallar her kontrolde, her öneriden önce uygulanır. Amaç en doğru kararı vermek: ne her haberle savrulmak ne de yanlış bir teze inatla sarılmak.
+Enes 11.12.2026 16:12. Bu kurallar her kontrolde, her öneriden önce uygulanır. Çelişen görüşler arasında karar `13_muhakeme.md` protokolüyle verilir (Enes 12.12 21:39). Amaç en doğru kararı vermek: ne her haberle savrulmak ne de yanlış bir teze inatla sarılmak.
 
 ## 1. Körü körüne inanmama
 
