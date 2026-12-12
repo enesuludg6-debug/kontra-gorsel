@@ -72,3 +72,28 @@ Enes ara sıra (yaklaşık haftada bir) "sadece bu hisseler arasından seçim ya
 3. Sektör araştırması sürer ama sektör hükmünde "bu sektörden listede kaç ve hangi hisse var" yazılır; listede hissesi olmayan sektöre ağırlık önerilmez.
 4. Yeni liste geldiğinde o gün: portföydeki hisselerden listede olmayan varsa Enes'e tek satırla bildirilir (öneri yok, yalnız bilgi); hisse kuyruğu listeye göre yeniden kurulur (listede olmayan adaylar çıkarılır, listede olup çalışılmamış ve makroya uyumlu olanlar eklenir); `plan.json`'a liste tarihi yazılır.
 5. Dosya yoksa ya da boşsa mevcut evren (03 hisse karnesi + Enes'in eklediği hisseler) geçerlidir. Liste 14 günden eskiyse Enes'e günlük mesajın sonunda bir kez "yeni liste var mı" diye hatırlatılır.
+
+## 7. Hisse analizi geliştirmeleri (Enes 12.12.2026 21:12, hepsi onaylı)
+
+Hisse 5 oturumunun (§2 Adım 4) içine şu parçalar eklenir; olgunluk (§3) için hepsi tamamlanmış olmalı.
+
+1. **Ters değerleme (oturum 4).** "Bugünkü fiyat ne varsayıyor?": fiyattan geriye giderek ima edilen 5-10 yıllık gelir büyümesi ve marj bulunur; bu varsayım şirket rehberi, sektörün gerçekçi büyümesi ve tarihsel taban oranlarla kıyaslanır. Ayrıca kendi 3 senaryolu değerlememiz (baz/boğa/ayı, varsayımlar açık yazılı). Dış modeller (Alpha Spread, Simply Wall St) yalnız kıyas; tek model hüküm değildir. Kod: `kod/` altına yazılır, varsayımlar defterde.
+2. **Yönetim söz karnesi (oturum 2).** Her görüşme dökümünden yönetimin verdiği ölçülebilir sözler (rehber, hedef, ürün/kapasite takvimi, marj hedefi) `veri/yonetim_soz_karnesi.csv`'ye: hisse, tarih, söz, vade, sonuç (tuttu/tutmadı/kısmen). Tutma oranı defterde; düşük tutma oranı rehbere duyulan güveni azaltır (tez olasılığında açıkça yazılır).
+3. **Çapraz doğrulama (oturum 3-4).** Şirketin hikâyesi müşteri, tedarikçi ve rakip rakamlarıyla sınanır (ör. VRT siparişleri ↔ hiper ölçekli capex ve ETN siparişleri; COHR 800G ↔ NVDA/AVGO söylemi; RKLB ↔ kamu sözleşme kayıtları, fırlatma takvimi). En az 2 bağımsız çapraz kontrol; tutmayan iddia "doğrulanamadı".
+4. **Şirkete özel takip göstergeleri (oturum 1'de seçilir).** Tezi taşıyan 3-5 gösterge (ör. birikmiş sipariş, işletme nakdi, fırlatma sayısı, segment geliri, brüt marj) `veri/kpi_takip.csv`'de her çeyrek işlenir. "Yanıldım/haklıydım" kriterleri bu göstergelere bağlanır.
+5. **Piyasa konumlanması (oturum 3).** Unusual Whales ile: analist tahmin revizyon yönü (30/90 gün), son 8 bilançoda beklenti aşma ve sonrası fiyat tepkisi, açığa satış oranı ve ödünç maliyeti, opsiyon akışı ve put/call, kurumsal sahiplik ve 13F değişimi, içeriden alım/satım. "Herkes aynı yerde mi?" sorusu yazılır.
+6. **Portföye katkı (oturum 4-5).** `kod/evalp.py` ile hissenin eklendiği/arttırıldığı portföyde beta, yükseliş/β, düşüş/β, mevcut hisselerle korelasyon ve ayı senaryosu kaybı; tek başına iyi ama portföyü kötüleştiren hisse önerilmez.
+7. **Hisse puan kartı (oturum 5, her yeniden açılışta güncellenir).** 9 başlık 1-10: rekabet avantajı, büyüme kalitesi, marj yapısı, nakde dönüşüm, bilanço/borç, yönetim ve sermaye tahsisi (söz karnesi dahil), değerleme (ters DCF), yakın tetikleyiciler, risk. Toplam ve gerekçeler `veri/hisse_puan.csv`'de; izinli listedeki hisseler bu puanla sıralanır.
+8. **Hisse tezi ve tez kartı (oturum 5).** Her olgun hisse için tek sayfa tez kartı `arastirma/hisse/<TICKER>.md` başında: tez (3 varsayım, her biri rakamla), takip göstergeleri, değerleme aralığı (pahalı/ucuz bant), en güçlü boğa ve en güçlü ayı görüşü (kimden, varsayımı, bizim teyidimiz), "yanıldım" ve "haklıydım" kriterleri (önceden yazılır, sonradan esnetilmez), tez olasılığı (%), puan kartı toplamı, portföye katkı. Portföy hisselerinde 04 §4 ile aynı tutulur.
+
+## 8. Haber geldiğinde tez kontrolü (Enes 12.12.2026 21:12)
+
+Her günlük oturumda (Adım 1'den hemen sonra) portföy hisseleri, izinli listedeki hisseler ve defteri açık hisseler için son 24 saatin (pazartesi 72) haberleri taranır (UW haber/uyarılar, haber ajansları, şirket açıklamaları, X).
+1. **Haber bulunca araştır:** haberin birincil kaynağı bulunur (şirket açıklaması, SEC dosyası, resmi kurum); internette en az 2 bağımsız kaynakla teyit edilir; gerekiyorsa X taranır (kim söylüyor, ilk kaynak kim, karşıt görüş ne). Hiçbir habere, analiste ya da X paylaşımına körü körüne inanılmaz (08 §1): iddia, kaynağın çıkarı, varsayım ve veriyle sınanır; söylenti "iddia" olarak kalır.
+2. **Teze etkisi:** haber tez kartındaki 3 varsayıma ve takip göstergelerine tek tek karşı tutulur ve hüküm verilir:
+   - **Sağlam:** varsayımlara dokunmuyor ya da gürültü (fiyat hareketi tek başına kanıt değil).
+   - **Sarsıldı:** bir varsayım zayıfladı ama "yanıldım" kriteri gerçekleşmedi → olasılık 08 §9 ölçeğiyle düşer, hisse "izlemede", hangi veriyle netleşeceği ve tarihi yazılır.
+   - **Bozuldu:** önceden yazılmış "yanıldım" kriteri gerçekleşti ya da ana varsayım iki bağımsız birincil kaynakla çürüdü → 06 karar çerçevesi, karar kartı, Enes'e öneri.
+   - Olumlu haberde de aynı: "güçlendi" ya da "haklıydım kriterine yaklaştı".
+3. **Kayıt:** hissenin defterine (haber, kaynaklar, teyit, hüküm, olasılık önce → sonra), `veri/kanit_defteri.csv`'ye; aynı olaydan türeyen haberler tek kanıt (08 §12-2).
+4. **Mesaj:** "sarsıldı" ya da "bozuldu" hükmü günlük mesajın en başına yazılır; "bozuldu" ise ayrıca öneri ve karar kartı. "Sağlam" hükümler mesajda tek satırda toplanır.
