@@ -86,7 +86,7 @@ Hisse 5 oturumunun (§2 Adım 4) içine şu parçalar eklenir; olgunluk (§3) i�
 4. **Şirkete özel takip göstergeleri (oturum 1'de seçilir).** Tezi taşıyan 3-5 gösterge (ör. birikmiş sipariş, işletme nakdi, fırlatma sayısı, segment geliri, brüt marj) `veri/kpi_takip.csv`'de her çeyrek işlenir. "Yanıldım/haklıydım" kriterleri bu göstergelere bağlanır.
 5. **Piyasa konumlanması (oturum 3).** Unusual Whales ile: analist tahmin revizyon yönü (30/90 gün), son 8 bilançoda beklenti aşma ve sonrası fiyat tepkisi, açığa satış oranı ve ödünç maliyeti, opsiyon akışı ve put/call, kurumsal sahiplik ve 13F değişimi, içeriden alım/satım. "Herkes aynı yerde mi?" sorusu yazılır.
 6. **Portföye katkı (oturum 4-5).** `kod/evalp.py` ile hissenin eklendiği/arttırıldığı portföyde beta, yükseliş/β, düşüş/β, mevcut hisselerle korelasyon ve ayı senaryosu kaybı; tek başına iyi ama portföyü kötüleştiren hisse önerilmez.
-7. **Hisse puan kartı (oturum 5, her yeniden açılışta güncellenir).** 9 başlık 1-10: rekabet avantajı, büyüme kalitesi, marj yapısı, nakde dönüşüm, bilanço/borç, yönetim ve sermaye tahsisi (söz karnesi dahil), değerleme (ters DCF), yakın tetikleyiciler, risk. Toplam ve gerekçeler `veri/hisse_puan.csv`'de; izinli listedeki hisseler bu puanla sıralanır.
+7. **Hisse puan kartı (oturum 5, her yeniden açılışta güncellenir).** 10 başlık 1-10 (10. başlık betaya göre göreceli güç, 2 kat ağırlık, §12): rekabet avantajı, büyüme kalitesi, marj yapısı, nakde dönüşüm, bilanço/borç, yönetim ve sermaye tahsisi (söz karnesi dahil), değerleme (ters DCF), yakın tetikleyiciler, risk. Toplam ve gerekçeler `veri/hisse_puan.csv`'de; izinli listedeki hisseler bu puanla sıralanır.
 8. **Hisse tezi ve tez kartı (oturum 5).** Her olgun hisse için tek sayfa tez kartı `arastirma/hisse/<TICKER>.md` başında: tez (3 varsayım, her biri rakamla), takip göstergeleri, değerleme aralığı (pahalı/ucuz bant), en güçlü boğa ve en güçlü ayı görüşü (kimden, varsayımı, bizim teyidimiz), "yanıldım" ve "haklıydım" kriterleri (önceden yazılır, sonradan esnetilmez), tez olasılığı (%), puan kartı toplamı, portföye katkı. Portföy hisselerinde 04 §4 ile aynı tutulur.
 
 ## 8. Haber geldiğinde tez kontrolü (Enes 12.12.2026 21:12)
@@ -140,3 +140,14 @@ Olgunlaşan (tez kartı yazılmış) her hisse unutulmaz; her günlük oturumda 
 3. Portföy hisselerinde ayrıca 60 günde bir tam yenileme kuralı (§4) aynen geçerli; bilanço sonrası ilk oturumda en az kısmi yeniden analiz zorunlu.
 4. **Kayıt:** `arastirma/plan.json` → `durum.<TICKER>`: `tez_sagligi` (sağlam / izlemede / sarsıldı / bozuldu), son tam analiz tarihi, son kontrol, bekleyen yeniden analiz türü. Hisse defterinde her kontrol tek satır.
 5. **Mesaj:** "sarsıldı/bozuldu" ve başlatılan tam yeniden analizler günlük mesajın en başında; kısmi analizler ve "gerek yok" sonuçları tek satırda özet.
+
+## 12. Betaya göre göreceli güç: seçimin ana ölçütü (Enes 12.12.2026 21:44)
+
+Enes için en önemli hisse özelliği: **düşüşte betasının ima ettiğinden az düşen, yükselişte betasının ima ettiğinden fazla yükselen** ve bunu **aynı betaya sahip hisselerden daha iyi** yapan hisseler. Bu, portföyün ana hedefinin (README sabit ilke) hisse düzeyindeki karşılığıdır.
+
+1. **Ölçüm (her hisse, haftalık güncellenir; `kod/goreceli_guc.py`, sonuç `veri/goreceli_guc.csv`):** SPY'ye karşı beta (63, 126, 252 işlem günü); haftalık yukarı yakalama / beta ve aşağı yakalama / beta (02'deki yöntem); son düşüş ve yükseliş bacaklarında beklenen (beta × SPY) ile gerçekleşen getiri farkı (fazla getiri); en sert düşüş ve toparlanma süresi.
+2. **Aynı beta grubuyla kıyas:** hisse yalnız SPY'yle değil, betası kendisine yakın (±0,3) hisselerle kıyaslanır (evren: izinli liste + 03 + rakipler). Grup içinde sıra (yüzdelik) yazılır: "beta 2,5 grubunda düşüşte en az düşen %20'de".
+3. **Ağırlık:** puan kartına (§7-7) 10. başlık olarak "betaya göre göreceli güç" eklenir ve **en yüksek ağırlıkla (2 kat)** sayılır. Hisse kuyruğu ve izinli listenin sıralaması bu ölçüyle başlar; temel analiz zayıf bir hisseyi yalnız göreceli güçle öneriye taşımaz, ama iki benzer temel arasında göreceli güç belirleyicidir.
+4. **Tez sağlığı (§11):** göreceli güçte belirgin bozulma (aşağı yakalama/beta 1'in üstüne çıkması ya da grup sırasında 25 yüzdelik puan düşüş) tetikleyicidir; "neden?" sorusu cevaplanır (şirkete özgü mü, sektör mü, akış mı).
+5. **Muhakeme (13):** fiyat tek başına kanıt değildir; göreceli güç temel analizin yerine geçmez, ama temel hikâyenin fiyatta doğrulanıp doğrulanmadığını gösteren ayrı bir kanıttır ve kartta ayrı satırda yazılır.
+6. **Mesaj:** haftada bir (pazartesi) izinli listedeki ve portföydeki hisselerin göreceli güç sıralaması, en iyi ve en kötü 5 tek satırla.
