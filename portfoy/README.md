@@ -69,4 +69,5 @@ Portföy işleri ve mesajları tweet sohbetinden ayrı bir sohbette yürür (Ene
 
 - Yazılım, bellek ve neocloud şu an portföy dışında (yazılımda çarpan normalleşmesi, bellekte döngü zirvesi, neocloud'da dış finansman riski). Bu gerekçeleri ortadan kaldıran veri gelirse yeniden değerlendirilir.
 - COHR ve RKLB ağırlıkları Enes'in bilinçli tercihi. Veri tezlerini bozarsa değişiklik önerilir, karar Enes'in.
+- İZİNLİ HİSSE LİSTESİ (Enes 12.12 21:10): Enes ara sıra 'sadece bu hisseler arasından seçim yapabilirsin' listesi gönderir; `veri/izinli_hisseler.json`. Liste varken hisse önerisi ve seçim yalnız bu listeden yapılır, listede olmayan hisse yalnız kıyas için okunur (ayrıntı 12 §6).
 - Öneri yaparken önce mevcut hisselerin ağırlıklarıyla çözüm denenir. Bir tez bozulursa ya da makro değişirse yeni hisse veya sektör önerilebilir; aday evreni `03_hisse_karnesi.md`'deki 34 hisse ve Enes'in eklediği hisselerdir.

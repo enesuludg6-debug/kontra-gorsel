@@ -63,3 +63,12 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 - X yalnız okunur (invest/x_api twitterapi.io; anahtar yoksa Apify, o da yoksa Enes'ten anahtar istenir); hiçbir hesaba giriş yok. Kredi bütçesi tweet tarafıyla ortaktır (kural 206-C): günde en çok ~3.000 kredi.
 - Alpha Vantage günlük ~25 istek tweet tarafıyla ortak: önce Unusual Whales, AV yalnız eksikler için.
 - Bu görev tweet atmaz, Buffer'a dokunmaz.
+
+## 6. İzinli hisse listesi (Enes 12.12.2026 21:10)
+
+Enes ara sıra (yaklaşık haftada bir) "sadece bu hisseler arasından seçim yapabilirsin" diye bir liste gönderir; bu, alabileceği hisselerin listesidir.
+1. Liste gelince `veri/izinli_hisseler.json`'a yazılır: `{"tarih": "...", "kaynak": "Enes", "hisseler": [...]}`; eski liste `veri/izinli_hisseler_arsiv.jsonl`'a taşınır. Her yeni liste eskisinin yerine geçer. Liste hangi sohbete gelirse gelsin (tweet sohbeti dahil) bu dosyaya yazılır, commit + push.
+2. **Seçim yalnız listeden:** hisse önerisi, portföye ekleme, değişim önerisi, hisse kuyruğuna "aday" olarak girme ve "en uygun hisseler" sıralaması yalnız listedeki hisselerden yapılır. Listede olmayan hisse yalnız rakip/kıyas ya da sektör göstergesi olarak okunabilir, asla öneri olmaz.
+3. Sektör araştırması sürer ama sektör hükmünde "bu sektörden listede kaç ve hangi hisse var" yazılır; listede hissesi olmayan sektöre ağırlık önerilmez.
+4. Yeni liste geldiğinde o gün: portföydeki hisselerden listede olmayan varsa Enes'e tek satırla bildirilir (öneri yok, yalnız bilgi); hisse kuyruğu listeye göre yeniden kurulur (listede olmayan adaylar çıkarılır, listede olup çalışılmamış ve makroya uyumlu olanlar eklenir); `plan.json`'a liste tarihi yazılır.
+5. Dosya yoksa ya da boşsa mevcut evren (03 hisse karnesi + Enes'in eklediği hisseler) geçerlidir. Liste 14 günden eskiyse Enes'e günlük mesajın sonunda bir kez "yeni liste var mı" diye hatırlatılır.
