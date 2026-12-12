@@ -6,6 +6,18 @@ Enes 11.12.2026 15:51: portföy kontrolleri de Twitter devir sistemine bağlı. 
 
 Portföy görevleri ve mesajları tweet sohbetinden **ayrı** bir sohbette çalışır; tweet sohbetine portföy mesajı gelmez. Şu an görevler 11.12.2026'da açılan portföy sohbetinde. Hesap/sohbet devrinde `devir.py hazirla` listesindeki "Portföy:" satırları tweet sohbetinde send_later ile kurulmaz; `create_trigger` ile (run_once_at = listedeki zaman, prompt = listedeki mesaj) kurulur ve her biri tweet sohbetinden bağımsız bir oturumda çalışır. Zincir görevler (genel, derin, X, çeyreklik) bir sonrakini kendi oturumlarında `send_later` ile kurar. Enes yeni hesapta ayrı bir portföy sohbeti açıp "portföy görevlerini kur" derse görevler o sohbette send_later ile kurulur.
 
+## PORTFÖY SOHBETİ DEVRİ (Enes 12.12.2026 21:24; "Ayrı sohbet" bölümünün önündedir)
+
+Portföy işleri, devralan (AKTİF) hesabın **tek bir ayrı portföy sohbetinde** yürür; bütün portföy mesajları o sohbetten gelir. Tweet sohbetine portföy mesajı gelmez. Ayrı oturumlarda (create_trigger) çalıştırma yalnız portföy sohbeti yokken geçici çözümdür.
+
+Enes yeni hesapta (ya da aynı hesapta) yeni bir sohbet açıp şunu yazar: "Bu portföy sohbeti, devral" (+ twitterapi.io anahtarı). Portföy sohbeti sırayla, soru sormadan:
+1. add_repo enesuludg6-debug/kontra-gorsel (push), klon, register_repo_root. Anahtar verildiyse `~/.gizli/twitterapi_key` (dosyaya, repoya asla), `python3 invest/x_api/xapi.py test`.
+2. `invest/AKTIF_HESAP.md` AKTIF etiketini okur (değiştirmez; tweet devri ayrı iştir). Portföy görevlerindeki `HESAP=` bu etiket olur.
+3. `list_triggers` (bütün sayfalar): adı "Portföy:" ile başlayan, etkin ve başka oturuma bağlı ya da ayrı oturumda çalışan (create_trigger) her görev için aynı ad, aynı zaman, aynı mesajla (HESAP etiketi güncel) **bu sohbette send_later** kurulur, sonra eski görev `delete_trigger` ile silinir (çift çalışma olmasın). Kayıtlı ama hiç kurulmamış görevler için `invest/alt_veri/zamanli_isler.json` "Portföy:" satırları da kontrol edilir; zamanı geçmiş zincir görevi (genel/derin/X/günlük araştırma) bugün uygun saate kurulur.
+4. Her kurulumdan sonra `python3 invest/devir.py kaydet "<ad>" "<at>" "<mesaj>"`; commit + push (yalnız portfoy/ ve zamanli_isler.json).
+5. Enes'e tek mesaj: "Portföy sohbeti devraldı: <n> görev, sıradaki <ad> <saat>."
+Bundan sonra Enes portföy sorularını bu sohbete sorar; bu sohbet portföy dışı (tweet) işi yapmaz.
+
 ## Kilit
 
 Görev en başta `invest/AKTIF_HESAP.md` içindeki `AKTIF:` satırına bakar; mesajdaki `HESAP=` etiketiyle aynı değilse hiçbir şey yapmaz ve kendini kapatır. Portföy görevlerinde kural 146 oturum kilidi uygulanmaz (görevler tweet zincirinden ayrı bir sohbette çalışabilir); yalnız AKTIF etiketi kontrol edilir.
