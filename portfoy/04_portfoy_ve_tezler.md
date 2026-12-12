@@ -31,23 +31,23 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 
 | Tez | Olasılık | Durum | Son kontrol | Son kanıt |
 |---|---|---|---|---|
-| Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır) — baz %48 · boğa %19 · ayı %33 | %48 (baz) | Destekleniyor (baskı arttı) | 11.12.2026 derin | 10.12 satışı: bankalar ayı eşiğinde, Nscale finansman duraklaması; ayı +3 |
+| Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır) — baz %46 · boğa %19 · ayı %35 | %46 (baz) | Destekleniyor (baskı arttı) | 12.12.2026 X taraması | OpenAI Kasım geliri +%3, kurumsal ürün hedefin %42 gerisinde, 50 mr $ gelir hızına karşı ~750 mr $ taahhüt (WSJ): finansman zincirinin tepesinde ilk talep çatlağı; ayı +2 |
 | Makro: Fed 1-2 artışla durur | %70 | Destekleniyor | 12.12.2026 genel | Kasım çekirdek TÜFE %0,2 (beklenti); nokta grafiği 2027 medyan 2 artış (tezin üst sınırı, ~yarısı 3 görüyor); Ocak artışı ~%74-76, 50 bp fiyatlanmıyor |
-| Makro: kredi stresi neocloud ile sınırlı kalır | %62 | İzlemede · belirsizlik arttı | 11.12.2026 derin | Nscale saha duraklaması (neocloud içinde, tezle tutarlı) ama bankalar ayı eşiğinde (yayılma işareti mi, belirsiz) −3 |
+| Makro: kredi stresi neocloud ile sınırlı kalır | %58 | İzlemede · belirsizlik arttı | 12.12.2026 X taraması | OpenAI gelir duraklaması (orta −7: ORCL ve neocloud'un ana alıcısı); PIMCO: HY stresi tabanda, HY primi ~%3,52 < %4 (zayıf +3) |
 | Sektör: optik darboğaz 2027 boyunca sürer | %75 | Destekleniyor | 11.12.2026 | CIEN birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ |
-| Sektör: bağlantı çiplerinde kısıt ve fiyatlama gücü sürer | %70 | Destekleniyor | 11.12.2026 | ALAB Q4 rehberi 730-750 mn $; SITM wafer kısıtı 2027 |
-| Sektör: güç ve soğutma darboğazı sürer | %62 | İzlemede | 11.12.2026 derin | Finansmansız neocloud sahaları fiziksel inşaatı erteliyor (Nscale 460 MW) −3; VRT haftada −%17 |
+| Sektör: bağlantı çiplerinde kısıt ve fiyatlama gücü sürer | %67 | Destekleniyor (fiyatlama sorgulanıyor) | 12.12.2026 X taraması | CRDO non-GAAP brüt marj %67,6 → Q3 rehberi %65-67 (talep güçlü, gelir rehberi +%20; fiyatlama baskısı) −3 |
+| Sektör: güç ve soğutma darboğazı sürer | %59 | İzlemede | 12.12.2026 X taraması | Nvidia 10-Q neocloud sermaye gecikmesini resmen yazdı + BI neocloud capex tahmini −%40; hiper ölçekli 2027 tahminleri yukarı (Stifel 1,1 tn $) kısmen dengeliyor; net −3. Texas izin duraklaması kalktı (yayılma yok) |
 | Sektör: AI hesaplamada kendi nakdiyle büyüyen kazanır | %75 | Destekleniyor | 11.12.2026 | AVGO yıllık FCF 45,3 mr $ |
-| Sektör: sunucu (AI siparişleri gelire döner) | %57 | İzlemede | 11.12.2026 19:50 | Nvidia yurt dışı bölgesel bulutlara sistemleri kendisi verecek (aracı riski); kapsam dar, −3 |
+| Sektör: sunucu (AI siparişleri gelire döner) | %54 | İzlemede | 12.12.2026 X taraması | Neocloud finansman gecikmesi (Nvidia 10-Q, BI) DELL'in neocloud müşterilerine dokunuyor; pay bilinmiyor −3 |
 | Sektör: platformlar düşüşte dengeleyici | %70 | Destekleniyor | 11.12.2026 | 6 Ekim'den beri sepet −%12,6 |
 | AMZN | %70 | Destekleniyor | 11.12.2026 | AWS +%39, birikmiş gelir 578 mr $ |
 | AVGO | %75 | Destekleniyor | 11.12.2026 | AI yarı iletken geliri 22,3 mr $ (+%245) |
 | CIEN | %75 | Destekleniyor | 11.12.2026 | 10.12 bilançosu, birikmiş sipariş 10,9 mr $ |
 | COHR | %55 | İzlemede | 11.12.2026 | İşletme nakdi −92,7 mn $; sipariş takvimi 2027 sonuna dolu |
-| VRT | %65 | Destekleniyor | 11.12.2026 | Organik sipariş +%100 üstü |
-| DELL | %57 | Zayıfladı (bozulmadı) | 11.12.2026 19:50 | Nvidia mülkiyet modeli yalnız yurt dışı bölgesel bulutlar ve Vera Rubin'den itibaren; 132,3 mr $ birikmiş siparişin bu segmentteki payı bilinmiyor (25.02 bilançoda sorulacak) |
+| VRT | %62 | İzlemede | 12.12.2026 X taraması | Neocloud kümesi −3 (sektörle aynı kök); ileri F/K ~18-20x (5 yıl ort. 27x), Q4 birikmiş sipariş 15 mr $ üstü test |
+| DELL | %54 | Zayıfladı (bozulmadı) | 12.12.2026 X taraması | Neocloud kümesi −3 (sektörle aynı kök); 25.02 bilançoda birikmiş siparişin neocloud ve yurt dışı bölgesel bulut payı sorulacak |
 | SITM | %60 | Destekleniyor | 11.12.2026 | Veri merkezi geliri +%202; 2031 vadeli tahvil |
-| ALAB | %70 | Destekleniyor | 11.12.2026 | 12 ay gelir +%115, borçsuz |
+| ALAB | %64 | İzlemede | 12.12.2026 X taraması | Marvell CEO: 'özel UALink anahtarlarına artık pazar yok' (rakip yorumu, ALAB'ın ölçek büyütme ürün planına dokunuyor) −3; CRDO marj baskısı −3; yönetim kurulu başkanına bağlı 77 mn $ planlı satış |
 | NVT | %65 | Destekleniyor | 11.12.2026 | Satış +%44, organik sipariş düşük çift hane |
 | RKLB (Enes'in tezi) | %50 | İzlemede | 11.12.2026 | Eşikte; Enes'in bilinçli tercihi (K-002), karnede izleniyor |
 
@@ -136,7 +136,7 @@ Uyuşan: Fed 1-2 artış tarafı, bellek/yazılım/neocloud dışarıda, platfor
 
 ## 5. Makro tetikleyiciler (senaryo olasılıklarını değiştirir)
 
-Mevcut olasılıklar: baz %50, boğa %20, ayı %30.
+Mevcut olasılıklar: baz %46, boğa %19, ayı %35 (12.12 X taraması).
 
 | Tarih | Olay | Ne olursa ne değişir |
 |---|---|---|
