@@ -622,3 +622,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 19:45 (12.12) DEVRAL: AKTIF=L, oturum b8f52391-ac22-58c3-96e2-b3fb73a87d0e
 - 12.12 19:47 DEVRAL tamam (L): nabız 20:05 (hafta sonu 2 saatte bir), hızlı tarama Pzt 16:35, 10 portföy görevi create_trigger ile ayrı oturumda. EKSİK: twitterapi.io anahtarı (Enes'ten istendi). Eski K zinciri bu hesapta yok.
 - 12.12 19:47 twitterapi anahtarı yerleşti (L), xapi test success, kurulum TAMAM.
+- 12.12 19:50 KURAL (Enes): 'Ne demiştik, ne oldu' Enes'e sormadan atılmaz; takvim.json + BASLA.md (mevcut satıra eklendi, bütçe korunur).
