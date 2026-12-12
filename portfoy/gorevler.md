@@ -68,6 +68,8 @@ Soru: son kontrolden bu yana ne değişti, bir tetikleyici çalıştı mı? Önc
 | Portföy: genel kontrol | 5 günde bir 12:47 (zincir; ilki 12.12.2026) | Genel kontrol listesi (hafif) |
 | Portföy: derin kontrol | 15 günde bir 18:17 (zincir; ilki 12.12.2026) | Derin kontrol listesi |
 | Portföy: X taraması | 10 günde bir 15:47 (zincir; ilki 12.12.2026) | X taraması listesi |
+| Portföy: rakip bilanço ORCL | 15.12.2026 10:35 (send_later, portföy oturumu) | ORCL RPO, capex finansmanı, CDS → platform ve kredi tezi |
+| Portföy: rakip bilanço MU ve JBL | 18.12.2026 10:35 (send_later, portföy oturumu) | MU HBM/bellek döngüsü (bellek giriş kriteri), JBL AI geliri → DELL/sunucu |
 | Portföy: Kasım ÜFE | 15.12.2026 17:15 | Kasım ÜFE (BLS) → enflasyon ve Fed tezi |
 | Portföy: Kasım PCE | 23.12.2026 17:15 | Kasım PCE (BEA) → çekirdek PCE, Fed tezi |
 | Portföy: Aralık TÜFE | 13.01.2027 17:15 | Aralık TÜFE (BLS) → Ocak FOMC olasılığı |

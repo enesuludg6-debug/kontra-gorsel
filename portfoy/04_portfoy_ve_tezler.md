@@ -32,7 +32,7 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 | Tez | Olasılık | Durum | Son kontrol | Son kanıt |
 |---|---|---|---|---|
 | Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır) — baz %48 · boğa %19 · ayı %33 | %48 (baz) | Destekleniyor (baskı arttı) | 11.12.2026 derin | 10.12 satışı: bankalar ayı eşiğinde, Nscale finansman duraklaması; ayı +3 |
-| Makro: Fed 1-2 artışla durur | %70 | Destekleniyor | 11.12.2026 derin | Ocak artış olasılığı ~%76: tezle tutarlı (1-2 artış); 50 bp fiyatlanmıyor |
+| Makro: Fed 1-2 artışla durur | %70 | Destekleniyor | 12.12.2026 genel | Kasım çekirdek TÜFE %0,2 (beklenti); nokta grafiği 2027 medyan 2 artış (tezin üst sınırı, ~yarısı 3 görüyor); Ocak artışı ~%74-76, 50 bp fiyatlanmıyor |
 | Makro: kredi stresi neocloud ile sınırlı kalır | %62 | İzlemede · belirsizlik arttı | 11.12.2026 derin | Nscale saha duraklaması (neocloud içinde, tezle tutarlı) ama bankalar ayı eşiğinde (yayılma işareti mi, belirsiz) −3 |
 | Sektör: optik darboğaz 2027 boyunca sürer | %75 | Destekleniyor | 11.12.2026 | CIEN birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ |
 | Sektör: bağlantı çiplerinde kısıt ve fiyatlama gücü sürer | %70 | Destekleniyor | 11.12.2026 | ALAB Q4 rehberi 730-750 mn $; SITM wafer kısıtı 2027 |
