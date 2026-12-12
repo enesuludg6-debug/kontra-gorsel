@@ -631,3 +631,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 20:52 Portföy zincirleri (genel 12:47, X 15:47, derin 18:17) devir boşluğunda kaçmıştı (devir.py geçmiş zamanı atlıyor); bu akşam 21:17/21:47/22:17 create_trigger ile ayrı oturumda kuruldu, sonrası kendi zincirinde.
 - 12.12 21:12 KURAL (Enes): izinli hisse listesi; portföy seçimleri yalnız Enes'in haftalık listesinden (portfoy/12 §6, README). Liste bu sohbete gelirse de portfoy/veri/izinli_hisseler.json'a yazılır.
 - 12.12 21:14 Enes: hisse analizi geliştirmeleri (ters DCF, söz karnesi, çapraz doğrulama, KPI, konumlanma, portföye katkı, puan kartı, tez kartı) + haberde tez kontrolü (sağlam/sarsıldı/bozuldu) -> portfoy/12 §7-8.
+- 12.12 21:17 Enes: yalnız 9. madde (kaynak ağırlığı otomatik) -> portfoy/12 §9. Diğer 8 öneri eklenmedi.

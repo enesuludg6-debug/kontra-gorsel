@@ -97,3 +97,12 @@ Her günlük oturumda (Adım 1'den hemen sonra) portföy hisseleri, izinli liste
    - Olumlu haberde de aynı: "güçlendi" ya da "haklıydım kriterine yaklaştı".
 3. **Kayıt:** hissenin defterine (haber, kaynaklar, teyit, hüküm, olasılık önce → sonra), `veri/kanit_defteri.csv`'ye; aynı olaydan türeyen haberler tek kanıt (08 §12-2).
 4. **Mesaj:** "sarsıldı" ya da "bozuldu" hükmü günlük mesajın en başına yazılır; "bozuldu" ise ayrıca öneri ve karar kartı. "Sağlam" hükümler mesajda tek satırda toplanır.
+
+## 9. Kaynak ağırlığının otomatik güncellenmesi (Enes 12.12.2026 21:16)
+
+1. Her kurum, banka, analist ve X hesabının ölçülebilir iddiası (vade ve eşikle) kaydedilir: X hesapları `veri/x_hesap_karnesi.csv`, kurum ve analistler `veri/kurum_karnesi.csv` (kaynak, tarih, iddia, vade, eşik, sonuç: tuttu/tutmadı/kısmen).
+2. Vadesi gelen iddiaların sonucu her günlük oturumda işlenir; her pazartesi oturumu tüm karneyi günceller.
+3. **Ağırlık:** her kaynağın isabet oranı (en az 5 sonuçlanmış iddiadan sonra; öncesinde nötr 1,0) ağırlığa çevrilir: isabet ≥%70 → 1,5 · %55-70 → 1,2 · %45-55 → 1,0 · %30-45 → 0,7 · <%30 → 0,4. Ağırlıklar `veri/kaynak_agirlik.csv`'de tutulur.
+4. Kanıt tartılırken (08 §9 ve §12) kaynağın görüşü bu ağırlıkla çarpılır: isabetli kaynağın orta kanıtı güçlüye, isabetsiz kaynağın orta kanıtı zayıfa yaklaşır. Birincil veri (SEC, şirket rakamı, resmi istatistik) her zaman tam ağırlıktadır, karneye girmez.
+5. Kaynağın alanı ayrı tutulur: makroda isabetli bir hesap hisse seçiminde otomatik ağırlık almaz (karne alan bazında: makro / sektör / hisse).
+6. Ayda bir mesajda en isabetli ve en isabetsiz 3 kaynak tek satırla Enes'e bildirilir.
