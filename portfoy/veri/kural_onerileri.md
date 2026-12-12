@@ -16,3 +16,15 @@
 - Gözlem: 12.12 X taramasında @the_chart_life "SNDK zirveden %72 aşağıda" dedi; rakam fiyat geçmişiyle teyit edilmeden tartışmaya girdi (hakem bunu dışarıda bırakmak zorunda kaldı).
 - Önerilen kural: fiyat ve yüzde iddiaları (zirveden düşüş, X ayda %Y) her zaman UW fiyat geçmişiyle kendimiz hesaplanır; hesaplanmadan kanıt defterine ve muhakeme kartına girmez.
 - Fayda: ucuz (UW çağrısı, X kredisi yok), basit bir hatayı tamamen kapatır.
+
+## 12.12.2026 · Claude kullanımı odaklı (Enes 22:39)
+
+### Ö-4 · VERİM (Claude) · tüm katmanlar · durum: öneri
+- Gözlem: her günlük oturum 01_asama1_makro.md (409 satır), 02 (307), 04 (168), 08 (121), 12 ve 13'ü baştan okuyacak şekilde kurulu; bunların çoğu her gün değişmiyor ama her gün yeniden bağlama giriyor.
+- Önerilen kural: oturum kural dosyalarını (12, 13, 08) her gün tam okur (iş kuralı bunlar), ama büyük arka plan belgeleri (01, 02, 03) yalnız ilgili bölümüyle grep/satır aralığıyla okunur; DURUM.md tek sayfa özet olarak kalır.
+- Fayda: oturum başına tahminen on binlerce token daha az; iş adımı değişmez.
+
+### Ö-5 · VERİM (Claude) · tüm katmanlar · durum: öneri
+- Gözlem: defterler (makro.md, sektör ve hisse defterleri) her gün büyüyecek ve her oturum "baştan sona okur" kuralıyla her gün daha pahalı hale gelecek.
+- Önerilen kural: her defterin başında güncel "özet kartı" (görüş, güven, açık sorular, okunan kaynak listesi) tutulur; oturum önce özeti okur, eski girişleri yalnız gerektiğinde açar; 30 günden eski günlük girişler `arsiv/` dosyasına taşınır (silinmez).
+- Fayda: kullanım zamanla artmaz, sabit kalır. "Yeni bilgi / tekrar yok" kuralı okunan kaynak listesiyle korunur.
