@@ -1,0 +1,65 @@
+# 12 · Günlük derin araştırma: makro → sektör → hisse (birikerek)
+
+Enes 12.12.2026 21:02: "Düzenli makro fikirleri ve olayları X taramasında, sitelerde, kurum raporlarında araştırsın, her türlü fikri analiz edip kendi kararını versin; sonra makro görüşümüze en uyumlu sektörleri bulup çok detaylı araştırsın; sonra o sektörlerden en uygun hisseleri bulup temel analiz yapsın, bütün siteleri, yazıları, bilançoları, iyi ve kötü görüşleri okusun. 5-10 dakikalık analiz olmasın. Her gün 1 kere çalışsın, bir hisseyi ya da sektörü tek günde bitirmesin; her geçen gün daha çok araştırsın, karşılaştırsın, öğrensin."
+
+Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uygulanır. Görev adı: **"Portföy: günlük araştırma"**, her gün 07:43 TSİ, ayrı oturumda.
+
+## 1. Temel ilke: birikimli araştırma
+
+1. **Tek günde bitmez.** Makro görüş hiç bitmez, her gün güncellenir. Bir sektör en az **5 oturumda**, bir hisse en az **5 oturumda** çalışılır; konu ancak 3. bölümdeki "olgunluk" şartları dolunca "olgun" sayılır, olgunlaştıktan sonra da ayda en az 1 kez yeniden açılır.
+2. **Defter.** Her konunun kalıcı defteri vardır: `arastirma/makro.md`, `arastirma/sektor/<sektor>.md`, `arastirma/hisse/<TICKER>.md`. Her oturum önce ilgili defteri baştan sona okur, sonra yalnız **yeni** bilgi ekler. Aynı bilgi ikinci kez yazılmaz; daha önce okunan kaynak yeniden özetlenmez (defterin "Okunan kaynaklar" listesi kontrol edilir).
+3. **Her oturumun sonunda her defterde:** "Bugün ne öğrendim (yeni)", "Önceki görüşümle fark", "Görüşüm şimdi (güven %)", "Açık sorular → yarın ilk iş". Ertesi oturum açık sorulardan başlar.
+4. **Karşılaştırma zorunlu.** Her oturumda incelenen konu en az bir başkasıyla kıyaslanır: sektör ↔ diğer sektörler, hisse ↔ aynı sektördeki en az 2 rakip ve portföydeki hisse. Kıyas tablosu defterde birikir.
+5. **Derinlik ölçüsü (5-10 dakikalık analiz yasak).** Her oturumda en az: makro bölümünde 8 kaynak, sektör bölümünde 8 kaynak, hisse bölümünde 10 kaynak gerçekten açılıp okunur (arama özeti kaynak sayılmaz). Her bölümde X taraması yapılır. Sayılar defterin oturum satırına yazılır; eksik kalırsa nedeni yazılır.
+6. **Öğrenme.** Her pazartesi oturumu bir önceki haftanın tahminlerini (`09_tahmin_karnesi.md`) ve görüş değişikliklerini kontrol eder: hangi kaynak/hesap haklı çıktı, hangisi yanıldı → `veri/x_hesap_karnesi.csv` ve kurum isabeti güncellenir; hangi yöntem işe yaradı → `11_dersler.md`.
+
+## 2. Günlük akış (her oturum, sırayla)
+
+**Adım 0, hazırlık.** Kilit (AKTIF etiketi), `git pull`, `DURUM.md`, `arastirma/plan.json` (kuyruk ve sayaçlar), bugünün bölüm sırası.
+
+**Adım 1, makro (her gün).**
+- Son 24 saatin (pazartesi 72 saatin) olayları: Fed konuşmaları ve kararları, veri (TÜFE, ÜFE, PCE, istihdam, ISM, perakende, JOLTS, GSYH), faizler ve getiri eğrisi, dolar, petrol, kredi primleri (HY, IG, neocloud tahvilleri), jeopolitik, düzenleme, hiper ölçekli capex haberleri.
+- Kaynak türleri (her gün en az 4 türden): birincil veri (Fed, BLS, BEA, Hazine, CME FedWatch), büyük banka ve kurum raporları (07 A listesi: GS, MS, JPM, BofA, Citi, UBS, Barclays, DB, BlackRock, Bernstein, Jefferies vb.; X'te ya da basında paylaşılan özetleri, kurumun kendi sayfasından teyit), haber ajansları (Reuters, Bloomberg/CNBC/FT manşetleri ve erişilebilen metinler), X taraması (makro hesaplar, ekonomistler, strateji ekipleri; yakın ve karşıt ayrı ayrı), tahmin piyasaları (yalnız olasılık verisi olarak).
+- Her fikir için: kim söylüyor, dayandığı varsayım, bunu test eden veri, bizim kararımız (katılıyorum / katılmıyorum / belirsiz + gerekçe rakamla). Kalabalık ve anlatı kanıt değildir (08 §1).
+- Sonuç: `arastirma/makro.md` günlük girişi + senaryo olasılıkları (baz/boğa/ayı/kuyruk) gerekiyorsa 08 §9 ölçeğiyle güncellenir. **Makro görüş cümlesi** (3-5 cümle) her gün yeniden yazılır; değiştiyse neyin değiştirdiği yazılır.
+
+**Adım 2, makroya uyum sıralaması (her gün, kısa).** 13 alt sektör (02) ve portföy dışı adaylar bugünkü makro görüşe göre "uyum puanı" (0-10) alır: faiz duyarlılığı, capex döngüsüne bağımlılık, finansman ihtiyacı, fiyatlama gücü, değerleme, kalabalık. Sıralama `arastirma/plan.json`'a yazılır; sıralama değişirse nedeni defterde. Sektör kuyruğu bu sıralamadan beslenir (en uyumlu ve en az çalışılmış önce).
+
+**Adım 3, sektör derinleşme (her gün 1 sektör, kuyruktan).** Bir sektörün 5 oturumu (sırayla, her oturum öncekinin açık sorularından başlar):
+1. Talep ve döngü: kim alıyor, ne kadar, kaç yıl sürer; sipariş/birikmiş sipariş, hiper ölçekli capex payı.
+2. Arz, rekabet ve darboğaz: kapasite, fiyatlama gücü, Çin ve teknoloji riski; sektör araştırma kurumları (TrendForce, Dell'Oro, LightCounting, SemiAnalysis özetleri).
+3. Kurum ve banka görüşleri + X taraması: sektörün boğa ve ayı tezleri yan yana, her birinin varsayımı ve kendi teyidimiz.
+4. Finansal kıyas: sektördeki bütün hisselerin büyüme, marj, nakit, borç, değerleme, beta/yakalama (02 yöntemi) tablosu; makroya göre senaryo davranışı.
+5. Hüküm: makro görüşle uyum, en iyi 3-5 hisse adayı (hisse kuyruğuna), sektör ağırlığı için öneri (yalnız 06/08 çerçevesiyle, karar kartıyla).
+
+**Adım 4, hisse derinleşme (her gün 1-2 hisse, kuyruktan).** Bir hissenin 5 oturumu:
+1. İş modeli ve son 8 çeyrek: gelir kalemleri, müşteri yoğunlaşması, marj, nakit akışı, borç ve seyrelme (10-K/10-Q, şirket sunumu).
+2. Bilanço görüşmeleri: son 2-4 görüşme dökümü (Alpha Vantage, şirket sitesi, açık döküm kaynakları); rehber, tonun değişimi, analistlerin üstüne gittiği riskler, geçiştirilen konular.
+3. Dış görüşler: hisse siteleri ve yazılar (Simply Wall St, Alpha Spread, Seeking Alpha'nın açık kısmı, Motley Fool, Morningstar özeti, Barron's/MarketWatch/Investing.com, kurum notları ve hedef fiyatları), X taraması (boğa ve ayı en güçlü 3'er görüş), açığa satıcı raporları; her iddia kendi verimizle sınanır.
+4. Rakip kıyası ve değerleme: en az 2 rakip + portföydeki ilgili hisse ile tablo; değerleme bandı (08 §7-5), senaryo bazlı beklenen getiri, beta ve yakalama.
+5. Hüküm: tez (3 varsayım), "yanıldım" kriterleri (önceden yazılır), olasılık, makroya uyum, portföydeki hisseyle "açıkça daha iyi mi" testi; öneri varsa karar kartı.
+
+**Adım 5, birleştirme.** Bugünkü makro, sektör ve hisse bulguları birbirine bağlanır (08 §12 büyük resim sentezi). Makro görüş bir sektörü, sektör bulgusu bir hisseyi etkiliyorsa ilgili defterlere çapraz not düşülür. Portföy hisseleri için tez olasılıkları 08 §9'a göre güncellenir.
+
+**Adım 6, kayıt ve mesaj.** Defterler, `plan.json`, gerekiyorsa `DURUM.md`, `05_karar_gunlugu.md`, `09_tahmin_karnesi.md` (yeni ölçülebilir tahminler); yalnız `portfoy/` ve `invest/alt_veri/zamanli_isler.json` commit + push. Enes'e tek mesaj (SendUserMessage): önce makro görüş (3-5 cümle, değişti mi), sonra sektör sıralaması (ilk 5), bugün çalışılan sektör ve hisse(ler)de öğrenilen en önemli 3 şey ve oturum sayısı (ör. "VRT 3/5"), olgunlaşan konu varsa hüküm ve öneri (karar kartıyla), en sonda varsa "Tweet fikri" (en fazla 2; 06 kuralı). Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
+
+## 3. Olgunluk şartları
+
+- **Sektör olgun:** 5 oturum tamam; en az 30 farklı kaynak; en az 3 kurum/banka görüşü; boğa ve ayı tezlerinin her biri kendi verimizle sınanmış; sektördeki bütün hisselerin kıyas tablosu var; makro uyum hükmü yazılmış.
+- **Hisse olgun:** 5 oturum tamam; en az 40 farklı kaynak; son 4 çeyrek rakamları ve en az 2 görüşme dökümü okunmuş; en az 3 kurum görüşü ve X'te en güçlü 3 boğa + 3 ayı görüşü sınanmış; en az 2 rakiple kıyas; değerleme bandı; tez, "yanıldım" kriterleri ve olasılık yazılmış.
+- Olgun konu kuyruğun sonuna gider ve en geç 30 günde bir (ya da bilanço/büyük olayda hemen) yeniden açılır; her yeniden açılışta "önceki hükmüm hâlâ geçerli mi" sorusu önce cevaplanır.
+
+## 4. Kuyruk ve öncelik (`arastirma/plan.json`)
+
+- **Sektör kuyruğu:** makro uyum puanı yüksek ve çalışılmamış/az çalışılmış sektör önce. Portföydeki sektörler ve 04 §1c'de giriş kriterine yaklaşan portföy dışı sektörler öne alınır.
+- **Hisse kuyruğu:** olgunlaşan sektörlerin en iyi adayları + portföy hisseleri (her portföy hissesi 60 günde en az bir kez tam 5 oturumluk yeniden çalışılır) + Enes'in eklediği hisseler. Bilançosu 10 gün içinde olan portföy hissesi öne alınır.
+- Aynı gün en fazla 1 sektör ve 2 hisse. Bir konu yarım kalırsa ertesi gün oradan sürer; sıradaki konuya atlamak yok.
+- Enes bir konu isterse kuyruğun başına girer.
+
+## 5. Sınırlar
+
+- Portföy ağırlıkları bu görevle doğrudan değişmez: öneri yalnız 06 karar çerçevesi, 08 kuralları ve karar kartıyla gider; son karar Enes'in.
+- Paralı ya da giriş isteyen sayfa dolanılmaz ("erişilemedi" yazılır). Metinler kopyalanmaz, kendi cümlemizle özetlenir; kısa alıntı gerekirse 15 kelimeyi geçmez.
+- X yalnız okunur (invest/x_api twitterapi.io; anahtar yoksa Apify, o da yoksa Enes'ten anahtar istenir); hiçbir hesaba giriş yok. Kredi bütçesi tweet tarafıyla ortaktır (kural 206-C): günde en çok ~3.000 kredi.
+- Alpha Vantage günlük ~25 istek tweet tarafıyla ortak: önce Unusual Whales, AV yalnız eksikler için.
+- Bu görev tweet atmaz, Buffer'a dokunmaz.

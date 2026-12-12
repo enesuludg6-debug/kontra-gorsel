@@ -64,6 +64,7 @@ Soru: son kontrolden bu yana ne değişti, bir tetikleyici çalıştı mı? Önc
 
 | Ad | Zaman (TSİ) | Özel iş |
 |---|---|---|
+| Portföy: günlük araştırma | Her gün 07:43 (zincir; ilki 13.12.2026) | 12_gunluk_arastirma.md: makro → sektör uyumu → 1 sektör + 1-2 hisse derinleşme, birikimli defterler |
 | Portföy: genel kontrol | 5 günde bir 12:47 (zincir; ilki 12.12.2026) | Genel kontrol listesi (hafif) |
 | Portföy: derin kontrol | 15 günde bir 18:17 (zincir; ilki 12.12.2026) | Derin kontrol listesi |
 | Portföy: X taraması | 10 günde bir 15:47 (zincir; ilki 12.12.2026) | X taraması listesi |

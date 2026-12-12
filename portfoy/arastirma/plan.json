@@ -1,0 +1,9 @@
+{
+ "not": "12_gunluk_arastirma.md §4. Sıralama ilk oturumda makro uyum puanıyla yeniden kurulur.",
+ "son_oturum": null,
+ "oturum_sayisi": 0,
+ "makro_uyum": {},
+ "sektor_kuyrugu": ["Elektrik, enerji, soğutma", "Optik ağ", "Bağlantı çipleri", "AI hesaplama ve özel çip", "Büyük platformlar", "Sunucu ve üretim hizmeti", "Uzay", "Bellek ve depolama", "Yarı iletken ekipman ve paketleme", "Neocloud", "Yazılım, veri, siber", "Savunma ve kamu güvenliği", "Sağlıkta AI"],
+ "hisse_kuyrugu": ["COHR", "RKLB", "DELL", "AMZN", "AVGO", "CIEN", "VRT", "SITM", "ALAB", "NVT"],
+ "durum": {}
+}

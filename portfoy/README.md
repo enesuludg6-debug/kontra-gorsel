@@ -28,6 +28,7 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 | `09_tahmin_karnesi.md` | Ölçülebilir tahminler, olasılıklar ve sonuçlar (isabet takibi) |
 | `10_karar_karnesi.md` | Karar karnesi, gölge portföyler, eşik ayarı |
 | `11_dersler.md` | Çeyreklik incelemelerden çıkan dersler |
+| `12_gunluk_arastirma.md` | Günlük derin araştırma: makro → sektör → hisse, birikimli defterler (`arastirma/`), her konu en az 5 oturum (Enes 12.12 21:02) |
 | `kararlar/` | Karar kartları (şablon + her karar) |
 | `komutlar/` | Enes'in portföy komutu (beta şartsız) ve portföy kurma komutu |
 | `veri/` | Fiyatlar (closes.csv), sektör haritası, puanlar, ölçümler, simülasyon sonuçları |
