@@ -78,6 +78,17 @@ Her çelişkide iki tarafın **neden** ayrıştığı aşağıdaki türlerden bi
 3. "İyi muhakeme kötü sonuç" ile "kötü muhakeme şanslı sonuç" ayrılır (08 §6-1); karne sonucu değil süreci ödüllendirir.
 4. Kalibrasyon: %70 dediğimiz hükümlerin yaklaşık %70'i tutuyor mu? Sistematik aşırı ya da eksik güven varsa olasılıklar ona göre düzeltilir (Brier, 08 §7-1).
 
+## 8-B. Haklı tarafı seçme gücünü artıran ekler (Enes 12.12.2026 21:48; onaylı: 1, 2, 4, 5, 6, 7)
+
+1. **Önce veri, sonra görüş.** Her çelişkide hiçbir yorum okunmadan önce yalnız ham veriyle (resmi veri, şirket rakamı, fiyat/akış verisi) **ön hüküm** yazılır (olasılık + bir cümle gerekçe). Görüşler ondan sonra okunur; kartta "ön hüküm → son hüküm" ve hükmü değiştiren görüş(ler) ile nedeni yazılır. İlk okunan güçlü yorumun kararı yönlendirmesi (çapalama) böylece görünür olur.
+2. **Mekanizma testi.** Her tarafın iddiası bir neden-sonuç zinciri olarak yazılır (ör. faiz ↑ → borçlanma maliyeti ↑ → veri merkezi yatırımı ertelenir → optik siparişi ↓). Zincirin her halkası ayrı ayrı veriyle kontrol edilir: doğrulandı / doğrulanamadı / çürütüldü. Halkası çürütülen taraf ciddi biçimde zayıflar; doğrulanamayan halka "açık risk" olur. Haklı taraf, zinciri en sağlam olandır; en çok konuşulan değil.
+3. **Dışarıdan ve içeriden bakış.** İki ayrı tahmin yazılır: (a) dışarıdan: benzer durumların tarihte nasıl bittiği (taban oran, referans sınıfı); (b) içeriden: bu duruma özgü ayrıntılar. İkisi arasında 20 puandan büyük fark varsa farkın gerekçesi yazılmadan hüküm verilmez; gerekçe zayıfsa hüküm dışarıdan bakışa yaklaştırılır.
+4. **Geçmiş tartışmalar arşivi** (`arastirma/muhakeme/arsiv_analog.md`). "Bu tartışma daha önce yaşandı mı?" (2000 fiber/telekom yatırımı, 2018 bellek döngüsü, 2022 faiz şoku, 2008 kredi, 2015-16 petrol/kredi vb.). Her analog için: o zaman taraflar ne diyordu, kim haklı çıktı, hangi işaret bunu önceden gösterdi, bugünle benzerlik ve farklar. Arşiv birikir; yeni kartlarda en yakın analog yazılır.
+5. **Kendi hatalarımıza bakmak.** Hüküm vermeden önce `veri/muhakeme_hatalari.csv`'de benzer durum (aynı katman, aynı anlaşmazlık türü, aynı sektör/hisse) aranır; geçmişte hangi adımda yanıldıysak o adım bu kartta iki kez kontrol edilir ve kartta "geçmiş hata kontrolü" satırı yazılır.
+6. **Olasılık ile kanıt sağlamlığı ayrı.** Her hüküm iki puan taşır: olasılık (ör. A %65) ve kanıt sağlamlığı (zayıf / orta / güçlü: bağımsız hat sayısı, birincil veri payı, mekanizma zincirinin doğrulanma oranı). Zayıf kanıtlı hüküm pozisyon kararında daha küçük adım ve daha sık kontrol demektir; kanıt sağlamlığı yükseldikçe olasılık daha cesur güncellenebilir.
+
+Muhakeme kartına (§7) eklenen satırlar: ön hüküm → son hüküm; mekanizma zinciri ve halkaların durumu; dışarıdan/içeriden tahmin; en yakın analog; geçmiş hata kontrolü; kanıt sağlamlığı.
+
 ## 9. Günlük mesaja yansıması
 
 Enes'e giden günlük mesajda her katmanın (makro, sektör, hisse) en önemli çelişkisi için 2-3 satır: "A diyor X, B diyor Y; ayrışma sebebi; ayırt edici kanıt; hükmüm (%); neyle netleşir (tarih)". Uzun hali muhakeme kartında.
