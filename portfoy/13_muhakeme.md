@@ -91,6 +91,14 @@ Her çelişkide iki tarafın **neden** ayrıştığı aşağıdaki türlerden bi
 
 Muhakeme kartına (§7) eklenen satırlar: ön hüküm → son hüküm; mekanizma zinciri ve halkaların durumu; dışarıdan/içeriden tahmin; en yakın analog; geçmiş hata kontrolü; kanıt sağlamlığı.
 
+## 8-C. Büyük kararlarda boğa-ayı tartışması ve hakem ajanı (Enes 12.12.2026 22:06)
+
+Yalnız **büyük kararda** (08 §10 tanımı: bir hissede ya da sektörde ≥10 puan ağırlık değişikliği, hisse ya da sektör çıkışı/girişi, bir senaryo olasılığında ≥10 puan değişiklik) uygulanır; günlük çelişkiler normal muhakeme kartıyla çözülür.
+1. **Tartışma:** soru ölçülebilir kurulur; taraflar rastgele A/B etiketlenir (hangisinin bizim görüşümüz ya da uzlaşı olduğu yazılmaz); en çok 3 tur: iddia → kanıt (kaynaklı, doğrulama durumu belirtilmiş) → karşı tarafa cevap. Kaynaksız iddia sayılmaz; tıkanan noktada ek X taraması/araştırma yapılıp metne eklenir. Metin `arastirma/muhakeme/<tarih>_<konu>_tartisma.md`.
+2. **Tek hakem ajanı:** araçsız (dosya/arama yok), yalnız tartışma metniyle, tek çağrıda üç hakem rolü: Kanıt (veri kalitesi, mekanizma halkaları), Tarih (taban oran, benzer dönemler), Piyasa (ne fiyatlanmış, asimetri, ne ters gidebilir). Her hakem: gerekçe → A olasılığı → kanıt sağlamlığı → hükmü değiştirecek tek gözlem ve tarihi. Birleşik hüküm: ortalama, en düşük/en yüksek, karşı görüş gerekçesi, "belirsiz" mi (2'ye 1 + zayıf kanıt = belirsiz, pozisyon değişmez). Test 12.12 (SNDK): ~56 bin token, 41 sn, X kredisi 0.
+3. Hakem hükmü karar kartına ve büyük karar önerisiyle Enes'e gider (08 §10-4: Enes son hakem); bizim hükmümüzle ayrışıyorsa ayrışma açıkça yazılır.
+4. Hakem karnesi: her hakem rolünün olasılıkları sonuçlanınca `veri/hakem_karnesi.csv`'ye; isabetli rolün ağırlığı zamanla artar.
+
 ## 9. Günlük mesaja yansıması
 
 Enes'e giden günlük mesajda her katmanın (makro, sektör, hisse) en önemli çelişkisi için 2-3 satır: "A diyor X, B diyor Y; ayrışma sebebi; ayırt edici kanıt; hükmüm (%); neyle netleşir (tarih)". Uzun hali muhakeme kartında.

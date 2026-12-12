@@ -96,6 +96,8 @@ Varsayılan olarak ayrı ajan çalıştırılmaz. Bağımsız bakışın yerine 
 
 **Büyük karar:** bir hissede ya da sektörde ≥ 10 puan değişiklik, hisse veya sektör çıkışı/girişi, bir senaryo olasılığında ≥ 10 puan değişiklik.
 
+**Güncelleme (Enes 12.12 22:06):** her büyük kararda boğa-ayı tartışması + tek, araçsız hakem ajanı kullanılır (`13_muhakeme.md` §8-C; ~56 bin token). Aşağıdaki ağır ajan kuralı yalnız portföyün ≥%15'ini değiştiren kararlar için ek olarak geçerlidir.
+
 **Ajan yalnız çok seyrek:** çeyrekte en fazla 1 kez ve yalnız portföyün ≥ %15'ini değiştiren bir kararda ya da Enes açıkça "hakem çalıştır" derse. O durumda tek bir ajan, gerekçemizi görmeden yalnız ham veriyle karar verir.
 
 ## 11. Geriye dönük inceleme ve Enes'in kararları
