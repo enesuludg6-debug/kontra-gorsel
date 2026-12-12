@@ -649,3 +649,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 22:08 KURAL (Enes): portföy betası en az 2 (README sabit ilke, 08 §6-0, 12 §7-6). Şu an hedef beta 2,72.
 - 12.12 22:40 Enes: her analizde öğren + kural öner (kalite/verim, Enes onayı) -> portfoy/12 §13; ilk tur 3 öneri portfoy/veri/kural_onerileri.md.
 - 12.12 22:41 Enes: verim önerilerinde öncelik Claude kullanımı, iş asla aksamaz -> portfoy/12 §13-6; Ö-4, Ö-5 eklendi.
+- 13.12 00:42 Enes: Ö-1..Ö-5 hepsi kabul -> 08 §1-0 ve §9, 12 §1-2 ve Adım 0, defter özet kartları.

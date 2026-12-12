@@ -1,5 +1,12 @@
 # $<TICKER> defteri · sektör: <> · durum: x/5 oturum · olgun: hayır
 
+## ÖZET KARTI (her oturum günceller; önce bu okunur)
+- Görüş:
+- Güven %:
+- Açık sorular:
+- Son güncelleme:
+
+
 ## Okunan kaynaklar (tekrar okunmaz)
 ## Rakamlar (son 8 çeyrek) · Görüşme dökümlerinden notlar
 ## Dış görüşler: boğa (varsayım → teyit) | ayı (varsayım → teyit)

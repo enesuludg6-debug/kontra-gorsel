@@ -79,6 +79,8 @@ Sahip çıkarken de karşı görüşün en güçlü hali yazılır ve neden redd
 
 ## 9. Olasılıkla güncelleme (Enes 11.12 16:42)
 
+**Opsiyon akışı kanıt sınırı (Ö-1, Enes 13.12):** opsiyon akışı (balina, OI birikimi) tez kanıtı olarak en çok ZAYIF (±3) sayılır; ertesi gün OI teyidi + sonraki 10 işlem gününde fiyatın akış yönünde davranmasıyla ORTA olabilir; tek başına asla GÜÇLÜ değildir.
+
 1. Her tezin bir olasılığı vardır (04 bölüm 1b "Olasılık" sütunu). Yeni her kanıt şu ölçekle tartılır ve olasılık güncellenir:
    - **Zayıf kanıt** (tek kaynak, dolaylı, kısa vadeli): ±3 puan
    - **Orta kanıt** (iki kaynak ya da şirket verisi): ±7 puan
