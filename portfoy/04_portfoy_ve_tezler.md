@@ -1,6 +1,6 @@
 # 04 · Güncel portföy, hisse tezleri ve tetikleyiciler
 
-Son güncelleme: 11 Aralık 2026 (İstanbul). Her değişiklik önce `05_karar_gunlugu.md`'ye yazılır, sonra bu dosya güncellenir.
+Son güncelleme: 12 Aralık 2026 22:50 (İstanbul; derin kontrol). Her değişiklik önce `05_karar_gunlugu.md`'ye yazılır, sonra bu dosya güncellenir.
 
 ## 1. Güncel portföy (Enes'in onayladığı son hal)
 
@@ -33,7 +33,7 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 |---|---|---|---|---|
 | Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır) — baz %46 · boğa %19 · ayı %35 | %46 (baz) | Destekleniyor (baskı arttı) | 12.12.2026 X taraması | OpenAI Kasım geliri +%3, kurumsal ürün hedefin %42 gerisinde, 50 mr $ gelir hızına karşı ~750 mr $ taahhüt (WSJ): finansman zincirinin tepesinde ilk talep çatlağı; ayı +2 |
 | Makro: Fed 1-2 artışla durur | %70 | Destekleniyor | 12.12.2026 genel | Kasım çekirdek TÜFE %0,2 (beklenti); nokta grafiği 2027 medyan 2 artış (tezin üst sınırı, ~yarısı 3 görüyor); Ocak artışı ~%74-76, 50 bp fiyatlanmıyor |
-| Makro: kredi stresi neocloud ile sınırlı kalır | %58 | İzlemede · belirsizlik arttı | 12.12.2026 X taraması | OpenAI gelir duraklaması (orta −7: ORCL ve neocloud'un ana alıcısı); PIMCO: HY stresi tabanda, HY primi ~%3,52 < %4 (zayıf +3) |
+| Makro: kredi stresi neocloud ile sınırlı kalır | %55 | İzlemede · belirsizlik arttı | 12.12.2026 derin | HY primi 3,52 → 3,76 (22.11 → 10.12, FRED; tetik %4) zayıf −3; önce: OpenAI gelir duraklaması −7, PIMCO +3 |
 | Sektör: optik darboğaz 2027 boyunca sürer | %75 | Destekleniyor | 11.12.2026 | CIEN birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ |
 | Sektör: bağlantı çiplerinde kısıt ve fiyatlama gücü sürer | %67 | Destekleniyor (fiyatlama sorgulanıyor) | 12.12.2026 X taraması | CRDO non-GAAP brüt marj %67,6 → Q3 rehberi %65-67 (talep güçlü, gelir rehberi +%20; fiyatlama baskısı) −3 |
 | Sektör: güç ve soğutma darboğazı sürer | %59 | İzlemede | 12.12.2026 X taraması | Nvidia 10-Q neocloud sermaye gecikmesini resmen yazdı + BI neocloud capex tahmini −%40; hiper ölçekli 2027 tahminleri yukarı (Stifel 1,1 tn $) kısmen dengeliyor; net −3. Texas izin duraklaması kalktı (yayılma yok) |
@@ -43,7 +43,7 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 | AMZN | %70 | Destekleniyor | 11.12.2026 | AWS +%39, birikmiş gelir 578 mr $ |
 | AVGO | %75 | Destekleniyor | 11.12.2026 | AI yarı iletken geliri 22,3 mr $ (+%245) |
 | CIEN | %75 | Destekleniyor | 11.12.2026 | 10.12 bilançosu, birikmiş sipariş 10,9 mr $ |
-| COHR | %55 | İzlemede | 11.12.2026 | İşletme nakdi −92,7 mn $; sipariş takvimi 2027 sonuna dolu |
+| COHR | %58 | İzlemede | 12.12.2026 derin | Konsensüs EPS 30 günde FY27 +%10,5, FY28 +%13,2 (22 yukarı / 0 aşağı; bilanço sonrası yeni dalga) zayıf +3; nakit sorusu (işletme nakdi −92,7 mn $) 03.02'ye kadar açık |
 | VRT | %62 | İzlemede | 12.12.2026 X taraması | Neocloud kümesi −3 (sektörle aynı kök); ileri F/K ~18-20x (5 yıl ort. 27x), Q4 birikmiş sipariş 15 mr $ üstü test |
 | DELL | %54 | Zayıfladı (bozulmadı) | 12.12.2026 X taraması | Neocloud kümesi −3 (sektörle aynı kök); 25.02 bilançoda birikmiş siparişin neocloud ve yurt dışı bölgesel bulut payı sorulacak |
 | SITM | %60 | Destekleniyor | 11.12.2026 | Veri merkezi geliri +%202; 2031 vadeli tahvil |
@@ -69,27 +69,29 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 | Savunma | Dışarıda (AXON tavan %3) | — | Federal teslimat gecikmesinin çözülmesi; ayı senaryosunun güçlenmesi (çeşitlendirici rolü) |
 | Sağlıkta AI | Dışarıda (TEM tavan %3) | — | Nakit üretimine geçiş, ilişkili taraf gelirinin azalması |
 
-## 1d. Alt sektör taraması (son derin kontrol: 11.12.2026, test)
+## 1d. Alt sektör taraması (son derin kontrol: 12.12.2026)
 
-1 aylık getiri (10.12 kapanışı, Unusual Whales), SPY −%6,2. Fiyat tek başına puan değiştirmez (08 §12-7); temel kanıt sütunu belirleyici.
+1 aylık getiri (11.12 kapanışı, Unusual Whales), SPY −%7,2, QQQ −%7,2. Fiyat tek başına puan değiştirmez (08 §12-7). Revizyon = 2027 konsensüs EPS'nin 90 günlük değişimi (Alpha Vantage, `veri/revizyon.csv`). Puan /30 = 02 §7B.4 yöntemi (yalnız portföy sektörleri puanlı; önceki puan parantezde).
 
-| Alt sektör | Temsilci | 1 ay | Temel kanıt (15 gün) | Yön | Giriş/çıkış kriteri tetiklendi mi |
-|---|---|---|---|---|---|
-| Optik | CIEN, COHR, LITE | −14 / +11 / −6 | CIEN birikmiş sipariş 10,9 mr $ (zaten sayıldı) | = | Hayır |
-| Bağlantı | ALAB, CRDO, SITM | −17 / −33 / −8 | Yeni temel veri yok; CRDO bilanço sonrası zayıf | = (izle) | Hayır |
-| Elektrik/soğutma | VRT, NVT, ETN, GEV | −12 / −3 / −10 / −13 | Nscale duraklaması (zayıf, tek kaynak) | ↓ küçük | Hayır (siparişe yansıma yok henüz) |
-| AI hesaplama | AVGO, NVDA | −3 / −26 | AVGO güçlü (zaten sayıldı); NVDA yönetim/ceza riski | = | Hayır |
-| Sunucu | DELL, SMCI | −1 / −20 | Yeni veri yok | = | Hayır |
-| Platform | AMZN, META, MSFT, GOOGL | −8 / +1 | Stifel AMZN al başlattı | = | Hayır |
-| Uzay | RKLB | −10 | Planlı yönetici satışları | = | Hayır |
-| Bellek (dışarıda) | MU | −2 | Kontrat fiyatı verisi yok | = | Hayır |
-| Yazılım/siber (dışarıda) | IGV, CRWD | −3 / +4 | Görece güçlü; çarpan normalleşmesi kanıtı yok | ↑ görece | Hayır |
-| Neocloud (dışarıda) | CRWV, NBIS | −10 / −33 | Finansman kapanıyor (Nscale) | ↓ | Hayır (dışarıda kalır) |
-| Yarı iletken ekipman (dışarıda) | ASML, AMAT | −17 / −20 | Yok | ↓ | Hayır |
-| Savunma (dışarıda) | AXON, LMT | +27 / +3 | Ayı ağırlığı arttı (çeşitlendirici kriterin yarısı); teslimat gecikmesi çözüldü mü doğrulanmadı | ↑ izle | Kısmen: izleme listesine, işlem yok |
-| Sağlıkta AI (dışarıda) | TEM | −32 | Yok | ↓ | Hayır |
+| Alt sektör | Temsilci (1 ay %) | Revizyon (90g) | Değerleme (ileri F/K) | Temel kanıt (15 gün) | Puan /30 | Kriter tetiklendi mi |
+|---|---|---|---|---|---|---|
+| Optik | CIEN −18, COHR +9, LITE −11 | Yukarı (COHR +%10 30 günde, CIEN +%9) | 19-20x | CIEN birikmiş sipariş (sayıldı); COHR tahmin dalgası yeni | 22 (21) ↑ | Hayır (büyüme kriteri yolda: birikmiş sipariş büyüyor) |
+| Bağlantı | ALAB −19, CRDO −38, SITM −6 | Yukarı (SITM +%22, ALAB +%13) | 24-26x | CRDO marj rehberi, Marvell UALink yorumu (X taramasında sayıldı) | 20 (21) ↓ | Hayır (fiyat düşüşü değil, tek müşteri kaybı yok) |
+| Elektrik/soğutma | VRT −17, NVT −5, ETN −11, GEV −15 | Yukarı (VRT +%9, NVT +%9) | VRT 17x (5y ort. 27x), NVT 16x; Samsung-Modexus 31x | JPM GEV indirimi, hedef kesintileri (çarpan kaynaklı) | 18 (18) = | Büyüme kriterinin yarısı: değerleme tarihsel ortalamanın altında; sipariş ivmesi 10.02'de |
+| AI hesaplama | AVGO +2, NVDA −27 | Yukarı (AVGO +%2) | AVGO 18x | AVGO rehberi (sayıldı); NVDA kontrol zafiyeti ve geciken 10-Q (portföy dışı) | 21 (20) ↑ | Hayır |
+| Sunucu | DELL −20, SMCI −29 | Yukarı (DELL FY28 +%24, bilanço kökü) | DELL 10x | Nvidia mülkiyet modeli + neocloud (sayıldı) | 22 (23) ↓ | Hayır (iptal/marj düşüşü yok) |
+| Platform | AMZN −5, META +9, MSFT −16, GOOGL −8 | Yatay (AMZN 2027 +%1,5) | AMZN 24x | re:Invent: Trainium taahhütleri 20x; son 12 ay FCF −42 mr $ (biliniyor) | 17 (17) = | Hayır (asıl test 04.02 capex rehberi) |
+| Uzay | RKLB −16 | Karışık (2026 zararı derinleşti, 2027 daraldı) | F/S ~26x | Planlı yönetici satışları | — | Hayır |
+| Bellek (dışarıda) | MU −7 | Yukarı | — | DRAM 4Ç +%10-15, çok yıllık anlaşmalar; 2028 fiyat düşüşü riski | — | Hayır: giriş kriteri döngü dibi, döngü zirve tarafında |
+| Yazılım/siber (dışarıda) | IGV −5, CRWD +1 | — | — | Görece güçlü (SPY'dan iyi) ama çarpan normalleşmesi kanıtı yok | — | Hayır |
+| Neocloud (dışarıda) | CRWV −33, NBIS −46 | — | — | HY primi yükseliyor, CRWV tahvili ~%18-19 | — | Hayır (tersi yönde) |
+| Yarı iletken ekipman (dışarıda) | ASML −14, AMAT −22 | — | — | Yeni temel veri yok | — | Hayır |
+| Savunma (dışarıda) | AXON +25, LMT 0 | — | — | Federal teslimat gecikmesinin çözüldüğüne dair birincil kanıt bulunamadı | — | Kısmen (değişmedi): izleme, işlem yok |
+| Sağlıkta AI (dışarıda) | TEM −31 | — | — | Yok | — | Hayır |
 
-Değerleme bandı (ilk kaba hesap; ileri EPS yok, Alpha Vantage kotası doluydu): F/S ve analist hedef medyanı `veri/degerleme_bandi.csv`'de. Pahalı/ucuz fiyat seviyeleri ileri EPS gelince yazılacak.
+Model hedef ağırlıkları (puan × görüş katsayısı, yalnız bilgi; portföy Enes'in K-001 kararı): optik 21,4 (20) · bağlantı 19,5 (20) · elektrik 17,5 (18) · AI hesaplama 16,4 (16) · sunucu 14,6 (15) · platform 10,6 (11). Değişimler 1,5 puanın altında: anlamlı değil, öneri yok.
+
+**Değerleme bandı (ilk gerçek sürüm, 12.12; `veri/degerleme_bandi.csv`):** ileri EPS = 2027 konsensüsü; "pahalı" = baz çarpanla 12 ay getirinin %7,5'e indiği fiyat, "ucuz" = ayı çarpanında bile %7,5 veren fiyat. Hepsi bant içinde. Pahalı / ucuz: AMZN 278 / 199 · AVGO 476 / 312 · COHR 304 / 182 · CIEN 293 / 176 · VRT 240 / 157 · DELL 340 / 227 · SITM 169 / 101 · ALAB 235 / 135 · NVT 144 / 98. Ucuz eşiğe en yakın: VRT (172, eşiğe −%9), AVGO (351, −%11), NVT (110, −%11). Uyarı: band EPS tahmininin tutacağını varsayar; ayı senaryosunda asıl risk EPS'nin kendisinin düşmesi (şeytanın avukatı 1).
 
 ## 2. Ölçüler (6 Şubat – 10 Aralık 2026, haftalık; kaynak: Unusual Whales, kendi hesap)
 
@@ -166,3 +168,4 @@ Bilanço tarihlerinin çoğu tahmini (Unusual Whales); yaklaştıkça şirketten
 - Portföyün %72'si (RKLB ile ~%82'si) tek kaynağa bağlı: hiper ölçeklilerin harcaması.
 - 6 Ekim – 10 Aralık'ta endeks −%9,7 iken altyapı hisseleri −%35-40: kredi stresi senaryosunda gerçek koruma yalnızca AMZN ve AVGO.
 - Kalite kartı sadeleştirildi; veri dönemi kısa (44 hafta).
+- Şeytanın avukatı (12.12 derin) cevapsız kalanlar: (1) 2027 kâr tahminleri döngü zirvesinde olabilir — ucuz görünen çarpanlar EPS düşerse ucuz değil (revizyonlar hâlâ yukarı, ama 2028 plato riski 27.01-04.02 rehberlerine kadar açık); (2) borçla kurulan halka (ORCL, neocloud) zayıflarken HY primi %4 eşiğine yaklaşıyor (3,76).

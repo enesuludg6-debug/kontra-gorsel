@@ -9,3 +9,16 @@ tarih,hisse,fiyat,fs_ttm,gelir_buyume_ttm,analist_hedef_medyan,hedef_sayisi_15g,
 2026-12-11,SITM,135.91,18.0,1.43,283,1,1.08,tek not
 2026-12-11,ALAB,179.5,20.2,1.15,300,1,0.67,tek not
 2026-12-11,NVT,109.13,3.3,0.48,152,1,0.39,
+
+# 12.12 derin kontrol: ileri EPS (Alpha Vantage konsensüsü) ile ilk gerçek band. pahali_ust = baz çarpanla 12 ay getirinin %7,5 çıtasına indiği fiyat; ucuz_alt = ayı çarpanında bile %7,5 veren fiyat. Çarpanlar kaba varsayım (02 sektör çarpanları + 5 yıl ortalamaları), çeyreklik güncellenir.
+tarih,hisse,fiyat,eps_cy27,ileri_fk,baz_carpan,ayi_carpan,pahali_ust,ucuz_alt,baz_getiri,ayi_getiri,konum,not
+2026-12-12,AMZN,252.39,10.69,23.6,28,20,278,199,+19%,-15%,bant içi,CY27; FY26 EPS tek seferlik kazançla şişkin
+2026-12-12,AVGO,350.8,19.70,17.8,26,17,476,312,+46%,-5%,bant içi,FY27 (Eki-27)
+2026-12-12,COHR,255.83,13.06,19.6,25,15,304,182,+28%,-23%,bant içi,FY27/FY28 ort. (Haz) ≈ CY27
+2026-12-12,CIEN,243.01,12.62,19.3,25,15,293,176,+30%,-22%,bant içi,FY27 (Eki-27), 3 analist
+2026-12-12,VRT,172.29,9.91,17.4,26,17,240,157,+50%,-2%,bant içi,CY27; 5y ort. ileri F/K 27x
+2026-12-12,DELL,300.8,30.49,9.9,12,8,340,227,+22%,-19%,bant içi,FY28 (Oca-28)
+2026-12-12,SITM,147.71,6.05,24.4,30,18,169,101,+23%,-26%,bant içi,CY27; 7.12 sonrası 3:1 bölünme sonrası
+2026-12-12,ALAB,187.07,7.23,25.9,35,20,235,135,+35%,-23%,bant içi,CY27
+2026-12-12,NVT,110.49,7.03,15.7,22,15,144,98,+40%,-5%,bant içi,CY27
+2026-12-12,RKLB,55.84,-0.07,,,,,,,,band yok (zarar),F/S ~26x 2027 gelir tahmini 1,34 mr $; kârlılık 2028+
