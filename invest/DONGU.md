@@ -636,3 +636,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 21:23 Enes: günlük araştırma derinliği artırıldı (kaynak makro/sektör 15, hisse 20; X arama makro 6, sektör 6, hisse 8; X kredi tavanı 3.000->8.000/gün). Tahmini toplam ~19 bin kredi/gün, bakiye ~3 ay.
 - 12.12 21:28 Enes: yalnız seçenek 2 -> günlük araştırma X tavanı 12.000, her gün 2 tam hisse oturumu (60 günlük tam yenileme aynen). Tahmini toplam ~23 bin/gün, bakiye ~2,5 ay.
 - 12.12 21:29 Enes: olgun hisselerde günlük tez sağlığı kontrolü ve yeniden analiz kararı (gerek yok / kısmi / tam) -> portfoy/12 §11.
+- 12.12 21:38 Enes: makroda her gün en az 3-4 farklı kurum görüşü; sektör/hisse 3. günde de 3-4 -> portfoy/12 §2.
