@@ -620,3 +620,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 11.12 19:23 HIZLI 19:20 (K): sonraki 19:35. Petrol/faiz tweeti (6b1c2304, Venu fikri, günün analist minimumu). Bugün 6.
 - 11.12 19:36 HIZLI 19:35 (K): sonraki 19:50. Son dakika yok.
 - 19:45 (12.12) DEVRAL: AKTIF=L, oturum b8f52391-ac22-58c3-96e2-b3fb73a87d0e
+- 12.12 19:47 DEVRAL tamam (L): nabız 20:05 (hafta sonu 2 saatte bir), hızlı tarama Pzt 16:35, 10 portföy görevi create_trigger ile ayrı oturumda. EKSİK: twitterapi.io anahtarı (Enes'ten istendi). Eski K zinciri bu hesapta yok.
