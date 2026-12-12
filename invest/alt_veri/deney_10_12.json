@@ -5,12 +5,32 @@
  "onceki_bas": "2026-11-25T00:00",
  "onceki_bit": "2026-12-10T01:00",
  "kural": "günde 10-12 sistem tweeti; gözle görülür iyileşme yoksa daha sık tweete dönülür, karar Enes'e sorulmadan verilmez",
- "rapor_yapildi": null,
+ "rapor_yapildi": "2026-12-12T20:21+03:00",
  "soru_sayisi": 0,
  "son_soru": null,
- "karar": null,
+ "karar": "12.12 20:23 HIBRIT Enes: senin önerdiğin gibi ama 18-22 tweet (12.12 20:23). Rapor: tweet başı kalite +%2-11 (anlamsız), günlük takipçi 15->3, keşif tweeti 18->3. Ek tweetler keşif türlerinden (viral benzer, son dakika hızı, büyük hesap alıntısı, net görüş); günde 1 grup/profil yönlendirme taslağı Enes'e (kural 156: portföy sistem tweetinde yok, Enes atar).",
  "gun_istisna": {
   "2026-12-09": 20
  },
- "not": "Enes 09.12 15:06: bugünlük 20, deney yarın (10.12) başlar; sabah çok atıldı"
+ "not": "Enes 09.12 15:06: bugünlük 20, deney yarın (10.12) başlar; sabah çok atıldı",
+ "onceki_ozet": {
+  "ad": "ÖNCE (25.11-09.12, ~25/gün)",
+  "n": 309,
+  "gunluk_tweet": 25.660948982985357,
+  "medyan_gor": 622,
+  "ort_gor": 954.8867313915857,
+  "gunluk_toplam_gor": 24503.299698769122,
+  "medyan_begeni_orani": 0.5576208178438662,
+  "begeni_orani_1_5_ustu": 1.6181229773462782,
+  "yanit_alan": 25.24271844660194,
+  "yer_imi_toplam_gunluk": 17.356434749009512,
+  "takipci_ustu_tweet": 18,
+  "en_iyi": 9119,
+  "takipci_artis": 79,
+  "gunluk_takipci_artis": 15.015148001043274,
+  "medyan_gor_takipci": 0.28763940520446096,
+  "gunluk_toplam_gor_takipci": 11.386291681584165,
+  "gunluk_takipci_artis_yuzde": 0.6977299256990369
+ },
+ "karar_tur": "HIBRIT"
 }

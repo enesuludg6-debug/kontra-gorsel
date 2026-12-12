@@ -35,6 +35,7 @@ def sinir():
     if bugun in (d.get("gun_istisna") or {}): u = d["gun_istisna"][bugun]; return min(10, u), u, False
     if simdi() < t(d["baslangic"]): return 20, 30, False
     if k == "RED": return 20, 30, False
+    if k == "HIBRIT": return 18, 22, True  # Enes 12.12 20:23: kalite kapıları aynen, günde 18-22, ek tweetler keşif türlerinden
     return 10, 12, True
 
 
@@ -206,7 +207,7 @@ if __name__ == "__main__":
         d = yukle(); d["soru_sayisi"] = min(20, d["soru_sayisi"] + 1); d["son_soru"] = simdi().isoformat(timespec="minutes"); yaz(d)
         print(f"soru {d['soru_sayisi']}/20 kaydedildi")
     elif a[0] == "karar":  # deney.py karar ONAY|RED "<Enes'in cevabı>"
-        if len(a) < 2 or a[1].upper() not in ("ONAY", "RED"): print("kullanım: deney.py karar ONAY|RED \"<Enes'in cevabı>\""); sys.exit(1)
+        if len(a) < 2 or a[1].upper() not in ("ONAY", "RED", "HIBRIT"): print("kullanım: deney.py karar ONAY|RED|HIBRIT \"<Enes'in cevabı>\""); sys.exit(1)
         d = yukle(); d["karar_tur"] = a[1].upper(); d["karar"] = f"{simdi():%d.%m %H:%M} {a[1].upper()} Enes: " + " ".join(a[2:]); yaz(d)
         print("karar kaydedildi:", d["karar"], "| yeni sınır:", sinir()[:2], "| kota muaf:", sinir()[2])
     else: print(__doc__)

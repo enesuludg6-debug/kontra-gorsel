@@ -307,6 +307,11 @@
    "kural": "tek",
    "sonraki": "2026-12-21T19:30",
    "ne": "K8 O BAHİS NE OLDU: $SNDK SNDK270319C00100000 (12.12 balina kartı, Buffer 6b1d8261e4127730e173e35c, giriş primi 13,519,000 $, yön etiketi L). UW'den bugünkü değer + açık pozisyon; kazanç da kayıp da yazılır, sade_kart opsiyon (giriş/bugün). Yön tahmini tuttu mu -> alt_veri/bahis_takip.jsonl 'sonuc' alanı. Kapanmış/eşleşikse 'pozisyon kapanmış görünüyor' yazılır."
+  },
+  "yonlendirme_taslak": {
+   "kural": "gunluk 18:30",
+   "sonraki": "2026-12-13T18:30",
+   "ne": "HIBRIT (Enes 12.12 20:23): günde 1 grup/profil yönlendirme TASLAĞI (EU FİNANS grubu, eğitim seti, profil). Sistem ATMAZ: kural 156 portföy/getiri sistem tweetinde yok; metin + görsel Enes'e TEK SendUserMessage, Enes kendisi atar. Bir önceki günün yönlendirme biçimi tekrarlanmaz. Önce/deney raporu: bu tür 30->4'e düştü, takipçi dönüşümü 1.000 gör başına 0,61->0,17."
   }
  }
 }
