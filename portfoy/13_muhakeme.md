@@ -4,6 +4,8 @@ Enes 12.12.2026 21:39: "Çok kaynağa bakıyoruz ama asıl önemli olan bunları
 
 Bu dosya araştırmanın (12) ve karar kurallarının (08) **üstündedir**: kaynak toplamak araçtır, karar bu protokolle verilir. 08 §12 (büyük resim sentezi) bu protokolün son adımıdır. Her günlük oturumda makro, sektör ve her hisse için **en önemli 1-3 çelişki** bu protokolden geçer; sonuç bir **muhakeme kartına** yazılır (§4).
 
+**ÜÇ KATMANDA DA AYNEN (Enes 12.12 21:50):** Bu protokolün bütün adımları (§1-§8-B) makro, sektör ve hisse için eşit derinlikte uygulanır; yalnız makroya özgü değildir. Her günlük oturumda en az: makro 1, çalışılan sektör 1, çalışılan her hisse 1 muhakeme kartı. Örnek sorular: makro "Fed 2027'de artırımı sürdürür mü?"; sektör "Optik talebi 2027'de %30'un üstünde büyür mü, yoksa stok birikimi mi var?"; hisse "COHR'un nakit yakımı 2 çeyrekte biter mi?", "VRT'nin birikmiş siparişi gerçek talep mi, öne çekilmiş sipariş mi?". Olgunluk şartlarına (12 §3) eklenir: sektör ve hisse, en önemli çelişkileri muhakeme kartından geçmeden olgun sayılmaz.
+
 ## 1. Önce soruyu doğru kur
 
 1. **Karar sorusu.** Her çelişki tek, cevaplanabilir bir soruya çevrilir: "Fed 2027'de faiz artırmayı sürdürecek mi?", "Optik talebi 2027'de %30'un üstünde büyür mü?", "COHR'un nakit yakımı 2 çeyrekte biter mi?". Belirsiz cümle ("piyasa zor durumda") soru değildir.

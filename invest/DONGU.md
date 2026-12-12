@@ -642,3 +642,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 21:47 Enes: betaya göre göreceli güç seçimin ana ölçütü (aynı beta grubuyla kıyas, puan kartında 2 kat) -> portfoy/12 §12.
 - 12.12 21:48 Enes: makro kurumlarının sektör/hisse notları da sektör ve hisse oturumlarında aranır -> portfoy/12 §2, 07 A.
 - 12.12 21:50 Enes: muhakeme ekleri 1,2,4,5,6,7 (önce veri sonra görüş, mekanizma testi, dışarıdan/içeriden bakış, analog arşivi, geçmiş hata kontrolü, olasılık + kanıt sağlamlığı) -> portfoy/13 §8-B. 3 (söylenen/yapılan) eklenmedi.
+- 12.12 21:51 Enes: muhakeme protokolü üç katmanda eşit (günde en az makro 1, sektör 1, her hisse 1 kart; olgunluk şartı) -> portfoy/13 başı.
