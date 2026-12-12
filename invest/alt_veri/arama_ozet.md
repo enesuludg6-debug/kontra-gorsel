@@ -1416,3 +1416,14 @@ ikinci derece: talkmarkets.com
 ## 11.12 19:25 X-GORUS PETROL-FAIZ
 - WTI vadeli 76,92 $ (-%6,1), 07.08'den beri en düşük (@KobeissiLetter 77 altı; @wallstengine: İran savaşında gerilim azalması umudu, ABD Temsilciler Meclisi oylaması, Netanyahu görevden alındı). 10 yıllık ABD faizi %4,86 (-%1,3). (Yahoo 19:20)
 - iyimser: @Venu_7_ (izlediği makro grafiklerden ikisi doğru yöne dönüyor); kötümser: Fed ocak artırım olasılığı Kalshi %70 (FED-YON 11.12)
+
+## 12.12 20:15 AKIS $SNDK (seri_balina, Cuma 11.12 verisi)
+- UW get_flow_alerts 11.12: SNDK270319C00100000, 11.000 kontrat, toplam prim 13.519.000 $, ask tarafı 12.177.000 $ (%90), floor, hisse 86,16 $, OI 7.006, hacim 11.728. balina_yon: YONLU_ZAYIF, kullanım %+16,1, vade 98 gün.
+- UW get_open_interest_changes: SNDK270319C00105000 10.12 hacim 11.913, ort. fiyat 11,46 $, toplam prim 13.650.378 $, ask 11.335; OI 1.547 -> 12.589 (11.12).
+- UW OHLC: SNDK kapanış 09.12 93,42 / 11.12 85,59. Sonraki bilanço 2027-02-04 (UW next_earnings_date).
+- en iyi: kendi verimiz (UW); sınandı: 105C OI artışı yeni pozisyonu teyit ediyor, 100C OI Pazartesi.
+
+## 12.12 20:25 X-GORUS $SNDK
+- iyimser: @TheNewMoney_app (100 $ Mart call'a 12,18 Mn $ alım, 12,30'dan; UW ile aynı); @belbeleggers (veri merkezi çeyrek geliri bir yılda 269 Mn $ -> 4,8 Mr $, doğrulanmadı, kullanılmadı)
+- kötümser: @the_chart_life 131 bin (hisse zirvesinden -%72, Haziran sonundan beri ~6 ay; CSCO 2000'de bu düşüşü 1 yılda yaptı); @Tesla_Tizzler (SK Hynix ekipman siparişlerini iptal ediyor iddiası, küçük hesap, doğrulanmadı, kullanılmadı)
+- en iyi: @the_chart_life (rakamla düşüş hızı kıyası) / sınandı: kapanış 85,59 (UW), yön tweette iddia edilmedi; bizim tweet yalnız akış verisi + 'yükseliş bahsi gibi duruyor'

@@ -490,3 +490,11 @@
 2026-12-11T16:35:25+00:00	tara.py	/twitter/tweet/advanced_search	5	75
 2026-12-11T16:35:27+00:00	tara.py	/twitter/tweet/advanced_search	0	15
 2026-12-12T16:47:54+00:00	xapi.py	/twitter/user/info	0	15
+2026-12-12T17:05:51+00:00	tara.py	/twitter/tweet/advanced_search	20	300
+2026-12-12T17:05:53+00:00	tara.py	/twitter/tweet/advanced_search	3	45
+2026-12-12T17:05:54+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-12T17:05:57+00:00	tara.py	/twitter/tweet/advanced_search	12	180
+2026-12-12T17:05:57+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-12T17:05:59+00:00	tara.py	/twitter/tweet/advanced_search	8	120
+2026-12-12T17:05:59+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-12T17:09:11+00:00	arastir.py	/twitter/tweet/advanced_search	20	300

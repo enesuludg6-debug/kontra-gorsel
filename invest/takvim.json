@@ -3,9 +3,9 @@
  "isler": {
   "sabah_dortlu": {
    "kural": "gunluk 10:00",
-   "sonraki": "2026-12-12T10:00",
+   "sonraki": "2026-12-13T10:00",
    "ne": "ÖNCE `python3 invest/brif/sabah.py [--korku X] [--kripto Y]` (Enes 05.12). 10:05 günaydın (görselsiz) hemen; 10:30 olaylar (gorsel_olaylar.py), 10:40 korku-açgözlülük, 10:50 VIX Buffer customScheduled | HAFTA SONU (Enes 05.12): 10:40 korku endeksi yerine haftalık değişim, 10:50 VIX yerine kripto korku-açgözlülük endeksi (gunluk-isler 5.1).",
-   "son": "2026-12-11T10:12"
+   "son": "2026-12-12T20:06"
   },
   "vadeli": {
    "kural": "haftaici 12:00",
@@ -27,21 +27,21 @@
   },
   "sektor": {
    "kural": "haftaici 20:00",
-   "sonraki": "2026-12-11T20:00",
+   "sonraki": "2026-12-14T20:00",
    "ne": "UW sektör akışı, en dikkat çekeni 1 tweet; sektor_akis.py kaydet",
-   "son": "2026-12-10T20:07"
+   "son": "2026-12-12T20:06"
   },
   "kapanis_notu": {
    "kural": "haftaici 23:00",
-   "sonraki": "2026-12-11T23:00",
+   "sonraki": "2026-12-14T23:00",
    "ne": "Enes'e 'ben olsam' (kapanış-30 dk) + açık işlerden kapanış kontrolleri",
-   "son": "2026-12-10T23:06"
+   "son": "2026-12-12T20:06"
   },
   "gece": {
    "kural": "gunluk 00:00",
-   "sonraki": "2026-12-12T00:00",
+   "sonraki": "2026-12-13T00:00",
    "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz",
-   "son": "2026-12-11T01:06"
+   "son": "2026-12-12T20:06"
   },
   "ne_demistik": {
    "kural": "haftalik 5 19:00",
@@ -78,11 +78,6 @@
    "sonraki": "2026-12-18T20:00",
    "ne": "sektor_akis.py kontrol: XLP 04.12 kaydı 10 işlem günü sonucu"
   },
-  "ilk_hafta_degerlendirme": {
-   "kural": "tek",
-   "sonraki": "2026-12-11T22:00",
-   "ne": "yeni sistemin ilk haftası: düzeltme sayısı, medyan görüntülenme, kredi; Enes'e 3 satır"
-  },
   "13f_serisi": {
    "kural": "tek",
    "sonraki": "2027-02-15T09:05",
@@ -96,15 +91,15 @@
   },
   "seri_kavram": {
    "kural": "haftaici 21:00",
-   "sonraki": "2026-12-11T21:00",
+   "sonraki": "2026-12-14T21:00",
    "ne": "SERİ 2 '1 dakikada 1 kavram': tek finans kavramı sade dille (VIX, put/call, beklenen hareket, GEX, açığa satış...), 3-4 paragraf, örnekli; kavram listesi alt_veri/kavramlar.md'de, aynısı tekrar etmez. Görsel: konuyla ilgili logo ya da sabit kart.",
-   "son": "2026-12-10T21:06"
+   "son": "2026-12-12T20:06"
   },
   "seri_karanlik": {
    "kural": "haftaici 23:00",
-   "sonraki": "2026-12-11T23:00",
+   "sonraki": "2026-12-14T23:00",
    "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | SERİ 3 Karanlık havuzun en büyüğü: günün en büyük blok işlemi (UW get_dark_pool_trades, endeks/ETF hariç), sade_kart blok kartı. Yön veride yoksa 'alım' denmez; QCT/ortalama fiyat işlemi korunma olabilir notu.",
-   "son": "2026-12-10T23:06"
+   "son": "2026-12-12T20:06"
   },
   "seri_kongre": {
    "kural": "haftalik 0 19:00",
@@ -132,8 +127,9 @@
   },
   "seri_hafta_kazanan": {
    "kural": "haftalik 4 23:30",
-   "sonraki": "2026-12-11T23:30",
-   "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | SERİ 8 Cuma akşamı 'Haftanın kazanan ve kaybedenleri': takip evreninde haftalık % (Yahoo, önceki Cuma kapanışından), iki ayrı tweet, logolar."
+   "sonraki": "2026-12-18T23:30",
+   "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | SERİ 8 Cuma akşamı 'Haftanın kazanan ve kaybedenleri': takip evreninde haftalık % (Yahoo, önceki Cuma kapanışından), iki ayrı tweet, logolar.",
+   "son": "2026-12-12T20:06"
   },
   "seri_yanlis": {
    "kural": "haftalik 5 20:00",
@@ -172,8 +168,9 @@
   },
   "opsiyon_haftalik": {
    "kural": "haftalik 4 23:00",
-   "sonraki": "2026-12-11T23:00",
-   "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | G14 Haftalık opsiyon kartı: haftanın en büyük 5 opsiyon bahsi (UW flow, prim, açılış ağırlıklı, tek hisse), sade_kart opsiyon + kısa metin."
+   "sonraki": "2026-12-18T23:00",
+   "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | G14 Haftalık opsiyon kartı: haftanın en büyük 5 opsiyon bahsi (UW flow, prim, açılış ağırlıklı, tek hisse), sade_kart opsiyon + kısa metin.",
+   "son": "2026-12-12T20:06"
   },
   "oi_birikim": {
    "kural": "haftaici 18:15",
@@ -183,9 +180,9 @@
   },
   "tide": {
    "kural": "haftaici 23:00",
-   "sonraki": "2026-12-11T23:00",
+   "sonraki": "2026-12-14T23:00",
    "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | U3 Piyasa gelgiti: net call/put primi gün sonu, tek tweet 'para hangi yöne aktı'. | Enes yok, Claude 08.12: 23:30/23:40 saatleri nabız aralığına (23:05->00:05) düşüp gece sessize kalıyordu; 23:00'e alındı.",
-   "son": "2026-12-10T23:06"
+   "son": "2026-12-12T20:06"
   },
   "sektor_tide": {
    "kural": "haftalik 3 21:30",
@@ -217,21 +214,21 @@
   },
   "aksam_besli": {
    "kural": "haftaici 22:15",
-   "sonraki": "2026-12-11T22:15",
+   "sonraki": "2026-12-14T22:15",
    "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | T1 Akşam beşlisi (gunluk-isler 5.20): günün en önemli 5 olayı tek tweet, her olay tek satır, sabit kart.",
-   "son": "2026-12-10T22:06"
+   "son": "2026-12-12T20:06"
   },
   "dusus_kontrol": {
    "kural": "haftaici 23:00",
-   "sonraki": "2026-12-11T23:00",
+   "sonraki": "2026-12-14T23:00",
    "ne": "T9 (gunluk-isler 5.20): $QQQ ya da $SPY gün içi %2,5+ düşüşteyse geçmiş benzer düşüşler sonrası 1 hafta/1 ay medyan getiri tweeti (yalnız veri, tavsiye yok); değilse yalnız bitti.",
-   "son": "2026-12-10T21:22"
+   "son": "2026-12-12T20:06"
   },
   "yarin_onizleme": {
    "kural": "gunluk 20:30",
-   "sonraki": "2026-12-11T20:30",
+   "sonraki": "2026-12-12T20:30",
    "ne": "T7 (gunluk-isler 5.12): yarın Fed/TÜFE/ÜFE/istihdam/PCE ya da büyük bilanço varsa tek önizleme tweeti (saat TSİ, beklenti, fiyatlanan hareket; UW get_upcoming_earnings + get_market_events). Yoksa yalnız bitti.",
-   "son": "2026-12-10T21:06"
+   "son": "2026-12-12T20:06"
   },
   "bahis_mpwr_1206": {
    "kural": "tek",
@@ -268,21 +265,21 @@
   },
   "viral_benzer_1": {
    "kural": "gunluk 14:05",
-   "sonraki": "2026-12-12T14:05",
+   "sonraki": "2026-12-13T14:05",
    "ne": "VİRAL BENZER (Enes 09.12 11:40, günde 2): nabızın kendi taramasından hemen sonra (AYRI TARAMA YOK, ek kredi 0; Enes 09.12 11:42) `python3 invest/viral_bul.py 5`: takipçiye göre en çok beğeni alan tweetleri sırala. İlk 5'te bizim alana uyan (Bölüm 1.2), doğrulanabilir rakamı olan, son 24 saatte bizde aynı konu/rakam olmayan biri var mı bak. TUTMA İHTİMALİ: konu Türk X'inde konuşulmuyorsa (tr_bosluk.py BOŞ/KALABALIK), bizim veride benzer tür ortalamanın üstündeyse (performans_veri tur ortalaması) ve tahmin/söylenti değil de belgeye dayanıyorsa VAR. VARSA: konuyu 2 kaynakla doğrula, aynı açıyı kendi sözümüz + kendi hesabımızla yaz (kopya yok, 3.3-A anlam + sonuç), kapı GEÇTİ, görsel, Buffer. YOKSA: DONGU'ya 'viral: aday yok (neden)' yaz, zorla tweet yok. SÖYLENTİ/İDDİA de seçilebilir (Enes 09.12 11:46 + 11:53): ALINTI YOK, kendi kısa tweetimiz; dikkat çeken şey iddianın kendisi, uzun analiz istenmez. Biçim: 1-3 kısa cümle, iddia açıkça 'iddia ediliyor / söyleniyor / X'te konuşuluyor' diye işaretlenir (doğrulanmış gibi yazılmaz, 'kesinleşti' denmez), varsa tek doğrulanmış bağlam rakamı. Kapı türü SONDAKIKA; görsel logo. DENEY 10-12 (Enes 09.12 14:04): bu iş DEVAM ve ÖNCELİKLİ. 09.12'de alıntılı NVDA viral benzeri 2 saatte 2.808 gör (medyanın x4,5), alıntısız Trump-Fed 272'de kaldı -> deneyde iki biçim sırayla denenir: (1) viral tweeti ALINTILA + kendi kısa yorumumuz, (2) kendi tweetimiz; performans_veri tur=VIRAL, konuya '[alinti]' ya da '[kendi]' ve viral_bul oranı yazılır; 23.12 raporunda ayrı ölçülür. Söylentide Enes 11:53 kuralı geçerli (alıntı yok, kendi kısa tweetimiz).",
-   "son": "2026-12-11T14:09"
+   "son": "2026-12-12T20:06"
   },
   "viral_benzer_2": {
    "kural": "gunluk 21:05",
-   "sonraki": "2026-12-11T21:05",
+   "sonraki": "2026-12-12T21:05",
    "ne": "VİRAL BENZER (Enes 09.12 11:40, günde 2): nabızın kendi taramasından hemen sonra (AYRI TARAMA YOK, ek kredi 0; Enes 09.12 11:42) `python3 invest/viral_bul.py 5`: takipçiye göre en çok beğeni alan tweetleri sırala. İlk 5'te bizim alana uyan (Bölüm 1.2), doğrulanabilir rakamı olan, son 24 saatte bizde aynı konu/rakam olmayan biri var mı bak. TUTMA İHTİMALİ: konu Türk X'inde konuşulmuyorsa (tr_bosluk.py BOŞ/KALABALIK), bizim veride benzer tür ortalamanın üstündeyse (performans_veri tur ortalaması) ve tahmin/söylenti değil de belgeye dayanıyorsa VAR. VARSA: konuyu 2 kaynakla doğrula, aynı açıyı kendi sözümüz + kendi hesabımızla yaz (kopya yok, 3.3-A anlam + sonuç), kapı GEÇTİ, görsel, Buffer. YOKSA: DONGU'ya 'viral: aday yok (neden)' yaz, zorla tweet yok. SÖYLENTİ/İDDİA de seçilebilir (Enes 09.12 11:46 + 11:53): ALINTI YOK, kendi kısa tweetimiz; dikkat çeken şey iddianın kendisi, uzun analiz istenmez. Biçim: 1-3 kısa cümle, iddia açıkça 'iddia ediliyor / söyleniyor / X'te konuşuluyor' diye işaretlenir (doğrulanmış gibi yazılmaz, 'kesinleşti' denmez), varsa tek doğrulanmış bağlam rakamı. Kapı türü SONDAKIKA; görsel logo. DENEY 10-12 (Enes 09.12 14:04): bu iş DEVAM ve ÖNCELİKLİ. 09.12'de alıntılı NVDA viral benzeri 2 saatte 2.808 gör (medyanın x4,5), alıntısız Trump-Fed 272'de kaldı -> deneyde iki biçim sırayla denenir: (1) viral tweeti ALINTILA + kendi kısa yorumumuz, (2) kendi tweetimiz; performans_veri tur=VIRAL, konuya '[alinti]' ya da '[kendi]' ve viral_bul oranı yazılır; 23.12 raporunda ayrı ölçülür. Söylentide Enes 11:53 kuralı geçerli (alıntı yok, kendi kısa tweetimiz).",
-   "son": "2026-12-10T21:06"
+   "son": "2026-12-12T20:06"
   },
   "gunluk_karne": {
    "kural": "gunluk 09:45",
-   "sonraki": "2026-12-12T09:45",
+   "sonraki": "2026-12-13T09:45",
    "ne": "GÜNLÜK KARNE (Enes 09.12 12:59): `python3 invest/ogren.py topla 2` (tazele) sonra `python3 invest/gunluk_karne.py karne`; Enes'e TEK SendUserMessage: en iyi 3 / en kötü 3 (oran + bir cümle neden: tür, saat, görsel, açılış) + bugün neyi değiştiriyorum (1 satır). Tweet yok. DONGU tek satır.",
-   "son": "2026-12-11T10:12"
+   "son": "2026-12-12T20:06"
   },
   "ses_olcum": {
    "kural": "haftalik 0 10:15",
@@ -291,15 +288,15 @@
   },
   "uzun_yazi": {
    "kural": "gunluk 20:05",
-   "sonraki": "2026-12-11T20:05",
+   "sonraki": "2026-12-13T20:05",
    "ne": "D UZUN YAZI (Enes 09.12 13:57; X kodu: gönderiye girip okuma 0.385 = akışta okumanın 50 katı; bizde >1000 kr x1,37, emsal AkannBerkant x1,38): günün en önemli konusu (bilanço, Fed, portföy hissesi, büyük hareket) üstüne 1.500-3.000 karakter TEK tweet, TUR=UZUN. Birinci tekil, kendi hesabımız, 3.3-A anlam + 'ben ne yapıyorum' sonucu; ilk satır akışta durduracak net iddia (Daha fazla göster'e tıklatmalı); paragraflar kısa; tablo/madde yığını yok; GÖRSEL ZORUNLU (Enes 09.12 17:01; veri varsa kart, yoksa logo). Önce `ses_ornek.py getir UZUN` + X-GORUS (en iyi görüş, sınandı). Kör okuyucu + BEGENI:EVET şart. Seri_tez (Pazar) ile aynı gün ise tek uzun yazı yeter.",
-   "son": "2026-12-10T20:07"
+   "son": "2026-12-12T20:06"
   },
   "soru_tartisma": {
    "kural": "gunluk 13:35",
-   "sonraki": "2026-12-12T13:35",
+   "sonraki": "2026-12-13T13:35",
    "ne": "E GERÇEK SORU (Enes 09.12 13:57; X kodu yanıt 5 puan = beğeninin 7 katı; bizde ≥2 yanıt alan tweet x2,44, medyan yanıt oranımız 0): günün gündeminden takipçinin GERÇEKTEN cevabı olan tek soru, TUR=SORU (≤400 kr). Önce kendi kısa net görüşümüz (1-2 cümle, rakamlı), sonra soru. Örnek biçim: 'Ben $NVDA'da 10-Q gelene kadar ekleme yapmıyorum. Siz bu düşüşte ekleyen mi oldunuz, bekleyen mi?' YEM YOK (yasak.py ETKİLEŞİM YEMİ: 'yorumlara yazın', 'RT'le'; X bunu PROMOTES_REPLIES etiketiyle sıfırlar). Anket/emoji yok. GÖRSELLİ (Enes 09.12 17:01: tweetlerimiz görselli olmalı; logo ya da kart). Atıldıktan sonra send_later 30 dk: 'SORU YANITLARI: <tweet id>' -> x_api ile yanıtları çek (/twitter/tweet/replies), her anlamlı yanıta insan gibi kısa cevap taslağı yaz ve Enes'e TEK SendUserMessage (Enes kendi atar; yanıtlara 30 dk içinde dönmek yanıt zincirini büyütür). Sonraki gün aynı soru tipi tekrarlanmaz.",
-   "son": "2026-12-11T14:09"
+   "son": "2026-12-12T20:06"
   },
   "deney_10_12_rapor": {
    "kural": "tek",
