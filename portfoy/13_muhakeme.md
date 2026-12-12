@@ -48,7 +48,7 @@ Her çelişkide iki tarafın **neden** ayrıştığı aşağıdaki türlerden bi
 2. **Ortadan bölme yasak.** A ile B arasında "ikisi de biraz haklı" diye ortalama alınmaz. Ya kanıt bir tarafı açıkça destekler, ya da açık bir olasılık verilir (ör. A %65, B %35) ve karar buna göre boyutlanır.
 3. **Belirleyici değişken (crux).** İki tarafı ayıran ve öğrenildiğinde çelişkiyi bitirecek **tek** değişken yazılır; şu an gözlenebiliyorsa hemen bakılır, gözlenemiyorsa hangi veriyle ve hangi tarihte netleşeceği takvime eklenir (08 §12-5).
 4. **Ters sınama.** Karar verildikten sonra bilinçli olarak öbür taraf savunulur: "Bu kararı yanlış çıkaracak en olası 3 neden?" Karşı tarafın bir noktası çürütülemiyorsa güven düşürülür ve bu nokta "açık risk" olur.
-5. **Piyasa ne fiyatlıyor?** Doğru tarafı bulmak yetmez: o taraf zaten fiyatlanmış mı? (Fed vadelileri, kâr tahminleri, opsiyon fiyatları, değerleme.) Bizim görüşümüz uzlaşıyla aynıysa avantajımız yoktur; karar ancak gerekçeli olarak ayrıştığımız yerde değer üretir. Kart üzerinde "uzlaşı ne diyor, biz nerede farklıyız, neden" satırı zorunludur.
+5. **Çoğunluk ne kanıttır ne karşı kanıt (Enes 12.12 21:43).** Hangi tarafın doğru olduğu yalnız kanıtla bulunur; uzlaşıya katılmak da ayrışmak da kendi başına hedef değildir. Çoğunluk haklıysa çoğunlukla aynı tarafta durulur; "farklı görüş bulmak" için zorlama yapılmaz. Uzlaşı yalnız şunun için yazılır: doğru tarafı belirledikten SONRA bunun fiyata ne kadar yansıdığı (beklenen getiri ve asimetri hesabı, pozisyon boyutu). Fiyatlanmış olması görüşü yanlış yapmaz, yalnız ondan beklenen ek getiriyi azaltabilir.
 
 ## 6. Katmanlar arası tutarlılık
 
@@ -66,7 +66,7 @@ Her çelişkide iki tarafın **neden** ayrıştığı aşağıdaki türlerden bi
 4. **Taban oran**
 5. **Ayırt edici kanıtlar:** "A doğruysa görmeliydik / B doğruysa görmeliydik" ve gerçekte görülen; ayırt edici olmayanlar ayrı satırda "kararı değiştirmedi"
 6. **Belirleyici değişken** ve netleşme tarihi
-7. **Uzlaşı ve fiyatlanan;** bizim farkımız
+7. **Uzlaşı ve fiyatlanan** (yalnız bilgi: hüküm kanıttan çıkar; uzlaşıyla aynıysak sorun yok, farklıysak neden farklı olduğumuz)
 8. **Hüküm:** olasılık (A %, B %), güven derecesi, tezlere etkisi (08 §9 ölçeği)
 9. **Ters sınama:** kararı yanlış çıkaracak 3 neden; çürütülemeyen nokta
 10. **Fikrimi ne değiştirir:** önceden yazılmış ölçülebilir kriter ve kontrol tarihi (`09_tahmin_karnesi.md`'ye de girer)

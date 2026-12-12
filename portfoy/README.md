@@ -29,7 +29,7 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 | `10_karar_karnesi.md` | Karar karnesi, gölge portföyler, eşik ayarı |
 | `11_dersler.md` | Çeyreklik incelemelerden çıkan dersler |
 | `12_gunluk_arastirma.md` | Günlük derin araştırma: makro → sektör → hisse, birikimli defterler (`arastirma/`), her konu en az 5 oturum (Enes 12.12 21:02) |
-| `13_muhakeme.md` | Muhakeme protokolü: çelişen görüşlerden en doğru karar (anlaşmazlık türü, ayırt edici kanıt, belirleyici değişken, muhakeme kartı, muhakemenin karnesi). Araştırmanın ve 08'in üstündedir (Enes 12.12 21:39) |
+| `13_muhakeme.md` | Muhakeme protokolü: çelişen görüşlerden en doğru karar (anlaşmazlık türü, ayırt edici kanıt, belirleyici değişken, çoğunluk ne kanıt ne karşı kanıt, muhakeme kartı, muhakemenin karnesi). Araştırmanın ve 08'in üstündedir (Enes 12.12 21:39) |
 | `kararlar/` | Karar kartları (şablon + her karar) |
 | `komutlar/` | Enes'in portföy komutu (beta şartsız) ve portföy kurma komutu |
 | `veri/` | Fiyatlar (closes.csv), sektör haritası, puanlar, ölçümler, simülasyon sonuçları |
