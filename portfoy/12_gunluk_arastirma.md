@@ -10,7 +10,7 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 2. **Defter.** Her konunun kalıcı defteri vardır: `arastirma/makro.md`, `arastirma/sektor/<sektor>.md`, `arastirma/hisse/<TICKER>.md`. Her oturum önce ilgili defteri baştan sona okur, sonra yalnız **yeni** bilgi ekler. Aynı bilgi ikinci kez yazılmaz; daha önce okunan kaynak yeniden özetlenmez (defterin "Okunan kaynaklar" listesi kontrol edilir).
 3. **Her oturumun sonunda her defterde:** "Bugün ne öğrendim (yeni)", "Önceki görüşümle fark", "Görüşüm şimdi (güven %)", "Açık sorular → yarın ilk iş". Ertesi oturum açık sorulardan başlar.
 4. **Karşılaştırma zorunlu.** Her oturumda incelenen konu en az bir başkasıyla kıyaslanır: sektör ↔ diğer sektörler, hisse ↔ aynı sektördeki en az 2 rakip ve portföydeki hisse. Kıyas tablosu defterde birikir.
-5. **Derinlik ölçüsü (5-10 dakikalık analiz yasak).** Her oturumda en az: makro bölümünde 8 kaynak, sektör bölümünde 8 kaynak, hisse bölümünde 10 kaynak gerçekten açılıp okunur (arama özeti kaynak sayılmaz). Her bölümde X taraması yapılır. Sayılar defterin oturum satırına yazılır; eksik kalırsa nedeni yazılır.
+5. **Derinlik ölçüsü (5-10 dakikalık analiz yasak; Enes 12.12 21:21 artırdı).** Her oturumda en az: makro bölümünde 15 kaynak, sektör bölümünde 15 kaynak, her hisse için 20 kaynak gerçekten açılıp okunur (arama özeti kaynak sayılmaz). Her bölümde X taraması yapılır ve en az şu kadar ayrı arama: makro 6 (Fed/faiz, enflasyon/istihdam, kredi/finansman, capex, jeopolitik, karşıt görüş), sektör 6 (talep, arz/fiyat, rakipler, tedarik zinciri, boğa, ayı), her hisse 8 (haber, bilanço/görüşme, yönetim sözleri, boğa, ayı, açığa satıcı, opsiyon/konumlanma, rakip kıyası). Öne çıkan paylaşımların altındaki yanıtlar ve alıntılar da okunur (itirazlar çoğu zaman orada). Oturum, asgari sayılar dolmadan ve açık sorulara cevap aranmadan bitirilmez; acele yok, süre sınırı yok. Sayılar defterin oturum satırına yazılır; eksik kalırsa nedeni yazılır.
 6. **Öğrenme.** Her pazartesi oturumu bir önceki haftanın tahminlerini (`09_tahmin_karnesi.md`) ve görüş değişikliklerini kontrol eder: hangi kaynak/hesap haklı çıktı, hangisi yanıldı → `veri/x_hesap_karnesi.csv` ve kurum isabeti güncellenir; hangi yöntem işe yaradı → `11_dersler.md`.
 
 ## 2. Günlük akış (her oturum, sırayla)
@@ -60,7 +60,7 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 
 - Portföy ağırlıkları bu görevle doğrudan değişmez: öneri yalnız 06 karar çerçevesi, 08 kuralları ve karar kartıyla gider; son karar Enes'in.
 - Paralı ya da giriş isteyen sayfa dolanılmaz ("erişilemedi" yazılır). Metinler kopyalanmaz, kendi cümlemizle özetlenir; kısa alıntı gerekirse 15 kelimeyi geçmez.
-- X yalnız okunur (invest/x_api twitterapi.io; anahtar yoksa Apify, o da yoksa Enes'ten anahtar istenir); hiçbir hesaba giriş yok. Kredi bütçesi tweet tarafıyla ortaktır (kural 206-C): günde en çok ~3.000 kredi.
+- X yalnız okunur (invest/x_api twitterapi.io; anahtar yoksa Apify, o da yoksa Enes'ten anahtar istenir); hiçbir hesaba giriş yok. Kredi bütçesi tweet tarafıyla ortaktır (kural 206-C): bu görev için günde en çok ~8.000 kredi (Enes 12.12 21:21: X taraması artırıldı; önce 3.000).
 - Alpha Vantage günlük ~25 istek tweet tarafıyla ortak: önce Unusual Whales, AV yalnız eksikler için.
 - Bu görev tweet atmaz, Buffer'a dokunmaz.
 
