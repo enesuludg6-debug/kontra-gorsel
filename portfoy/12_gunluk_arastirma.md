@@ -53,14 +53,14 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 
 - **Sektör kuyruğu:** makro uyum puanı yüksek ve çalışılmamış/az çalışılmış sektör önce. Portföydeki sektörler ve 04 §1c'de giriş kriterine yaklaşan portföy dışı sektörler öne alınır.
 - **Hisse kuyruğu:** olgunlaşan sektörlerin en iyi adayları + portföy hisseleri (her portföy hissesi 60 günde en az bir kez tam 5 oturumluk yeniden çalışılır) + Enes'in eklediği hisseler. Bilançosu 10 gün içinde olan portföy hissesi öne alınır.
-- Aynı gün en fazla 1 sektör ve 2 hisse. Bir konu yarım kalırsa ertesi gün oradan sürer; sıradaki konuya atlamak yok.
+- Aynı gün 1 sektör ve 2 hisse (ikisi de tam oturum, Enes 12.12 21:26). Bir konu yarım kalırsa ertesi gün oradan sürer; sıradaki konuya atlamak yok.
 - Enes bir konu isterse kuyruğun başına girer.
 
 ## 5. Sınırlar
 
 - Portföy ağırlıkları bu görevle doğrudan değişmez: öneri yalnız 06 karar çerçevesi, 08 kuralları ve karar kartıyla gider; son karar Enes'in.
 - Paralı ya da giriş isteyen sayfa dolanılmaz ("erişilemedi" yazılır). Metinler kopyalanmaz, kendi cümlemizle özetlenir; kısa alıntı gerekirse 15 kelimeyi geçmez.
-- X yalnız okunur (invest/x_api twitterapi.io; anahtar yoksa Apify, o da yoksa Enes'ten anahtar istenir); hiçbir hesaba giriş yok. Kredi bütçesi tweet tarafıyla ortaktır (kural 206-C): bu görev için günde en çok ~8.000 kredi (Enes 12.12 21:21: X taraması artırıldı; önce 3.000).
+- X yalnız okunur (invest/x_api twitterapi.io; anahtar yoksa Apify, o da yoksa Enes'ten anahtar istenir); hiçbir hesaba giriş yok. Kredi bütçesi tweet tarafıyla ortaktır (kural 206-C): bu görev için günde en çok ~12.000 kredi (Enes 12.12 21:26: her gün 2 TAM hisse oturumu için; önce 8.000, ondan önce 3.000). Her gün 2 hisse tam oturumla çalışılır (§2 Adım 4).
 - Alpha Vantage günlük ~25 istek tweet tarafıyla ortak: önce Unusual Whales, AV yalnız eksikler için.
 - Bu görev tweet atmaz, Buffer'a dokunmaz.
 

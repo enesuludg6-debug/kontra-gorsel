@@ -634,3 +634,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 21:17 Enes: yalnız 9. madde (kaynak ağırlığı otomatik) -> portfoy/12 §9. Diğer 8 öneri eklenmedi.
 - 12.12 21:21 Enes: temel analiz 1,2,3,4,7 onaylı (kazanç kalitesi, ROIC/artımlı ROIC, gelir yapısı, rekabet avantajı kanıtı, 10-K farkı) -> portfoy/12 §10. 5 (gizli borç), 6 (yönetim teşviki) ve tahmin testi eklenmedi.
 - 12.12 21:23 Enes: günlük araştırma derinliği artırıldı (kaynak makro/sektör 15, hisse 20; X arama makro 6, sektör 6, hisse 8; X kredi tavanı 3.000->8.000/gün). Tahmini toplam ~19 bin kredi/gün, bakiye ~3 ay.
+- 12.12 21:28 Enes: yalnız seçenek 2 -> günlük araştırma X tavanı 12.000, her gün 2 tam hisse oturumu (60 günlük tam yenileme aynen). Tahmini toplam ~23 bin/gün, bakiye ~2,5 ay.
