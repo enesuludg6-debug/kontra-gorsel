@@ -131,12 +131,6 @@
    "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | SERİ 8 Cuma akşamı 'Haftanın kazanan ve kaybedenleri': takip evreninde haftalık % (Yahoo, önceki Cuma kapanışından), iki ayrı tweet, logolar.",
    "son": "2026-12-12T20:06"
   },
-  "seri_yanlis": {
-   "kural": "haftalik 5 20:00",
-   "sonraki": "2026-12-19T20:00",
-   "ne": "SERİ 9 Cumartesi 'Haftanın yanlışı': bu hafta tutmayan bir tespitimiz (is_defteri TUTMADI, HATA_GUNLUGU), dürüstçe ne dedik / ne oldu / ne öğrendik. 'Ne demiştik'in tamamlayıcısı.",
-   "son": "2026-12-12T20:11"
-  },
   "seri_tez": {
    "kural": "haftalik 6 20:00",
    "sonraki": "2026-12-13T20:00",

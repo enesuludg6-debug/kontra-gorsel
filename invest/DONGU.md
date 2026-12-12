@@ -627,3 +627,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 20:21 (12.12) AUTO (AKIS): g/20261212_2030_sndk_opsiyon.jpg (kart) - UW akış; kör okur SILINDI 1 EVET; kapı GEÇTİ; Buffer 6b1d8261 shareNow (Enes Buffer'ı yeniden bağladı 20:20). Bugün 1.
 - 12.12 20:25 KARAR (Enes): deney 10-12 -> HİBRİT 18-22 (deney.py karar HIBRIT; sinir 18-22). Rapor: kalite +%2-11 anlamsız, takipçi 15->3/gün, keşif 18->3, benzer TR hesaplar düz/eksi. Takvime yonlendirme_taslak 18:30 (Enes atar).
 - 20:45 (12.12) ENES 'at' (SONUC ne_demistik): BE eşik TUTTU + S kırılım 2. hafta; kör okur 2 tur (2 cümle silindi), kapı GEÇTİ, logo_cift; Buffer 6b1d882b shareNow. Haftanın yanlışı (LAES) hâlâ Enes onayında. Bugün 2.
+- 12.12 20:47 KURAL (Enes): tutmayan hiçbir şey atılmaz; seri_yanlis takvimden silindi, LAES taslağı iptal; BASLA + gunluk-isler 5.19 (mevcut satırlar) güncellendi.
