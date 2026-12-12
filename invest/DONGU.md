@@ -640,3 +640,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 21:45 Enes: muhakeme protokolü portfoy/13_muhakeme.md (anlaşmazlık türü, ayırt edici kanıt, bağımsız hat, X/kurum eğilimleri, ortadan bölme yasağı, belirleyici değişken, uzlaşıdan fark, katman tutarlılığı, muhakeme kartı, muhakeme hatası karnesi).
 - 12.12 21:46 Enes: 13 §5-5 değişti: çoğunluk ne kanıt ne karşı kanıt; farklı görüş zorlaması yok, uzlaşı yalnız fiyatlanma/boyut bilgisi.
 - 12.12 21:47 Enes: betaya göre göreceli güç seçimin ana ölçütü (aynı beta grubuyla kıyas, puan kartında 2 kat) -> portfoy/12 §12.
+- 12.12 21:48 Enes: makro kurumlarının sektör/hisse notları da sektör ve hisse oturumlarında aranır -> portfoy/12 §2, 07 A.

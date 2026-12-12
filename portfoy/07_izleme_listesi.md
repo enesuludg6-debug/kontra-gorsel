@@ -6,7 +6,7 @@ Enes 11.12.2026 16:09: yalnız portföy hisselerine değil, aynı sektördeki di
 
 **Makro ve strateji (Aşama 1 matrisi):** GSAM, Goldman Sachs Research, JPM Private Bank, JPMAM, PGIM, EFG, HSBC, Santander, Morgan Stanley, UBS GWM ve UBS IB, DWS, BlackRock BII, BofA (Hartnett dahil), ING, ABN AMRO, Neuberger Berman, Barclays, Deutsche Bank, Columbia Threadneedle, Invesco, Citi, FactSet Earnings Insight.
 
-**Sektör ve hisse notları:** Portföy hisseleri ve aşağıdaki rakipler için analist not ve hedef fiyat değişiklikleri (Unusual Whales `get_analyst_ratings`, haber ajansları, şirket konferansları), açığa satıcı raporları, sektör araştırması (TrendForce, Dell'Oro, LightCounting, SemiAnalysis özetleri, S&P Global, BofA fon yöneticisi anketi).
+**Sektör ve hisse notları** (yukarıdaki makro kurumların sektör ve hisse yayınları da dahil, Enes 12.12 21:46): Portföy hisseleri ve aşağıdaki rakipler için analist not ve hedef fiyat değişiklikleri (Unusual Whales `get_analyst_ratings`, haber ajansları, şirket konferansları), açığa satıcı raporları, sektör araştırması (TrendForce, Dell'Oro, LightCounting, SemiAnalysis özetleri, S&P Global, BofA fon yöneticisi anketi).
 
 Her rapor için: ne diyor (tek cümle) → hangi tezimizle ilgili → destekliyor / karşı → kurumun 2026 isabeti (01'deki isabet tablosu) → karar.
 
