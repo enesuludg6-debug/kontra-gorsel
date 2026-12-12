@@ -20,4 +20,4 @@
 - 04.12 18:14 HATA:  (17:50) ve  gecikme (17:40) tweetlerinde logo/fiyat yerine kendi kiyas kartımızı kullandım. Ders: kural 213, görsel türü kapısı yayinla_gorsel.sh'ye eklendi.
 - 04.12 19:04 HATA: $CHYM grafiğini Enes'in TradingView çizimiyle aynı çerçevede (günlük 9 ay, EMA 21/50) çizdim; $GOOGL de Jake'in çerçevesine çok yakındı. Ders: kural 215.
 - 05.12 13:45 HATA: 01:35 NVDA 10-Q kontrolünde 'NT 10-Q yok' denildi (vlsi.kr'nin 04.12 kapanış kontrolüne dayanarak); NVDA NT 10-Q'yu Cuma geç saatte vermişti (Yahoo/Fortune/NBC). sec.gov doğrudan kontrol edilemediği için yakalanmadı; 18:30'a planlı yanlış tweet ('Pazartesi'ye kadar bildirim verebilir') yayınlanmadan düzeltildi. Ders: dosyalama kontrolü günün kapanışından sonra da yapılmalı, tek ikincil kaynağa dayanılmaz.
-- 12.12 20:30 Buffer MCP upload_asset: 'This connector requires additional permissions' (L hesabı). Görselli tweet atılamıyor; Enes yeniden bağlamalı.
+- 12.12 20:30 Buffer MCP upload_asset: 'This connector requires additional permissions' (L hesabı). Görselli tweet atılamıyor; Enes yeniden bağlamalı. ÇÖZÜLDÜ 20:20 (Enes yeniden bağladı).
