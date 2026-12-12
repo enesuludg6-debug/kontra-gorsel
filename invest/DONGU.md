@@ -650,3 +650,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 22:40 Enes: her analizde öğren + kural öner (kalite/verim, Enes onayı) -> portfoy/12 §13; ilk tur 3 öneri portfoy/veri/kural_onerileri.md.
 - 12.12 22:41 Enes: verim önerilerinde öncelik Claude kullanımı, iş asla aksamaz -> portfoy/12 §13-6; Ö-4, Ö-5 eklendi.
 - 13.12 00:42 Enes: Ö-1..Ö-5 hepsi kabul -> 08 §1-0 ve §9, 12 §1-2 ve Adım 0, defter özet kartları.
+- 13.12 00:43 NABIZ 00:05 (L, 37 dk gecikmeli işlendi): gece özeti. 12.12 toplam 2 tweet (SNDK balina 20:21, ne demiştik 20:45); Buffer yeniden bağlandı; kurallar: tutmayan atılmaz, hibrit 18-22; portföy: günlük derin araştırma + muhakeme protokolü + Ö-1..5. Sonraki nabız 10:05.
