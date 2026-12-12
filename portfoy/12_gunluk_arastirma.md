@@ -116,3 +116,24 @@ Hisse 5 oturumunun 1. (rakamlar) ve 4. (kıyas/değerleme) oturumlarına eklenir
 3. **Gelirin yapısı.** Segment bazlı gelir ve marj; büyümenin fiyat × hacim ayrıştırması (açıklanan yerde); 10-K'daki %10'u aşan müşteriler ve yoğunlaşma; birikmiş sipariş / RPO kalitesi (bağlayıcı mı, iptal edilebilir mi, kaç ayda gelire dönüyor), sözleşme süreleri.
 4. **Rekabet avantajının kanıtı (ölçülür, söylenmez).** Brüt marjın 5-8 yıllık istikrarı ve döngüdeki dibi, pazar payı eğilimi (sektör raporları ve rakip gelirleriyle), fiyat artışını müşteriye yansıtabilme (girdi maliyeti artarken marj korunuyor mu), müşteri kaybı/tutma göstergesi (açıklanıyorsa). Puan kartındaki "rekabet avantajı" puanı yalnız bu kanıtlarla verilir.
 5. **10-K yıldan yıla fark.** Son iki 10-K (ve son 10-Q'lar) karşılaştırılır: risk faktörlerinde yeni eklenen, silinen ve ağırlaştırılan maddeler; muhasebe politikası ve gelir tanıma değişiklikleri; denetçi değişikliği ya da denetçi notu (önemli denetim konuları); dava ve düzenleme bölümleri. Yeni eklenen her risk tezin 3 varsayımına karşı tutulur (§8 hüküm dili: sağlam / sarsıldı / bozuldu).
+
+## 11. Olgun hisseler: tez hâlâ geçerli mi, yeniden analiz gerekiyor mu? (Enes 12.12.2026 21:27)
+
+Olgunlaşan (tez kartı yazılmış) her hisse unutulmaz; her günlük oturumda Adım 1'den sonra "tez sağlığı" kontrolünden geçer ve gerekiyorsa kendiliğinden yeniden analize alınır.
+
+1. **Günlük hafif kontrol (her olgun hisse, kısa):** tez kartındaki 3 varsayım ve takip göstergeleri şu tetikleyicilere karşı tutulur:
+   - yeni haber (§8 hükmü: sağlam / sarsıldı / bozuldu / güçlendi),
+   - yeni SEC dosyası (8-K, 10-Q, 10-K, proxy), bilanço ya da rehber değişikliği,
+   - takip göstergesinde beklenenden sapma (§7-4), yönetimin bir sözünü tutmaması (§7-2),
+   - kazanç kalitesi kırmızı bayrağı (§10-1),
+   - analist tahminlerinde 30 günde belirgin yön değişimi, büyük kurumdan yeni ayı/boğa raporu, açığa satıcı raporu,
+   - hissenin sektöründen 20 işlem gününde ±%15'ten fazla ayrışması (fiyat kanıt değildir, ama "neden?" sorusu zorunlu),
+   - makro rejim ya da sektör uyum sırasında hissenin sektörünü etkileyen değişiklik,
+   - tez kartındaki "doğrulanma tarihi"nin gelmesi, değerleme bandının dışına çıkış (pahalı/ucuz).
+2. **Karar (her tetikleyici için yazılır):**
+   - **Gerek yok:** tetikleyici tezin varsayımlarına dokunmuyor; defterde tek satır.
+   - **Kısmi yeniden analiz (1-2 oturum):** bir varsayım ya da gösterge etkilendi; yalnız o kısım derinlemesine yeniden çalışılır (kaynak ve X taraması asgarileri aynen), tez kartı güncellenir.
+   - **Tam yeniden analiz (5 oturum):** tez "sarsıldı" ya da "bozuldu", bilanço/rehber tezi değiştirecek ölçüde farklı, iki varsayım birden etkilendi ya da son tam analizden bu yana 90 gün geçti. Hisse kuyruğun başına alınır; önceki tez kartı silinmez, yeni analiz onunla kıyaslanır ("ne değişti, neden").
+3. Portföy hisselerinde ayrıca 60 günde bir tam yenileme kuralı (§4) aynen geçerli; bilanço sonrası ilk oturumda en az kısmi yeniden analiz zorunlu.
+4. **Kayıt:** `arastirma/plan.json` → `durum.<TICKER>`: `tez_sagligi` (sağlam / izlemede / sarsıldı / bozuldu), son tam analiz tarihi, son kontrol, bekleyen yeniden analiz türü. Hisse defterinde her kontrol tek satır.
+5. **Mesaj:** "sarsıldı/bozuldu" ve başlatılan tam yeniden analizler günlük mesajın en başında; kısmi analizler ve "gerek yok" sonuçları tek satırda özet.
