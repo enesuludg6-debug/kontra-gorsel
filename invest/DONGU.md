@@ -628,3 +628,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 12.12 20:25 KARAR (Enes): deney 10-12 -> HİBRİT 18-22 (deney.py karar HIBRIT; sinir 18-22). Rapor: kalite +%2-11 anlamsız, takipçi 15->3/gün, keşif 18->3, benzer TR hesaplar düz/eksi. Takvime yonlendirme_taslak 18:30 (Enes atar).
 - 20:45 (12.12) ENES 'at' (SONUC ne_demistik): BE eşik TUTTU + S kırılım 2. hafta; kör okur 2 tur (2 cümle silindi), kapı GEÇTİ, logo_cift; Buffer 6b1d882b shareNow. Haftanın yanlışı (LAES) hâlâ Enes onayında. Bugün 2.
 - 12.12 20:47 KURAL (Enes): tutmayan hiçbir şey atılmaz; seri_yanlis takvimden silindi, LAES taslağı iptal; BASLA + gunluk-isler 5.19 (mevcut satırlar) güncellendi.
+- 12.12 20:52 Portföy zincirleri (genel 12:47, X 15:47, derin 18:17) devir boşluğunda kaçmıştı (devir.py geçmiş zamanı atlıyor); bu akşam 21:17/21:47/22:17 create_trigger ile ayrı oturumda kuruldu, sonrası kendi zincirinde.
