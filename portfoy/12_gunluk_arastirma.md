@@ -151,3 +151,11 @@ Enes için en önemli hisse özelliği: **düşüşte betasının ima ettiğinde
 4. **Tez sağlığı (§11):** göreceli güçte belirgin bozulma (aşağı yakalama/beta 1'in üstüne çıkması ya da grup sırasında 25 yüzdelik puan düşüş) tetikleyicidir; "neden?" sorusu cevaplanır (şirkete özgü mü, sektör mü, akış mı).
 5. **Muhakeme (13):** fiyat tek başına kanıt değildir; göreceli güç temel analizin yerine geçmez, ama temel hikâyenin fiyatta doğrulanıp doğrulanmadığını gösteren ayrı bir kanıttır ve kartta ayrı satırda yazılır.
 6. **Mesaj:** haftada bir (pazartesi) izinli listedeki ve portföydeki hisselerin göreceli güç sıralaması, en iyi ve en kötü 5 tek satırla.
+
+## 13. Her analizde öğren, kural öner (Enes 12.12.2026 22:37)
+
+1. Her günlük oturum (ve her portföy görevi) sonunda kendine iki soru sorar: (a) **Bugün analiz kalitesini artıracak ne öğrendim?** (makro, sektör ya da hisse; yöntem, kaynak, muhakeme hatası, işe yarayan/yaramayan gösterge) (b) **Aynı işi hiç aksatmadan daha az kredi/kullanımla nasıl yapabilirdim?** (X kredisi ve Claude kullanımı: tekrar okunan kaynak, gereksiz arama, ortak önbellek, daha dar sorgu, sıralama değişikliği).
+2. Gerçek bir öğrenme varsa `veri/kural_onerileri.md`'ye yazılır: tarih, tür (KALİTE / VERİM), katman, gözlem (somut olay ve rakamla), önerilen kural metni, beklenen fayda, olası yan etki/risk, durum (öneri / Enes onayladı / reddetti). Zorla öneri üretilmez; öğrenme yoksa "yok" yazılır.
+3. Enes'e günlük mesajın sonunda "Kural önerisi" başlığıyla en çok 2 öneri (kalite ve verim ayrı); her biri 2-3 satır, gerekçesi rakamla.
+4. **Kural Enes onaylamadan değişmez.** Onaylanan öneri ilgili dosyaya (12, 13, 08, 06) işlenir ve önerinin durumu güncellenir; reddedilen öneri aynı gerekçeyle tekrar önerilmez.
+5. Verim önerileri asla kaliteyi düşürmez: asgari kaynak sayıları, X arama sayıları, muhakeme ve olgunluk şartları verim gerekçesiyle azaltılamaz; yalnız aynı bilgiye daha ucuz yoldan ulaşma önerilir.
