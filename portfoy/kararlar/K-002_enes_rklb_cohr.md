@@ -14,3 +14,6 @@
 ## Sonuç
 - **3 ay:**  **6 ay:**
 - **Kim daha isabetliydi (Enes / Claude):**
+
+## Ek (13.12.2026, Enes onayı Ö-6)
+- Kriterler sayıya çevrildi (yanıldım kriteri esnetilmedi, netleştirildi): RKLB'de "yeni hisse ihracı" = dönem sonu seyreltilmiş hisse sayısının 12 ayda (Iridium hariç) %10'dan fazla artması ya da yeni ATM programı (taban 680,1 mn, Q3 2026). COHR için ek kriter: toplam borç >4,75 mr $ (taban 4,00) ya da net borç/FAVÖK >2x ya da hisse ihracı/ATM; işletme nakdi kriteri aynen.

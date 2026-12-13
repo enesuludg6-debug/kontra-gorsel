@@ -127,11 +127,11 @@ Uyuşan: Fed 1-2 artış tarafı, bellek/yazılım/neocloud dışarıda, platfor
 |---|---|---|
 | AMZN | Ayıda dayanan platform; harcama kesilirse nakit akışı rahatlar; AWS +%39, birikmiş gelir 578 mr $ | AWS büyümesi %30 altına inerse; 2028 capex rehberi yükselirken serbest nakit akışı daha da derin negatife giderse |
 | AVGO | Özel çip + ağ, büyümeyi kendi nakdiyle finanse ediyor (yıllık FCF 45,3 mr $); yükseliş β 2,64 / düşüş β 1,39 | 2027 yapay zeka geliri için 115 mr $ hedefinin geri çekilmesi; özel çip müşterisi kaybı |
-| COHR | InP darboğazı, kapasite 2 katı, FY27 takvim 2027 sonuna kadar siparişle dolu | İşletme nakdi 2 çeyrek daha negatif kalırsa; yeni hisse ihracı ya da borç artışı; brüt marj rehberi düşerse |
+| COHR | InP darboğazı, kapasite 2 katı, FY27 takvim 2027 sonuna kadar siparişle dolu | İşletme nakdi 2 çeyrek daha negatif kalırsa; hisse ihracı/ATM; toplam borç >4,75 mr $ (taban 4,00, Q1 FY27 10-Q) ya da net borç/FAVÖK >2x (Ö-6, Enes 13.12); brüt marj rehberi düşerse |
 | CIEN | Optik darboğaz, birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ gelir, %46 brüt marj | Çeyrek rehberi 1,80 mr $ altı; sipariş/fatura oranında düşüş; yeni stok değer düşüklüğü |
 | VRT | Güç ve soğutma darboğazının merkezi, siparişler +%100 | Veri merkezi izin siyaseti (Texas vb.) yayılırsa; organik büyüme rehberi düşerse (sipariş verisi artık paylaşılmıyor) |
 | DELL | AI birikmiş siparişi 132,3 mr $, FY27 gelir rehberi 202 mr $, ucuz | Müşteri finansmanı yüzünden sipariş iptali/erteleme; AI sunucu marjı düşüşü |
-| RKLB | Enes'in uzun vade inancı (gelir +%73, birikmiş sipariş 3,57 mr $) | Neutron takvimi 2027'den daha da kayarsa; yeni hisse ihracı |
+| RKLB | Enes'in uzun vade inancı (gelir +%73, birikmiş sipariş 3,57 mr $) | Neutron takvimi 2027'den daha da kayarsa; dönem sonu seyreltilmiş hisse sayısı 12 ayda (Iridium hariç) %10'dan fazla artarsa ya da yeni ATM programı açılırsa (taban 680,1 mn, Q3 2026; Ö-6, Enes 13.12) |
 | SITM | Wafer kısıtı 2027 boyunca; veri merkezi geliri +%202; borç vadesi 2031 | Renesas entegrasyon sorunu; kısıtın erken çözülüp fiyat düşmesi |
 | ALAB | Gelir +%115 (12 ay), borçsuz, 1,4 mr $ nakit | Tek müşteri bağımlılığı artışı; Q4 rehberinin (730-750 mn $) altında sonuç |
 | NVT | Düşük beta, çeşitli gelir, sıvı soğutma | Organik sipariş artışının satışların daha da gerisine düşmesi |
@@ -153,7 +153,7 @@ Mevcut olasılıklar: baz %46, boğa %19, ayı %35 (12.12 X taraması).
 | 25.02.2027 | DELL | AI siparişleri, müşteri finansmanı |
 | 01.03 / 03.03.2027 | CRDO / AVGO | Bağlantı ve özel çip |
 | Sürekli | CoreWeave tahvil getirisi >%20 ya da HY primi >%4 | Ayı ↑; COHR ve DELL gözden geçirilir |
-| Sürekli | Brent >100 $ (Hürmüz) | Enerji şoku, ayı ↑ |
+| Sürekli | Brent >100 $ (Hürmüz) · ölçü: vadeli (ICE ön ay) kapanış; fiziki (EIA spot) yalnız bilgi (Enes 13.12) | Enerji şoku, ayı ↑ |
 
 Bilanço tarihlerinin çoğu tahmini (Unusual Whales); yaklaştıkça şirketten teyit edilir.
 

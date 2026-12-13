@@ -22,15 +22,14 @@ Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nak
 
 ## Bekleyen kararlar / açık işler
 - Günlük araştırma (12): oturum 1 bitti (13.12). Sektör: elektrik/soğutma 1/5 · hisse: COHR 1/5, RKLB 1/5 · defterler arastirma/, kartlar arastirma/muhakeme/20261213_*. Kuyruk ve makro uyum puanı plan.json'da.
-- Enes onayı bekleyen (Ö-6): COHR "borç artışı" ve RKLB "yeni hisse ihracı" yanıldım kriterlerine sayısal eşik (kartlarda öneri metni).
-- Tanım sorusu: 04 §5 Brent >100 $ tetiği vadeli mi fiziki mi? (EIA fiziki 8.12'de 101,36 $; vadeli ~84-85 $). Karar verilene kadar vadeli seri esas alınıyor.
+- 13.12 Enes onayı: Ö-6 (COHR borç >4,75 mr $ / net borç/FAVÖK >2x / hisse ihracı; RKLB hisse sayısı 12 ayda >%10 (Iridium hariç) ya da yeni ATM) 04 §4'e, Ö-7 12 §5'e işlendi; Brent tetiği vadeli fiyat (fiziki yalnız bilgi). Kalan iş: diğer 04 §4 kriterlerinin eşiksiz olanları sonraki genel kontrolde (17.12) sayıya çevrilip Enes'e sunulacak.
 - Veri tutarsızlığı: RKLB medyan beta 04'te 2,70, veri/stock_metrics.csv'de 3,06; COHR borcu K-002'de 4,35 mr $, 10-Q toplam finansal borç 4,00 mr $ (tanım farkı). Sonraki oturumlarda düzeltilecek.
 - Değerleme bandı (12.12, ileri EPS ile): hepsi bant içinde. Ucuz eşik (kalan %40 nakit için izleme seviyesi, öneri değil): VRT 157 · AVGO 312 · NVT 98 · CIEN 176 · COHR 182 · DELL 227 · AMZN 199 · SITM 101 · ALAB 135
 - Konsensüs revizyonları dolduruldu (12.12, veri/revizyon.csv); sonraki 27.12 derin kontrolde (30 gün kıyas)
 - Savunma (AXON) izleme: ayı ağırlığı arttı, teslimat gecikmesi çözüldü mü doğrulanacak
 - K-001, K-002 sonuçları: 11.01 / 11.03 / 11.06.2027
 - Rakip bilanço görevleri kuruldu: ORCL 15.12 10:35, MU+JBL 18.12 10:35 (send_later, bu portföy oturumuna)
-- X okuma anahtarı bu hesapta yok (~/.gizli/twitterapi_key; twitterapi.io erişilebilir, anahtar istiyor): 12.12 X taraması tweet tarafının aynı günkü tarama önbelleği + Apify (2 profil) + web ile yapıldı; Enes'ten anahtar istendi
+- X okuma anahtarı 13.12'de geldi ve bu oturumda çalıştı (xapi test: success); bulut oturumları her çalıştırmada yeni kapta açıldığından sonraki görevlerde ~/.gizli yoksa ortam değişkeni TWITTERAPI_KEY gerekir. Eski not: X okuma anahtarı bu hesapta yok (~/.gizli/twitterapi_key; twitterapi.io erişilebilir, anahtar istiyor): 12.12 X taraması tweet tarafının aynı günkü tarama önbelleği + Apify (2 profil) + web ile yapıldı; Enes'ten anahtar istendi
 - OpenAI'ın 750 mr $ taahhüdü ↔ 50 mr $ gelir hızı: ORCL 14.12'de RPO içindeki OpenAI payı ve finansman; AVGO'nun OpenAI özel çip hattı için 03.03'te sorulacak
 - Aday (Aşama 3 yapılmadan öneri yok): GOOGL (52 hafta dibi, Gemini pay alıyor, TPU üzerinden AVGO'ya da olumlu)
 - Kredi: HY primi FRED 10.12 %3,76 (22.11 %3,52; 2 haftada +24 bp, tetik %4); CRWV tahvili ~%18-19 (tetik %20)

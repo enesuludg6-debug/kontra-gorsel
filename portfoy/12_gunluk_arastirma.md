@@ -66,6 +66,7 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 - Paralı ya da giriş isteyen sayfa dolanılmaz ("erişilemedi" yazılır). Metinler kopyalanmaz, kendi cümlemizle özetlenir; kısa alıntı gerekirse 15 kelimeyi geçmez.
 - X yalnız okunur (invest/x_api twitterapi.io; anahtar yoksa Apify, o da yoksa Enes'ten anahtar istenir); hiçbir hesaba giriş yok. Kredi bütçesi tweet tarafıyla ortaktır (kural 206-C): bu görev için günde en çok ~12.000 kredi (Enes 12.12 21:26: her gün 2 TAM hisse oturumu için; önce 8.000, ondan önce 3.000). Her gün 2 hisse tam oturumla çalışılır (§2 Adım 4).
 - Alpha Vantage günlük ~25 istek tweet tarafıyla ortak: önce Unusual Whales, AV yalnız eksikler için.
+- **Verim (Ö-7, Enes 13.12):** X önce twitterapi.io; yoksa Apify rag-web-browser maxResults=2 ve dar sorgu (hesap adı/hisse simgesi). SEC verisi önce UW tabloları ve şirketin yatırımcı sayfası; sec.gov ilk denemede açılmazsa tekrar denenmez. Fiyat için yalnız günlük kapanış (get_ticker_close_prices / ohlc limit=1). Ajanla çalışılırsa dönüş ≤650 kelime, defteri ajan yazar. Asgari kaynak ve X arama sayıları değişmez.
 - Bu görev tweet atmaz, Buffer'a dokunmaz.
 
 ## 6. İzinli hisse listesi (Enes 12.12.2026 21:10)

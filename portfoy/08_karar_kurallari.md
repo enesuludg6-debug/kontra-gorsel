@@ -21,7 +21,7 @@ Enes 11.12.2026 16:12. Bu kurallar her kontrolde, her öneriden önce uygulanır
 ## 3. Doğru yerde fikir değiştirmek
 
 Fikir **değişir**, eğer:
-1. Teze önceden yazılmış bir "yanıldım" kriteri gerçekleştiyse (04 bölüm 4, "tezi bozacak gelişme"). Bu kriterler veri gelmeden önce yazılır ve sonradan esnetilmez; kale direği taşınmaz.
+1. Teze önceden yazılmış bir "yanıldım" kriteri gerçekleştiyse (04 bölüm 4, "tezi bozacak gelişme"). Bu kriterler veri gelmeden önce yazılır ve sonradan esnetilmez; kale direği taşınmaz. **Her yanıldım/haklıydım kriteri sayısal eşik + bugünkü taban değer + veri kaynağıyla yazılır (Ö-6, Enes 13.12);** eşiksiz kriterler bir sonraki genel kontrolde Enes onayıyla sayıya çevrilir.
 2. Tezin dayandığı ana varsayım iki bağımsız ve güvenilir kaynakla çürüdüyse.
 3. Aynı yönde art arda gelen veri bir eğilim oluşturduysa (tek veri noktası değil, en az iki ardışık veri ya da şirket rehberi değişikliği).
 4. Konsensüs kâr tahminleri 90 günde yön değiştirdi ve şirketin kendi rehberi de aynı yöne döndüyse.

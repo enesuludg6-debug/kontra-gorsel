@@ -31,14 +31,14 @@
 
 ## 13.12.2026 · günlük araştırma oturum 1
 
-### Ö-6 · KALİTE · hisse · durum: öneri
+### Ö-6 · KALİTE · hisse · durum: ONAYLANDI 13.12 (Enes 'hepsine evet'; 08 §3-1 ve 04 §4'e işlendi)
 - Gözlem: İki yanıldım kriteri mekanik hakem olamıyor. COHR'un "borç artışı" kriterinin eşiği yok ve tez yazıldığı gün (11.12) zaten aşılmıştı: borç Q1 FY27'de 3,22'den 4,00 mr $'a çıktı. RKLB'nin "yeni hisse ihracı" kriteri, 18 ayda 5 ATM programı açılmışken (9 ayda 3,91 mr $) her satışta tetiklenir.
 - Önerilen kural: Her yanıldım/haklıydım kriteri yazılırken üç şey birlikte yazılır: sayısal eşik, bugünkü taban değer ve veri kaynağı. Mevcut 04 §4 kriterleri bir sonraki genel kontrolde bu gözle taranır.
   - COHR: toplam borç >4,75 mr $ (taban 4,00), net borç/FAVÖK >2x ya da hisse ihracı/ATM.
   - RKLB: dönem sonu seyreltilmiş hisse sayısı 12 ayda (Iridium hariç) %10'dan fazla artarsa ya da yeni ATM programı açılırsa.
 - Fayda: 08 §3-1 ve §10-1'deki "kriter hakemdir" ilkesi işler hale gelir. Risk: eşik seçimi keyfi olabilir; bu yüzden Enes onaylar.
 
-### Ö-7 · VERİM (Claude) · tüm katmanlar · durum: öneri
+### Ö-7 · VERİM (Claude) · tüm katmanlar · durum: ONAYLANDI 13.12 (Enes 'hepsine evet'; 12 §5'e işlendi)
 - Gözlem: Oturum 4 paralel ajanla yapıldı ve ~1,27 milyon token harcadı (makro 271 bin, sektör 287 bin, COHR 382 bin, RKLB 331 bin). İsrafın üç somut kaynağı:
   - Apify X sonuçları arama başına ~30 KB; bunun çoğu HTTP başlığı.
   - sec.gov üç ajanda izin zaman aşımına uğradı; yeniden denemeler boşa gitti.
