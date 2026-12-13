@@ -1460,3 +1460,23 @@ ikinci derece: talkmarkets.com
 ## 13.12 18:20 KAYNAK haftalık takvim 14-18.12
 - UW get_upcoming_earnings: ORCL 14.12 kapanış sonrası beklenen hareket 12,23 $ (97,18 -> %12,6); MU 17.12 kapanış sonrası %9,8; JBL 16.12 açılış öncesi; ACN 17.12 açılış öncesi; NKE 17.12 kapanış sonrası; LEN 16.12; CCL 18.12.
 - Finviz week ahead (stored 13.12): Salı 15.12 ÜFE; Çarşamba 16.12 perakende satışlar, sanayi üretimi, öncü PMI; Perşembe 17.12 konut başlangıçları, Philly Fed, işsizlik başvuruları; Cuma 18.12 Michigan, üçlü vade. journalarta: perakende 16.12. Saat 8:30 ET = 16:30 TSİ.
+
+## 13.12 20:20 KAYNAK $ORCL bilanço önizleme (UZUN, seri_tez+uzun_yazi+yarin_onizleme tek yazı)
+- rickorford.com 12.12: rapor 14.12 kapanış sonrası; hisse 97,18, zirve 250,25 (-%61); beklenti gelir 21,3 Mr, EPS 1,89.
+- UW get_upcoming_earnings: beklenen hareket 12,23 $ (%12,6).
+- Binance/Zacks önizleme: gelir +%33 (16,06 Mr'dan), EPS geçen yıl 2,26; capex 28,5 Mr, OCF 23,1 Mr, FCF -5,4 Mr; borç 125,3 Mr, nakit 37,1 Mr; RPO 664 Mr (455 Mr'dan).
+- fourweekmba (10-Q): OCF 23,1 Mr vs 8,1 Mr; müşteri ön ödemeleri ertelenmiş geliri 11,4 Mr artırdı. Kendi hesap: 23,1-11,4=11,7; 11,7-28,5=-16,8.
+- valueaddvc (CFO Maxson çağrısı): yıl capex 90-95 Mr. tldrdailynews: RPO'nun ~yarısı 36 ayda satışa.
+
+## 13.12 20:20 X-GORUS $ORCL
+- iyimser: @cmsinvests (102 bin takipçi, 806 beğeni) mizahi: 'Oracle 50 Mr daha harcıyor, $ORCL +%9'; invezz: RPO dönüşümü + FCF dengelenirse yeniden fiyatlama.
+- kötümser: @Bearlovesbull 10-Q: 11,4 Mr ön ödeme OCF'nin ~yarısı, çıkarınca OCF 11,6 Mr (bizim hesap 11,7); @corleoneinvests: beat ama capex 100 Mr üstü -> yapay zekâ hisseleri düşer.
+- en iyi: @Bearlovesbull (rakamı 10-Q'dan, kontrol edilebilir) / sınandı: fourweekmba 10-Q ile 11,4 Mr ön ödeme ve 23,1 Mr OCF doğru.
+
+## 13.12 20:30 UZMAN-TARAMA $ORCL
+- transkript: 10.09 1Ç çağrısı (valueaddvc alıntısı): CFO Maxson yıl capex 90-95 Mr, net nakit capex en çok 70 Mr; yeni RPO'nun çoğu ön ödemeli ya da müşteri donanımlı, 'capex ve geliri etkilemez'.
+- manşet: rapor 14.12 kapanış sonrası; hisse zirveden -%61 (rickorford); opsiyonlar ~%12,6-15 hareket fiyatlıyor (UW, tldrdailynews 2011'den beri en büyük).
+- iyimser: @cmsinvests (102 bin), invezz (RPO 664 Mr, bulut +%62, 300 bin GPU teslim) — dönüşüm hızlanırsa yeniden fiyatlama.
+- kötümser: @Bearlovesbull (10-Q: 11,4 Mr ön ödeme OCF'nin ~yarısı), @corleoneinvests (capex 100 Mr üstüne çıkarsa yapay zekâ hisseleri düşer).
+- ikinci derece: ön ödeme nakdi öne çeker -> sonraki çeyreklerde gelir yazılırken nakit gelmez; capex rehberi yükselirse NVDA/MU/AVGO gibi tedarikçilere olumlu, ORCL borcuna olumsuz.
+- sınandı: 23,1-11,4=11,7; 11,7-28,5=-16,8; 97,18/250,25-1=-%61,2.
