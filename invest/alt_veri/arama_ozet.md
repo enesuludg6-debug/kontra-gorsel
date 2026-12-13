@@ -1431,3 +1431,13 @@ ikinci derece: talkmarkets.com
 ## 12.12 20:45 SONUC ne_demistik (Enes 20:43 'at')
 - $BE: 07.12 tweeti (215 $ eşik, blok 215,51); UW OHLC 07.12 açılış 201,49, 11.12 kapanış 175,94 (-%18,4).
 - $S: 05.12 tweeti (30,76 haftalık kapanış); UW OHLC 11.12 kapanış 31,07 (+%1,0); hafta içi en düşük kapanış 31,07.
+
+## 13.12 12:55 KAYNAK $MU beklenti
+- UW get_upcoming_earnings: rapor 17.12 kapanış sonrası; beklenen hareket 73,93 $ (11.12 kapanış 756,75 -> %9,8); EPS beklenti 38,01 (street 38,28); son 4 tepki +%10,2 / -%3,8 / +%15,7 / +%3,0.
+- UW earnings_history: 1 yıl önce aynı çeyrek EPS 4,78; son 8 çeyrek hepsi beklenti üstü (son 4 fark %5,7 / %19,7 / %31,0 / %21,3).
+- UW OHLC: en yüksek kapanış 25.06 1.213,56 $; 11.12 kapanış 756,75 -> %37,6 aşağıda.
+
+## 13.12 12:55 X-GORUS $MU
+- iyimser: @ren_stocks (Deutsche Bank: aşağı yönlü riskler abartılı, ayı senaryosunda bile brüt marj %50 üstü); @MATIIPET (uzun vadeli sözleşmelerle gelecek talebi şimdiden bağlıyor, otomotiv LPDDR6 numuneleri).
+- kötümser: hisse 8 çeyrek üst üste beklenti üstüne rağmen zirveden %38 aşağıda; piyasa bellek döngüsünün tepe yaptığını fiyatlıyor (DB notunun cevapladığı risk bu).
+- en iyi: @ren_stocks (gelir ve marjı rakamla gerekçelendiriyor) / sınandı: düşüş oranı UW OHLC ile %37,6 doğru; gelir rakamları bu tweette kullanılmadı.

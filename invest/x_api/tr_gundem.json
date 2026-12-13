@@ -1,116 +1,55 @@
 {
-"zaman": "2026-12-12T19:05:48.780791+00:00",
-"tweet": 32,
-"tickerlar": [
-[
-"$NVDA",
-3
-],
-[
-"$META",
-2
-],
-[
-"$MU",
-1
-],
-[
-"$ASML",
-1
-],
-[
-"$AVGO",
-1
-],
-[
-"$SPCX",
-1
-],
-[
-"$DELL",
-1
-],
-[
-"$AAOI",
-1
-],
-[
-"$ANT",
-1
-],
-[
-"$AMD",
-1
-],
-[
-"$MSFT",
-1
-],
-[
-"$GOOGL",
-1
-]
-],
+"zaman": "2026-12-13T09:41:56.127166+00:00",
+"tweet": 8,
+"tickerlar": [],
 "en_iyi": [
 {
-"hesap": "ekonomikocu",
-"begeni": 117,
-"gor": 8987,
-"metin": "Zaman geçir.\n\nAyın 27. gününe kadar gel.\nSonra Ocak şubat mart \nNisan da yeniden bakarız."
+"hesap": "ilkerkulaksiz",
+"begeni": 36,
+"gor": 3926,
+"metin": "Pazartesi Miami'deki G20'de Trump ile Erdoğan'ın ikili görüşmesi var ve masadaki ana başlık Türkiye'nin F-35 programına dönüşü ile S-400 ve yaptırımlar olacak gibi.\n\nBeyaz Saray görüşmeyi cumartesi gü"
 },
 {
-"hesap": "mytrmci1",
-"begeni": 89,
-"gor": 4056,
-"metin": "TMV yatırımcı sayısı 15 bine yakın. Ödeme alan var mı? https://t.co/2JaoC8vRvM"
+"hesap": "BloombergHT",
+"begeni": 15,
+"gor": 9653,
+"metin": "Rusya, Çin'e doğalgaz vanasını daha da açıyor https://t.co/9pwgtjCPbZ"
 },
 {
-"hesap": "ProKayaFinance",
-"begeni": 49,
-"gor": 4624,
-"metin": "Yapay zeka şirketleri arasında bir kutuplaşma oluşmaya başladı; taraflar şöyle olabilir aslında: Nvidia (açık kaynak) ve Anthropic (kapalı model). Bir de tarafsızlar var. \n\n$NVDA $META $MSFT $AMD $ANT"
+"hesap": "BloombergHT",
+"begeni": 15,
+"gor": 10584,
+"metin": "Vance: Küreselleşme dönemi sona erdi https://t.co/VNmnXquFZR"
 },
 {
-"hesap": "takastanborsa",
-"begeni": 43,
-"gor": 3633,
-"metin": "Sizinde begendikleriniz varsa yorumlara atin begendiklerimizi inceleyeyim"
+"hesap": "Serkan_Borsa",
+"begeni": 11,
+"gor": 3195,
+"metin": "Cümleten Selamunaleyküm🤝 Herkese mutlu hafta sonları."
 },
 {
-"hesap": "korkmazali08",
-"begeni": 42,
-"gor": 7098,
-"metin": "$DELL yatırımcısı iseniz  okuyunuZ\n\n$DELL, Nvidia’nın yapay zekâ sistemlerini doğrudan bölgesel bulut sağlayıcılarına kiralama planının ardından 16,1 milyar dolarlık piyasa değeri kaybetti.\n\nPeki bu g"
+"hesap": "BloombergHT",
+"begeni": 10,
+"gor": 6519,
+"metin": "Türkiye'nin petrol ve doğalgaz ithalatı Ekim'de azaldı https://t.co/SPknTIFvZK"
 },
 {
-"hesap": "takastanborsa",
-"begeni": 39,
-"gor": 3358,
-"metin": "5. Egitim videosu kanalda verilmistir https://pbs.twimg.com/media/HZWis7VWkAAdqqq.jpg"
-},
-{
-"hesap": "ProKayaFinance",
-"begeni": 34,
-"gor": 4248,
-"metin": "$NVDA haberi, Dell'den çok Neocloud ve Developers şirketlerini zorlayacak bir durum. Ben $META olsam gidip Neocloud kapsite alacağıma Nvidia'dan alırım daha az riskli ve buyuk ihtimalle daha ekonomik "
+"hesap": "Serkan_Borsa",
+"begeni": 7,
+"gor": 2938,
+"metin": "Aile her şeydir. Bugün ekranları bir kenara bırakıp sevdiklerinizle vakit geçirmeyi unutmayın"
 },
 {
 "hesap": "ilkerkulaksiz",
-"begeni": 30,
-"gor": 5230,
-"metin": "Yağmur yağınca İstanbul'da taksi bulmak ayrı bir dert. \n\nUygulamadan çağırıyorum, bahşişsiz kimse gelmiyor. 100-150 TL bahşiş eklediğim anda saniyesinde taksi geliyor. Hem de kısa mesafe için.\n\nTaksic"
+"begeni": 4,
+"gor": 1678,
+"metin": "Musk bunu ABD'deki TomorrowX Zirvesi'nde söyledi. Zirveye Çin'in Shenzhen kentinden video konferansla bağlandı. 18 Kasım'da ABD'nin Teksas eyaletine bağlı Austin kentinde düzenlenen TomorrowX Zirvesi "
 },
 {
-"hesap": "korkmazali08",
-"begeni": 30,
-"gor": 2878,
-"metin": "X’in algoritmasını çözmek gerçekten zor. Eskiden bu etkileşim rakamlarına ulaşan bir gönderinin en az 20 bin görüntülenme alması gayet normaldi.\n\nSürekli algoritmanın işleyişini değiştiriyorlar. Enter"
-},
-{
-"hesap": "AkannBerkant",
-"begeni": 29,
-"gor": 1358,
-"metin": "Borsada en iyi ustalar, en az işlem yapanlardır.\n\nBilenleriniz vardır belki. Bu sene küçük bir parayı, rakam vermeyeceğim ama, çok yüksek bir rakama getirdim. Yılbaşından beri getiri olarak yüzde bini"
+"hesap": "takaskurduu",
+"begeni": 4,
+"gor": 1942,
+"metin": "https://t.co/EKsWR4joLe\nİnstagram hesabımız budur lütfen dolandırıclara Dikakt edelim\nTakip edebilirsiniz"
 }
 ]
 }
