@@ -569,3 +569,4 @@ arastirma claude ~1425 kredi
 2026-12-13T11:06:07.029236+00:00 BAKIYE 1689529
 2026-12-13T13:05:57.774904+00:00 tarama 10 tweet ~195 kredi mf20 6.0s
 2026-12-13T13:05:57.774904+00:00 BAKIYE 1689334
+2026-12-13 portfoy_kobeissi_tweet+yanit ~300 kredi

@@ -51,3 +51,26 @@
 - Fayda: aynı kaynak sayısıyla tahminen %20-30 daha az token. Asgari kaynak ve X arama sayıları değişmez.
 
 ### 13.12 · Enes'in doğrudan kuralı (öneri değil): iki aşamalı sektör seçimi → 12 §2 Adım 2 ve 08 §8-7'ye işlendi.
+
+## 13.12.2026 · Kobeissi "En iyi %1 yatırımcı gibi düşünmek" yazısından (X makalesi, 13.12; Enes paylaştı)
+Kaynak değerlendirmesi: genel ilkeler, çoğu kurallarımızda zaten var (fiyatlanan beklenti 13 §5-5 ve 08 §12-7; "ne değişti" 08 §4 ve 12 §8; olasılıklar 08 §9; fikir değiştirme 08 §3; pozisyon boyutu 08 §6). Yazarın kendi performans iddiası ("2020'den beri S&P'nin ~5 katı") abonelik satışıyla ilgili ve doğrulanamadı.
+
+### Ö-8 · KALİTE · hisse · durum: öneri
+- Gözlem: Yazının en güçlü noktası şu: temel aynı kalsa bile fiyat yükselince beklenen getiri düşer. Örnekte 100 $'da +%21 olan beklenti, fiyat 140 $'a çıkınca −%14'e iniyor. Bizde değerleme bandı yalnız 15 günde bir (derin kontrolde) güncelleniyor. COHR bant hesabından (11.12, 239 $) bu yana %7 yükseldi (255,83 $) ve hiç kontrol edilmedi.
+- Önerilen kural: Günlük araştırma her gün portföy hisseleri için güncel fiyatla olasılık ağırlıklı 12 aylık beklenen getiriyi yeniden hesaplar. Senaryo hedefleri ve olasılıklar sabit tutulur, yalnız fiyat güncellenir (kod; Claude kullanımı çok az).
+  - Beklenti %7,5 çıtasının altına inen ya da pahalı eşiğine %5'ten fazla yaklaşan hisse mesajda tek satırla "pahalandı" diye işaretlenir.
+  - Ucuz eşiğe yaklaşan hisse "ucuzladı" diye işaretlenir. Bu, kalan %40 nakdin kullanımı için izleme seviyesi olur.
+  - Tez olasılığı fiyatla değişmez (08 §1-3). Değişen yalnız beklenen getiri ve ağırlık önerisi.
+- Fayda: "doğru tez ama pahalı fiyat" tuzağına karşı günlük koruma, kalan nakdi doğru yerde kullanma.
+- Risk: fiyat gürültüsüyle sık uyarı çıkabilir. Bu yüzden eşik %5 ve bilgi niteliğinde.
+
+### Ö-9 · KALİTE · makro · durum: öneri
+- Gözlem: Yazı tahvil piyasasını en önemli öncü gösterge sayıyor ve politika tepkisinin (2025 tarife duraklaması, 10y >%4,5) tahvile baktığını gösteriyor. Bizde tahvil verisi makro adımında var ama dağınık: HY 04 §5'te, 2y/5y X'ten geldi, CCC ve MOVE hiç izlenmiyor.
+- Önerilen kural: Makro adımının başında tek satırlık bir "tahvil panosu" yazılır: 2y, 10y, 2y/10y, 2y/5y, HY ve CCC primi, MOVE, reel 10y, CRWV tahvili. Her biri için dünkü değer ve 5 günlük değişim, ayrıca önceden yazılmış eşikler.
+  - Örnek eşikler: 10y >%5,0 → çarpan baskısı ve politika tepkisi ihtimali; HY >%4 (mevcut); CCC >1.500 bp; MOVE >130.
+  - Eşik aşılırsa makro muhakeme kartı zorunlu olur.
+  - Pano FRED ve UW getiri eğrisinden kodla çekilir.
+- Fayda: kredi tezi (52, eşiğe yakın) ve Fed tezi için en erken uyarı; bugünkü dağınık veri tek yerde.
+- Risk: yok denecek kadar az (kısa satır, kod).
+
+(Değerlendirilip önerilmeyen: "teknik analiz yol haritasıdır". Kalan nakdin giriş seviyesi için ucuz eşikleri teknik destekle birleştirmek düşünülebilir, ama teknik seviyelerin kanıt değeri zayıf (08 §1-3). İstenirse ayrıca önerilir.)
