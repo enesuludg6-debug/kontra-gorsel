@@ -1452,3 +1452,7 @@ ikinci derece: talkmarkets.com
 - TechCrunch 20.10 (Sensor Tower): ABD 7. gün tutunma %30, 14. gün %23; ChatGPT/Claude/Grok ort. %19 / %16. emarketer aynı.
 - eWeek 14.10 (Sensor Tower): 14. gün ChatGPT %26,8, Muse %22,5; ChatGPT 8-9. gün arası öne geçti.
 - Not: Citi ve Sensor Tower yöntemleri farklı; tweette karşılaştırma iddiası yok, iki ölçüm yan yana.
+
+## 13.12 16:10 KAYNAK $AVGO TOPPAN cam alt taban (SÖYLENTİ, @jukan05 Kore basını)
+- İddia: Broadcom + TOPPAN gelecek yıl Singapur'da cam alt taban pilot hattı (Kore basını; doğrulanmadı, 'iddia ediliyor' diye yazıldı).
+- Doğrulanmış bağlam: Broadcom basın bülteni 29.09.2026 — AST (TOPPAN-Broadcom ortak girişimi) Singapur'da ilk yüksek uç FC-BGA alt taban fabrikasını açtı; Broadcom TOPPAN'ın en büyük FC-BGA müşterisi. Technode, Evertiq aynı.
