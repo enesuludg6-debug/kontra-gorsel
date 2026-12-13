@@ -74,3 +74,79 @@ Kaynak değerlendirmesi: genel ilkeler, çoğu kurallarımızda zaten var (fiyat
 - Risk: yok denecek kadar az (kısa satır, kod).
 
 (Değerlendirilip önerilmeyen: "teknik analiz yol haritasıdır". Kalan nakdin giriş seviyesi için ucuz eşikleri teknik destekle birleştirmek düşünülebilir, ama teknik seviyelerin kanıt değeri zayıf (08 §1-3). İstenirse ayrıca önerilir.)
+
+## 13.12.2026 · X'te hisse seçimi ve temel analiz üzerine en detaylı paylaşımlar (Enes isteği)
+Tarama: twitterapi.io ile 19 arama (son 200 gün, ≥150-300 beğeni, uzun metin öncelikli), 13 uzun paylaşım tam okundu.
+- Okunan uzun paylaşımlar:
+  - @Alpha_Fox11: MU ters DCF
+  - @Kaizen_Investor: yüksek büyüme hisselerinde önce aşağı yön
+  - @stocktalkweekly: değerleme neden önemli
+  - @gregoryblotnick: Mauboussin, "Thoughts on Valuation"
+  - @soicfinance: F/S yerine EV/FCF
+  - @Ramkuma66261700: KRN, büyüme arkasındaki kırmızı bayraklar
+  - @DowdEdward: NVDA 10-Q gecikmesi ve DSO
+  - @CreditCapi: SBUX açığa satış tezi (alternatif veri, R/R)
+  - @ideaswithakshay: iş modeli soru listesi
+  - @BoringBiz_: üç avantaj türü
+  - @FundamentEdge: analist eğitimi
+  - @_clarktang: Anthropic S-1, gelir ve sabit hesaplama taahhüdü
+  - @Agrippa_Inv: IREN finansman çarkı
+- Sonuçların çoğu kısa vadeli işlem ve tarama gürültüsüydü. Kurallarımızda zaten olanlar: ters değerleme, kazanç kalitesi, söz karnesi, ROIC, rekabet avantajı kanıtı, 10-K farkı.
+- Eksik bulunan dört konu aşağıda.
+
+### Ö-10 · KALİTE · hisse (oturum 4) · durum: öneri
+**Ters değerleme ızgarası, tarihsel yüzdelik ve büyüme tutarlılığı**
+- Gözlem: @Alpha_Fox11'in MU analizi.
+  - Fiyatın ima ettiği uzun vadeli brüt marjı, iskonto oranı, capex, maliyet ve boom süresinin 20 farklı kombinasyonunda hesaplamış: sonuç %46-62 aralığında.
+  - Bunu şirketin 16 yıllık geçmişiyle kıyaslamış: bu marj 16 yılda yalnız 1 kez görülmüş.
+  - Bizim 12 §7-1 kuralı ima edilen büyümeyi "rehber ve taban oranla kıyasla" diyor, ama tek bir varsayım setiyle çalışıyor. Tarihsel yüzdelik ve büyümenin kendi içinde tutarlılığı sorulmuyor.
+- Önerilen kural (ters değerleme her yapıldığında üç ek):
+  - (a) Ana varsayımlar en az 3x3 ızgarada değiştirilir: iskonto oranı, uç büyüme ya da marj, capex yoğunluğu. Sonuç tek sayı değil, ima edilen aralık olarak yazılır.
+  - (b) İma edilen marj ya da büyüme şirketin kendi 10-15 yıllık geçmişinde ve sektörde hangi yüzdelikte, yazılır. Örnek: "son 16 yılın en üst %6'sı".
+  - (c) Döngüsel işlerde (bellek, güç ekipmanı, optik) değerleme zirve kârla değil, normalleştirilmiş (döngü ortası) marjla da yapılır.
+  - (d) Büyüme tutarlılık testi: büyüme = yeniden yatırım oranı × artımlı ROIC. Fiyatın ima ettiği büyüme, şirketin bu formülle ulaşabileceği büyümeden yüksekse fark açıkça yazılır.
+  - Kod `kod/ters_dcf.py` dosyasında olur, tek fonksiyon ve tüm hisseler için ortak.
+- Fayda: "doğru şirket, yanlış fiyat" ve döngü zirvesinde pahalıya alma hatasını yakalar. Doğrudan ilgili hisseler: VRT, COHR, CIEN, ALAB (marjlar tarihsel zirvede mi?).
+- Risk: ızgara sahte kesinlik verebilir. Bu yüzden sonuç aralık olarak yazılır, tek sayı yazılmaz.
+
+### Ö-11 · KALİTE · hisse (oturum 1 ve 4) · durum: öneri
+**Önce aşağı yön: nakit pisti, finansman takvimi ve sözleşmeli taban**
+- Gözlem: @Kaizen_Investor yüksek büyüme hisselerinde yukarı yönün her zaman parlak çıktığını, asıl bakılması gerekenin aşağı yön olduğunu yazıyor. Aşağı yönü nakit, borç, kısa vadeli yükümlülük ve yakım hızından kuruyor.
+- @Alpha_Fox11 MU'da manşetteki "uzun vadeli anlaşmalar"ın bağlayıcı asgari kısmını (RPO) ayırmış: bu kısım gelirin yalnız ~%12'si.
+- Bizde serbest nakit akışı negatif iki hisse var: COHR −1,83 mr $, RKLB −326 mn $. Ama "nakit kaç ay yeter, ne zaman yeniden finansman gerekir, o gün seyrelme ya da borçla hisse başı değer ne olur" hesabı kuralda yok.
+- Önerilen kural: Serbest nakit akışı negatif her hissede oturum 1'de bir "aşağı yön kartı" yazılır.
+  - (a) Pist: nakit ve kullanılabilir kredi hattının aylık yakıma bölümü, ay olarak.
+  - (b) Yeniden finansman tarihi ve muhtemel yolu: ATM, dönüştürülebilir tahvil ya da borç.
+  - (c) Seyrelme dahil hisse başı değer, ayı senaryosunda.
+  - (d) Sözleşmeli taban: bağlayıcı asgari gelir (RPO, al-ya-da-öde, ön ödeme) ve bunun gelire oranı. Manşetteki birikmiş sipariş ile bağlayıcı kısım ayrı yazılır.
+  - Pist 18 ayın altındaysa tez kartında "finansman riski" satırı zorunlu olur.
+- Fayda: COHR ve RKLB'nin en zayıf noktası doğrudan ölçülür. Tez kartı yalnız yukarı yöne bakmaz.
+- Risk: yok (ek hesap kısa).
+
+### Ö-12 · KALİTE · hisse (oturum 1-2) · durum: öneri
+**Büyümenin kalitesi ve raporlama kırmızı bayrakları**
+- Gözlem: @Ramkuma66261700'in KRN örneği.
+  - Konsolide gelir +%119 büyürken ana işin marjı 374 bp daraldı ve hammadde maliyeti gelire oranla 670 bp arttı. Büyüme satın alınan iştirakten geliyordu.
+  - Hisse %42 düştü.
+- @DowdEdward'ın NVDA örneği: 10-Q bilançoyla aynı anda dosyalanmadı, DSO 45'ten 60'a, oradan 64'e çıktı, görüşmede sorular geçiştirildi. Hisse güçlü bilançoya rağmen düştü.
+- Bizde segment ve DSO bakılıyor, ama organik ile satın alma kaynaklı büyüme ayrımı ve dosyalama zamanlaması kuralda yazılı değil. RKLB'de Geost, Mynaric ve Motiv alındı, Iridium geliyor.
+- Önerilen kural (her hisse oturum 1-2):
+  - (a) Büyüme organik ve satın alma kaynaklı diye ayrılır. Satın almalar çıkarıldığında büyüme ve marj ayrıca yazılır.
+  - (b) Konsolide marj ile ana işin ya da segmentin marjı ters yöne gidiyorsa kırmızı bayrak.
+  - (c) Ana girdi maliyetinin gelire oranı izlenir. Ör. COHR için InP ve hammadde.
+  - (d) Bu durumlar §11 tetikleyici listesine eklenir: 10-Q/10-K'nın her zamankinden geç dosyalanması ya da NT 10-Q (geç dosyalama bildirimi); görüşmede cevaplanmayan ya da geçiştirilen soruların sayısı (oturum 2'de sayılır); denetçi ya da finans direktörü değişikliği.
+- Fayda: manşetteki güçlü büyümenin arkasındaki bozulmayı erken yakalar.
+- Risk: yok.
+
+### Ö-13 · KALİTE · hisse (oturum 5, tez kartı) · durum: öneri
+**Ayrışan görüş ve risk/getiri oranı**
+- Gözlem: @CreditCapi'nin SBUX tezi bir kalıp olarak işe yarar.
+  - Uzlaşı ne düşünüyor: "dönüşüm başarılı".
+  - Biz neden farklıyız: üç ölçülebilir veri (kapanan mağazalardan aktarılan müşteri büyümeyi 483 bp şişiriyor, rakip açılışları, personel sayısı).
+  - Hedef, 12 aylık getiri ve risk/getiri oranı (2,8x).
+- Bizim tez kartında olasılık var, ama "uzlaşıdan nerede ve hangi veriyle ayrışıyoruz" ve risk/getiri oranı zorunlu değil. 13 §5-5'e göre uzlaşıya katılmak da ayrışmak da hedef değildir. Bu kural yalnız ayrışma varsa onun kanıtını ister.
+- Önerilen kural: Tez kartına iki satır eklenir.
+  - (1) Ayrışan görüş: "Uzlaşı X'i fiyatlıyor; biz Y diyoruz, çünkü [ölçülebilir veri]; uzlaşıyla aynıysak 'ayrışma yok'." Ayrışma yoksa da yazılır.
+  - (2) Risk/getiri: boğa ve baz senaryodaki olasılık ağırlıklı kazanç ile ayı senaryosundaki kaybın oranı. Oran 1,5x'in altındaysa yeni alım ya da ağırlık artırma önerisi yapılmaz (mevcut pozisyon kuralları aynen).
+- Fayda: Enes'in "betasına göre göreceli güç" ilkesiyle aynı yönde, asimetriye dayalı seçim.
+- Risk: senaryo hedefleri öznel. Bu yüzden 08 §2-1 (dört senaryo) ve Ö-10 ızgarasıyla birlikte kullanılır.

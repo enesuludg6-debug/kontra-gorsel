@@ -573,3 +573,6 @@ arastirma claude ~1425 kredi
 2026-12-13T17:05:55.374752+00:00 tarama 28 tweet ~465 kredi mf20 6.0s
 2026-12-13T17:05:55.374752+00:00 BAKIYE 1688609
 2026-12-13T17:06:08.885824+00:00 arastir 13 ~195 kredi
+2026-12-13T17:08:38.879534+00:00 portfoy_hisse_analizi_arama 12 ~1005 kredi
+2026-12-13T17:09:04.465076+00:00 portfoy_hisse_analizi_arama2 7 ~945 kredi
+2026-12-13 portfoy_hisse_analizi_okuma ~150 kredi
