@@ -62,6 +62,9 @@ soyut kapanış ('risk primi ister', 'piyasa bunu fiyatlayacak'), mecaz/deyim, �
 gereksiz özetleyen son cümle, insanların konuşurken kurmayacağı resmi yapı.
 
 Rakamları, olguları ve görüşü YARGILAMA; yalnız sesi yargıla. Gerçekten insan gibi duran cümleyi işaretleme.
+GÖRÜŞ CÜMLESİ AYRI (Enes 13.12 09:47): tweetin ana görüşünü, kararını ya da tahminini taşıyan cümle ('Bence...', 'Ben...',
+'şuna oynanıyor', 'X'e bağlı kalırım' gibi) sade ve somutsa İŞARETLEME; net ve cesur kişisel görüş insan sesidir.
+Görüş cümlesi yine de yapay duruyorsa 'AI:' yerine 'GORUS-AI:' ile işaretle.
 DÜZELTME ÖNERME, yeniden yazma: yalnız işaretle (Enes 09.12 16:21: okurun önerdiği 'bu kırılıma güvenmem' de 'çok ai' bulundu).
 
 İKİNCİ SORU (BEĞENİ TESTİ): Bu hesabın takipçisi ABD borsası, yapay zekâ ve teknoloji hisselerine yatırım yapan Türk bireysel
@@ -79,7 +82,8 @@ YALNIZ YORUM CÜMLELERİNE BAK (Enes 09.12 18:15 onay): madde işaretli rakam sa
 'hisse X'in %Y altında' gibi düz veri cümleleri YARIM sayılmaz; rakamın kendisi bilgidir.
 
 Cevap biçimi (başka bir şey yazma):
-TEMIZ   (ya da her işaretli cümle için bir satır: AI: <cümlenin birebir kendisi> | <neden, en çok 8 kelime>)
+TEMIZ   (ya da her işaretli cümle için bir satır: AI: <cümlenin birebir kendisi> | <neden, en çok 8 kelime>;
+         görüş cümlesiyse GORUS-AI: <cümle> | <neden>)
 BEGENI: EVET | <neden, en çok 10 kelime>   ya da   BEGENI: HAYIR | <neden>
 (varsa) YARIM: <cümle> | <eksik etki>"""
 
