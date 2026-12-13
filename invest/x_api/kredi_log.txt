@@ -576,3 +576,5 @@ arastirma claude ~1425 kredi
 2026-12-13T17:08:38.879534+00:00 portfoy_hisse_analizi_arama 12 ~1005 kredi
 2026-12-13T17:09:04.465076+00:00 portfoy_hisse_analizi_arama2 7 ~945 kredi
 2026-12-13 portfoy_hisse_analizi_okuma ~150 kredi
+2026-12-13T17:12:54.758201+00:00 portfoy_ai_analiz_arama 8 ~1215 kredi
+2026-12-13 portfoy_ai_analiz_okuma ~150 kredi

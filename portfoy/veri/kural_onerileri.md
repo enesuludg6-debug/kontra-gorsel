@@ -150,3 +150,87 @@ Tarama: twitterapi.io ile 19 arama (son 200 gün, ≥150-300 beğeni, uzun metin
   - (2) Risk/getiri: boğa ve baz senaryodaki olasılık ağırlıklı kazanç ile ayı senaryosundaki kaybın oranı. Oran 1,5x'in altındaysa yeni alım ya da ağırlık artırma önerisi yapılmaz (mevcut pozisyon kuralları aynen).
 - Fayda: Enes'in "betasına göre göreceli güç" ilkesiyle aynı yönde, asimetriye dayalı seçim.
 - Risk: senaryo hedefleri öznel. Bu yüzden 08 §2-1 (dört senaryo) ve Ö-10 ızgarasıyla birlikte kullanılır.
+
+## 13.12.2026 · X'te yapay zekâyla hisse analizi paylaşımları (Enes isteği: "yalnız çok iyi fikirler")
+Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
+- Okunan uzun paylaşımlar:
+  - @businessbarista: Coatue'nun yapay zekâ başkanının konuşma notları
+  - @stevenfiorillo: Zitron'un yapay zekâ ayı tezindeki 37 iddianın dosyalarla tek tek denetimi
+  - @ideaswithakshay: Georgetown öğrencilerinin Carvana tezi (32.264 ilan kazındı)
+  - @citrini: beklentiler olgunlaşınca neyin fiyatı oynattığı
+  - @EquityInsightss: yönetim güvenilirliği tablosu
+  - @BoringBiz_: 20 sayfalık şirket özeti
+  - @gusik4ever: TradingAgents, çok ajanlı tartışma
+  - @SmallwoodAl_: şirketler arası benzerlik bulma
+  - @crypto_condom: haftalık ajan taramaları
+- Zaten kurallarımızda olanlar (önerilmedi): yönetim söz karnesi (12 §7-2), boğa-ayı tartışması ve hakem (13 §8-C), analog arşivi (13 §8-B-4), şirket özeti (oturum 1).
+- Dört güçlü fikir aşağıda. Her biri makro, sektör ve hisseye uyarlandı.
+
+### Ö-14 · KALİTE + VERİM · tüm katmanlar · durum: öneri
+**Her adıma doğru yürütücü: önce kod, yorum için model**
+- Gözlem: Coatue'nun yaklaşımı:
+  - Kararı "dış bağlam + iç bağlam → seçim, boyut, zamanlama" fonksiyonu olarak kuruyor.
+  - Her alt adım en uygun yürütücüye veriliyor: kesin kural ve hesap için kod, karmaşık ilişki için istatistik ya da ML, metin yorumu için dil modeli, yönetimle görüşme için insan.
+  - İç bağlam (pozisyonlar, risk sınırları, geçmiş vakalar, yönetimle geçmiş) sistematik besleniyor.
+- Bizde durum:
+  - Fiyat, bant, revizyon, kalite oranları, makro uyum ve sektör /30 puanları çoğu zaman oturum içinde modelin elle hesabıyla yapılıyor. Bugün iki tutarsızlık bulduk: RKLB betası 2,70 ile 3,06; COHR borcu 4,35 ile 4,00.
+  - İç bağlam her gün dağınık dosyalardan okunuyor.
+- Önerilen kural:
+  - (a) Sayıya dayalı her ölçü (beklenen getiri ve bant, tahvil panosu, revizyonlar, temel kalite oranları, beta ve yakalama, makro uyum ve kalite puanları) `kod/` altında bir betikle hesaplanır, `veri/`ye yazılır ve oturum yalnız çıktıyı okur. Model sayıyı elle yeniden hesaplamaz, yalnız yorumlar.
+  - (b) Makro uyum ve sektör kalite puanının girdileri tablo olarak tutulur (ölçüt × sektör, kaynaklı). Puan değişirse hangi girdinin değiştiği otomatik görünür.
+  - (c) Oturum başında tek bir "iç bağlam" özeti okunur: pozisyonlar ve sapmalar, açık karar kartları, son 30 günün muhakeme hataları, kaynak isabet ağırlıkları. `kod/ic_baglam.py` bunu DURUM ve CSV'lerden derler.
+- Fayda:
+  - Kalite: hesap hatası ve tutarsızlık biter; aynı ölçü her gün aynı yöntemle çıkar.
+  - Verim: modelin elle hesap ve tekrar okuma kullanımı düşer. 12 §13-6'daki Claude önceliğiyle uyumlu.
+- Risk: betiklerin bakımı gerekir. Hata olursa sistematik olur, bu yüzden her betik ilk çalıştırmada elle bir kez doğrulanır.
+
+### Ö-15 · KALİTE · tüm katmanlar · durum: öneri
+**En güçlü karşı tezin iddia iddia denetimi (simetrik)**
+- Gözlem: @stevenfiorillo, Zitron'un yapay zekâ ayı tezindeki 37 iddiayı dosyalarla tek tek karşılaştırmış.
+  - Sonuç: 19 yanlış ya da yanlışlanamaz, 12 yarı doğru, 6 sağlam.
+  - Sağlam altı iddiayı ("OpenAI 2025'te 13,07 mr $ gelirle 20,9 mr $ zarar etti", "Oracle ve CoreWeave borçlu", "özel kredi ölçülemeyen bulaşma kanalı") açıkça kabul ediyor.
+  - Yazar kendisi uzun pozisyonda; bu teşvik denetimin neden simetrik olması gerektiğini de gösteriyor.
+- Bizim muhakeme kartlarımız mekanizma halkalarını sınıyor, ama karşı tarafın en güçlü metni bütün olarak iddialara bölünüp puanlanmıyor. "Yanlışlanamaz" kategorisi de yok.
+- Önerilen kural: Her katmanda ayda en az bir kez ve her büyük kararda, en güçlü karşı tezin metni (ayı tezi ya da dışarıda tuttuğumuz sektörün boğa tezi) en çok 15-20 tek iddiaya bölünür.
+  - Her iddia birincil kaynakla puanlanır: sağlam / yarı doğru / yanlış / yanlışlanamaz.
+  - Sağlam iddialar "açık risk" olarak tez kartına ve kanıt defterine girer.
+  - **Simetri şartı:** aynı ay içinde kendi en güçlü boğa tezimiz de aynı denetimden geçer. Sağlam oranı kendi tezimizde karşı tezden düşükse muhakeme kartı zorunlu olur.
+  - Önerilen ilk iki denetim: makroda "yapay zekâ yatırımı finansman balonu" tezi (Zitron/Citrini türü), hissede COHR ve RKLB için en güçlü ayı metni.
+  - Kayıt: `arastirma/muhakeme/<tarih>_<konu>_iddia_denetimi.md`.
+- Fayda: kalabalığın değil iddianın tartılması (13 §4), doğrulama yanlılığına karşı yapısal koruma (08 §5). Açık riskler tek listede toplanır.
+- Risk: zaman alır. Bu yüzden ayda bir ve yalnız büyük kararda yapılır.
+
+### Ö-16 · KALİTE · sektör + hisse + makro · durum: öneri
+**Kendi yüksek frekanslı verimiz: aylık öncü gösterge sepeti**
+- Gözlem: En iyi örnek tezler kimsenin bir araya getirmediği birincil veriyle kurulmuş.
+  - Georgetown öğrencileri 32 bin ilanı kazımış, 100 gerçek araç teklifi istemiş ve Wayback Machine ile FTC öncesi/sonrası fiyatları kıyaslamış.
+  - @CreditCapi SBUX tezinde 1,2 mn mağaza-hafta verisi, izin kayıtları ve kira belgeleri kullanmış.
+  - Bizim hisselerimizin tedarik zinciri büyük ölçüde Tayvan ve Kore'de. Bu şirketler aylık gelir açıklıyor (her ayın ~10'u), Kore 10 günlük ihracat yayımlıyor. Bu veriler çeyreklik bilançodan 1-2 ay önce talebi gösterir.
+- Önerilen kural: `veri/oncu_aylik.csv` + `kod/oncu.py`. Her ayın 10-15'i arası günlük araştırma, sepeti güncelleyip sektör defterlerine tek satır yazar. Sepet (izinli kaynaklardan; erişilemeyen "erişilemedi" yazılır):
+  - **Optik:** InP epitaksi ve lazer tedarikçileri (ör. LandMark Optoelectronics, VPEC), optik modül ve bileşen üreticilerinin aylık gelirleri.
+  - **Güç/soğutma:** Delta Electronics (güç ve sıvı soğutma), AVC/Auras (soğutma).
+  - **Sunucu:** Wiwynn, Quanta, Foxconn (aylık gelir).
+  - **Bellek ve makro:** Kore yarı iletken ihracatı (10 günlük/aylık), TSMC aylık geliri.
+  - **Elektrik talebi:** ERCOT/PJM büyük yük kuyruğu ve bağlantı verileri (çeyreklik).
+  - Her gösterge için yıllık değişim, 3 aylık eğilim ve bizim hissenin çeyreklik rehberiyle uyumu (12 §7-3 çapraz doğrulama) yazılır.
+  - Sapma ±%15'i aşarsa ilgili hissenin §11 tez sağlığı tetikleyicisi olur.
+- Fayda: bilanço gelmeden talep değişimini görmek; ayırt edici kanıt (13 §3) için en değerli veri türü. "Kalabalık okumaz" türünden bilgi avantajı.
+- Risk: kaynak erişimi (bazı sayfalar engelli olabilir). Göstergenin bizim hisseyle ilişkisi önce 4-8 çeyreklik geçmişle sınanır; ilişkisi zayıf olan sepetten çıkarılır.
+
+### Ö-17 · KALİTE · hisse + sektör + makro · durum: öneri
+**Beklenti evresi: neyin fiyatı oynattığı evreye göre değişir**
+- Gözlem: @citrini'nin "olta" benzetmesi:
+  - Rallinin başında en güçlü katalizör iyi bilançodur.
+  - Herkes boğaya döndüğünde ve değerleme 2-3 yıl sonraki kâra dayandığında ise bilanço artık fiyatı taşımaz.
+  - Bugün yanlışlanamayan anlatılar (verimlilik, yeni arz, rakip) oynaklığı büyütür. Yarı iletken yönetimleri döngünün dibi dışında hemen hep iyimserdir.
+- Bizim kanıt ağırlıklarımız (08 §9) evreden bağımsız. Oysa aynı kanıtın ayırt ediciliği evreye göre değişiyor.
+- Önerilen kural: Her hisse ve sektör için tez kartında bir "beklenti evresi" satırı tutulur. Ölçüler kodla hesaplanır: analist al oranı, geçmiş F/K ile ileri F/K oranı, 90 günlük revizyon yönü, fiyatın 52 haftalık aralıktaki yeri, konumlanma (Ö-1 sınırıyla).
+  - **Evre 1, şüphe:** al oranı düşük, geçmiş/ileri F/K ≈1-1,5. Bilanço ve rehber sürprizleri en ayırt edici kanıttır; olumlu sürpriz +1 güç kademesi alabilir.
+  - **Evre 2, kabul:** normal ağırlıklar.
+  - **Evre 3, coşku:** al oranı >%85, geçmiş/ileri F/K >2, revizyonlar çok yukarı. Bilanço aşımı bir kademe zayıf sayılır. Yönetimin iyimser sözleri söz karnesindeki isabetle indirimlenir. Arz, verimlilik ve rakip haberleri ayrıca izlenir; ayı mekanizmalarının ilk halkası "açık risk" yazılır.
+  - **Makroya uyarlama:** aynı mantık endekse ve faize uygulanır. Fon yöneticisi anketi ve konumlanma "herkes aynı yerde" diyorsa veri sürprizinin etkisi asimetrik okunur.
+  - **Sektöre uyarlama:** sektör kalite puanının "kalabalık" girdisi evreyle doldurulur.
+- Fayda: aynı kanıtı her ortamda aynı ağırlıkla tartma hatasını giderir. Bugünkü örnekler:
+  - COHR: piyasa düşerken yükseliyor, X'te ayı görüşü yok → evre 3'e yakın.
+  - VRT: zirveden −%54, F/K 17x → evre 1'e yakın.
+- Risk: evre sınırları keyfi olabilir. İlk 3 ay yalnız etiket olarak yazılır, ağırlık düzeltmesi 09/10 karnesiyle sınandıktan sonra açılır.
