@@ -40,7 +40,7 @@
   "gece": {
    "kural": "gunluk 00:00",
    "sonraki": "2026-12-14T00:00",
-   "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz",
+   "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz + `python3 invest/profil_tahmin.py` son satırı (tahmini profil ziyareti/gün; Enes 13.12) özete.",
    "son": "2026-12-13T00:42"
   },
   "ne_demistik": {
