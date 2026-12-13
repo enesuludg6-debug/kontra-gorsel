@@ -418,5 +418,13 @@
  "CBOE": {
   "renk": "#FFFFFF",
   "tur": "png"
+ },
+ "NKE": {
+  "renk": "#FFFFFF",
+  "tur": "png"
+ },
+ "JBL": {
+  "renk": "#FFFFFF",
+  "tur": "png"
  }
 }

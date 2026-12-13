@@ -1456,3 +1456,7 @@ ikinci derece: talkmarkets.com
 ## 13.12 16:10 KAYNAK $AVGO TOPPAN cam alt taban (SÖYLENTİ, @jukan05 Kore basını)
 - İddia: Broadcom + TOPPAN gelecek yıl Singapur'da cam alt taban pilot hattı (Kore basını; doğrulanmadı, 'iddia ediliyor' diye yazıldı).
 - Doğrulanmış bağlam: Broadcom basın bülteni 29.09.2026 — AST (TOPPAN-Broadcom ortak girişimi) Singapur'da ilk yüksek uç FC-BGA alt taban fabrikasını açtı; Broadcom TOPPAN'ın en büyük FC-BGA müşterisi. Technode, Evertiq aynı.
+
+## 13.12 18:20 KAYNAK haftalık takvim 14-18.12
+- UW get_upcoming_earnings: ORCL 14.12 kapanış sonrası beklenen hareket 12,23 $ (97,18 -> %12,6); MU 17.12 kapanış sonrası %9,8; JBL 16.12 açılış öncesi; ACN 17.12 açılış öncesi; NKE 17.12 kapanış sonrası; LEN 16.12; CCL 18.12.
+- Finviz week ahead (stored 13.12): Salı 15.12 ÜFE; Çarşamba 16.12 perakende satışlar, sanayi üretimi, öncü PMI; Perşembe 17.12 konut başlangıçları, Philly Fed, işsizlik başvuruları; Cuma 18.12 Michigan, üçlü vade. journalarta: perakende 16.12. Saat 8:30 ET = 16:30 TSİ.
