@@ -35,7 +35,7 @@ def sinir():
     if bugun in (d.get("gun_istisna") or {}): u = d["gun_istisna"][bugun]; return min(10, u), u, False
     if simdi() < t(d["baslangic"]): return 20, 30, False
     if k == "RED": return 20, 30, False
-    if k == "HIBRIT": return 18, 22, True  # Enes 12.12 20:23: kalite kapıları aynen, günde 18-22, ek tweetler keşif türlerinden
+    if k == "HIBRIT": return 20, 24, True  # Enes 13.12 09:52: viral benzer günde 4 -> 20-24  # Enes 12.12 20:23: kalite kapıları aynen, günde 18-22, ek tweetler keşif türlerinden
     return 10, 12, True
 
 
