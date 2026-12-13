@@ -94,7 +94,7 @@ Tarama: twitterapi.io ile 19 arama (son 200 gün, ≥150-300 beğeni, uzun metin
 - Sonuçların çoğu kısa vadeli işlem ve tarama gürültüsüydü. Kurallarımızda zaten olanlar: ters değerleme, kazanç kalitesi, söz karnesi, ROIC, rekabet avantajı kanıtı, 10-K farkı.
 - Eksik bulunan dört konu aşağıda.
 
-### Ö-10 · KALİTE · hisse (oturum 4) · durum: öneri
+### Ö-10 · KALİTE · hisse (oturum 4) · durum: ONAYLANDI 13.12 (Enes 'kabul'; 12 §7-9)
 **Ters değerleme ızgarası, tarihsel yüzdelik ve büyüme tutarlılığı**
 - Gözlem: @Alpha_Fox11'in MU analizi.
   - Fiyatın ima ettiği uzun vadeli brüt marjı, iskonto oranı, capex, maliyet ve boom süresinin 20 farklı kombinasyonunda hesaplamış: sonuç %46-62 aralığında.
@@ -109,7 +109,7 @@ Tarama: twitterapi.io ile 19 arama (son 200 gün, ≥150-300 beğeni, uzun metin
 - Fayda: "doğru şirket, yanlış fiyat" ve döngü zirvesinde pahalıya alma hatasını yakalar. Doğrudan ilgili hisseler: VRT, COHR, CIEN, ALAB (marjlar tarihsel zirvede mi?).
 - Risk: ızgara sahte kesinlik verebilir. Bu yüzden sonuç aralık olarak yazılır, tek sayı yazılmaz.
 
-### Ö-11 · KALİTE · hisse (oturum 1 ve 4) · durum: öneri
+### Ö-11 · KALİTE · hisse (oturum 1 ve 4) · durum: ONAYLANDI 13.12 (Enes 'kabul'; 12 §7-10)
 **Önce aşağı yön: nakit pisti, finansman takvimi ve sözleşmeli taban**
 - Gözlem: @Kaizen_Investor yüksek büyüme hisselerinde yukarı yönün her zaman parlak çıktığını, asıl bakılması gerekenin aşağı yön olduğunu yazıyor. Aşağı yönü nakit, borç, kısa vadeli yükümlülük ve yakım hızından kuruyor.
 - @Alpha_Fox11 MU'da manşetteki "uzun vadeli anlaşmalar"ın bağlayıcı asgari kısmını (RPO) ayırmış: bu kısım gelirin yalnız ~%12'si.
@@ -123,7 +123,7 @@ Tarama: twitterapi.io ile 19 arama (son 200 gün, ≥150-300 beğeni, uzun metin
 - Fayda: COHR ve RKLB'nin en zayıf noktası doğrudan ölçülür. Tez kartı yalnız yukarı yöne bakmaz.
 - Risk: yok (ek hesap kısa).
 
-### Ö-12 · KALİTE · hisse (oturum 1-2) · durum: öneri
+### Ö-12 · KALİTE · hisse (oturum 1-2) · durum: ONAYLANDI 13.12 (Enes 'kabul'; 12 §7-11 ve §11)
 **Büyümenin kalitesi ve raporlama kırmızı bayrakları**
 - Gözlem: @Ramkuma66261700'in KRN örneği.
   - Konsolide gelir +%119 büyürken ana işin marjı 374 bp daraldı ve hammadde maliyeti gelire oranla 670 bp arttı. Büyüme satın alınan iştirakten geliyordu.
@@ -138,7 +138,7 @@ Tarama: twitterapi.io ile 19 arama (son 200 gün, ≥150-300 beğeni, uzun metin
 - Fayda: manşetteki güçlü büyümenin arkasındaki bozulmayı erken yakalar.
 - Risk: yok.
 
-### Ö-13 · KALİTE · hisse (oturum 5, tez kartı) · durum: öneri
+### Ö-13 · KALİTE · hisse (oturum 5, tez kartı) · durum: ONAYLANDI 13.12 (Enes 'kabul'; 12 §7-12)
 **Ayrışan görüş ve risk/getiri oranı**
 - Gözlem: @CreditCapi'nin SBUX tezi bir kalıp olarak işe yarar.
   - Uzlaşı ne düşünüyor: "dönüşüm başarılı".

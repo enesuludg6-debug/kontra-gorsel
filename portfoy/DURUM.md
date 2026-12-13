@@ -21,6 +21,7 @@ AMZN 70 · AVGO 75 · CIEN 75 · COHR 58 (izlemede) · VRT 62 (izlemede) · DELL
 Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nakit yakımı · RKLB eşikte · tahmin verisi 44 hafta
 
 ## Bekleyen kararlar / açık işler
+- Ö-10..Ö-13 onaylandı (13.12; 12 §7-9..12, §11): ters değerleme ızgarası + tarihsel yüzdelik + normalleştirilmiş kâr; aşağı yön kartı (pist, finansman, sözleşmeli taban); organik/satın alma ve raporlama kırmızı bayrakları; ayrışan görüş + risk/getiri ≥1,5x. İlk uygulama: 14.12 COHR ve RKLB 2. oturumları (aşağı yön kartı ve organik büyüme ayrımı), ters_dcf.py oturum 4'ten önce yazılacak.
 - Ö-8/Ö-9 onaylandı (13.12): günlük fiyat bandı (kod/gunluk_bant.py; 11.12 kapanışıyla hepsi bant içi, pahalı eşiğe en yakın AMZN +%10, ucuza en yakın VRT −%9) ve günlük tahvil panosu (eşikler 10y 5,0 · HY 4,0 · CCC 1.500 bp · MOVE 130 · CRWV %20); ilk tam uygulama 14.12 oturumunda.
 - Sektör seçimi iki aşamalı (Enes 13.12; 12 §2 Adım 2, 08 §8-7): makroya uyumlu (≥5/10) → aralarında kalite puanı (/30). Bugünkü sıra: optik 22, sunucu 22, AI hesaplama 21, bağlantı 20, elektrik 18, platform 17; savunma ve yarı iletken ekipman uyumlu ama puanlanmadı (17.12/27.12).
 - Günlük araştırma (12): oturum 1 bitti (13.12). Sektör: elektrik/soğutma 1/5 · hisse: COHR 1/5, RKLB 1/5 · defterler arastirma/, kartlar arastirma/muhakeme/20261213_*. Kuyruk ve makro uyum puanı plan.json'da.
