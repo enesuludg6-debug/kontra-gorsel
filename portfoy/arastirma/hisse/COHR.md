@@ -163,3 +163,14 @@
 ## Tez, "yanıldım" kriterleri, olasılık (olgunlaşınca)
 (Olgunlaşmadı. Referans: 04'teki portföy tezi. Tez: InP darboğazı, 6 inç InP kapasitesi 2 katı, FY27 takvimi 2027 sonuna kadar siparişle dolu. Bozan: işletme nakdi 2 çeyrek daha negatif, yeni hisse ihracı ya da borç artışı, brüt marj rehberinin düşmesi.)
 - **Oturum 1 notu (öneri, Enes onayı gerekir):** "Borç artışı" kriterinin eşiği yok ve tez yazıldığında (12.12) aşılmıştı. Önerilen netleştirme: taban 30.09.2026 toplam borcu 4,0 mr $. Kriter: toplam borç >4,75 mr $, ya da net borç / son 4 çeyrek düzeltilmiş FAVÖK >2,0x, ya da yeni hisse ihracı ya da ATM. Ayrıca stok günü >230 iki çeyrek üst üste "sarsıldı" sayılsın.
+
+
+### 13.12 ek · X taraması twitterapi.io ile (8 arama, son 72 saat, ~1.470 kredi) + UW içeriden teyidi
+- **İçeriden ALIM (UW Form 4, kendi teyidimiz):** CEO Jim Anderson 09.11'de açık piyasadan 5.000 hisse @199,48 $ (~1,0 mn $; 10b5-1 değil), yönetim kurulu üyesi E. DiGirolomo 10.11'de 1.000 @222,89 $. X'teki "CEO, başkan ve bir yönetici aldı" iddiasının başkan kısmı UW'de **doğrulanamadı**. **Düzeltme:** 12.12 derin kontroldeki "içeriden alım yok" notu COHR için yanlıştı.
+- **CEO, Barclays konferansı (10.12; @outliercapx, @Nodus42 döküm görüntüsü):** 2027 dolu, müşteriler 2028'e rezervasyon yapıyor; büyük bir müşteri LTA'sını bir önceki Cuma (≈04.12) genişletip uzattı: peşin nakit + al ya da öde. InP 12-18 ay daha ana kısıt, kapasite 2 yılda 4 katına. → Nakit kartında A (geçici) tarafına **ayırt edici** destek: çeyrek sonrası yeni ön ödeme. Döküm metni birincil kaynaktan ayrıca okunacak (oturum 2).
+- **Fiyat:** geçen hafta +%13, piyasa düşerken yükseliyor (11.12 sonrası 255,83 $). Fiyat kanıt değil; göreceli güç satırı olarak not.
+- **Rakip:** AAOI yetkili hisse sayısını 120 mn → 200 mn'a çıkarmak için özel toplantı istedi (11.12; @MelvinInvests, @HabeshaTechBro) → AAOI'de H1 2027 seyrelme riski; COHR'un "seyrelmesiz, geri alımlı" konumu kıyasta olumlu (ama COHR borçla büyüyor, unutulmadı).
+- **Sektör:** GlobalFoundries + Ticaret Bakanlığı 300 mn $ fotonik merkezi (hisse karşılığı, 9.12). Yole: AI optik çıplak çip pazarı 2,3 mr $ → ~30 mr $ (2031).
+- **Ayı tarafı:** X'te ciddi ayı görüşü bulunamadı (ayı araması da boğa paylaşımları döndürdü) → kalabalık tek yönlü; 08 §1-4 gereği ayı tezi kendi verimizle kuruldu (nakit/kâr, borç, yoğunlaşma; kartta).
+- **Olasılık:** CEO'nun 1 mn $'lık plansız alımı zayıf + (08 §9 ±3; tek kişi, ama yönetim kendi parasını koyuyor) → **COHR 55 → 58**. LTA genişlemesi yönetimin "2028'e dolu" anlatısıyla aynı kök sayıldı, olasılığa ayrıca eklenmedi; nakit kartında Aralık OCF ≥0 olasılığı 55 → 58.
+- X arama toplamı 10 + 8 = 18.

@@ -43,7 +43,7 @@ Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfl
 | AMZN | %70 | Destekleniyor | 11.12.2026 | AWS +%39, birikmiş gelir 578 mr $ |
 | AVGO | %75 | Destekleniyor | 11.12.2026 | AI yarı iletken geliri 22,3 mr $ (+%245) |
 | CIEN | %75 | Destekleniyor | 11.12.2026 | 10.12 bilançosu, birikmiş sipariş 10,9 mr $ |
-| COHR | %55 | İzlemede | 13.12.2026 günlük araştırma (1/5) | Nakit/kâr 5 çeyrektir <0,8 (kırmızı bayrak), borç Q1 FY27 +779 mn $, FCF −1,83 mr $ iken 2 mr $ geri alım yetkisi, en büyük müşteri %20 (zayıf −3); müşteri ön ödemesi 63→333 mn $ dengeliyor. Önceki:  Konsensüs EPS 30 günde FY27 +%10,5, FY28 +%13,2 (22 yukarı / 0 aşağı; bilanço sonrası yeni dalga) zayıf +3; nakit sorusu (işletme nakdi −92,7 mn $) 03.02'ye kadar açık |
+| COHR | %58 | İzlemede | 13.12.2026 günlük araştırma (1/5) + X ek | CEO 09.11'de açık piyasadan ~1 mn $ hisse aldı (UW Form 4, zayıf +3; önce 55). Sabah: Nakit/kâr 5 çeyrektir <0,8 (kırmızı bayrak), borç Q1 FY27 +779 mn $, FCF −1,83 mr $ iken 2 mr $ geri alım yetkisi, en büyük müşteri %20 (zayıf −3); müşteri ön ödemesi 63→333 mn $ dengeliyor. Önceki:  Konsensüs EPS 30 günde FY27 +%10,5, FY28 +%13,2 (22 yukarı / 0 aşağı; bilanço sonrası yeni dalga) zayıf +3; nakit sorusu (işletme nakdi −92,7 mn $) 03.02'ye kadar açık |
 | VRT | %62 | İzlemede | 12.12.2026 X taraması | Neocloud kümesi −3 (sektörle aynı kök); ileri F/K ~18-20x (5 yıl ort. 27x), Q4 birikmiş sipariş 15 mr $ üstü test |
 | DELL | %54 | Zayıfladı (bozulmadı) | 12.12.2026 X taraması | Neocloud kümesi −3 (sektörle aynı kök); 25.02 bilançoda birikmiş siparişin neocloud ve yurt dışı bölgesel bulut payı sorulacak |
 | SITM | %60 | Destekleniyor | 11.12.2026 | Veri merkezi geliri +%202; 2031 vadeli tahvil |

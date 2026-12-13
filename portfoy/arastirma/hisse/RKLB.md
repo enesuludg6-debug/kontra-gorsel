@@ -147,3 +147,12 @@ Fiyat 55,84 $ (11.12). Zirve 150,23 $ (27.05.2026) → bugün **−%62,8**; dip 
 
 ## Tez, "yanıldım" kriterleri, olasılık (olgunlaşınca)
 (Oturum 5'te yazılacak. Taslak yanıldım kriterleri: Neutron 31.12.2027'ye kadar uçmazsa; Iridium dışında yıllık %10'u aşan yeni ihraç; non-GAAP brüt marj iki çeyrek üst üste %37'nin altında; birikmiş siparişin iki çeyrek üst üste düşmesi.)
+
+
+### 13.12 ek · X taraması twitterapi.io ile (8 arama, son 72 saat, ~2.025 kredi) + UW fiyat teyidi
+- **Iridium FCC mektubu (10.12; @SpaceInvestor_D, @FranciscoSpace5):** Rocket Lab FCC'den hızlı onay istedi; anlaşmaya itiraz yok; yeni nesil uydular 48 → 1.000+ demet. Kapanış takvimi açık soru (oturum 2). Anlaşma ~8 mr $ (defterde: ~3 mr $ nakit + 42,5 mn hisse + Iridium borcu ~1,8 mr $).
+- **Haftanın haberleri (boğa hesapları, @enrichtrades, @AlphaOwlTrading):** 8.12 NASA 36,8 mn $ sözleşme, 10.12 Lockheed Martin ortaklığı (HASTE), 12.12 BlackSky Gen-3 Electron fırlatması, 14.12 HASTE fırlatması planlı; MS 103 $ hedefini yineledi (11.12). Küçük olumlu, tez merkezine (Neutron, seyrelme) dokunmuyor → olasılığa işlenmedi.
+- **Konumlanma (@Staudinger333 GEX):** put duvarı 50 $, call duvarı 65 $, sıfır gama ~54 $ (fiyat ~56 $). Ö-1 gereği opsiyon verisi en çok zayıf; bilgi notu.
+- **Rakip (UW ile kendi hesabımız, Ö-3):** ASTS 52 hafta zirvesi 133,09 $ → 11.12 kapanış 23,91 $: **−%82**; 3 ayda −%60 (59,86 → 23,91). Uydu takvimi kayması + seyrelme. Uzay sepeti için uyarı: takvim ve finansman riski gerçekleşince düşüş çok sert; RKLB'nin aşağı yakalama/beta 1,21 bulgusuyla tutarlı.
+- **Ayı tarafı:** X'te nitelikli ayı görüşü bulunamadı (ayı araması da boğa paylaşımları döndürdü); en güçlü ayı hâlâ Mizuho 40 $ ve Bleecker Street. Kalabalık tek yönlü boğa (birçok "63% zirveden aşağı, al" paylaşımı) → 08 §1-4.
+- **Sonuç:** RKLB 47 aynen; Neutron kartı değişmedi (yeni takvim bilgisi yok). X arama toplamı 9 + 8 = 17.

@@ -56,7 +56,7 @@
    "sonraki": "2: arz, rekabet, darboğaz",
    "defter": "arastirma/sektor/elektrik_enerji_sogutma.md",
    "kaynak_toplam": 39,
-   "x_arama_toplam": 6,
+   "x_arama_toplam": 12,
    "kurum_toplam": 9,
    "olgun": false,
    "gorus_guven": 62
@@ -67,7 +67,7 @@
    "sonraki": "2: görüşme dökümleri, yönetim söz karnesi",
    "defter": "arastirma/hisse/COHR.md",
    "kaynak_toplam": 30,
-   "x_arama_toplam": 10,
+   "x_arama_toplam": 18,
    "kurum_toplam": 12,
    "olgun": false,
    "tez_sagligi": "izlemede",
@@ -81,7 +81,7 @@
    "sonraki": "2: görüşme dökümleri, yönetim söz karnesi",
    "defter": "arastirma/hisse/RKLB.md",
    "kaynak_toplam": 35,
-   "x_arama_toplam": 9,
+   "x_arama_toplam": 17,
    "kurum_toplam": 7,
    "olgun": false,
    "tez_sagligi": "izlemede",
@@ -92,9 +92,10 @@
   "makro": {
    "oturum": 1,
    "kaynak": 52,
-   "x_arama": 7,
+   "x_arama": 13,
    "kurum": 7
   }
  },
- "izinli_liste": "yok (veri/izinli_hisseler.json yok; mevcut evren geçerli)"
+ "izinli_liste": "yok (veri/izinli_hisseler.json yok; mevcut evren geçerli)",
+ "x_kredi_13_12": "twitterapi.io ek tarama ~6.000 kredi (28 arama); Apify sabah"
 }

@@ -156,3 +156,13 @@ Başlangıç: 01_asama1_makro.md (11.12.2026) ve DURUM.md. Fed artırım döngü
 5. Lisa Cook soruşturması (14.12) ve Trump-Xi (15.12): sonuç; Kongre'nin çip kısıtı tasarısının takvimi.
 6. AVGO-xAI ASIC iddiası için birincil ya da 2 bağımsız teyit.
 7. JPMAM 2027 capex konsensüsü (~%44 büyüme) birincil kaynaktan teyit.
+
+
+### 13.12 ek · X taraması twitterapi.io ile (anahtar ~09:15 geldi; 6 arama, son 72 saat, ~1.785 kredi)
+Sabah X Apify/Google üzerinden okunmuştu; bu tur doğrudan X araması (en çok etkileşim). Yeni ya da teyit edilenler:
+- **Waller (11.12, @DeItaone, @amitisinvesting):** "birkaç artış daha, gerekirse daha fazlası; çekirdek TÜFE ~%3'te ilerleme yok". Şahin; B (3+ artış) tarafı. **Kararı değiştirmedi:** noktalardaki 8/18 şahin grupla aynı kök (Waller muhtemelen o grupta), çifte sayılmadı. Fed kartı A %65 aynen.
+- **Kasım TÜFE (10.12):** manşet yıllık %3,7, çekirdek %2,9 (beklentiyle aynı; Mayıs'tan beri en yüksek). Zaten DURUM'da (çekirdek aylık %0,2); yeni değil.
+- **DXY 21 ayın zirvesi, Ocak artışı fiyatlaması ~%80 (@BullTheoryio 10.12).** Kalshi %76 ile uyumlu.
+- **Trump-Xi:** Xi 13-16.12 Miami G20'de; Trump 10.01'de biten ticaret ateşkesini uzatmak istediğini söyledi, Pekin teyit etmedi (@TruthTrumpPost; birincil teyit yok → iddia). Kuyruk senaryosunda tarife şoku riskini hafif azaltır; olasılığa işlenmedi.
+- **Karşıt görüşler:** (1) Deloitte: belleğin hiper ölçekli capex içindeki payı 2027'de ~%30'dan %36'ya → aynı bütçede GPU/ASIC/veri merkezine daha az pay (@AkaBull_; Deloitte birincil teyit yok). Bu yeni bir mekanizma: capex toplamı artsa bile bellek fiyatı payı yiyebilir → sektör ve hisse defterlerine çapraz not. (2) NewEdge (C. Dawson): "kimse 2027 kâr tahminlerini kesmiyor, dip ancak kesintiyle gelir" — bizim "revizyonlar yukarı = destek" okumamızın tersi; 13 §2 türü: aynı veri, farklı yorum (revizyonlar gecikmeli gösterge mi?). Açık soru. (3) RH CEO: "resesyonda olmamamızın tek nedeni AI harcaması"; marj borcu 2022/2000 hızında düşüyor (@GlobalMktObserv); Chanos özel sermaye firmalarına açığa satış (@BloombergTV); Fitch subprime oto gecikmesi (@rdd147, birincil teyit yok). Kredi stresinin AI dışına yayıldığı (kart B) yönünde ama sabah BIS temerrüt verisiyle aynı yön; ek puan verilmedi (zayıf, kısmen aynı tema).
+- Sonuç: makro görüş ve olasılıklar değişmedi (Fed 67, kredi 52). X arama sayısı bugün toplam 7 (Apify) + 6 (twitterapi) = 13.

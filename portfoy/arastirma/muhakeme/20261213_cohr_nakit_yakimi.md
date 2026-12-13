@@ -32,3 +32,5 @@
 10. **Fikrimi ne değiştirir:** Aralık çeyreğinde stok günü 230'u aşar ve sözleşme yükümlülüğü 333 mn $'ın altına düşerse B ≥%60. Kontrol: 03.02.2027 (09 #16).
 
 **Kriter netleştirme önerisi (Enes onayı gerekir; kural önerisi Ö-6):** 04 §4'teki "borç artışı" kriterinin eşiği yok ve tez yazıldığında zaten aşılmıştı. Önerilen kriter: taban toplam borç 4,0 mr $; yanıldım = toplam borç >4,75 mr $, net borç/FAVÖK >2x ya da hisse ihracı/ATM.
+
+**Ek (13.12 ~09:40, twitterapi.io + UW):** CEO 10.12'de büyük bir müşterinin LTA'sını çeyrek sonrasında (≈04.12) peşin nakit ve al-ya-da-öde ile genişlettiğini söyledi → A için yeni ayırt edici kanıt (ön ödeme akışı sürüyor). CEO 09.11'de açık piyasadan ~1 mn $ hisse aldı (UW Form 4). Son hüküm: Aralık OCF ≥0 %55 → %58; K-002 yanıldım olasılığı %35 → %32. COHR tezi 55 → 58 (içeriden alım, zayıf +3). Ters sınama (1) "ön ödeme tek müşteriden" riski güçlendi: genişleyen LTA da büyük tek müşteri.

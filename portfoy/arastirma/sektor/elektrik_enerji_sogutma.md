@@ -141,3 +141,13 @@ Fiyatlar UW 11.12 kapanışı (VRT 172,29; diğerleri UW son fiyat, ücretsiz he
 - **Açık sorular → yarın (oturum 2: arz, rekabet, darboğaz):** GEV Ohio ↔ SB Energy aynı saha mı? Trafo/şalt teslim süreleri (Wood Mackenzie, NEMA birincil veri). Eaton-Boyd ve Schneider-Motivair'in sıvı soğutmada VRT payına etkisi. 800V DC'de Delta, Flex, Lite-On rekabeti. VICR ve ABB rakamları. Dell'Oro 3Ç26 yayımlandı mı?
 
 ## Hüküm (olgunlaşınca)
+
+
+### 13.12 ek · X taraması twitterapi.io ile (6 arama, son 72 saat, ~705 kredi)
+- **ERCOT (birincil, @ERCOT_ISO 10.12):** Batch Zero uygunluk raporu: Texas'ta uygunluk kriterini geçen büyük yük talebi 155,6 GW. Yorum tartışması (@outliercapx ile karşı taraf): uygunluk ≠ bağlantı. **Ayırt edici değil** (zirve ve sürüyor senaryolarının ikisinde de büyük kuyruk beklenir), ama talep tarafının "kâğıt üstü" büyüklüğünü teyit ediyor. Oturum 2'ye: Batch Zero'dan kaç GW'ın 2027'de enerjileneceği.
+- **Vertiv BAE'de ikinci fabrika (8.12, @NoldeaReally aktarımı):** bölgesel güç dağıtımı üretim kapasitesi +%120. Arz genişlemesi → oturum 2 (arz, rekabet) konusu; VRT'nin kapasiteyi siparişe göre mi önden mi kurduğu sorulacak.
+- **Rekabet:** Karman Industries (eski Tesla/SpaceX mühendisleri) susuz soğutma için 320 mn $ topladı; 10 MW'lık sistem 5 klasik ünitenin yerini alıyor iddiası (@ritwikpavan). Yeni giren riski, şimdilik küçük.
+- **Değerleme emsali (teyit):** Samsung MOD'u ~31x FAVÖK'le alıyor; VRT ~19x, NVT ~16x (@HyperTechInvest; 04 §1d'de zaten var).
+- **Siyaset:** Sacks moratoryumları eleştirdi (@TheChiefNerd 12.12): federal tarafta moratoryuma karşı ses, eyalet riskini azaltmaz.
+- **Çapraz not (makro):** Deloitte'a göre belleğin capex payı %30 → %36 (2027); capex toplamı aynı kalırsa veri merkezi binası/güç payı sıkışabilir. Ayı tezine yeni mekanizma, oturum 3'te kurum görüşleriyle sınanacak.
+- **Sonuç:** sektör tez olasılığı 62 aynen; sıvı soğutma araması sonuç vermedi (0 tweet, sorgu daraltılacak). X arama toplamı 6 + 6 = 12.

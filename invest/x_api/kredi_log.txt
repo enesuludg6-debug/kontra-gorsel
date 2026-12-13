@@ -548,3 +548,5 @@ arastirma claude ~1425 kredi
 2026-12-12T22:05:55.646132+03:00 ogren_topla 20 ~300 kredi
 2026-12-12T22:06:01.560182+03:00 ogren_topla 20 ~300 kredi
 2026-12-12T22:06:02.889688+03:00 ogren_topla 20 ~300 kredi
+2026-12-13T06:26:50.233971+00:00 portfoy_gunluk 12 arama ~2490 kredi
+2026-12-13T06:27:34.043757+00:00 portfoy_gunluk 16 arama ~3495 kredi
