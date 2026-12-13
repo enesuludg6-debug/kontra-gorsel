@@ -17,3 +17,7 @@
 {"z": "2026-12-10T15:06+03:00", "sorgu": "($CIEN OR Ciena) (margin OR inventory OR guidance OR backlog OR optical)", "n": 17, "kredi": 255}
 {"z": "2026-12-10T20:06+03:00", "sorgu": "(Nscale OR neocloud OR \"data center\") (debt OR financing OR lenders OR credit) (CoreWeave OR Nebius OR Oracle OR CRWV OR NBIS OR Caterpillar)", "n": 17, "kredi": 255}
 {"z": "2026-12-12T20:09+03:00", "sorgu": "$SNDK", "n": 20, "kredi": 300}
+{"z": "2026-12-13T09:53+03:00", "sorgu": "(\"X algorithm\" OR \"algorithm on X\") (viral OR reach OR impressions) min_faves:300", "n": 17, "kredi": 255}
+{"z": "2026-12-13T09:53+03:00", "sorgu": "(\"grow on X\" OR \"growing on X\" OR \"go viral on X\") min_faves:500", "n": 20, "kredi": 300}
+{"z": "2026-12-13T09:53+03:00", "sorgu": "(X Articles OR \"long post\") (reach OR viral) creator min_faves:300", "n": 2, "kredi": 30}
+{"z": "2026-12-13T09:53+03:00", "sorgu": "(\"profile visits\" OR \"follower growth\") X tips min_faves:200", "n": 0, "kredi": 15}

@@ -654,3 +654,4 @@ Durdurmak için en alta `DURDUR` yazılı bir satır ekle (Enes ya da Claude, En
 - 13.12 09:50 KURAL (Enes 'en uygununu yap'): kör okur görüş cümlesini silmez (GORUS-AI: bir kez sade yeniden yazım, en az bir görüş kalır); kor_okur.py istemi + BASLA satır 14 (yeni satır yok). Gerekçe: X analitik 1-12 Ara profil ziyareti→takip ~%12 sabit, ziyaret 170→30 düştü; ziyareti görüş/analiz tweetleri getiriyor.
 - 13.12 09:52 Enes: profil ziyareti haftalık ekran görüntüsünü Enes atar -> profil_tahmin.py gercek ile alt_veri/profil_ziyaret.csv; günlük tahmin (yeni takip/oran) gece özetine.
 - 13.12 09:54 Enes: viral benzer günde 4 (12:05, 14:05, 19:05, 21:05), günlük tweet 20-24 (deney.py HIBRIT, 5.14).
+- 13.12 10:10 NABIZ 10:05 (L): günlük karne Enes'e. Sabah dörtlü ATLANDI (pencere dışı; korku verisi 04.12'den bayat; Pazar olay yok). KULLANIM SINIRI: 5 saatlik sınır doldu (sıfırlanma 12:40) -> sonraki nabız 12:45'e alındı; 12:05 viral_benzer_3 o nabızda.
