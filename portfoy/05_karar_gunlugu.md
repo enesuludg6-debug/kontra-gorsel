@@ -61,3 +61,15 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
   - Aşama 2 tam yenileme: bu derin kontrol bilanço sezonu sonrası ilk değil (sezon Kasım sonu bitti, 11.12 kurulumu zaten tam Aşama 2'ydi); sıradaki tam yenileme Şubat sezonundan sonra (çeyreklik inceleme 08.03).
   - §12 sentezi: kanıt defterine 8 satır. Çifte sayım: AVGO/CIEN notları ve DELL/CIEN revizyonları bilançoyla aynı kök; VRT hedef kesintileri fiyatla aynı kök (0). Bağımsız yeni kanıt üç tane: COHR tahmin dalgası (+), HY primi yükselişi (−), değerleme sıkışması/Modexus emsali (ne fiyatlandı: +). Güncelleme (08 §9): kredi 58→55 (zayıf −3), COHR 55→58 (zayıf +3). Senaryolar değişmedi 46/19/35. Eşik altına düşen yok; beta tabanı (≥2) 2,72 ile korunuyor.
   - Karar: tut, işlem yok, yeni karar kartı gerekmedi (büyük karar yok). Kalan %40 nakit planı aynı (27.01-10.02 bilançoları sonrası); ucuz eşikleri (VRT 157, AVGO 312, NVT 98) izleme seviyesi olarak DURUM'a yazıldı.
+
+## 13.12.2026
+
+- 07:43-08:30 · GÜNLÜK ARAŞTIRMA, oturum 1 (12). Kilit L, zincir 14.12 07:43 kuruldu ve devir.py'ye kaydedildi. X: twitterapi.io anahtarı hâlâ yok → Apify (Google site:x.com) + tweet tarafı önbelleği.
+  - Makro: 52 kaynak, 7 X araması, 7 kurum (JPM, MS, UBS, Barclays, GS, BofA, BIS). Noktalar 9/18 iki, 8/18 üç artış; MS her toplantıda artışa geçti; GS Ocak yerine Mart. BIS: kredi cezası borçla harcayan halkada, ekipman spread'leri sabit; HY temerrütleri yıllık +%40, CCC +31 bp. Vadeli Brent −%7,6 (~84-85 $), fiziki 101 $. Haber kontrolü 10/10 sağlam.
+  - Sektör: elektrik/soğutma 1/5 (talep ve döngü): 39 kaynak, 6 X, 9 kurum. Üretim/şebeke birikmiş siparişi 1,5-4,2 yıllık gelir, beyaz alan 0,5-1,2; GEV Elektrifikasyon −%9 / Güç +%178; türbin +%50, kuyruk 2032; BofA DC kurulum 162→145 GW.
+  - COHR 1/5: 30 kaynak, 10 X, 12 kurum. Nakit/kâr 5 çeyrektir <0,8 (kırmızı bayrak), stok kaynaklı nakit −1,70 mr $ (4 çeyrek), ön ödeme 63→333 mn $, borç +779 mn $, en büyük müşteri %20, rakip FCF/gelir: CIEN +14, LITE +10, COHR −23.
+  - RKLB 1/5: 35 kaynak, 9 X, 7 kurum (16 hedef). ATM 9 ayda 3,91 mr $, yıllık seyrelme %23, tek kamu müşterisi %42, Neutron "en erken 2027" (4. kayma), kalite kırmızı bayrağı yok (sarı: tekrarlayan işlem giderleri, GAAP brüt marj düşüşü).
+  - Muhakeme kartları (4): makro Fed tavanı (A %65), sektör sipariş zirvesi (seviye büyür %62; tanım farkı çözdü), COHR nakit (Aralık OCF ≥0 %55), RKLB Neutron (H1 %38). Tahmin karnesi #14-17.
+  - §12 sentezi (kanıt defterine 31 satır; aynı kökler: RKLB ATM'nin seyrelme ve nakit yüzü tek kanıt, VRT hedef kesintileri fiyatla aynı kök). Olasılık: Fed 1-2 artış 70 → 67 (zayıf −), kredi sınırlı 55 → 52 (zayıf −), güç/soğutma 59 → 62 (zayıf +), COHR 58 → 55 (zayıf −), RKLB 50 → 47 (zayıf −). Senaryolar 46/19/31/4 (kuyruk ayrıldı).
+  - RKLB 08 §9 eşiğinin (<50) altında: mekanik azaltma önerisi K-002'deki Claude önerisiyle (≤%5) aynı; hisse 1/5 oturumda, yeni kart açılmadı, son karar Enes'in. Diğerleri tut bandında. Pozisyon değişikliği yok.
+  - Kural önerileri Ö-6 (KALİTE: eşiksiz yanıldım kriterleri), Ö-7 (VERİM: ajan çıktısı ve erişilemeyen kaynaklar).

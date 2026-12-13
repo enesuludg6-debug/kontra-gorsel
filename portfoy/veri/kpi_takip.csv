@@ -1,0 +1,25 @@
+hisse,ceyrek,gosterge,deger,not
+RKLB,2026Q3,birikmis_siparis_mn,3570,"Launch 1850 / Space Systems 1720; 12 ayda gelire donen %32,9 (Q2: %45,5)"
+RKLB,2026Q2,birikmis_siparis_mn,2360,~%40 Launch / %60 Space Systems
+RKLB,2025Q4,birikmis_siparis_mn,1850,Launch payi ~%26
+RKLB,2026Q3,nongaap_brut_marj,0.384,"Q2 0,415; Q4'25 0,443; Q4 rehber 0,39-0,41"
+RKLB,2026Q2,nongaap_brut_marj,0.415,
+RKLB,2025Q4,nongaap_brut_marj,0.443,
+RKLB,2026Q3,fcf_mn,-23.9,"OCF +7,2 (uydu kilometre tasi odemeleri/avans), capex 31,1"
+RKLB,2026Q2,fcf_mn,-110.1,
+RKLB,2026Q1,fcf_mn,-77.4,
+RKLB,2026Q3,hisse_sayisi_tercihli_dahil_mn,680.1,"adi 639,2 + Seri A tercihli 40,95; Q4'25 589,5; Iridium kapanisinda ~+42,5"
+RKLB,2025Q4,hisse_sayisi_tercihli_dahil_mn,589.5,"adi 543,6 + tercihli 45,95"
+RKLB,2026Q3,neutron_ilk_ucus,NET 2027,"8-K 14.10.2026; tarih/ceyrek verilmedi; onceki: Q4 2026 (Subat 2026), 2026 (Kasim 2025), 2025 ortasi"
+RKLB,2026Q3,launch_segment_geliri_mn,53.1,"Electron+HASTE; Q2 44,6; Space Systems 214,8 (Q2 189,5)"
+COHR,2026Q3,isletme_nakdi_mn,-92.7,"FY27 Q1; FCF -868; stok nakit etkisi -737; tez kirilma: 2 ceyrek daha negatif (Ara-26, Mar-27)"
+COHR,2026Q2,isletme_nakdi_mn,69.5,"FY26 Q4; capex 555,7"
+COHR,2026Q1,isletme_nakdi_mn,-93.8,"FY26 Q3; capex 289,7"
+COHR,2026Q3,stok_gun,210.8,stok 3341 mn; 1 yil once 148 gun; FY26 sonu WIP 1557 / hammadde 660 / mamul 364
+COHR,2026Q2,stok_gun,186.6,
+COHR,2025Q3,stok_gun,148.2,
+COHR,2026Q3,musteri_on_odeme_sozlesme_yuk_mn,333,10-Q: sozlesme yukumlulugu 63 -> 333 (LTA on odemeleri/NRE); Haz-25 ve Haz-26: 63
+COHR,2026Q3,nongaap_brut_marj,0.406,"Q2 FY27 rehber %40-42; hedef CY2028 sonu >%45; Q4 FY26 0,402; Q1 FY26 0,387"
+COHR,2026Q3,net_borc_mn,2247.7,"borc 4000,6 - nakit 1552,9 - KV yatirim 200 (kisitli nakit 583 haric); Haz-26: 1235,2; ceyrekte +773 yeni yabanci istirak kredisi"
+COHR,2026Q2,net_borc_mn,1235.2,"borc 3222,2 - nakit 1162 - KV yatirim 825"
+COHR,2026Q3,seyreltilmis_hisse_mn,202.0,"1 yil once 190,7 (+%5,9: Nvidia 7,79 mn + SBC); 2 mr $ geri alim yetkisi (19.11.2026)"

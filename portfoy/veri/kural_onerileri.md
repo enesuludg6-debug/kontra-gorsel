@@ -28,3 +28,24 @@
 - Gözlem: defterler (makro.md, sektör ve hisse defterleri) her gün büyüyecek ve her oturum "baştan sona okur" kuralıyla her gün daha pahalı hale gelecek.
 - Önerilen kural: her defterin başında güncel "özet kartı" (görüş, güven, açık sorular, okunan kaynak listesi) tutulur; oturum önce özeti okur, eski girişleri yalnız gerektiğinde açar; 30 günden eski günlük girişler `arsiv/` dosyasına taşınır (silinmez).
 - Fayda: kullanım zamanla artmaz, sabit kalır. "Yeni bilgi / tekrar yok" kuralı okunan kaynak listesiyle korunur.
+
+## 13.12.2026 · günlük araştırma oturum 1
+
+### Ö-6 · KALİTE · hisse · durum: öneri
+- Gözlem: İki yanıldım kriteri mekanik hakem olamıyor. COHR'un "borç artışı" kriterinin eşiği yok ve tez yazıldığı gün (11.12) zaten aşılmıştı: borç Q1 FY27'de 3,22'den 4,00 mr $'a çıktı. RKLB'nin "yeni hisse ihracı" kriteri, 18 ayda 5 ATM programı açılmışken (9 ayda 3,91 mr $) her satışta tetiklenir.
+- Önerilen kural: Her yanıldım/haklıydım kriteri yazılırken üç şey birlikte yazılır: sayısal eşik, bugünkü taban değer ve veri kaynağı. Mevcut 04 §4 kriterleri bir sonraki genel kontrolde bu gözle taranır.
+  - COHR: toplam borç >4,75 mr $ (taban 4,00), net borç/FAVÖK >2x ya da hisse ihracı/ATM.
+  - RKLB: dönem sonu seyreltilmiş hisse sayısı 12 ayda (Iridium hariç) %10'dan fazla artarsa ya da yeni ATM programı açılırsa.
+- Fayda: 08 §3-1 ve §10-1'deki "kriter hakemdir" ilkesi işler hale gelir. Risk: eşik seçimi keyfi olabilir; bu yüzden Enes onaylar.
+
+### Ö-7 · VERİM (Claude) · tüm katmanlar · durum: öneri
+- Gözlem: Oturum 4 paralel ajanla yapıldı ve ~1,27 milyon token harcadı (makro 271 bin, sektör 287 bin, COHR 382 bin, RKLB 331 bin). İsrafın üç somut kaynağı:
+  - Apify X sonuçları arama başına ~30 KB; bunun çoğu HTTP başlığı.
+  - sec.gov üç ajanda izin zaman aşımına uğradı; yeniden denemeler boşa gitti.
+  - Unusual Whales'te 1 haftalık 10 dakikalık mum sorgusu gereksiz büyük çıktı verdi.
+- Önerilen kural:
+  - (a) X'te twitterapi.io anahtarı gelene kadar Apify rag-web-browser maxResults=2 ile çağrılır, sorgu hesap adı ya da hisse simgesiyle daraltılır. Anahtar gelince doğrudan twitterapi.io kullanılır (yalnız metin döner).
+  - (b) SEC verisi için önce UW gelir/nakit/bilanço tabloları ve şirketin yatırımcı sayfası denenir; sec.gov'a ilk denemede ulaşılamazsa tekrar denenmez.
+  - (c) Fiyat için yalnız günlük kapanış (get_ticker_close_prices ya da ohlc limit=1) çekilir.
+  - (d) Ajan dönüş mesajları 650 kelimeyle sınırlı kalır, defter ajan tarafından doğrudan yazılır.
+- Fayda: aynı kaynak sayısıyla tahminen %20-30 daha az token. Asgari kaynak ve X arama sayıları değişmez.

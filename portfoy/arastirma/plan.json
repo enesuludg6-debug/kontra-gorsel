@@ -1,9 +1,100 @@
 {
  "not": "12_gunluk_arastirma.md §4. Sıralama ilk oturumda makro uyum puanıyla yeniden kurulur.",
- "son_oturum": null,
- "oturum_sayisi": 0,
- "makro_uyum": {},
- "sektor_kuyrugu": ["Elektrik, enerji, soğutma", "Optik ağ", "Bağlantı çipleri", "AI hesaplama ve özel çip", "Büyük platformlar", "Sunucu ve üretim hizmeti", "Uzay", "Bellek ve depolama", "Yarı iletken ekipman ve paketleme", "Neocloud", "Yazılım, veri, siber", "Savunma ve kamu güvenliği", "Sağlıkta AI"],
- "hisse_kuyrugu": ["COHR", "RKLB", "DELL", "AMZN", "AVGO", "CIEN", "VRT", "SITM", "ALAB", "NVT"],
- "durum": {}
+ "son_oturum": "2026-12-13",
+ "oturum_sayisi": 1,
+ "makro_uyum": {
+  "tarih": "2026-12-13",
+  "olcut": "faiz duyarlılığı, capex bağımlılığı, finansman ihtiyacı, fiyatlama gücü, değerleme, kalabalık; makro: Fed Ocak+Mart artış sonra bekleme, kredi nakit akışına göre ayrışıyor, 2027 hiper ölçekli capex 1,1-1,4 tn $",
+  "puan": {
+   "AI hesaplama ve özel çip": 8.0,
+   "Büyük platformlar": 7.2,
+   "Elektrik, enerji, soğutma": 7.0,
+   "Optik ağ": 6.8,
+   "Bağlantı çipleri": 6.0,
+   "Savunma ve kamu güvenliği": 5.8,
+   "Sunucu ve üretim hizmeti": 5.3,
+   "Yarı iletken ekipman ve paketleme": 5.2,
+   "Yazılım, veri, siber": 4.4,
+   "Bellek ve depolama": 4.0,
+   "Uzay": 3.4,
+   "Sağlıkta AI": 3.0,
+   "Neocloud": 2.0
+  },
+  "not": "İlk sıralama. Kendi nakdiyle büyüyen (AVGO, platformlar) ve BIS'e göre kredi cezası almayan ekipman üreticileri üstte; borçla harcayan (neocloud), seyrelmeyle finanse edilen (uzay) ve nakit yakan (sağlık AI) altta. Optik COHR'un nakit/borç yapısı nedeniyle elektrikten bir basamak aşağıda."
+ },
+ "sektor_kuyrugu": [
+  "Elektrik, enerji, soğutma",
+  "AI hesaplama ve özel çip",
+  "Büyük platformlar",
+  "Optik ağ",
+  "Bağlantı çipleri",
+  "Sunucu ve üretim hizmeti",
+  "Uzay",
+  "Savunma ve kamu güvenliği",
+  "Yarı iletken ekipman ve paketleme",
+  "Yazılım, veri, siber",
+  "Bellek ve depolama",
+  "Sağlıkta AI",
+  "Neocloud"
+ ],
+ "hisse_kuyrugu": [
+  "COHR",
+  "RKLB",
+  "DELL",
+  "AMZN",
+  "AVGO",
+  "CIEN",
+  "VRT",
+  "SITM",
+  "ALAB",
+  "NVT"
+ ],
+ "durum": {
+  "Elektrik, enerji, soğutma": {
+   "tur": "sektor",
+   "oturum": 1,
+   "sonraki": "2: arz, rekabet, darboğaz",
+   "defter": "arastirma/sektor/elektrik_enerji_sogutma.md",
+   "kaynak_toplam": 39,
+   "x_arama_toplam": 6,
+   "kurum_toplam": 9,
+   "olgun": false,
+   "gorus_guven": 62
+  },
+  "COHR": {
+   "tur": "hisse",
+   "oturum": 1,
+   "sonraki": "2: görüşme dökümleri, yönetim söz karnesi",
+   "defter": "arastirma/hisse/COHR.md",
+   "kaynak_toplam": 30,
+   "x_arama_toplam": 10,
+   "kurum_toplam": 12,
+   "olgun": false,
+   "tez_sagligi": "izlemede",
+   "son_tam_analiz": null,
+   "son_kontrol": "2026-12-13",
+   "bekleyen": "tam (1/5 sürüyor)"
+  },
+  "RKLB": {
+   "tur": "hisse",
+   "oturum": 1,
+   "sonraki": "2: görüşme dökümleri, yönetim söz karnesi",
+   "defter": "arastirma/hisse/RKLB.md",
+   "kaynak_toplam": 35,
+   "x_arama_toplam": 9,
+   "kurum_toplam": 7,
+   "olgun": false,
+   "tez_sagligi": "izlemede",
+   "son_tam_analiz": null,
+   "son_kontrol": "2026-12-13",
+   "bekleyen": "tam (1/5 sürüyor)"
+  },
+  "makro": {
+   "oturum": 1,
+   "kaynak": 52,
+   "x_arama": 7,
+   "kurum": 7
+  }
+ },
+ "izinli_liste": "yok (veri/izinli_hisseler.json yok; mevcut evren geçerli)"
 }

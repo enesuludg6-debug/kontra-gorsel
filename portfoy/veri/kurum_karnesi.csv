@@ -1,0 +1,42 @@
+tarih,kaynak,alan,konu,iddia,yon,vade,sonuc,not
+2026-12-11,Morgan Stanley,makro,Fed,"Fed sonraki 3 toplantının her birinde 25 bp artırır (27.01, 17.03, 28.04) → %4,75-5,00",-,2027-04-28,,3. artışa güven düşük; kaynak Taipei Times/Bloomberg
+2026-12-11,UBS,makro,Fed,"Ocak ve Mart'ta 25'er bp artış, sonra uzun bekleme; ilk indirim 2028 başı",-,2027-03-17,,Taipei Times
+2026-12-11,Barclays,makro,Fed,Ocak ve Mart'ta artış; indirimler Eylül ve Kasım 2028,-,2027-03-17,,Taipei Times
+2026-11-19,JPMorgan (Feroli),makro,Fed,"Aralık+Ocak+Mart artış → %4,50-4,75 (Mart 2027 sonu)",-,2027-03-17,,investinglive
+2026-11-24,JPMorgan,makro,S&P,S&P 500 2027 sonu 8.200,+,2027-12-31,,investinglive
+2026-12-10,Goldman Sachs,makro,Fed,"Ocak değil Mart'ta artış; Kasım çekirdek PCE izleme %0,18",+,2027-03-17,,TheStreet 10.12
+2026-12-09,Goldman Sachs Research/GSAM,makro,10y,"10 yıllık getiri 2027 sonunda %4,6'ya iner; sığ artış döngüsü",+,2027-12-31,,investinglive
+2026-11-25,BofA (Subramanian),makro,S&P,"S&P 500 2027 sonu 7.800 (ayı 6.600, boğa 8.500)",+,2027-12-31,,investinglive
+2026-12-12,Kalshi,makro,Fed,"Ocak 2027 FOMC: +25 bp %76, sabit %25, >25 bp %2-3",-,2027-01-27,,tahmin piyasası; FedWatch 10.12 %74
+2026-12-03,GEV CEO Strazik,sektor,gaz türbini birikmiş sipariş,2027 sonu toplam birikmiş sipariş ≥250 mr $; gazda ≥150 GW sözleşme (≥90 GW kesin),+,2027-12-31,,Q3 2026: 197 mr $; 122 GW
+2026-12-03,GEV CEO Strazik,sektor,Q4 gaz siparişi,Q4 2026'da 15-20 GW yeni gaz sözleşmesi; Elektrifikasyon'da yılın en büyük sipariş çeyreği,+,2027-01-27,,GEV Q4 bilançosu
+2026-11-29,JPMorgan,makro,hiper ölçekli capex,"GOOGL+AMZN+META+MSFT+ORCL 2027 nakit capex 1,27 tn $ (+%58); 2028'de +%14",+,2028-02-15,,Rehberler 27.01-04.02
+2026-12-07,JPMorgan (Mitchell),hisse,GEV,Güç siparişleri ve FCF 2026'da zirve; hedef 950 $,-,2027-12-31,,FCF konsensüsü 16
+2026-12-02,BofA,sektor,DC kurulumu,2026-30 Çin hariç küresel DC kurulumu 145 GW (önce 162); 2027'den sonra yeni projelerde sürtünme,-,2030-12-31,,Schneider notu
+2026-12-07,Bloomberg Intelligence,sektor,neocloud capex,"2027-30 neocloud capex 754,8 mr $ (önce 1,27 tn $)",-,2030-12-31,,Çeyreklik neocloud capex ile izlenir
+2026-08-26,Morgan Stanley,sektor,ABD DC güç açığı,ABD DC'leri 2026-28'de 68 GW yeni güce ihtiyaç duyar; 38 GW karşılanmamış,+,2028-12-31,,Kıtlık tezi
+2026-05-20,Goldman Sachs,sektor,ABD DC güç talebi,"ABD DC güç talebi 2026'da 41 GW, 2027'de 66 GW; 2027 planlı ekleme 36,3 GW; zamanında devreye girme ~%50-60",+,2027-12-31,,Gerçekleşen eklemelerle ölçülür
+2026-10-28,VRT CEO Albertazzi,hisse,VRT,2027'de pazarın belirgin üstünde organik satış büyümesi ve sağlam sipariş büyümesi; marj genişlemesi sürer,+,2027-12-31,,İlk test: 10.02 rehberi
+2026-11-23,Baird (Junk),hisse,VRT,AI veri merkezi duyarlılığı düzelene kadar 'alıcı grevi'; hedef 200 $,-,2027-06-30,,Fiyat 11.12: 172
+2026-11-02,Bernstein,sektor,siyasi risk,"Siyasi risk abartılı: 244 GW proje engellenmez, maliyet geliştiriciye kayar",+,2027-12-31,,Moratoryum yayılımı ile ölçülür
+2026-11-12,Forgent CEO,hisse,FPS,Hiper ölçekli ve frontier lab siparişleri mali 2027 ve 2028 boyunca artacak; birikmiş sipariş FY27 rehberini tamamen karşılıyor,+,2028-06-30,,FY27 rehberi 2
+2026-11-10,Bernstein (Daniel Zhu),hisse,COHR hedef,"Outperform; 12 ay hedefi 350 $ (o gün 214,66 $)",+,2027-11-10,,"~30x ileri kâr; Rubin Ultra pod başına optik içerik ~5,4 mn $"
+2026-11-06,Citigroup (Papa Sylla),hisse,COHR hedef,Buy; hedef 440 $,+,2027-11-06,,UW notu
+2026-11-05,JPMorgan,hisse,COHR hedef,Hedef 385 $ (Tikr aktarımı; not türü bilinmiyor),+,2027-11-05,,~24x × ~16 $ EPS gerektirir
+2026-11-05,BofA,hisse,COHR hedef,Hedef 400 → 240 $ (Tikr aktarımı; birincil teyit yok),-,2027-11-05,,doğrulanamadı
+2026-10-30,B. Riley (Dave Kang),hisse,COHR hedef,Hold; hedef 262 $,-,2027-10-30,,UW notu
+2026-10-30,Morgan Stanley (Meta Marshall),hisse,COHR hedef,Hold (Equal-weight); hedef 325 $,0,2027-10-30,,UW notu
+2026-11-20,Konsensüs (Tikr aktarımı),hisse,COHR serbest nakit,FY27'de (Haz-27) ~704 mn $ daha FCF yakımı; FY28'de FCF pozitif,0,2028-06-30,,Kontrol: FY27 toplam FCF < −700 mn $ mı ve FY28 FCF > 0 mı
+2026-11-04,COHR yönetimi (Anderson),hisse,COHR gelir,FY27 sonuna kadar (Haz-27) ilk 3 mr $ gelirli çeyrek; FY28'de ilk 4 mr $ çeyrek,+,2027-06-30,,yönetim sözü; yonetim_soz_karnesi'ne de işlenecek (oturum 2)
+2026-11-04,COHR yönetimi (Luther),hisse,COHR marj,Non-GAAP brüt marj CY2028 sonundan önce >%45; Q2 FY27 rehberi %40-42,+,2028-12-31,,önceki hedef >%42 (18 ay önce)
+2026-11-04,COHR yönetimi (Anderson),hisse,COHR kapasite,İç InP üretimi CY2027 sonuna kadar yeniden 2 katın üstüne çıkar; CY2028'e kadar arz fazlası riski yok,+,2027-12-31,,Michael Sikand (X) alıntıları aynı kök
+2026-11-04,COHR yönetimi (Anderson),hisse,COHR PhotonLink,PhotonLink geliri Mart-27 çeyreğinde >100 mn $; CY2027 sonuna kadar çeyreklik >250 mn $,+,2027-12-31,,
+2026-11-24,Mizuho (Greg Konrad),hisse,RKLB fiyat hedefi,RKLB 12 ayda 40 $'a iner (Underperform),-,2027-11-24,,başlangıç fiyatı 46
+2026-11-11,Morgan Stanley (Kristine Liwag),hisse,RKLB fiyat hedefi,RKLB 12 ayda 103 $ (Overweight),+,2027-11-11,,11.12: 55
+2026-10-01,Citigroup (John Godyn),hisse,RKLB fiyat hedefi,RKLB 12 ayda 105 $ (Buy),+,2027-10-01,,
+2026-12-07,Yorkville Ives (Dan Ives),hisse,RKLB fiyat hedefi,RKLB 80 $ (Outperform); Neutron ilk uçuşu muhtemelen Q1 2027,+,2027-12-07,,Neutron tarihi teyitsiz
+2026-11-09,RKLB yönetimi (Spice),hisse,adj FAVÖK,Başarılı Neutron test uçuşundan sonraki ~6 ay içinde düzeltilmiş FAVÖK pozitife döner,+,2028-06-30,,Neutron uçuş tarihine bağlı; önce Q2'de 'bir sonraki çeyrek' deniyordu
+2026-11-09,RKLB yönetimi,hisse,Q4 2026 rehberi,Q4 gelir 270-290 mn $; non-GAAP brüt marj %39-41; adj FAVÖK -14/-20 mn $,+,2027-02-25,,Q4 bilançosu 25.02.2027
+2026-11-09,RKLB yönetimi (Spice),hisse,küçük fırlatma büyümesi,2027'de küçük fırlatma (Electron+HASTE) geliri %20+ büyür; ~15 HASTE görevi,+,2028-02-28,,FY2027 sonuçları
+2026-11-10,Advanced Television,hisse,Neutron takvimi,Neutron ilk uçuşu Ekim 2027'ye kaydı,-,2027-10-31,,kaynak belirtilmemiş; şirket yalnız 'en erken 2027' diyor; doğrulanamadı
+2025-03-04,Bleecker Street Research (açığa satıcı),hisse,Neutron takvimi,"Neutron 2025 ortası değil, 2026 ortası-2027 ortası arasında uçar; şirket para toplamak zorunda kalır",-,2027-06-30,,iki parçası da şimdiye kadar doğru gidiyor (2025-26 kaçtı; 2025-26'da ~5 mr $ hisse satışı)

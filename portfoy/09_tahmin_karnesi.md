@@ -21,3 +21,7 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 ## İsabet kayıtları
 
 - 12.12.2026 derin kontrol: vadesi gelen tahmin yok (ilki #7, 23.12.2026). Brier skoru hesaplanamadı (n=0); sistematik yanılgı ayarı yok. 3 yeni tahmin eklendi (#11-13).
+| 14 | 13.12.2026 | Fed üst bandı 30.04.2027'de ≤ %4,75 (2 artış daha en fazla) | %65 | 30.04.2027 | | Muhakeme 20261213_makro_fed_tavan; değiştirir: Kasım çekirdek PCE ≥0,25 ve Aralık çekirdek TÜFE ≥0,30 |
+| 15 | 13.12.2026 | VRT 10.02.2027'de 2027 organik satış büyümesi rehberi ≥ %15 verir | %62 | 10.02.2027 | | Muhakeme 20261213_sektor_guc_siparis_zirvesi (seviye büyür) |
+| 16 | 13.12.2026 | COHR Aralık-26 çeyreği işletme nakdi ≥ 0 | %55 | 03.02.2027 | | Muhakeme 20261213_cohr_nakit_yakimi; K-002 kriteri (iki çeyrek negatif) olasılığı %35 |
+| 17 | 13.12.2026 | RKLB Neutron ilk uçuşu 30.06.2027'ye kadar gerçekleşir | %38 | 30.06.2027 | | Muhakeme 20261213_rklb_neutron_seyrelme; 2027 içinde %72 |
