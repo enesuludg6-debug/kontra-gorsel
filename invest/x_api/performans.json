@@ -1,9 +1,86 @@
 [
 {
+"id": "2132160973507035372",
+"tarih": "Sun Dec 13 17:09:24 +0000 2026",
+"gor": 352,
+"begeni": 3,
+"yanit": 1,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "$ORCL yarın akşam bilanço açıklıyor.\nGeçen çeyreğin güçlü nakit rakamının yarısı müşteri ön ödemelerinden geliyordu.\n\nHisse 97 dolarda. Zirv"
+},
+{
+"id": "2132145004998996252",
+"tarih": "Sun Dec 13 16:05:57 +0000 2026",
+"gor": 557,
+"begeni": 6,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Bu hafta en çok $ORCL ve $MU bilançolarına bakacağım.\n\nPazartesi kapanış sonrası $ORCL var, opsiyonlar %12,6 hareket fiyatlıyor. Perşembe ka"
+},
+{
+"id": "2132099953665134768",
+"tarih": "Sun Dec 13 13:06:56 +0000 2026",
+"gor": 1010,
+"begeni": 7,
+"yanit": 1,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 2,
+"metin": "$AVGO için Singapur'da cam alt taban hattı iddiası var.\n\nKore basınına göre şirket TOPPAN ile gelecek yıl deneme hattı kuracak. Henüz doğrul"
+},
+{
+"id": "2132079379802943625",
+"tarih": "Sun Dec 13 11:45:10 +0000 2026",
+"gor": 640,
+"begeni": 6,
+"yanit": 1,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 1,
+"metin": "$META Muse'u deneyenlerin %40'ı bir hafta sonra hâlâ kullanıyor.\n\nCiti'nin rakamı bu. Ekimde Sensor Tower bu oranı %30 ölçmüştü, rakiplerin "
+},
+{
+"id": "2132074307400478826",
+"tarih": "Sun Dec 13 11:25:01 +0000 2026",
+"gor": 3372,
+"begeni": 19,
+"yanit": 5,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 1,
+"metin": "$MU 8 çeyrektir beklentiyi geçiyor, hisse zirvesinden %38 aşağıda.\n\nBence piyasa bellek döngüsünün döneceğini fiyatlıyor.\n\nSiz perşembe bila"
+},
+{
+"id": "2132069912575169000",
+"tarih": "Sun Dec 13 11:07:33 +0000 2026",
+"gor": 460,
+"begeni": 2,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Çin'de yabancı marka telefon sevkiyatı kasımda %32 düştü.\n\n4,7 milyon adet. $AAPL için kötü başlık gibi duruyor. Ama tüm pazar da %30,7 düşü"
+},
+{
+"id": "2132049228130025512",
+"tarih": "Sun Dec 13 09:45:22 +0000 2026",
+"gor": 2913,
+"begeni": 21,
+"yanit": 1,
+"rt": 1,
+"alinti": 0,
+"yer_imi": 1,
+"metin": "$MU perşembe kapanıştan sonra bilanço açıklıyor. Opsiyonlar yaklaşık %10 hareket fiyatlıyor.\n\nBeklenen hisse başı kâr 38 dolar. Bir yıl önce"
+},
+{
 "id": "2131807613369139514",
 "tarih": "Sat Dec 12 17:45:16 +0000 2026",
-"gor": 1454,
-"begeni": 10,
+"gor": 2116,
+"begeni": 12,
 "yanit": 2,
 "rt": 1,
 "alinti": 0,
@@ -13,8 +90,8 @@
 {
 "id": "2131801394986332160",
 "tarih": "Sat Dec 12 17:20:34 +0000 2026",
-"gor": 4710,
-"begeni": 19,
+"gor": 5755,
+"begeni": 22,
 "yanit": 1,
 "rt": 2,
 "alinti": 0,
@@ -24,7 +101,7 @@
 {
 "id": "2131686533275004956",
 "tarih": "Sat Dec 12 09:44:09 +0000 2026",
-"gor": 1720,
+"gor": 1744,
 "begeni": 10,
 "yanit": 2,
 "rt": 0,
@@ -35,7 +112,7 @@
 {
 "id": "2131495705206272507",
 "tarih": "Fri Dec 11 21:05:52 +0000 2026",
-"gor": 496,
+"gor": 507,
 "begeni": 2,
 "yanit": 0,
 "rt": 0,
@@ -46,7 +123,7 @@
 {
 "id": "2131494826633769147",
 "tarih": "Fri Dec 11 21:02:22 +0000 2026",
-"gor": 770,
+"gor": 789,
 "begeni": 5,
 "yanit": 0,
 "rt": 0,
@@ -57,7 +134,7 @@
 {
 "id": "2131459264656937167",
 "tarih": "Fri Dec 11 18:41:03 +0000 2026",
-"gor": 1033,
+"gor": 1045,
 "begeni": 10,
 "yanit": 1,
 "rt": 0,
@@ -68,7 +145,7 @@
 {
 "id": "2131444800066884001",
 "tarih": "Fri Dec 11 17:43:35 +0000 2026",
-"gor": 491,
+"gor": 508,
 "begeni": 3,
 "yanit": 0,
 "rt": 0,
@@ -79,7 +156,7 @@
 {
 "id": "2131432569124114897",
 "tarih": "Fri Dec 11 16:54:59 +0000 2026",
-"gor": 1307,
+"gor": 1317,
 "begeni": 10,
 "yanit": 0,
 "rt": 0,
@@ -90,7 +167,7 @@
 {
 "id": "2131424122198446255",
 "tarih": "Fri Dec 11 16:21:25 +0000 2026",
-"gor": 600,
+"gor": 608,
 "begeni": 6,
 "yanit": 0,
 "rt": 0,
@@ -101,8 +178,8 @@
 {
 "id": "2131421006862410143",
 "tarih": "Fri Dec 11 16:09:02 +0000 2026",
-"gor": 1808,
-"begeni": 11,
+"gor": 1834,
+"begeni": 12,
 "yanit": 3,
 "rt": 0,
 "alinti": 0,
@@ -112,7 +189,7 @@
 {
 "id": "2131420487032930636",
 "tarih": "Fri Dec 11 16:06:58 +0000 2026",
-"gor": 414,
+"gor": 421,
 "begeni": 4,
 "yanit": 1,
 "rt": 0,
@@ -123,7 +200,7 @@
 {
 "id": "2131345533708963941",
 "tarih": "Fri Dec 11 11:09:08 +0000 2026",
-"gor": 525,
+"gor": 532,
 "begeni": 5,
 "yanit": 0,
 "rt": 0,
@@ -134,89 +211,12 @@
 {
 "id": "2131314309418369033",
 "tarih": "Fri Dec 11 09:05:03 +0000 2026",
-"gor": 834,
+"gor": 838,
 "begeni": 6,
 "yanit": 1,
 "rt": 0,
 "alinti": 0,
 "yer_imi": 1,
 "metin": "Korku endeksi VIX dün 26,23'te kapandı.\n\nVIX, yani opsiyon fiyatlarından hesaplanan ve önümüzdeki 30 günde beklenen oynaklığı gösteren endek"
-},
-{
-"id": "2131284800937804040",
-"tarih": "Fri Dec 11 07:07:48 +0000 2026",
-"gor": 1868,
-"begeni": 12,
-"yanit": 3,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "Herkese günaydın, dünkü satışı abartılı buluyorum, yapay zeka hikayesi bozulmadı."
-},
-{
-"id": "2131109357425135993",
-"tarih": "Thu Dec 10 19:30:39 +0000 2026",
-"gor": 22049,
-"begeni": 54,
-"yanit": 4,
-"rt": 5,
-"alinti": 0,
-"yer_imi": 10,
-"metin": "Elon Musk, RAM fiyatları düşer mi sorusuna bellek hisselerini gösterdi.\n\nÜreticilerin F/K'sına göre fiyatlar düşecek ama piyasa sık sık yanı"
-},
-{
-"id": "2131099840964653278",
-"tarih": "Thu Dec 10 18:52:50 +0000 2026",
-"gor": 485,
-"begeni": 0,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "$NVDA yurt dışındaki bulut şirketlerine çip satmak yerine kiralamayı planlıyor.\n\nJensen Huang bugün Kongre'ye sunduğu ifadede çiplerin Çin'e"
-},
-{
-"id": "2131092234183344531",
-"tarih": "Thu Dec 10 18:22:37 +0000 2026",
-"gor": 1103,
-"begeni": 6,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "$QQQ bu yıl 10. kez bir günde %2,5'ten fazla düşüyor.\n\nSon 10 yılda böyle 109 gün yaşadık.\n\n• 1 hafta sonra 108 örneğin 65'i yukarıda, ortad"
-},
-{
-"id": "2131069412367118521",
-"tarih": "Thu Dec 10 16:51:55 +0000 2026",
-"gor": 526,
-"begeni": 5,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "ABD ordusunun Siber Komutanlığı yabancı bir güç tarafından hacklendi.\n\nNBC, hackerların iki iç ağa girdiğini yazıyor. Pentagon'un kullandığı"
-},
-{
-"id": "2131065651338842494",
-"tarih": "Thu Dec 10 16:36:59 +0000 2026",
-"gor": 428,
-"begeni": 3,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "$TSLA'nın direksiyonsuz taksisi Cybercab Miami'de yolcu almaya başladı.\n\nAustin ve Dallas'tan sonra üçüncü şehir, Teksas dışında ilk. UBS'in"
-},
-{
-"id": "2131055250312225239",
-"tarih": "Thu Dec 10 15:55:39 +0000 2026",
-"gor": 605,
-"begeni": 3,
-"yanit": 0,
-"rt": 1,
-"alinti": 0,
-"yer_imi": 1,
-"metin": "YILBAŞI HEDİYEMİZ HAZIR \n\n1 Ocak'a kadar EU FİNANS'a bir aylık üye olan herkese ikinci ay bizden.\n\n1 Ocak'a kadar üye olmak isteyen herkes i"
 }
 ]

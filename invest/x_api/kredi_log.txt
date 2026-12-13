@@ -578,3 +578,11 @@ arastirma claude ~1425 kredi
 2026-12-13 portfoy_hisse_analizi_okuma ~150 kredi
 2026-12-13T17:12:54.758201+00:00 portfoy_ai_analiz_arama 8 ~1215 kredi
 2026-12-13 portfoy_ai_analiz_okuma ~150 kredi
+2026-12-13T19:06:04.418041+00:00 tarama 32 tweet ~525 kredi mf20 6.0s
+2026-12-13T19:06:04.418041+00:00 BAKIYE 1684604
+2026-12-13T19:06:09.611061+00:00 tr 20 ~300 kredi
+2026-12-13T19:06:11.293076+00:00 performans 20 ~300 kredi
+2026-12-13T19:06:11.602893+00:00 takipci 1 ~18 kredi
+2026-12-13T22:06:13.368736+03:00 ogren_topla 20 ~300 kredi
+2026-12-13T22:06:21.330280+03:00 ogren_topla 20 ~300 kredi
+2026-12-13T22:06:25.127348+03:00 ogren_topla 20 ~300 kredi
