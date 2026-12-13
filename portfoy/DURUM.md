@@ -21,6 +21,7 @@ AMZN 70 · AVGO 75 · CIEN 75 · COHR 58 (izlemede) · VRT 62 (izlemede) · DELL
 Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nakit yakımı · RKLB eşikte · tahmin verisi 44 hafta
 
 ## Bekleyen kararlar / açık işler
+- Sektör seçimi iki aşamalı (Enes 13.12; 12 §2 Adım 2, 08 §8-7): makroya uyumlu (≥5/10) → aralarında kalite puanı (/30). Bugünkü sıra: optik 22, sunucu 22, AI hesaplama 21, bağlantı 20, elektrik 18, platform 17; savunma ve yarı iletken ekipman uyumlu ama puanlanmadı (17.12/27.12).
 - Günlük araştırma (12): oturum 1 bitti (13.12). Sektör: elektrik/soğutma 1/5 · hisse: COHR 1/5, RKLB 1/5 · defterler arastirma/, kartlar arastirma/muhakeme/20261213_*. Kuyruk ve makro uyum puanı plan.json'da.
 - 13.12 Enes onayı: Ö-6 (COHR borç >4,75 mr $ / net borç/FAVÖK >2x / hisse ihracı; RKLB hisse sayısı 12 ayda >%10 (Iridium hariç) ya da yeni ATM) 04 §4'e, Ö-7 12 §5'e işlendi; Brent tetiği vadeli fiyat (fiziki yalnız bilgi). Kalan iş: diğer 04 §4 kriterlerinin eşiksiz olanları sonraki genel kontrolde (17.12) sayıya çevrilip Enes'e sunulacak.
 - Veri tutarsızlığı: RKLB medyan beta 04'te 2,70, veri/stock_metrics.csv'de 3,06; COHR borcu K-002'de 4,35 mr $, 10-Q toplam finansal borç 4,00 mr $ (tanım farkı). Sonraki oturumlarda düzeltilecek.

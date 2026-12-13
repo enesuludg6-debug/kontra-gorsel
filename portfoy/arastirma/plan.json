@@ -24,14 +24,14 @@
  },
  "sektor_kuyrugu": [
   "Elektrik, enerji, soğutma",
-  "AI hesaplama ve özel çip",
-  "Büyük platformlar",
   "Optik ağ",
-  "Bağlantı çipleri",
   "Sunucu ve üretim hizmeti",
-  "Uzay",
+  "AI hesaplama ve özel çip",
+  "Bağlantı çipleri",
+  "Büyük platformlar",
   "Savunma ve kamu güvenliği",
   "Yarı iletken ekipman ve paketleme",
+  "Uzay",
   "Yazılım, veri, siber",
   "Bellek ve depolama",
   "Sağlıkta AI",
@@ -97,5 +97,53 @@
   }
  },
  "izinli_liste": "yok (veri/izinli_hisseler.json yok; mevcut evren geçerli)",
- "x_kredi_13_12": "twitterapi.io ek tarama ~6.000 kredi (28 arama); Apify sabah"
+ "x_kredi_13_12": "twitterapi.io ek tarama ~6.000 kredi (28 arama); Apify sabah",
+ "sektor_secimi": {
+  "tarih": "2026-12-13",
+  "yontem": "12 §2 Adım 2: A makro uyum ≥5 filtresi → B kalite puanı /30 (04 §1d, 12.12 derin kontrol) ile sıralama; eşitlikte makro uyum",
+  "uyumlu_sira": [
+   [
+    "Optik ağ",
+    22,
+    6.8
+   ],
+   [
+    "Sunucu ve üretim hizmeti",
+    22,
+    5.3
+   ],
+   [
+    "AI hesaplama ve özel çip",
+    21,
+    8.0
+   ],
+   [
+    "Bağlantı çipleri",
+    20,
+    6.0
+   ],
+   [
+    "Elektrik, enerji, soğutma",
+    18,
+    7.0
+   ],
+   [
+    "Büyük platformlar",
+    17,
+    7.2
+   ]
+  ],
+  "uyumlu_puanlanmadi": [
+   "Savunma ve kamu güvenliği",
+   "Yarı iletken ekipman ve paketleme"
+  ],
+  "uyumsuz_izleme": [
+   "Yazılım, veri, siber",
+   "Bellek ve depolama",
+   "Uzay",
+   "Sağlıkta AI",
+   "Neocloud"
+  ],
+  "not": "Kalite puanı 12.12 tarihli; elektrik/soğutma 18/30 ile uyumlular arasında 5. sırada ama 1/5 oturumda yarım kaldığı için kuyrukta önde sürer (12 §4). Savunma ve yarı iletken ekipman 17.12 genel ya da 27.12 derin kontrolde /30 puanlanacak."
+ }
 }

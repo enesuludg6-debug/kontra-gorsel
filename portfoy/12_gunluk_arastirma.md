@@ -25,7 +25,10 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 - Her fikir için: kim söylüyor, dayandığı varsayım, bunu test eden veri, bizim kararımız (katılıyorum / katılmıyorum / belirsiz + gerekçe rakamla). Kalabalık ve anlatı kanıt değildir (08 §1).
 - Sonuç: `arastirma/makro.md` günlük girişi + senaryo olasılıkları (baz/boğa/ayı/kuyruk) gerekiyorsa 08 §9 ölçeğiyle güncellenir. **Makro görüş cümlesi** (3-5 cümle) her gün yeniden yazılır; değiştiyse neyin değiştirdiği yazılır.
 
-**Adım 2, makroya uyum sıralaması (her gün, kısa).** 13 alt sektör (02) ve portföy dışı adaylar bugünkü makro görüşe göre "uyum puanı" (0-10) alır: faiz duyarlılığı, capex döngüsüne bağımlılık, finansman ihtiyacı, fiyatlama gücü, değerleme, kalabalık. Sıralama `arastirma/plan.json`'a yazılır; sıralama değişirse nedeni defterde. Sektör kuyruğu bu sıralamadan beslenir (en uyumlu ve en az çalışılmış önce).
+**Adım 2, iki aşamalı sektör seçimi (her gün, kısa; Enes 13.12: "yalnız makroya uygun olmak yetmez, makroya uygun sektörlerin arasından en iyilerini seçmeliyiz").**
+- **Aşama A, makro uyum filtresi:** 13 alt sektör (02) ve portföy dışı adaylar bugünkü makro görüşe göre uyum puanı (0-10) alır. Ölçütler: faiz duyarlılığı, capex döngüsüne bağımlılık, finansman ihtiyacı, makro rejimde fiyatlama gücü. Puanı ≥5 olan sektör "uyumlu" sayılır; <5 olan yalnız izlenir. 04 §1c giriş kriteri tetiklenirse bu sektör filtreden bağımsız yeniden değerlendirilir.
+- **Aşama B, uyumlular arasında en iyiyi seçme (asıl sıralama):** Uyumlu sektörler sektör kalite puanıyla (/30, 02 §7B.4 yöntemi, 04 §1d tablosu) sıralanır. Kalite puanının girdileri: talep görünürlüğü (birikmiş sipariş/gelir), arz darboğazı ve fiyatlama gücü, kâr tahmini revizyon yönü (90 gün), değerleme (ileri F/K'nın tarihsel ortalamaya göre yeri), kalabalık, betaya göre göreceli güç (sepet ölçümü; 12 §12 ile aynı ilke), sektör defterinin olgun hükmü (varsa). Makro uyum puanı burada yalnız eşitlik bozucudur. Kalite puanı olmayan uyumlu sektör ilk genel ya da derin kontrolde puanlanır; o zamana kadar "puanlanmadı" diye sıranın sonunda bekler.
+- **Sonuç:** sıra ve gerekçe `arastirma/plan.json`'a yazılır (`makro_uyum` + `sektor_secimi`). Sıralama değişirse nedeni defterde. Sektör kuyruğu Aşama B sırasından beslenir (en iyi ve en az çalışılmış önce); uyumsuz sektörler kuyruğun sonunda kalır. Mesajda "sektör sıralaması ilk 5" Aşama B sırasıdır.
 
 **Adım 3, sektör derinleşme (her gün 1 sektör, kuyruktan).** Bir sektörün 5 oturumu (sırayla, her oturum öncekinin açık sorularından başlar):
 1. Talep ve döngü: kim alıyor, ne kadar, kaç yıl sürer; sipariş/birikmiş sipariş, hiper ölçekli capex payı.
@@ -55,7 +58,7 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 
 ## 4. Kuyruk ve öncelik (`arastirma/plan.json`)
 
-- **Sektör kuyruğu:** makro uyum puanı yüksek ve çalışılmamış/az çalışılmış sektör önce. Portföydeki sektörler ve 04 §1c'de giriş kriterine yaklaşan portföy dışı sektörler öne alınır.
+- **Sektör kuyruğu:** Adım 2'nin Aşama B sırası (makroya uyumlular arasında kalite puanı en yüksek) ve çalışılmamış/az çalışılmış sektör önce. Portföydeki sektörler ve 04 §1c'de giriş kriterine yaklaşan portföy dışı sektörler öne alınır.
 - **Hisse kuyruğu:** olgunlaşan sektörlerin en iyi adayları + portföy hisseleri (her portföy hissesi 60 günde en az bir kez tam 5 oturumluk yeniden çalışılır) + Enes'in eklediği hisseler. Bilançosu 10 gün içinde olan portföy hissesi öne alınır.
 - Aynı gün 1 sektör ve 2 hisse (ikisi de tam oturum, Enes 12.12 21:26). Bir konu yarım kalırsa ertesi gün oradan sürer; sıradaki konuya atlamak yok.
 - Enes bir konu isterse kuyruğun başına girer.

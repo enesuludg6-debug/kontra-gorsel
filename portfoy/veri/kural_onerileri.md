@@ -49,3 +49,5 @@
   - (c) Fiyat için yalnız günlük kapanış (get_ticker_close_prices ya da ohlc limit=1) çekilir.
   - (d) Ajan dönüş mesajları 650 kelimeyle sınırlı kalır, defter ajan tarafından doğrudan yazılır.
 - Fayda: aynı kaynak sayısıyla tahminen %20-30 daha az token. Asgari kaynak ve X arama sayıları değişmez.
+
+### 13.12 · Enes'in doğrudan kuralı (öneri değil): iki aşamalı sektör seçimi → 12 §2 Adım 2 ve 08 §8-7'ye işlendi.
