@@ -1441,3 +1441,8 @@ ikinci derece: talkmarkets.com
 - iyimser: @ren_stocks (Deutsche Bank: aşağı yönlü riskler abartılı, ayı senaryosunda bile brüt marj %50 üstü); @MATIIPET (uzun vadeli sözleşmelerle gelecek talebi şimdiden bağlıyor, otomotiv LPDDR6 numuneleri).
 - kötümser: hisse 8 çeyrek üst üste beklenti üstüne rağmen zirveden %38 aşağıda; piyasa bellek döngüsünün tepe yaptığını fiyatlıyor (DB notunun cevapladığı risk bu).
 - en iyi: @ren_stocks (gelir ve marjı rakamla gerekçelendiriyor) / sınandı: düşüş oranı UW OHLC ile %37,6 doğru; gelir rakamları bu tweette kullanılmadı.
+
+## 13.12 14:15 KAYNAK $AAPL Çin kasım sevkiyatı (viral_benzer_1, kaynak @wallstengine)
+- The Standard (Reuters hesabı, CAICT): yabancı marka sevkiyat kasım -%32,2, 4,7 Mn; toplam pazar -%30,7, 20,9 Mn.
+- Matrix News: aynı rakamlar (4,7 Mn -%32,2; toplam 20,9 Mn -%30,7).
+- Kasım 2025 (CAICT/Reuters): yabancı 6,93 Mn, toplam 30,16 Mn -> pay %23,0; kasım 2026 pay 4,7/20,9 = %22,5. 6,93 -> 4,7 = -%32,2 tutarlı.

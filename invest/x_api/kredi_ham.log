@@ -576,3 +576,8 @@
 2026-12-13T09:42:26+00:00	-c	/twitter/tweets	1	15
 2026-12-13T09:42:29+00:00	-c	/twitter/tweet/replies	18	270
 2026-12-13T09:43:13+00:00	arastir.py	/twitter/tweet/advanced_search	20	300
+2026-12-13T11:06:03+00:00	tara.py	/twitter/tweet/advanced_search	5	75
+2026-12-13T11:06:03+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-13T11:06:04+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-13T11:06:05+00:00	tara.py	/twitter/tweet/advanced_search	2	30
+2026-12-13T11:06:07+00:00	tara.py	/twitter/tweet/advanced_search	0	15
