@@ -166,7 +166,7 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
 - Zaten kurallarımızda olanlar (önerilmedi): yönetim söz karnesi (12 §7-2), boğa-ayı tartışması ve hakem (13 §8-C), analog arşivi (13 §8-B-4), şirket özeti (oturum 1).
 - Dört güçlü fikir aşağıda. Her biri makro, sektör ve hisseye uyarlandı.
 
-### Ö-14 · KALİTE + VERİM · tüm katmanlar · durum: öneri
+### Ö-14 · KALİTE + VERİM · tüm katmanlar · durum: ONAYLANDI 13.12 (Enes 'hepsini onaylıyorum'; 12 §14)
 **Her adıma doğru yürütücü: önce kod, yorum için model**
 - Gözlem: Coatue'nun yaklaşımı:
   - Kararı "dış bağlam + iç bağlam → seçim, boyut, zamanlama" fonksiyonu olarak kuruyor.
@@ -184,7 +184,7 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
   - Verim: modelin elle hesap ve tekrar okuma kullanımı düşer. 12 §13-6'daki Claude önceliğiyle uyumlu.
 - Risk: betiklerin bakımı gerekir. Hata olursa sistematik olur, bu yüzden her betik ilk çalıştırmada elle bir kez doğrulanır.
 
-### Ö-15 · KALİTE · tüm katmanlar · durum: öneri
+### Ö-15 · KALİTE · tüm katmanlar · durum: ONAYLANDI 13.12 (Enes 'hepsini onaylıyorum'; 12 §14)
 **En güçlü karşı tezin iddia iddia denetimi (simetrik)**
 - Gözlem: @stevenfiorillo, Zitron'un yapay zekâ ayı tezindeki 37 iddiayı dosyalarla tek tek karşılaştırmış.
   - Sonuç: 19 yanlış ya da yanlışlanamaz, 12 yarı doğru, 6 sağlam.
@@ -200,7 +200,7 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
 - Fayda: kalabalığın değil iddianın tartılması (13 §4), doğrulama yanlılığına karşı yapısal koruma (08 §5). Açık riskler tek listede toplanır.
 - Risk: zaman alır. Bu yüzden ayda bir ve yalnız büyük kararda yapılır.
 
-### Ö-16 · KALİTE · sektör + hisse + makro · durum: öneri
+### Ö-16 · KALİTE · sektör + hisse + makro · durum: ONAYLANDI 13.12 (Enes 'hepsini onaylıyorum'; 12 §14)
 **Kendi yüksek frekanslı verimiz: aylık öncü gösterge sepeti**
 - Gözlem: En iyi örnek tezler kimsenin bir araya getirmediği birincil veriyle kurulmuş.
   - Georgetown öğrencileri 32 bin ilanı kazımış, 100 gerçek araç teklifi istemiş ve Wayback Machine ile FTC öncesi/sonrası fiyatları kıyaslamış.
@@ -217,7 +217,7 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
 - Fayda: bilanço gelmeden talep değişimini görmek; ayırt edici kanıt (13 §3) için en değerli veri türü. "Kalabalık okumaz" türünden bilgi avantajı.
 - Risk: kaynak erişimi (bazı sayfalar engelli olabilir). Göstergenin bizim hisseyle ilişkisi önce 4-8 çeyreklik geçmişle sınanır; ilişkisi zayıf olan sepetten çıkarılır.
 
-### Ö-17 · KALİTE · hisse + sektör + makro · durum: öneri
+### Ö-17 · KALİTE · hisse + sektör + makro · durum: ONAYLANDI 13.12 (Enes 'hepsini onaylıyorum'; 12 §14)
 **Beklenti evresi: neyin fiyatı oynattığı evreye göre değişir**
 - Gözlem: @citrini'nin "olta" benzetmesi:
   - Rallinin başında en güçlü katalizör iyi bilançodur.
