@@ -1446,3 +1446,9 @@ ikinci derece: talkmarkets.com
 - The Standard (Reuters hesabı, CAICT): yabancı marka sevkiyat kasım -%32,2, 4,7 Mn; toplam pazar -%30,7, 20,9 Mn.
 - Matrix News: aynı rakamlar (4,7 Mn -%32,2; toplam 20,9 Mn -%30,7).
 - Kasım 2025 (CAICT/Reuters): yabancı 6,93 Mn, toplam 30,16 Mn -> pay %23,0; kasım 2026 pay 4,7/20,9 = %22,5. 6,93 -> 4,7 = -%32,2 tutarlı.
+
+## 13.12 14:15 KAYNAK $META Muse tutunma (Enes 14:09 'metayı da atabilirsin'; alıntı @wallstengine 2132067838164947412)
+- @wallstengine (Citi): Muse'u deneyen 10 Amerikalıdan 4'ü 1 hafta sonra hâlâ kullanıyor, rakiplerin ~3 katı.
+- TechCrunch 20.10 (Sensor Tower): ABD 7. gün tutunma %30, 14. gün %23; ChatGPT/Claude/Grok ort. %19 / %16. emarketer aynı.
+- eWeek 14.10 (Sensor Tower): 14. gün ChatGPT %26,8, Muse %22,5; ChatGPT 8-9. gün arası öne geçti.
+- Not: Citi ve Sensor Tower yöntemleri farklı; tweette karşılaştırma iddiası yok, iki ölçüm yan yana.
