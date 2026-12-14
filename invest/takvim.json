@@ -3,9 +3,9 @@
  "isler": {
   "sabah_dortlu": {
    "kural": "gunluk 10:00",
-   "sonraki": "2026-12-14T10:00",
+   "sonraki": "2026-12-15T10:00",
    "ne": "ÖNCE `python3 invest/brif/sabah.py [--korku X] [--kripto Y]` (Enes 05.12). 10:05 günaydın (görselsiz) hemen; 10:30 olaylar (gorsel_olaylar.py), 10:40 korku-açgözlülük, 10:50 VIX Buffer customScheduled | HAFTA SONU (Enes 05.12): 10:40 korku endeksi yerine haftalık değişim, 10:50 VIX yerine kripto korku-açgözlülük endeksi (gunluk-isler 5.1).",
-   "son": "2026-12-13T10:06"
+   "son": "2026-12-14T10:09"
   },
   "vadeli": {
    "kural": "haftaici 12:00",
@@ -69,9 +69,9 @@
   },
   "kredi_raporu": {
    "kural": "haftalik 0 10:00",
-   "sonraki": "2026-12-14T10:00",
+   "sonraki": "2026-12-21T10:00",
    "ne": "twitterapi bakiyesi kaç gün; 60 gün hedefine göre",
-   "son": "2026-12-07T10:08"
+   "son": "2026-12-14T10:09"
   },
   "xlp_ben_demistim": {
    "kural": "tek",
@@ -272,14 +272,15 @@
   },
   "gunluk_karne": {
    "kural": "gunluk 09:45",
-   "sonraki": "2026-12-14T09:45",
+   "sonraki": "2026-12-15T09:45",
    "ne": "GÜNLÜK KARNE (Enes 09.12 12:59): `python3 invest/ogren.py topla 2` (tazele) sonra `python3 invest/gunluk_karne.py karne`; Enes'e TEK SendUserMessage: en iyi 3 / en kötü 3 (oran + bir cümle neden: tür, saat, görsel, açılış) + bugün neyi değiştiriyorum (1 satır). Tweet yok. DONGU tek satır.",
-   "son": "2026-12-13T10:06"
+   "son": "2026-12-14T10:09"
   },
   "ses_olcum": {
    "kural": "haftalik 0 10:15",
-   "sonraki": "2026-12-14T10:15",
-   "ne": "HAFTALIK SES ÖLÇÜMÜ (Enes 09.12 12:59): `python3 invest/gunluk_karne.py ses 7` -> geçen haftaki oranla kıyasla (DONGU'da 'SES ÖLÇÜMÜ' satırı); oran düşüyorsa 'çok ai' dersleri tutuyor. Enes'e karne mesajına tek satır ekle. Taban 09.12: 186 tweetin %29'u takılıyor (kapı sonradan sıkılaştı, eski tweetler). Ardından `python3 invest/ogren.py topla 2 && python3 invest/ses_ornek.py kur` (ses örnek bankası tazelenir) ve alt_veri/kor_okur.jsonl'da 2+ kez işaretlenen kalıp yasak.py'ye eklenir."
+   "sonraki": "2026-12-21T10:15",
+   "ne": "HAFTALIK SES ÖLÇÜMÜ (Enes 09.12 12:59): `python3 invest/gunluk_karne.py ses 7` -> geçen haftaki oranla kıyasla (DONGU'da 'SES ÖLÇÜMÜ' satırı); oran düşüyorsa 'çok ai' dersleri tutuyor. Enes'e karne mesajına tek satır ekle. Taban 09.12: 186 tweetin %29'u takılıyor (kapı sonradan sıkılaştı, eski tweetler). Ardından `python3 invest/ogren.py topla 2 && python3 invest/ses_ornek.py kur` (ses örnek bankası tazelenir) ve alt_veri/kor_okur.jsonl'da 2+ kez işaretlenen kalıp yasak.py'ye eklenir.",
+   "son": "2026-12-14T10:09"
   },
   "uzun_yazi": {
    "kural": "gunluk 20:05",
