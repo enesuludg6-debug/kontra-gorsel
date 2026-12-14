@@ -1,3 +1,5 @@
+> **ARŞİV (v1, 14.12.2026'ya kadar geçerliydi).** Uygulanmaz. Güncel sistem: `portfoy/sistem/`; bu dosyanın her kuralının v2'deki yeri `portfoy/sistem/ESLEME.md`.
+
 # 12 · Günlük derin araştırma: makro → sektör → hisse (birikerek)
 
 Enes 12.12.2026 21:02: "Düzenli makro fikirleri ve olayları X taramasında, sitelerde, kurum raporlarında araştırsın, her türlü fikri analiz edip kendi kararını versin; sonra makro görüşümüze en uyumlu sektörleri bulup çok detaylı araştırsın; sonra o sektörlerden en uygun hisseleri bulup temel analiz yapsın, bütün siteleri, yazıları, bilançoları, iyi ve kötü görüşleri okusun. 5-10 dakikalık analiz olmasın. Her gün 1 kere çalışsın, bir hisseyi ya da sektörü tek günde bitirmesin; her geçen gün daha çok araştırsın, karşılaştırsın, öğrensin."

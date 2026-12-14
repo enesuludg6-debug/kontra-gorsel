@@ -1,0 +1,101 @@
+# 10 · Motor: tek günlük görev ve olay görevleri
+
+Bütün portföy işi tek bir zincir görevle yürür: **"Portföy: günlük araştırma"**, her gün 07:43 TSİ. Eski ayrı görevler (genel kontrol 5 günde bir, X taraması 10 günde bir, derin kontrol 15 günde bir, rakip ve kendi bilanço görevleri, 13F, çeyreklik inceleme) bu motorun **modülleridir**. Takvime göre aynı oturumda çalışırlar, ayrı görev olarak kurulmazlar.
+
+Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
+
+## 1. Adım 0: hazırlık (her gün)
+1. **Zincir:** ertesi gün 07:43 için aynı ad ve aynı mesajla `send_later` kurulur (aynı adlı bekleyen varsa kurulmaz), sonra `python3 invest/devir.py kaydet`.
+2. **Kilit:** `invest/AKTIF_HESAP.md` AKTIF satırı mesajdaki HESAP etiketiyle aynı değilse hiçbir şey yapılmaz. Kural 146 oturum kilidi portföyde uygulanmaz.
+3. `git pull --rebase`.
+4. **Kurulum kontrolü:** `python3 portfoy/kod/kurulum_kontrol.py` çalıştırılır. Ayrıca ToolSearch ile Unusual Whales, Alpha Vantage ve Apify, list_triggers ile görevler kontrol edilir. Eksik varsa mesajın en başına "Kurulum eksik:" satırı yazılır (ne eksik, nasıl eklenir, bugün ne yapılamadı). Eksik giderilene kadar her gün bir kez tekrarlanır; giderildiği gün "Kurulum tamam" yazılır.
+5. **İç bağlam ve pano:** önce `python3 portfoy/kod/pano.py` çalıştırılır (`PANO.md` ve DURUM'un rakam bölümleri üretilir), sonra `python3 portfoy/kod/ic_baglam.py`, en son `python3 portfoy/kod/gunun_isi.py` (bugünün modülleri ve bilginin değerine göre iş sırası).
+6. **Okuma:**
+   - Her gün: anayasa (00) ve bu dosya (10).
+   - Bugün çalışılacak modüllerin rehberleri (20-90).
+   - Çalışılacak defterlerin yalnız ÖZET KARTI ve "açık sorular → yarın" bölümü.
+   - Büyük arka plan belgeleri (01-03) yalnız gereken bölümüyle okunur.
+
+## 2. Bugünün modülleri (`gunun_isi.py` takvimden seçer)
+| Modül | Ne zaman | Rehber |
+|---|---|---|
+| **Makro** | Her gün, sıkı (Enes 14.12) | 20 |
+| **Araştırma işleri** | Her gün: 1 sektör + 2 hisse oturumu, §3'e göre seçilir | 30, 40 |
+| **Haber ve tez sağlığı** | Her gün: havuz ve portföy hisseleri | 40 §6 |
+| **Bilanço hazırlığı** | Havuz bilançosundan 10 iş günü önce, 2 iş günü öncesine kadar | 50 §1 |
+| **Bilanço günü / sonrası** | Havuz hissesinin açıklamasından sonraki ilk iki oturum | 50 §3 |
+| **Rakip bilançosu** | Rakip, müşteri ya da tedarikçi açıklamasından sonraki ilk oturum | 50 §4 |
+| **Veri günü** | Önemli makro verinin ertesi sabahı; aynı gün olay görevi varsa o yapar | 20 §5 |
+| **Haftalık** | Her pazartesi | 80 §2 |
+| **Derin** | Son derinden 14 gün geçtiyse | 80 §3 |
+| **Çeyreklik** | Bilanço sezonu bitince | 80 §4 |
+| **Paylaşım** | Enes'in işlenmemiş paylaşımı varsa | 60 §7 |
+
+Takvim: `veri/takvim.csv` (makro olaylar ve dönemsel modüller) ve `veri/bilanco_takvimi.csv` (havuz ve rakipler). Yeni olay öğrenilince aynı gün takvime eklenir.
+
+## 3. Bilginin değeri: hangi işi bugün yapalım?
+Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasitenin neye harcanacağını `gunun_isi.py` puanla sıralar.
+1. **Puan:** her aday iş (yarım sektör/hisse oturumu, açık P1/P2 soru, bekleyen karar) için:
+   - **Önem:** P1 = 3, P2 = 2, P3 = 1.
+   - **Yakınlık:** bağlı karar ya da bilanço tarihi ne kadar yakın: 14 / (14 + gün).
+   - **Eşik yakınlığı:** bağlı tez olasılığı 30, 50 ya da 80 eşiğine 10 puandan yakınsa ×1,5.
+   - **Ağırlık:** portföydeki ağırlık; aday hissede 5 kabul edilir.
+   - **Süreklilik:** yarım kalan oturum ×1,3. Bir konu yarım kalınca ertesi gün sürer, keyfi atlama yok.
+2. **Zorunlu öncelikler** (puandan önce):
+   - bilanço hazırlık penceresindeki havuz hissesi;
+   - tez sağlığı "sarsıldı/bozuldu" olan hisse (40 §6);
+   - Enes'in istediği konu.
+3. **Sonuç:** ilk 3 iş seçilir: en çok 1 sektör, en çok 2 hisse ya da hisse yerine soru odaklı kısa iş. Seçim gerekçesiyle `arastirma/plan.json`'a yazılır.
+4. Olgunlaşmış konu yeniden ancak tetikleyiciyle ya da bakım döngüsüyle açılır (30 §5, 40 §6).
+
+## 4. Günlük akış (sırayla)
+1. Adım 0 (§1).
+2. Makro modülü (20). Her gün en az 1 makro muhakeme kartı.
+3. Haber ve tez sağlığı (40 §6). "Sarsıldı" ve "bozuldu" mesajın başına yazılır.
+4. Takvim modülleri: bilanço, rakip, veri, haftalık, derin, çeyreklik (50, 80).
+5. Araştırma işleri (§3; 30, 40). Her çalışılan konu için en önemli 1-3 çelişki muhakeme kartından geçer (60).
+6. Sentez (60 §5): kanıt defteri, çifte sayım, belirleyici değişken, tez olasılıkları (`veri/tezler.csv`).
+7. Karar kontrolü (70): eşik aşımı var mı, bekleyen kararların tarihi geldi mi, öneri gerekiyor mu (karar kartıyla).
+8. Kayıt:
+   - defterler, kartlar, CSV'ler, `plan.json`, `05` günlük;
+   - `pano.py` yeniden çalıştırılır;
+   - `git pull --rebase` → commit → push (yalnız `portfoy/` ve `invest/alt_veri/zamanli_isler.json` + x_api kredi kayıtları).
+9. Öğrenme (80 §5): kalite ve verim için en çok 2 kural önerisi; öğrenme yoksa "yok".
+10. Mesaj (§7).
+
+## 5. Ajanlar ve kullanım bütçesi
+- Paralel ajan kullanılabilir. Tipik bölüşüm: makro, sektör ve her hisse için birer ajan; en çok 4 ajan.
+- Her ajana ortak kural özeti (`sistem/AJAN_ORTAK.md`), konunun defteri ve rehber bölümü verilir. Ajan defteri kendisi yazar, en çok 600 kelimelik özet döner. Sayıyı kodla hesaplar.
+- Muhakeme kartı, sentez ve karar ana oturumdadır.
+- **Bütçe (Claude kullanımı önceliklidir):**
+  - Sıradan gün en çok ~700 bin token.
+  - Bilanço, veri ve derin modül günleri en çok ~1,1 milyon token.
+  - X kredisi günde en çok ~12.000.
+  - Bütçe aşılacaksa asgariler korunur; düşük puanlı iş ertesi güne kalır. Bu durum mesajda tek satırla yazılır.
+- Kaynak kuralları: 90 §3 (FRED/Hazine önce, sec.gov ilk denemede açılmazsa tekrar yok, UW fiyat için günlük kapanış, Apify yalnız yedek).
+
+## 6. Olay görevi (aynı gün tepki gereken olaylar)
+- **Kapsam:** ABD makro verileri (TÜFE, ÜFE, PCE, istihdam) ve gerekirse büyük bir gün içi olay.
+- **Zamanlama:** veriden ~45 dakika sonra tek seferlik görev çalışır: "Portföy: olay <ad>".
+- **Kurulum:** motor, takvimdeki bir sonraki veri günü için görevi en geç 3 gün önce kurar ve `devir.py kaydet` ile kaydeder (aynı adlı varsa kurmaz).
+- **Mesaj şablonu:** `HESAP=<etiket>. PORTFÖY: OLAY <ad> (v2). Kilit: invest/AKTIF_HESAP.md AKTIF satırı HESAP etiketiyle aynı değilse hiçbir şey yapma (kural 146 uygulanmaz). git -C /home/claude/kontra-gorsel pull (depo yoksa add_repo enesuludg6-debug/kontra-gorsel ve klon). portfoy/sistem/10_MOTOR.md §6 ve 20 §5'i bu olay için uygula. Tweet atma, Buffer'a dokunma. Commit + push. Enes'e tek kısa mesaj (SendUserMessage). Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."`
+- **Olay görevinin işi:**
+  - Veriyi birincil kaynaktan okumak; beklentiyle kıyaslamak.
+  - Makro muhakeme kartlarını ve bağlı tahminleri işlemek.
+  - Tez olasılıklarını güncellemek.
+  - Kısa mesaj göndermek: ne geldi, ne değişti, öneri var mı.
+- Şirket bilançoları için ayrı görev kurulmaz: ABD kapanış sonrası açıklamalar ertesi sabah motorda işlenir.
+
+## 7. Enes'e günlük mesaj (sabit biçim, kısa)
+1. "Kurulum eksik:" (varsa) ve "sarsıldı/bozuldu" uyarıları (varsa).
+2. **Karar panosu:** değişen tez olasılıkları (önce → sonra, tek cümle gerekçe), tarihi yaklaşan bekleyen kararlar, öneri varsa karar kartıyla.
+3. **Makro görüş:** 3-5 cümle; değişti mi?
+4. **Bugün öğrenilenler:** en önemli 3 şey, oturum sayılarıyla (ör. COHR 3/3).
+5. **Çelişkiler:** her katmanın en önemli çelişkisi ve hükmü (60 §8), 2-3 satır.
+6. **Tek satırlar:** fiyat bandı (pahalandı/ucuzladı), tahvil panosu eşikleri, işlenen paylaşımlar.
+7. Varsa "Tweet fikri" (en çok 2; `invest/fikir_havuzu.md`'ye de; son karar tweet tarafının).
+8. "Kural önerisi" (en çok 2; kalite ve verim ayrı) ve "Senden beklenenler" (onay, havuz, ayar).
+9. Pazartesi: göreceli güç sıralaması (en iyi ve en kötü 5). Ayda bir: en isabetli ve en isabetsiz kaynaklar.
+10. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
+
+Önemli bir şey varsa ayrıca PushNotification gönderilir: eşik aşımı, bozulan tez, öneri, kurulum eksiği. Sıradan günde bildirim yoktur.

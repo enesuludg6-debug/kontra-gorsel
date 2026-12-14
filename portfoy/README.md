@@ -2,33 +2,26 @@
 
 Bu klasör `invest/` ve KONTRA kurallarından **ayrıdır**. Oradaki hiçbir dosyaya dokunulmaz; buradaki çalışma da oradaki kuralları değiştirmez. Amaç: hangi Claude hesabından açılırsa açılsın, portföy konuşmasının kaldığı yerden devam etmesi.
 
-## Yeni sohbette / yeni hesapta ilk iş
+## Yeni sohbette / yeni hesapta ilk iş (SİSTEM v2, 14.12.2026)
 
-Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey dediğinde:
+Kurallar artık `sistem/` klasöründe:
+- `00_ANAYASA.md` (değişmez ilkeler)
+- `10_MOTOR.md` (tek günlük görev, modüller, bilginin değeri, bütçe, mesaj biçimi)
+- 20 makro · 30 sektör · 40 hisse · 50 bilanço · 60 muhakeme · 70 karar · 80 ölçüm · 90 veri/kod
+- `ESLEME.md`: eski (v1) her kuralın yeni yeri. Eski dosyalar `arsiv_v1/` içinde; uygulanmaz.
 
-1. Depoyu klonla ya da güncelle: `git -C /home/claude/kontra-gorsel pull` (yoksa `add_repo` ile `enesuludg6-debug/kontra-gorsel`, push erişimi, sonra klon).
-2. Önce `DURUM.md` (tek sayfa güncel durum) ve her kararda `13_muhakeme.md`. Ayrıntı gerekirse sırayla: bu README → `04_portfoy_ve_tezler.md` → `05_karar_gunlugu.md` (son 20 kayıt) → `06_guncelleme_protokolu.md` → `08_karar_kurallari.md`.
-3. Ayrıntı gerekirse: `01_asama1_makro.md` (kurum matrisi, Fed, enflasyon, AI finansmanı, senaryolar), `02_asama2_sektor.md` (13 alt sektör, sepet ölçümleri, ağırlık yöntemi), `03_hisse_karnesi.md` (34 hissenin uygunluk puanı, 19 hissenin bileşik karnesi).
-4. Enes'e cevap vermeden önce son kayıttan bu yana olan gelişmeleri (veri, Fed, bilanço, haber) kontrol et.
-5. **Devir kontrol listesi (Enes 14.12; yeni hesap ya da sohbette eksiksiz):**
-   - **Durum ve kural:** `python3 portfoy/kod/ic_baglam.py` çalıştırılır (pozisyonlar, tezler, açık kararlar, bant, göreceli güç, yaklaşan bilanço soruları, bekleyen kararlar). Kural dosyaları 12, 13 ve 08 okunur.
-   - **Yarım işler:** `arastirma/plan.json` (sektör ve hisse kuyrukları, her konunun oturum sayısı, sonraki oturumun konusu, takvim). Her defterin ÖZET KARTI ve "açık sorular → yarın" listesi oturumun başlangıç noktasıdır: `arastirma/makro.md`, `arastirma/sektor/*.md`, `arastirma/hisse/*.md`.
-   - **Bilanço:** `veri/bilanco_takvimi.csv`, `veri/bilanco_sorulari.csv` (açık sorular), `veri/bekleyen_kararlar.csv`, `arastirma/bilanco/` (hazırlık dosyaları).
-   - **Muhakeme ve öğrenme:** `arastirma/muhakeme/` (kartlar), `09_tahmin_karnesi.md` (vadesi gelenler), `veri/muhakeme_hatalari.csv`, `veri/kural_onerileri.md` (bekleyen öneriler), `veri/enes_paylasimlari.csv` (işlenmeyi bekleyen paylaşımlar).
-   - **Hesaba özel ayarlar (depoda olmaz, her hesapta yeniden):**
-     - izinli alan adları: `api.twitterapi.io`, `fred.stlouisfed.org`, `home.treasury.gov` (+ invest/YENI_HESAP_KURULUM.md listesi);
-     - twitterapi.io anahtarı `~/.gizli/twitterapi_key` (depoya yazılmaz);
-     - bağlayıcılar: Unusual Whales, Alpha Vantage, Apify;
-     - zamanlanmış "Portföy:" görevleri (`invest/alt_veri/zamanli_isler.json`, devir.py hazirla).
-     - Eksik olan her şey Enes'e tek mesajda sorulur.
-   - **Hatırlatma (Enes 14.12: "eklemeyi unutursam bana hatırlat"):**
-     - Her portföy görevi (günlük araştırma dahil) başında `python3 portfoy/kod/kurulum_kontrol.py` çalıştırılır (alan adları ve X anahtarı). Bağlayıcılar ToolSearch ile ("+Unusual_Whales", "+Alpha_Vantage", "+Apify"), görevler list_triggers ile kontrol edilir.
-     - Eksik varsa o günün mesajının EN BAŞINA "Kurulum eksik:" satırı yazılır: ne eksik, nasıl eklenir (tek cümle) ve o eksik yüzünden bugün neyin yapılamadığı ya da hangi yedek yolla yapıldığı.
-     - Hatırlatma eksik giderilene kadar her gün tekrarlanır, günde en çok bir kez. Ayrı bildirim atılmaz, günlük mesajın içinde olur.
-     - Giderildiği gün "Kurulum tamam" tek satırı yazılır ve hatırlatma biter.
-   - **Sohbette kalan bilgi:** bir sohbette verilen her karar, tercih ve açık soru aynı gün dosyaya yazılır. Sohbet geçmişi yeni hesaba taşınmaz; dosyada olmayan bilgi kaybolur.
+1. Depoyu güncelle: `git -C /home/claude/kontra-gorsel pull` (yoksa `add_repo` ile `enesuludg6-debug/kontra-gorsel`, push erişimi, sonra klon).
+2. Çalıştır: `python3 portfoy/kod/kurulum_kontrol.py`, `python3 portfoy/kod/pano.py`, `python3 portfoy/kod/ic_baglam.py`, `python3 portfoy/kod/gunun_isi.py`.
+3. Oku: `sistem/00` ve `sistem/10`, `PANO.md`, `DURUM.md` (yorum ve büyük resim). Gerekirse ilgili rehber (20-90).
+4. **Devir kontrol listesi:** `sistem/90` §5.
+   - Hesaba özel ayarlar depoda olmaz: izinli alan adları (api.twitterapi.io, fred.stlouisfed.org, home.treasury.gov + `invest/YENI_HESAP_KURULUM.md`), X anahtarı (`~/.gizli/twitterapi_key`), bağlayıcılar (UW, AV, Apify), görevler (`gorevler.md`).
+   - Eksik olanlar Enes'e tek mesajda sorulur ve giderilene kadar günlük mesajda hatırlatılır.
+5. Sohbette verilen her karar, tercih ve açık soru aynı gün dosyaya yazılır (sistem/00 §5).
 
 ## Dosyalar
+
+Kurallar: `sistem/` (v2). Durum: `PANO.md` (otomatik), `DURUM.md` (yorum). Aşağıdaki listede ARŞİV işaretli dosyalar uygulanmaz.
+
 
 | Dosya | İçerik |
 |---|---|
@@ -38,15 +31,15 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 | `03_hisse_karnesi.md` | Senaryo uygunluk puanları, bileşik karne, eleme |
 | `04_portfoy_ve_tezler.md` | Güncel portföy, ölçüler, hisse tezleri, tetikleyiciler, alım planı |
 | `05_karar_gunlugu.md` | Tarihli karar kaydı (yalnızca ekleme) |
-| `06_guncelleme_protokolu.md` | Ne zaman, neye bakılır, nasıl güncellenir (bilgi kaynakları, karar çerçevesi) |
+| `arsiv_v1/06_guncelleme_protokolu.md` (ARŞİV) | Ne zaman, neye bakılır, nasıl güncellenir (bilgi kaynakları, karar çerçevesi) |
 | `07_izleme_listesi.md` | Kurumlar, sektör rakipleri, X hesapları ve karşıt görüş araması |
 | `gorevler.md` | Zamanlanmış kontroller: genel kontrol (5 günde bir), X taraması (10 günde bir), veri ve bilanço görevleri |
-| `08_karar_kurallari.md` | Körü körüne inanmama, her ihtimal, fikir değiştirme/sahip çıkma ölçütleri, önyargı listesi, ek takip kuralları |
+| `arsiv_v1/08_karar_kurallari.md` (ARŞİV) | Körü körüne inanmama, her ihtimal, fikir değiştirme/sahip çıkma ölçütleri, önyargı listesi, ek takip kuralları |
 | `09_tahmin_karnesi.md` | Ölçülebilir tahminler, olasılıklar ve sonuçlar (isabet takibi) |
 | `10_karar_karnesi.md` | Karar karnesi, gölge portföyler, eşik ayarı |
 | `11_dersler.md` | Çeyreklik incelemelerden çıkan dersler |
-| `12_gunluk_arastirma.md` | Günlük derin araştırma: makro → sektör → hisse, birikimli defterler (`arastirma/`), her konu en az 5 oturum (Enes 12.12 21:02) |
-| `13_muhakeme.md` | Muhakeme protokolü: çelişen görüşlerden en doğru karar (anlaşmazlık türü, ayırt edici kanıt, belirleyici değişken, çoğunluk ne kanıt ne karşı kanıt, muhakeme kartı, muhakemenin karnesi). Araştırmanın ve 08'in üstündedir (Enes 12.12 21:39) |
+| `arsiv_v1/12_gunluk_arastirma.md` (ARŞİV) | Günlük derin araştırma: makro → sektör → hisse, birikimli defterler (`arastirma/`), her konu en az 5 oturum (Enes 12.12 21:02) |
+| `arsiv_v1/13_muhakeme.md` (ARŞİV) | Muhakeme protokolü: çelişen görüşlerden en doğru karar (anlaşmazlık türü, ayırt edici kanıt, belirleyici değişken, çoğunluk ne kanıt ne karşı kanıt, muhakeme kartı, muhakemenin karnesi). Araştırmanın ve 08'in üstündedir (Enes 12.12 21:39) |
 | `kararlar/` | Karar kartları (şablon + her karar) |
 | `komutlar/` | Enes'in portföy komutu (beta şartsız) ve portföy kurma komutu |
 | `veri/` | Fiyatlar (closes.csv), sektör haritası, puanlar, ölçümler, simülasyon sonuçları |

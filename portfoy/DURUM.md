@@ -1,4 +1,4 @@
-# DURUM · tek sayfa (görevler önce bunu okur)
+# DURUM · yorum ve büyük resim (v2: rakamlar PANO.md ve veri/tezler.csv'den; tez bölümü otomatik)
 
 Son güncelleme: 14.12.2026 ~08:30 TSİ (günlük araştırma, oturum 2; sonraki derin 27.12 18:17). Her kontrolün sonunda güncellenir (yalnız bu sayfa kısa tutulur; ayrıntı diğer dosyalarda).
 
@@ -9,13 +9,12 @@ Son gerçek ağırlık kaydı: 11.12 18:11 (hisse içi sapma en fazla 0,09 puan;
 Sermaye (11.12 18:06, Enes): toplam ₺113.686 (₺18.424 TL + $1.860,30; kur ~51,21). Enes kararı: %60 (~$1.332) şimdi hedef ağırlıklarla, %40 nakit (₺18.424 + ~$528) bekler. Ayrıntı veri/alim_plani.csv. İşlem başı komisyon 1,5 $ (her öneride hesaba katılır). Gerçekleşen alımlar Enes'in ekran görüntüsüyle islem_gunlugu.csv ve gercek_agirliklar.csv'ye.
 Eski kademeli plan (AVGO/CIEN/DELL %40, diğerleri %20 şimdi) Enes'in %60/%40 kararıyla değişti; kalan %40'ın kullanımı 27.01-10.02 bilançolarından sonra değerlendirilir.
 
-## Senaryolar
-Baz %46 (S&P ~8.060) · Boğa %19 (~9.450) · Ayı %31 (~5.700) · Kuyruk %4 (Fed 3+ artış ve HY >%5 ya da fiziki Brent >120 $) · portföy beklentisi ~+%17 (13.12: kuyruk 08 §2-1 gereği ayrı yazıldı; ayı+kuyruk 35, aşağı yön değişmedi)
 
-## Tez olasılıkları (eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
-Fed 1-2 artışla durur 67 · Kredi stresi neocloud'la sınırlı 52 (izlemede, belirsizlik arttı; HY 3,76, eşik 4)
-Optik 75 · Bağlantı 67 · Elektrik/soğutma 59 (izlemede) · AI hesaplama 75 · Sunucu 54 (izlemede) · Platform 70
-AMZN 70 · AVGO 75 · CIEN 75 · COHR 55 (izlemede · finansman riski: pist 10,5 ay) · VRT 62 (izlemede) · DELL 54 · SITM 60 · ALAB 64 (izlemede) · NVT 65 · RKLB 47 (eşik altı; 08 §9 azaltma önerisi = K-002'deki ≤%5 önerisi, Enes'in tercihi sürüyor)
+## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
+Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
+Makro: Fed 1-2 artışla durur 67 · Kredi stresi neocloud ile sınırlı 52 (izlemede)
+Sektör: Optik darboğaz 2027 boyunca sürer 75 · Bağlantı çiplerinde kısıt ve fiyatlama gücü 67 · Güç ve soğutma darboğazı sürer 59 (izlemede) · AI hesaplamada kendi nakdiyle büyüyen kazanır 75 · Sunucu: AI siparişleri gelire döner 54 (izlemede) · Platformlar düşüşte dengeleyici 70
+Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 · VRT 62 (izlemede) · DELL 54 (sarsıldı (işlendi)) · SITM 60 · ALAB 64 (izlemede) · NVT 65 · RKLB 47 (izlemede · eşik altı (K-002))
 
 ## Açık riskler
 Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nakit yakımı · RKLB eşikte · tahmin verisi 44 hafta

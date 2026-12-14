@@ -27,29 +27,7 @@ Güncel tercihler (veriyle değişebilir, bkz. README):
 
 ## 1b. Tez durum panosu
 
-Her güncellemede bu tablo yenilenir. Durum: Destekleniyor / İzlemede / Zayıfladı / Bozuldu. Olasılık 08 §9'a göre güncellenir; eşikler: ≥%80 artır, %50-80 tut, <%50 azalt, <%30 çık.
-
-| Tez | Olasılık | Durum | Son kontrol | Son kanıt |
-|---|---|---|---|---|
-| Makro: 2027 baz senaryo (yatırım sürüyor, 2028 yavaşlama fiyatlanır) — baz %46 · boğa %19 · ayı %31 · kuyruk %4 (13.12) | %46 (baz) | Destekleniyor (baskı arttı) | 12.12.2026 X taraması | OpenAI Kasım geliri +%3, kurumsal ürün hedefin %42 gerisinde, 50 mr $ gelir hızına karşı ~750 mr $ taahhüt (WSJ): finansman zincirinin tepesinde ilk talep çatlağı; ayı +2 |
-| Makro: Fed 1-2 artışla durur | %67 | Destekleniyor | 13.12.2026 günlük araştırma | Nokta grafiği 9/18 iki, 8/18 üç artış; MS her toplantıda artışa geçti (zayıf −3); GS/BofA Kasım çekirdek PCE izlemesi %0,18-0,21 kısmen dengeliyor. Önceki:  Kasım çekirdek TÜFE %0,2 (beklenti); nokta grafiği 2027 medyan 2 artış (tezin üst sınırı, ~yarısı 3 görüyor); Ocak artışı ~%74-76, 50 bp fiyatlanmıyor |
-| Makro: kredi stresi neocloud ile sınırlı kalır | %52 | İzlemede · belirsizlik arttı | 13.12.2026 günlük araştırma | BIS Aralık: HY temerrütleri yıllık +%40, CCC haftada +31 bp (zayıf −3); ekipman üreticisi spread'leri sabit (kısmen dengeliyor). Önceki:  HY primi 3,52 → 3,76 (22.11 → 10.12, FRED; tetik %4) zayıf −3; önce: OpenAI gelir duraklaması −7, PIMCO +3 |
-| Sektör: optik darboğaz 2027 boyunca sürer | %75 | Destekleniyor | 11.12.2026 | CIEN birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ |
-| Sektör: bağlantı çiplerinde kısıt ve fiyatlama gücü sürer | %67 | Destekleniyor (fiyatlama sorgulanıyor) | 12.12.2026 X taraması | CRDO non-GAAP brüt marj %67,6 → Q3 rehberi %65-67 (talep güçlü, gelir rehberi +%20; fiyatlama baskısı) −3 |
-| Sektör: güç ve soğutma darboğazı sürer | %59 | İzlemede | 14.12.2026 (sektör 2/5) | Beyaz alan kısıtı 2027 sonu çözülüyor (Dell'Oro, ~100 CDU satıcısı), marj kanıtı yalnız VRT'de (+239 bp; NVT −200, ETN −305), türbin kuyruğunun %48'i slot rezervasyonu; 13.12'deki 'türbin +%50' X kaynaklıydı, düzeltildi (zayıf −3). Trafo kısıtı 2028-30. Önceki 13.12: Türbin fiyatı kW başına +%50, kuyruk 2032, MS 38 GW açık (zayıf +3); BofA DC kurulum 162→145 GW ve JPM 'GEV sipariş zirvesi' artışı sınırladı. Not: beyaz alan (VRT/NVT) görünürlüğü 0,5-1,2 yıl, üretim/şebeke 1,5-4,2 yıl. Önceki:  Nvidia 10-Q neocloud sermaye gecikmesini resmen yazdı + BI neocloud capex tahmini −%40; hiper ölçekli 2027 tahminleri yukarı (Stifel 1,1 tn $) kısmen dengeliyor; net −3. Texas izin duraklaması kalktı (yayılma yok) |
-| Sektör: AI hesaplamada kendi nakdiyle büyüyen kazanır | %75 | Destekleniyor | 11.12.2026 | AVGO yıllık FCF 45,3 mr $ |
-| Sektör: sunucu (AI siparişleri gelire döner) | %54 | İzlemede | 12.12.2026 X taraması | Neocloud finansman gecikmesi (Nvidia 10-Q, BI) DELL'in neocloud müşterilerine dokunuyor; pay bilinmiyor −3 |
-| Sektör: platformlar düşüşte dengeleyici | %70 | Destekleniyor | 11.12.2026 | 6 Ekim'den beri sepet −%12,6 |
-| AMZN | %70 | Destekleniyor | 11.12.2026 | AWS +%39, birikmiş gelir 578 mr $ |
-| AVGO | %75 | Destekleniyor | 11.12.2026 | AI yarı iletken geliri 22,3 mr $ (+%245) |
-| CIEN | %75 | Destekleniyor | 11.12.2026 | 10.12 bilançosu, birikmiş sipariş 10,9 mr $ |
-| COHR | %55 | İzlemede · finansman riski | 14.12.2026 (2/5) | Pist 10,5 ay (Q1 FY27 yakımıyla; 4Ç ort. 19,9), bağlayıcı sözleşmeli taban yalnız 333 mn $ (gelirin %4,2'si), 2 mr $ geri alımın finansmanı belirsiz (zayıf −3); CAO istifası (8-K 07.12, 'anlaşmazlık yok') raporlama bayrağı. Söz karnesi %80 (rehber %92). Önceki: CEO 09.11'de açık piyasadan ~1 mn $ hisse aldı (UW Form 4, zayıf +3; önce 55). Sabah: Nakit/kâr 5 çeyrektir <0,8 (kırmızı bayrak), borç Q1 FY27 +779 mn $, FCF −1,83 mr $ iken 2 mr $ geri alım yetkisi, en büyük müşteri %20 (zayıf −3); müşteri ön ödemesi 63→333 mn $ dengeliyor. Önceki:  Konsensüs EPS 30 günde FY27 +%10,5, FY28 +%13,2 (22 yukarı / 0 aşağı; bilanço sonrası yeni dalga) zayıf +3; nakit sorusu (işletme nakdi −92,7 mn $) 03.02'ye kadar açık |
-| VRT | %62 | İzlemede | 12.12.2026 X taraması | Neocloud kümesi −3 (sektörle aynı kök); ileri F/K ~18-20x (5 yıl ort. 27x), Q4 birikmiş sipariş 15 mr $ üstü test |
-| DELL | %54 | Zayıfladı (bozulmadı) | 12.12.2026 X taraması | Neocloud kümesi −3 (sektörle aynı kök); 25.02 bilançoda birikmiş siparişin neocloud ve yurt dışı bölgesel bulut payı sorulacak |
-| SITM | %60 | Destekleniyor | 11.12.2026 | Veri merkezi geliri +%202; 2031 vadeli tahvil |
-| ALAB | %64 | İzlemede | 12.12.2026 X taraması | Marvell CEO: 'özel UALink anahtarlarına artık pazar yok' (rakip yorumu, ALAB'ın ölçek büyütme ürün planına dokunuyor) −3; CRDO marj baskısı −3; yönetim kurulu başkanına bağlı 77 mn $ planlı satış |
-| NVT | %65 | Destekleniyor | 11.12.2026 | Satış +%44, organik sipariş düşük çift hane |
-| RKLB (Enes'in tezi) | %47 | İzlemede · eşik altı (08 §9: azaltma önerisi = K-002'deki ≤%5 önerisiyle aynı) | 13.12.2026 günlük araştırma (1/5) | ATM ile 9 ayda 3,91 mr $, yıllık seyrelme %23; tek kamu müşterisi gelirin %42'si (zayıf −3). Önceki:  Eşikte; Enes'in bilinçli tercihi (K-002), karnede izleniyor |
+**Taşındı (v2, 14.12): tek doğru kaynak `veri/tezler.csv`; görünüm `PANO.md` (kod/pano.py).** 14.12'ye kadarki pano metni `arsiv_v1/04_1b_pano_20261214.md`'de.
 
 ## 1c. Sektör giriş ve çıkış kriterleri (08 §8; aylık yeniden bakılır)
 

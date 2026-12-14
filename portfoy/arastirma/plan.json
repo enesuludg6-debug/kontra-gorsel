@@ -164,5 +164,7 @@
   "sektor_platform": "07-11.01",
   "sektor_uzay": "12-16.01",
   "bilanco_hazirligi_basla": "20.01 (ilk havuz bilançosu COHR/SITM 03.02; sektör hazırlığı da 20.01)"
- }
+ },
+ "sistem": "v2 (14.12.2026; sistem/10_MOTOR.md)",
+ "son_derin": "2026-12-12"
 }

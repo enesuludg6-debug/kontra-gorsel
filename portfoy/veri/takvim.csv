@@ -1,0 +1,15 @@
+tarih,saat_tsi,olay,tur,olay_gorevi,not
+2026-12-14,23:05,ORCL bilançosu,rakip_bilanco,hayir,15.12 motor işler
+2026-12-15,16:30,Kasım ÜFE (BLS),veri,evet,Portföy: Kasım ÜFE 17:15
+2026-12-16,,JBL bilançosu (açılış öncesi),rakip_bilanco,hayir,
+2026-12-17,23:05,MU bilançosu,rakip_bilanco,hayir,18.12 motor işler
+2026-12-17,,ECB ve BoE kararları,veri,hayir,
+2026-12-18,,BoJ kararı,veri,hayir,
+2026-12-23,16:30,Kasım PCE (BEA),veri,evet,Portföy: Kasım PCE 17:15
+2027-01-08,16:30,Aralık istihdam (BLS),veri,evet,olay görevi motor kurar (3 gün önce)
+2027-01-10,,ABD-Çin ticaret ateşkesinin bitişi,olay,hayir,
+2027-01-13,16:30,Aralık TÜFE (BLS),veri,evet,Portföy: Aralık TÜFE 17:15
+2027-01-20,,Bilanço hazırlığı başlar (COHR/SITM 03.02 için T-10),modul,hayir,
+2027-01-27,22:00,FOMC kararı,veri,hayir,28.01 motor işler (gece yarısı sonrası açıklama)
+2027-02-17,,13F dosyaları (4Ç),modul,hayir,çeyreklik/derin modülde
+2027-03-08,,Çeyreklik modül,modul,hayir,

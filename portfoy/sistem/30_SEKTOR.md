@@ -1,0 +1,55 @@
+# 30 · Sektör modülü
+
+## 1. Kapsam ve seçim (iki aşama; Enes 13-14.12)
+- **Kapsam:** yalnız havuzdaki hisselerin sektörleri (00 §2-3). Havuz gelene kadar 7 portföy sektörü: optik, bağlantı çipleri, elektrik/soğutma, AI hesaplama, sunucu, büyük platformlar, uzay. Havuz dışı sektörlere derin oturum açılmaz.
+- **Aşama A, makro uyum filtresi:** her kapsam sektörüne 0-10 uyum puanı verilir. Ölçütler: faiz duyarlılığı, capex döngüsüne bağımlılık, finansman ihtiyacı, makro rejimde fiyatlama gücü. Puanı ≥5 olan sektör uyumludur. Puanın girdileri kaynaklı tabloda tutulur (`veri/sektor_puan_girdi.csv`).
+- **Aşama B, uyumlular arasında en iyisi:** sıralama kalite puanıyla yapılır (/30, 02 §7B.4 yöntemi). Kalite girdileri:
+  - talep görünürlüğü
+  - arz darboğazı ve fiyatlama gücü
+  - revizyon yönü (teyit)
+  - değerleme
+  - kalabalık ve beklenti evresi
+  - betaya göre göreceli güç
+  - sektör defterinin hükmü
+  
+  Makro uyum yalnız eşitlik bozar. Kalitesi düşük uyumlu sektöre ağırlık önerilmez. Uyumsuz sektör yalnız 04 §1c giriş kriteri tetiklenirse değerlendirilir.
+- Sıra ve gerekçe `plan.json`'a yazılır; mesajdaki "ilk 5" Aşama B sırasıdır.
+
+## 2. Beş oturum (her oturum öncekinin açık sorularından başlar)
+1. **Talep ve döngü:** kim alıyor, ne kadar, kaç yıl sürer; sipariş ve birikmiş sipariş; hiper ölçekli ve neocloud payı.
+2. **Arz, rekabet ve darboğaz:** kapasite, teslim süresi, fiyatlama gücü (marj kanıtı), Çin ve teknoloji riski. Sektör kurumları: TrendForce, Dell'Oro, LightCounting, SemiAnalysis.
+3. **Kurum ve X görüşleri:** boğa ve ayı tezleri yan yana, varsayım ve teyit. Makro kurumlarının (07 §A) sektör notları da okunur. Her oturumun 3. gününde en az 3-4 kurum görüşü.
+4. **Finansal kıyas:** sektördeki bütün hisselerin büyüme, marj, nakit, borç, değerleme, beta ve yakalama tablosu; makro senaryolara göre davranış.
+5. **Hüküm:** makro uyum, en iyi havuz hisseleri (hisse kuyruğuna), ağırlık önerisi (70 çerçevesiyle).
+
+- **Her oturumda asgari:** 15 okunan kaynak; 6 ayrı X araması (talep, arz/fiyat, rakipler, tedarik zinciri, boğa, ayı); en az bir başka sektörle kıyas; 1 muhakeme kartı.
+- **Beklenti evresi etiketi:** 40 §10. 13.03.2027'ye kadar yalnız etiket olarak yazılır.
+
+## 3. Defter
+`arastirma/sektor/<sektör>.md` dosyası iki bölümden oluşur:
+- **ÖZET KARTI:** görüş, güven %, açık sorular, okunan kaynaklar, son güncelleme, son bakım.
+- **Oturum girişi:** tarih, oturum no, kaynak ve X arama sayısı, yeni öğrenilenler, önceki görüşle fark, görüşüm şimdi, açık sorular → yarın.
+
+Kıyas tablosu ve boğa/ayı tezleri oturumlar boyunca birikir. Okunan kaynak yeniden özetlenmez.
+
+## 4. Olgunluk
+Bir sektör şu şartların hepsi sağlanınca olgun sayılır:
+- 5 oturum
+- en az 30 kaynak ve en az 3 kurum
+- boğa ve ayı tezlerinin her biri kendi verimizle sınanmış
+- kıyas tablosu
+- makro uyum hükmü
+- en önemli çelişkiler muhakeme kartından geçmiş
+
+## 5. Bakım döngüsü (Enes 14.12)
+Bütün kapsam sektörleri olgunlaşınca ve havuza yeni sektör gelmediğinde, günlük sektör oturumu olgun sektörlerin sırayla yeniden kontrolüne ayrılır.
+- **Sıra:** en uzun süredir kontrol edilmeyen önce. Öne alınanlar: 15 iş günü içinde havuz bilançosu olan, tetikleyicisi olan (büyük haber, rakip bilançosu, makro rejim, giriş/çıkış kriteri) ve olasılığı 50-60 aralığında olan sektörler.
+- **Bakım oturumunda:**
+  1. Önceki hüküm hâlâ geçerli mi?
+  2. Tezin varsayımları ve giriş/çıkış kriterleri son veriye karşı kontrol edilir.
+  3. Yeni veri işlenir: rakip bilançoları, öncü sepet, kurum notları, X boğa ve ayı görüşleri.
+  4. Vadesi gelen kartlar ve tahminler sonuçlandırılır.
+  5. Kıyas tablosu ve kalite puanı güncellenir.
+  6. Tek satır sonuç yazılır.
+- **Asgari:** normal oturumun yarısı. Bozulma işareti varsa tam oturuma, gerekirse 5 oturumluk yeniden analize çevrilir.
+- **Yeni sektör gelirse:** havuza yeni sektörden hisse eklendiği gün o sektör kuyruğun başına girer ve 5 oturumla çalışılır. Bakım döngüsü bekler; bilanço hazırlığı beklemez.

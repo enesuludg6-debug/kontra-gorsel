@@ -1,3 +1,5 @@
+> **ARŞİV (v1, 14.12.2026'ya kadar geçerliydi).** Uygulanmaz. Güncel sistem: `portfoy/sistem/`; bu dosyanın her kuralının v2'deki yeri `portfoy/sistem/ESLEME.md`.
+
 # 13 · Muhakeme protokolü: çelişen görüşlerden en doğru karara
 
 Enes 12.12.2026 21:39: "Çok kaynağa bakıyoruz ama asıl önemli olan bunların birbirine bağlantısı. Biri A diyor biri B; X'te A savunulurken kurumlar B'yi savunabiliyor. İyi araştırma zaten yaparız, asıl gereken iyi muhakeme: hangisinin doğru olduğunu iyi analiz etmek. Makro, sektör ve hisse için."

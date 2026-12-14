@@ -1,0 +1,56 @@
+# 80 · Ölçüm, karne, öğrenme ve dönemsel modüller
+
+Amaç: sistemin daha iyi karar üretip üretmediğini ölçmek ve değer katmayan parçaları kesmek.
+
+## 1. Karneler
+- **Tahmin karnesi (`09`):** ölçülebilir her tahmin olasılık ve kontrol tarihiyle yazılır. Vadesi gelen tahmin motor tarafından aynı gün işlenir. `kod/karne.py` Brier skorunu ve kalibrasyonu hesaplar (%70 dediklerimizin ~%70'i tutuyor mu?). Sistematik sapma olasılıklara yansıtılır.
+- **Kaynak isabeti:**
+  - Kayıt yerleri: `veri/x_hesap_karnesi.csv`, `veri/kurum_karnesi.csv`, Enes'in paylaşım kaynakları.
+  - Ağırlık en az 5 sonuçlanmış iddiadan sonra hesaplanır; öncesinde 1,0. İsabet ≥%70 → 1,5 · %55-70 → 1,2 · %45-55 → 1,0 · %30-45 → 0,7 · <%30 → 0,4.
+  - Alan bazında tutulur (makro / sektör / hisse). Birincil veri karneye girmez.
+  - Sonuç `veri/kaynak_agirlik.csv`.
+- **Muhakeme hataları:** `veri/muhakeme_hatalari.csv`; hata türleri sayılır. Ayda bir en sık 2 tür `11_dersler.md`'ye yazılır ve kartlarda ek kontrol olur. Süreç ile sonuç ayrı değerlendirilir.
+- **Hakem karnesi:** `veri/hakem_karnesi.csv`.
+- **Söz karnesi:** 40 §2.
+
+## 2. Haftalık modül (her pazartesi)
+1. Göreceli güç (`kod/goreceli_guc.py`) ve sıralama; mesajda en iyi ve en kötü 5.
+2. Geçen haftanın tahminleri ve görüş değişiklikleri; kaynak karnesi; Brier.
+3. **Geniş X taraması** (eski 10 günlük taramanın işi, ~8 ek arama):
+   - kurum notları
+   - yeni fırsatlar (yalnız havuz)
+   - erken uyarı (yanıldım kriterine yaklaşan haberler)
+   - aşırılık (herkes aynı yönde mi; karşıt sinyal notu)
+4. Fiyatlar `veri/closes.csv`'ye eklenir. Ölçüler `evalp.py`, gölge portföyler `golge.py`. Yeniden dengeleme alarmı kontrol edilir.
+5. **Kıyas:** sistem portföyü üç basit kurala karşı ölçülür: hiç değişiklik yapmamak, eşit ağırlık, SPY. Sonuç tek satır yazılır.
+
+## 3. Derin modül (son derinden 14 gün geçtiyse)
+1. Kurumsal raporlar: son 15 günün makro, sektör, hisse ve rakip notları (07 §A).
+2. Konsensüs revizyonları (30/90 gün) → `veri/revizyon.csv`. Önce UW; Alpha Vantage yalnız eksikler için (günlük 25 istek tweet tarafıyla ortak).
+3. İçeriden işlemler ve kurumsal sahiplik.
+4. Değerleme bandı güncellemesi (70 §6).
+5. Kapsam sektörlerinin kalite ve uyum puanları; giriş/çıkış kriterleri (04 §1c).
+6. Şeytanın avukatı: portföye karşı en güçlü 5 argüman (değerleme, finansman, kalabalık, makro, veri hatası); her birine veriyle cevap, cevapsız kalan "açık risk". Ayın ilk derin modülünde iddia denetimi (60 §7-1).
+7. Büyük resim hükmü (60 §5) ve karar kontrolü (70).
+
+## 4. Çeyreklik modül (bilanço sezonu bitince; ilki ~08.03.2027)
+1. Gölge portföyler; vadesi gelen bütün karar kartları.
+2. En iyi ve en kötü 3 karar: süreç mi, şans mı?
+3. Enes ile Claude isabeti.
+4. En az 5 karar varsa eşik ayarı (`10_karar_karnesi.md`). Dersler `11_dersler.md`'ye.
+5. Kapsam sektörlerinin tam yenilenmesi (02 yöntemi; hedef sektör ağırlıkları).
+6. Büyük şirket yanlılığı denetimi (40 §9-6).
+7. **Sistem denetimi:**
+   - Hangi modül ya da kural karar kalitesine katkı yaptı (tahmin isabeti, karar sonucu), hangisi yapmadı?
+   - Katkısızlar kaldırma önerisi olarak Enes'e gider.
+   - Kullanım bütçesi gerçekleşmesi raporlanır.
+8. 13F dosyaları (Şubat, Mayıs, Ağustos, Kasım ortası): büyük fonların havuz hisselerinde ve rakiplerdeki değişimi.
+
+## 5. Öğrenme ve kural önerisi (her motor oturumu sonunda)
+1. **İki soru:**
+   - (a) Bugün analiz kalitesini artıracak ne öğrendim?
+   - (b) Aynı işi kaliteden ödün vermeden daha az Claude kullanımıyla ya da X kredisiyle nasıl yapardım?
+2. Gerçek bir öğrenme varsa `veri/kural_onerileri.md`'ye yazılır: tür, katman, somut gözlem, önerilen kural, fayda, risk, durum. Zorla öneri üretilmez.
+3. Mesajda en çok 2 öneri (kalite ve verim ayrı), 2-3 satır.
+4. Kural yalnız Enes onayıyla değişir. Onaylanan öneri ilgili sistem dosyasına işlenir ve `ESLEME.md`'ye eklenir. Reddedilen öneri aynı gerekçeyle tekrar önerilmez.
+5. Verim önerisi asgari kaynak ve arama sayılarını, muhakeme ve olgunluk şartlarını azaltamaz.
