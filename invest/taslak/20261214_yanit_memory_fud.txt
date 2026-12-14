@@ -1,0 +1,5 @@
+Fair point that memory names trade together, and nobody is saying NAND is going away. US cloud demand for enterprise SSDs is still rising, even as Chinese cloud providers cut their 2027 orders (TrendForce).
+
+My point was narrower, and my original wording was too broad. The -45.8% was 512Gb TLC wafer spot only. Contract prices are a different story: TrendForce sees a 0-5% QoQ decline in 1Q27, and J.P. Morgan estimates long-term agreements now cover 40%+ of NAND bits, which softens the hit.
+
+Not FUD, just separating spot from contract. $MU reports Thursday, the pricing commentary will tell us more.
