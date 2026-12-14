@@ -79,6 +79,19 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 
 **Kapsam kuralı (Enes 14.12):** Enes'in gönderdiği hisse havuzu hem hisse hem sektör evrenidir. Sektör araştırması (Adım 3), sektör seçimi (Adım 2) ve sektör taraması (08 §8-2) **yalnız havuzdaki hisselerin bulunduğu sektörler** için yapılır. Havuzda hissesi olmayan sektöre derin oturum açılmaz. Bu sektörler yalnız havuzdaki hisselerin rakibi, tedarikçisi ya da müşterisi olarak, o hissenin oturumunda kıyas için okunur. Havuz gelene kadar evren portföyün sektörleridir: optik, bağlantı çipleri, elektrik/soğutma, AI hesaplama, sunucu, büyük platformlar, uzay.
 
+**Sektör bakım döngüsü (Enes 14.12).** Havuzdaki bütün sektörler olgunlaştığında ve havuza yeni sektör gelmediğinde günlük sektör oturumu boş kalmaz; olgun sektörlerin sırayla yeniden kontrolüne ayrılır.
+- **Sıra:** en uzun süredir kontrol edilmeyen sektör önce. Öne alınanlar: 15 iş günü içinde havuz bilançosu olan sektör (§15), §11 türü bir tetikleyicisi olan sektör (büyük haber, rakip bilançosu, makro rejim değişikliği, giriş/çıkış kriterine yaklaşma), olasılığı 50-60 aralığındaki ya da "izlemede" olan sektör tezi.
+- **Bir bakım oturumunda yapılanlar:**
+  1. Önceki hüküm hâlâ geçerli mi? İlk soru budur.
+  2. Sektör tezinin 3 varsayımı ve 04 §1c giriş/çıkış kriterleri son veriye karşı tek tek kontrol edilir.
+  3. Son kontrolden bu yana çıkan yeni veriler işlenir: rakip bilançoları, öncü gösterge sepeti (§14-3), kurum notları, X'te boğa ve ayı görüşleri.
+  4. Vadesi gelen muhakeme kartları ve tahminler sonuçlandırılır (13 §8).
+  5. Sektör kıyas tablosu ve kalite puanı (/30) güncellenir.
+  6. Sonuç tek satırla yazılır: "hüküm aynı / değişti (neden)".
+  - Bakım oturumunun asgari kaynak ve X arama sayısı normal oturumun yarısıdır. Ama tez bozulma işareti varsa tam oturuma çevrilir ve gerekirse sektör tam yeniden analize (5 oturum) alınır.
+- **Yeni sektör gelirse:** havuza yeni bir sektörden hisse eklendiği gün o sektör kuyruğun başına girer ve 5 tam oturumla çalışılır. Bakım döngüsü onun bitişine kadar bekler; yalnız bilanço hazırlığı (§15) beklemez.
+- Kayıt: `arastirma/plan.json` → `durum.<sektör>.son_bakim`, sektör defterinde her bakım için tek satır.
+
 
 Enes ara sıra (yaklaşık haftada bir) "sadece bu hisseler arasından seçim yapabilirsin" diye bir liste gönderir; bu, alabileceği hisselerin listesidir.
 1. Liste gelince `veri/izinli_hisseler.json`'a yazılır: `{"tarih": "...", "kaynak": "Enes", "hisseler": [...]}`; eski liste `veri/izinli_hisseler_arsiv.jsonl`'a taşınır. Her yeni liste eskisinin yerine geçer. Liste hangi sohbete gelirse gelsin (tweet sohbeti dahil) bu dosyaya yazılır, commit + push.
