@@ -99,3 +99,14 @@ Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasite
 10. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 
 Önemli bir şey varsa ayrıca PushNotification gönderilir: eşik aşımı, bozulan tez, öneri, kurulum eksiği. Sıradan günde bildirim yoktur.
+
+## 8. Kesinti ve telafi (Enes 15.12: "kredi bittiği için durursan kredi geri gelince otomatik olarak yaparsın")
+Kullanım sınırı ya da hata yüzünden yarım kalan iş, Enes bir şey yazmadan tamamlanır.
+1. **Yarım iş kaydı:** sohbette ya da görevde birden çok adımlı bir işe başlanırken önce `python3 kod/telafi.py ac "<işin tam tarifi>" <kaynak>` ile `veri/yarim_isler.csv`'ye yazılır; iş bitince `kapat <no>`. Tarif, başka bir oturumun işi sıfırdan bitirebileceği kadar açık olur.
+2. **Her portföy görevinin başında (motor, olay, rakip bilanço, telafi):** kilitten hemen sonra telafi kontrolü yapılır:
+   a) `list_triggers` (include_completed): son 48 saatte FAILED olan "Portföy:" görevleri, aynı adla sonradan başarılı çalışan yoksa yeniden çalıştırılır (tekrarlayan: fire_trigger; tek seferlik: aynı ad ve prompt ile şimdi + 3 dk). En çok 3 deneme; sonra Enes'e bildirilir.
+   b) Gelecekte bekleyen "Portföy: günlük araştırma" yoksa zincir yeniden kurulur (`telafi.py` "MOTOR EKSİK" diyorsa şimdi + 3 dk, yoksa sonraki 07:43), `devir.py kaydet` ile kaydedilir.
+   c) `python3 kod/telafi.py` → "YARIM" satırları bu oturumda tamamlanır ya da ayrı tek seferlik görev ("Portföy: telafi <no>") kurulur.
+   Eksik yoksa bu adım sessizdir (mesaj yok). Bir şey yeniden çalıştırıldıysa günlük mesajda tek satır: "Telafi: ...".
+3. **Telafi nöbetçisi** (Enes onayıyla kurulacak tekrarlayan görev, 08:19-22:19 TSİ iki saatte bir): yalnız 2. maddeyi yapar. Kullanım sınırı kalkınca ilk çalışmasında eksikleri tamamlar. Kurulu değilse 2. madde diğer görevlerin başında yine çalışır.
+4. Telafi işi yeni analiz üretmez; yalnız yarım kalanı bitirir. Aynı iş iki kez yapılmışsa (görev + telafi) ikinci sonuç yalnız farkı yazar.
