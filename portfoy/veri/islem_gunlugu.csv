@@ -9,3 +9,4 @@ tarih,hisse,islem,adet,fiyat,tutar,plan_parcasi,not
 2026-12-11,18:10,SITM,AL,92.19,1.5,137.13,Enes ekran görüntüsü 18:11 (tutar plan; gerçek dolum fiyatı bilinmiyor)
 2026-12-11,18:10,ALAB,AL,65.85,1.5,178.9,Enes ekran görüntüsü 18:11 (tutar plan; gerçek dolum fiyatı bilinmiyor)
 2026-12-11,18:10,NVT,AL,65.85,1.5,109.09,Enes ekran görüntüsü 18:11 (tutar plan; gerçek dolum fiyatı bilinmiyor)
+2026-12-15,00:52,TOPLU,AL,,,,Enes 01:20 'ağırlıkları bu şekilde yapacak şekilde güncelledim': ek alımlarla nakit %40,3 -> %31; hisse içi oranlar hedefe yakın (sapma ≤1,7 puan). Tek tek dolum bilinmiyor; gerçek değerler gercek_agirliklar.csv 15.12 00:52
