@@ -1499,3 +1499,8 @@ ikinci derece: talkmarkets.com
 - iyimser: @cmsinvests; invezz (RPO dönüşümü).
 - kötümser: @wallstengine (SoftBank CDS 600 bp); @fedainvest (RPO yoğunlaşması OpenAI); @Bearlovesbull (ön ödeme).
 - en iyi: @wallstengine (rakam birden çok kaynakla tutarlı) / sınandı: 585 bp 5.12 üç kaynak; 600 bp tek kaynak (8.12).
+
+## 14.12 13:10 X-GORUS $MU (Samsung HBM4E)
+- iyimser: @ren_stocks (Deutsche Bank: aşağı yönlü riskler abartılı, ayı senaryosunda bile brüt marj %50 üstü); @MATIIPET (uzun vadeli sözleşmeler talebi bağlıyor).
+- kötümser: @jukan05 (Samsung HBM4E seri üretim Mart 2027, ~3 ay erken — rakip baskısı); @pequityresearch (UBS: Çinli hiper ölçekleyiciler kurumsal SSD siparişini kesiyor).
+- en iyi: @jukan05 (Kore basını, Samsung 3Ç çağrısıyla tutarlı) / sınandı: sammyfans 30.10 Samsung 3Ç çağrısı 2027 ilk yarı hedefi, 2027 HBM arzı hedef fiyatla satılmış.
