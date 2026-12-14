@@ -254,9 +254,9 @@
   },
   "icerik_15": {
    "kural": "haftaici 15:00",
-   "sonraki": "2026-12-14T15:00",
+   "sonraki": "2026-12-15T15:00",
    "ne": "İÇERİK 15 (Enes 08.12 onay): açılış öncesi kısa: premarket en çok hareket eden evren hissesi + nedeni (UW ohlc premarket / haber) ya da sezonsallık/açığa satış (format 7-8). Kart ya da logo.",
-   "son": "2026-12-11T15:05"
+   "son": "2026-12-14T15:07"
   },
   "viral_benzer_1": {
    "kural": "gunluk 14:05",
@@ -336,6 +336,11 @@
    "kural": "tek",
    "sonraki": "2026-12-15T00:10",
    "ne": "$ORCL bilançosu (14.12 kapanış sonrası, 00:05 TSİ): 13.12 uzun yazıda söz verildi -> önce ön ödemeler hariç faaliyet nakdi (eşik 11,7 Mr; ertelenmiş gelir değişimi), sonra tam yıl capex rehberi (90-95 Mr) BILANCO tweeti shareNow. Gelir beklenti 21,3 Mr, EPS 1,89. KURAL 13.12: rakam şablonu + 4+ paragraf analiz TEK tweet."
+  },
+  "sndk_mu_takip": {
+   "kural": "tek",
+   "sonraki": "2026-12-18T10:30",
+   "ne": "TAKİP (14.12 NAND tweeti 6b1fdbfc): 'Perşembe $MU bilançosuna kadar $SNDK daha çok düşer, $MU daha dayanıklı kalır.' 14.12 açılış -> 17.12 kapanış SNDK vs MU getirisi (UW ohlc). TUTTUYSA Enes'e 'ne demiştik' taslağı (Enes onayı şart); TUTMADIYSA hiçbir şey atılmaz (Enes 12.12 kuralı), yalnız DONGU notu."
   }
  }
 }
