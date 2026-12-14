@@ -1,4 +1,4 @@
-# ÖĞRENME ADAYLARI (ogren.py, 13.12 22:06) — 247 olgun SİSTEM tweeti (>=24 saat), ölçü: görüntülenme / önceki 14 gün medyanı (tüm hesap)
+# ÖĞRENME ADAYLARI (ogren.py, 14.12 12:05) — 247 olgun SİSTEM tweeti (>=24 saat), ölçü: görüntülenme / önceki 14 gün medyanı (tüm hesap)
 
 Enes'in elle attıkları ayrı tutuldu: 33 tweet, oran medyanı 0.99 (karşılaştırma için; sistemin hedefi bu ses).
 
@@ -18,12 +18,12 @@ Enes'in elle attıkları ayrı tutuldu: 33 tweet, oran medyanı 0.99 (karşıla�
 | gorsel_turu | diğer görsel | 10 | 0.82 | -17% | -34% | izle |
 | gorsel | görselli | 203 | 0.93 | -16% | -23% | izle |
 | gun | hafta sonu | 25 | 1.11 | +16% | +37% | izle |
-| konu | piyasa | 10 | 0.84 | -15% | +10% | izle |
+| konu | piyasa | 10 | 0.85 | -15% | +10% | izle |
 | gun | hafta içi | 222 | 0.96 | -14% | -27% | izle |
 | uzunluk | orta (31-60) | 136 | 0.91 | -13% | -7% | izle |
 | uzunluk | uzun (>60) | 97 | 1.05 | +13% | +1% | izle |
 | uzunluk | kısa (<=30) | 14 | 1.07 | +11% | +49% | izle |
-| konu | opsiyon | 20 | 0.88 | -11% | -7% | izle |
+| konu | kuantum | 10 | 0.88 | -10% | -23% | izle |
 
 EN İYİ 3 (oran): 35.3x 'Elon Musk, RAM fiyatları düşer mi sorusuna bellek ' / 12.2x "$SNDK CEO'su: son bir yılda yeni NAND projesi açık" / 9.4x 'Trump, Jensen Huang için desteğin her zaman bir sı'
 EN KÖTÜ 3 (oran): 0.4x "$MDB geçici CEO'su Dev Ittycheria, Atlas'ın son 4 " / 0.4x 'Vadeliler teknoloji öncülüğünde ekside, Nasdaq 100' / 0.4x 'Yüksek getirili tahvil primi geçen haftaki %3,77 z'

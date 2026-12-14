@@ -1,10 +1,43 @@
 [
 {
+"id": "2132382606083723610",
+"tarih": "Mon Dec 14 07:50:05 +0000 2026",
+"gor": 259,
+"begeni": 2,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "VIX 23,25'te, son bir yılın %86'sından yüksek.\n\nVIX piyasanın korku endeksi, yani opsiyonların fiyatladığı oynaklık. Cuma günü %11 düştü ama"
+},
+{
+"id": "2132377687918330079",
+"tarih": "Mon Dec 14 07:30:33 +0000 2026",
+"gor": 250,
+"begeni": 0,
+"yanit": 1,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Gece 00:05 civarı $ORCL bilançosu geliyor.\n\nOpsiyonlar %13-15 arası hareket fiyatlıyor. Haftanın ilk büyük hareketi bana göre oradan gelir, "
+},
+{
+"id": "2132372329187406236",
+"tarih": "Mon Dec 14 07:09:15 +0000 2026",
+"gor": 298,
+"begeni": 5,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Herkese günaydın, yeni hafta bol kazançlı geçsin."
+},
+{
 "id": "2132160973507035372",
 "tarih": "Sun Dec 13 17:09:24 +0000 2026",
-"gor": 352,
-"begeni": 3,
-"yanit": 1,
+"gor": 1098,
+"begeni": 6,
+"yanit": 3,
 "rt": 0,
 "alinti": 0,
 "yer_imi": 0,
@@ -13,8 +46,8 @@
 {
 "id": "2132145004998996252",
 "tarih": "Sun Dec 13 16:05:57 +0000 2026",
-"gor": 557,
-"begeni": 6,
+"gor": 886,
+"begeni": 11,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -24,19 +57,19 @@
 {
 "id": "2132099953665134768",
 "tarih": "Sun Dec 13 13:06:56 +0000 2026",
-"gor": 1010,
-"begeni": 7,
+"gor": 1480,
+"begeni": 12,
 "yanit": 1,
-"rt": 0,
+"rt": 1,
 "alinti": 0,
-"yer_imi": 2,
+"yer_imi": 3,
 "metin": "$AVGO için Singapur'da cam alt taban hattı iddiası var.\n\nKore basınına göre şirket TOPPAN ile gelecek yıl deneme hattı kuracak. Henüz doğrul"
 },
 {
 "id": "2132079379802943625",
 "tarih": "Sun Dec 13 11:45:10 +0000 2026",
-"gor": 640,
-"begeni": 6,
+"gor": 761,
+"begeni": 7,
 "yanit": 1,
 "rt": 0,
 "alinti": 0,
@@ -46,18 +79,18 @@
 {
 "id": "2132074307400478826",
 "tarih": "Sun Dec 13 11:25:01 +0000 2026",
-"gor": 3372,
-"begeni": 19,
+"gor": 4752,
+"begeni": 24,
 "yanit": 5,
 "rt": 0,
 "alinti": 0,
-"yer_imi": 1,
+"yer_imi": 3,
 "metin": "$MU 8 çeyrektir beklentiyi geçiyor, hisse zirvesinden %38 aşağıda.\n\nBence piyasa bellek döngüsünün döneceğini fiyatlıyor.\n\nSiz perşembe bila"
 },
 {
 "id": "2132069912575169000",
 "tarih": "Sun Dec 13 11:07:33 +0000 2026",
-"gor": 460,
+"gor": 534,
 "begeni": 2,
 "yanit": 0,
 "rt": 0,
@@ -68,10 +101,10 @@
 {
 "id": "2132049228130025512",
 "tarih": "Sun Dec 13 09:45:22 +0000 2026",
-"gor": 2913,
-"begeni": 21,
+"gor": 4319,
+"begeni": 34,
 "yanit": 1,
-"rt": 1,
+"rt": 2,
 "alinti": 0,
 "yer_imi": 1,
 "metin": "$MU perşembe kapanıştan sonra bilanço açıklıyor. Opsiyonlar yaklaşık %10 hareket fiyatlıyor.\n\nBeklenen hisse başı kâr 38 dolar. Bir yıl önce"
@@ -79,7 +112,7 @@
 {
 "id": "2131807613369139514",
 "tarih": "Sat Dec 12 17:45:16 +0000 2026",
-"gor": 2116,
+"gor": 2179,
 "begeni": 12,
 "yanit": 2,
 "rt": 1,
@@ -90,8 +123,8 @@
 {
 "id": "2131801394986332160",
 "tarih": "Sat Dec 12 17:20:34 +0000 2026",
-"gor": 5755,
-"begeni": 22,
+"gor": 5821,
+"begeni": 23,
 "yanit": 1,
 "rt": 2,
 "alinti": 0,
@@ -101,7 +134,7 @@
 {
 "id": "2131686533275004956",
 "tarih": "Sat Dec 12 09:44:09 +0000 2026",
-"gor": 1744,
+"gor": 1763,
 "begeni": 10,
 "yanit": 2,
 "rt": 0,
@@ -112,7 +145,7 @@
 {
 "id": "2131495705206272507",
 "tarih": "Fri Dec 11 21:05:52 +0000 2026",
-"gor": 507,
+"gor": 515,
 "begeni": 2,
 "yanit": 0,
 "rt": 0,
@@ -123,7 +156,7 @@
 {
 "id": "2131494826633769147",
 "tarih": "Fri Dec 11 21:02:22 +0000 2026",
-"gor": 789,
+"gor": 800,
 "begeni": 5,
 "yanit": 0,
 "rt": 0,
@@ -134,7 +167,7 @@
 {
 "id": "2131459264656937167",
 "tarih": "Fri Dec 11 18:41:03 +0000 2026",
-"gor": 1045,
+"gor": 1051,
 "begeni": 10,
 "yanit": 1,
 "rt": 0,
@@ -145,7 +178,7 @@
 {
 "id": "2131444800066884001",
 "tarih": "Fri Dec 11 17:43:35 +0000 2026",
-"gor": 508,
+"gor": 515,
 "begeni": 3,
 "yanit": 0,
 "rt": 0,
@@ -156,7 +189,7 @@
 {
 "id": "2131432569124114897",
 "tarih": "Fri Dec 11 16:54:59 +0000 2026",
-"gor": 1317,
+"gor": 1321,
 "begeni": 10,
 "yanit": 0,
 "rt": 0,
@@ -167,7 +200,7 @@
 {
 "id": "2131424122198446255",
 "tarih": "Fri Dec 11 16:21:25 +0000 2026",
-"gor": 608,
+"gor": 611,
 "begeni": 6,
 "yanit": 0,
 "rt": 0,
@@ -178,45 +211,12 @@
 {
 "id": "2131421006862410143",
 "tarih": "Fri Dec 11 16:09:02 +0000 2026",
-"gor": 1834,
+"gor": 1841,
 "begeni": 12,
 "yanit": 3,
 "rt": 0,
 "alinti": 0,
 "yer_imi": 1,
 "metin": "$NVDA 6 Ekim zirvesinden %49 aşağıda. Son 26 yılda zirveden %45'ten fazla düştüğü 8. dönem bu.\n\nÖnceki 7 dönemde, düşüş %45'i geçtikten 1 yı"
-},
-{
-"id": "2131420487032930636",
-"tarih": "Fri Dec 11 16:06:58 +0000 2026",
-"gor": 421,
-"begeni": 4,
-"yanit": 1,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 1,
-"metin": "J.P. Morgan, 2027 yapay zeka yatırımını 1,4 trilyon dolar bekliyor.\n\nBu yıl 753 milyar dolardı. 757 milyarı GPU ve özel çiplere, 612 milyarı"
-},
-{
-"id": "2131345533708963941",
-"tarih": "Fri Dec 11 11:09:08 +0000 2026",
-"gor": 532,
-"begeni": 5,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 1,
-"metin": "Jefferies, $NET'e 315 yerine 500 dolar biçiyor.\n\nNotu da Tut'tan Al'a yükseltti. Dün biri Mart vadeli 430 dolarlık call opsiyonuna 3,9 milyo"
-},
-{
-"id": "2131314309418369033",
-"tarih": "Fri Dec 11 09:05:03 +0000 2026",
-"gor": 838,
-"begeni": 6,
-"yanit": 1,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 1,
-"metin": "Korku endeksi VIX dün 26,23'te kapandı.\n\nVIX, yani opsiyon fiyatlarından hesaplanan ve önümüzdeki 30 günde beklenen oynaklığı gösteren endek"
 }
 ]

@@ -1489,3 +1489,13 @@ ikinci derece: talkmarkets.com
 - iyimser: @cmsinvests (capex artışına rağmen hisse yükselebilir esprisi, 806 beğeni); invezz (RPO 664 Mr dönüşüm).
 - kötümser: @Bearlovesbull (10-Q: 11,4 Mr ön ödeme OCF'nin ~yarısı); @corleoneinvests (capex 100 Mr üstü -> yapay zekâ hisseleri düşer); @fedainvest (RPO'nun ~yarısı tek müşteri, CDS yüksek — doğrulanmadı).
 - en iyi: @Bearlovesbull / sınandı: 13.12 fourweekmba 10-Q ile doğru (dünkü 20:20 bloğunun bugünkü tekrarı).
+
+## 14.12 12:10 KAYNAK vadeli + SoftBank CDS (viral_benzer_3 @wallstengine) + Samsung HBM4E
+- vadeli_panel.py 11:56 TSİ (Yahoo): ES 7.110 +%0,58; NQ 26.431 +%0,41; YM 49.767 +%0,67; RTY 2.682,9 +%0,61.
+- SoftBank CDS: @wallstengine 8.12 >600 bp, yılbaşı ~270. letsdatascience/fourweekmba/cryptobriefing: 5.12 ~585 bp, Ağustos 2009'dan beri en yüksek; 25.11'de 500'ü geçti. coinotag 07.12: OpenAI'a 64,6 Mr $, ~%13 pay. FT/CNBC Ekim: ORCL 5y CDS 315-322 bp.
+- Samsung HBM4E: @jukan05 Kore basını Mart 2027 seri üretim (~3 ay erken). Doğrulanan: Samsung 3Ç26 çağrısı (sammyfans 30.10) HBM4E seri üretim 2027 ilk yarı hedefi; 2027 HBM arzı hedef fiyatlarla tamamen satılmış. Mayıs'ta ilk numune.
+
+## 14.12 12:10 X-GORUS $ORCL (SoftBank bağı)
+- iyimser: @cmsinvests; invezz (RPO dönüşümü).
+- kötümser: @wallstengine (SoftBank CDS 600 bp); @fedainvest (RPO yoğunlaşması OpenAI); @Bearlovesbull (ön ödeme).
+- en iyi: @wallstengine (rakam birden çok kaynakla tutarlı) / sınandı: 585 bp 5.12 üç kaynak; 600 bp tek kaynak (8.12).
