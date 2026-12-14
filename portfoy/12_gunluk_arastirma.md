@@ -233,3 +233,18 @@ Neden olur: büyük şirketlerde daha çok kaynak, kurum notu, döküm ve eğiti
 4. **Küçük şirkette birincil veri önce.** Kurum kapsaması azsa 10-Q, görüşme dökümü, kendi hesabımız ve öncü göstergeler ağırlık taşır. Az kapsama, fiyatlanmamış bilgi ihtimali olarak "ayrışan görüş" satırında değerlendirilir (§7-12; uzlaşı yoksa uzlaşı satırı "kapsama zayıf" yazılır).
 5. **Ayrı risk ölçüsü, ayrı yerde.** Küçük şirketin gerçek riskleri (likidite, finansman, tek müşteri, oynaklık) puan kartının "risk" ve "bilanço" başlıklarında ve pozisyon boyutunda bir kez sayılır; başka başlıklara yayılarak çift sayılmaz.
 6. **Karne denetimi.** Çeyreklik incelemede (08 §11) puan kartı toplamı ile piyasa değeri arasındaki ilişki ölçülür. Puan büyüklükle ilişkili ama sonraki göreceli getiriyle ilişkisizse yanlılık var demektir. Hangi başlıklarda olduğu bulunup düzeltme önerilir (Enes onayıyla).
+
+## 17. Enes'in paylaştığı yazı ve görüşler (Enes 14.12)
+
+Enes'in gönderdiği her yorum, yazı, tweet, makale ya da görüş araştırma girdisidir. Enes'in onu beğenmiş ya da beğenmemiş olması kanıt ağırlığını değiştirmez (13 §5-5: hüküm yalnız kanıttan). İçerik hangi sohbete gelirse gelsin (tweet sohbeti dahil) aynı işlemden geçer.
+
+1. **Kayıt:** `veri/enes_paylasimlari.csv` dosyasına bir satır yazılır: tarih, kaynak (kim yazdı, bağlantı), özet (kendi cümlemizle), Enes'in notu (varsa; "beğendim", "farklı bir açı" gibi, yalnız bilgi), katman (makro / sektör / hisse), ilgili tezler, durum (bekliyor / işlendi), sonuç.
+2. **İşleme (en geç bir sonraki günlük oturumda; sohbette sorulduysa hemen kısa değerlendirme, derin işleme günlük oturumda):**
+   - (a) İçerik ölçülebilir iddialara bölünür. Her iddia birincil kaynakla sağlam / yarı doğru / yanlış / yanlışlanamaz diye puanlanır (§14-2 iddia denetimi, kısa sürüm).
+   - (b) Yazarın teşviki ve geçmiş isabeti yazılır (12 §9 karnesi; ölçülebilir iddiası varsa karneye girer).
+   - (c) İlgili tez varsa 13'teki muhakeme protokolünden geçer. Bizim görüşümüzle çelişiyorsa muhakeme kartı zorunludur.
+   - (d) Sağlam ve yeni bulunan iddialar kanıt defterine girer (aynı kökten türeyenler tek sayılır). Olasılık değişikliği yalnız 08 §9 ölçeğiyle yapılır.
+   - (e) İlgili makro, sektör ya da hisse defterine çapraz not düşülür. Hisse ya da sektör kuyruktaysa o konunun sıradaki oturumunda "Enes'in paylaşımı" çelişkisi olarak ele alınır.
+3. **Bir yöntem öneriyorsa** (analiz tekniği, kural fikri): §13'e göre kural önerisine dönüştürülebilir. Kural yine Enes onayıyla değişir.
+4. **Mesaj:** işlenen paylaşımların sonucu günlük mesajda tek satırla yazılır: "Paylaştığın X yazısı: şu iddia sağlam, şu yanlış, teze etkisi ±/yok."
+5. **Karne:** Enes'in paylaştığı kaynakların isabeti de karnede izlenir (alan bazında). Amaç Enes'i değil kaynağı ölçmek; ayda bir en isabetli ve en isabetsiz paylaşılan kaynaklar tek satırla bildirilir.
