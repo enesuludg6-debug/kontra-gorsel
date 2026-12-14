@@ -1,0 +1,12 @@
+senaryo,gosterge,esik,yon,kaynak,durum_son,tarih
+ayi,HY primi (BAMLH0A0HYM2),4.0,>,FRED,3.76 (yanmadı),2026-12-10
+ayi,2y/10y,0,<=,Hazine,+14 bp (yanmadı),2026-12-11
+ayi,Hiper ölçekli capex rehberi kesintisi,kesinti,var,şirket bilançoları,yok (yanmadı),2026-12-14
+ayi,ISM imalat yeni siparişler,45,<,ISM,doldurulacak,
+ayi,2y/5y,0,<,Hazine,-1 bp (YANDI),2026-12-11
+boga,Çekirdek PCE aylık iki ay üst üste,0.2,<=,BEA,izleme %0.18-0.21 (23.12),
+boga,HY primi,3.3,<,FRED,3.76 (yanmadı),2026-12-10
+boga,Hiper ölçekli capex rehberi artışı,15,>=%,şirket bilançoları,27.01-04.02,
+kuyruk,CCC primi (BAMLH0A3HYC),1500,>,FRED,1381 (yanmadı),2026-12-10
+kuyruk,Fiziki Brent (EIA),120,>,EIA,~101 (yanmadı),2026-12-08
+kuyruk,10y,5.3,>,Hazine,4.88 (yanmadı),2026-12-11

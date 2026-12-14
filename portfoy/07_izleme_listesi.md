@@ -34,3 +34,8 @@ Rakip bir hisse bizimkinden açıkça daha iyi görünürse (senaryo uygunluk + 
 **Kapsam (Enes 11.12 16:48):** makro, kurumlar, sektörler (portföy içi ve dışı), hisseler ve rakipler, yeni fırsatlar, erken uyarılar; ayrıntılı liste `gorevler.md` "X taraması listesi". Hesapların isabeti `veri/x_hesap_karnesi.csv`'de tutulur; liste isabete göre büyür ya da küçülür.
 
 **Araç:** önce `invest/x_api` (twitterapi.io, kural 196), yoksa Apify (kural 192). Kredi bütçesine uyulur (kural 206-C). Hiçbir X hesabına giriş yapılmaz.
+
+## D. Kör nokta kaynakları (sistem v2, 20 §8; işe yarayan yeni kaynak türleri buraya eklenir)
+- Asya: DigiTimes, TrendForce, Nikkei Asia, Kore ekonomi basını (İngilizce), Çin sektör yayınları (çeviri)
+- Resmî kayıtlar: FERC, eyalet enerji komisyonları, ERCOT/PJM, FCC, USAspending, ABD ithalat/ihracat, imar/izin kayıtları
+- İş ilanları: şirket kariyer sayfaları

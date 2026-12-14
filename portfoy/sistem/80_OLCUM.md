@@ -14,6 +14,7 @@ Amaç: sistemin daha iyi karar üretip üretmediğini ölçmek ve değer katmaya
 - **Söz karnesi:** 40 §2.
 
 ## 2. Haftalık modül (her pazartesi)
+0. 14.12 eklenenler: senaryo işaret panosu (20 §7), kör nokta taraması (20 §8), faktör maruziyeti (§7), isimsiz tablo (70 §8), fırsat maliyeti (70 §10), Brier biz/piyasa/kurum (§6).
 1. Göreceli güç (`kod/goreceli_guc.py`) ve sıralama; mesajda en iyi ve en kötü 5.
 2. Geçen haftanın tahminleri ve görüş değişiklikleri; kaynak karnesi; Brier.
 3. **Geniş X taraması** (eski 10 günlük taramanın işi, ~8 ek arama):
@@ -54,3 +55,18 @@ Amaç: sistemin daha iyi karar üretip üretmediğini ölçmek ve değer katmaya
 3. Mesajda en çok 2 öneri (kalite ve verim ayrı), 2-3 satır.
 4. Kural yalnız Enes onayıyla değişir. Onaylanan öneri ilgili sistem dosyasına işlenir ve `ESLEME.md`'ye eklenir. Reddedilen öneri aynı gerekçeyle tekrar önerilmez.
 5. Verim önerisi asgari kaynak ve arama sayılarını, muhakeme ve olgunluk şartlarını azaltamaz.
+
+## 6. Kalibrasyon ve piyasa kıyası (Enes 14.12 tartışması)
+- `kod/karne.py` üç kaynağın Brier skorunu ayrı hesaplar: biz, piyasanın ima ettiği, kurum medyanı. Kayıtlı oldukları tahminlerde (20 §6).
+- **Küçültme:** 20 sonuçlanmış tahminden sonra bizim skorumuz piyasanınkinden kötüyse yeni olasılıklar şöyle hesaplanır: bizim × (1 − k) + piyasa × k. Başlangıçta k = 0,3. Fark sürerse her çeyrek k 0,1 artar, en çok 0,7 olur. İyileşirse azalır.
+- Hisse ve sektör tezlerinde piyasa olasılığı yoktur. Orada küçültme taban orana doğru yapılır (60 §3).
+- Sonuç haftalık mesajda tek satır: "Brier biz / piyasa / kurum".
+
+## 7. Faktör maruziyeti ve gizli yoğunlaşma (haftalık modülde)
+- **Hesap:** `kod/faktor.py` portföyün ve her hissenin haftalık getirisini şu faktörlere regresyonla ayrıştırır: SPY, yarı iletken (SMH), uzun tahvil (TLT), yüksek getirili tahvil (HYG), dolar (UUP), petrol (USO). Fiyatlar `veri/closes.csv`'ye eklenir.
+- **Önceden yazılmış eşikler:**
+  - SMH'ye duyarlılık > 2,0
+  - HYG'ye duyarlılık > 1,5
+  - tek bir faktörün açıkladığı varyans payı > %60
+- Eşik aşılırsa "gizli yoğunlaşma" uyarısı yazılır ve hangi tezin aslında en büyük risk olduğu belirtilir. Öneri gerekiyorsa 70 çerçevesi işler.
+- Sektör duyarlılıkları da aynı kodla `veri/sektor_duyarlilik.csv`'ye yazılır (30 §6).

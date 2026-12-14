@@ -43,3 +43,36 @@ Veri yayınlandığında (olay görevi aynı gün, yoksa ertesi sabah motor):
 - Fed yolu ve piyasa fiyatlamasındaki değişim;
 - bağlı tahminlerin (09) ve kartların işlenmesi;
 - tez olasılıklarının güncellenmesi.
+
+## 6. Piyasaya karşı kalibrasyon (Enes 14.12 tartışması)
+Her ölçülebilir makro tahminde üç sayı yazılır:
+- bizim olasılığımız
+- piyasanın ima ettiği olasılık (FedWatch, tahmin piyasaları, vadeli faizler, başabaş enflasyon)
+- kurum medyanı
+
+Üçü 09'a birlikte kaydedilir ve sonuçlanınca üçünün isabeti ayrı ayrı ölçülür (80 §6).
+- Piyasadan 15 puandan büyük ayrışma ancak ayırt edici kanıtla olur: muhakeme kartı zorunludur.
+- 20 sonuçlanmış makro tahminden sonra Brier skorumuz piyasanınkinden kötüyse olasılıklarımız piyasaya doğru küçültülür (80 §6).
+
+## 7. Senaryo işaret panosu (haftalık modülde)
+Her senaryonun önceden yazılmış erken işaretleri `veri/senaryo_isaretleri.csv` dosyasında tutulur. Alanlar: senaryo, gösterge, eşik, yön, kaynak.
+
+Örnek işaretler:
+- **Ayı:** HY >%4, 2y/10y ≤0, hiper ölçekli capex rehberi kesintisi, ISM yeni sipariş <45.
+- **Boğa:** çekirdek PCE aylık ≤%0,2 iki ay üst üste, HY <%3,3, capex rehberi ≥%15 artış.
+- **Kuyruk:** CCC >1.500 bp, fiziki Brent >120 $, 10y >%5,3.
+
+Haftalık işlem:
+- Her senaryonun yanan işaret sayısı yazılır. Senaryo olasılıkları bu sayıma ve 70 §2 ölçeğine göre gözden geçirilir.
+- Sezgiyle yapılan değişiklik, işaret sayımıyla çelişiyorsa gerekçe yazılır.
+- Çeyreklik modülde işaretler denetlenir: geçen çeyrekte hangisi gerçekten önden gitti? İşe yaramayan işaret çıkarılır, yenisi eklenir.
+
+## 8. Kör nokta taraması (haftalık modülde; makro + sektör + hisse)
+1. **Kaynak çeşitliliği:** haftada en az 5 kaynak şu türlerden okunur:
+   - **Asya kaynakları:** DigiTimes, TrendForce, Nikkei Asia, Kore ekonomi basını, Çin sektör yayınları. İngilizce özetleri ya da çevirileri kullanılır.
+   - **Resmî kayıtlar:** FERC ve eyalet enerji komisyonu dosyaları, FCC, USAspending, ithalat/ihracat verisi, imar ve izin kayıtları.
+   - **Şirketlerin iş ilanları:** hangi alanda ve nerede işe alım yapıyorlar.
+   - **Sektör ticaret yayınları.**
+2. **Haftada bir yeni kaynak türü** denenir. Değerli bilgi verirse `07` §D kalıcı listesine eklenir.
+3. **Soru:** "Bu hafta bakmadığımız hangi bilgi tezimizi değiştirebilirdi?" Cevap mesajda tek satırla yazılır.
+4. Tweet tarafının tarama dosyaları da okunur (20 §2); orada olanlar tekrar çekilmez.

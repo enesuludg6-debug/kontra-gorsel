@@ -53,3 +53,22 @@ Bütün kapsam sektörleri olgunlaşınca ve havuza yeni sektör gelmediğinde, 
   6. Tek satır sonuç yazılır.
 - **Asgari:** normal oturumun yarısı. Bozulma işareti varsa tam oturuma, gerekirse 5 oturumluk yeniden analize çevrilir.
 - **Yeni sektör gelirse:** havuza yeni sektörden hisse eklendiği gün o sektör kuyruğun başına girer ve 5 oturumla çalışılır. Bakım döngüsü bekler; bilanço hazırlığı beklemez.
+
+## 6. Makro uyumunun hesaplanması (Enes 14.12 tartışması; §1 Aşama A'nın yöntemi)
+1. **Ölçülmüş duyarlılık:** her kapsam sektörünün sepet getirisi, makro değişkenlerin haftalık değişimine regresyonla ayrıştırılır (`kod/faktor.py`). Değişkenler: 10y faiz, HY primi, dolar, petrol, SPY, yarı iletken. Sonuç `veri/sektor_duyarlilik.csv`.
+2. **Senaryo matrisi:** her senaryonun değişken varsayımları (10y, HY, dolar, petrol, capex büyümesi) `veri/senaryo_matrisi.csv`'de yazılır. Sektörün her senaryodaki beklenen göreceli getirisi duyarlılık × değişken farkı + mekanizma düzeltmesinden hesaplanır.
+3. **Uyum puanı (0-10):** senaryo olasılıklarıyla ağırlıklı beklenen göreceli getiri, eksi ayı ve kuyruk senaryosundaki kayıp cezası, 0-10'a ölçeklenir. Makro görüş değişince puan kendiliğinden değişir.
+4. **Mekanizma kontrolü:** geçmiş duyarlılık geleceği göstermeyebilir; yeni sektörlerde veri kısa olabilir. Hesaplanan puan ile mekanizma muhakemesi 3 puandan fazla ayrışırsa muhakeme kartı açılır. Kartın hükmü puana yazılır ve gerekçesi görünür.
+5. **Senaryo çeşitliliği:** ağırlık önerilen sektörlerin hepsi aynı değişkene bağlı olamaz. En az biri ayı senaryosunda sektör ortalamasından iyi davranmalıdır. Sağlanamıyorsa mesajda açıkça "tek bahis" uyarısı yazılır.
+
+## 7. Sektör içinde en iyi hisseyi seçme hunisi (yalnız havuz hisseleri)
+1. **Sert eleme:**
+   - pist ≥18 ay ya da kendi nakdiyle büyüme (40 §5)
+   - kazanç kalitesinde kırmızı bayrak yok (40 §4-1)
+   - göreceli güç kendi beta grubunda alt %25'te değil (40 §8)
+   
+   Eleme nedeni yazılır.
+2. **Sıralama:** isimsiz ön puan ve puan kartı (40 §9, §12), risk/getiri (40 §13). Önce isimsiz, sonra isimli.
+3. **Seçim:** portföye marjinal katkı ve eşleşme kartı (70 §9).
+4. **Darboğaz sahibi:** sektörde fiyatlama gücünün kimde olduğu ölçülür: girdi maliyeti artarken brüt marjı rakiplere göre korumak ya da artırmak (son 4-8 çeyrek). Darboğazı tutan öne, darboğazın çözüldüğü yerdeki geriye yazılır.
+5. **Elenenlerin takibi:** her aşamada elenenler ve nedenleri `veri/huni_elenenler.csv`'ye yazılır. Getirileri çeyreklik modülde seçilenlerle kıyaslanır; elenenler sürekli daha iyi gidiyorsa eleme kuralları gözden geçirilir.

@@ -74,3 +74,35 @@ Her iki durumda da karşıt görüşün en güçlü hali yazılır.
 - Enes alım ya da satım söylerse `veri/islem_gunlugu.csv`'ye yazılır. Ekran görüntüsü gönderirse `veri/gercek_agirliklar.csv`'ye yazılır.
 - Hedeften 3 puandan fazla sapma ya da zirveden %15 düşüş olursa yeniden dengeleme alarmı çalışır.
 - **Portföy görseli:** `kod/portfoy_rapor_nakit.py`. Yalnız yüzdeler yazılır, para tutarı yazılmaz; nakit ayrı satır olarak gösterilir. Görsel yalnız Enes'e gider.
+
+## 8. İsimsiz "sıfırdan alır mıydık" tablosu (haftalık modülde)
+- **Tablo:** portföy hisseleri ve havuzun en iyi 3 adayı aynı isimsiz tabloda yer alır. Ad ve piyasa değeri gizlenir. Sütunlar: olasılık ağırlıklı getiri, ayı kaybı, risk/getiri, kanıt sağlamlığı, göreceli güç, pist, beklenti evresi.
+- **Sıralama:** isimler açılmadan sıralanır.
+- **Uyarı:** portföydeki bir hisse isimsiz sırada en iyi adayın altında kalıyorsa sahiplik etkisi uyarısı yazılır. Uyarı tek başına öneri değildir; fırsat maliyeti taramasına (§10) girdi olur.
+
+## 9. Eşleşme kartı (her ekleme, değişim ya da ağırlık önerisinde)
+- **Kart:** `kararlar/` altında, öneri kartına eklenir.
+- **İçerik:** iki ya da daha fazla hisse, mümkünse aynı beta grubundan (±0,3), önce isimsiz olarak yan yana konur:
+  - olasılık ağırlıklı 12 aylık getiri, ayı kaybı, risk/getiri
+  - kanıt sağlamlığı, aşağı yön pisti
+  - katalizör takvimi (önümüzdeki 90 gün)
+  - göreceli güç
+  - portföye marjinal katkı (`evalp.py`: beta ≥2 şartı, düşüş/beta, yükseliş/beta, mevcut hisselerle korelasyon, ayı senaryosu kaybı)
+- **Karar ölçütü:** portföye marjinal katkıdır, tek başına puan değildir.
+
+## 10. Fırsat maliyeti taraması (haftalık)
+- Her hafta portföydeki en zayıf hisse ile havuzdaki en iyi aday kıyaslanır. Kıyas risk/getiri ve olasılık üzerinden yapılır.
+- Fark iki hafta üst üste eşiği geçerse (risk/getiride +0,5x ve olasılıkta +10 puan) eşleşme kartıyla değişim önerisi değerlendirilir. Tek haftalık fark gürültü sayılır.
+- Aday yalnız havuzdan seçilir ve olgun olmalıdır (40 §1).
+
+## 11. Pozisyon büyüklüğü önerisi
+- Önerilen ağırlık şu formülle bulunur: temel ağırlık × olasılık katsayısı × kanıt sağlamlığı katsayısı × aşağı yön katsayısı.
+  - Olasılık katsayısı: (olasılık − 50) / 30, 0 ile 1 arasında sınırlı.
+  - Kanıt sağlamlığı: zayıf 0,5 · orta 0,8 · güçlü 1,0.
+  - Aşağı yön: ayı kaybı %50'yi geçerse 0,7.
+- Tek hisse tavanı %18, sektör tavanı %25. Beta ≥2 şartı korunur.
+- Formül öneri içindir. Son karar Enes'indir. Enes'in bilinçli tercihleri (K-002) ayrı kartta izlenir.
+
+## 2-ek. Olasılık bandı kuralları (Enes 14.12 tartışması; §2'ye eklenir)
+- Kanıt sağlamlığı zayıfsa olasılık 35-65 aralığının dışına çıkamaz.
+- Bir senaryoya %50'den fazla vermek için en az iki bağımsız, en az orta güçte kanıt hattı gerekir.

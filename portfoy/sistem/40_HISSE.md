@@ -162,3 +162,8 @@ Her başlıkta kendi büyüklük grubundaki yüzdelik de yazılır. Kör ön pua
    - puan kartı toplamı ve portföye katkı
    
    Portföy hisselerinde `04` §4 ile tutarlıdır. Kriterlerin tek kaynağı `04` §4'tür.
+
+## 14. Derinlik ekleri (Enes 14.12 tartışması; mevcut oturumların içinde)
+1. **Konferans dökümleri (oturum 2):** son 90 günün yatırımcı günleri, sektör ve aracı kurum konferansları ile röportajlar okunur. Bunlar çoğu zaman bilanço görüşmesinden daha tazedir (örnek: COHR Barclays 09.12). Yeni ölçülebilir sözler söz karnesine girer.
+2. **Tedarik zinciri izi (oturum 2, çapraz doğrulamanın parçası):** şirketin adı ve ürünü müşteri, tedarikçi ve rakiplerin 10-K/10-Q dosyalarında, görüşmelerinde ve sunumlarında aranır. Bulgular "<şirket> hakkında <kim> şunu söyledi" satırlarıyla yazılır.
+3. **Ön ölüm analizi (oturum 3, tez kartında):** "12 ayda hisse yarıya indi; en olası 3 neden?" Her nedenin erken işareti yazılır ve `veri/bilanco_sorulari.csv` ile takip göstergelerine bağlanır. Ters yön de yazılır: "12 ayda iki katına çıktı; neden?"

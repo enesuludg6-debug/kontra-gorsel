@@ -137,3 +137,20 @@ Hiçbir onaylı kural düşürülmedi. "Değişti" yazanlar Enes'in 14.12 v2 kar
 5. Basit kurallarla kıyas (hiç değişiklik yapmamak, eşit ağırlık, SPY).
 6. Çeyreklik sistem denetimi: katkısız parçalar kesilir.
 7. Sabit mesaj biçimi.
+
+## Tartışma simülasyonundan eklenenler (Enes 14.12; ayrıntı arastirma/muhakeme/20261214_sistem_tartismasi.md)
+| Kural | Yer |
+|---|---|
+| Biz / piyasa / kurum üçlüsü, 15 puan ayrışmada kart | 20 §6 |
+| Kalibrasyon küçültmesi | 80 §6 |
+| Senaryo işaret panosu | 20 §7 |
+| Kör nokta taraması | 20 §8 |
+| Faktör maruziyeti, gizli yoğunlaşma | 80 §7 |
+| İsimsiz "sıfırdan alır mıydık" tablosu | 70 §8 |
+| Olasılık bandı kuralları | 70 §2-ek |
+| Konferans dökümleri, tedarik zinciri izi, ön ölüm | 40 §14 |
+| Eşleşme kartı | 70 §9 |
+| Fırsat maliyeti taraması | 70 §10 |
+| Pozisyon büyüklüğü | 70 §11 |
+| Hesaplanmış makro uyum, mekanizma kontrolü, senaryo çeşitliliği | 30 §6 |
+| Sektör içi huni, darboğaz sahibi, elenenlerin takibi | 30 §7 |
