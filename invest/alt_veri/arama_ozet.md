@@ -1541,3 +1541,14 @@ ikinci derece: talkmarkets.com
 
 ## 14.12 17:20 DURUM KONTROL düzeltme $NVDA
 - DURUM-KONTROL $NVDA 10-Q: OLDU 09.12.2026 (SEC EDGAR kabul; neoteo, letsdatascience, fourweekmba, unite.ai) — kontroller 'etkin değil', yeniden düzenleme yok, Megaspeed 17 kez geçiyor. 14.12 16:07 tweeti (6b1fea23) bunu 'gelirse/netleşmeden' diye yazdı: HATA.
+
+## 14.12 21:10 KAYNAK $SNDK $MU J.P. Morgan bellek modeli (12.12 güncelleme) LTA
+- @pequityresearch (75 bin, 2132521004685791239): LTA NAND fiyatı 2028 ~-%14, LTA dışı ~-%31; LTA DRAM bit sevkiyatının %50+, NAND %40+; HBM ASP 2027 +%96, 2028 +%15.
+- @neilsethinew / @TheBigBerbowski / @SkewTrade (bağımsız): JPM 12.12 model; fiyat tepesi 1Y27; DRAM 2027 +%38 / 2028 -%10; LTA %50+ DRAM, %40+ NAND; overweight korundu. @ArthurXBT1: NAND 2027 +%24, 2028 -%23.
+- SNDK FY28 hacminin ~%70'i sözleşmede (UBS notu, 14.12 15:10 bloğu).
+- DURUM-KONTROL $MU bilanço: BEKLİYOR 17.12 (takvim + 08.12 Goldman notu).
+
+## 14.12 21:10 X-GORUS $SNDK
+- iyimser: @TheBigBerbowski (LTA düzeltmeyi yumuşatır, ayılar 2028'de %50+ düşüş bekliyor JPM daha ılımlı); @neilsethinew (marjlar 2018-19 ve 2022-23'ün çok üstünde kalır).
+- kötümser: @BullRush__ (BofA: spot %40-50 çökebilir, NAND spot zaten -%20-30); @puckrin (NAND ilk kırılan, 2028 arz fazlası).
+- en iyi: @TheBigBerbowski (LTA payını rakamla bağlıyor, ayı senaryosuyla kıyaslıyor) / sınandı: %14/%31 ve %50/%40 dört bağımsız hesapta tutarlı; SNDK %70 sözleşme UBS ile tutarlı.
