@@ -95,7 +95,8 @@
    "kurum": 14
   },
   "AVGO": {
-   "enes_paylasimi": "14.12 yorum: hiper ölçekli/lab'ların çipi içeri alması (pay/marj riski) → AVGO 1. oturumda muhakeme kartı"
+   "enes_paylasimi": "14.12 yorum: hiper ölçekli/lab'ların çipi içeri alması (pay/marj riski) → AVGO 1. oturumda muhakeme kartı · 14.12 BofA notu: düşük marjlı özel çip, satıcı finansmanı, FY28 harcama riski; FY27 AI hedefi 115→125 mr $ (9.12 bilanço) dosyalara işlenecek; iki müşteride kalıntı değer garantisi iddiası 10-K'dan doğrulanacak",
+   "oncelik": "AVGO bilanço sonrası ilk oturum: 'AI gelir hedefi 125 mr $ / marj seyreltmesi / garantiler' çelişki kartı"
   }
  },
  "izinli_liste": "yok (veri/izinli_hisseler.json yok; mevcut evren geçerli)",

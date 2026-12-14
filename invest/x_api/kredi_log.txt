@@ -645,3 +645,5 @@ arastirma claude ~1425 kredi
 2026-12-14T12:05:53.484178+03:00 ogren_topla 20 ~300 kredi
 2026-12-14T11:06:08.025741+00:00 tarama 13 tweet ~240 kredi mf20 1.5s
 2026-12-14T11:06:08.025741+00:00 BAKIYE 1672520
+2026-12-14T12:43:53.171840+00:00 portfoy_gunluk_bofa_avgo ~75 kredi
+2026-12-14T12:43:54.418858+00:00 portfoy_gunluk_avgo_marj ~105 kredi

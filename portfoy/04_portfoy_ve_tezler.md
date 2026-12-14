@@ -126,7 +126,7 @@ Uyuşan: Fed 1-2 artış tarafı, bellek/yazılım/neocloud dışarıda, platfor
 | Hisse | Tez (neden portföyde) | Tezi bozacak / yeniden tartıştıracak gelişme |
 |---|---|---|
 | AMZN | Ayıda dayanan platform; harcama kesilirse nakit akışı rahatlar; AWS +%39, birikmiş gelir 578 mr $ | AWS büyümesi %30 altına inerse; 2028 capex rehberi yükselirken serbest nakit akışı daha da derin negatife giderse |
-| AVGO | Özel çip + ağ, büyümeyi kendi nakdiyle finanse ediyor (yıllık FCF 45,3 mr $); yükseliş β 2,64 / düşüş β 1,39 | 2027 yapay zeka geliri için 115 mr $ hedefinin geri çekilmesi; özel çip müşterisi kaybı |
+| AVGO | Özel çip + ağ, büyümeyi kendi nakdiyle finanse ediyor (yıllık FCF 45,3 mr $); yükseliş β 2,64 / düşüş β 1,39 | 2027 yapay zeka geliri için 125 mr $ hedefinin (9.12'de 115'ten yükseltildi) geri çekilmesi; özel çip müşterisi kaybı |
 | COHR | InP darboğazı, kapasite 2 katı, FY27 takvim 2027 sonuna kadar siparişle dolu | İşletme nakdi 2 çeyrek daha negatif kalırsa; hisse ihracı/ATM; toplam borç >4,75 mr $ (taban 4,00, Q1 FY27 10-Q) ya da net borç/FAVÖK >2x (Ö-6, Enes 13.12); brüt marj rehberi düşerse |
 | CIEN | Optik darboğaz, birikmiş sipariş 10,9 mr $, FY27 hedefi 8,6 mr $ gelir, %46 brüt marj | Çeyrek rehberi 1,80 mr $ altı; sipariş/fatura oranında düşüş; yeni stok değer düşüklüğü |
 | VRT | Güç ve soğutma darboğazının merkezi, siparişler +%100 | Veri merkezi izin siyaseti (Texas vb.) yayılırsa; organik büyüme rehberi düşerse (sipariş verisi artık paylaşılmıyor) |
