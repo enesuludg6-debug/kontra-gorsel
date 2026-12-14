@@ -110,32 +110,43 @@ def kayitlar():
         return []
 
 
-a = sys.argv[1:]
-if not a:
-    print(__doc__); sys.exit()
-metin = sys.stdin.read()
-if a[0] == "istem":
-    print(istem(metin))
-elif a[0] == "kaydet":
-    sonuc = a[1].strip()
+def kaydet_sonuc(sonuc, metin):
+    sonuc = sonuc.strip()
     temiz = sonuc.upper().startswith("TEMIZ") and not any(re.match(rf"^\s*{e}\s*:", l) for l in sonuc.splitlines() for e in ETIKET)
     os.makedirs(os.path.dirname(KAYIT), exist_ok=True)
     with open(KAYIT, "a", encoding="utf-8") as f:
         f.write(json.dumps({"z": time.time(), "ozet": ozet(metin), "temiz": temiz, "sonuc": sonuc, "metin": metin.strip()[:1500]}, ensure_ascii=False) + "\n")
     print("denetçi kaydı", ozet(metin), "TEMIZ" if temiz else "SORUNLU")
-elif a[0] == "kontrol":
-    if os.environ.get("REGRESYON") == "1":
-        print("DENETÇİ: gerileme testi, muaf"); sys.exit(0)
-    if os.environ.get("TUR", "").upper() in HAFIF:
-        print(f"DENETÇİ: {os.environ['TUR']} şablon türü, hafif yol (rakam + kapsam kontrolü)"); sys.exit(0)
-    o = ozet(metin); son = [k for k in kayitlar() if k["ozet"] == o and time.time() - k["z"] < 3 * 3600]
-    if not son:
-        print("  DENETÇİ HATA (kural 221): bu metin bağımsız doğruluk denetçisinden geçmedi. "
-              "python3 invest/denetci.py istem < metin -> yeni Agent -> kaydet. Metin değiştiyse yeniden denetlet."); sys.exit(1)
-    k = son[-1]
-    if not k["temiz"]:
-        print("  DENETÇİ HATA (kural 221): denetçi sorun buldu, düzelt ve yeniden denetlet:")
-        for l in k["sonuc"].splitlines():
-            if any(l.strip().startswith(e) for e in ETIKET): print("   ", l.strip()[:220])
-        sys.exit(1)
-    print("DENETÇİ TAMAM"); sys.exit(0)
+    return temiz
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if not a:
+        print(__doc__); sys.exit()
+    metin = sys.stdin.read()
+    if a[0] == "istem":
+        print(istem(metin))
+    elif a[0] == "kaydet":
+        sonuc = a[1].strip()
+        temiz = sonuc.upper().startswith("TEMIZ") and not any(re.match(rf"^\s*{e}\s*:", l) for l in sonuc.splitlines() for e in ETIKET)
+        os.makedirs(os.path.dirname(KAYIT), exist_ok=True)
+        with open(KAYIT, "a", encoding="utf-8") as f:
+            f.write(json.dumps({"z": time.time(), "ozet": ozet(metin), "temiz": temiz, "sonuc": sonuc, "metin": metin.strip()[:1500]}, ensure_ascii=False) + "\n")
+        print("denetçi kaydı", ozet(metin), "TEMIZ" if temiz else "SORUNLU")
+    elif a[0] == "kontrol":
+        if os.environ.get("REGRESYON") == "1":
+            print("DENETÇİ: gerileme testi, muaf"); sys.exit(0)
+        if os.environ.get("TUR", "").upper() in HAFIF:
+            print(f"DENETÇİ: {os.environ['TUR']} şablon türü, hafif yol (rakam + kapsam kontrolü)"); sys.exit(0)
+        o = ozet(metin); son = [k for k in kayitlar() if k["ozet"] == o and time.time() - k["z"] < 3 * 3600]
+        if not son:
+            print("  DENETÇİ HATA (kural 221): bu metin bağımsız doğruluk denetçisinden geçmedi. "
+                  "python3 invest/denetci.py istem < metin -> yeni Agent -> kaydet. Metin değiştiyse yeniden denetlet."); sys.exit(1)
+        k = son[-1]
+        if not k["temiz"]:
+            print("  DENETÇİ HATA (kural 221): denetçi sorun buldu, düzelt ve yeniden denetlet:")
+            for l in k["sonuc"].splitlines():
+                if any(l.strip().startswith(e) for e in ETIKET): print("   ", l.strip()[:220])
+            sys.exit(1)
+        print("DENETÇİ TAMAM"); sys.exit(0)

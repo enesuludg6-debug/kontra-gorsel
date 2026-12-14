@@ -33,7 +33,7 @@ O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
 echo "$O" | grep -q "ÜST SINIR DOLDU" && { python3 deney.py onemli "$(echo "$O" | grep -oE 'sistem tweeti [0-9]+' | head -1 | grep -oE '[0-9]+')" "$ONEMLI" || HATA=1; }
 # 30.11 Enes 20:28: tweetler arası sabit aralık kuralı kaldırıldı (5 dk da olur 1 saat de); karar tur yöneticisinde
 # ÖN KONTROL (Enes 14.12 22:31, Claude kredisi): ONKONTROL=1 -> ajansız mekanik kurallar; kayıt/onay YAZMAZ
-[ -n "$ONKONTROL" ] && { rm -f "$T"; [ $HATA = 0 ] && echo "ÖN KONTROL TAMAM -> şimdi denetçi + kör okur, sonra tam kapı" || echo "ÖN KONTROL DUR -> önce düzelt, ajan çağırma"; exit 0; }
+[ -n "$ONKONTROL" ] && { rm -f "$T"; [ $HATA = 0 ] && echo "ÖN KONTROL TAMAM -> şimdi ikili.py istem (denetçi + kör okur TEK ajan), ikili.py kaydet, sonra tam kapı" || echo "ÖN KONTROL DUR -> önce düzelt, ajan çağırma"; exit 0; }
 [ $HATA = 0 ] && python3 buffer_kapi.py onayla < "$T" >/dev/null; [ $HATA = 0 ] && python3 tekrar_kontrol.py kaydet < "$T"; [ $HATA = 0 ] && python3 kalip_siklik.py kaydet < "$T"; rm -f "$T"; [ $HATA = 0 ] && echo "GEÇTİ" || echo "DUR"
 
 echo "$METIN_ICIN" >/dev/null
