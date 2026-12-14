@@ -19,23 +19,11 @@
    "ne": "GEX + max pain (UW), Buffer ~17:00",
    "son": "2026-12-14T17:07"
   },
-  "acilis_notu": {
-   "kural": "haftaici 18:00",
-   "sonraki": "2026-12-15T18:00",
-   "ne": "Enes'e 'ben olsam': portföy + en iyi 3-4 aday (açılış+30 dk)",
-   "son": "2026-12-14T18:06"
-  },
   "sektor": {
    "kural": "haftaici 20:00",
    "sonraki": "2026-12-15T20:00",
    "ne": "UW sektör akışı, en dikkat çekeni 1 tweet; sektor_akis.py kaydet",
    "son": "2026-12-14T21:06"
-  },
-  "kapanis_notu": {
-   "kural": "haftaici 23:00",
-   "sonraki": "2026-12-14T23:00",
-   "ne": "Enes'e 'ben olsam' (kapanış-30 dk) + açık işlerden kapanış kontrolleri",
-   "son": "2026-12-12T20:06"
   },
   "gece": {
    "kural": "gunluk 00:00",

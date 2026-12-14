@@ -1,0 +1,15 @@
+{
+ "_not": "Enes 15.12 kredi: 'ben olsam' açılış/kapanış notları portföy tarafının günlük motoruyla çakışıyordu, tweet tarafından çıkarıldı.",
+ "acilis_notu": {
+  "kural": "haftaici 18:00",
+  "sonraki": "2026-12-15T18:00",
+  "ne": "Enes'e 'ben olsam': portföy + en iyi 3-4 aday (açılış+30 dk)",
+  "son": "2026-12-14T18:06"
+ },
+ "kapanis_notu": {
+  "kural": "haftaici 23:00",
+  "sonraki": "2026-12-14T23:00",
+  "ne": "Enes'e 'ben olsam' (kapanış-30 dk) + açık işlerden kapanış kontrolleri",
+  "son": "2026-12-12T20:06"
+ }
+}
