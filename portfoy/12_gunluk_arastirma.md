@@ -6,7 +6,7 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 
 ## 1. Temel ilke: birikimli araştırma
 
-1. **Tek günde bitmez.** Makro görüş hiç bitmez, her gün güncellenir. Bir sektör en az **5 oturumda**, bir hisse en az **5 oturumda** çalışılır; konu ancak 3. bölümdeki "olgunluk" şartları dolunca "olgun" sayılır, olgunlaştıktan sonra da ayda en az 1 kez yeniden açılır.
+1. **Tek günde bitmez (Enes 14.12 ile güncellendi).** Makro görüş hiç bitmez, her gün güncellenir. Bir sektör en az **5 oturumda** çalışılır. Bir hisse **3 oturumda** çalışılır; olgunluk şartları (§3) 3. oturumda dolmazsa **4. oturuma uzatılabilir** (gerekçe defterde yazılır: hangi şart eksik). Konu ancak 3. bölümdeki olgunluk şartları dolunca olgun sayılır; olgunlaştıktan sonra ayda en az 1 kez yeniden açılır.
 2. **Defter (özet kartı, Ö-5 Enes 13.12).** Her defterin başında güncel ÖZET KARTI (görüş, güven %, açık sorular, okunan kaynak listesi, son güncelleme) tutulur; oturum önce özet kartını okur, eski girişleri yalnız gerektiğinde açar; 30 günden eski günlük girişler `arastirma/arsiv/<defter>_<ay>.md`'ye taşınır (silinmez). Okunan kaynak listesi özet kartında kalır, tekrar yasağı korunur.
    Önceki kural: Her konunun kalıcı defteri vardır: `arastirma/makro.md`, `arastirma/sektor/<sektor>.md`, `arastirma/hisse/<TICKER>.md`. Her oturum önce ilgili defteri baştan sona okur, sonra yalnız **yeni** bilgi ekler. Aynı bilgi ikinci kez yazılmaz; daha önce okunan kaynak yeniden özetlenmez (defterin "Okunan kaynaklar" listesi kontrol edilir).
 3. **Her oturumun sonunda her defterde:** "Bugün ne öğrendim (yeni)", "Önceki görüşümle fark", "Görüşüm şimdi (güven %)", "Açık sorular → yarın ilk iş". Ertesi oturum açık sorulardan başlar.
@@ -27,8 +27,8 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 - Her fikir için: kim söylüyor, dayandığı varsayım, bunu test eden veri, bizim kararımız (katılıyorum / katılmıyorum / belirsiz + gerekçe rakamla). Kalabalık ve anlatı kanıt değildir (08 §1).
 - Sonuç: `arastirma/makro.md` günlük girişi + senaryo olasılıkları (baz/boğa/ayı/kuyruk) gerekiyorsa 08 §9 ölçeğiyle güncellenir. **Makro görüş cümlesi** (3-5 cümle) her gün yeniden yazılır; değiştiyse neyin değiştirdiği yazılır.
 
-**Adım 2, iki aşamalı sektör seçimi (her gün, kısa; Enes 13.12: "yalnız makroya uygun olmak yetmez, makroya uygun sektörlerin arasından en iyilerini seçmeliyiz").**
-- **Aşama A, makro uyum filtresi:** 13 alt sektör (02) ve portföy dışı adaylar bugünkü makro görüşe göre uyum puanı (0-10) alır. Ölçütler: faiz duyarlılığı, capex döngüsüne bağımlılık, finansman ihtiyacı, makro rejimde fiyatlama gücü. Puanı ≥5 olan sektör "uyumlu" sayılır; <5 olan yalnız izlenir. 04 §1c giriş kriteri tetiklenirse bu sektör filtreden bağımsız yeniden değerlendirilir.
+**Adım 2, iki aşamalı sektör seçimi (kapsam: yalnız havuzdaki hisselerin sektörleri, §6) (her gün, kısa; Enes 13.12: "yalnız makroya uygun olmak yetmez, makroya uygun sektörlerin arasından en iyilerini seçmeliyiz").**
+- **Aşama A, makro uyum filtresi:** havuzdaki hisselerin sektörleri (§6; görev metnindeki "13 alt sektör" 14.12'den beri bu kapsamı ifade eder) bugünkü makro görüşe göre uyum puanı (0-10) alır. Ölçütler: faiz duyarlılığı, capex döngüsüne bağımlılık, finansman ihtiyacı, makro rejimde fiyatlama gücü. Puanı ≥5 olan sektör "uyumlu" sayılır; <5 olan yalnız izlenir. 04 §1c giriş kriteri tetiklenirse bu sektör filtreden bağımsız yeniden değerlendirilir.
 - **Aşama B, uyumlular arasında en iyiyi seçme (asıl sıralama):** Uyumlu sektörler sektör kalite puanıyla (/30, 02 §7B.4 yöntemi, 04 §1d tablosu) sıralanır. Kalite puanının girdileri: talep görünürlüğü (birikmiş sipariş/gelir), arz darboğazı ve fiyatlama gücü, kâr tahmini revizyon yönü (90 gün), değerleme (ileri F/K'nın tarihsel ortalamaya göre yeri), kalabalık, betaya göre göreceli güç (sepet ölçümü; 12 §12 ile aynı ilke), sektör defterinin olgun hükmü (varsa). Makro uyum puanı burada yalnız eşitlik bozucudur. Kalite puanı olmayan uyumlu sektör ilk genel ya da derin kontrolde puanlanır; o zamana kadar "puanlanmadı" diye sıranın sonunda bekler.
 - **Sonuç:** sıra ve gerekçe `arastirma/plan.json`'a yazılır (`makro_uyum` + `sektor_secimi`). Sıralama değişirse nedeni defterde. Sektör kuyruğu Aşama B sırasından beslenir (en iyi ve en az çalışılmış önce); uyumsuz sektörler kuyruğun sonunda kalır. Mesajda "sektör sıralaması ilk 5" Aşama B sırasıdır.
 
@@ -39,12 +39,11 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 4. Finansal kıyas: sektördeki bütün hisselerin büyüme, marj, nakit, borç, değerleme, beta/yakalama (02 yöntemi) tablosu; makroya göre senaryo davranışı.
 5. Hüküm: makro görüşle uyum, en iyi 3-5 hisse adayı (hisse kuyruğuna), sektör ağırlığı için öneri (yalnız 06/08 çerçevesiyle, karar kartıyla).
 
-**Adım 4, hisse derinleşme (her gün 1-2 hisse, kuyruktan).** Bir hissenin 5 oturumu:
-1. İş modeli ve son 8 çeyrek: gelir kalemleri, müşteri yoğunlaşması, marj, nakit akışı, borç ve seyrelme (10-K/10-Q, şirket sunumu).
-2. Bilanço görüşmeleri: son 2-4 görüşme dökümü (Alpha Vantage, şirket sitesi, açık döküm kaynakları); rehber, tonun değişimi, analistlerin üstüne gittiği riskler, geçiştirilen konular.
-3. Dış görüşler: hisse siteleri ve yazılar (Simply Wall St, Alpha Spread, Seeking Alpha'nın açık kısmı, Motley Fool, Morningstar özeti, Barron's/MarketWatch/Investing.com, kurum notları ve hedef fiyatları), X taraması (boğa ve ayı en güçlü 3'er görüş), açığa satıcı raporları; her iddia kendi verimizle sınanır.
-4. Rakip kıyası ve değerleme: en az 2 rakip + portföydeki ilgili hisse ile tablo; değerleme bandı (08 §7-5), senaryo bazlı beklenen getiri, beta ve yakalama.
-5. Hüküm: tez (3 varsayım), "yanıldım" kriterleri (önceden yazılır), olasılık, makroya uyum, portföydeki hisseyle "açıkça daha iyi mi" testi; öneri varsa karar kartı.
+**Adım 4, hisse derinleşme (her gün 2 hisse, kuyruktan; 3 oturum, gerekirse 4; Enes 14.12).** Eski 5 oturumun içeriği 3 oturuma toplanır, hiçbir parça çıkarılmaz:
+1. **Rakamlar ve risk:** iş modeli ve son 8 çeyrek (gelir kalemleri, müşteri yoğunlaşması, marj, nakit akışı, borç, seyrelme; 10-K/10-Q, şirket sunumu); şirkete özel takip göstergeleri (§7-4); kazancın kalitesi ve gelir yapısı (§10-1, §10-3); aşağı yön kartı (§7-10); büyümenin kalitesi (§7-11a-c); 10-K yıldan yıla farkı (§10-5).
+2. **Görüşmeler ve dış görüşler:** son 2-4 görüşme dökümü (rehber, tonun değişimi, analistlerin üstüne gittiği riskler, geçiştirilen sorular §7-11d); yönetim söz karnesi (§7-2); hisse siteleri ve yazılar, kurum notları ve hedef fiyatlar, X'te en güçlü 3 boğa ve 3 ayı görüşü, açığa satıcı raporları; piyasa konumlanması (§7-5); çapraz doğrulama (§7-3); her iddia kendi verimizle sınanır.
+3. **Kıyas, değerleme ve hüküm:** en az 2 rakip + portföydeki ilgili hisse ile tablo; değerleme bandı (08 §7-5); ters değerleme ızgarası (§7-1, §7-9); senaryo bazlı beklenen getiri; sermaye getirisi ve rekabet avantajı kanıtı (§10-2, §10-4); beta ve yakalama, göreceli güç (§12); portföye katkı (§7-6); puan kartı (§7-7); tez kartı (§7-8), ayrışan görüş ve risk/getiri (§7-12); "yanıldım" kriterleri (önceden yazılır), olasılık, "portföydeki hisseden açıkça daha iyi mi" testi; öneri varsa karar kartı.
+4. **(Gerekirse) Tamamlama:** 3. oturum sonunda eksik kalan olgunluk şartı ya da çözülmemiş kritik çelişki için. Yalnız eksik kısım çalışılır.
 
 **Adım 4-B, muhakeme (Enes 12.12 21:39; `13_muhakeme.md`, bu dosyanın üstündedir).** Makro, sektör ve her hisse için bugünün en önemli 1-3 çelişkisi 13'teki protokolden geçer (soru, anlaşmazlık türü, ayırt edici kanıt, belirleyici değişken, uzlaşıdan fark, ters sınama) ve muhakeme kartına yazılır. Kaynak sayısı muhakemenin yerini tutmaz.
 
@@ -57,13 +56,13 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 ## 3. Olgunluk şartları
 
 - **Sektör olgun:** 5 oturum tamam; en az 30 farklı kaynak; en az 3 kurum/banka görüşü; boğa ve ayı tezlerinin her biri kendi verimizle sınanmış; sektördeki bütün hisselerin kıyas tablosu var; makro uyum hükmü yazılmış.
-- **Hisse olgun:** 5 oturum tamam; en az 40 farklı kaynak; son 4 çeyrek rakamları ve en az 2 görüşme dökümü okunmuş; en az 3 kurum görüşü ve X'te en güçlü 3 boğa + 3 ayı görüşü sınanmış; en az 2 rakiple kıyas; değerleme bandı; tez, "yanıldım" kriterleri ve olasılık yazılmış.
+- **Hisse olgun:** 3 oturum (gerekirse 4) tamam; en az 40 farklı kaynak; son 4 çeyrek rakamları ve en az 2 görüşme dökümü okunmuş; en az 3 kurum görüşü ve X'te en güçlü 3 boğa + 3 ayı görüşü sınanmış; en az 2 rakiple kıyas; değerleme bandı; tez, "yanıldım" kriterleri ve olasılık yazılmış.
 - Olgun konu kuyruğun sonuna gider ve en geç 30 günde bir (ya da bilanço/büyük olayda hemen) yeniden açılır; her yeniden açılışta "önceki hükmüm hâlâ geçerli mi" sorusu önce cevaplanır.
 
 ## 4. Kuyruk ve öncelik (`arastirma/plan.json`)
 
 - **Sektör kuyruğu:** Adım 2'nin Aşama B sırası (makroya uyumlular arasında kalite puanı en yüksek) ve çalışılmamış/az çalışılmış sektör önce. Portföydeki sektörler ve 04 §1c'de giriş kriterine yaklaşan portföy dışı sektörler öne alınır.
-- **Hisse kuyruğu:** olgunlaşan sektörlerin en iyi adayları + portföy hisseleri (her portföy hissesi 60 günde en az bir kez tam 5 oturumluk yeniden çalışılır) + Enes'in eklediği hisseler. Bilançosu 10 gün içinde olan portföy hissesi öne alınır.
+- **Hisse kuyruğu:** olgunlaşan sektörlerin en iyi adayları + portföy hisseleri (her portföy hissesi 60 günde en az bir kez tam 3 oturumluk yeniden çalışılır) + Enes'in eklediği hisseler. Bilançosu 15 iş günü içinde olan havuz hissesi öne alınır (§15 bilanço hazırlığı).
 - Aynı gün 1 sektör ve 2 hisse (ikisi de tam oturum, Enes 12.12 21:26). Bir konu yarım kalırsa ertesi gün oradan sürer; sıradaki konuya atlamak yok.
 - Enes bir konu isterse kuyruğun başına girer.
 
@@ -76,7 +75,10 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 - **Verim (Ö-7, Enes 13.12):** X önce twitterapi.io; yoksa Apify rag-web-browser maxResults=2 ve dar sorgu (hesap adı/hisse simgesi). SEC verisi önce UW tabloları ve şirketin yatırımcı sayfası; sec.gov ilk denemede açılmazsa tekrar denenmez. Fiyat için yalnız günlük kapanış (get_ticker_close_prices / ohlc limit=1). Ajanla çalışılırsa dönüş ≤650 kelime, defteri ajan yazar. Asgari kaynak ve X arama sayıları değişmez.
 - Bu görev tweet atmaz, Buffer'a dokunmaz.
 
-## 6. İzinli hisse listesi (Enes 12.12.2026 21:10)
+## 6. İzinli hisse listesi (Enes 12.12.2026 21:10) · HAVUZ = hem sektör hem hisse evreni (Enes 14.12)
+
+**Kapsam kuralı (Enes 14.12):** Enes'in gönderdiği hisse havuzu hem hisse hem sektör evrenidir. Sektör araştırması (Adım 3), sektör seçimi (Adım 2) ve sektör taraması (08 §8-2) **yalnız havuzdaki hisselerin bulunduğu sektörler** için yapılır. Havuzda hissesi olmayan sektöre derin oturum açılmaz. Bu sektörler yalnız havuzdaki hisselerin rakibi, tedarikçisi ya da müşterisi olarak, o hissenin oturumunda kıyas için okunur. Havuz gelene kadar evren portföyün sektörleridir: optik, bağlantı çipleri, elektrik/soğutma, AI hesaplama, sunucu, büyük platformlar, uzay.
+
 
 Enes ara sıra (yaklaşık haftada bir) "sadece bu hisseler arasından seçim yapabilirsin" diye bir liste gönderir; bu, alabileceği hisselerin listesidir.
 1. Liste gelince `veri/izinli_hisseler.json`'a yazılır: `{"tarih": "...", "kaynak": "Enes", "hisseler": [...]}`; eski liste `veri/izinli_hisseler_arsiv.jsonl`'a taşınır. Her yeni liste eskisinin yerine geçer. Liste hangi sohbete gelirse gelsin (tweet sohbeti dahil) bu dosyaya yazılır, commit + push.
@@ -187,3 +189,34 @@ Enes için en önemli hisse özelliği: **düşüşte betasının ima ettiğinde
    - **Evre 3, coşku** (al oranı >%85, geçmiş/ileri F/K >2): bilanço aşımı bir kademe zayıf sayılır; yönetimin iyimser sözü söz karnesiyle indirimlenir; arz, verimlilik ve rakip haberlerindeki ilk halka "açık risk" yazılır.
    - Aynı mantık makroda (endeks, faiz; fon yöneticisi konumlanması) ve sektörde ("kalabalık" girdisi) uygulanır.
    - **İlk 3 ay (13.03.2027'ye kadar) yalnız etiket yazılır.** Ağırlık düzeltmesi ancak 09/10 karnesiyle sınandıktan sonra ve Enes onayıyla açılır.
+
+## 15. Bilanço dönemine hazırlık (Enes 14.12: "bilanço dönemine çok hazırlıklı girmek lazım")
+
+Her havuz hissesi için bilançodan **10 iş günü önce** hazırlık başlar ve **2 iş günü önce** biter. Hazırlık dosyası: `arastirma/bilanco/<TICKER>_<çeyrek>_hazirlik.md`. Takvim `veri/bilanco_takvimi.csv`'de tutulur (havuz hisseleri + 07 §B rakipleri; tarih, saat, kaynak). Günlük araştırma her gün takvime bakar; hazırlık penceresindeki hisse, hisse kuyruğunun başına alınır (§4).
+
+Hazırlık dosyasının zorunlu bölümleri:
+1. **Beklenti haritası:** konsensüs (gelir, EPS, brüt marj, segmentler, gelecek çeyrek rehberi), son 90 gündeki revizyon yönü (Ö-18: teyit), opsiyonların ima ettiği hareket, beklenti evresi (§14-4), son 8 bilançoda beklenti aşma ve sonraki fiyat tepkisi örüntüsü.
+2. **Kendi tahminimiz:** takip göstergeleri (§7-4) için kendi tahminimiz ve konsensüsle farkı. Dayanağı: öncü göstergeler (§14-3), rakiplerin bu çeyrek açıkladıkları, kanal verisi.
+3. **Rakiplerden pay çıkarma:** aynı çeyrekte önce açıklayan rakip, müşteri ve tedarikçilerin (07 §B) söyledikleri tek satırda: "<rakip> şunu söyledi → bizim hisse için anlamı". Örnek: COHR öncesi CIEN, LITE, Innolight; VRT öncesi ETN, GEV, Schneider; AMZN öncesi MSFT, GOOGL, META capex rehberleri.
+4. **Sektör kıyas tablosu güncel:** büyüme, marj, nakit, değerleme; sektör defterine çapraz not.
+5. **Önceden yazılmış karar ağacı:** "şu olursa tez güçlenir / zayıflar / bozulur" eşikleri rakamla (tez kartındaki 3 varsayım ve yanıldım kriterleri). Her dal için önceden yazılmış eylem: tut, izleme, kısmi yeniden analiz ya da karar kartı. Bilanço geldikten sonra eşikler esnetilmez (08 §3-1).
+6. **Görüşmede cevap aranacak sorular** (en çok 5): açık riskler, söz karnesindeki bekleyen sözler, geçiştirilen eski sorular.
+7. **Aşağı yön kartının güncel hali** (§7-10) ve fiyat bandı (§2 Adım 4-C).
+
+**Bilanço günü ve sonrası:**
+- Açıklamadan sonraki ilk oturumda rakamlar karar ağacına karşı tutulur, ön hüküm yazılır.
+- Ertesi oturumda görüşme dökümü okunur ve söz karnesi güncellenir; son hüküm ve olasılık (08 §9) verilir.
+- Bilanço sonrası en az kısmi yeniden analiz zorunludur (§11-3).
+
+**Sezon öncesi sektör hazırlığı:** Havuz sektörlerinin defterleri, sezonun ilk havuz bilançosundan 10 iş günü önce güncellenir: talep göstergeleri, öncü sepet, rakip takvimi, sektör kıyas tablosu.
+
+## 16. Büyük şirket yanlılığına karşı (Enes 14.12: "yapay zekâ araştırmalarında büyük hisseler küçüklerden hep daha iyi çıkıyor")
+
+Neden olur: büyük şirketlerde daha çok kaynak, kurum notu, döküm ve eğitim verisi vardır. Kaynak bolluğu güveni, güven de puanı şişirir. Küçük şirkette eksik veri yanlışlıkla risk ya da olumsuzluk gibi puanlanır.
+
+1. **Kanıt miktarı ≠ kanıt yönü.** Olasılık ve puan kartı yalnız kanıtın yönü ve gücünden çıkar. Kaynak azlığı ya da "doğrulanamadı" kendi başına olumsuz puan değildir; yalnız kanıt sağlamlığını düşürür (13 §8-B-6). Sonucu daha küçük pozisyon ve daha sık kontrol olur, daha düşük olasılık değil. Eksik veri, ancak bir mekanizması yazılabiliyorsa (ör. "açıklanmayan müşteri yoğunlaşması → tek müşteri kaybı riski") risk satırına girer.
+2. **Büyüklük grubuna göre kıyas.** Puan kartı (§7-7) ve sektör içi sıralamalarda her ölçü önce aynı büyüklük grubunda yüzdelik olarak da yazılır: büyük >50 mr $, orta 5-50 mr $, küçük <5 mr $. Mutlak ölçüler (marj istikrarı, nakit, borç) yanında "kendi grubunda hangi yüzdelikte" satırı zorunludur.
+3. **Kör ön puan.** Puan kartı doldurulmadan önce şirket adı ve piyasa değeri gizlenmiş rakam tablosuyla bir ön puan verilir (kod üretir: büyüme, marj, nakit/kâr, ROIC, borç, değerleme, göreceli güç). Sonra isimli puan verilir. İkisi arasında 1,5 puandan büyük fark varsa gerekçesi yazılır; gerekçe zayıfsa kör puana yaklaşılır (13 §8-B-1 çapalama kontrolünün hisse karşılığı).
+4. **Küçük şirkette birincil veri önce.** Kurum kapsaması azsa 10-Q, görüşme dökümü, kendi hesabımız ve öncü göstergeler ağırlık taşır. Az kapsama, fiyatlanmamış bilgi ihtimali olarak "ayrışan görüş" satırında değerlendirilir (§7-12; uzlaşı yoksa uzlaşı satırı "kapsama zayıf" yazılır).
+5. **Ayrı risk ölçüsü, ayrı yerde.** Küçük şirketin gerçek riskleri (likidite, finansman, tek müşteri, oynaklık) puan kartının "risk" ve "bilanço" başlıklarında ve pozisyon boyutunda bir kez sayılır; başka başlıklara yayılarak çift sayılmaz.
+6. **Karne denetimi.** Çeyreklik incelemede (08 §11) puan kartı toplamı ile piyasa değeri arasındaki ilişki ölçülür. Puan büyüklükle ilişkili ama sonraki göreceli getiriyle ilişkisizse yanlılık var demektir. Hangi başlıklarda olduğu bulunup düzeltme önerilir (Enes onayıyla).

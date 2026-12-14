@@ -258,3 +258,5 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
 - Önerilen kural/ayar: Enes izinli alan adlarına `fred.stlouisfed.org` ve `home.treasury.gov` eklerse `kod/tahvil_panosu.py` HY, CCC, reel faiz ve getiri eğrisini doğrudan CSV'den çeker. Model yalnız çıktıyı okur (Ö-14).
   - Eklenmezse sıralama şöyle: UW get_yield_curve, ardından tek WebFetch. Aynı değeri ikinci bir kaynakta aramak yasak (bir kaynak yeter, tarihi yazılır).
 - Fayda: günlük makro adımında belirgin daha az kullanım ve elle giriş hatasının bitmesi. Kalite düşmez.
+
+### 14.12 · Enes'in doğrudan kuralları (öneri değil): hisse 3(+1) oturum, havuz = sektör+hisse evreni, makro aynı, bilanço hazırlığı (12 §15), büyük şirket yanlılığı (12 §16).

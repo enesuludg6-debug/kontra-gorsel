@@ -1,0 +1,22 @@
+hisse,tur,tarih,saat,durum,kaynak
+ORCL,rakip,2026-12-14,kapanis_sonrasi,kesin,DURUM
+JBL,rakip,2026-12-16,acilis_oncesi,kesin,DURUM
+MU,rakip,2026-12-17,kapanis_sonrasi,kesin,DURUM
+META,rakip,2027-01-27,kapanis_sonrasi,kesin,DURUM
+CLS,rakip,2027-01-27,,kesin,DURUM
+COHR,havuz,2027-02-03,kapanis_sonrasi,kesin,DURUM
+SITM,havuz,2027-02-03,,kesin,DURUM
+AMZN,havuz,2027-02-04,kapanis_sonrasi,kesin,DURUM
+NVT,havuz,2027-02-05,,kesin,DURUM
+ALAB,havuz,2027-02-09,,kesin,DURUM
+VRT,havuz,2027-02-10,acilis_oncesi,kesin,DURUM
+DELL,havuz,2027-02-25,kapanis_sonrasi,kesin,DURUM
+RKLB,havuz,2027-02-25,,tahmini,RKLB defteri (Q4 bilançosu 25.02)
+CRDO,rakip,2027-03-01,,kesin,DURUM
+AVGO,havuz,2027-03-03,kapanis_sonrasi,kesin,DURUM
+CIEN,havuz,2027-03-05,acilis_oncesi,tahmini,mali Q1 genelde Mart ilk haftası; teyit edilecek
+MSFT,rakip,2027-01-27,,tahmini,teyit edilecek
+GOOGL,rakip,2027-02-02,,tahmini,teyit edilecek
+ETN,rakip,2027-02-03,,tahmini,sektör defteri (~03.02)
+LITE,rakip,2027-02-03,,tahmini,teyit edilecek
+GEV,rakip,2027-01-27,,tahmini,sektör defteri (27.01)

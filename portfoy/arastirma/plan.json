@@ -29,13 +29,7 @@
   "AI hesaplama ve özel çip",
   "Bağlantı çipleri",
   "Büyük platformlar",
-  "Savunma ve kamu güvenliği",
-  "Yarı iletken ekipman ve paketleme",
-  "Uzay",
-  "Yazılım, veri, siber",
-  "Bellek ve depolama",
-  "Sağlıkta AI",
-  "Neocloud"
+  "Uzay"
  ],
  "hisse_kuyrugu": [
   "COHR",
@@ -64,7 +58,7 @@
   "COHR": {
    "tur": "hisse",
    "oturum": 2,
-   "sonraki": "3: dış görüşler, konumlanma (§7-5), çapraz doğrulama (§7-3)",
+   "sonraki": "3/3: kıyas, değerleme ve hüküm (ters değerleme ızgarası, tez kartı, risk/getiri); şart eksikse 4. oturum",
    "defter": "arastirma/hisse/COHR.md",
    "kaynak_toplam": 50,
    "x_arama_toplam": 26,
@@ -80,7 +74,7 @@
   "RKLB": {
    "tur": "hisse",
    "oturum": 2,
-   "sonraki": "3: dış görüşler, konumlanma (§7-5), çapraz doğrulama (USAspending)",
+   "sonraki": "3/3: kıyas, değerleme ve hüküm (ters değerleme ızgarası, tez kartı, risk/getiri); şart eksikse 4. oturum",
    "defter": "arastirma/hisse/RKLB.md",
    "kaynak_toplam": 65,
    "x_arama_toplam": 25,
@@ -150,5 +144,21 @@
    "Neocloud"
   ],
   "not": "Kalite puanı 12.12 tarihli; elektrik/soğutma 18/30 ile uyumlular arasında 5. sırada ama 1/5 oturumda yarım kaldığı için kuyrukta önde sürer (12 §4). Savunma ve yarı iletken ekipman 17.12 genel ya da 27.12 derin kontrolde /30 puanlanacak."
+ },
+ "kapsam": "Enes 14.12: yalnız havuzdaki hisselerin sektörleri (havuz gelene kadar portföy sektörleri); hisse 3 oturum (gerekirse 4); bilanço hazırlığı T-10 iş günü (12 §15); büyük şirket yanlılığı kuralları (12 §16)",
+ "takvim_tahmini": {
+  "COHR,RKLB": "15.12 (3/3)",
+  "DELL,AMZN": "16-18.12",
+  "AVGO,CIEN": "19-21.12",
+  "VRT,SITM": "22-24.12",
+  "ALAB,NVT": "25-27.12",
+  "sektor_elektrik": "17.12 (5/5)",
+  "sektor_optik": "18-22.12",
+  "sektor_sunucu": "23-27.12",
+  "sektor_AI": "28.12-01.01",
+  "sektor_baglanti": "02-06.01",
+  "sektor_platform": "07-11.01",
+  "sektor_uzay": "12-16.01",
+  "bilanco_hazirligi_basla": "20.01 (ilk havuz bilançosu COHR/SITM 03.02; sektör hazırlığı da 20.01)"
  }
 }
