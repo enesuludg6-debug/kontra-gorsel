@@ -1480,3 +1480,12 @@ ikinci derece: talkmarkets.com
 - kötümser: @Bearlovesbull (10-Q: 11,4 Mr ön ödeme OCF'nin ~yarısı), @corleoneinvests (capex 100 Mr üstüne çıkarsa yapay zekâ hisseleri düşer).
 - ikinci derece: ön ödeme nakdi öne çeker -> sonraki çeyreklerde gelir yazılırken nakit gelmez; capex rehberi yükselirse NVDA/MU/AVGO gibi tedarikçilere olumlu, ORCL borcuna olumsuz.
 - sınandı: 23,1-11,4=11,7; 11,7-28,5=-16,8; 97,18/250,25-1=-%61,2.
+
+## 14.12 10:20 KAYNAK sabah olaylar + VIX
+- UW get_market_events 14.12: Musalem CNBC 13:30 UTC (16:30 TSİ). Finviz week ahead: Pazartesi Beyaz Saray Lisa Cook soruşturma toplantısı. ORCL 14.12 kapanış sonrası (UW); beklenen hareket UW %12,6, rickorford/tldr ±%14,9-15.
+- brif/sabah.py: VIX 23,25 (11.12), günlük -%11,4, haftalık +%7,3, 1 yıl %86 dilim.
+
+## 14.12 10:25 X-GORUS $ORCL
+- iyimser: @cmsinvests (capex artışına rağmen hisse yükselebilir esprisi, 806 beğeni); invezz (RPO 664 Mr dönüşüm).
+- kötümser: @Bearlovesbull (10-Q: 11,4 Mr ön ödeme OCF'nin ~yarısı); @corleoneinvests (capex 100 Mr üstü -> yapay zekâ hisseleri düşer); @fedainvest (RPO'nun ~yarısı tek müşteri, CDS yüksek — doğrulanmadı).
+- en iyi: @Bearlovesbull / sınandı: 13.12 fourweekmba 10-Q ile doğru (dünkü 20:20 bloğunun bugünkü tekrarı).
