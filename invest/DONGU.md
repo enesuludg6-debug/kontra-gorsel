@@ -356,3 +356,4 @@
 - 14.12 17:21 HIZLI 17:20 (L): HEMEN yok. Sonraki 17:35. Enes devir yöntemini sordu (DEVRAL.md mesajı verildi).
 - 14.12 17:36 HIZLI 17:35 (L): HEMEN yok. Sonraki 17:50.
 - 14.12 17:51 HIZLI 17:50 (L): HEMEN yok. Sonraki 18:20.
+- 14.12 18:10 NABIZ 18:05 (L): sonraki 19:05. HEMEN Nasdaq-100 değişikliği (ANT giriş, CRWV çıkış): ATLANDI — 11.12 Cuma duyurusu (Nasdaq bülteni), DeItaone bugün tekrar paylaştı; durum kontrolü = eski haber. SpaceX/Trump hesapları: alan dışı. RKLB zaten atıldı. oi_birikim: GOOGL 305C 2/27 +33 bin OI 24 Mn $ ama çoğu çok bacaklı ve alış tarafı zayıf -> yön belirsiz, ATLANDI (deney). acilis_notu: ATLANDI (portföy ayrı oturumda).
