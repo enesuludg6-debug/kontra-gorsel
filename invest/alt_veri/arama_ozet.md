@@ -1584,3 +1584,10 @@ ikinci derece: talkmarkets.com
 - KAPSAM 47 bin: CNN analizi toplamı | aday (belirlendi/seçildi) | Aralık 2026 | Scripps/CNN
 - Denetçi (22:20): Interior Board of Land Appeals 01.09.2026 Townsite (Boulder City NV, 88,5 acre) projesini inşaat başlamadan durdurdu, çevre incelemesi eksik (CBD, Sierra Club, Outdoor Life). Sonraki karar bulunamadı.
 - Denetçi (22:25): BLM 21.09.2026 Townsite onayını geri çekti, proje yeniden değerlendirmede (KTNV 22.09, Scripps 02.12).
+
+## 14.12 22:50 KAYNAK $ORCL bilanço beklentisi (Enes 22:36: bilanço öncesi yorumsuz beklenti tweeti)
+- Gelir beklentisi 21,30 Mr $ (FMP/Motley Fool), 21,33 Mr $ (MarketBeat/defenseworld); HBK 1,89 $ (FMP, MarketBeat), UW street_mean_est 1,885. Şirket rehberi düzeltilmiş HBK 1,85-1,93 $ (MarketBeat, spaziocrypto).
+- UW get_upcoming_earnings 14.12: implied/expected move 10,94 (fiyat 99,77 -> ~%11); son 4 bilanço ertesi gün tepkisi -%10,8, +%9,2, -%8,5, -%1,7.
+- KAPSAM 11: ORCL opsiyon zımni bilanço hareketi | tahmin (opsiyon fiyatlaması) | 14.12 bilanço | UW
+- KAPSAM 10,8: ORCL son 4 bilanço ertesi gün kapanış tepkisi | gerçekleşen | son 4 çeyrek | UW
+- DURUM-KONTROL $ORCL bilanço: BEKLİYOR 14.12 kapanış sonrası (UW report_date 2026-12-14 postmarket; MarketBeat çağrı 16:00 ET... spaziocrypto 17:00 ET)
