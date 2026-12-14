@@ -18,7 +18,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 KAYIT = os.path.join(D, "alt_veri", "denetci.jsonl")
 # Enes 14.12 21:58 "tut": veri aracından gelen şablon tweetler tam denetimden muaf (rakam_kontrol + kapsam_kontrol yine çalışır)
 HAFIF = {"BILANCO-RAKAM", "GUNUN-OLAYLARI", "BEKLENTI", "KEYLEVELS", "VADELI"}
-ETIKET = ["YANLIS", "DESTEKSIZ", "KAPSAM", "ESKI", "ETIKET", "BIRIM", "CIKARIM", "BAGLAM", "TEK-KAYNAK"]
+ETIKET = ["YANLIS", "DESTEKSIZ", "KAPSAM", "ESKI", "ETIKET", "BIRIM", "CIKARIM", "BAGLAM", "TEK-KAYNAK", "GORUS"]
 
 
 def ozet(t): return hashlib.sha256(re.sub(r"\s+", " ", t).strip().encode()).hexdigest()[:20]
@@ -83,6 +83,10 @@ BIRIM      milyon/milyar, %/puan, bp, acre/dönüm, aritmetik hata (hesapları k
 CIKARIM    sonuç cümlesi rakamlardan çıkmıyor ya da aşırı genelliyor
 BAGLAM     kalıcı bağlamla çelişiyor (aşağıda)
 TEK-KAYNAK söylenti/iddia doğrulanmış gibi yazılmış; tek ve zayıf kaynağa dayanıyor
+GORUS      (Enes 15.12) görüş/hüküm cümlesi ('Bence', 'beğendim', 'zayıf', 'X'e oynanıyor') yanlış bakış açısıyla kurulmuş:
+           metindeki ya da notlardaki rakamlarla çelişiyor; notlardaki en güçlü karşı veri (iyimser/kötümser satırları) görüşü
+           açıkça çürütüyor ama yok sayılmış; asıl belirleyici kalem atlanıp ikincil kaleme hüküm verilmiş; ya da hüküm hisse
+           tepkisinden çıkarılmış. Görüşe katılmaman yetmez: yalnız veriyle gösterilebilen hatayı yaz, doğrusunu tek cümleyle öner.
 
 KALICI BAĞLAM (doğru kabul et; değiştiğine dair güçlü kaynak bulursan BAGLAM ile belirt):
 {kalici_baglam()}
