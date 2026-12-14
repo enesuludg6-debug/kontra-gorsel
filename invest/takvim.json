@@ -326,6 +326,11 @@
    "kural": "tek",
    "sonraki": "2026-12-18T10:30",
    "ne": "TAKİP (14.12 NAND tweeti 6b1fdbfc): 'Perşembe $MU bilançosuna kadar $SNDK daha çok düşer, $MU daha dayanıklı kalır.' 14.12 açılış -> 17.12 kapanış SNDK vs MU getirisi (UW ohlc). TUTTUYSA Enes'e 'ne demiştik' taslağı (Enes onayı şart); TUTMADIYSA hiçbir şey atılmaz (Enes 12.12 kuralı), yalnız DONGU notu."
+  },
+  "orcl_cagri": {
+   "kural": "tek",
+   "sonraki": "2026-12-15T10:05",
+   "ne": "$ORCL mali 27 2Ç KONFERANS GÖRÜŞMESİ tweeti (Enes 15.12 01:00 isteği; G10/kural 40). Rakam+analiz tweeti 01:15 atıldı (Buffer 6b206a6d). Transkript: Alpha Vantage EARNINGS_CALL_TRANSCRIPT ORCL 2027Q2, bigdata_search transcript, Fool/Investing/Yahoo + en az 1 haber. Konular (01:15 tweetinde olmayan): RPO 664->638 düşüşünün yönetimce açıklaması, 42 Mr yeni altyapı sözleşmesi, capex/finansman (110 Mr ertelenmiş ödeme), FCF yolu, müşteri yoğunlaşması, GW başına gelir. En çarpıcı 2-3 kısa alıntı (birebir doğrula) + anlamı + görüş. Kapı: ONKONTROL -> ikili.py + kapi-denetci -> tam kapı. Transkript yoksa sonraki nabza bırak (sonraki'yi ilerlet), 15.12 akşamına kadar çıkmazsa bitti + DONGU notu."
   }
  }
 }
