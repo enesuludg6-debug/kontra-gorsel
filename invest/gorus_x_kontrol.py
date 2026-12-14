@@ -14,5 +14,8 @@ if not tk: print("X-GÖRÜŞ: hisse yok, muaf"); sys.exit(0)
 T = tk[0]; g = dt.datetime.now().strftime("%d.%m")
 oz = open(os.path.join(D, "alt_veri", "arama_ozet.md"), encoding="utf-8").read()
 for m in re.finditer(rf"(?ms)^## {re.escape(g)}[^\n]*(X-GORUS|UZMAN-TARAMA) \${T}\b.*?(?=^## |\Z)", oz):
-    if len(set(re.findall(r"@\w+", m.group(0)))) >= 2: print(f"X-GÖRÜŞ TAMAM (${T})"); sys.exit(0)
+    if len(set(re.findall(r"@\w+", m.group(0)))) >= 2:
+        if not re.search(r"(?mi)^- *karşı-tez:", m.group(0)):  # Enes 15.12: görüş yayından önce sınanır
+            print(f"X-GÖRÜŞ DUR (Enes 15.12 sağlama): ${T} bloğunda '- karşı-tez: <en güçlü karşı görüş + rakamı> | cevabım: <neden yine de böyle düşünüyorum, veriyle>' satırı yok."); sys.exit(1)
+        print(f"X-GÖRÜŞ TAMAM (${T})"); sys.exit(0)
 print(f"X-GÖRÜŞ DUR (177): görüş tweeti ama bugün '## {g} SS:DD X-GORUS ${T}' bloğu (iyimser/kötümser + en az 2 @hesap) yok. Önce X'i tara."); sys.exit(1)
