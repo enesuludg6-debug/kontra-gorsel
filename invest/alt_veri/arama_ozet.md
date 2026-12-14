@@ -1528,3 +1528,13 @@ ikinci derece: talkmarkets.com
 - iyimser: @traderstewie (462 bin; çift dip, %50 düşüş sonrası tepki ihtimali yüksek); BofA (yazılım ekosistemi kalıcı avantaj).
 - kötümser: @BlackwellEdge (244'ten %37 düşüş, 'son temizlik'); BofA'nın kendi riskleri (raporlama, yönetim).
 - en iyi: @DeItaone (rakamlar birden çok kaynakla tutarlı) / sınandı: 127,53 UW; 8x lookonchain+DeItaone.
+
+## 14.12 17:10 KAYNAK $RKLB Equatys 591 Mn $ (HEMEN)
+- @wallstengine, @StockSavvyShay, @aleabitoreddit, @SpaceInvestor_D (bağımsız 4 hesap): 160 uydu gövdesi, 591 Mn $, Viasat 1 Mr $ ek opsiyon; StockSavvyShay: uzay sistemleri iş yükünün ~%34'ü.
+- satnews 13.07: Equatys 2.800 uydu planı, Rocket Lab aday üretici. Kendi hesap: 160/2.800 = %5,7; kalan 2.640.
+- UW OHLC: 11.12 kapanış 55,84; 14.12 açılış öncesi 57,43 -> +%2,8.
+
+## 14.12 17:10 X-GORUS $RKLB
+- iyimser: @aleabitoreddit (Flatellite Neutron öncesi ölçekleniyor); @SpaceInvestor_D (ilk ticari takımyıldız siparişi); @mvcinvesting.
+- kötümser: sipariş tek müşteri/opsiyonlu, kalan 2.640 uydu garanti değil (kendi değerlendirme; satnews 'aday üretici').
+- en iyi: @StockSavvyShay (%34 iş yükü oranı) / sınandı: 2.800 plan satnews ile tutarlı.
