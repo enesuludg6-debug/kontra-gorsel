@@ -1615,3 +1615,4 @@ ikinci derece: talkmarkets.com
 - kötümser: @puckrin (CDS/tahvil), investinglive (analistler RPO düşüşünü soracak), @LongGameEquity (OpenAI yoğunlaşması).
 - ikinci derece: 2. yarı capex 31-36 Mr ima -> Oracle'ın çip/sunucu/ağ alım temposu ilk yarıya göre yavaşlar (kendi hesap; tedarikçi bağı kaynakta yok, tweete yazılmaz); 110 Mr ertelenmiş ödeme (müşteri ön ödemesi 40, müşteri donanımı 45, tedarikçi finansmanı 25) capex'i bilançodan dışarı taşıyor.
 - sınandı: 59,3 + (30,7..35,7) = 90..95; 6,407 vs 23,1; 11,867-11,4=0,467; RPO 664->638 = -26 Mr.
+- 8-K: net nakit capex (net cash outlay for capex) Q2 25.493, 6 ay 43.459 Mn $; yıl ~70 Mr -> 2. yarı ~26,5 Mr (kendi hesap, aynı ölçü). 1Ç bülteni 2Ç gelir rehberi %30-34 (denetçi: 20,9-21,5 Mr).
