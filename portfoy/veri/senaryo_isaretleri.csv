@@ -10,3 +10,5 @@ boga,Hiper ölçekli capex rehberi artışı,15,>=%,şirket bilançoları,27.01-
 kuyruk,CCC primi (BAMLH0A3HYC),1500,>,FRED,1381 (yanmadı),2026-12-10
 kuyruk,Fiziki Brent (EIA),120,>,EIA,~101 (yanmadı),2026-12-08
 kuyruk,10y,5.3,>,Hazine,4.88 (yanmadı),2026-12-11
+ayi,VIX/VIX3M (3 gün üst üste),1,>,Cboe,0.96 (yanmadı),2026-12-11
+kuyruk,VIX ve 25 delta skew yüzdeliği birlikte,VIX>35 ve >90,>,Cboe/UW,23.25 · skew doğrulanamadı (yanmadı),2026-12-11
