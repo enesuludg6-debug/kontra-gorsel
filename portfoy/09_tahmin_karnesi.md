@@ -15,7 +15,7 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 | 9 | 11.12.2026 | COHR'un işletme nakdi Aralık çeyreğinde pozitife döner | %50 | 03.02.2027 | | Finansman tezi |
 | 10 | 11.12.2026 | Portföy 12 ayda S&P 500'ü geçer | %60 | 11.12.2027 | | Beta 2,72, beklenti +%21 |
 | 11 | 12.12.2026 | ICE BofA HY primi 29.01.2027'de %4'ün altında | %70 | 29.01.2027 | | 10.12: %3,76; kredi tezi 55 |
-| 12 | 12.12.2026 | ORCL 14.12'de mali 2027 için ≥90 mr $ gelir tabanını korur | %75 | 15.12.2026 | | Finansman halkası testi |
+| 12 | 12.12.2026 | ORCL 14.12'de mali 2027 için ≥90 mr $ gelir tabanını korur | %75 | 15.12.2026 | DOĞRU (14.12: FY27 gelir >90 mr $ rehberi korundu; stockanalysis) | Finansman halkası testi |
 | 13 | 12.12.2026 | 10 portföy hissesinden en az 7'sinde 2027 konsensüs EPS'si 12.03.2027'de bugünden (veri/revizyon.csv) yüksek | %60 | 12.03.2027 | | Şeytanın avukatı 1'in testi |
 
 ## İsabet kayıtları
