@@ -795,3 +795,17 @@
 2026-12-14T18:35:37+00:00	tara.py	/twitter/tweet/advanced_search	0	15
 2026-12-14T18:52:54+00:00	tara.py	/twitter/tweet/advanced_search	6	90
 2026-12-14T18:52:55+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-14T19:05:51+00:00	tara.py	/twitter/tweet/advanced_search	17	255
+2026-12-14T19:05:52+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-14T19:05:55+00:00	tara.py	/twitter/tweet/advanced_search	6	90
+2026-12-14T19:05:56+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-14T19:05:57+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-14T19:05:59+00:00	ekler.py	/twitter/tweet/advanced_search	11	165
+2026-12-14T19:06:00+00:00	ekler.py	/twitter/tweet/advanced_search	20	300
+2026-12-14T19:06:02+00:00	ekler.py	/twitter/tweet/advanced_search	7	105
+2026-12-14T19:06:03+00:00	ekler.py	/twitter/user/last_tweets	20	300
+2026-12-14T19:06:04+00:00	ekler.py	/twitter/user/info	0	15
+2026-12-14T19:06:04+00:00	ogren.py	/twitter/user/last_tweets	20	300
+2026-12-14T19:06:06+00:00	ogren.py	/twitter/user/last_tweets	20	300
+2026-12-14T19:06:09+00:00	ogren.py	/twitter/user/last_tweets	20	300
+2026-12-14T19:06:19+00:00	tr_bosluk.py	/twitter/tweet/advanced_search	4	60

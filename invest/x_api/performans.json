@@ -1,8 +1,107 @@
 [
 {
+"id": "2132530531808035001",
+"tarih": "Mon Dec 14 17:37:53 +0000 2026",
+"gor": 357,
+"begeni": 3,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Mahkeme belgelerine göre Meta, yapay zekâ modellerini eğitmek amacıyla Project Vellum adlı bir proje yürüttü. Bu kapsamda şirket, fiziksel k"
+},
+{
+"id": "2132524054615605310",
+"tarih": "Mon Dec 14 17:12:09 +0000 2026",
+"gor": 409,
+"begeni": 7,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "$COHR günlük grafiğinde kısa vadeli görünüm toparlanma yönünde olsa da yükseliş henüz tam olarak teyit edilmiş değil. Fiyatın 259,44 üzerind"
+},
+{
+"id": "2132495073296216319",
+"tarih": "Mon Dec 14 15:16:59 +0000 2026",
+"gor": 1751,
+"begeni": 28,
+"yanit": 1,
+"rt": 1,
+"alinti": 0,
+"yer_imi": 3,
+"metin": "ClickHouse’un 25 milyar dolar değerleme üzerinden 500 milyon dolarlık yatırım almasıyla Nebius’un şirketteki yaklaşık %25’lik payı 6 milyar "
+},
+{
+"id": "2132477445345276154",
+"tarih": "Mon Dec 14 14:06:57 +0000 2026",
+"gor": 762,
+"begeni": 12,
+"yanit": 1,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "$RKLB, Equatys takımyıldızı için 160 uydu gövdesi üretecek. Sipariş 591 milyon dolar.\n\nEquatys, Viasat ile Abu Dabili Space42'nin ortaklığı."
+},
+{
+"id": "2132456873915715881",
+"tarih": "Mon Dec 14 12:45:12 +0000 2026",
+"gor": 6477,
+"begeni": 20,
+"yanit": 5,
+"rt": 2,
+"alinti": 0,
+"yer_imi": 11,
+"metin": "NAND spot fiyatları 7 haftada %45,8 düştü.\n\nTrendForce sözleşme fiyatlarında da ilk çeyrekte %0-5 düşüş bekliyor. İkinci çeyrekten itibaren "
+},
+{
+"id": "2132450561400127901",
+"tarih": "Mon Dec 14 12:20:07 +0000 2026",
+"gor": 1480,
+"begeni": 4,
+"yanit": 2,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "$ORCL bu gece bilanço açıklıyor, hisse zirvesinden %61 aşağıda.\n\nBence ön ödemeler hariç nakit akışı 11,7 milyarın altında kalırsa hisse düş"
+},
+{
+"id": "2132432369554424042",
+"tarih": "Mon Dec 14 11:07:50 +0000 2026",
+"gor": 970,
+"begeni": 8,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 1,
+"metin": "Morgan Stanley büyük bulut şirketlerinde borç ihtiyacının azalacağını söylüyor.\n\nBanka 2028'e kadar faaliyet nakdinin yıllık %26, yatırım ha"
+},
+{
+"id": "2132417233770914033",
+"tarih": "Mon Dec 14 10:07:41 +0000 2026",
+"gor": 685,
+"begeni": 4,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "Samsung'un HBM4E seri üretimine Mart 2027'de başlayacağı iddia ediliyor.\n\nHaberi Kore basını veriyor. Doğruysa plan yaklaşık 3 ay öne çekilm"
+},
+{
+"id": "2132402205332230616",
+"tarih": "Mon Dec 14 09:07:58 +0000 2026",
+"gor": 360,
+"begeni": 0,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "SoftBank'ın CDS'i 600 baz puanı geçti.\n\nCDS, borcun batma riskine karşı alınan sigortanın yıllık fiyatı. Yılbaşında 270 civarındaydı, 5 Aral"
+},
+{
 "id": "2132382606083723610",
 "tarih": "Mon Dec 14 07:50:05 +0000 2026",
-"gor": 259,
+"gor": 575,
 "begeni": 2,
 "yanit": 0,
 "rt": 0,
@@ -13,7 +112,7 @@
 {
 "id": "2132377687918330079",
 "tarih": "Mon Dec 14 07:30:33 +0000 2026",
-"gor": 250,
+"gor": 402,
 "begeni": 0,
 "yanit": 1,
 "rt": 0,
@@ -24,8 +123,8 @@
 {
 "id": "2132372329187406236",
 "tarih": "Mon Dec 14 07:09:15 +0000 2026",
-"gor": 298,
-"begeni": 5,
+"gor": 449,
+"begeni": 6,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -35,8 +134,8 @@
 {
 "id": "2132160973507035372",
 "tarih": "Sun Dec 13 17:09:24 +0000 2026",
-"gor": 1098,
-"begeni": 6,
+"gor": 1623,
+"begeni": 7,
 "yanit": 3,
 "rt": 0,
 "alinti": 0,
@@ -46,8 +145,8 @@
 {
 "id": "2132145004998996252",
 "tarih": "Sun Dec 13 16:05:57 +0000 2026",
-"gor": 886,
-"begeni": 11,
+"gor": 998,
+"begeni": 12,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -57,7 +156,7 @@
 {
 "id": "2132099953665134768",
 "tarih": "Sun Dec 13 13:06:56 +0000 2026",
-"gor": 1480,
+"gor": 1558,
 "begeni": 12,
 "yanit": 1,
 "rt": 1,
@@ -68,7 +167,7 @@
 {
 "id": "2132079379802943625",
 "tarih": "Sun Dec 13 11:45:10 +0000 2026",
-"gor": 761,
+"gor": 795,
 "begeni": 7,
 "yanit": 1,
 "rt": 0,
@@ -79,8 +178,8 @@
 {
 "id": "2132074307400478826",
 "tarih": "Sun Dec 13 11:25:01 +0000 2026",
-"gor": 4752,
-"begeni": 24,
+"gor": 5115,
+"begeni": 25,
 "yanit": 5,
 "rt": 0,
 "alinti": 0,
@@ -90,7 +189,7 @@
 {
 "id": "2132069912575169000",
 "tarih": "Sun Dec 13 11:07:33 +0000 2026",
-"gor": 534,
+"gor": 546,
 "begeni": 2,
 "yanit": 0,
 "rt": 0,
@@ -101,7 +200,7 @@
 {
 "id": "2132049228130025512",
 "tarih": "Sun Dec 13 09:45:22 +0000 2026",
-"gor": 4319,
+"gor": 4474,
 "begeni": 34,
 "yanit": 1,
 "rt": 2,
@@ -112,111 +211,12 @@
 {
 "id": "2131807613369139514",
 "tarih": "Sat Dec 12 17:45:16 +0000 2026",
-"gor": 2179,
+"gor": 2195,
 "begeni": 12,
 "yanit": 2,
 "rt": 1,
 "alinti": 0,
 "yer_imi": 2,
 "metin": "$BE için 7 Aralık'ta 215 doları eşik almıştım.\n\n249 milyon dolarlık blok (borsa dışında el değiştiren tek büyük paket) bu fiyattan geçmişti."
-},
-{
-"id": "2131801394986332160",
-"tarih": "Sat Dec 12 17:20:34 +0000 2026",
-"gor": 5821,
-"begeni": 23,
-"yanit": 1,
-"rt": 2,
-"alinti": 0,
-"yer_imi": 9,
-"metin": "$SNDK'da iki gün üst üste Mart vadeli call'lara 13'er milyon dolar girdi.\n\nPerşembe 105 dolarlık call'larda (hisse yükselirse kazandıran kon"
-},
-{
-"id": "2131686533275004956",
-"tarih": "Sat Dec 12 09:44:09 +0000 2026",
-"gor": 1763,
-"begeni": 10,
-"yanit": 2,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 1,
-"metin": "Nasdaq-100’te değişim (21 Aralık’tan itibaren):\n\nGirenler: • Anthropic $ANT (Fast Entry ile, ilk pure-play AI şirketi) • GM • Hilton • Kimbe"
-},
-{
-"id": "2131495705206272507",
-"tarih": "Fri Dec 11 21:05:52 +0000 2026",
-"gor": 515,
-"begeni": 2,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "https://t.co/2qy3QZ70k2"
-},
-{
-"id": "2131494826633769147",
-"tarih": "Fri Dec 11 21:02:22 +0000 2026",
-"gor": 800,
-"begeni": 5,
-"yanit": 0,
-"rt": 0,
-"alinti": 1,
-"yer_imi": 1,
-"metin": "YTD Getiri: %70,86 | Günlük Getiri: +%5,57\n\nPortföyümüzü ve tüm işlemlerimizi EU FİNANS grubumuzda paylaşıyoruz.\n\nEU FİNANS katılım: https:/"
-},
-{
-"id": "2131459264656937167",
-"tarih": "Fri Dec 11 18:41:03 +0000 2026",
-"gor": 1051,
-"begeni": 10,
-"yanit": 1,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "NVIDIA, Kongre’ye yaptığı açıklamada en yeni Vera Rubin sistemlerini bölgesel neo-cloud’lara (Nebius gibi) satmak yerine kiralayacağını ve s"
-},
-{
-"id": "2131444800066884001",
-"tarih": "Fri Dec 11 17:43:35 +0000 2026",
-"gor": 515,
-"begeni": 3,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "$META bugün +%5. Muse, AB’de 3 günde 27 ülkenin tamamında ücretsiz iPhone #1 oldu.\n\n WhatsApp + Instagram dağıtımı + gerçek görev yapan ajan"
-},
-{
-"id": "2131432569124114897",
-"tarih": "Fri Dec 11 16:54:59 +0000 2026",
-"gor": 1321,
-"begeni": 10,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "Nvidia’nın yeni satış modeliyle ilgili haber, Dell (DELL) açısından takip edilmesi gereken bir gelişme.\n\nHabere göre Nvidia, Vera Rubin mima"
-},
-{
-"id": "2131424122198446255",
-"tarih": "Fri Dec 11 16:21:25 +0000 2026",
-"gor": 611,
-"begeni": 6,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "Petrol bugün %6 düştü, Ağustos'tan beri ilk kez 77 doların altında.\n\nİran savaşında gerginliğin azalacağı umudu fiyatı aşağı çekti. 10 yıllı"
-},
-{
-"id": "2131421006862410143",
-"tarih": "Fri Dec 11 16:09:02 +0000 2026",
-"gor": 1841,
-"begeni": 12,
-"yanit": 3,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 1,
-"metin": "$NVDA 6 Ekim zirvesinden %49 aşağıda. Son 26 yılda zirveden %45'ten fazla düştüğü 8. dönem bu.\n\nÖnceki 7 dönemde, düşüş %45'i geçtikten 1 yı"
 }
 ]

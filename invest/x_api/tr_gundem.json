@@ -1,72 +1,80 @@
 {
-"zaman": "2026-12-14T09:05:47.522921+00:00",
-"tweet": 41,
+"zaman": "2026-12-14T19:06:02.252180+00:00",
+"tweet": 38,
 "tickerlar": [
 [
-"$ANT",
+"$NVDA",
+2
+],
+[
+"$META",
+1
+],
+[
+"$ORCL",
 1
 ]
 ],
 "en_iyi": [
 {
-"hesap": "TuncSatiroglu",
-"begeni": 1185,
-"gor": 57870,
-"metin": "İtibardan tasarruf edilmemiş."
-},
-{
 "hesap": "TanerGenek",
-"begeni": 771,
-"gor": 60678,
-"metin": "Piyasa profesyoneli olmak; piyasayı bilmek, dinamiklerini doğru okumak ve bizzat işlem yapabilmek demektir.\n\nBu sabah küçük bir ders verdim, tabii anlayana…\n\n13 analistin yaptığı tahmin ile benim tek "
+"begeni": 358,
+"gor": 41654,
+"metin": "İki hafta aradan sonra\nTrader’ın not defteri ✅🧿\n\n@ncminvest_tr \n@bahriyenurbalci \n\n👇🏻👇🏻👇🏻👇🏻"
 },
 {
-"hesap": "mytrmci1",
-"begeni": 560,
-"gor": 18757,
-"metin": "Fon mağduru:\n\n“20 yıldır devlet bankasında vadeli mevduatta tuttuğumuz paramızı, yine aynı bankanın çalışanının yönlendirmesiyle bu fona yatırdık. Bize riskinin olmadığı söylendi.” https://t.co/CrpIqL"
-},
-{
-"hesap": "mytrmci1",
-"begeni": 251,
-"gor": 4623,
-"metin": "Fon Mağduru: \n\n“87 gündür sosyal hayatımdan mahrumum. Evladıma bir şekilde yetmeye çalışıyorum ama psikolojik olarak da iyi değilim.\n\nGüzel bir pazar sabahında küçücük bebeğimle neden mağduriyetimin p"
-},
-{
-"hesap": "mytrmci1",
-"begeni": 126,
-"gor": 5604,
-"metin": "Fon Mağduru: \n\n“İstanbul şartlarında orta halli bir daire parası kadar para yatırmıştım. Yaklaşık yüzde 10'unu alabildim”\n\n\"Para piyasası fonlarında 1 milyon TL'ye kadar taksitli bir ödeme oldu. Hisse"
-},
-{
-"hesap": "ibrahim___ethem",
-"begeni": 84,
-"gor": 12589,
-"metin": "🟢Viop 30’un 09:25 eşleşmesi, +%0,84 oldu. https://t.co/p5UTooKWXa"
-},
-{
-"hesap": "ilkerkulaksiz",
-"begeni": 53,
-"gor": 8768,
-"metin": "Altın yeni haftaya neden satışla başladı? Kısa anlatayım.\n\nOns altın anlık 3.710 dolar civarında. Gün başına göre yaklaşık %0,5 aşağıda. Gram altın 6.100 TL civarında, yaklaşık %0,4 aşağıda. Gümüş 43,"
-},
-{
-"hesap": "ibrahim___ethem",
-"begeni": 52,
-"gor": 11902,
-"metin": "🚨Devlet Denetleme Kurulu'nun (DDK) yatırım fonu soruşturmasına ilişkin yürüttüğü inceleme sürecinde ön raporun tamamlandığı ve nihai ana raporun tamamlanma aşamasına gelindiği öğrenildi. DDK Raporunun"
-},
-{
-"hesap": "BloombergHT",
-"begeni": 44,
-"gor": 29978,
-"metin": "Abdullah Kiğılı hayatını kaybetti https://t.co/9TwvqHUVhF"
+"hesap": "ekonomikocu",
+"begeni": 161,
+"gor": 13355,
+"metin": "2026 yılında 2 kez görüşüp anlaşmamışlar mıydı ?\n\nBiz mi yanlış hatırlıyoruz ?"
 },
 {
 "hesap": "AkannBerkant",
-"begeni": 41,
-"gor": 2939,
-"metin": "Bugün borsaya ilk kez giriyor olsaydım Nasdaq alır mıydım?\n\nEvet. Bugün alırdım. Ama gözüm saatte olurdu.\n\nHaftalardır aynı şeyi söylüyorum: Bu düşen trend çizgisi kırılmadan almam. Bu sabah o çizgiye"
+"begeni": 60,
+"gor": 5301,
+"metin": "Bu piyasada Livermore bile zorlanırdı\nNasdaq bugün %1,8 artıdan kırmızıya döndü. Akıl alır gibi değil. Fakat işin öbür tarafında baktığımızda 23 saatlik işlemlerle çok alakası olduğunu görüyoruz. \n\n23"
+},
+{
+"hesap": "takastanborsa",
+"begeni": 57,
+"gor": 3405,
+"metin": "Yıllardır uyuyan, Eylül'den bu yana ise 2 kurum tarafından adeta kurutulan bir GYO tahtası... 🔍📊\n\n• Son ayda tek kurum üzerinden yüklü mal çekimi devam etti.\n• Özellikle 6,30 – 7,30 TL bandında dolaşı"
+},
+{
+"hesap": "ilkerkulaksiz",
+"begeni": 49,
+"gor": 7381,
+"metin": "Altın anlık 3.686 dolarda, %1,5 ekside. Gümüş 42,05 ile %2,9, bakır libresi 5,32 dolar ile %1,3 geride. Üçü de art arda üçüncü seansta eksi.\n\nSebep belli. Dolar. Dolar endeksi %0,4 artıp 105,9'a çıktı"
+},
+{
+"hesap": "ProKayaFinance",
+"begeni": 48,
+"gor": 6325,
+"metin": "$NVDA | Nvidia hakkında aslında pek bir şey ⁠⁠⁠demedim. Jensen'ın özel hayatınd⁠aki hataları tabii ki hoş değild⁠i, böyle büyük bir şirketin CEO'⁠sunun daha dikkatli olup en azın⁠⁠dan yatırımcılarını "
+},
+{
+"hesap": "korkmazali08",
+"begeni": 46,
+"gor": 3586,
+"metin": "Trump: Tüm dünyayı düzelteceğiz.\n\nBozup bozup düzeltin güzel hikaye  https://t.co/hvy2dQ1HAq"
+},
+{
+"hesap": "korkmazali08",
+"begeni": 39,
+"gor": 4519,
+"metin": "G20 den bir kesit :) \n\nBaşkan Trump en yakın iki arkadaşıyla 😀 https://t.co/0PkAw8VBzl"
+},
+{
+"hesap": "tunakaya_yk",
+"begeni": 31,
+"gor": 10739,
+"metin": "ALTINDA YENİ TEHLİKE! Piyasalarda fırtına öncesi sessizlik yaşanıyor. 🚨📉\n\nBu haftanın kritik yol haritasını yayında masaya yatırdık:\n🟡 Ons Altın'da 3.500$ ana desteği ve baskı unsurları\n🏦 İngiltere, E"
+},
+{
+"hesap": "gokhanbilik1",
+"begeni": 29,
+"gor": 5668,
+"metin": "Abdullah Bey’e rahmet, \nailesi, sevenleri, çalışanları \nve Fenerbahçe camiasına başsağlığı, sabır dilerim."
 }
 ]
 }

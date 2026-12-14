@@ -1573,3 +1573,6 @@ ikinci derece: talkmarkets.com
 - JPM 12.12 (Zhitong/stockstar): NAND ASP 2027 +%24, 2028 ~-%23; LTA NAND bitlerinin %40+.
 - SanDisk (Benzinga, 5 NBM): FY27 bitlerinin 1/3'ünden fazlası sözleşmede, %50'yi geçebilir. CFO Visoso UBS 02.12 (tikr): taban fiyatlar ~%80 brüt marj.
 - NOT: 15:10 bloğundaki 'SNDK FY28 %70 sözleşmede (UBS)' tek X kaynağı, şirket açıklamasıyla doğrulanmadı; yanıtta kullanılmadı.
+
+## 14.12 22:08 DURUM KONTROL $GOOGL Gemini Tasks (HEMEN)
+- DURUM-KONTROL $GOOGL Gemini ajanı (Tasks, eski adı Spark) ücretsiz: OLDU 17.11.2026 (6 ülke; 9to5google, androidcentral, digitaltrends), ardından Aralık'ta 190 ülke (androidheadlines). Bugünkü X 'launches' paylaşımı yeni haber değil -> ATLANDI. TR: KALABALIK (FxKNews dahil 4+).

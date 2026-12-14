@@ -186,9 +186,9 @@
   },
   "iv_sira": {
    "kural": "haftalik 0 21:30",
-   "sonraki": "2026-12-14T21:30",
+   "sonraki": "2026-12-21T21:30",
    "ne": "U6 Oynaklık sıralaması: takip evreninde IV rank en uç hisseler.",
-   "son": "2026-12-07T23:06"
+   "son": "2026-12-14T22:06"
   },
   "tahmin_piyasasi": {
    "kural": "haftalik 2 20:30",
@@ -209,9 +209,9 @@
   },
   "aksam_besli": {
    "kural": "haftaici 22:15",
-   "sonraki": "2026-12-14T22:15",
+   "sonraki": "2026-12-15T22:15",
    "ne": "DENEY 10-12 + G (Enes 09.12): 22:00 sonrası pencere dışı; yalnız zamana duyarlı ve güçlüyse at, değilse ATLANDI (deney). | T1 Akşam beşlisi (gunluk-isler 5.20): günün en önemli 5 olayı tek tweet, her olay tek satır, sabit kart.",
-   "son": "2026-12-12T20:06"
+   "son": "2026-12-14T22:06"
   },
   "dusus_kontrol": {
    "kural": "haftaici 23:00",
