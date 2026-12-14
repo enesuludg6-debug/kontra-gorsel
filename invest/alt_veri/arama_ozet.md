@@ -1576,3 +1576,11 @@ ikinci derece: talkmarkets.com
 
 ## 14.12 22:08 DURUM KONTROL $GOOGL Gemini Tasks (HEMEN)
 - DURUM-KONTROL $GOOGL Gemini ajanı (Tasks, eski adı Spark) ücretsiz: OLDU 17.11.2026 (6 ülke; 9to5google, androidcentral, digitaltrends), ardından Aralık'ta 190 ülke (androidheadlines). Bugünkü X 'launches' paylaşımı yeni haber değil -> ATLANDI. TR: KALABALIK (FxKNews dahil 4+).
+
+## 14.12 22:15 KAYNAK federal arazi (denetçi düzeltmesi sonrası)
+- Scripps (CNN analizi): 47.000+ acre 'potansiyel veri merkezi için belirlendi ya da seçildi' — açılan/kiralanan miktar değil, resmi tek liste yok.
+- Semafor (unusual_whales 'per Semafor' + @wallstengine): OpenAI Eastland County TX 3.500 acre çiftlik, en az 2 x 4 Mr $ veri merkezi planı.
+- AP/Hawaii Tribune, Scripps (denetçi): Nevada'da federal arazideki ilk veri merkezi projesine iki çevre grubu itiraz etti.
+- KAPSAM 47 bin: CNN analizi toplamı | aday (belirlendi/seçildi) | Aralık 2026 | Scripps/CNN
+- Denetçi (22:20): Interior Board of Land Appeals 01.09.2026 Townsite (Boulder City NV, 88,5 acre) projesini inşaat başlamadan durdurdu, çevre incelemesi eksik (CBD, Sierra Club, Outdoor Life). Sonraki karar bulunamadı.
+- Denetçi (22:25): BLM 21.09.2026 Townsite onayını geri çekti, proje yeniden değerlendirmede (KTNV 22.09, Scripps 02.12).
