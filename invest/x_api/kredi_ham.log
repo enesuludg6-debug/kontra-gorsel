@@ -653,7 +653,6 @@
 2026-12-14T04:46:05+00:00	xara.py	/twitter/tweet/advanced_search	6	90
 2026-12-14T04:46:06+00:00	xara.py	/twitter/tweet/advanced_search	3	45
 2026-12-14T04:46:06+00:00	xara.py	/twitter/tweet/advanced_search	8	120
-2026-12-14T04:46:06+00:00	xara.py	/twitter/tweet/advanced_search	3	45
 2026-12-14T04:46:11+00:00	xara.py	/twitter/tweet/advanced_search	3	45
 2026-12-14T04:46:11+00:00	xara.py	/twitter/tweets	4	60
 2026-12-14T04:46:14+00:00	xara.py	/twitter/tweet/advanced_search	1	15
@@ -671,10 +670,6 @@
 2026-12-14T04:49:22+00:00	xara.py	/twitter/tweet/replies	5	75
 2026-12-14T04:49:28+00:00	xara.py	/twitter/tweet/replies	8	120
 2026-12-14T04:52:19+00:00	xara.py	/twitter/tweet/advanced_search	20	300
-2026-12-14T04:52:20+00:00	xara.py	/twitter/tweet/advanced_search	20	300
-2026-12-14T04:52:20+00:00	xara.py	/twitter/tweet/advanced_search	20	300
-2026-12-14T04:52:20+00:00	xara.py	/twitter/tweet/advanced_search	20	300
-2026-12-14T04:52:20+00:00	xara.py	/twitter/tweet/advanced_search	20	300
 2026-12-14T04:52:20+00:00	xara.py	/twitter/tweet/advanced_search	20	300
 2026-12-14T04:52:21+00:00	xara.py	/twitter/tweet/advanced_search	20	300
 2026-12-14T04:52:22+00:00	xara.py	/twitter/tweet/advanced_search	3	45
@@ -727,3 +722,4 @@
 2026-12-14T12:52:29+00:00	xara.py	/twitter/tweet/advanced_search	2	30
 2026-12-14T12:52:35+00:00	xara.py	/twitter/tweets	5	75
 2026-12-14T12:59:13+00:00	xara.py	/twitter/tweet/advanced_search	18	270
+2026-12-14T13:01:01+00:00	-c	/twitter/tweet/replies	2	30
