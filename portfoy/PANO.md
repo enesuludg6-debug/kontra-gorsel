@@ -1,4 +1,4 @@
-# PANO (OTOMATİK · 14.12.2026 14:12 · kod/pano.py; elle düzenlenmez)
+# PANO (OTOMATİK · 14.12.2026 14:14 · kod/pano.py; elle düzenlenmez)
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
