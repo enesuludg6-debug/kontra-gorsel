@@ -109,3 +109,4 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
 - 15.12 01:22 · Enes: nakit %31'e indi, ek alımlarla ağırlıkları bu hale kendisi getirdi (islem_gunlugu TOPLU satırı).
 - ~01:30 (15.12) · ENES: 'Oracle açıkladı, zamanlayıcı var mı?' → var (Portföy: rakip bilanço ORCL 10:35, motor 07:43). İlk okuma DURUM'a yazıldı; tahmin 12 DOĞRU işlendi. Tam işleme ve tez olasılıkları görevde.
 - ~01:45 (15.12) · ENES: 'bir şey yazmayacağım, işlerin hepsini yap; kredi bittiği için durursan kredi gelince otomatik yap' → 10 §8 kesinti ve telafi kuralı, kod/telafi.py, veri/yarim_isler.csv. Tekrarlayan 'Portföy: telafi nöbetçisi' görevi auto mode tarafından engellendi; Enes onayı istendi. O kurulana kadar telafi kontrolü her portföy görevinin başında çalışır (10 §8-2).
+- ~01:50 (15.12) · ENES 'evet' → 'Portföy: telafi nöbetçisi' kuruldu (trig_0111cMxFpgowbS7w3AZTPsg8; 08:19-22:19 TSİ iki saatte bir; otomatik onay).
