@@ -4,6 +4,7 @@ X taramasında çıkan şeyler portföyü ilgilendiriyorsa ona iletilecek; o tam
 
 Tweet tarafı yalnız HAM bilgi iletir: ne, kim, kaynak, bağlantı. Yorum, öneri, 'ben olsam' YOK.
 Kutu: portfoy/gelen/tweet_tarafi.jsonl  (aynı ref ikinci kez yazılmaz)
+ÜST SINIR: günde X-TARAMA 5, TWEET 3, TWEET-ARASTIRMA 4 (en önemliler önce: portföy hissesi > rakamlı/yüksek puan > çoklu sinyal).
 İlgili hisseler: portfoy/veri/ilgili_tickerlar.json (portföy + 07 izleme listesi B rakip/emsal; portföy tarafı günceller)
 
 OTOMATİK:
@@ -38,8 +39,30 @@ def mevcut_refler():
         return set()
 
 
+# ÜST SINIR (Enes 15.12 02:40: 'en önemlileri at, krediyi az yiyecek sınırda tut'; en düşük paket, haftalık limit 3 gün yetmedi)
+GUNLUK = {"X-TARAMA": 5, "TWEET": 3, "TWEET-ARASTIRMA": 4}
+
+
+def bugun_sayi(tur):
+    g = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).strftime("%Y-%m-%d")
+    try:
+        return sum(1 for l in open(KUTU, encoding="utf-8") if l.strip() and json.loads(l).get("tur") == tur and json.loads(l).get("z", "").startswith(g))
+    except FileNotFoundError:
+        return 0
+
+
+def portfoy():
+    try: return {t.upper() for t in json.load(open(LISTE, encoding="utf-8")).get("portfoy", [])}
+    except Exception: return set()
+
+
 def yaz(kayitlar):
     if not kayitlar: return 0
+    kayitlar = [k for k in kayitlar if k["ref"] not in mevcut_refler()]
+    tur = kayitlar[0]["tur"] if kayitlar else ""
+    kalan = GUNLUK.get(tur, 3) - bugun_sayi(tur)
+    if kalan <= 0: return 0
+    kayitlar = kayitlar[:kalan]
     os.makedirs(os.path.dirname(KUTU), exist_ok=True)
     var = mevcut_refler(); n = 0
     with open(KUTU, "a", encoding="utf-8") as f:
@@ -59,12 +82,18 @@ def tara():
         T = json.load(open(os.path.join(D, "x_api", "tarama_son.json"), encoding="utf-8"))
     except Exception:
         return 0
-    K = []
+    K = []; P = portfoy()
     for r in T:
         tk = sorted({t.lstrip("$").upper() for t in r.get("tik", [])} & ilgili())
         if not tk: continue
+        # YALNIZ ÖNEMLİ: portföy hissesi ve rakamlı ya da puanı yüksek; rakip/emsal hissede yalnız rakamlı + puan >= 12 ya da 3+ hesap aynı anda
+        if r.get("metin", "").startswith("[ATILDI]"): continue
+        pf = bool(set(tk) & P); pu = r.get("puan", 0)
+        if not ((pf and (r.get("rakam") or pu >= 10)) or (r.get("rakam") and pu >= 12) or r.get("coklu", 0) >= 3): continue
+        r["_o"] = (2 if pf else 0) + pu / 10 + r.get("coklu", 0)
         K.append({"tur": "X-TARAMA", "tik": tk, "bilgi": r.get("metin", "")[:600], "kim": "@" + r.get("hesap", ""),
-                  "kaynak": f"https://x.com/{r.get('hesap', '')}/status/{r.get('id', '')}", "ref": "x:" + str(r.get("id", ""))})
+                  "kaynak": f"https://x.com/{r.get('hesap', '')}/status/{r.get('id', '')}", "ref": "x:" + str(r.get("id", "")), "_o": r["_o"]})
+    K.sort(key=lambda k: -k.pop("_o"))
     return yaz(K)
 
 

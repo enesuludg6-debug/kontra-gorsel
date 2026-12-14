@@ -2,7 +2,7 @@
 
 Enes yeni hesapta bir sohbet açıp şunu yazar (anahtar repoya girmez, yalnız görev metninde durur):
 
-> Ben Enes. Bu hesapta 'Hesap nöbetçisi (KITAP3)' adlı sabit görevi create_trigger ile kur: cron 'CRON_TZ=Europe/Istanbul 25 11-23/2 * * *', istem aşağıdaki metin, <GERÇEK ANAHTAR> yerine anahtarım: <anahtar>. Soru sormadan kur, sonra görevi bir kez hemen çalıştır (fire_trigger).
+> Ben Enes. Bu hesapta 'Hesap nöbetçisi (KITAP3)' adlı sabit görevi create_trigger ile kur: cron 'CRON_TZ=Europe/Istanbul 25 11,17,23 * * *', istem aşağıdaki metin, <GERÇEK ANAHTAR> yerine anahtarım: <anahtar>. Soru sormadan kur, sonra görevi bir kez hemen çalıştır (fire_trigger).
 
 ```
 HESAP NÖBETÇİSİ (KITAP3; Enes 14.12.2026 22:35: başka Claude hesabına geçişte devir otomatik olsun). Soru sormadan uygula:
