@@ -366,3 +366,4 @@
 - 14.12 20:36 HIZLI 20:35 (M): HEMEN yok (HIMS/GLD-BTC alan dışı ya da görüş). Sonraki 20:50.
 - 14.12 20:51 HIZLI 20:50 (M): HEMEN yok (BMY biyotek alan dışı; META kitap tarama Politico adayı -> 21:05 nabız değerlendirir). Sonraki 21:20.
 - 14.12 21:25 NABIZ 21:05 (M): sonraki 22:05. İlk M nabzı. Devir boşluğunda kaçan 18:30-20:30 takvim işleri (yönlendirme taslağı, balina, Kongre, viral_4, MPWR/NBIS bahis, sektör, uzun yazı, yarın önizleme) saati geçtiği için yalnız bitti. JPM bellek LTA -> $SNDK/$MU görüşü (X-GORUS yazıldı): kör okur 3 turda geçmedi (1. tur 2 AI + GORUS-AI, 3. tur açılış cümlesi AI), kapı uzunluk/ses DUR -> ATLANDI. seri_kavram, viral_benzer_2: ATLANDI (deney; süre JPM konusuna gitti). Bugün 0 tweet (M).
+- 14.12 21:21 HIZLI 21:20 (M): HEMEN yok (Mar-a-Lago listesi rakamsız/eski, GOOGL Gemini ajanı rakamsız). Sonraki 21:35.
