@@ -36,6 +36,7 @@ Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nak
 - Rakip bilanço görevleri kuruldu: ORCL 15.12 10:35, MU+JBL 18.12 10:35 (send_later, bu portföy oturumuna)
 - X okuma anahtarı 13.12'de geldi ve bu oturumda çalıştı (xapi test: success); bulut oturumları her çalıştırmada yeni kapta açıldığından sonraki görevlerde ~/.gizli yoksa ortam değişkeni TWITTERAPI_KEY gerekir. Eski not: X okuma anahtarı bu hesapta yok (~/.gizli/twitterapi_key; twitterapi.io erişilebilir, anahtar istiyor): 12.12 X taraması tweet tarafının aynı günkü tarama önbelleği + Apify (2 profil) + web ile yapıldı; Enes'ten anahtar istendi
 - OpenAI'ın 750 mr $ taahhüdü ↔ 50 mr $ gelir hızı: ORCL 14.12'de RPO içindeki OpenAI payı ve finansman; AVGO'nun OpenAI özel çip hattı için 03.03'te sorulacak
+- Aday (14.12, Enes'e soruldu, cevap bekliyor): PENG (sunucu; β ~4,1, yükselişte 1,45 / düşüşte 0,88 yakalama/β, göreceli güç 70; temel analiz yok). Havuz gelince havuzda değilse aday olamaz (12 §6). Enes'ten havuz listesi bekleniyor.
 - Aday (Aşama 3 yapılmadan öneri yok): GOOGL (52 hafta dibi, Gemini pay alıyor, TPU üzerinden AVGO'ya da olumlu)
 - Kredi: HY primi FRED 10.12 %3,76 (22.11 %3,52; 2 haftada +24 bp, tetik %4); CRWV tahvili ~%18-19 (tetik %20)
 

@@ -17,7 +17,7 @@ Eksik olanları TEK MESAJDA, adım adım ve telefondan yapılabilir şekilde Ene
 | 10 | Portföy sistemi (kural 203) | `portfoy/README.md` okundu mu; `list_triggers`'ta "Portföy: genel kontrol", "Portföy: X taraması" ve bekleyen "Portföy:" görevleri var mı | Ben kurarım (devir.py hazirla listesinde gelir; portfoy/gorevler.md), aynı adlı varsa kurmam |
 
 Notlar:
-- İZİNLİ ALAN ADLARI HESABA ÖZELDİR (Enes 04.12 15:49): yeni Claude hesabına geçince api.twitterapi.io, pbs.twimg.com, query1.finance.yahoo.com, raw.githubusercontent.com tek tek test edilir; erişilemeyenlerin HEPSİ Enes'e tek mesajda, liste halinde istenir.
+- İZİNLİ ALAN ADLARI HESABA ÖZELDİR (Enes 04.12 15:49): yeni Claude hesabına geçince api.twitterapi.io, pbs.twimg.com, query1.finance.yahoo.com, raw.githubusercontent.com tek tek test edilir (portföy için ayrıca fred.stlouisfed.org ve home.treasury.gov, Enes 14.12); erişilemeyenlerin HEPSİ Enes'e tek mesajda, liste halinde istenir.
 - Bağlayıcılar (Buffer, Unusual Whales, Apify, Alpha Vantage, GitHub) Claude HESABINA bağlıdır: yeni hesapta hepsi yeniden bağlanır. Aynı hesapta yeni sohbette genelde zaten bağlıdır.
 - twitterapi.io kredisi twitterapi.io hesabında durur (Claude hesabından bağımsız), yalnız anahtar + alan adı izni her Claude hesabında tekrar gerekir.
 - Hesap devri sırası: bu kontrol -> eksikleri Enes'e tek mesaj -> AKTIF_HESAP güncelle (devir.py hazirla <YENI> --kilit) -> görevleri kur -> devir.py dogrula.

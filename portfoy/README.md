@@ -10,6 +10,18 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
 2. Önce `DURUM.md` (tek sayfa güncel durum) ve her kararda `13_muhakeme.md`. Ayrıntı gerekirse sırayla: bu README → `04_portfoy_ve_tezler.md` → `05_karar_gunlugu.md` (son 20 kayıt) → `06_guncelleme_protokolu.md` → `08_karar_kurallari.md`.
 3. Ayrıntı gerekirse: `01_asama1_makro.md` (kurum matrisi, Fed, enflasyon, AI finansmanı, senaryolar), `02_asama2_sektor.md` (13 alt sektör, sepet ölçümleri, ağırlık yöntemi), `03_hisse_karnesi.md` (34 hissenin uygunluk puanı, 19 hissenin bileşik karnesi).
 4. Enes'e cevap vermeden önce son kayıttan bu yana olan gelişmeleri (veri, Fed, bilanço, haber) kontrol et.
+5. **Devir kontrol listesi (Enes 14.12; yeni hesap ya da sohbette eksiksiz):**
+   - **Durum ve kural:** `python3 portfoy/kod/ic_baglam.py` çalıştırılır (pozisyonlar, tezler, açık kararlar, bant, göreceli güç, yaklaşan bilanço soruları, bekleyen kararlar). Kural dosyaları 12, 13 ve 08 okunur.
+   - **Yarım işler:** `arastirma/plan.json` (sektör ve hisse kuyrukları, her konunun oturum sayısı, sonraki oturumun konusu, takvim). Her defterin ÖZET KARTI ve "açık sorular → yarın" listesi oturumun başlangıç noktasıdır: `arastirma/makro.md`, `arastirma/sektor/*.md`, `arastirma/hisse/*.md`.
+   - **Bilanço:** `veri/bilanco_takvimi.csv`, `veri/bilanco_sorulari.csv` (açık sorular), `veri/bekleyen_kararlar.csv`, `arastirma/bilanco/` (hazırlık dosyaları).
+   - **Muhakeme ve öğrenme:** `arastirma/muhakeme/` (kartlar), `09_tahmin_karnesi.md` (vadesi gelenler), `veri/muhakeme_hatalari.csv`, `veri/kural_onerileri.md` (bekleyen öneriler), `veri/enes_paylasimlari.csv` (işlenmeyi bekleyen paylaşımlar).
+   - **Hesaba özel ayarlar (depoda olmaz, her hesapta yeniden):**
+     - izinli alan adları: `api.twitterapi.io`, `fred.stlouisfed.org`, `home.treasury.gov` (+ invest/YENI_HESAP_KURULUM.md listesi);
+     - twitterapi.io anahtarı `~/.gizli/twitterapi_key` (depoya yazılmaz);
+     - bağlayıcılar: Unusual Whales, Alpha Vantage, Apify;
+     - zamanlanmış "Portföy:" görevleri (`invest/alt_veri/zamanli_isler.json`, devir.py hazirla).
+     - Eksik olan her şey Enes'e tek mesajda sorulur.
+   - **Sohbette kalan bilgi:** bir sohbette verilen her karar, tercih ve açık soru aynı gün dosyaya yazılır. Sohbet geçmişi yeni hesaba taşınmaz; dosyada olmayan bilgi kaybolur.
 
 ## Dosyalar
 
