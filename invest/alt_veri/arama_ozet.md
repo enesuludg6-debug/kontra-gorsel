@@ -1552,3 +1552,14 @@ ikinci derece: talkmarkets.com
 - iyimser: @TheBigBerbowski (LTA düzeltmeyi yumuşatır, ayılar 2028'de %50+ düşüş bekliyor JPM daha ılımlı); @neilsethinew (marjlar 2018-19 ve 2022-23'ün çok üstünde kalır).
 - kötümser: @BullRush__ (BofA: spot %40-50 çökebilir, NAND spot zaten -%20-30); @puckrin (NAND ilk kırılan, 2028 arz fazlası).
 - en iyi: @TheBigBerbowski (LTA payını rakamla bağlıyor, ayı senaryosuyla kıyaslıyor) / sınandı: %14/%31 ve %50/%40 dört bağımsız hesapta tutarlı; SNDK %70 sözleşme UBS ile tutarlı.
+
+## 14.12 21:30 KAYNAK Federal arazi YZ veri merkezi (Enes 21:21 'bul at')
+- @unusual_whales (2132535339587883015, CNN): 47.000+ acre federal arazi belirlendi/seçildi; askeri üs parçaları, yaban hayatı alanları, eski nükleer silah tesisleri. @matthew_sigel: CNN, ayrıntı az.
+- WebSearch: Scripps/E.W. Scripps istasyonları (CNN analizi 47.000+ acre; İçişleri Bakanlığı arazisi kiralama); Data Center Watch (hawaiitribune 30.07.2026): 2026 1Ç en az 75 proje, 130 Mr $, yerel muhalefetle gecikti/durdu; notus: Ohio'da federal arazide 10 GW veri merkezi + gaz santrali.
+- @wallstengine: OpenAI Texas Eastland 3.500 acre özel çiftlik, 2 x 4 Mr $+ veri merkezi, 10 yıl emlak vergisi muafiyeti oylaması.
+- Kendi hesap: 47.000 acre x 4.047 m² = ~190 km²; 47.000 / 3.500 = ~13 OpenAI Texas arazisi.
+
+## 14.12 21:30 X-GORUS federal arazi veri merkezi
+- iyimser: @unusual_whales / @matthew_sigel (arazi + izin hızı, federal arazide yerel engel yok).
+- kötümser: @_pblanknews (elektrik, su, fatura kavgası; kasabaya iş az); @JamesMelville (doğal alan karşıtlığı); Center for Biological Diversity (Scripps).
+- en iyi: @_pblanknews (asıl kavganın elektrik ve fatura olduğunu gösteriyor) / sınandı: Ohio 10 GW projesi kendi gaz santraliyle geliyor (notus); 75 proje/130 Mr $ Data Center Watch.
