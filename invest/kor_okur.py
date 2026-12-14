@@ -16,7 +16,7 @@ import hashlib, json, os, re, sys, time
 
 D = os.path.dirname(os.path.abspath(__file__))
 KAYIT = os.path.join(D, "alt_veri", "kor_okur.jsonl")
-MUAF = {"BILANCO-RAKAM", "GUNUN-OLAYLARI"}
+MUAF = {"BILANCO-RAKAM", "GUNUN-OLAYLARI", "BEKLENTI"}  # BEKLENTI: Enes 14.12 22:36 + 22:39 onay: bilanço öncesi yorumsuz beklenti şablonu
 VERI_TURLERI = {"BEKLENTI", "BILANCO-RAKAM", "GUNUN-OLAYLARI", "VADELI", "KEYLEVELS"}  # Enes 09.12 18:15: YARIM yalnız yorumda
 
 
