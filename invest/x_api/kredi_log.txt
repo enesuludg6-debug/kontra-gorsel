@@ -647,3 +647,10 @@ arastirma claude ~1425 kredi
 2026-12-14T11:06:08.025741+00:00 BAKIYE 1672520
 2026-12-14T12:43:53.171840+00:00 portfoy_gunluk_bofa_avgo ~75 kredi
 2026-12-14T12:43:54.418858+00:00 portfoy_gunluk_avgo_marj ~105 kredi
+2026-12-14T12:52:19.986298+00:00 portfoy_gunluk_orcl ~210 kredi
+2026-12-14T12:52:21.253367+00:00 portfoy_gunluk_orcl ~300 kredi
+2026-12-14T12:52:22.788392+00:00 portfoy_gunluk_orcl ~300 kredi
+2026-12-14T12:52:26.863124+00:00 portfoy_gunluk_orcl ~285 kredi
+2026-12-14T12:52:28.361251+00:00 portfoy_gunluk_orcl ~285 kredi
+2026-12-14T12:52:29.281048+00:00 portfoy_gunluk_orcl ~30 kredi
+2026-12-14T12:52:35.925155+00:00 portfoy_gunluk_tweet ~75 kredi
