@@ -237,7 +237,7 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
 
 ## 14.12.2026 · günlük araştırma oturum 2
 
-### Ö-18 · KALİTE · makro + hisse · durum: öneri
+### Ö-18 · KALİTE · makro + hisse · durum: ONAYLANDI 14.12 (Enes; 08 §7-2)
 **Kâr tahmini revizyonları öncü değil, gecikmeli göstergedir**
 - Gözlem: 12.12'deki büyük resim hükmü "10 hissenin 9'unda 2027 kâr tahmini 90 günde yükseldi, düşüşü kâr değil çarpan taşıyor" argümanına dayandı. Bugünkü tarihsel kontrol:
   - 2007'de ileri EPS tahmini fiyat zirvesinden 9-10 ay sonra zirve yaptı.
@@ -250,7 +250,7 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
 - Fayda: düşüş dönemlerinde "tahminler hâlâ yukarı" rahatlığının yanıltmasını önler; 2027'deki olası kâr kesintisine geç kalma riskini azaltır.
 - Risk: yok (ağırlık düzeltmesi).
 
-### Ö-19 · VERİM (Claude) · makro · durum: öneri (Enes'in yapacağı bir ayar içerir)
+### Ö-19 · VERİM (Claude) · makro · durum: ONAYLANDI 14.12 (Enes; 12 §2 Adım 1; alan adı izni Enes ekleyecek)
 **Tahvil verisinin otomatik çekilmesi için ağ izni**
 - Gözlem: Tahvil panosu bugün elle dolduruldu. FRED (fred.stlouisfed.org) ve Hazine (home.treasury.gov) CSV'leri proxy'de 403 verdi.
   - Makro ajanı değerleri sayfa sayfa aradı; MOVE ve CRWV tahvili hiç bulunamadı.
