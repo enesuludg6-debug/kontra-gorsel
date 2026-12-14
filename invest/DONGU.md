@@ -350,3 +350,4 @@
 - 14.12 16:01 SORU YANITLARI ORCL (x 2132450561400127901): API'de yalnız Enes'in @garipbirhikaye2'ye yanıtı görünüyor; yeni yanıt yok, taslak gerekmedi.
 - 14.12 16:20 NABIZ 16:05 (L): sonraki 17:05. HEMEN: $NVDA BofA hedef 280->180 (Buy korundu; 8x 2027 kâr) SONDAKIKA, arastir.py $NVDA X-GORUS, kör okur TEMIZ/EVET YARIM tamamlandı; Buffer 6b1fea23 (NVDA logo). HEMEN $ANT (Anthropic) analist başlatmaları (MS OW 175, DB Buy 170, StoneX Buy 150): ATILMADI — Claude'u Anthropic yapıyor, çıkar çatışması; Enes'e soruldu. $META kesinti (siber saldırı değil): görüş değeri düşük, atlandı. gex 17:00 -> 17:05 nabzında karar. Bugün 10 (1 planlı: NAND 15:45 gönderildi mi kontrol).
 - 14.12 16:36 HIZLI 16:35 (L): HEMEN yok; YANIT adayları (RKLB, hedge fon AI anketi, OpenAI Texas) -> taslak yok (Enes uluslararası kararı bekleniyor). Sonraki 16:50.
+- 14.12 16:51 HIZLI 16:50 (L): HEMEN yok. Sonraki 17:20.
