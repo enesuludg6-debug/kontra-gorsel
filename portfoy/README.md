@@ -21,6 +21,11 @@ Enes "portföy", "makro görüşümüz", "portföyü güncelle" gibi bir şey de
      - bağlayıcılar: Unusual Whales, Alpha Vantage, Apify;
      - zamanlanmış "Portföy:" görevleri (`invest/alt_veri/zamanli_isler.json`, devir.py hazirla).
      - Eksik olan her şey Enes'e tek mesajda sorulur.
+   - **Hatırlatma (Enes 14.12: "eklemeyi unutursam bana hatırlat"):**
+     - Her portföy görevi (günlük araştırma dahil) başında `python3 portfoy/kod/kurulum_kontrol.py` çalıştırılır (alan adları ve X anahtarı). Bağlayıcılar ToolSearch ile ("+Unusual_Whales", "+Alpha_Vantage", "+Apify"), görevler list_triggers ile kontrol edilir.
+     - Eksik varsa o günün mesajının EN BAŞINA "Kurulum eksik:" satırı yazılır: ne eksik, nasıl eklenir (tek cümle) ve o eksik yüzünden bugün neyin yapılamadığı ya da hangi yedek yolla yapıldığı.
+     - Hatırlatma eksik giderilene kadar her gün tekrarlanır, günde en çok bir kez. Ayrı bildirim atılmaz, günlük mesajın içinde olur.
+     - Giderildiği gün "Kurulum tamam" tek satırı yazılır ve hatırlatma biter.
    - **Sohbette kalan bilgi:** bir sohbette verilen her karar, tercih ve açık soru aynı gün dosyaya yazılır. Sohbet geçmişi yeni hesaba taşınmaz; dosyada olmayan bilgi kaybolur.
 
 ## Dosyalar

@@ -16,7 +16,7 @@ Bu dosya `08_karar_kurallari.md` ve `06_guncelleme_protokolu.md` ile birlikte uy
 
 ## 2. Günlük akış (her oturum, sırayla)
 
-**Adım 0, hazırlık.** (Ö-4, Enes 13.12: iş kuralı dosyaları 12, 13, 08 her gün tam okunur; büyük arka plan belgeleri 01, 02, 03, 04 yalnız gereken bölümüyle grep/satır aralığıyla açılır.) (Ö-2: X'te arama yapmadan önce `invest/x_api/tarama_son.json`, `gundem.json` ve son 24 saatin tweet tarafı tarama dosyaları okunur; orada olan tweet yeniden satın alınmaz, yalnız eksik açılar aranır; asgari X arama sayısı aynen, tekrar çekilenler sayıya dahil edilmez.) Kilit (AKTIF etiketi), `git pull`, `DURUM.md`, `arastirma/plan.json` (kuyruk ve sayaçlar), bugünün bölüm sırası.
+**Adım 0, hazırlık.** (Kurulum kontrolü, Enes 14.12: `python3 kod/kurulum_kontrol.py` + bağlayıcı ve görev kontrolü; eksik varsa mesajın en başında "Kurulum eksik:" hatırlatması, giderilene kadar her gün; README 5.) (Ö-4, Enes 13.12: iş kuralı dosyaları 12, 13, 08 her gün tam okunur; büyük arka plan belgeleri 01, 02, 03, 04 yalnız gereken bölümüyle grep/satır aralığıyla açılır.) (Ö-2: X'te arama yapmadan önce `invest/x_api/tarama_son.json`, `gundem.json` ve son 24 saatin tweet tarafı tarama dosyaları okunur; orada olan tweet yeniden satın alınmaz, yalnız eksik açılar aranır; asgari X arama sayısı aynen, tekrar çekilenler sayıya dahil edilmez.) Kilit (AKTIF etiketi), `git pull`, `DURUM.md`, `arastirma/plan.json` (kuyruk ve sayaçlar), bugünün bölüm sırası.
 
 **Adım 1, makro (her gün).**
 - **Tahvil verisi kaynağı (Ö-19, Enes 14.12):** `kod/tahvil_panosu.py` önce FRED (fred.stlouisfed.org) ve Hazine (home.treasury.gov) CSV'lerini doğrudan çeker; erişilemezse UW get_yield_curve, sonra tek WebFetch. Aynı değer ikinci kaynakta aranmaz; tarihi yazılır.
