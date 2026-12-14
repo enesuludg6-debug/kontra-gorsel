@@ -582,11 +582,11 @@
 2026-12-13T13:05:56+00:00	tara.py	/twitter/tweet/advanced_search	0	15
 2026-12-13T13:05:57+00:00	tara.py	/twitter/tweet/advanced_search	2	30
 2026-12-13T13:05:57+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-13T15:41:21+00:00	-c	/twitter/tweet/replies	1	15
 2026-12-13T17:04:56+00:00	-c	/twitter/tweets	1	15
 2026-12-13T17:04:57+00:00	-c	/twitter/tweet/replies	20	300
 2026-12-13T17:05:00+00:00	-c	/twitter/article	0	15
 2026-12-13T17:05:03+00:00	-c	/twitter/article	0	15
-2026-12-13T15:41:21+00:00	-c	/twitter/tweet/replies	1	15
 2026-12-13T17:05:50+00:00	tara.py	/twitter/tweet/advanced_search	13	195
 2026-12-13T17:05:51+00:00	tara.py	/twitter/tweet/advanced_search	0	15
 2026-12-13T17:05:52+00:00	tara.py	/twitter/tweet/advanced_search	8	120
@@ -780,3 +780,14 @@
 2026-12-14T18:21:11+00:00	tara.py	/twitter/tweet/advanced_search	0	15
 2026-12-14T18:21:49+00:00	tr_bosluk.py	/twitter/tweet/advanced_search	9	135
 2026-12-14T18:22:03+00:00	arastir.py	/twitter/tweet/advanced_search	19	285
+2026-12-14T18:31:45+00:00	-c	/twitter/user/info	0	15
+2026-12-14T18:31:54+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-14T18:31:56+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-14T18:31:57+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-14T18:32:02+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-14T18:32:07+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-14T18:32:10+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-14T18:32:23+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-14T18:32:35+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-14T18:32:42+00:00	-	/twitter/user/last_tweets	20	300
+2026-12-14T18:32:49+00:00	-	/twitter/user/last_tweets	20	300
