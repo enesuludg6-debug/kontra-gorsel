@@ -1,7 +1,7 @@
 {
  "not": "12_gunluk_arastirma.md §4. Sıralama ilk oturumda makro uyum puanıyla yeniden kurulur.",
- "son_oturum": "2026-12-13",
- "oturum_sayisi": 1,
+ "son_oturum": "2026-12-14",
+ "oturum_sayisi": 2,
  "makro_uyum": {
   "tarih": "2026-12-13",
   "olcut": "faiz duyarlılığı, capex bağımlılığı, finansman ihtiyacı, fiyatlama gücü, değerleme, kalabalık; makro: Fed Ocak+Mart artış sonra bekleme, kredi nakit akışına göre ayrışıyor, 2027 hiper ölçekli capex 1,1-1,4 tn $",
@@ -52,48 +52,53 @@
  "durum": {
   "Elektrik, enerji, soğutma": {
    "tur": "sektor",
-   "oturum": 1,
-   "sonraki": "2: arz, rekabet, darboğaz",
+   "oturum": 2,
+   "sonraki": "3: kurum/banka görüşleri + X boğa/ayı",
    "defter": "arastirma/sektor/elektrik_enerji_sogutma.md",
-   "kaynak_toplam": 39,
-   "x_arama_toplam": 12,
-   "kurum_toplam": 9,
+   "kaynak_toplam": 66,
+   "x_arama_toplam": 18,
+   "kurum_toplam": 16,
    "olgun": false,
-   "gorus_guven": 62
+   "gorus_guven": 59
   },
   "COHR": {
    "tur": "hisse",
-   "oturum": 1,
-   "sonraki": "2: görüşme dökümleri, yönetim söz karnesi",
+   "oturum": 2,
+   "sonraki": "3: dış görüşler, konumlanma (§7-5), çapraz doğrulama (§7-3)",
    "defter": "arastirma/hisse/COHR.md",
-   "kaynak_toplam": 30,
-   "x_arama_toplam": 18,
-   "kurum_toplam": 12,
+   "kaynak_toplam": 50,
+   "x_arama_toplam": 26,
+   "kurum_toplam": 18,
    "olgun": false,
    "tez_sagligi": "izlemede",
    "son_tam_analiz": null,
-   "son_kontrol": "2026-12-13",
-   "bekleyen": "tam (1/5 sürüyor)"
+   "son_kontrol": "2026-12-14",
+   "bekleyen": "tam (1/5 sürüyor)",
+   "beklenti_evresi": "2 (kabul)",
+   "pist_ay": "10,5 (Q1 FY27 hızı) / 19,9 (4Ç ort.)"
   },
   "RKLB": {
    "tur": "hisse",
-   "oturum": 1,
-   "sonraki": "2: görüşme dökümleri, yönetim söz karnesi",
+   "oturum": 2,
+   "sonraki": "3: dış görüşler, konumlanma (§7-5), çapraz doğrulama (USAspending)",
    "defter": "arastirma/hisse/RKLB.md",
-   "kaynak_toplam": 35,
-   "x_arama_toplam": 17,
-   "kurum_toplam": 7,
+   "kaynak_toplam": 65,
+   "x_arama_toplam": 25,
+   "kurum_toplam": 10,
    "olgun": false,
    "tez_sagligi": "izlemede",
    "son_tam_analiz": null,
-   "son_kontrol": "2026-12-13",
-   "bekleyen": "tam (1/5 sürüyor)"
+   "son_kontrol": "2026-12-14",
+   "bekleyen": "tam (1/5 sürüyor)",
+   "beklenti_evresi": "2 (kabul)",
+   "pist_ay": "173 (Iridium öncesi) / 46 baz, 21 stres (sonrası)",
+   "neutron_soz_karnesi": "0/9"
   },
   "makro": {
-   "oturum": 1,
-   "kaynak": 52,
-   "x_arama": 13,
-   "kurum": 7
+   "oturum": 2,
+   "kaynak": 90,
+   "x_arama": 21,
+   "kurum": 14
   }
  },
  "izinli_liste": "yok (veri/izinli_hisseler.json yok; mevcut evren geçerli)",

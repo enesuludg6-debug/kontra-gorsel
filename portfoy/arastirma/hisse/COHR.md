@@ -1,9 +1,18 @@
-# $COHR defteri · sektör: Optik ağ · durum: 1/5 oturum · olgun: hayır
+# $COHR defteri · sektör: Optik ağ · durum: 2/5 oturum · olgun: hayır
 
 ## ÖZET KARTI (her oturum günceller; önce bu okunur)
-- **Görüş:** Talep tarafı sağlam, nakit ve finansman tarafı zayıflıyor. Gelir yıllık +%50 (DC&İletişim +%79), non-GAAP brüt marj 5 çeyrektir yükseliyor (%38,7 → %40,6), 2027 takvimi dolu (CEO). Buna karşılık son 4 çeyrekte işletme nakdi toplamı −59 mn $, serbest nakit akışı −1,83 mr $. Stok günü 5 çeyrektir artıyor (148 → 211 gün). Tez kartındaki "borç artışı" kriteri 12.12'de yazıldı, ama Q1 FY27'de (4.11'de açıklanan) borç zaten +779 mn $ artmıştı. Yani kriter yazıldığı gün aşılmış durumdaydı ve bir eşiği yok. Müşteri yoğunlaşması yükseldi (FY26'da en büyük müşteri %20, ikincisi %12). Satın alma taahhüdü 11,8 mr $, FY26 gelirinin 1,7 katı. Ön ödemeler (sözleşme yükümlülüğü 63 → 333 mn $) ve DSO'nun sabit kalması (~60 gün) yapısal bozulmaya karşı en güçlü karşı kanıt.
-- **Güven %:** 55 (tez olasılığı önerisi 58 → 55; 08 §9 zayıf −3; gerekçe oturum girişinde)
-- **Açık sorular:**
+- **14.12 (oturum 2) özeti:** Yönetim çeyreklik rehberde güvenilir (11/12 tuttu, genel tutma %80), ama takvim sözlerinde zayıf (%65: multi-rail kaydı, endüstriyel toparlanma 2 kez ertelendi). **Aşağı yön kartı:** pist Q1 FY27 yakım hızıyla **10,5 ay** (son 4Ç ortalamasıyla 19,9) → **finansman riski** satırı zorunlu; 2 mr $ geri alım nakitle yapılırsa 3,6-6,8 ay. Borcun ~4,0 mr $'ı fiilen 2029'da vadeli. Bağlayıcı sözleşmeli taban yalnız 333 mn $ (son 4Ç gelirin %4,2'si); al-ya-da-öde asgarileri açıklanmıyor. CEO'nun "müşteri nakdi capex'i aştı" sözü ancak NVIDIA'nın 2 mr $ hisse alımı sayılırsa doğru (ön ödeme/capex %14). Ayı (seyrelme dahil) ~130 $ (−%49). Büyüme tamamen organik (Q1 FY27 proforma +%56). Güven %55 (58 → 55 önerisi).
+- **Görüş (13.12):** Talep tarafı sağlam, nakit ve finansman tarafı zayıflıyor. Gelir yıllık +%50 (DC&İletişim +%79), non-GAAP brüt marj 5 çeyrektir yükseliyor (%38,7 → %40,6), 2027 takvimi dolu (CEO). Buna karşılık son 4 çeyrekte işletme nakdi toplamı −59 mn $, serbest nakit akışı −1,83 mr $. Stok günü 5 çeyrektir artıyor (148 → 211 gün). Tez kartındaki "borç artışı" kriteri 12.12'de yazıldı, ama Q1 FY27'de (4.11'de açıklanan) borç zaten +779 mn $ artmıştı. Yani kriter yazıldığı gün aşılmış durumdaydı ve bir eşiği yok. Müşteri yoğunlaşması yükseldi (FY26'da en büyük müşteri %20, ikincisi %12). Satın alma taahhüdü 11,8 mr $, FY26 gelirinin 1,7 katı. Ön ödemeler (sözleşme yükümlülüğü 63 → 333 mn $) ve DSO'nun sabit kalması (~60 gün) yapısal bozulmaya karşı en güçlü karşı kanıt.
+- **Güven %:** 55 (14.12: tez olasılığı önerisi 58 → 55, zayıf −3; 13.12 akşam ek'te 55 → 58 olmuştu)
+- **Açık sorular (14.12 → oturum 3):**
+  1. Q2 FY27 (03.02.2027): sözleşme yükümlülüğü ≥600 mn $ mı (≈04.12 LTA peşin nakdi)? İşletme nakdi ≥0 mı? Geri alım tutarı ve finansmanı.
+  2. Al-ya-da-öde asgari tutarları ve 20 mr $ LTA'nın iptal koşulları (10-Q'da yok; 10-K FY26 RPO notu kontrol edilmeli).
+  3. BIS/Huawei soruşturması: yeni 10-Q'da gelişme var mı, ceza tahmini?
+  4. %20'lik müşteri kim? (birincil kaynakta isim yok; NVIDIA hissesi + LTA + CW lazer siparişi en olası aday, doğrulanamadı)
+  5. BofA 240 $ hedefi: birincil teyit yine yok (UW'de Kasım'dan beri BofA notu yok; BofA'nın bilinen son hedefi Mayıs 2026'da 400 $).
+  6. InP arz fazlası 2028 riski (Earnings Whispers'ın aktardığı analist sorusu) → oturum 3 kurum görüşleri.
+- **Kapanan sorular (14.12):** stok kırılımı (10-Q), NVIDIA fiyat koruması (tetiklenmedi), 4,35 / 4,00 farkı (kiralama 346 mn $), geri alım (Q1'de yapılmadı; finansman planı açıklanmadı), iştirak kredileri (950 + 475 mn $, garantisiz, 2029 vadeli).
+- **Önceki açık sorular (13.12):**
   1. Q1 FY27 10-Q tam metni: stok kırılımı (hammadde / WIP / mamul), ön ödemeli giderlerdeki +229 mn $ artış (tedarikçi ön ödemesi mi?), sözleşme yükümlülüğü dökümü. EDGAR bu oturumda erişilemedi.
   2. NVIDIA'ya Mart 2026 hisse satışındaki 6 aylık "fiyat koruma" hükmü: hisse Eylül-Ekim'de 256,80 $'ın altındaydı. Nakit ya da hisse ödemesi doğdu mu?
   3. 2 mr $ geri alım (19.11): borçla mı yapılacak? Q2 FY27'de geri alım tutarı (03.02.2027).
@@ -11,7 +20,8 @@
   5. %20'lik müşteri kim (NVIDIA mı)? 10-K'da isim yok.
   6. Q2 FY27 capex rehberi "Q1'den yüksek": tam yıl capex? (2. oturum, görüşme dökümleri)
   7. BofA'nın 400 → 240 hedef indirimi yalnız Tikr aktarımıyla biliniyor; birincil teyit yok.
-- **Son güncelleme:** 13.12.2026 (oturum 1)
+- **Beklenti evresi (12 §14-4, yalnız etiket):** Evre 2, kabul. Geçmiş/ileri F/K ~2,4 (59x / 24,7x) coşku eşiğini aşıyor, ama fiyat 52 haftalık aralığın alt üçte birinde (%33), hedefler düşürülmüş, X'te kalabalık boğa. Al oranı UW'den hesaplanamadı.
+- **Son güncelleme:** 14.12.2026 (oturum 2)
 
 ### Takip göstergeleri (12 §7-4; `veri/kpi_takip.csv`)
 1. **İşletme nakdi (OCF)**, tez kırılma kriterinin kendisi. Son 3 çeyrek: −93,8 / +69,5 / −92,7 mn $.
@@ -70,6 +80,28 @@
 - SasoEquity (@saso_capital), ara bağlantı savaşı · 15.06.2026 · https://x.com/saso_capital/article/2066508571500478956
 - Serenity (@aleabitoreddit), SIVE/InP lazer kıyası (düşük ilgi) · 16.03.2026 · https://x.com/aleabitoreddit/status/2033466880661606646
 
+**14.12 (oturum 2) eklenenler:**
+- Q2 FY26 görüşme dökümü (Alpha Vantage, "2026Q2" = mali Q2) · ~04.02.2026
+- Q4 FY26 görüşme dökümü (Alpha Vantage) · 12.08.2026
+- Q3 FY26 görüşme dökümü (Motley Fool) · 06.05.2026 · https://www.fool.com/earnings/call-transcripts/2026/05/06/coherent-cohr-q3-2026-earnings-transcript/
+- Q1 FY27 görüşme özeti (TradingKey; geçiştirilen sorular) · 05.11.2026 · https://www.tradingkey.com/news/transcripts/262279490-
+- 10-Q Q1 FY27 (30.09.2026), tamamı · sec.gov · https://www.sec.gov/Archives/edgar/data/0000820318/000082031826000023/iivi-20260930.htm
+- FY26 10-K taahhüt ve koşullu yükümlülük notu (BIS/Huawei, satın alma yükümlülüğü 3,4 + 8,4 mr $) · edgar.tools · https://app.edgar.tools/companies/COHR/disclosures/commitments-contingencies
+- stock3, Barclays konferansı (09.12) · 10.12.2026 · https://stock3.com/news/coherent-laesst-sich-den-optik-boom-von-den-kunden-vorfinanzieren-17439875
+- OpenCapital sözleşme yükümlülüğü serisi (Mar-26: 70 mn $) · https://www.opencapital.sh/stocks/COHR/metrics/other_contract_with_customer_liability
+- Finsee Q1 FY27 incelemesi · https://finsee.ai/earnings/cohr/2027/q1/en/
+- Earnings Whispers Q1 FY27 incelemesi · 04.11.2026 · https://www.earningswhispers.com/article/COHR/r1518
+- TECHi, geri alım + NVIDIA payı · 11.2026 · https://www.techi.com/coherent-2-billion-share-buyback-nvidia-stake-cash-flow/
+- Tikr, "cash burn test" · 22.10.2026 · https://www.tikr.com/blog/coherent-slides-25-in-three-months-as-nvidia-backed-optics-ramp-meets-a-cash-burn-test
+- Tikr, "dropped 19% in a week" · 23.10.2026 · https://www.tikr.com/blog/coherent-just-dropped-19-in-a-week-lumentum-16-is-it-time-to-sell-or-load-up
+- Futurum, Q4 FY26 · 14.08.2026 · https://futurumgroup.com/insights/coherent-q4-fy-2026-earnings-1-6t-transceivers-ramp-cpo-revenue-approaches/
+- Finimize varlık özeti · 02.12.2026 · https://finimize.com/content/cohr-asset-snapshot
+- Panabee Q1 FY27 (yapay zekâ üretimi; yalnız BIS ipucu için, rakamlar kullanılmadı) · https://www.panabee.com/news/coherent-earnings-q3-2026-report
+- Stocktwits, BofA Neutral (eski, 14.08.2025; BofA 240 teyidi için bakıldı, yok) · https://stocktwits.com/news-articles/markets/equity/why-did-coherent-stock-tumble-19-percent/chsR1OJRdOE
+- UW: Form 4 (Ekim-Aralık 2026), analist notları (Kasım+), bilanço (kiralama 346 mn $) · 14.12.2026
+- X (twitterapi.io, 8 arama + 3 tam metin + 1 yanıt dizisi): @saso_capital Barclays notu (2130843962374037613) ve yanıtları; @carrioresearch Citi/BI notu (2129969734456426768); @outliercapx (2131037700824121480, 2131161092667867199); @CKCapitalxx (2131811375076757852); @StockChaser_ (2130656212400435273); @Schulz_Research (2123800591021310052); @statementdog (2123793506820866339); @joedab12 (2130388311231651872); @yianisz (2124513230097903714)
+- Erişilemedi: financialfilings.com 10-Q (izin zaman aşımı), Barchart "top 5 questions" (boş), Zacks (bot koruması), FourWeekMBA geri alım (gövde yok).
+
 **Erişilemedi / sayılmadı:** SEC EDGAR doğrudan (WebFetch izin zaman aşımı, data.sec.gov proxy 403, Apify 502). Zacks (bot koruması). Barchart Q4 FY26 bülteni (boş sayfa). FourWeekMBA geri alım yazısı (gövde yok). Simply Wall St 2023 DCF yazısı (eski, kullanılmadı).
 
 ## Rakamlar (son 8 çeyrek) · Görüşme dökümlerinden notlar
@@ -95,6 +127,54 @@
 - **Stok yapısı (FY26 sonu):** hammadde 660 (+%67), yarı mamul 1.557 (+%89), mamul 364 (+%66). Artışı yarı mamul sürüklüyor; bu, uzun üretim döngüsü ve kapasite rampasıyla tutarlı.
 
 **Görüşme notları (Q1 FY27, 04.11.2026; ayrıntılı döküm analizi 2. oturumda):** CY2027 "temelde dolu", müşteriler CY2028'e sipariş veriyor ve LTA'lar on yılın sonuna kadar uzanıyor. İç InP üretimi yıllık 2 katına çıktı, planın bir çeyrek önünde; CY2027 sonuna kadar 2 katın üstüne çıkacak. Zürih'te 6 inç üretimi CY2027'nin ilk yarısında başlıyor. Capex Q2'de yine artacak; tam yıl rakamı verilmedi. "Neredeyse her LTA ön ödeme ya da NRE içeriyor." Brüt marj hedefi >%45'e yükseltildi (CY2028 sonu); 18 ay önce hedef >%42 idi. PhotonLink geliri Mart çeyreğinde >100 mn $, CY2027 sonunda çeyreklik >250 mn $. Scale-across yıllık ~1 mr $ hızında. **Geçiştirilenler:** Çinli alıcı-verici üreticilerin fiyat baskısı (Cody Acree sordu, cevap marj sürücülerine kaydı). Veri merkezi finansman ve izin riski (Karl Ackerman sordu, cevap ön ödemelere döndü). 20 mr $'lık müşterinin adı verilmedi. Görüşmede işletme nakdi ve borç hedefi hiç konuşulmadı.
+
+### Görüşme dökümleri analizi (oturum 2, 14.12; 12 §2 Adım 4-2, §7-2, §7-11d)
+**Okunan görüşmeler:** Q2 FY26 (Şub-26), Q3 FY26 (06.05), Q4 FY26 (12.08), Q1 FY27 (04.11; 13.12 notlarına ek olarak geçiştirme listesi), Barclays konferansı (**09.12**, Çarşamba; 13.12 notundaki "10.12" X'in UTC saatinden geliyor).
+
+**Rehber ve hedeflerin seyri:**
+| Görüşme | Çeyreklik rehber → gerçek | Uzun vadeli hedef | Kapasite / ürün takvimi |
+|---|---|---|---|
+| Şub-26 | Q3 gelir 1,70-1,84 → 1,806; brüt %38,5-40,5 → %39,0; EPS 1,28-1,48 → ~1,41; **gider 320-340 → 348 (aştı)** | brüt >%42; "FY27 büyümesi FY26'yı aşar" | InP 2 kat Ara-26; CPO geliri 2026 sonu; **multi-rail 2026 2Y**; endüstriyel Haziran'dan itibaren büyür |
+| May-26 | Q4 gelir 1,91-2,05 → 2,045; brüt %39-41 → %40,2; EPS 1,52-1,72 → 1,74 | brüt >%42; OCS pazarı 2 → >4 mr $ | InP 2 kat bir çeyrek erken; **multi-rail 2027 1Y (kaydı)**; scale-up CPO 2027 2Y |
+| Ağu-26 | Q1 FY27 gelir 2,2-2,4 → 2,370; brüt %39,5-41,5 → %40,6; EPS 1,85-2,05 → 2,09 | **ilk 3 mr $ çeyrek FY27 sonunda** | capex geri dönüşü ~18 ay; Zürih 6 inç 2027 1Y; endüstriyel "önümüzdeki çeyreklerde" (ertelendi) |
+| Kas-26 | Q2 FY27 gelir 2,55-2,75; brüt %40-42; EPS 2,28-2,48 (bekliyor) | **brüt >%45 (2028 sonu; >%42 tutturulmadan yükseltildi); FY28'de 4 mr $ çeyrek; FY27 proforma >%60** | PhotonLink Mart çeyreği >100 mn $; 20 mr $ LTA (2028 başı) |
+| Barclays 09.12 | — | PhotonLink Ara-27 çeyreğinde 1 mr $+ yıllık hız; scale-across >2 mr $ | InP darboğazı 12-18 ay; 24 ayda 4 kat kapasite; 6 inç payı %50 → ~%75 (2027 sonu); yeni "çok milyar $" NPO kazanımı |
+
+**Ton değişimi:** Şubat ve Ağustos'ta CFO bilanço anlatısını kaldıraçla kurdu ("2,0x → 0,7x, 513 mn $ borç ödedik, bilanço güçlendi"). Kasım'da kaldıraç 1,1x'e çıktı ve vurgu kayboldu, yerine 2 mr $ geri alım geldi; Barclays'te ton en yüksek ("unabated joy"). Hedefler her görüşmede büyüdü (2 → 3 → 4 mr $ çeyrek; %42 → %45 marj). **Yeniden borçlanmaya geçiş hiçbir görüşmede açıklanmadı.**
+
+**Analistlerin üstüne gittiği riskler:** InP iç/dış oranı (her görüşmede soruldu, hiç sayı verilmedi), LTA büyüklüğü ve yapısı (Notter, May; Ackerman, Ağu), fiyat (Sylla, Weener), CPO gecikme söylentisi (Chatterjee, Ağu), Çin fiyat rekabeti (Acree, Kas), veri merkezi finansmanı (Ackerman, Kas), arzla desteklenen rehber yüzdesi (O'Malley, Kas). **Hiç sorulmayanlar:** işletme nakdi, stok, borç artışı, geri alımın finansmanı, BIS/Huawei soruşturması (10-K'da var, Ocak 2025'ten beri açık, zarar tahmini yok).
+
+**Geçiştirilen/cevapsız soru sayısı (12 §7-11d):** Şub 2 (1,6T gelir eşiği, OCS birikmiş siparişi) · May 3 (1,6T gelir kırılımı, LTA toplam büyüklüğü, maliyet aktarımı) · Ağu 2 (marj yol haritası sayısız, 3 mr $ çeyreğin kırılımı) · **Kas 5** (InP iç/dış oranı, arzla desteklenen rehber %, 20 mr $ müşterinin adı, Çin fiyat rekabeti, 15.000 $ içerik kırılımı) · Barclays 1 (Çin alıcı-verici yasağı). **Artış var (2-3 → 5) → §11 raporlama bayrağı: sarı.**
+
+**Barclays'te çelişen iki söz (10-Q ile sınandı):**
+1. CEO: "Son 4 çeyrekte müşterilerden toplanan nakit capex'i aştı." 10-Q: sözleşme yükümlülüğü 30.09'da 333 mn $ (172 kısa + 161 uzun vade); başka müşteri avansı yok. Son 4Ç capex 1.775 mn $. Ön ödeme artışı ~250 mn $ = capex'in %14'ü. NVIDIA'nın Mart'taki 2 mr $ hisse alımı (finansman faaliyeti, özkaynak) "müşteri nakdi" sayılırsa %127 olur. **Hüküm: tanım esnetmesi; söz ancak NVIDIA hissesiyle doğru (kısmen).**
+2. CFO: "Geçen çeyrek FCF yalnız müşteri nakdinin bir kısmı bilançoda beklediği için negatif." Bilançoda bekleyen nakit FCF'yi negatif yapmaz; ön ödeme alındığında işletme nakdine girer. Q1'de FCF'yi negatif yapan stok (−737) ve capex (776). X'te @Buysideestimate aynı soruyu sordu, cevap gelmedi. **Hüküm: açıklama muhasebe olarak tutarsız (geçiştirme sayıldı).**
+
+**Söz karnesi (`veri/yonetim_soz_karnesi.csv`, 39 COHR satırı; `kod/cohr_asagi_yon.py`):** 22 sonuçlanmış söz: 16 tuttu, 3 tutmadı, 3 kısmen → **tutma oranı %80** (kısmen = 0,5). Çeyreklik rehber 11/12 (%92; tek kaçak Q3 FY26 gideri). Takvim, endüstriyel ve bilanço sözleri %65 (multi-rail kaydı, endüstriyel toparlanma iki kez ertelendi, "müşteri nakdi > capex" kısmen). 17 söz bekliyor; ilk sınav 03.02.2027 (Q2 rehberi, CPO/PhotonLink ilk gelir). **Yorum:** Rehberde güvenilir ve muhafazakâr (son 3 çeyrekte EPS üst ucu aştı), uzun vadeli hedefleri tutturmadan yükseltiyor, ürün takvimlerinde 1-2 çeyrek kayma eğilimi var. 12 §14-4 gereği yalnız etiket: iyimser uzun vadeli sözler (45% marj, 4 mr $ çeyrek) söz karnesinin %65'lik takvim oranıyla indirimlenmeli.
+
+### AŞAĞI YÖN KARTI (12 §7-10; `kod/cohr_asagi_yon.py`, 10-Q 30.09.2026)
+- **(a) Pist.** Likidite ~3.044 mn $: kısıtsız nakit 1.553 + KV yatırım 200 + çekilmemiş revolver 669 (700 mn $ hat) + yabancı iştirak hatlarının boş kısmı ~622 (Ağustos tesisi 950'nin 598'i, yerel hatlar 475'in 205'i çekili). ~944 mn $ nakit (kısıtlı dahil) yurt dışında; iştirak hatları büyük olasılıkla yerel capex'e bağlı. Kısıtlı 583 mn $ hariç.
+  - Q1 FY27 hızı (FCF −868 / 3 = 289 mn $/ay): **10,5 ay**.
+  - Son 4Ç ortalaması (153 mn $/ay): **19,9 ay**.
+  - Konsensüs FY27 FCF −704 mn $ ise Q1'den sonraki 9 ay pozitif FCF ima ediyor (Q2 capex rehberi Q1'den yüksek olduğu için iyimser).
+  - 2 mr $ geri alım tamamen nakitle yapılırsa: 3,6 / 6,8 ay. Geri alım ya yeni borçla ya da ertelenerek yapılabilir.
+  - Satın alma yükümlülüğü FY27'de 3,4 mr $ (aylık ~283 mn $), sonrası 8,4 mr $.
+  - **FİNANSMAN RİSKİ: pist güncel hızla 18 ayın altında (10,5 ay).** Hafifletenler: yakın vade yok, kaldıraç 1,1x, piyasa değeri ~50 mr $ (hisse ya da borç ihracı kolay), müşteri ön ödemesi artıyor.
+- **(b) Yeniden finansman.** Toplam borç 4.000,6 mn $ (10-Q; kalemler toplamı 4.033, fark ihraç maliyeti). **K-002'deki 4,35 mr $ = 4,00 + 0,35 kiralama (UW "short_long_term_debt_total") → tanım farkı kapandı.** Vadeler: Term B-3 1.080 (Tem-2029), %5 tahvil 990 (2029), Ağustos tesisi 598 (~Ağu-2029), yerel hatlar 205 (Haz-Ağu 2029), Term A 1.141 + revolver (Eyl-2030, "springing", yani diğerleri yenilenmezse öne çekilir). **Borcun %71'i 2029'da, Term A ile fiilen ~4,0 mr $ 2029 duvarı.** 2027-28'de vade yok. Muhtemel yol: 2028'de vade uzatma/yeni tahvil. Geri alımın finansmanı 8-K'da yok, Q1'de alım yapılmadı.
+- **(c) Ayı, seyrelme dahil.** CY27 EPS 13,06 × (1 − %30) = 9,14 (neocloud capex −%40 BI; InP fiyat normalleşmesi) × 15x (bant ayı çarpanı) = 137 $. 1,5 mr $ hisse ihracı (+10,9 mn hisse, +%5,4) → **~130 $ (−%49)**. EPS tutar, yalnız çarpan düşerse 196 $ (−%23).
+- **(d) Sözleşmeli taban.** Bağlayıcı ve ölçülebilir kısım yalnız **333 mn $ sözleşme yükümlülüğü = son 4Ç gelirin %4,2'si**. Al-ya-da-öde asgarileri, LTA fiyat taahhütleri ve 20 mr $ LTA'nın iptal koşulları açıklanmıyor. "2027 dolu, 2028'e sipariş" manşeti büyük ölçüde sipariş (PO) ve tahminlerden oluşuyor; bağlayıcılığı doğrulanamadı. NVIDIA: 2030'a kadar kapasite anlaşması, 10-Q'da tutar yok, yükümlülük kaydedilmemiş.
+
+### Büyümenin kalitesi (12 §7-11)
+- **(a) Organik / satın alma:** 2022 II-VI–Coherent birleşmesinden sonra satın alma yok. Büyüme organik, elden çıkarmalar raporlanan büyümeyi düşürüyor (havacılık-savunma 400 mn $'a satıldı, yıllık ~170 mn $ gelir; Münih ~25 mn $/çeyrek; 33 tesis kapandı). **Raporlanan → proforma:** FY26 +%23 → +%28; Q1 FY27 +%50 → **+%56**; proforma büyüme 4 çeyrektir hızlanıyor (%22 → %27 → %42 → %56). DC&İ +%79 tamamen organik. Endüstriyel raporlanan −%15, proforma yatay.
+- **(b) Segment ve konsolide marj:** FY26 segment kâr marjı DC&İ %25,2, Endüstriyel %22,9. Konsolide non-GAAP brüt marj 5 çeyrektir yükseliyor (%38,7 → %40,6) ve yükselişin kaynağı DC&İ. Çeyreklik segment kârı bu oturumda alınamadı. Ters yönlü hareket kanıtı yok, **kırmızı bayrak yok** (oturum 3'te Q1 FY27 segment kârı ile teyit). GAAP faaliyet marjı Q1'de 46 bp düştü (giderler +%72), non-GAAP +3,7 puan → GAAP/non-GAAP farkı açılıyor.
+- **(c) Girdi maliyeti / gelir:** InP maliyeti açıklanmıyor (ölçülemedi). Vekil göstergeler:
+  - Hammadde stoku / çeyrek geliri %32,3 → %36,7.
+  - FY27 satın alma yükümlülüğü 3,4 mr $, FY27 konsensüs gelirinin (10,63 mr $) %32'si.
+  - Toplam satın alma yükümlülüğü 11,8 mr $, FY26 SMM'nin ~2,7 katı.
+  - Yönetim: dış EML fiyatları artıyor (Şub), iç 6 inç maliyeti 3 incin yarısından az. Brüt marj yükseldiği için girdi maliyetinin aktarılabildiği görülüyor (fiyat optimizasyonu her görüşmede marj kaynağı).
+- **(d) Geçiştirilen soru:** yukarıda (2-3 → 5, artış).
+- **Stok kırılımı (10-Q, açık soru 1 kapandı):** hammadde 660 → 871 (+%32), yarı mamul 1.557 → 2.011 (+%29, payı %60), mamul 364 → 459 (+%26). Üç kalem aynı hızda büyüyor, tek kalemde şişme yok. Mamul stokun yavaş büyümesi "satılmayan ürün" (B) okumasını zayıflatıyor. Uzun üretim döngüsü (6 ay) ile tutarlı.
+- **Ön ödemeli giderler (+229 mn $):** 10-Q kalem kırılımı vermiyor (900 → 1.129); **çözülemedi.**
 
 ### Kazancın kalitesi (12 §10-1; `kod/cohr_kalite.py` → `veri/temel_kalite.csv`)
 - **Nakit / kâr:** Son 4 çeyrek −0,06 (işletme nakdi −59 / net kâr 943 mn $). Son 8 çeyrek 0,40. 2025Q3'ten beri her çeyrek 0,8'in altında. **Kırmızı bayrak (nakit/kâr < 0,8 iki çeyrek üst üste): VAR, 5 çeyrektir.**
@@ -137,6 +217,13 @@
 | AAOI (Eyl-26) | 270 (+%128) | %28,2 | −106 | −904 (−%121) | −93 | anlamsız (zarar; 550 mn $ ATM) | 34,97 |
 | CIEN (Tem-26; Eki-26 çeyreği UW'de yok) | 1.671 (+%37) | %45,4 | +1.055 | +814 (+%14) | −94 | 19,3x (FY27 Eki) | 243,01 |
 
+**Finansman ve sözleşme kıyası (14.12):**
+| Hisse | Finansman yolu (son 6 ay) | Pist | Bağlayıcı taban açıklaması | Seyrelme |
+|---|---|---|---|---|
+| **COHR** | iştirak kredisi +773 mn $, NVIDIA hissesi 2 mr $ (Mar) | 10,5 ay (Q1 hızı) / 19,9 (4Ç) | sözleşme yük. 333 mn $ (%4,2); al-ya-da-öde tutarı yok | 12 ayda +%5,9 (NVIDIA); geri alım yetkisi 2 mr $ |
+| LITE | FCF pozitif (+356 mn $), Marvell birleşmesi | FCF pozitif (pist sorunu yok) | >5 mr $ satın alma taahhüdü (BI aktarımı) | birleşme hisse takası |
+| AAOI | 550 mn $ ATM, yetkili hisse 120 → 200 mn | FCF −904 mn $ (4Ç), ATM'ye bağımlı | AWS anlaşması (varant) | yüksek |
+
 - **Sonuç:** Stok ve işletme sermayesi emilimi sektör geneli (FN ve AAOI de negatif ya da zayıf). Ama iki büyük karşılaştırma hissesi (LITE, CIEN) güçlü nakit üretiyor, COHR açık ara en kötü FCF'li büyük oyuncu. COHR'un ileri F/K'sı LITE'a yakın (FY27 24,7x vs 23,0x); LITE daha hızlı büyüyor, marjı daha yüksek ve nakit üretiyor. COHR'un FY28'e (16,2x) göre görünen ucuzluğu, FY28 EPS'nin %52 artmasına bağlı.
 - **Değerleme anlık görüntüsü (13.12):** Fiyat 255,83. Piyasa değeri ~50,2 mr $ (196,2 mn temel hisse). EV ≈ 52,8 mr $ (+net borç 2,25, +azınlık 0,33). EV / son 4 çeyrek gelir 6,7x. Bant pahalı 304 / ucuz 182: bant içinde, pahalıya +%19, ucuza −%29. Dış modeller: Alpha Spread içsel değer 178,77 (%30 pahalı), Simply Wall St 371,92 (analist ortalaması, %31 ucuz). İki model birbirine zıt, tek başına hüküm değil.
 - **Fiyat (UW, kendi hesabımız):** 52 haftalık zirve 426,89 (2.06.2026) → −%40,1. Bilanço sonrası dip 169,76 (5.11) → +%50,7. 1 yıl +%28,9, 3 ay −%16,2, 6 ay −%29,6. Ters değerleme ve senaryolar oturum 4'te.
@@ -174,3 +261,18 @@
 - **Ayı tarafı:** X'te ciddi ayı görüşü bulunamadı (ayı araması da boğa paylaşımları döndürdü) → kalabalık tek yönlü; 08 §1-4 gereği ayı tezi kendi verimizle kuruldu (nakit/kâr, borç, yoğunlaşma; kartta).
 - **Olasılık:** CEO'nun 1 mn $'lık plansız alımı zayıf + (08 §9 ±3; tek kişi, ama yönetim kendi parasını koyuyor) → **COHR 55 → 58**. LTA genişlemesi yönetimin "2028'e dolu" anlatısıyla aynı kök sayıldı, olasılığa ayrıca eklenmedi; nakit kartında Aralık OCF ≥0 olasılığı 55 → 58.
 - X arama toplamı 10 + 8 = 18.
+
+**14.12.2026 · Oturum 2: bilanço görüşmeleri, söz karnesi, aşağı yön kartı, büyümenin kalitesi**
+- **Kaynak:** 20 okunan kaynak. Birincil/veri 9: 2 AV dökümü, Fool dökümü, 10-Q tam metin, 10-K taahhüt notu, 3 UW tablosu, OpenCapital. Yazı/aktarım 10: stock3, TradingKey, Finsee, Earnings Whispers, TECHi, 2 Tikr, Futurum, Finimize, Panabee. 1 eski: Stocktwits 2025. **X:** 8 arama (ayı, görüşme/LTA, açığa satıcı/nakit, haber, yönetim sözleri, boğa, opsiyon, rakip; ~1.450 kredi), 3 tam metin, 1 yanıt dizisi; toplam X 26. **Kurum:** 6 (Citi 440, Rosenblatt 400, Needham 340 UW'de Kasım teyitli; BI ve Citi NVDA notu @carrioresearch aktarımı; BofA 240 hâlâ teyitsiz; B.Riley 297 Ekim).
+- **Yeni öğrendiklerim:**
+  1. **Söz karnesi %80** (22 sonuçlanmış söz). Çeyreklik rehber 11/12, takvim sözleri %65 (multi-rail 2026 2Y → 2027 1Y; endüstriyel toparlanma 2 kez ertelendi).
+  2. **Pist 10,5 ay** (Q1 hızı; 4Ç ortalamasıyla 19,9) → finansman riski satırı. Borcun ~4,0 mr $'ı fiilen 2029'da vadeli; 2 mr $ geri alımın finansman planı yok.
+  3. **"Müşteri nakdi > capex" sözü yalnız NVIDIA hissesiyle doğru.** Gerçek ön ödeme artışı capex'in ~%14'ü. 13.12 kartında A'nın "güçlü ayırt edici" kanıtı (63 → 333) yön olarak doğru, büyüklükçe küçük.
+  4. Stok üç kalemde eşit hızda büyüyor (+%26-32); mamul stok şişmiyor. B'nin "satılmayan ürün" okumasına karşı zayıf kanıt.
+  5. NVIDIA fiyat koruması tetiklenmeden bitti; 4,35 / 4,00 farkı kiralama (346 mn $); BIS/Huawei soruşturması 2025'ten beri açık, görüşmelerde hiç konuşulmadı.
+  6. Geçiştirilen soru 2-3 → 5 (Kasım); dört görüşmede işletme nakdi soran analist yok. CFO'nun Barclays'teki FCF açıklaması muhasebe olarak tutarsız.
+  7. X'te "yönetici 50 mn $ aldı" iddiası UW Form 4'te yok (gerçek: 1.000 hisse, ~0,22 mn $). X'te hâlâ ciddi ayı yok; en yakın ayı içeriği BI'ın neocloud capex −%40 kesintisi (@carrioresearch).
+- **Önceki görüşle fark:** 13.12'de ön ödemeler nakit sorununu dengeleyen en güçlü kanıttı. Bugün büyüklüğü küçüldü (capex'in %14'ü). Finansman tarafına ölçülebilir pist eklendi (10,5 ay). Rehber güvenilirliği talep tarafını destekliyor (+), ama o zaten fiyatlıydı.
+- **Görüşüm şimdi:** Tez olasılığı önerisi **58 → 55 (08 §9 zayıf −3).** Gerekçe: pist <18 ay ve sözleşmeli tabanın küçüklüğü yeni ve ölçülebilir; nakit yakımının kendisi 12-13.12'de sayıldığı için yeniden sayılmadı (çifte sayım kontrolü). Söz karnesi %80 nötr-olumlu, ayrı puan verilmedi, çünkü rehber talep tarafını ölçüyor, nakdi değil. Nakit kartı: Aralık işletme nakdi ≥0 olasılığı 58 → 55. **Güven %55.**
+- **Muhakeme (13):** Soru: "Müşteri nakdi COHR'un capex'ini finanse ediyor mu?" A: yönetim (CEO/CFO Barclays), @saso_capital, @outliercapx. B: 10-Q hesabımız, Earnings Whispers, JPM yazısı. Tür: tanım farkı (NVIDIA hissesi müşteri nakdi mi?). Ayırt edici: Q2 FY27 sözleşme yükümlülüğü. A doğruysa ≥600 mn $ ve işletme nakdi ≥0; B doğruysa <450 ve işletme nakdi <0. Görülen: 63 → 333 (Q1). Ön hüküm B %70 (geçmiş 4Ç için B kesin; ileriye dönük ≈04.12 LTA peşin nakdi A'ya şans bırakıyor). Belirleyici: 03.02.2027.
+- **Açık sorular → yarın (oturum 3: dış görüşler ve konumlanma):** ÖZET KARTI'ndaki 1-6. Ayrıca Q1 FY27 segment kârı (çeyreklik marj yönü), FY26 10-K RPO notu, kurum notları (BofA, JPM, MS, GS, Barclays O'Malley), UW konumlanma (§7-5), Bloomberg Intelligence neocloud notunun birincil teyidi.

@@ -40,3 +40,25 @@ tarih,kaynak,alan,konu,iddia,yon,vade,sonuc,not
 2026-11-09,RKLB yönetimi (Spice),hisse,küçük fırlatma büyümesi,2027'de küçük fırlatma (Electron+HASTE) geliri %20+ büyür; ~15 HASTE görevi,+,2028-02-28,,FY2027 sonuçları
 2026-11-10,Advanced Television,hisse,Neutron takvimi,Neutron ilk uçuşu Ekim 2027'ye kaydı,-,2027-10-31,,kaynak belirtilmemiş; şirket yalnız 'en erken 2027' diyor; doğrulanamadı
 2025-03-04,Bleecker Street Research (açığa satıcı),hisse,Neutron takvimi,"Neutron 2025 ortası değil, 2026 ortası-2027 ortası arasında uçar; şirket para toplamak zorunda kalır",-,2027-06-30,,iki parçası da şimdiye kadar doğru gidiyor (2025-26 kaçtı; 2025-26'da ~5 mr $ hisse satışı)
+2026-12-14,HSBC,makro,Fed tavanı,"Mart 2027'de 1 artış daha (%4,25-4,50) sonra bekleme",asagi,2027-04-30,,Ölçü: Fed üst bandı 30.04.2027 = 4
+2026-12-14,Citi,makro,Fed yolu,Ocak 2027 artışı sonra Haziran/Eylül/Kasım 2027 indirim,asagi,2027-12-31,,Ölçü: 31.12.2027 üst band ≤ Ocak sonrası seviye −75 bp
+2026-12-14,PGIM,makro,Fed tavanı,"12 ayda ~100 bp ek artışla politika faizi %5,00; riskler yukarı",yukari,2027-11-30,,Ölçü: üst band ≥ 5
+2026-12-14,BlackRock BII,makro,10y,10 yıllık getiri 2027'de %5'in üstünde kalır,yukari,2027-12-31,,Ölçü: 10y yıl ortalaması > 5
+2026-12-14,Yardeni Research,makro,Fed + hisse,"10.12 satışı kapitülasyon; endeksler 20.11 düzeltme diplerini korur; 2027'de yalnız 1 artış (%4,25-4,50 tepe)",asagi,2027-03-31,,Ölçü: S&P 20.11 kapanış dibinin altına inmez + üst band 30.04.2027 ≤4
+2026-12-14,Deloitte,sektor,bellek capex payı,Belleğin hiper ölçekli capex payı 2027'de yarının üstünde,yukari,2028-03-31,,Ölçü: 2027 bellek harcaması / hiper ölçekli capex > %50 (TrendForce/şirket verisi)
+2026-12-14,GE Vernova (Strazik),sektor,GEV gaz,"2026 sonunda >=130 GW, 2027 sonunda >=150 GW sözleşmeli gaz (>=90 GW kesin sipariş); Q4 2026 yeni gaz sözleşmesi 15-20 GW",yukari,2027-01-27,,yönetim sözü
+2026-12-14,Rothschild & Co Redburn (Toyne),sektor,GEV,"GEV hedef 590 $; 2030'larda gaz türbini arz fazlası, türbin marjlarında düşüş",asagi,2027-12-04,,12 ay hedef
+2026-12-14,Dell'Oro,sektor,sıvı soğutma,"Sıvı soğutma pazarı 2026'da >12 mr $, 2030'da ~30 mr $; kapasite kısıtı 2027 sonu-2028 başı çözülür",yukari,2028-06-30,,
+2026-12-14,Wood Mackenzie,sektor,trafo,"ABD güç trafosu açığı 2026'da ~%15, trafo fiyatları önümüzdeki yıl +%4-10",yukari,2027-07-01,,
+2026-12-14,Jefferies (Volkmann),hisse,VRT,"VRT Hold, hedef 210 $ (önce 265)",yatay,2027-12-04,,
+2026-12-14,COHR yönetimi (Barclays 09.12),hisse,COHR,"PhotonLink geliri Mart 2027 çeyreğinde >100 mn $, Aralık 2027 çeyreğinde yıllık 1 mr $+ hız",+,2027-12-31,,söz karnesinde
+2026-12-14,COHR yönetimi (Barclays 09.12),hisse,COHR,InP lazer darboğazı 12-18 ay daha sürer,+,2028-06-30,,Earnings Whispers aktarımında analistler 2028'de InP arz fazlası riskini sordu
+2026-12-14,COHR CFO (Barclays 09.12),hisse,COHR,Negatif FCF geçici; capex geri dönüşü ~18 ay,+,2028-03-31,,FY28 FCF pozitif olmalı; 03.02.2027 Q2 FY27 işletme nakdi ilk sınav
+2026-12-14,COHR yönetimi (Q1 FY27),hisse,COHR,2028 sonundan önce >%45 brüt marjlı çeyrek,+,2028-12-31,,söz karnesinde
+2026-12-14,Rocket Lab (Spice),hisse,RKLB seyrelme,"Iridium sonrası 1-1,5 mr $ likidite kalır; seyreltici işleme gerek yok",yukari,2027-12-31,,Ölçü: K-002 (Iridium hariç 12 ayda hisse +%10 ya da yeni ATM); 18 ayda 5 ATM geçmişi
+2026-12-14,Rocket Lab (Beck),hisse,Neutron takvimi,Yeni Neutron hedef tarihi Q1 2027 civarı açıklanacak; ilk uçuş 2027,yukari,2027-03-31,,Takvim sözlerinde tutma 0/9
+2026-12-14,Rocket Lab (8-K 10.08),hisse,Neutron rampa,Neutron rampaya Q4 2026'da teslim edilecek,yukari,2026-12-31,,14.12'de 1. kademe tankı montajda; tutmaması bekleniyor
+2026-12-14,Rocket Lab (Spice),hisse,RKLB FAVÖK,Adj FAVÖK ilk başarılı Neutron uçuşundan sonraki 6 ay içinde pozitif,yukari,belirsiz,,Ağustos'ta 'sonraki çeyrek' deniyordu
+2026-12-14,Rocket Lab (Spice),hisse,RKLB fırlatma,"2027'de küçük fırlatmada %20+ büyüme, ~15 HASTE",yukari,2027-12-31,,2026: 21 → ~24 fırlatma
+2026-12-14,Morgan Stanley (Liwag),hisse,Neutron kadansı,"Neutron 2027'de 2 fırlatma, 2030'da 10",yukari,2030-12-31,,Kaynak X @Kalshi_Finance 13.12; MS hedefi 103 $ Overweight
+2026-12-14,Rocket Lab (Spice),hisse,RKLB gelir 2027,2027 geliri ~2 mr $ (Iridium dahil),yukari,2027-12-31,,Iridium kapanış tarihine bağlı

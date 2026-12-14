@@ -23,3 +23,5 @@ COHR,2026Q3,nongaap_brut_marj,0.406,"Q2 FY27 rehber %40-42; hedef CY2028 sonu >%
 COHR,2026Q3,net_borc_mn,2247.7,"borc 4000,6 - nakit 1552,9 - KV yatirim 200 (kisitli nakit 583 haric); Haz-26: 1235,2; ceyrekte +773 yeni yabanci istirak kredisi"
 COHR,2026Q2,net_borc_mn,1235.2,"borc 3222,2 - nakit 1162 - KV yatirim 825"
 COHR,2026Q3,seyreltilmis_hisse_mn,202.0,"1 yil once 190,7 (+%5,9: Nvidia 7,79 mn + SBC); 2 mr $ geri alim yetkisi (19.11.2026)"
+COHR,2026Q3,stok_kirilim_mn,3341,"10-Q: hammadde 871 (+%32) / yarı mamul 2.011 (+%29, payı %60) / mamul 459 (+%26); üçü de aynı hızda büyüyor, tek kalemde şişme yok"
+COHR,2026Q3,pist_ay,10.5,"likidite 3.044 (nakit+KV 1.753, revolver 669, iştirak hatları ~622) / Q1 FY27 FCF yakımı 289/ay; son 4Ç ortalamasıyla 19,9 ay; kod/cohr_asagi_yon.py"

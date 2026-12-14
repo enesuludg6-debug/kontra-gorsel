@@ -1,12 +1,14 @@
-# Elektrik, enerji, soğutma defteri · durum: 1/5 oturum · olgun: hayır
+# Elektrik, enerji, soğutma defteri · durum: 2/5 oturum · olgun: hayır
 
 Kapsam: VRT, NVT (portföy); emsaller ETN, GEV, PWR, BE, FPS, VICR, MOD, Schneider, ABB, Siemens Energy. Tez: "güç ve soğutma darboğazı sürer" (04 satır 39).
 
 ## ÖZET KARTI (her oturum günceller; önce bu okunur)
-- **Görüş:** Talep tarafı 2027 için hâlâ yukarı, ama sektör iki farklı döngüye ayrılıyor. (a) **Güç üretimi ve şebeke** (GEV, Siemens Energy, PWR): birikmiş sipariş 1,5-4,2 yıllık gelir, gaz türbini kuyruğu 2032'ye uzandı, fiyatlar 2026'da kW başına yaklaşık %50 arttı. Darboğaz tezi burada birincil veriyle güçlü. (b) **Beyaz alan ekipmanı** (VRT, NVT, MOD, FPS; güç dağıtımı, UPS, soğutma): birikmiş sipariş yalnız 0,5-1,2 yıllık gelir, görünürlük optikle aynı sınıfta (CIEN 1,27x). Buradaki asıl risk talebin kendisi değil, devreye alma hızı. Güç bulunamazsa bu ekipmanın sevkiyatı da sağa kayar (GS: zamanında devreye girme oranı geçmişte %72, 2027'de ~%60, 2028'de ~%50 bekleniyor). Neocloud kesintisi (BI −%40) yılda ~129 mr $ capex demek; hiper ölçekli 2027 tahminlerindeki yukarı revizyonlar bunun büyük kısmını telafi ediyor.
-- **Güven %:** 61 (tez 59 → öneri +3 zayıf → 62; gerekçe aşağıda oturum 1'de)
-- **Açık sorular:** (1) GEV Q4 gaz siparişi gerçekten 15-20 GW mı (27.01)? (2) VRT 2027 organik büyüme rehberi 2026'nın %38'inin üstünde mi (10.02)? (3) Neocloud payı: VRT/NVT/MOD siparişlerinde neocloud ve kolokasyon payı ölçülebilir mi (Dell'Oro 3Ç26)? (4) GEV'in SoftBank Ohio sözleşmesi, Nvidia'nın 105 mr $ garanti verdiği SB Energy Ohio sahasıyla aynı mı (doğrulanmadı)? (5) BofA'nın 162 → 145 GW indirimi başka kurumlarda da var mı?
-- **Son güncelleme:** 13.12.2026 (oturum 1)
+- **Görüş:** Talep tarafı 2027 için hâlâ yukarı, ama sektör iki farklı döngüye ayrılıyor. (a) **Güç üretimi ve şebeke** (GEV, Siemens Energy, PWR): birikmiş sipariş 1,5-4,2 yıllık gelir, gaz türbini kuyruğu 2032'ye uzandı. Fiyat: GEV'e göre yeni gaz sözleşmeleri 2025 sonuna göre +10-20 puan (oturum 1'deki X kaynaklı "+%50/kW" ifadesi oturum 2'de düzeltildi). Darboğaz tezi burada birincil veriyle güçlü. (b) **Beyaz alan ekipmanı** (VRT, NVT, MOD, FPS; güç dağıtımı, UPS, soğutma): birikmiş sipariş yalnız 0,5-1,2 yıllık gelir, görünürlük optikle aynı sınıfta (CIEN 1,27x). Buradaki asıl risk talebin kendisi değil, devreye alma hızı. Güç bulunamazsa bu ekipmanın sevkiyatı da sağa kayar (GS: zamanında devreye girme oranı geçmişte %72, 2027'de ~%60, 2028'de ~%50 bekleniyor). Neocloud kesintisi (BI −%40) yılda ~129 mr $ capex demek; hiper ölçekli 2027 tahminlerindeki yukarı revizyonlar bunun büyük kısmını telafi ediyor.
+- **Arz tarafı (oturum 2):** Darboğazlar farklı tarihlerde çözülüyor. Şebeke bağlantısı (7-10 yıl) ve büyük trafo/GSU (128-160+ hafta; açık 2025'te ~%30, 2026'da ~%15) 2028-30'a kadar sürer. Gaz türbini GEV'de 2032'ye kadar dolu, ama sözleşmeli 122 GW'ın %48'i (58 GW) yalnız slot rezervasyonu ve ilk çözülmeler geldi (SoftBank 3,7 mr $ zarar, Siemens Energy'de süresi dolan slot). Sıvı soğutma ve beyaz alan gücünde kapasite kısıtı Dell'Oro'ya göre 2027 sonu-2028 başında çözülüyor; ~100 CDU satıcısı var. **Fiyatlama gücü marjda yalnız VRT ve GEV'de görünüyor:** son 4 çeyrek brüt marj VRT +239 bp, GEV +225 bp; NVT −200 bp, ETN −305 bp (GAAP; satın alma ve tarife etkisi var). Portföydeki beyaz alan, darboğazın en erken çözülen halkasında.
+- **Güven %:** 59 (öneri 62 → 59, −3 zayıf; gerekçe oturum 2'de)
+- **Beklenti evresi (12 §14-4, yalnız etiket):** VRT evre 1 (52 haftalık aralığın %10'unda, al oranı %69) · GEV evre 1 (%13, %64) · NVT evre 2 (%17, %88) · ETN evre 2 (%6, %80). Coşku (evre 3) yok. Kaynak: `veri/sektor_evre.csv`.
+- **Açık sorular:** (1) GEV Q4 (27.01): gaz siparişi 15-20 GW, rezervasyondan kesin siparişe dönüşüm ve rezervasyon payı (%48) düşüyor mu? (2) VRT 2027 organik büyüme rehberi ve Q4 brüt marjı (10.02). (3) NVT ve ETN brüt marj düşüşünün ne kadarı satın alma/tarife, ne kadarı fiyat? (4) PJM/ERCOT: Batch Zero'daki 180 GW'ın 2027-28'de enerjilenecek kısmı. (5) 800V DC'de Delta'nın Nvidia raf payı ve VRT'nin karşılığı.
+- **Son güncelleme:** 14.12.2026 (oturum 2)
 
 ## Okunan kaynaklar (tekrar okunmaz)
 1. Vertiv Q3 2026 basın bülteni · 28.10.2026 · https://finviz.com/news/409734/
@@ -50,6 +52,36 @@ Kapsam: VRT, NVT (portföy); emsaller ETN, GEV, PWR, BE, FPS, VICR, MOD, Schneid
 39. Unusual Whales: VRT, NVT, ETN, GEV, PWR, FPS, BE, MOD fiyat/beta/piyasa değeri; VRT 1 yıllık kapanış serisi · 13.12.2026 · UW get_company_info, get_ticker_close_prices
 X (6 arama): @TheValueist (IREN görüşmesi, 08.11; Eaton-Boyd ve VRT raporu, 23.06), @kimmonismus (trafo, 04.04), @ShanuMathew93 (WoodMac, 03.05), @ftr_investors ve @josenajarro (GEV Goldman konferansı, 03.12), @convequity (türbin fiyatı, 01.12), @julibriskman ve @JohnDWalke zaman akışları (NJ/VA/Ohio siyaseti, Hawley, Karman), @geokoutalidis (Kentucky PSC–WULF, 11.12).
 Erişilemedi/boş: fortune.com VRT Q3 dökümü (yalnız katılımcı listesi), investors.vertiv.com (URL çok uzun), sharecast Schneider (URL çok uzun).
+**Oturum 2 (14.12.2026):**
+40. TIKR: SoftBank 3,7 mr $ türbin zararı · 18.11.2026 · https://www.tikr.com/blog/softbank-takes-a-3-7-billion-hit-to-cancel-13-gw-of-turbines-testing-ge-vernova
+41. FourWeekMBA: SoftBank kesintisi ve GEV 58 GW slot · 11.2026 · https://fourweekmba.com/ai-softbanks-3-7b-turbine-cut-tests-ge-vernovas-58-gw-slots/
+42. Aktiencheck: Siemens Energy süresi dolan slot rezervasyonu · 10.12.2026 · https://aktiencheck.de/artikel/siemens-energy-aktie-dax-verlierer-des-tages-2026-12-10
+43. Bisnow: ERCOT 18 proje / 11 GW durduruldu · 12.2026 · https://www.bisnow.com/news/national/data-center-development/texas-presses-pause-on-18-data-center-projects-grid-connection-after-audit
+44. Texas Tribune: ERCOT Batch Zero 344 proje / 180 GW · 10.12.2026 · https://www.texastribune.org/2026/12/10/texas-data-centers-ercot-electrical-grid-water-use/
+45. Vertiv basın bülteni: BAE ikinci fabrika · 08.12.2026 · https://www.vertiv.com/en-us/about/news-and-events/corporate-news/2026/vertiv-expands-uae-power-manufacturing-capacity-to-support-growing-ai-and-digital-infrastructure-demand/
+46. Data Center Frontier: PORTS-Pike 8 GW kampüs · 20.08.2026 · https://www.datacenterfrontier.com/hyperscale/article/55398883/ports-pike-takes-shape-as-an-8-gw-ai-infrastructure-model
+47. POWER Magazine: trafolar 2026 (WoodMac verisi) · 02.01.2026 · https://powermag.com/transformers-in-2026-shortage-scramble-or-self-inflicted-crisis/
+48. Wood Mackenzie basın bülteni: EO 14420, Çin ekipman yasağı · 31.08.2026 · https://www.woodmac.com/press-releases/us-executive-order-banning-chinese-bulk-power-equipment-set-to-worsen-critical-transformer-shortage/
+49. Reuters/Cybernews: kamu hizmetleri ekipmanı 5 yıl önceden alıyor · 09.07.2026 · https://cybernews.com/tech/data-center-power-utilities-grid-equipment/
+50. EC&M: şebeke ekipmanı yatırımları · 06.01.2026 · https://www.ecmag.com/magazine/articles/article-detail/investment-by-grid-equipment-makers-could-ease-shortage
+51. SemiAnalysis: "2026 kapasitesinin yarısı gecikti" iddiasına itiraz · 18.06.2026 · https://newsletter.semianalysis.com/p/stop-saying-half-of-2026-us-datacenter
+52. Dell'Oro: sıvı soğutma pazarı 2030 tahmini · 08.12.2026 · https://www.delloro.com/newsroom/data-center-liquid-cooling-market-forecast-2030/
+53. TrendForce: 800V HVDC ilk sevkiyatlar 3Ç26 · 15.06.2026 · https://www.trendforce.com/news/2026/06/15/news-nvidia-google-may-be-first-to-adopt-800v-hvdc-initial-3q26-shipments-may-boost-delta-and-infrastructure-suppliers/
+54. KGI: Delta Electronics şirket notu · 20.04.2026 · https://www.kgi.com.hk/en/-/media/files/kgishk/research-reports/tw-reports/delta-electronics_2308-tt_20042026.pdf
+55. Eaton Q3 2026 basın bülteni · 03.11.2026 · https://finviz.com/news/414001/
+56. Futurum: ABB Q3 2026 · 10.2026 · https://futurumgroup.com/insights/abb-q3-fy-2026-earnings-show-record-orders-outpacing-revenue-on-data-centers/
+57. Panabee: Vicor Q3 2026 (yapay zekâ özeti, rakamlar teyitli değil) · 10.2026 · https://www.panabee.com/news/vicor-earnings-q3-2026-report
+58. GE Vernova Goldman Sachs konferansı dökümü (şirket PDF) · 03.12.2026 · https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf
+59. TIKR: Rothschild & Co Redburn GEV indirimi (1.200 → 590 $) · 04.12.2026 · https://www.tikr.com/blog/rothschild-co-redburn-just-cut-its-ge-vernova-target-from-1200-to-590
+60. Ad-hoc-news: Jefferies VRT hedefi 265 → 210 $ · 04.12.2026 · https://www.ad-hoc-news.de/boerse/news/corporate-news/vertiv-stock-jefferies-cuts-price-target-to-usd-210/70635767
+61. Morningstar "Powering AI" (eski; kurum kıyası) · 13.10.2025 · https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/bltb6fe3761e21015ff/68ece02b1ec73e7791cfa083/Powering_AI.pdf
+62. MarketBeat/Nasdaq: JPM "planlanan 2027 kapasitesinin %60'ı başlamadı" · 26.06.2026 · https://www.nasdaq.com/articles/data-center-delays-create-opportunity-these-3-stocks
+63. Ciena Q4 FY2026 görüşme dökümü (optik kıyas) · 10.12.2026 · https://www.benzinga.com/content/64031190/ciena-q4-2026-earnings-call-transcript
+64. stockanalysis: NVT tahminleri (10.2026, eski) · https://stockanalysis.com/stocks/nvt/forecast
+65. Unusual Whales: VRT, NVT, ETN, GEV çeyreklik gelir tabloları (2024Q3-2026Q3); analist notları (06-12.2026); VRT/ETN/GEV 1 yıllık kapanış · 14.12.2026
+66. Alpha Vantage: ETN EPS tahminleri (2026 13,78; 2027 16,47; 30 günde 13 yukarı / 3 aşağı revizyon) · 14.12.2026
+X (6 arama + 2 tam metin + 2 yanıt): @DanielTNiles (2018 benzetmesi; SoftBank/Siemens/ERCOT, 13.12), @TheTranscript_ (GEV CEO "2027 sonunda 2032'ye kadar dolu", 12.12), @SecondConquest (kanat/kanatçık darboğazı, 07.12), @statementdog (Delta sıvı soğutma, 07.12), @LondonRealTV (Dell'Oro sıvı soğutma), @MMMTwealth (güç ~2030 zirve), @LusshusLezlife (ERCOT), yanıtlarda @elteslaengineer (sıcak bölüm dökümleri).
+Erişilemedi/boş: pv-magazine trafo yazısı (yönlendirme döngüsü), Zacks NVT Q3 özeti (boş sayfa), AV GEV tahminleri (istek sınırı).
 
 ## Talep haritası (rakamla; tanım farkları önemli)
 
@@ -95,7 +127,8 @@ Fiyatlar UW 11.12 kapanışı (VRT 172,29; diğerleri UW son fiyat, ücretsiz he
 | MOD | DC +%95; FY27 DC rehberi +%80-90 | – | – | Q2'de >1 mr $ DC siparişi (rekor) | 4 çeyrektir rekor | – (4. oturum) | 2,26 |
 | Siemens Energy | FY26 +%15,5 | 164 mr € | ~3,7x | ~1,5 (kaba) | Gaz Hizmetleri sipariş +%46; 104 GW taahhüt | – | – |
 | Schneider | Q3 organik +%16,9; Kuzey Amerika +%19,9 | Rekor (rakam yok) | Görünürlük 2027-28 | – | DC siparişi son 4 çeyreğin 3'ünde üç haneli | BofA: 14,9x ileri FD/FVÖK | – |
-| VICR, ABB | 2. oturumda | | | | | | |
+| VICR | Q3 +%79 (197 mn $); brüt marj %68 (önceki yıl %58) | 406 mn $ (çeyrekte +%7) | ~0,5x | – | Hiper ölçekli, az sayıda müşteri | – | – |
+| ABB | Q3 gelir +%14 (9,7 mr $) | – | – | 1,24 | Sipariş +%40 (12,06 mr $); Elektrifikasyon +%70; DC üç haneli; fiyat ~%3 | – | – |
 
 **Kıyas: elektrik/soğutma ↔ optik (talep görünürlüğü ve neocloud bağımlılığı)**
 | Ölçü | Güç üretimi ve şebeke (GEV, ENR, PWR) | Beyaz alan (VRT, NVT, FPS, MOD) | Optik (CIEN, COHR) |
@@ -106,6 +139,54 @@ Fiyatlar UW 11.12 kapanışı (VRT 172,29; diğerleri UW son fiyat, ücretsiz he
 | Neocloud bağımlılığı (dolaylı) | Düşük-orta: kamu hizmetleri + hiper ölçekli; ama SoftBank/OpenAI Ohio tek başına <8 GW | Orta: neocloud'lar kolokasyon/geliştirici üzerinden; Dell'Oro'da en hızlı büyüyen segment | Orta-yüksek: neocloud GPU kümeleri Nvidia ağı üzerinden optik çekiyor; CIEN doğrudan bulut +%68 |
 | Siyasi/izin riski | Yüksek (faturalar, PJM kapasite fiyatı) ama siparişi uzatıyor | Yüksek: saha durursa sevkiyat kayar | Düşük (saha izni dolaylı) |
 **Hüküm:** Görünürlük sırası: şebeke/üretim > optik ≈ beyaz alan. Portföydeki VRT ve NVT en kısa görünürlüklü alt grupta; GEV/PWR türü uzun döngü portföyde yok. Neocloud kesintisine en duyarlı kalemler beyaz alan ve optik; ikisi aynı kümeden etkilenir (çift sayılmamalı).
+
+## Arz, rekabet ve darboğaz (oturum 2)
+
+**Arz tarafı kıyas tablosu**
+| Şirket | Kapasite genişlemesi | Teslim süresi | Fiyat artışı | Brüt marj eğilimi (son 4Ç / önceki 4Ç, bizim hesap) | Çin/rakip riski |
+|---|---|---|---|---|---|
+| GEV (gaz) | Yıllık ~20 → 30 GW (2030); tedarik zinciri eklemelerinin %80'i 2027 sonunda | Slotlar 2032'ye; "2027 sonunda 2032'ye kadar dolu" | Yeni gaz sözleşmeleri 2025 sonuna göre +10-20 puan; Elektrifikasyon sipariş fiyat endeksi yüksek tek hane | %19,5 → %21,7 (+225 bp); Q3 %24,6 (+554 bp yıllık) | Çin yok (H sınıfı). Siemens, Mitsubishi, Caterpillar/Bloom ikameleri. Redburn: 2030'larda arz fazlası |
+| Siemens Energy | Gaz kapasitesi FY2028'e kadar dolu | – | – | – (oturum 4) | Süresi dolan slot rezervasyonu (müşteri SoftBank olabilir; Citi/JPM tahmini) |
+| ETN | Güney Carolina 340 mn $ (2027); COL Group (Avrupa); Q3 capex 275 mn $ | Şalt 44 hafta (WoodMac 2025) | Açıklanmadı | %38,1 → %35,0 (−305 bp, GAAP). Segment marjı toplam +30 bp, Elektrik Amerika yıllık ~−50 bp | Boyd ile sıvı soğutmaya girdi; Delta, Schneider |
+| VRT | BAE 2. fabrika: bölgesel PowerBar (busbar) kapasitesi +%120 | 12-18 ay (yalnız kesin PO) | Fiyat-maliyet pozitif (Q3) | %35,7 → %38,1 (+239 bp) | Delta (sıvı soğutma 9A26 1,9 mr $; 2026 +%70-80), Schneider-Motivair, Eaton-Boyd |
+| NVT | Sıvı soğutma kapasitesi artırılıyor (Q3 dökümü, oturum 1) | – | – | %38,6 → %36,6 (−200 bp; satın alma + tarife etkisi ayrıştırılamadı) | Aynı sıvı soğutma rakipleri |
+| ABB | Bazı ürün hatları 2027'de yeni fabrikalar açılana dek tam kapasite; capex ~1 mr $/yıl | DC teslimi 12-24 ay | ~%3, emtia enflasyonunu ancak karşılıyor | Elektrifikasyon faaliyet marjı +110 bp (%25,6) | Mitsubishi Electric ile Japonya'da ortak girişim |
+| Delta (Tayvan) | Sıvı soğutma 2025 48 → 2026T 81 → 2027T 110 mr NT$ (KGI) | – | – | – | 800V DC raf (660 kW), ilk sevkiyat 2Y26; VR300'de HVDC "kaçınılmaz" (KGI) |
+| VICR | – | – | – | Q3 %68 (+~10 puan yıllık; telif geliri dahil) | 800V'de Delta, Lite-On, Flex karşısında modül tedarikçisi |
+| Trafo sektörü (WoodMac) | Kuzey Amerika'da ~1,8-2 mr $ yatırım (Hitachi 457 mn $ South Boston 2028'de devrede, Siemens Charlotte 150 mn $, Hyosung 157 mn $) | Güç trafosu 128 hafta; GSU 144 → >160 hafta (1Ç26); YG kesici 77 → 125 hafta | 2019'dan beri güç trafosu +%77, OG şalt +%50, kesici +%47 (2021'den); önümüzdeki yıl +%4-10 | – | EO 14420: Çin'den toplu güç ekipmanı ithalatı yasak (2025'ten beri ~22 mr $ ithalat); DC'ler süre kısaltmak için Çin trafosu kullanıyordu (xAI–Sieyuan) |
+
+**Fiyatlama gücü kanıtı (12 §10-4; `kod/sektor_arz_olcu.py` → `veri/sektor_brut_marj.csv`):** Gelir 2024Q3-2026Q3 arasında VRT +%108, NVT +%94, ETN +%41, GEV +%42 büyüdü. Yalnız VRT ve GEV'de brüt marj genişledi. NVT ve ETN'de GAAP brüt marj düştü. ETN'nin segment marjı korunuyor (+30 bp), yani düşüşün bir kısmı satın alma muhasebesi ve karışım etkisi; ama Elektrik Amerika segmentinde de yıllık ~−50 bp var. ABB'de fiyat ~%3 ve emtia enflasyonunu ancak karşılıyor. **Hüküm:** Fiyatlama gücü üretimde (GEV) net, beyaz alanda yalnız VRT'de var. Bu, "darboğaz = fiyatlama gücü" denkleminin beyaz alanın genelinde tutmadığını gösteriyor.
+
+**Darboğaz nerede ve ne zaman çözülür (kaynaklı tahmin):**
+| Halka | Bugünkü kısıt | Çözülme penceresi | Dayanak |
+|---|---|---|---|
+| Şebeke bağlantısı | Metro bölgelerde 7-10 yıl; ERCOT'ta 180 GW Batch Zero ilerliyor, %10'u kendi üretimini planlıyor | 2030+ | SemiAnalysis, ERCOT/Texas Tribune |
+| Gaz türbini | GEV 2032'ye dolu; Mitsubishi 2031 teslim; kanat/kanatçık ve sıcak bölüm dökümleri dar boğaz | Kapasite 2028-30'da artıyor; fiyat artışı 2027-28'de zirve; Redburn'e göre 2030'larda fazla | GEV GS dökümü, Redburn, X @SecondConquest |
+| Büyük güç trafosu / GSU | 128-160+ hafta; açık 2025 ~%30 → 2026 ~%15; GSU açığı 2025'te %100 → 2030'da <%10 | 2028-30 (Çin yasağı geciktiriyor) | WoodMac (POWER, EC&M, WoodMac EO bülteni) |
+| YG kesici / şalt | Kesici 125 hafta; şalt 44 hafta; DC talebi şalt açığını büyütüyor | 2027-28 (ABB, ETN yeni fabrikaları 2027) | WoodMac/Reuters, ABB, ETN |
+| Sıvı soğutma | 2026 >12 mr $; ~100 CDU satıcısı | **2027 sonu-2028 başı**; sonra uzun kuyrukta fiyat baskısı | Dell'Oro 08.12.2026 |
+| Beyaz alan güç dağıtımı (UPS, PDU, busbar) | Teslim 12-24 ay | 2027 (VRT BAE +%120, ABB yeni hatlar) | Vertiv, ABB |
+
+**VRT BAE fabrikası siparişe göre mi, önden mi?** Bültende sipariş ya da müşteri adı yok; yalnız "bölgedeki ve küresel talep" var. Ürün busbar (PowerBar). **Önden kurulmuş, belirsiz** (siparişe bağlandığına dair kanıt yok). Ölçeği küçük, VRT'nin toplam kapasitesini belirgin değiştirmez.
+
+**Kıyas: elektrik ↔ optik (arz kısıtı ve fiyatlama gücü)**
+| Ölçü | Üretim/şebeke (GEV, trafo) | Beyaz alan (VRT, NVT, ETN) | Optik (CIEN, COHR) |
+|---|---|---|---|
+| Kısıtın kaynağı | Fiziksel kapasite (döküm, trafo fabrikası) + Çin yasağı | Montaj kapasitesi; giriş engeli düşük (~100 CDU satıcısı) | InP lazer ve epitaksi; COHR CTO: "InP 2027 sonuna kadar dolu" |
+| Çözülme | 2028-30 | 2027 sonu-2028 | CIEN: arz-talep dengesi 2028'den önce değil; RLS teslimi 4-5 çeyrek |
+| Marjda fiyatlama gücü | GEV +225 bp | VRT +239 bp; NVT −200, ETN −305 bp | CIEN düzeltilmiş brüt marj FY26 %44,3 (+160 bp), FY27 rehberi %46; COHR hedefi >%45'e yükseldi |
+| Fiyatın zamanlaması | Yeni sözleşmeler +10-20 puan, teslim 2028-29 | Anlık, ama rakip çok | LTA'larla 2027'de yeniden fiyatlama |
+| Çin riski | ABD'de yasakla dışlandı (ABD üreticisini korur, kıtlığı derinleştirir) | Tayvan (Delta) gerçek rakip; Çin dolaylı | Çinli alıcı-verici üreticileri (Innolight, Eoptolink) fiyat baskısı; COHR görüşmede geçiştirdi |
+**Hüküm:** Arz kısıtının süresi ve marj kanıtı bakımından sıra **üretim/şebeke > optik > beyaz alan**. Optikte kısıt teknolojik (InP) ve marja yansıyor. Beyaz alanda kısıt montaj kapasitesinden geliyor ve 2027 sonunda çözülüyor; VRT dışında marja yansımıyor. Portföydeki VRT ve NVT, darboğaz tezinin en zayıf halkasında.
+
+**Beklenti evresi (12 §14-4, yalnız etiket; `veri/sektor_evre.csv`, fiyat 11.12.2026)**
+| Hisse | 52h aralıkta yer | Al oranı (06-12.2026, firma başına son not) | F/K yıl0 / yıl1 | Oran | Evre |
+|---|---|---|---|---|---|
+| VRT | %10 (149,83-376,23) | %69 (9/13; Hold: JPM, Jefferies, Baird; Sat: GLJ) | 24,1 / 17,4 | 1,39 | 1 (şüphe) |
+| GEV | %13 (614-1.175) | %64 (9/14; Hold: JPM, Redburn, Citi, Mizuho; Sat: GLJ) | 43,7 / 29,7 | 1,47 | 1 (şüphe) |
+| NVT | %17 (95-184) | %88 (7/8; Hold: Wells Fargo) | 20,6 / 16,3 (2027 EPS eski) | 1,26 | 2 (kabul) |
+| ETN | %6 (311-460) | %80 (8/10; Hold: JPM ×2 kayıt) | 23,2 / 19,5 | 1,20 | 2 (kabul) |
+Not: Evre 3 eşiği (al >%85 ve F/K oranı >2) hiçbirinde yok. Evre 1 etiketi bizim ek kuralımız (52h yer <%25 ve al <%75); yalnız etiket, ağırlık etkisi yok (13.03.2027'ye kadar).
 
 ## Boğa tezleri (varsayım → teyit) | Ayı tezleri (varsayım → teyit)
 **Boğa**
@@ -139,6 +220,22 @@ Fiyatlar UW 11.12 kapanışı (VRT 172,29; diğerleri UW son fiyat, ücretsiz he
 - **Önceki görüşle fark:** Önceki görüş tek blok olarak "darboğaz sürer" %59 idi. Şimdi darboğaz tezi üretim/şebeke halkasında daha güçlü, beyaz alanda belirsiz. SoftBank iptal ayısı kısmen çözüldü, ama aynı Ohio zinciri Nvidia garantisine bağlı olabilir (doğrulanmadı).
 - **Görüşüm şimdi:** %61 (öneri: tez 59 → 62, +3 zayıf).
 - **Açık sorular → yarın (oturum 2: arz, rekabet, darboğaz):** GEV Ohio ↔ SB Energy aynı saha mı? Trafo/şalt teslim süreleri (Wood Mackenzie, NEMA birincil veri). Eaton-Boyd ve Schneider-Motivair'in sıvı soğutmada VRT payına etkisi. 800V DC'de Delta, Flex, Lite-On rekabeti. VICR ve ABB rakamları. Dell'Oro 3Ç26 yayımlandı mı?
+
+**14.12.2026 · Oturum 2/5: Arz, rekabet ve darboğaz** · 27 yeni kaynak (24 web/belge + UW gelir tabloları, notlar, fiyatlar + AV ETN tahminleri; 3 sayfa erişilemedi) · 6 X araması (arz/kapasite-trafo, fiyat/marj, rakipler, tedarik zinciri-türbin, boğa, ayı) + 2 tam metin/yanıt çağrısı · yeni kurumlar: Jefferies (VRT Hold, hedef 265 → 210 $, 04.12), Wells Fargo (VRT Al 345, ETN Al 485, NVT Tut 190), UBS (ETN Al'a yükseltme, 08.09), Evercore (VRT Al 275, ETN Al 445), Morningstar (10.2025: VRT dar hendek, adil değer 119 $; ETN geniş hendek), Rothschild & Co Redburn (GEV indirim, 590 $), HSBC (GEV Al'a yükseltme). Barclays, DB ve Wolfe'un sektöre özel güncel notu bulunamadı.
+- **Açık sorulara cevaplar:**
+  - *GEV Ohio = SB Energy Ohio mu?* **Evet, aynı kampüs: PORTS-Pike (Piketon).** OpenAI ~8 GW BT kapasitesini 20 yıllığına kiralıyor. Nvidia ilk 4,25 GW için en çok 105 mr $ garanti veriyor. Uzun vadeli gaz vizyonu 9,2 GW; GEV'in "<8 GW tek saha" sözleşmesi bu. İlk ~800 MW 2028'de, gaz santralinin ilk fazı 3Ç28'de. Sonuç: dünkü Nvidia garantisi ve GEV'in tahsil ettiği nakit **aynı kökten** (çifte sayılmaz). Ayrıca SoftBank (SB7) 13 GW'ı aşan rezervasyonun bir kısmını (tahmini ~4 GW, aralık 3-6) iptal etti ve 3,7 mr $ zarar yazdı (2,85 mr $ iade edilmeyen avans); PORTS-Pike'ın 9,2 GW'ını tuttu.
+  - *Trafo/şalt teslim süreleri:* WoodMac birincil veri tabloda. NREL ve DOE'den yeni rakam bulunamadı.
+  - *Sıvı soğutmada VRT payı:* Pay rakamı yok. Dell'Oro'ya göre pazar 2026'da >12 mr $, ~100 CDU satıcısı var ve büyük satıcılar ölçekle konumunu güçlendiriyor. Delta'nın sıvı soğutması 2026'da +%69-80 büyüyor; bu, VRT'nin sipariş artışına (+%100) yakın. Eaton-Boyd ve Schneider-Motivair'in etkisi ölçülemedi. **Doğrulanamadı.**
+  - *800V DC:* Delta 660 kW raf gösterdi, ilk sevkiyat 2Y26. VRT, Schneider, Eaton ve Siemens Nvidia'nın referans mimarisinde. Lite-On ve Flex'e dair veri bulunamadı.
+  - *Dell'Oro 3Ç26 DCPI:* Yayımlanmadı (yalnız sıvı soğutma tahmini, 08.12).
+  - *BofA'nın GW indirimini başka kurum yaptı mı?* Bulunamadı. Redburn'ün GEV indirimi farklı mekanizmaya dayanıyor (talep değil arz fazlası). JPM (06.2026): planlanan 2027 kapasitesinin >%60'ı başlamadı.
+  - *ERCOT 2027:* Batch Zero'da 344 proje / 180 GW ilerliyor, 18 proje / 11 GW durduruldu. Ankete göre DC tüketimi 2027'de 25,8 GW olabilir; 131 GW 2028 sonuna kadar bağlantı istiyor. Enerjilenecek GW açıklanmadı.
+- **Yeni öğrendiklerim:** (1) GEV'in 122 GW'ının 58 GW'ı (%48) yalnız slot rezervasyonu. İlk çözülme geldi: SoftBank ~4 GW, GEV'in ~%3'ü; Siemens Energy'de de süresi dolan slot var. Kuyruk "2032'ye dolu", ama kalitesi sanıldığından düşük. İade edilmeyen depozitolar üreticiyi nakden koruyor. (2) GEV fiyatı: yeni gaz sözleşmeleri 2025 sonuna göre +10-20 puan; X'teki "+%50/kW" anlatısı fazla (dünkü özet kartında düzeltildi). (3) Brüt marj: VRT +239 bp, GEV +225 bp; NVT −200 bp, ETN −305 bp. (4) Sıvı soğutma kısıtı Dell'Oro'ya göre 2027 sonu-2028 başında çözülüyor. (5) ABD'nin Çin toplu güç ekipmanı yasağı (EO 14420) trafo açığını büyütüyor, ABD üreticilerini koruyor. (6) Dört hissenin hiçbiri coşku evresinde değil; VRT ve GEV şüphe evresinde.
+- **Önceki görüşle fark:** Dün darboğaz üretim/şebekede "güçlü", beyaz alanda "belirsiz" idi. Bugün beyaz alan için arz tarafı da zayıf: kısıt 2027 sonunda çözülüyor ve marj kanıtı yalnız VRT'de var. Üretim tarafında darboğaz sürüyor, ama rezervasyon kalitesi ve Redburn'ün 2030'lar arz fazlası görüşü yeni risk.
+- **Görüşüm şimdi:** %59 (öneri 62 → 59, −3 zayıf). Çifte sayım kontrolü: SoftBank iptali dünkü BI neocloud kesintisiyle aynı kökten (yapay zekâ finansmanı) geliyor; bu yüzden ayrı bir "orta" kanıt sayılmadı. Nvidia garantisi ve GEV Ohio aynı saha.
+- **Muhakeme Ç-3 · Gaz türbini kıtlığı 2032'ye mi uzanıyor, 2030'larda arz fazlasına mı dönüyor?** Soru: GEV Q4'te (27.01) en az 13 GW rezervasyon kesin siparişe dönüşür ve rezervasyon payı %48'in altına iner mi; 2027'de yeni sözleşme fiyatı artmaya devam eder mi? A (kıtlık sürer): GEV CEO ("2027 sonunda 2032'ye kadar dolu"), Mitsubishi (2031 teslim), Siemens Energy. B (arz fazlası riski): Redburn Toyne (kapasite 20 → 30 GW, Caterpillar ve Bloom ikamesi), SoftBank iptali, Niles. Ayrışma türü: zaman ufku (2027-29 ile 2031+) ve farklı veri (sipariş defteri ile kapasite planı). Ayırt edici kanıt: A doğruysa Q4 dönüşümü ≥13 GW ve yeni rezervasyon > iptal; B doğruysa yeni iptaller ya da süresi dolan rezervasyonlar ve fiyat artışında yavaşlama. Görülen: Q3'te 13 GW dönüştü, 8 GW yeni rezervasyon geldi, rezervasyon 63 → 58 GW; SoftBank ~4 GW iptal; fiyat +10-20 puan. Ön hüküm (ham veri): 2027-29'da kıtlık sürer %70; 2031 sonrası arz fazlası %40. Belirleyici değişken: GEV Q4 rezervasyon → sipariş dönüşümü (27.01). Mekanizma: yapay zekâ finansmanı → saha sahibi (SB7) → iade edilmeyen depozitolu slot → kesin sipariş → 2028-29 teslim. En zayıf halka finansman.
+- **Muhakeme Ç-4 · Beyaz alanda fiyatlama gücü var mı?** Soru: NVT ve ETN'nin Q4 brüt marjı yıllık bazda düşmeye devam eder mi (ETN ~03.02, NVT ~05.02, VRT 10.02)? A (var): VRT yönetimi ("fiyat-maliyet pozitif"), Morningstar (segment marjları 2024'ten beri +400 bp). B (sınırlı): ABB (%3 fiyat = emtia enflasyonu), Dell'Oro (100 satıcı, 2028'de fiyat baskısı), bizim brüt marj hesabımız. Ayrışma türü: tanım (segment marjı mı, GAAP brüt marj mı; satın alma etkisi) ve farklı veri. Ön hüküm: VRT'de fiyatlama gücü var %65; sektör genelinde (NVT, ETN) %40. Belirleyici: Q4 brüt marjları.
+- **Açık sorular → yarın (oturum 3: kurum ve banka görüşleri + X):** ETN ve NVT brüt marj düşüşünü satın alma muhasebesinden ayır (10-Q dipnotları). Redburn'ün tam gerekçesi ve Siemens Energy görüşü. GEV 2027 EPS konsensüsü (AV, istek sınırı nedeniyle alınamadı). Barclays, DB ve Wolfe sektör notları. Dell'Oro sıvı soğutma satıcı payları. Niles'ın "~500 mn $ Siemens slot iptali" rakamının kaynağı.
 
 ## Hüküm (olgunlaşınca)
 

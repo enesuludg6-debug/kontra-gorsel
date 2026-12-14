@@ -1,0 +1,20 @@
+tarih,gosterge,deger,kaynak
+2026-12-04,2y,4.863,briefs.co 4.12 gün içi (kapanış değil)
+2026-12-10,2y,4.78,UW get_yield_curve 10.12
+2026-12-11,2y,4.74,UW get_yield_curve 11.12 + AdvisorPerspectives
+2026-12-10,5y,4.78,UW get_yield_curve 10.12
+2026-12-11,5y,4.73,UW get_yield_curve 11.12
+2026-12-04,10y,5.066,briefs.co 4.12 gün içi (kapanış değil)
+2026-12-10,10y,4.93,UW get_yield_curve 10.12
+2026-12-11,10y,4.88,UW get_yield_curve 11.12 + AdvisorPerspectives
+2026-12-03,HY_OAS,3.48,FRED/marketxls
+2026-12-04,HY_OAS,3.55,FRED grafik NLM8
+2026-12-09,HY_OAS,3.65,FRED grafik NLM8
+2026-12-10,HY_OAS,3.76,FRED grafik NLM8 (11.12 yok)
+2026-12-04,CCC_OAS,1358,FRED BAMLH0A3HYC seri sayfası
+2026-12-09,CCC_OAS,1369,FRED BAMLH0A3HYC seri sayfası
+2026-12-10,CCC_OAS,1381,FRED BAMLH0A3HYC seri sayfası
+2026-10-15,MOVE,104.36,Yahoo ^MOVE önbellek 15.10 (ESKİ; Aralık değeri erişilemedi)
+2026-12-04,reel10y,2.90,FRED DFII10 seri sayfası
+2026-12-10,reel10y,2.80,FRED DFII10 seri sayfası
+2026-11-25,CRWV_getiri,17.91,investinglive 26.11 (2031 %9.75 tahvil 74.2 sent; Aralık değeri yok)

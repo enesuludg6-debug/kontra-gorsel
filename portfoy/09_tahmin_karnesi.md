@@ -25,3 +25,7 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 | 15 | 13.12.2026 | VRT 10.02.2027'de 2027 organik satış büyümesi rehberi ≥ %15 verir | %62 | 10.02.2027 | | Muhakeme 20261213_sektor_guc_siparis_zirvesi (seviye büyür) |
 | 16 | 13.12.2026 | COHR Aralık-26 çeyreği işletme nakdi ≥ 0 | %55 | 03.02.2027 | | Muhakeme 20261213_cohr_nakit_yakimi; K-002 kriteri (iki çeyrek negatif) olasılığı %35 |
 | 17 | 13.12.2026 | RKLB Neutron ilk uçuşu 30.06.2027'ye kadar gerçekleşir | %38 | 30.06.2027 | | Muhakeme 20261213_rklb_neutron_seyrelme; 2027 içinde %72 |
+| 18 | 14.12.2026 | 31.01.2027'de 10y <4,75 iken 2y/10y >+10 bp (uzun uç düşüşü dezenflasyon kaynaklı) | %55 | 31.01.2027 | | Muhakeme 20261214_makro_uzun_uc |
+| 19 | 14.12.2026 | VRT Q4 2026 brüt marjı yıllık bazda artar | %65 | 10.02.2027 | | Muhakeme 20261214_sektor_fiyatlama_gucu |
+| 20 | 14.12.2026 | RKLB 31.12.2027'ye kadar yeni ATM açmaz ve Iridium hariç hisse sayısı 12 ayda %10'u aşmaz | %65 | 31.12.2027 | | Muhakeme 20261214_rklb_seyrelme_soz_karnesi |
+| 21 | 14.12.2026 | COHR Q2 FY27 (Aralık) sözleşme yükümlülüğü ≥600 mn $ ve işletme nakdi ≥0 | %30 | 03.02.2027 | | Nakit kartı 14.12 eki (müşteri nakdi capex'i finanse ediyor mu) |

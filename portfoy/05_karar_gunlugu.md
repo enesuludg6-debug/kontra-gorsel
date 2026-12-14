@@ -82,3 +82,12 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
 - ~11:30 · ENES ONAYI ('kabul'): Ö-10..Ö-13 12 §7-9..12 ve §11 tetikleyicilerine işlendi.
 - ~12:00 · Enes isteği: X'te yapay zekâyla hisse analizi paylaşımları okundu (8 arama, 9 uzun metin, ~1.400 kredi). Öneriler Ö-14 (kod önce/doğru yürütücü + iç bağlam), Ö-15 (karşı tezin iddia denetimi, simetrik), Ö-16 (Tayvan/Kore aylık öncü gösterge sepeti), Ö-17 (beklenti evresi).
 - ~12:15 · ENES ONAYI ('hepsini onaylıyorum'): Ö-14..Ö-17 12 §14'e işlendi; uygulama sırası DURUM'da.
+
+## 14.12.2026
+
+- 07:43-09:00 · GÜNLÜK ARAŞTIRMA, oturum 2. Zincir 15.12 07:43 kuruldu ve devir'e kaydedildi. X twitterapi.io ile. Yeni kod: ic_baglam.py, goreceli_guc.py, tahvil_panosu.py, sektor_arz_olcu.py, cohr_asagi_yon.py, rklb_asagi_yon.py.
+  - Makro (38 kaynak, 8 X, 7 yeni kurum): tahvil panosunda eşik yok; 10y 5,07 → 4,88, 2y/5y ters; kurumlar 1 artış (HSBC, Yardeni) ile %5,00 (PGIM) arasında, medyan aynı. Deloitte bellek payı X aktarımı yanlıştı (birincil: 2027'de capex'in >1/2'si, tahmin). NewEdge gecikme savı tarihsel kanıtla %70. Haber: DELL sarsıldı (önceden işlendi), COHR CAO istifası. Olasılık değişikliği yok.
+  - Sektör (2/5, arz ve rekabet; 27 kaynak, 6 X, 7 kurum): GEV Ohio = Nvidia/SB Energy sahası (aynı kök); GEV 122 GW'ın %48'i slot rezervasyonu; brüt marj 4Ç: VRT +239, GEV +225, NVT −200, ETN −305 bp; trafo 128-160+ hafta, çözülme 2028-30; beyaz alan kısıtı 2027 sonu. Güç/soğutma 62 → 59 (zayıf −; 13.12'deki X kaynaklı 'türbin +%50' düzeltildi, muhakeme_hatalari.csv).
+  - COHR (2/5, görüşmeler; 20 kaynak, 8 X): söz karnesi %80 (rehber %92, takvim %65), geçiştirilen soru 5'e çıktı. Aşağı yön kartı: pist 10,5 ay (Q1 hızı) → finansman riski satırı; bağlayıcı taban 333 mn $ (%4,2); 2029 borç duvarı ~4,0 mr $; ayı değeri ~130 $. Organik büyüme hızlanıyor (%22 → %56). Müşteri nakdi capex'i finanse etmiyor (B %70). 58 → 55 (zayıf −).
+  - RKLB (2/5, görüşmeler; 30 kaynak, 8 X): Neutron söz karnesi 0/9, finansal rehber 6/6; pist Iridium sonrası 46 ay baz, 21 ay stres; organik büyüme +%49 (raporlanan +%73); sözleşmelerin hepsi sabit fiyatlı ve feshedilebilir, peşin tahsil birikmişin %11,9'u. Seyrelme kartı: yeni ATM olasılığı %35. 47 aynen.
+  - Kartlar: 20261214_makro_uzun_uc, 20261214_sektor_fiyatlama_gucu, 20261213_cohr_nakit_yakimi (14.12 eki), 20261214_rklb_seyrelme_soz_karnesi. Tahmin #18-21. Kanıt defterine 32 satır.

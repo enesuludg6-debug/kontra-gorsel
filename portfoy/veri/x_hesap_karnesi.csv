@@ -15,3 +15,11 @@ tarih,hesap,konu,iddia,yon,vade,sonuc,dogru_mu,not
 2026-12-10,wliang,RKLB,RKLB yakında Ekim zirvesi ~80 $'a döner,+,2027-03-10,,,hisse; 'yakında' = 3 ay
 2026-12-12,Neil_Shares,RKLB,RKLB 2027'de 40+ fırlatma,+,2027-12-31,,,hisse; şirket rehberiyle kıyaslanacak
 2026-12-12,futureplz,RKLB,FCC Iridium'u hızla onaylar; RKLB 100 $,+,2027-06-30,,,hisse
+2026-12-14,DrJStrategy,Fed,Fed baharda (Haziran 2027'ye kadar) geri adım atar (artış durur ya da indirim),asagi,2027-06-30,,,makro; Ölçü: Mart-Haziran 2027 FOMC'de artış yok ve indirim sinyali; varsayım: arz şoku sönüyor
+2026-12-14,GlobalMktObserv,CCC,CCC primi 1.139 bp ile 2020'den beri en geniş; daha yüksek notlular da genişleyecek,yukari,2027-01-31,,,makro; FRED BAMLH0A3HYC 10.12 = 1.381 bp (farklı endeks); ölçü: HY OAS 31.01'de > 4
+2026-12-14,TheTranscript_,GEV,GEV 2027 sonunda 2032'ye kadar gaz kapasitesini satmış olacak (CEO aktarımı),yukari,2027-12-31,,,sektor; yönetim sözü aktarımı
+2026-12-14,DanielTNiles,yapay zekâ altyapısı,"1Ç27'de yapay zekâ yatırım temposu beklentisi sıfırlanır, 2027'nin geri kalanı sağlam",asagi,2027-03-31,,,sektor; makro+sektör
+2026-12-14,outliercapx,COHR,Adil değer 410 $ (239 $'dan +%72),+,2027-12-10,,,hisse; model açıklanmadı
+2026-12-14,carrioresearch (Bloomberg Intelligence aktarımı),optik,"Neocloud capex 2027-30 tahmini %40 düşürüldü (1,27 → 0,75 trilyon $); COHR FY28 EPS 15,75 en açık kalem",-,2028-06-30,,,sektor; BI raporu birincil teyit edilmedi
+2026-12-14,CKCapitalxx,COHR,Bir yönetici Kasım'da ~50 mn $ hisse aldı,+,2026-11-30,,,hisse; UW Form 4'te YOK → tutmadı (doğrulanamadı)
+2026-12-14,SpaceAlphaX11,RKLB birikmiş,Birikmişin yalnız ~%33'ü 12 ayda gelire döner; Neutron işi 2028+,asagi,2027-09-30,,,hisse; Doğru; ama 12 ay dolar tutarı her çeyrek arttı

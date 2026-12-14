@@ -1,0 +1,35 @@
+olcu,deger,not
+soz_tutma_neutron_takvim,0/9 (%0),bekleyen 2
+soz_tutma_rehber,9/10 (%90),bekleyen 3
+soz_tutma_electron,2/2 (%100),bekleyen 3
+soz_tutma_marj_favok,0.5/1 (%50),bekleyen 4
+soz_tutma_seyrelme,1/2 (%50),bekleyen 2
+soz_tutma_iridium,0/0,bekleyen 1
+soz_tutma_toplam,12.5/24 (%52),bekleyen 15
+likidite_once_mn,4704.2,Q3 2026; +150 mn $ OSC kredisi taahhüdü hariç
+aylik_yakim_12ay_mn,27.133,son 4 çeyrek FCF ortalaması
+aylik_yakim_kotu_ceyrek_mn,38.067,Q4 2025
+pist_once_ay,173.373,
+pist_once_kotu_ay,123.578,
+pist_sonra_baz_ay,46.069,"likidite 1250, yakım 27.1/ay, Iridium net katkı 0"
+pist_sonra_stres_ay,21.016,"likidite 1000, yakım 47.6/ay, Iridium net katkı 0"
+birikmis_mn,3573.0,tamamı uzun vadeli sabit fiyat; fesih hakkı + fesih bedeli (10-Q)
+birikmis_12ay_mn,1179.09,= son 12 ay gelirinin %134
+sozlesme_yukumlulugu_mn,423.6,"peşin tahsil edilmiş kısım = birikmişin %11.9, son 12 ay gelirinin %48"
+birikmis_12ay_Q4_25_mn,684.5,pay %37.0
+birikmis_12ay_Q1_26_mn,792.0,pay %36.0
+birikmis_12ay_Q2_26_mn,1071.98,pay %45.5
+birikmis_12ay_Q3_26_mn,1175.517,pay %32.9
+ayi_sert_hisse_basi_$,13.726,RKLB 6x 2027 satış + Iridium 8x FAVÖK; net borç 550; hisse 795 mn (+%10 ek ihraç)
+ayi_ilimli_hisse_basi_$,20.969,RKLB 10x 2027 satış + Iridium 8x FAVÖK; net borç 550; hisse 759 mn (+%5 ek ihraç)
+buyume_q3_raporlanan_%,72.663,
+buyume_q3_proforma_%,49.145,satın almalar iki dönemde de var
+buyume_9a_raporlanan_%,66.331,
+buyume_9a_proforma_%,46.663,
+mynaric_motiv_q3_gelir_mn,31.919,
+faaliyet_marji_q3_%,-29.574,
+faaliyet_marji_q3_mynaric_motiv_haric_%,-28.309,
+brut_marj_launch_q3_%,35.326,önceki yıl %58.1
+brut_marj_ss_q3_%,33.21,önceki yıl %29.4
+brut_marj_launch_9a_%,40.963,önceki yıl %36.7
+brut_marj_ss_9a_%,34.211,önceki yıl %31.4
