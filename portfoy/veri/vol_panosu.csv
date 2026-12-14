@@ -1,0 +1,12 @@
+tarih,gosterge,deger,degisim_1h,yuzdelik_1y,kaynak,teyit
+2026-12-11,VIX,23.25,-,-,Saxo 14.12 + Kavi Market Brief 12.12 (Cuma kapanış; Perşembe 26.23),iki kaynak
+2026-12-11,VIX3M,24.22,-,-,Saxo 14.12,tek kaynak (VIX/VIX3M 0.96: normal yapı)
+2026-12-11,SKEW (Cboe),140.92,-,-,Saxo 14.12 ('orta'),tek kaynak
+2026-12-14,SPY ATM IV ~1 ay (Ocak 15),20.2,+3.0 (04.12 Ocak 8 vadesi 17.1),-,UW get_implied_volatility_term_structure,birincil
+2026-12-14,SPY ATM IV ~1 yıl (Aralık 2027),21.1,+1.5 (04.12 19.6),-,UW get_implied_volatility_term_structure,birincil
+2026-12-14,SPY ATM IV 1-4 gün (olay primi: ORCL/ÜFE/MU),24.7-25.5,-,-,UW get_implied_volatility_term_structure,birincil
+2026-12-11,25 delta skew 1 ay yüzdeliği,57 (önceki 90),-,57,Enes'in paylaştığı yazı (kaynak belirtilmedi),doğrulanamadı (UW risk reversal ucu bağlayıcıda yok)
+2026-12-11,OVX,~40 (-1.4 puan; İran savaşından beri en düşük),-,-,Enes'in paylaştığı yazı,doğrulanamadı; Saxo 'Cuma %9 yükseldi' (günlük) — çelişki olabilir
+2026-12-11,MOVE,geriledi (seviye yok),-,-,Enes'in paylaştığı yazı,doğrulanamadı; Saxo 'MOVE yükseldi' (Cuma) — çelişki
+2026-12-11,HY primi (Bloomberg),372 bp,+3 bp,-,Saxo 14.12 (Nisan 2025'ten beri en yüksek),tek kaynak; FRED 10.12 3.76 ile uyumlu
+2026-12-11,Brent vadeli (Şubat),84.77,haftalık ~-7 (WTI),-,Kavi 12.12 + whyitmoved 14.12,iki kaynak

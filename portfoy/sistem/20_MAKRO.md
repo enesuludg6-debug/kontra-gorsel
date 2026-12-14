@@ -76,3 +76,22 @@ Haftalık işlem:
 2. **Haftada bir yeni kaynak türü** denenir. Değerli bilgi verirse `07` §D kalıcı listesine eklenir.
 3. **Soru:** "Bu hafta bakmadığımız hangi bilgi tezimizi değiştirebilirdi?" Cevap mesajda tek satırla yazılır.
 4. Tweet tarafının tarama dosyaları da okunur (20 §2); orada olanlar tekrar çekilmez.
+
+## 9. Volatilite ve koruma talebi panosu (Enes 14.12: "bu tarz metriklere de bak, kural ekle")
+Amaç: düşüşün hisseye/sektöre mi özgü, yoksa sistemik mi olduğunu ve piyasanın korunmak için para ödeyip ödemediğini görmek. Kayıt: `veri/vol_panosu.csv` (tarih, gosterge, deger, degisim_1h, yuzdelik_1y, kaynak, teyit).
+
+**Göstergeler** (tam tur haftalık modülde, pazartesi; günlük panoda yalnız VIX ve SPY vade yapısı):
+- **Hisse:** VIX seviyesi ve haftalık değişimi · VIX/VIX3M (vade yapısı) · SPY ATM IV vade yapısı (UW `get_implied_volatility_term_structure`: ~1 hafta, ~1 ay, ~1 yıl) · 1 aylık 25 delta risk reversal skew ve 1 yıllık yüzdeliği · Cboe SKEW · VVIX (konveksite).
+- **Faiz:** MOVE (eşik 130, §1).
+- **Kredi:** CDX HY/IG primi; kredi opsiyon volatilitesi bulunamazsa HY OAS 5 günlük değişimi vekildir.
+- **Petrol:** OVX (FRED OVXCLS) ve Brent vadeli.
+
+**Yorum kuralları:**
+1. **Ayrışma testi:** hisse volatilitesi yükselirken faiz, kredi ve petrol volatilitesi düşüyorsa satış hisseye/sektöre özgüdür (pozisyon, değerleme, tema); makro tezlere olumsuz kanıt sayılmaz, neden sektör ve hisse katmanında aranır. Dört varlık birlikte yükseliyorsa sistemik stres: §7 ayı işaret sayımına girer ve makro muhakeme kartı yazılır.
+2. **Koruma talebi testi:** düşüşte skew ve VVIX yükseliyorsa yeni koruma alınıyordur (korku fiyatlanıyor; dip bölgesi için karşıt sinyal adayı). Düşüşte skew, VVIX ve sabit kullanım fiyatlı volatilite geriliyorsa mevcut korumalar paraya çevriliyordur. Bu iki yönlü yazılır: kısa vadede satış baskısı hafifleyebilir, ama korumasız piyasada yeni bir şok daha sert vurabilir. Karar değil, not.
+3. **Vade yapısı:** VIX/VIX3M >1 ya da SPY 1 aylık IV > 3 aylık IV, 3 işlem günü üst üste → ayı işareti. Bilanço veya veri haftasının ön uçtaki (1-5 gün) şişkinliği olay primidir; ayrı yazılır, sayılmaz.
+4. **Kanıt gücü:** volatilite verisi "pozisyonlanma" türü kanıttır; en çok orta güçtedir ve bir tez olasılığını tek başına ±3 puandan fazla değiştirmez. Aynı haftanın fiyat hareketiyle aynı kökten sayılır (00 §3-3).
+5. **Yüzdelik:** mümkünse kendi 1 yıllık serimizden hesaplanır; dış kaynağın yüzdeliği kullanılırsa "aktarım" diye işaretlenir.
+6. **Alarm eşikleri:** VIX >30 · VIX/VIX3M >1 · MOVE >130 · OVX >50 · 25 delta skew yüzdeliği >90 (düşüşle birlikte). Biri aşılırsa o gün makro muhakeme kartı zorunlu, mesajın başına yazılır.
+7. **Portföy bağlantısı:** haftalık modülde portföy hisselerinin IV yüzdeliği (UW) listelenir; yüzdeliği >80 olan hisse için haber/bilanço nedeni aranır. Portföy betası (2,72) ile SPY'nin ima edilen haftalık hareketi çarpılıp "portföyün ima edilen haftalık aralığı" yazılır.
+8. **Dış volatilite yazıları** (Enes'in paylaştıkları dahil) §3 tablosuyla işlenir: her rakam kendi verimizle teyit edilir, teyit edilemeyen "doğrulanamadı" diye işaretlenir; kaynaklar çelişiyorsa ikisi de yazılır.

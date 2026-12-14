@@ -260,3 +260,6 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
 - Fayda: günlük makro adımında belirgin daha az kullanım ve elle giriş hatasının bitmesi. Kalite düşmez.
 
 ### 14.12 · Enes'in doğrudan kuralları (öneri değil): hisse 3(+1) oturum, havuz = sektör+hisse evreni, makro aynı, bilanço hazırlığı (12 §15), büyük şirket yanlılığı (12 §16).
+
+### Ö-20 · KALİTE · makro · durum: ONAYLANDI 14.12 (Enes'in doğrudan isteği; sistem/20 §9)
+**Volatilite ve koruma talebi panosu**: hisse, faiz, kredi ve petrol volatilitesi ile skew/konveksite haftalık izlenir; satışın sistemik mi hisseye özgü mü olduğu ve koruma alınıp alınmadığı yazılır. Vol kanıtı en çok orta güç, tez başına ±3.
