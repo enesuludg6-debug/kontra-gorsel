@@ -14,7 +14,7 @@ Amaç: sistemin daha iyi karar üretip üretmediğini ölçmek ve değer katmaya
 - **Söz karnesi:** 40 §2.
 
 ## 2. Haftalık modül (her pazartesi)
-0. 14.12 eklenenler: senaryo işaret panosu (20 §7), kör nokta taraması (20 §8), faktör maruziyeti (§7), isimsiz tablo (70 §8), fırsat maliyeti (70 §10), Brier biz/piyasa/kurum (§6).
+0. 14.12 eklenenler: senaryo işaret panosu (20 §7), kör nokta taraması (20 §8), faktör maruziyeti (§7), isimsiz tablo (70 §8), fırsat maliyeti (70 §10), Brier biz/piyasa/kurum (§6). 14.12 akşam: volatilite ve koruma talebi panosu + piyasa yapıcı pozisyonlanması + akış verisi (20 §9), korelasyon riski (§8).
 1. Göreceli güç (`kod/goreceli_guc.py`) ve sıralama; mesajda en iyi ve en kötü 5.
 2. Geçen haftanın tahminleri ve görüş değişiklikleri; kaynak karnesi; Brier.
 3. **Geniş X taraması** (eski 10 günlük taramanın işi, ~8 ek arama):
@@ -70,3 +70,8 @@ Amaç: sistemin daha iyi karar üretip üretmediğini ölçmek ve değer katmaya
   - tek bir faktörün açıkladığı varyans payı > %60
 - Eşik aşılırsa "gizli yoğunlaşma" uyarısı yazılır ve hangi tezin aslında en büyük risk olduğu belirtilir. Öneri gerekiyorsa 70 çerçevesi işler.
 - Sektör duyarlılıkları da aynı kodla `veri/sektor_duyarlilik.csv`'ye yazılır (30 §6).
+
+## 8. Korelasyon riski (haftalık modülde; Enes 14.12, Ö-21)
+- `python3 kod/korelasyon.py`: hedef hisselerin 20/60/250 günlük ortalama ikili korelasyonu (`veri/korelasyon.csv`). Varsa Cboe ima edilen korelasyon (COR1M) yanına yazılır.
+- 20 gün >0,7 → "çeşitlendirme yok" uyarısı mesaja girer; ayı senaryosu ve düşüş simülasyonu ayrıca stres korelasyonuyla (0,8) çalıştırılır, iki sonuç birlikte yazılır.
+- Korelasyon tek başına ağırlık önerisi doğurmaz; 70 çerçevesi işler.

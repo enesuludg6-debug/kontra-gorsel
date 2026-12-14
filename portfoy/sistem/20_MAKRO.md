@@ -95,3 +95,13 @@ Amaç: düşüşün hisseye/sektöre mi özgü, yoksa sistemik mi olduğunu ve p
 6. **Alarm eşikleri:** VIX >30 · VIX/VIX3M >1 · MOVE >130 · OVX >50 · 25 delta skew yüzdeliği >90 (düşüşle birlikte). Biri aşılırsa o gün makro muhakeme kartı zorunlu, mesajın başına yazılır.
 7. **Portföy bağlantısı:** haftalık modülde portföy hisselerinin IV yüzdeliği (UW) listelenir; yüzdeliği >80 olan hisse için haber/bilanço nedeni aranır. Portföy betası (2,72) ile SPY'nin ima edilen haftalık hareketi çarpılıp "portföyün ima edilen haftalık aralığı" yazılır.
 8. **Dış volatilite yazıları** (Enes'in paylaştıkları dahil) §3 tablosuyla işlenir: her rakam kendi verimizle teyit edilir, teyit edilemeyen "doğrulanamadı" diye işaretlenir; kaynaklar çelişiyorsa ikisi de yazılır.
+9. **Piyasa yapıcı pozisyonlanması (haftalık; Ö-22):** SPX/SPY gamma dönüş seviyesi, en büyük put/call açık pozisyon kümeleri ve gamma işareti (UW `get_gex_levels`, greek exposure). Tek cümlelik mekanizma yazılır: "X'in altında piyasa yapıcılar düştükçe satar, Y'nin üstünde hedge geri alımı başlar". Pozisyonlanma kanıtıdır, 4. maddedeki ±3 sınırı geçerlidir.
+10. **Akış verisi (haftalık; Ö-23):** erişilebilirse bir kurum akış verisi (prime book: hedge fonların net alımı, brüt/net kaldıraç) ve ilgili emtiada (petrol, bakır) CFTC COT spekülatif pozisyonu. Erişilemezse "yok" yazılır, başka kaynakta aranmaz.
+
+## 10. FOMC metin farkı (her FOMC kararında; Ö-27)
+- Karar metni öncekiyle kelime kelime karşılaştırılır: değişen kelime oranı, oy dağılımı, muhalefet eden üyeler. `veri/fomc_metin.csv`'ye yazılır (ilk doldurmada son 2 yıl).
+- Değişim %15'in üstündeyse "rejim mesajı" sayılır ve makro muhakeme kartı zorunludur. Asıl yön metnin değişen kısmından ve basın toplantısının tonundan okunur; karar fiyatlanmışsa karar kendisi kanıt sayılmaz.
+- İlk uygulama: 26-27.01.2027.
+
+## 11. Mevsimsel ve akış anlatıları (Ö-28)
+"Yıl sonu rallisi", "Ocak etkisi", "seçim yılı" gibi iddialar takvimle değil mekanizmanın ön koşuluyla sınanır: yılbaşından beri büyük kazananlar var mı, fonlar endeksin önünde mi geride mi (yetişme alımı), vergi ertelemesi anlamlı mı, sistematik fonların konumu ne. Ön koşul yoksa iddia kanıt sayılmaz; §3 tablosunda "ön koşul yok" diye işlenir.

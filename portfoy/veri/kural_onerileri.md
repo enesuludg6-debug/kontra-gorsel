@@ -264,7 +264,7 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
 ### Ö-20 · KALİTE · makro · durum: ONAYLANDI 14.12 (Enes'in doğrudan isteği; sistem/20 §9)
 **Volatilite ve koruma talebi panosu**: hisse, faiz, kredi ve petrol volatilitesi ile skew/konveksite haftalık izlenir; satışın sistemik mi hisseye özgü mü olduğu ve koruma alınıp alınmadığı yazılır. Vol kanıtı en çok orta güç, tez başına ±3.
 
-## 14.12.2026 · @DSAkdag taraması (arastirma/x/20261214_dsakdag.md) · durum: ÖNERİ, Enes onayı bekliyor
+## 14.12.2026 · @DSAkdag taraması (arastirma/x/20261214_dsakdag.md) · durum: ONAYLANDI 14.12 (Enes: "mantıklı gelenleri ekle"; hepsi eklendi, Ö-23 prime book "erişilebilirse")
 
 ### Ö-21 · KALİTE · portföy riski · Korelasyon ayrı risk faktörüdür
 Haftalık: portföy hisselerinin 20/60/250 gün ortalama ikili korelasyonu (kod: closes.csv) ve Cboe ima edilen korelasyon (COR1M). 20 gün >0,7 → "çeşitlendirme yok" uyarısı; ayı simülasyonu ayrıca stres korelasyonuyla (0,8) çalıştırılır ve iki sonuç birlikte yazılır. Bugün: 0,80 / 0,71 / 0,49.

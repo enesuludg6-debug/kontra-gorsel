@@ -33,6 +33,8 @@
 
 Her yeni betik ilk çalıştırmada elle bir kez doğrulanır.
 
+- `kod/korelasyon.py`: portföy hisselerinin 20/60/250 gün ortalama ikili korelasyonu → `veri/korelasyon.csv` (80 §8).
+
 ## 3. Kaynak kuralları
 - **X:** önce twitterapi.io (`invest/x_api`; anahtar `~/.gizli/twitterapi_key`, depoya yazılmaz). Dar sorgu. Yanıtlar ve uzun metinler okunur. Apify yalnız yedektir (maxResults 2). Günde en çok ~12.000 kredi; kredi kaydı `invest/x_api/kredi_log.txt`.
 - **Piyasa verisi:** önce Unusual Whales. Fiyat için günlük kapanış (`get_ticker_close_prices` 3M/1Y ya da ohlc limit=1); 10 dakikalık mum çekilmez. Alpha Vantage tweet tarafıyla ortak, günde ~25 istek; yalnız eksikler ve görüşme dökümleri için.

@@ -87,6 +87,10 @@ Pist 18 ayın altındaysa tez kartında "finansman riski" satırı zorunludur.
    - Bilanço sonrası en az kısmi yeniden analiz zorunludur.
 5. **Kayıt:** `plan.json` → `durum.<TICKER>` (tez sağlığı, son tam analiz, son kontrol), defterde tek satır, kanıt defteri.
 
+**SEC dosya bayrakları (Ö-24):** haber taramasında portföy ve havuz hisseleri için şunlar ayrıca aranır: 8-K madde 4.01 (denetçi değişimi), 4.02 (geçmiş tablolara güvenilemez), 5.02 (yönetici ayrılığı), NT 10-Q/10-K (12b-25 gecikme). Bayrak çıkarsa denetçinin finansal tablo görüşü ile iç kontrol (ICFR) görüşü ayrı yazılır, yeniden düzenleme riskine olasılık verilir ve muhakeme kartı açılır. 5.02'de kimin ayrıldığı (CFO/CAO/denetim komitesi üyesi daha ağır), gerekçe ve halef yazılır. İlk uygulama: COHR CAO istifası (sonraki COHR oturumu).
+
+**Short raporu protokolü (Ö-29):** portföy ya da havuz hissesine short raporu gelirse: iddialar en çok 3 maddeye indirilir → her biri birincil veriyle teyit edilir → raporu yazanın geçmiş isabeti ve pozisyon/kapama beyanı → şirketin yanıtı. Şirket yanıtına kadar (en az 24 saat) ağırlık önerisi yapılmaz; tez olasılığı yalnız teyit edilen iddiayla değişir. Fiyat tepkisi kanıt sayılmaz.
+
 ## 7. Büyümenin kalitesi
 1. Organik ve satın alma kaynaklı büyüme ayrılır; satın almalar hariç büyüme ve marj yazılır.
 2. Konsolide marj ile ana iş ya da segment marjı ters yöne gidiyorsa kırmızı bayrak.
@@ -167,3 +171,6 @@ Her başlıkta kendi büyüklük grubundaki yüzdelik de yazılır. Kör ön pua
 1. **Konferans dökümleri (oturum 2):** son 90 günün yatırımcı günleri, sektör ve aracı kurum konferansları ile röportajlar okunur. Bunlar çoğu zaman bilanço görüşmesinden daha tazedir (örnek: COHR Barclays 09.12). Yeni ölçülebilir sözler söz karnesine girer.
 2. **Tedarik zinciri izi (oturum 2, çapraz doğrulamanın parçası):** şirketin adı ve ürünü müşteri, tedarikçi ve rakiplerin 10-K/10-Q dosyalarında, görüşmelerinde ve sunumlarında aranır. Bulgular "<şirket> hakkında <kim> şunu söyledi" satırlarıyla yazılır.
 3. **Ön ölüm analizi (oturum 3, tez kartında):** "12 ayda hisse yarıya indi; en olası 3 neden?" Her nedenin erken işareti yazılır ve `veri/bilanco_sorulari.csv` ile takip göstergelerine bağlanır. Ters yön de yazılır: "12 ayda iki katına çıktı; neden?"
+4. **Açığa satış okuması (Ö-23):** açığa satış oranı tek başına okunmaz; ödünç verilebilir hisse, ödünç ücreti ve kullanım oranı birlikte yazılır. Ödünç stoğu düşerken ücret yükselmiyorsa bu yeni short talebi değil, genel risk azaltma ya da short kapamadır.
+5. **Kıyas eşdeğerliği (Ö-25):** her kıyas tablosunda "eşdeğer mi?" sütunu bulunur: başlangıç koşulu ve payda aynı mı (büyüme bazı, ürün karması, satın alma, kur, müşteri yoğunluğu, muhasebe tanımı). Eşdeğer değilse düzeltilmiş kıyas yapılır ya da "kıyaslanamaz" yazılır.
+6. **Parça toplamı (oturum 3, §13 ızgarasının yanında; Ö-26):** tek başına piyasa değerinin büyük kısmını açıklayan segment (örn. AMZN'de AWS) emsal çarpanla değerlenir, net nakit eklenir; kalan işin ima ettiği değer yazılır. Negatif ya da sıfıra yakınsa "piyasa bunu bedava veriyor" ya da "segment değerlemesi şüpheli" diye işaretlenir ve hangisi olduğu gerekçelendirilir.
