@@ -1518,3 +1518,13 @@ ikinci derece: talkmarkets.com
 - iyimser: @pequityresearch'te paylaşılan: SanDisk FY28 NAND hacminin ~%70'ini sözleşmeye bağladı (UBS notu içinde); 12.12 opsiyon balinası 100C (13,5 Mn $).
 - kötümser: @jukan05 (TrendForce eSSD teslim süresi normalleşiyor, spot düşüyor); UBS (Çinli hiper ölçekleyiciler kurumsal SSD siparişini kesiyor).
 - en iyi: @jukan05 / sınandı: TrendForce 19.11 bülteni ve 09.12 spot raporu ile tutarlı.
+
+## 14.12 16:15 KAYNAK $NVDA BofA hedef 280->180 (HEMEN @DeItaone)
+- price-target.com, gurufocus, roic.ai, tipranks (14.12): BofA Arya 280->180 (-%36), Buy korundu; 280 sokağın en yüksek hedefiydi (roic.ai); gerekçe yönetim incelemesi, finansal raporlama kaygısı (gecikmiş 10-Q, roic.ai), özel çip rekabeti, neocloud finansmanı.
+- finbold: son kapanış 127,53 -> %41,1 yukarı. UW OHLC: 11.12 kapanış 127,53.
+- @DeItaone + lookonchain: 2027 tahmini kârın 8 katı, 2028 7 kat; çip endeksi 14, S&P 500 17.
+
+## 14.12 16:15 X-GORUS $NVDA
+- iyimser: @traderstewie (462 bin; çift dip, %50 düşüş sonrası tepki ihtimali yüksek); BofA (yazılım ekosistemi kalıcı avantaj).
+- kötümser: @BlackwellEdge (244'ten %37 düşüş, 'son temizlik'); BofA'nın kendi riskleri (raporlama, yönetim).
+- en iyi: @DeItaone (rakamlar birden çok kaynakla tutarlı) / sınandı: 127,53 UW; 8x lookonchain+DeItaone.
