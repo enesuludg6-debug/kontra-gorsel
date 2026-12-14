@@ -1508,3 +1508,13 @@ ikinci derece: talkmarkets.com
 ## 14.12 14:15 KAYNAK Morgan Stanley bulut OCF/capex (viral_benzer_1 @wallstengine 2132415145024590062)
 - @wallstengine: MS, büyük bulut sağlayıcılarında 2028'e kadar OCF +%26 vs capex +%9 bekliyor, borçlanma ihtiyacı azalıyor (tek kaynak; MS önceki notu 2027'de ~600 Mr $ eksi FCF diyordu — cryptobriefing; görüş değişimi).
 - FactSet 23.07: S&P 9 Temmuz ORCL'yi BBB'den BBB-'ye indirdi (capex, negatif FCF, müşteri yoğunlaşması). Epoch AI: ORCL'de capex OCF'yi zaten geçti.
+
+## 14.12 15:10 KAYNAK NAND döngüsü (icerik_15; @jukan05 TrendForce eSSD)
+- xenospectrum 09.12 (TrendForce): NAND spot 7 haftada -%45,8. wccftech: 512Gb TLC spot 2 haftada ~-%27.
+- TrendForce 19.11 bülteni / iconnect007 / fourweekmba: sözleşme fiyatı 1Ç27 %0-5 düşüş, 2Ç27'den itibaren tüm kategoriler düşüş döngüsü; 4Ç26 tahmini 8-13%'e indirildi; sebep Çinli CSP kurumsal SSD sipariş kesintisi.
+- @jukan05 TrendForce: eSSD teslim süresi 1Ç27'de 8 haftalık dengeli seviyeye dönüyor (tek kaynak).
+
+## 14.12 15:10 X-GORUS $SNDK
+- iyimser: @pequityresearch'te paylaşılan: SanDisk FY28 NAND hacminin ~%70'ini sözleşmeye bağladı (UBS notu içinde); 12.12 opsiyon balinası 100C (13,5 Mn $).
+- kötümser: @jukan05 (TrendForce eSSD teslim süresi normalleşiyor, spot düşüyor); UBS (Çinli hiper ölçekleyiciler kurumsal SSD siparişini kesiyor).
+- en iyi: @jukan05 / sınandı: TrendForce 19.11 bülteni ve 09.12 spot raporu ile tutarlı.
