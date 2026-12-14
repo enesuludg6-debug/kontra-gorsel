@@ -33,3 +33,5 @@ Biçim: - [son tarih/koşul] iş — ayrıntı (kaynak tweet/Buffer id)
 - [ ] 17.12 MU bilançosu: 10.12 22:30 tweetindeki 'MU ucuz, finansman aksamazsa' görüşünün takibi (2027 bağlı üretim %75+, 2028 siparişleri); 14.12 ORCL borçlanma maliyeti; Nscale finansmanı 1Ç27.
 - [ ] 11.12 sabah: SNDK 270319C105 açık pozisyon teyidi (10.12 OI 1.547, işlem 11.200 kontrat, 11,44 $). Enes 'hazırla' derse opsiyon tweeti taslağı.
 - [ ] perf_isle.py --ozet: performans_veri.csv'de gorunt sütununa buffer id kaymış satır var (13.12 22:15) -> satırı bul, düzelt.
+
+- 15.12 ÖLÇ (Enes '2. yap'): kapi-denetci ajanı ilk kez kullanıldığında Agent sonucundaki subagent_tokens'ı DONGU'ya yaz (eski general-purpose: kör okur ~61 bin, denetçi ~75 bin). 16.12 01:05 gece devriyle açılan oturumda ajan tipi görünmüyorsa Enes'e söyle.
