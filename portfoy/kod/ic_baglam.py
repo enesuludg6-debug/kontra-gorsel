@@ -26,3 +26,15 @@ print('\n== Fiyat bandı'); print(subprocess.run(['python3', os.path.join(D, 'gu
 print('== Göreceli güç (portföy)')
 o = subprocess.run(['python3', os.path.join(D, 'goreceli_guc.py')], capture_output=True, text=True).stdout
 print('\n'.join(l for l in o.splitlines() if l.startswith('*') or l.startswith('göreceli')))
+# 12 §18: açık bilanço soruları (30 gün) ve bekleyen kararlar (14 gün)
+import csv as _c
+_t = {r['hisse']: r['tarih'] for r in _c.DictReader(open(os.path.join(P, 'veri', 'bilanco_takvimi.csv')))}
+print('\n== Bilançosu 30 gün içinde olan hisselerin açık P1 soruları')
+for r in _c.DictReader(open(os.path.join(P, 'veri', 'bilanco_sorulari.csv'))):
+    tt = _t.get(r['hisse'])
+    if r['durum'] == 'acik' and r['oncelik'] == 'P1' and tt and (datetime.date.fromisoformat(tt) - datetime.date.today()).days <= 30:
+        print(f"- {r['id']} ({tt}): {r['soru'][:140]}")
+print('\n== Tarihi 14 gün içinde gelen bekleyen kararlar')
+for r in _c.DictReader(open(os.path.join(P, 'veri', 'bekleyen_kararlar.csv'))):
+    if r['durum'] == 'bekliyor' and (datetime.date.fromisoformat(r['tarih']) - datetime.date.today()).days <= 14:
+        print(f"- {r['id']} {r['konu']} ({r['tarih']})")

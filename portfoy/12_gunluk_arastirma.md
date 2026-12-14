@@ -213,7 +213,7 @@ Hazırlık dosyasının zorunlu bölümleri:
 3. **Rakiplerden pay çıkarma:** aynı çeyrekte önce açıklayan rakip, müşteri ve tedarikçilerin (07 §B) söyledikleri tek satırda: "<rakip> şunu söyledi → bizim hisse için anlamı". Örnek: COHR öncesi CIEN, LITE, Innolight; VRT öncesi ETN, GEV, Schneider; AMZN öncesi MSFT, GOOGL, META capex rehberleri.
 4. **Sektör kıyas tablosu güncel:** büyüme, marj, nakit, değerleme; sektör defterine çapraz not.
 5. **Önceden yazılmış karar ağacı:** "şu olursa tez güçlenir / zayıflar / bozulur" eşikleri rakamla (tez kartındaki 3 varsayım ve yanıldım kriterleri). Her dal için önceden yazılmış eylem: tut, izleme, kısmi yeniden analiz ya da karar kartı. Bilanço geldikten sonra eşikler esnetilmez (08 §3-1).
-6. **Görüşmede cevap aranacak sorular** (en çok 5): açık riskler, söz karnesindeki bekleyen sözler, geçiştirilen eski sorular.
+6. **Görüşmede ve bilançoda cevap aranacak sorular** (§18; sayı sınırı yok): `veri/bilanco_sorulari.csv`'deki o hissenin açık soruları öncelik sırasıyla (P1 tez varsayımına doğrudan dokunanlar), söz karnesindeki bekleyen sözler, geçiştirilen eski sorular.
 7. **Aşağı yön kartının güncel hali** (§7-10) ve fiyat bandı (§2 Adım 4-C).
 
 **Bilanço günü ve sonrası:**
@@ -248,3 +248,45 @@ Enes'in gönderdiği her yorum, yazı, tweet, makale ya da görüş araştırma 
 3. **Bir yöntem öneriyorsa** (analiz tekniği, kural fikri): §13'e göre kural önerisine dönüştürülebilir. Kural yine Enes onayıyla değişir.
 4. **Mesaj:** işlenen paylaşımların sonucu günlük mesajda tek satırla yazılır: "Paylaştığın X yazısı: şu iddia sağlam, şu yanlış, teze etkisi ±/yok."
 5. **Karne:** Enes'in paylaştığı kaynakların isabeti de karnede izlenir (alan bazında). Amaç Enes'i değil kaynağı ölçmek; ayda bir en isabetli ve en isabetsiz paylaşılan kaynaklar tek satırla bildirilir.
+
+## 18. Bilançoda kontrol edilecekler, bekleyen kararlar ve aradaki bağlar (Enes 14.12)
+
+Amaç: "bilançoda bakacağız" denen hiçbir şey unutulmasın. Soru sayısı sınırsızdır ve bilançoya kadar değişebilir. Tez bilançodan önce zayıflayabilir ya da güçlenebilir. Bazı kararlar bilançoyu beklemeyi gerektirir. Her ihtimal için ayrı kural vardır; hepsi aynı kayıtlar üzerinden birbirine bağlıdır.
+
+**A. Soru kaydı (her zaman).** Bir oturumda, kartta, görevde ya da Enes'le sohbette "bilançoda / görüşmede / X tarihinde bakacağız, soracağız, netleşecek" denen her şey aynı oturumda `veri/bilanco_sorulari.csv`'ye yazılır. Kayıtta şunlar bulunur:
+- kimlik (HİSSE-n)
+- soru ve neden önemli olduğu (hangi tez varsayımına bağlı)
+- ölçü ve eşik (cevap ne olursa ne demek)
+- öncelik (P1: tez varsayımı ya da yanıldım kriteri; P2: önemli; P3: bilgi)
+- bağlı kayıtlar (tahmin no, kart, 04 kriteri)
+- beklenen kaynak ve tarih
+- durum
+
+Sohbette söylenip kaydedilmemiş bir soru bulunursa ilk oturumda geriye dönük eklenir.
+
+**B. Soru sayısı sınırı yok; liste canlıdır.**
+- Yeni bilgi yeni soru doğurursa eklenir. Cevabı bilançodan önce gelen soru (8-K, konferans, rakip açıklaması) "bilanço öncesi cevaplandı" diye kapatılır ve sonucu işlenir.
+- Anlamını yitiren soru silinmez, "iptal" yapılır ve gerekçesi yazılır.
+- Hazırlık dosyası (§15) bütün açık soruları öncelik sırasıyla taşır. Mesajda yalnız P1'ler yazılır.
+
+**C. Bilançodan önce tez zayıflarsa ya da güçlenirse.** §8 ve §11 hükmü (sağlam / sarsıldı / bozuldu / güçlendi) önce verilir. Sonra karar kuralı:
+- **Yanıldım kriteri gerçekleştiyse:** bilanço beklenmez; 06 ve 08 çerçevesiyle karar kartı.
+- **Sarsıldı, ama belirleyici değişken bilançoda netleşecekse:** "bilançoyu bekle" kararı ancak şu üç şart birlikte varsa verilir; aksi halde normal karar süreci işler:
+  - (1) Yanıldım kriteri gerçekleşmemiş.
+  - (2) Bilançoya kalan süre ve bekleme maliyeti (olası kayıp, ayı senaryosu) yazılmış.
+  - (3) Bilançodan önce beklemeyi bitirecek olay önceden yazılmış.
+  - Bu kayıt `veri/bekleyen_kararlar.csv`'ye girer.
+- **Güçlendiyse:** olasılık 08 §9'a göre artar; artırma önerisi yine bilanço karar ağacını bekleyebilir, aynı üç şartla.
+
+**D. "Bilançoya bakıp karar vereceğiz" türü kararlar.** `veri/bekleyen_kararlar.csv`'de tutulur: konu, seçenekler, beklenen veri, karar tarihi, önceden yazılmış eşikler, bekleme gerekçesi ve maliyeti, durum.
+- Karar tarihi geldiğinde karar zorunludur. Gerekçe yazılmadan ertelenemez; en çok bir kez ertelenir ve yeni tarih yazılır.
+- Eşikler sonradan esnetilmez (08 §3-1).
+
+**E. Bilanço günü.** Açık soruların her biri işaretlenir:
+- cevaplandı (sonuç ve etkisi), kısmen, cevapsız/geçiştirildi.
+- Cevapsız ya da geçiştirilmiş P1 soru §7-11d sarı bayrağıdır; bir sonraki çeyreğe "devredildi" diye taşınır ve §11'e göre en az kısmi yeniden analiz açar.
+- Cevaplar karar ağacına (§15-5) girer ve hüküm buradan çıkar. Bağlı tahminler (09) ve muhakeme kartları sonuçlandırılır. Yönetim sözleri söz karnesine işlenir.
+
+**F. Bağlar (her kayıt diğerini gösterir).** Soru → tez varsayımı ve yanıldım kriteri (04/tez kartı) → karar ağacı (§15) → tahmin (09) → muhakeme kartı (13) → bekleyen karar (D) → karar kartı (kararlar/).
+- Bir kayıt değişince bağlı kayıtlar aynı oturumda güncellenir. Örnek: tez sarsıldı → ilgili P1 sorular ve bekleyen karar gözden geçirilir.
+- `kod/ic_baglam.py` her sabah önümüzdeki 30 günde bilançosu olan hisselerin açık P1 sorularını ve tarihi 14 gün içinde gelen bekleyen kararları gösterir.
