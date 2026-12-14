@@ -234,3 +234,27 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
   - COHR: piyasa düşerken yükseliyor, X'te ayı görüşü yok → evre 3'e yakın.
   - VRT: zirveden −%54, F/K 17x → evre 1'e yakın.
 - Risk: evre sınırları keyfi olabilir. İlk 3 ay yalnız etiket olarak yazılır, ağırlık düzeltmesi 09/10 karnesiyle sınandıktan sonra açılır.
+
+## 14.12.2026 · günlük araştırma oturum 2
+
+### Ö-18 · KALİTE · makro + hisse · durum: öneri
+**Kâr tahmini revizyonları öncü değil, gecikmeli göstergedir**
+- Gözlem: 12.12'deki büyük resim hükmü "10 hissenin 9'unda 2027 kâr tahmini 90 günde yükseldi, düşüşü kâr değil çarpan taşıyor" argümanına dayandı. Bugünkü tarihsel kontrol:
+  - 2007'de ileri EPS tahmini fiyat zirvesinden 9-10 ay sonra zirve yaptı.
+  - 2009'da tahminler fiyat dibinden 2-3 ay sonra döndü.
+  - Fidelity'ye göre fiyat, kazançtan 2-3 çeyrek önce döner.
+  - Yani revizyonlar fiyatı izliyor, öncülemiyor. 08 §3-4 ve 08 §7-2 ise revizyonu "en erken uyarılardan biri" sayıyor.
+- Önerilen kural: Revizyon yönü kanıt defterinde "teyit" türü olarak yazılır; kendi başına en çok zayıf (±3) sayılır.
+  - Öncü sayılabilecek olanlar ayrıca izlenir: revizyon genişliği (yukarı/aşağı analist oranı) ve ivmesi; fiyatın revizyondan ayrışması (fiyat düşerken tahmin yükseliyorsa "piyasa tahminin düşeceğine bahis oynuyor" diye ayrı satır); rehber değişikliği.
+  - 08 §3-4'teki "revizyon + rehber aynı yöne dönerse fikir değişir" kuralı aynen kalır (rehber birincil veridir).
+- Fayda: düşüş dönemlerinde "tahminler hâlâ yukarı" rahatlığının yanıltmasını önler; 2027'deki olası kâr kesintisine geç kalma riskini azaltır.
+- Risk: yok (ağırlık düzeltmesi).
+
+### Ö-19 · VERİM (Claude) · makro · durum: öneri (Enes'in yapacağı bir ayar içerir)
+**Tahvil verisinin otomatik çekilmesi için ağ izni**
+- Gözlem: Tahvil panosu bugün elle dolduruldu. FRED (fred.stlouisfed.org) ve Hazine (home.treasury.gov) CSV'leri proxy'de 403 verdi.
+  - Makro ajanı değerleri sayfa sayfa aradı; MOVE ve CRWV tahvili hiç bulunamadı.
+  - Bu, makro adımının ~%15-20'lik kullanımına mal oluyor ve her gün tekrarlanacak.
+- Önerilen kural/ayar: Enes izinli alan adlarına `fred.stlouisfed.org` ve `home.treasury.gov` eklerse `kod/tahvil_panosu.py` HY, CCC, reel faiz ve getiri eğrisini doğrudan CSV'den çeker. Model yalnız çıktıyı okur (Ö-14).
+  - Eklenmezse sıralama şöyle: UW get_yield_curve, ardından tek WebFetch. Aynı değeri ikinci bir kaynakta aramak yasak (bir kaynak yeter, tarihi yazılır).
+- Fayda: günlük makro adımında belirgin daha az kullanım ve elle giriş hatasının bitmesi. Kalite düşmez.
