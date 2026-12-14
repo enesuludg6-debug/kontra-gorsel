@@ -354,3 +354,4 @@
 - 14.12 17:12 NABIZ 17:05 (L): sonraki 18:05. HEMEN $RKLB Equatys 591 Mn $ (4 bağımsız X hesabı + satnews 2.800 plan; kendi hesap %6) SONDAKIKA, kör okur TEMIZ/EVET; Buffer 6b1ff800 (RKLB logo). gex: ATLANDI (deney; tür medyanı x0,85, kullanım tasarrufu). Bugün 11.
 - 14.12 17:10 ENES 17:09: $NVDA tweeti 6b1fea23'ü Enes sildi; düzeltme atılmayacak ('atma boşver'). Bugün 10.
 - 14.12 17:21 HIZLI 17:20 (L): HEMEN yok. Sonraki 17:35. Enes devir yöntemini sordu (DEVRAL.md mesajı verildi).
+- 14.12 17:36 HIZLI 17:35 (L): HEMEN yok. Sonraki 17:50.
