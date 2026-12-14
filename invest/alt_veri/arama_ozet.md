@@ -1591,3 +1591,27 @@ ikinci derece: talkmarkets.com
 - KAPSAM 11: ORCL opsiyon zımni bilanço hareketi | tahmin (opsiyon fiyatlaması) | 14.12 bilanço | UW
 - KAPSAM 10,8: ORCL son 4 bilanço ertesi gün kapanış tepkisi | gerçekleşen | son 4 çeyrek | UW
 - DURUM-KONTROL $ORCL bilanço: BEKLİYOR 14.12 kapanış sonrası (UW report_date 2026-12-14 postmarket; MarketBeat çağrı 16:00 ET... spaziocrypto 17:00 ET)
+
+## 15.12 01:20 KAYNAK $ORCL mali 2027 2. çeyrek bilançosu (Enes 01:00 'hakkımız bittiği için paylaşamadık, paylaş')
+- Şirket bülteni (SEC 8-K ex99.1, 000119312526495937, 14.12.2026): gelir 22.089 Mn $ (+%38; geçen yıl 16.058); bulut 14.328 (+%80); bulut altyapısı (IaaS) 10.037 (+%146; geçen yıl 4.079); SaaS 4.291 (+%10); non-GAAP EPS 2,04 $ (GAAP 1,58); RPO 638 Mr $ (yıllık +115 Mr); 42 Mr $ yeni altyapı sözleşmesi (Google, Meta ve diğerleri). Nakit: Q2 OCF 6.407, capex 30.825, FCF -24.418; 6 ay OCF 29.510, capex 59.324; 6 ay müşteri ön ödemesi kaynaklı ertelenmiş gelir artışı 11.867. Son 4 çeyrek FCF -11.484, -1.873, -5.396, -24.418 = -43.171 (kendi toplam). Borç (kısa+uzun) 134.851 (31.05: 129.541). Hisse satışı 86,2 Mn adet x 116 $ ≈ 10 Mr + 10 Mr $ senet (Investor Day 20 Mr tamam). Rehber: 3Ç gelir +%36-40 $; EPS 2,03-2,11 $; yıl gelir >90 Mr, EPS >8,10; yıl capex 90-95 Mr (korundu), net nakit capex ~70 Mr; 2. yarı FCF ~-5 Mr; FCF 2028 mali yılı 2. yarısında pozitif; 2029 FCF >30 Mr.
+- Beklenti: gelir 21,32 Mr / EPS 1,89 (Benzinga Pro, CNBC via unusualwhales.com, investinglive); 3Ç EPS beklenti 2,03 (Benzinga).
+- RPO önceki çeyrek 664 Mr (investinglive, Proactive/Yahoo, theinference.org: 'down about 4%'); 4Ç26 (31.05) 638 Mr (@amitisinvesting: 553->638; howtheymake.money). Yani RPO Mayıs seviyesine geri döndü. Düşüşün sebebi hiçbir kaynakta açıklanmıyor.
+- Q1 ön ödeme 11,4 Mr (fourweekmba 10-Q, 13.12 blok). Kendi hesap: 11,867-11,4 ≈ 0,5 Mr Q2 ön ödeme; Q2 OCF ön ödeme hariç ≈ 5,9 Mr (Q1 11,7). İlk yarı capex 59,3 -> yıl 90-95 rehberi 2. yarıya 30,7-35,7 Mr bırakıyor (Q1 28,5 + Q2 30,8 tempoya göre yarıya yakın).
+- Hisse 14.12 kapanış 98,60 (Yahoo; fool.com 98,60); mesai sonrası +%2,8 (Benzinga), +%3,3 (unusualwhales), ~+%4 (Proactive), Yahoo 01:05 TSİ 100,33 (+%1,8).
+- KAPSAM %146: ORCL bulut altyapısı (IaaS) geliri yıllık büyüme | gerçekleşen | mali 2027 2. çeyrek (Eylül-Kasım 2026) | 8-K bülten
+- KAPSAM %36-40: ORCL toplam gelir büyümesi şirket tahmini (dolar bazında) | tahmin (şirket rehberi) | mali 2027 3. çeyrek | 8-K bülten
+- KAPSAM %11: ORCL opsiyonların fiyatladığı bilanço hareketi | tahmin (opsiyon fiyatlaması) | 14.12 bilançosu | UW (%12,6), tldrdailynews/investinglive (%13-15)
+- DURUM-KONTROL $ORCL bilanço: OLDU 14.12 16:05 ET (8-K ex99.1, Benzinga 16:24 ET)
+
+## 15.12 01:25 X-GORUS $ORCL
+- iyimser: @StockSavvyShay (Shay; 638 Mr RPO 'sözleşmeli', ~15x kâr, 2028 LEAPS; asıl soru GW başına gelir: Investor Day ~37 Mr capex -> 16 Mr yıllık gelir/GW, %34 faaliyet marjı); @PatrickMoorhead (önceki çeyreklerde OCI büyümesi güveni getiriyor).
+- kötümser: @puckrin (rekor 5y CDS ~385 bp, tahvil getirisi %8,91, en kötü yıl 2001'den beri); @EdgeCGroup (Jim Osman: 28,5 Mr capex, 11,4 Mr ön ödeme, -5,4 Mr FCF); @LongGameEquity (RPO'nun ~320 Mr / %48'i OpenAI, yoğunlaşma riski).
+- en iyi: @EdgeCGroup (ön ödeme ayrımı belgeden, bizim 13.12 eşikle aynı) / sınandı: 8-K'da 6 ay ön ödeme 11,867 Mr -> Q2'de ~0,5 Mr; OCF 6,4 Mr. OpenAI %48 iddiası tek kaynak, tweete girmez.
+
+## 15.12 01:25 UZMAN-TARAMA $ORCL
+- transkript: çağrı 14.12 17:00 ET (01:00 TSİ) yeni bitti, döküm yok (Alpha Vantage 2027Q2 boş, bigdata yok). CFO Hilary Maxson basın brifingi: 'We have RPO converting to revenues, and we had a strong revenue quarter.' (unusualwhales.com). Önceki çağrı (1Ç): capex 90-95, net nakit capex ≤70 Mr (valueaddvc).
+- manşet: gelir 22,09 vs 21,32 Mr; OCI +%146; RPO 638 Mr (664'ten düştü, 42 Mr yeni sözleşmeye rağmen); FCF -24,4 Mr; hisse mesai sonrası +%2-4.
+- iyimser: @StockSavvyShay, theinference.org ('Demand is not the constraint; converting contracts into cash is').
+- kötümser: @puckrin (CDS/tahvil), investinglive (analistler RPO düşüşünü soracak), @LongGameEquity (OpenAI yoğunlaşması).
+- ikinci derece: 2. yarı capex 31-36 Mr ima -> Oracle'ın çip/sunucu/ağ alım temposu ilk yarıya göre yavaşlar (kendi hesap; tedarikçi bağı kaynakta yok, tweete yazılmaz); 110 Mr ertelenmiş ödeme (müşteri ön ödemesi 40, müşteri donanımı 45, tedarikçi finansmanı 25) capex'i bilançodan dışarı taşıyor.
+- sınandı: 59,3 + (30,7..35,7) = 90..95; 6,407 vs 23,1; 11,867-11,4=0,467; RPO 664->638 = -26 Mr.

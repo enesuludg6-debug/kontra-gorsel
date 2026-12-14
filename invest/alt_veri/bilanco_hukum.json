@@ -89,5 +89,15 @@
   "puan": 2,
   "hisse": "%-5.8",
   "tarih": "2026-12-10"
+ },
+ "ORCL": {
+  "gelir": "net üstünde (%+3.6)",
+  "eps": "net üstünde (%+7.9)",
+  "rehber": "orta nokta 2.07 vs tahmin 2.03: hafif üstünde (%+2.0)",
+  "faaliyet_marj": "+0.0 puan",
+  "sirket_hukmu": "iyi",
+  "puan": 4,
+  "hisse": "%+2.8",
+  "tarih": "2026-12-15"
  }
 }
