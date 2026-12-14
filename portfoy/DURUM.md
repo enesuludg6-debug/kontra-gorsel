@@ -20,6 +20,7 @@ Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 ·
 Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nakit yakımı · RKLB eşikte · tahmin verisi 44 hafta
 
 ## Bekleyen kararlar / açık işler
+- ENES 14.12 akşam: @DSAkdag 200 gönderi tarandı → Ö-21..Ö-29 öneri, onay bekliyor (arastirma/x/20261214_dsakdag.md). Ölçüm: portföy hisseleri ikili korelasyonu 20g 0,80 · 60g 0,71 · 250g 0,49 (çeşitlendirme son ayda yok).
 - ENES 14.12 akşam: volatilite ve koruma talebi panosu eklendi (sistem/20 §9, veri/vol_panosu.csv; ilk tam tur 21.12 haftalık modülde; kalan iş: VVIX, CDX, OVX ve MOVE için kaynak; skew yüzdeliği için UW risk reversal ucu bağlayıcıda yok). İlk okuma: satış hisseye/temaya özgü, panik koruması yok.
 - ENES 14.12 yeni düzen: hisse 3 oturum (gerekirse 4); sektör araştırması yalnız havuzdaki hisselerin sektörleri (havuz gelene kadar 7 portföy sektörü; 12 §6, 08 §8-2); makro aynı derinlikte; bilanço hazırlığı T-10 iş günü (12 §15, veri/bilanco_takvimi.csv; ilk hazırlık 20.01); büyük şirket yanlılığına karşı 6 kural (12 §16). Takvim: portföy hisseleri 27.12'de, havuz sektörleri 16.01'de biter.
 - 14.12 tartışma simülasyonu → 12 yeni kural (sistem 20 §6-8, 30 §6-7, 40 §14, 70 §2-ek/§8-11, 80 §6-7). Yapılacak kod: kod/faktor.py (TLT, HYG, UUP, USO fiyatları closes.csv'ye eklenerek; ilk haftalık modül 21.12), veri/senaryo_matrisi.csv ve sektor_duyarlilik.csv (ilk derin modül), veri/huni_elenenler.csv. Senaryo işaret panosu kuruldu (veri/senaryo_isaretleri.csv; yanan: ayı 1/5 (2y/5y ters)).

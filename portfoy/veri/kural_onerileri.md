@@ -263,3 +263,32 @@ Tarama: twitterapi.io ile 8 arama (son 200 gün), 9 uzun paylaşım tam okundu.
 
 ### Ö-20 · KALİTE · makro · durum: ONAYLANDI 14.12 (Enes'in doğrudan isteği; sistem/20 §9)
 **Volatilite ve koruma talebi panosu**: hisse, faiz, kredi ve petrol volatilitesi ile skew/konveksite haftalık izlenir; satışın sistemik mi hisseye özgü mü olduğu ve koruma alınıp alınmadığı yazılır. Vol kanıtı en çok orta güç, tez başına ±3.
+
+## 14.12.2026 · @DSAkdag taraması (arastirma/x/20261214_dsakdag.md) · durum: ÖNERİ, Enes onayı bekliyor
+
+### Ö-21 · KALİTE · portföy riski · Korelasyon ayrı risk faktörüdür
+Haftalık: portföy hisselerinin 20/60/250 gün ortalama ikili korelasyonu (kod: closes.csv) ve Cboe ima edilen korelasyon (COR1M). 20 gün >0,7 → "çeşitlendirme yok" uyarısı; ayı simülasyonu ayrıca stres korelasyonuyla (0,8) çalıştırılır ve iki sonuç birlikte yazılır. Bugün: 0,80 / 0,71 / 0,49.
+
+### Ö-22 · KALİTE · makro · Piyasa yapıcı pozisyonlanma haritası (20 §9'a ek)
+Haftalık: SPX/SPY gamma dönüş seviyesi, en büyük put/call açık pozisyon kümeleri, gamma işareti (UW get_gex_levels, greek exposure). Tek cümlelik mekanizma: "X'in altında piyasa yapıcılar düştükçe satar, Y'nin üstünde hedge geri alımı başlar". Pozisyonlanma kanıtı, ±3 sınırı.
+
+### Ö-23 · KALİTE · hisse + makro · Akış verisini doğru okumak
+Açığa satış verisi tek başına okunmaz: ödünç verilebilir stok + ödünç ücreti + kullanım oranı birlikte (stok düştü ama ücret oynamadıysa short talebi değil genel risk azaltmadır). Haftalık bir kurum akış verisi (prime book HF net alım/brüt kaldıraç) ve ilgili emtiada CFTC COT spekülatif pozisyon.
+
+### Ö-24 · KALİTE · hisse · SEC dosya bayrakları
+8-K madde 4.01 (denetçi değişimi), 4.02 (geçmiş tablolara güvenilemez), 5.02 (yönetici ayrılığı), NT 10-Q/10-K (12b-25), denetçinin tablo görüşü ile iç kontrol görüşünün ayrımı. Her bayrağa olasılık yazılır: yeniden düzenleme riski. İlk uygulama: COHR CAO istifası (sonraki COHR oturumu).
+
+### Ö-25 · KALİTE · hisse + sektör · Kıyas eşdeğerliği
+Her kıyas tablosunda "eşdeğer mi?" sütunu: başlangıç koşulu ve payda aynı mı (büyüme bazı, ürün karması, satın alma, kur, müşteri yoğunluğu, muhasebe tanımı). Eşdeğer değilse düzeltilmiş kıyas ya da "kıyaslanamaz".
+
+### Ö-26 · KALİTE · hisse · Parça toplamı: piyasa neyi bedava veriyor?
+Ters DCF'nin yanında: tek başına piyasa değerinin büyük kısmını açıklayan segment (örn. AMZN'de AWS) + net nakit; kalan işin ima edilen değeri (negatifse "bedava" ya da "şüpheli").
+
+### Ö-27 · KALİTE · makro · FOMC metin farkı
+Her FOMC'de: metinde değişen kelime oranı, oy dağılımı, muhalefet; veri/fomc_metin.csv'de 2 yıllık tablo. Değişim %15'in üstündeyse "rejim mesajı" sayılır ve makro muhakeme kartı yazılır. İlk: 26-27.01.
+
+### Ö-28 · KALİTE · makro · Mevsimsel anlatılar ön koşulla sınanır
+"Yıl sonu rallisi", "Ocak etkisi", "seçim yılı" gibi iddialar takvimden değil mekanizmanın ön koşulundan sınanır (yılbaşından beri kazananlar var mı, fonlar endeksin önünde mi, vergi ertelemesi anlamlı mı). Ön koşul yoksa kanıt sayılmaz.
+
+### Ö-29 · KALİTE · hisse · Short raporu protokolü
+Portföy hissesine short raporu gelirse: iddialar 3 maddeye → her biri birincil veriyle teyit → short satıcının geçmiş isabeti ve kapama beyanı → şirket yanıtı. İlk 24 saatte (şirket yanıtına kadar) ağırlık önerisi yok; tez olasılığı yalnız teyit edilen iddiayla değişir.
