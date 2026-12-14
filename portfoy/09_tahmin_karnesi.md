@@ -29,3 +29,4 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 | 19 | 14.12.2026 | VRT Q4 2026 brüt marjı yıllık bazda artar | %65 | 10.02.2027 | | Muhakeme 20261214_sektor_fiyatlama_gucu |
 | 20 | 14.12.2026 | RKLB 31.12.2027'ye kadar yeni ATM açmaz ve Iridium hariç hisse sayısı 12 ayda %10'u aşmaz | %65 | 31.12.2027 | | Muhakeme 20261214_rklb_seyrelme_soz_karnesi |
 | 21 | 14.12.2026 | COHR Q2 FY27 (Aralık) sözleşme yükümlülüğü ≥600 mn $ ve işletme nakdi ≥0 | %30 | 03.02.2027 | | Nakit kartı 14.12 eki (müşteri nakdi capex'i finanse ediyor mu) |
+| 22 | 14.12.2026 | ORCL 15.12 kapanışı 11.12 kapanışının (97,18 $) altında (bilanço tepkisi aşağı) | %55 | 15.12.2026 | | Enes'in bilanço bahsi sorusu; ima edilen hareket ±%12,6 (UW, 18.12 vade); gerekçe: finansman halkası cezalandırılıyor, capex/FCF baskısı; karşısı: aşırı karamsar konumlanma, art arda 4 beklenti aşımı |
