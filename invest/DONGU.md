@@ -361,3 +361,4 @@
 - 14.12 18:36 HIZLI 18:35 (L): HEMEN yok. Sonraki 18:50.
 - 14.12 18:51 HIZLI 18:50 (L): HEMEN yok. Sonraki 19:20.
 - 20:11 (14.12) DEVRAL: AKTIF=M, oturum d14bd780-cff9-50bf-bfd6-17d12ddb5d7d
+- 14.12 20:13 DEVRAL tamam (M): nabız 21:05 (trig_01YX2uwz), hızlı tarama 20:20 (trig_01LZGyPn), ORCL bilanço 00:10 send_later; 5 portföy görevi create_trigger ayrı oturumda (günlük 15.12 07:43, rakip ORCL 10:35, ÜFE 17:15, PCE 23.12, TÜFE 13.01). Anahtar ~/.gizli'de. Bu hesapta önceki L portföy görevleri listede yoktu.
