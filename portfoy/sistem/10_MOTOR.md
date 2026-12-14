@@ -21,7 +21,7 @@ Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 | Modül | Ne zaman | Rehber |
 |---|---|---|
 | **Makro** | Her gün, sıkı (Enes 14.12) | 20 |
-| **Araştırma işleri** | Her gün: 1 oturum (1 hisse ya da 1 sektör; Enes 15.12 kredi), §3'e göre seçilir | 30, 40 |
+| **Araştırma işleri** | Her gün: 1 sektör + 2 hisse oturumu, §3'e göre seçilir | 30, 40 |
 | **Haber ve tez sağlığı** | Her gün: havuz ve portföy hisseleri | 40 §6 |
 | **Bilanço hazırlığı** | Havuz bilançosundan 10 iş günü önce, 2 iş günü öncesine kadar | 50 §1 |
 | **Bilanço günü / sonrası** | Havuz hissesinin açıklamasından sonraki ilk iki oturum | 50 §3 |
@@ -65,8 +65,7 @@ Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasite
 10. Mesaj (§7).
 
 ## 5. Ajanlar ve kullanım bütçesi
-- **KREDİ KISITI (Enes 15.12 02:45: en düşük paket, haftalık limit tweet + portföy birlikte 3 gün yetmedi; bu madde aşağıdaki eski bütçenin önündedir):** sıradan gün en çok ~250 bin token, bilanço/veri/derin günü en çok ~450 bin. Ajan yalnız derin modülde ve en çok 1 tane; sıradan günde ajan yok. Araştırma işi günde 1 oturum (1 hisse YA DA 1 sektör, §3 puanı en yüksek olan). Makro günlük kısa (en çok 1 muhakeme kartı). Tweet tarafından gelen ileti kutusu yalnız teze dokunan kayıtlar için açılır. Enes'e mesaj kısa. Bütçe yetmezse düşük puanlı iş ertesi güne kalır, mesajda tek satır.
-- (Eski, 15.12'ye kadar) Paralel ajan kullanılabilir. Tipik bölüşüm: makro, sektör ve her hisse için birer ajan; en çok 4 ajan.
+- Paralel ajan kullanılabilir. Tipik bölüşüm: makro, sektör ve her hisse için birer ajan; en çok 4 ajan.
 - Her ajana ortak kural özeti (`sistem/AJAN_ORTAK.md`), konunun defteri ve rehber bölümü verilir. Ajan defteri kendisi yazar, en çok 600 kelimelik özet döner. Sayıyı kodla hesaplar.
 - Muhakeme kartı, sentez ve karar ana oturumdadır.
 - **Bütçe (Claude kullanımı önceliklidir):**
