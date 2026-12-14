@@ -1563,3 +1563,13 @@ ikinci derece: talkmarkets.com
 - iyimser: @unusual_whales / @matthew_sigel (arazi + izin hızı, federal arazide yerel engel yok).
 - kötümser: @_pblanknews (elektrik, su, fatura kavgası; kasabaya iş az); @JamesMelville (doğal alan karşıtlığı); Center for Biological Diversity (Scripps).
 - en iyi: @_pblanknews (asıl kavganın elektrik ve fatura olduğunu gösteriyor) / sınandı: Ohio 10 GW projesi kendi gaz santraliyle geliyor (notus); 75 proje/130 Mr $ Data Center Watch.
+
+## 14.12 21:55 KAYNAK Demirtaş yanıtı: NAND spot vs sözleşme (10+ kaynak)
+- TrendForce haftalık: 512Gb TLC wafer spot 19.10 18,592 $ -> 26.10 16,883 (-%9,19) -> 30.11 12,659 (-%8,18) -> 08.12 10,069 (-%20,46). Kendi hesap: -%45,8 / 7 hafta, YALNIZ bu ürün, spot.
+- TrendForce 18.11: spot-sözleşme farkı %20+. TrendForce 19.11 basın: sözleşme 4Ç26 +%8-13, 1Ç27 -%0-5, 2Ç27 -%0-5, 2Ç27'den tüm ürünler düşüş; 2027 bit arzı +%25-30.
+- tikr (TrendForce): sözleşme 4Ç27'de yıllık -%20-25.
+- BofA (Seoul Economic Daily, xenospectrum): 1Ç27 telefon/PC NAND sözleşme -%5-10, kurumsal yatay/hafif artış.
+- xenospectrum: spot piyasa hacmi sözleşmeden küçük, fiyat daha hızlı tepki verir.
+- JPM 12.12 (Zhitong/stockstar): NAND ASP 2027 +%24, 2028 ~-%23; LTA NAND bitlerinin %40+.
+- SanDisk (Benzinga, 5 NBM): FY27 bitlerinin 1/3'ünden fazlası sözleşmede, %50'yi geçebilir. CFO Visoso UBS 02.12 (tikr): taban fiyatlar ~%80 brüt marj.
+- NOT: 15:10 bloğundaki 'SNDK FY28 %70 sözleşmede (UBS)' tek X kaynağı, şirket açıklamasıyla doğrulanmadı; yanıtta kullanılmadı.
