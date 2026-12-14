@@ -654,3 +654,4 @@ arastirma claude ~1425 kredi
 2026-12-14T12:52:28.361251+00:00 portfoy_gunluk_orcl ~285 kredi
 2026-12-14T12:52:29.281048+00:00 portfoy_gunluk_orcl ~30 kredi
 2026-12-14T12:52:35.925155+00:00 portfoy_gunluk_tweet ~75 kredi
+2026-12-14T12:59:13.336637+00:00 portfoy_gunluk_dell ~270 kredi
