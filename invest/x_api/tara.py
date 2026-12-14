@@ -87,6 +87,9 @@ print(f'{len(R)} tweet, ~{kredi} kredi, çoklu: {c.most_common(8)}')
 _hemen = [r for r in R if r['yas_s'] < 1 and r['coklu'] >= 3 and not r['metin'].startswith('[ATILDI]')]
 for r in _hemen: print('HEMEN', r['tik'], r['hesap'], r['yas_s'], 's |', r['metin'][:160].replace('\n', ' '))
 if not _hemen: print('HEMEN yok')
+# PORTFÖYE İLET (Enes 15.12): ilgili $TICKER geçen gönderiler ham haliyle portföy kutusuna (yorum yok)
+try: import subprocess; subprocess.run([sys.executable, os.path.join(os.path.dirname(D), 'portfoye_ilet.py'), 'tara'], timeout=30)
+except Exception as _e: print('portföye iletilemedi', _e)
 # YANIT TASLAĞI (Enes 05.12 18:39 madde 7): favori 4 + medyanı en yüksek 10 hesap, 15 dk içinde bizim alanda paylaşım -> Enes'e 2-3 yanıt taslağı (Enes atar)
 _buyuk = ['StockSavvyShay', 'aleabitoreddit', 'Venu_7_', 'DSAkdag'] + [n for n, _ in sorted(med.items(), key=lambda x: -x[1])[:10]]
 for r in R:

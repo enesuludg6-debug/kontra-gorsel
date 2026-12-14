@@ -1,0 +1,12 @@
+{
+ "_not": "Tweet tarafının portföye ham bilgi ilettiği hisseler (invest/portfoye_ilet.py). Kaynak: DURUM.md portföy + 07_izleme_listesi.md B tablosu. Portföy tarafı günceller (Enes 15.12).",
+ "portfoy": ["AMZN", "AVGO", "COHR", "CIEN", "VRT", "DELL", "RKLB", "SITM", "ALAB", "NVT"],
+ "baglanti": ["CRDO", "MRVL", "SMTC"],
+ "optik": ["LITE", "AAOI", "FN"],
+ "elektrik_sogutma": ["ETN", "GEV", "PWR", "BE", "FPS", "VICR", "MOD"],
+ "ai_hesaplama": ["NVDA", "AMD", "CBRS", "GOOGL", "TSM"],
+ "sunucu": ["SMCI", "HPE", "CLS", "PENG"],
+ "platform": ["MSFT", "META", "ORCL", "MELI"],
+ "uzay": ["SPCX", "ASTS", "PL"],
+ "kredi": ["CRWV", "NBIS"]
+}

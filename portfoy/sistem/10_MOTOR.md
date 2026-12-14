@@ -10,6 +10,7 @@ Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 3. `git pull --rebase`.
 4. **Kurulum kontrolü:** `python3 portfoy/kod/kurulum_kontrol.py` çalıştırılır. Ayrıca ToolSearch ile Unusual Whales, Alpha Vantage ve Apify, list_triggers ile görevler kontrol edilir. Eksik varsa mesajın en başına "Kurulum eksik:" satırı yazılır (ne eksik, nasıl eklenir, bugün ne yapılamadı). Eksik giderilene kadar her gün bir kez tekrarlanır; giderildiği gün "Kurulum tamam" yazılır.
 5. **İç bağlam ve pano:** önce `python3 portfoy/kod/pano.py` çalıştırılır (`PANO.md` ve DURUM'un rakam bölümleri üretilir), sonra `python3 portfoy/kod/ic_baglam.py`, en son `python3 portfoy/kod/gunun_isi.py` (bugünün modülleri ve bilginin değerine göre iş sırası).
+6. **Tweet tarafından gelenler (Enes 15.12):** `python3 invest/portfoye_ilet.py oku` -> tweet tarafının X taramasında ve tweet araştırmasında bulduğu, portföy ve ilgili hisselerle (veri/ilgili_tickerlar.json) ilgili HAM bilgiler. Tweet tarafı yorum yapmaz; değerlendirme tamamen burada yapılır (doğrula, kanıt defteri, tez etkisi, gerekirse karar kartı). Önemsiz olanlar sessizce geçilir. Olay görevleri (§6) ve rakip bilanço görevleri de başta okur.
 6. **Okuma:**
    - Her gün: anayasa (00) ve bu dosya (10).
    - Bugün çalışılacak modüllerin rehberleri (20-90).

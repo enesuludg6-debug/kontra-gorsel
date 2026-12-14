@@ -55,3 +55,6 @@ if r.returncode == 0:
     subprocess.run(["git", "pull", "--rebase", "-q"]); r = subprocess.run(["git", "-c", "push.negotiate=true", "push", "-q", "origin", "main"])
 
 print(satir); print("PUSH", "OK" if r.returncode == 0 else "HATA")
+# PORTFÖYE İLET (Enes 15.12): ilgili $TICKER içeren tweetin konu + kaynak satırı portföy kutusuna (yorum yok)
+try: subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'portfoye_ilet.py'), 'kayit', x.konu, x.dongu], timeout=30)
+except Exception as _e: print('portföye iletilemedi', _e)
