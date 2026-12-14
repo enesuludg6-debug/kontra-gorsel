@@ -19,6 +19,7 @@ python3 ta_onay.py < "$T" || HATA=1   # kural 171 TA Enes onayı
 python3 gorus_x_kontrol.py < "$T" || HATA=1   # kural 177 görüş tweetinde X taraması
 python3 rehber_kontrol.py < "$T" || HATA=1   # kural 178 rehber netliği
 python3 durum_kontrol.py < "$T" || HATA=1   # kural 211 (Enes 14.12 17:07): bekleyen olay koşulu -> güncel durum kaynakla
+python3 denetci.py kontrol < "$T" || HATA=1   # kural 221 (Enes 14.12 21:49 'genel analizlerimizde yanlış olmamalı'): bağımsız doğruluk denetçisi
 python3 kapsam_kontrol.py < "$T" || HATA=1   # kural 212 (Enes 14.12 21:45, Demirtaş düzeltmesi): fiyat rakamı kapsamıyla (ürün, spot/sözleşme, dönem)
 python3 baglam_kontrol.py < "$T" || HATA=1   # kural 210 bağlam/tutarlılık: kalıcı gerçeklerle çelişme (Fed yönü vb.)
 python3 bilanco_hukum.py kontrol < "$T" || HATA=1   # kural 164 bilanço hükmü rakamla

@@ -1,0 +1,1 @@
+- (14.12 budandı, BASLA Gotcha) gun_ozet.py çıktısı `| head` ile kesilince BrokenPipe verir, zararsız.

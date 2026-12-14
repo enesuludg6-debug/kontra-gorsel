@@ -18,6 +18,7 @@ Enes'in portföyü için en doğru kararı vermek. Sistem konuya göre değil, *
 3. **Çifte sayım yok:** aynı kökten türeyen kanıtlar tek kanıt sayılır.
 4. **Kanıt miktarı ≠ kanıt yönü:** kaynak bolluğu güveni şişirmez, kaynak azlığı olumsuz puan değildir (40 §9 büyük şirket yanlılığı).
 5. **Hüküm yalnız kanıttan çıkar:** uzlaşıya katılmak da ayrışmak da hedef değildir. Uzlaşı yalnız "ne fiyatlanmış" sorusu için yazılır.
+6. **Kapsam ve bağımsız denetim (Enes 14.12 21:49, invest kural 212 + 221):** her rakam neyi ölçüyorsa onunla yazılır (ürün/segment/bölge, spot/sözleşme/ortalama, gerçekleşen/tahmin, dönem); alt kalemin rakamı bütün için kullanılmaz (512Gb TLC wafer spotu "NAND fiyatı" değildir). Enes'e giden her analiz mesajı ve karar kartı gönderilmeden önce yazımı görmemiş yeni bir Agent'a `python3 invest/denetci.py istem < metin` ile denetletilir; işaretli iddia düzeltilir ya da çıkarılır, sonuç `denetci.py kaydet` ile kaydedilir. Denetçi sorun bulduysa ve çözülemediyse mesajda açıkça "doğrulanamadı" yazılır.
 
 ## 4. Tek doğru kaynak
 Her bilgi tek bir yerde tutulur; diğer yerler oradan okur ya da programla üretilir.
