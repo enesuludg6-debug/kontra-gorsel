@@ -376,3 +376,4 @@
 - 14.12 22:10 DENETÇİ TESTİ (geriye dönük): 15:45 NAND tweeti denetçiye verildi -> KAPSAM (%45,8 yalnız 512Gb TLC wafer spot; Demirtaş'ın bulduğu), TEK-KAYNAK (eSSD 8 hafta yalnız @jukan05), ETIKET (2Ç27 düşüş tahmin, olgu gibi yazılmış), DESTEKSIZ (MU kârı DRAM/HBM kırılımı açıklanmıyor), CIKARIM (MU bilançosuna kadar SNDK daha çok düşer). Denetçi yayından önce olsaydı tweet DUR'du.
 - 14.12 21:53 HIZLI 21:50 (M): HEMEN yok (ASTS uydu taşıma rakamsız; MSCI ACWI 4 ay üst üste düşüş adayı -> 22:05 nabız). Sonraki 22:20.
 - 14.12 22:05 YANIT taslağı (memory FUD eleştirisi, İngilizce) Enes'e: denetçi 1. tur CIKARIM ('Enterprise SSD demand is real' -> Çin CSP kesintisi), düzeltildi, 2. tur TEMIZ. Enes atar.
+- 14.12 22:00 Enes 21:58 'tut': denetçi şablon türlerinde (BILANCO-RAKAM, GUNUN-OLAYLARI, BEKLENTI, KEYLEVELS, VADELI) hafif yol; yorumlu tweet, uzun yazı, yanıt, portföy notu tam denetim.

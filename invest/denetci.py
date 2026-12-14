@@ -11,11 +11,13 @@ kaynak notlarına ve gerekirse web'e karşı sınar. Geçmiş hata sınıflarım
 AKIŞ: taslak -> denetci istem -> Agent -> işaretli iddia varsa: kaynakla DÜZELT ya da cümleyi SİL -> değişen metin
 YENİDEN denetlenir (kayıt metnin özetine bağlı; metin değişince eski kayıt geçmez) -> kaydet -> kör okur -> kapı.
 Denetçinin görmediği metne kayıt yazılmaz. En çok 2 düzeltme turu; geçmezse konu atlanır ya da Enes'e taslak gider.
-Muaf: REGRESYON=1 (gerileme testi)."""
+Muaf: REGRESYON=1 (gerileme testi); şablon türleri HAFIF (BILANCO-RAKAM, GUNUN-OLAYLARI, BEKLENTI, KEYLEVELS, VADELI; Enes 14.12 21:58)."""
 import hashlib, json, os, re, sys, time, datetime as dt
 
 D = os.path.dirname(os.path.abspath(__file__))
 KAYIT = os.path.join(D, "alt_veri", "denetci.jsonl")
+# Enes 14.12 21:58 "tut": veri aracından gelen şablon tweetler tam denetimden muaf (rakam_kontrol + kapsam_kontrol yine çalışır)
+HAFIF = {"BILANCO-RAKAM", "GUNUN-OLAYLARI", "BEKLENTI", "KEYLEVELS", "VADELI"}
 ETIKET = ["YANLIS", "DESTEKSIZ", "KAPSAM", "ESKI", "ETIKET", "BIRIM", "CIKARIM", "BAGLAM", "TEK-KAYNAK"]
 
 
@@ -124,6 +126,8 @@ elif a[0] == "kaydet":
 elif a[0] == "kontrol":
     if os.environ.get("REGRESYON") == "1":
         print("DENETÇİ: gerileme testi, muaf"); sys.exit(0)
+    if os.environ.get("TUR", "").upper() in HAFIF:
+        print(f"DENETÇİ: {os.environ['TUR']} şablon türü, hafif yol (rakam + kapsam kontrolü)"); sys.exit(0)
     o = ozet(metin); son = [k for k in kayitlar() if k["ozet"] == o and time.time() - k["z"] < 3 * 3600]
     if not son:
         print("  DENETÇİ HATA (kural 221): bu metin bağımsız doğruluk denetçisinden geçmedi. "
