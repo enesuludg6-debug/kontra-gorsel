@@ -7,6 +7,7 @@ KURAL 196 X OKUMA BAĞLANTISI: yeni sohbet/hesapta bu dosyadan sonra invest/x_ap
 KURAL 203 PORTFÖY (Enes 11.12 15:51): her hesap/sohbet devrinde portföy sistemi de kurulur. portfoy/README.md oku; "Portföy:" adlı görevler alt_veri/zamanli_isler.json'da kayıtlı, devir.py hazirla onları da taşır (ayrıntı portfoy/gorevler.md). Portföy görevlerinde yalnız AKTIF etiketi kontrol edilir, kural 146 oturum kilidi uygulanmaz. PORTFÖY AYRI SOHBETTE (Enes 11.12 16:53): portföy mesajları tweet sohbetine GELMEZ. Devirde devir.py listesindeki "Portföy:" satırları tweet sohbetinde send_later ile KURULMAZ; create_trigger ile (run_once_at = listedeki zaman, prompt = listedeki mesaj) kurulur, böylece tweet sohbetinden ayrı oturumlarda çalışır (ya da Enes ayrı bir portföy sohbeti açıp "portföy görevlerini kur" derse orada send_later ile). Tweet sohbeti portföy hakkında Enes'e mesaj atmaz. Enes portföyle ilgili bir şey sorduğunda önce portfoy/ klasörü okunur. Enes alım/satım söylerse portfoy/veri/islem_gunlugu.csv'ye yazılır. Enes portföy görseli için ekran görüntüsü attığında gerçek ağırlıklar portfoy/veri/gercek_agirliklar.csv'ye yazılır ve hedeften sapma kontrol edilir (portfoy/06).
 
 AKTIF: M
+HESAP_ID: 8c489ded-dbef-4af0-97c8-84d0aec44558
 OTURUM: d14bd780-cff9-50bf-bfd6-17d12ddb5d7d
 
 Etiketler:

@@ -19,6 +19,16 @@ ln -sf ../../invest/kural_kanca.sh "$(git rev-parse --show-toplevel)/.git/hooks/
 git pull -q --rebase || true
 sed -i "s/^AKTIF: *\S*/AKTIF: $ET/" AKTIF_HESAP.md
 python3 oturum.py al "$SID" >/dev/null
+# HESAP_ID (Enes 14.12 22:35): zincirleri yürüten Claude hesabı; hesap_nobet.py ve gece devri buna bakar
+python3 - <<'PY'
+import os,re
+h=os.environ.get("CLAUDE_CODE_ACCOUNT_UUID","")
+if h:
+    p="AKTIF_HESAP.md"; s=open(p,encoding="utf-8").read()
+    s=re.sub(r"^HESAP_ID: *\S+\n?","",s,flags=re.M)
+    s=re.sub(r"^(AKTIF: *\S+.*\n)",lambda m:m.group(1)+"HESAP_ID: "+h+"\n",s,count=1,flags=re.M)
+    open(p,"w",encoding="utf-8").write(s)
+PY
 echo "- $(TZ=Europe/Istanbul date '+%H:%M (%d.%m)') DEVRAL: AKTIF=$ET, oturum $SID" >> DONGU.md
 git add -A && git commit -qm "DEVRAL $ET $SID" && git push -q && echo "kilit alındı: AKTIF=$ET"
 # 3) kontrol
