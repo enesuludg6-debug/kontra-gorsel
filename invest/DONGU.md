@@ -360,3 +360,4 @@
 - 14.12 18:21 HIZLI 18:20 (L): HEMEN yok. Sonraki 18:35.
 - 14.12 18:36 HIZLI 18:35 (L): HEMEN yok. Sonraki 18:50.
 - 14.12 18:51 HIZLI 18:50 (L): HEMEN yok. Sonraki 19:20.
+- 20:11 (14.12) DEVRAL: AKTIF=M, oturum d14bd780-cff9-50bf-bfd6-17d12ddb5d7d

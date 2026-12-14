@@ -6,8 +6,8 @@ KURAL 202 YENİ HESAP/SOHBET: önce invest/YENI_HESAP_KURULUM.md (GitHub, Buffer
 KURAL 196 X OKUMA BAĞLANTISI: yeni sohbet/hesapta bu dosyadan sonra invest/x_api/BAGLANTI.md oku (anahtar dosyası + ağ izni kontrolü, yoksa Enes'e tek satır sor).
 KURAL 203 PORTFÖY (Enes 11.12 15:51): her hesap/sohbet devrinde portföy sistemi de kurulur. portfoy/README.md oku; "Portföy:" adlı görevler alt_veri/zamanli_isler.json'da kayıtlı, devir.py hazirla onları da taşır (ayrıntı portfoy/gorevler.md). Portföy görevlerinde yalnız AKTIF etiketi kontrol edilir, kural 146 oturum kilidi uygulanmaz. PORTFÖY AYRI SOHBETTE (Enes 11.12 16:53): portföy mesajları tweet sohbetine GELMEZ. Devirde devir.py listesindeki "Portföy:" satırları tweet sohbetinde send_later ile KURULMAZ; create_trigger ile (run_once_at = listedeki zaman, prompt = listedeki mesaj) kurulur, böylece tweet sohbetinden ayrı oturumlarda çalışır (ya da Enes ayrı bir portföy sohbeti açıp "portföy görevlerini kur" derse orada send_later ile). Tweet sohbeti portföy hakkında Enes'e mesaj atmaz. Enes portföyle ilgili bir şey sorduğunda önce portfoy/ klasörü okunur. Enes alım/satım söylerse portfoy/veri/islem_gunlugu.csv'ye yazılır. Enes portföy görseli için ekran görüntüsü attığında gerçek ağırlıklar portfoy/veri/gercek_agirliklar.csv'ye yazılır ve hedeften sapma kontrol edilir (portfoy/06).
 
-AKTIF: L
-OTURUM: b8f52391-ac22-58c3-96e2-b3fb73a87d0e
+AKTIF: M
+OTURUM: d14bd780-cff9-50bf-bfd6-17d12ddb5d7d
 
 Etiketler:
 - A = Enes'in kendi Claude hesabı (enesuludg6). 17.11.2026'dan beri aktif.
@@ -59,3 +59,4 @@ Geçmiş:
 - 09.12.2026 23:31 oturum devri: session_01EmZ47kdyk31mbL476ZKH4P -> session_01JKiyuh7SszXUdeiwWBQHQr
 - 09.12.2026 23:31 oturum devri: session_01JKiyuh7SszXUdeiwWBQHQr -> session_01EmZ47kdyk31mbL476ZKH4P
 - 12.12.2026 19:45 oturum devri: session_01EmZ47kdyk31mbL476ZKH4P -> b8f52391-ac22-58c3-96e2-b3fb73a87d0e
+- 14.12.2026 20:11 oturum devri: b8f52391-ac22-58c3-96e2-b3fb73a87d0e -> d14bd780-cff9-50bf-bfd6-17d12ddb5d7d
