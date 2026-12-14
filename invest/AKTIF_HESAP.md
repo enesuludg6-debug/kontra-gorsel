@@ -8,7 +8,7 @@ KURAL 203 PORTFÖY (Enes 11.12 15:51): her hesap/sohbet devrinde portföy sistem
 
 AKTIF: M
 HESAP_ID: 8c489ded-dbef-4af0-97c8-84d0aec44558
-OTURUM: d14bd780-cff9-50bf-bfd6-17d12ddb5d7d
+OTURUM: 465244fb-3b76-5a97-9cf9-e27cff8f306c
 
 Etiketler:
 - A = Enes'in kendi Claude hesabı (enesuludg6). 17.11.2026'dan beri aktif.
@@ -61,3 +61,4 @@ Geçmiş:
 - 09.12.2026 23:31 oturum devri: session_01JKiyuh7SszXUdeiwWBQHQr -> session_01EmZ47kdyk31mbL476ZKH4P
 - 12.12.2026 19:45 oturum devri: session_01EmZ47kdyk31mbL476ZKH4P -> b8f52391-ac22-58c3-96e2-b3fb73a87d0e
 - 14.12.2026 20:11 oturum devri: b8f52391-ac22-58c3-96e2-b3fb73a87d0e -> d14bd780-cff9-50bf-bfd6-17d12ddb5d7d
+- 15.12.2026 01:06 oturum devri: d14bd780-cff9-50bf-bfd6-17d12ddb5d7d -> 465244fb-3b76-5a97-9cf9-e27cff8f306c

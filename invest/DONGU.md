@@ -386,3 +386,4 @@
 - 14.12 22:45 HESAP NÖBETÇİSİ (Enes 22:35): hesap_nobet.py + devral.sh HESAP_ID yazar + 'Hesap nöbetçisi (KITAP3)' bu hesapta (trig_01WdtY35, 2 saatte bir :25); gece devri hesap kontrolü (hesap_nobet.py gece). Diğer hesaplar için kurulum: NOBET_KURULUM.md (anahtarsız; Enes'e tam mesaj verildi).
 - 14.12 22:40 HIZLI 22:35 (M): HEMEN yok (RKLB 102. fırlatma rutin; hane serveti -1,3 T$ makro). ORCL beklenti tweeti Enes onayında (kör okur BEGENI muafiyeti, otomatik mod durdurdu). Sonraki 23:35.
 - 14.12 22:41 ORCL BEKLENTI tweeti (Enes 22:39 onay) shareNow Buffer 6b204624 (kart g/20261214_2245_orcl_beklenti.jpg). kor_okur MUAF'a BEKLENTI eklendi (Enes onayı; otomatik mod önce durdurmuştu). 00:10 orcl_bilanco: rakam şablonu + analiz (denetçi tam).
+- 01:06 (15.12) DEVRAL: AKTIF=M, oturum 465244fb-3b76-5a97-9cf9-e27cff8f306c
