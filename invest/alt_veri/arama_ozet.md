@@ -1538,3 +1538,6 @@ ikinci derece: talkmarkets.com
 - iyimser: @aleabitoreddit (Flatellite Neutron öncesi ölçekleniyor); @SpaceInvestor_D (ilk ticari takımyıldız siparişi); @mvcinvesting.
 - kötümser: sipariş tek müşteri/opsiyonlu, kalan 2.640 uydu garanti değil (kendi değerlendirme; satnews 'aday üretici').
 - en iyi: @StockSavvyShay (%34 iş yükü oranı) / sınandı: 2.800 plan satnews ile tutarlı.
+
+## 14.12 17:20 DURUM KONTROL düzeltme $NVDA
+- DURUM-KONTROL $NVDA 10-Q: OLDU 09.12.2026 (SEC EDGAR kabul; neoteo, letsdatascience, fourweekmba, unite.ai) — kontroller 'etkin değil', yeniden düzenleme yok, Megaspeed 17 kez geçiyor. 14.12 16:07 tweeti (6b1fea23) bunu 'gelirse/netleşmeden' diye yazdı: HATA.
