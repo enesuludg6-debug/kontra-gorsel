@@ -1504,3 +1504,7 @@ ikinci derece: talkmarkets.com
 - iyimser: @ren_stocks (Deutsche Bank: aşağı yönlü riskler abartılı, ayı senaryosunda bile brüt marj %50 üstü); @MATIIPET (uzun vadeli sözleşmeler talebi bağlıyor).
 - kötümser: @jukan05 (Samsung HBM4E seri üretim Mart 2027, ~3 ay erken — rakip baskısı); @pequityresearch (UBS: Çinli hiper ölçekleyiciler kurumsal SSD siparişini kesiyor).
 - en iyi: @jukan05 (Kore basını, Samsung 3Ç çağrısıyla tutarlı) / sınandı: sammyfans 30.10 Samsung 3Ç çağrısı 2027 ilk yarı hedefi, 2027 HBM arzı hedef fiyatla satılmış.
+
+## 14.12 14:15 KAYNAK Morgan Stanley bulut OCF/capex (viral_benzer_1 @wallstengine 2132415145024590062)
+- @wallstengine: MS, büyük bulut sağlayıcılarında 2028'e kadar OCF +%26 vs capex +%9 bekliyor, borçlanma ihtiyacı azalıyor (tek kaynak; MS önceki notu 2027'de ~600 Mr $ eksi FCF diyordu — cryptobriefing; görüş değişimi).
+- FactSet 23.07: S&P 9 Temmuz ORCL'yi BBB'den BBB-'ye indirdi (capex, negatif FCF, müşteri yoğunlaşması). Epoch AI: ORCL'de capex OCF'yi zaten geçti.
