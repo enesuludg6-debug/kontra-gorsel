@@ -12,14 +12,14 @@ python3 insan_puan.py < "$T" | tee /tmp/yk_insan.txt; grep -q "YENİDEN YAZ" /tm
 python3 rakam_kontrol.py < "$T" | tee /tmp/yk_rakam.txt; grep -q "HATA" /tmp/yk_rakam.txt && HATA=1   # kural 136-A/B
 python3 duzeltme_kontrol.py < "$T" || HATA=1   # kural 147-1 Enes düzeltme dersleri
 TUR="$1" python3 tekrar_kontrol.py < "$T" || HATA=1
-TUR="$1" python3 kor_okur.py kontrol < "$T" || HATA=1   # Enes 09.12 13:43 kör okuyucu (Agent, bağlamsız)
+[ -n "$ONKONTROL" ] || { TUR="$1" python3 kor_okur.py kontrol < "$T" || HATA=1; }   # Enes 09.12 13:43 kör okuyucu (Agent, bağlamsız)
 TUR="$1" python3 kalip_siklik.py < "$T" || HATA=1   # kural 158 kalıp kapanış günde 1
 python3 uzman_kontrol.py "$1" < "$T" || HATA=1   # kural 170 uzman taraması (derin türler)
 python3 ta_onay.py < "$T" || HATA=1   # kural 171 TA Enes onayı
 python3 gorus_x_kontrol.py < "$T" || HATA=1   # kural 177 görüş tweetinde X taraması
 python3 rehber_kontrol.py < "$T" || HATA=1   # kural 178 rehber netliği
 python3 durum_kontrol.py < "$T" || HATA=1   # kural 211 (Enes 14.12 17:07): bekleyen olay koşulu -> güncel durum kaynakla
-TUR="$1" python3 denetci.py kontrol < "$T" || HATA=1   # kural 221 (Enes 14.12 21:49 'genel analizlerimizde yanlış olmamalı'): bağımsız doğruluk denetçisi
+[ -n "$ONKONTROL" ] || { TUR="$1" python3 denetci.py kontrol < "$T" || HATA=1; }   # kural 221 (Enes 14.12 21:49 'genel analizlerimizde yanlış olmamalı'): bağımsız doğruluk denetçisi
 python3 kapsam_kontrol.py < "$T" || HATA=1   # kural 212 (Enes 14.12 21:45, Demirtaş düzeltmesi): fiyat rakamı kapsamıyla (ürün, spot/sözleşme, dönem)
 python3 baglam_kontrol.py < "$T" || HATA=1   # kural 210 bağlam/tutarlılık: kalıcı gerçeklerle çelişme (Fed yönü vb.)
 python3 bilanco_hukum.py kontrol < "$T" || HATA=1   # kural 164 bilanço hükmü rakamla
@@ -32,6 +32,8 @@ O=$(python3 gun_ozet.py); echo "$O" | sed -n '1p;3p'
 # ÖNEMLİ KONU PAYI (Enes 09.12 23:33): sınır dolduysa önemli konu ONEMLI="<sebep>" ile en çok 5 tweet aşabilir (deney.py onemli)
 echo "$O" | grep -q "ÜST SINIR DOLDU" && { python3 deney.py onemli "$(echo "$O" | grep -oE 'sistem tweeti [0-9]+' | head -1 | grep -oE '[0-9]+')" "$ONEMLI" || HATA=1; }
 # 30.11 Enes 20:28: tweetler arası sabit aralık kuralı kaldırıldı (5 dk da olur 1 saat de); karar tur yöneticisinde
+# ÖN KONTROL (Enes 14.12 22:31, Claude kredisi): ONKONTROL=1 -> ajansız mekanik kurallar; kayıt/onay YAZMAZ
+[ -n "$ONKONTROL" ] && { rm -f "$T"; [ $HATA = 0 ] && echo "ÖN KONTROL TAMAM -> şimdi denetçi + kör okur, sonra tam kapı" || echo "ÖN KONTROL DUR -> önce düzelt, ajan çağırma"; exit 0; }
 [ $HATA = 0 ] && python3 buffer_kapi.py onayla < "$T" >/dev/null; [ $HATA = 0 ] && python3 tekrar_kontrol.py kaydet < "$T"; [ $HATA = 0 ] && python3 kalip_siklik.py kaydet < "$T"; rm -f "$T"; [ $HATA = 0 ] && echo "GEÇTİ" || echo "DUR"
 
 echo "$METIN_ICIN" >/dev/null

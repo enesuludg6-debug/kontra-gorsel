@@ -8,7 +8,7 @@ kaynak notlarına ve gerekirse web'e karşı sınar. Geçmiş hata sınıflarım
   python3 invest/denetci.py kaydet "<Agent çıktısı>" < metin -> Agent'ın ÇIKTISI AYNEN kaydedilir (özetlenmez, düzeltilmez)
   python3 invest/denetci.py kontrol < metin         -> yayin_kontrol.sh çağırır: bu metin için 3 saat içinde TEMIZ kayıt yoksa DUR
 
-AKIŞ: taslak -> denetci istem -> Agent -> işaretli iddia varsa: kaynakla DÜZELT ya da cümleyi SİL -> değişen metin
+AKIŞ: taslak -> ONKONTROL=1 yayin_kontrol.sh (ajansız kurallar önce) -> denetci istem -> Agent -> işaretli iddia varsa: kaynakla DÜZELT ya da cümleyi SİL -> değişen metin
 YENİDEN denetlenir (kayıt metnin özetine bağlı; metin değişince eski kayıt geçmez) -> kaydet -> kör okur -> kapı.
 Denetçinin görmediği metne kayıt yazılmaz. En çok 2 düzeltme turu; geçmezse konu atlanır ya da Enes'e taslak gider.
 Muaf: REGRESYON=1 (gerileme testi); şablon türleri HAFIF (BILANCO-RAKAM, GUNUN-OLAYLARI, BEKLENTI, KEYLEVELS, VADELI; Enes 14.12 21:58)."""

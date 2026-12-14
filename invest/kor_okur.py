@@ -9,7 +9,7 @@ yazım sürecini HİÇ görmemiş ayrı bir okuyucuya (Agent, bağlamsız) gider
   BEGENI:HAYIR -> kapı DUR (B, Enes 09.12 13:57). Yeniden yazılırsa yeni metin yeniden okutulur.
   python3 invest/kor_okur.py kontrol < metin     -> yayin_kontrol.sh çağırır; bu metin için 2 saat içinde kayıt yoksa HATA
 
-AKIŞ: taslak -> istem -> Agent(general-purpose, yeni) -> işaretli cümle varsa SİL (eşanlamlı/başka kalıp KOYMA,
+AKIŞ: taslak -> ONKONTROL=1 yayin_kontrol.sh -> istem -> Agent(general-purpose, yeni, model sonnet; Enes 14.12 22:31) -> işaretli cümle varsa SİL (eşanlamlı/başka kalıp KOYMA,
 ders 09.12) -> kaydet -> yayin_kontrol.sh. Muaf: BILANCO-RAKAM ve GUNUN-OLAYLARI (şablon), REGRESYON=1.
 İşaretlenen her cümle alt_veri/kor_okur.jsonl'a düşer; aynı kalıp 2 kez işaretlenirse yasak.py'ye aday olur."""
 import hashlib, json, os, re, sys, time
