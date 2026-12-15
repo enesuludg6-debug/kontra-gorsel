@@ -17,11 +17,14 @@ X'te ilgi alanımızdaki konularda, son 1,5 saatte takipçi sayısına göre aş
 - Aynı $TICKER günde en çok 3 tweet. Son 24 saatte aynı konu+rakam tekrarlanmaz (kapı durdurur).
 - Teknik analiz (destek/direnç/kırılım/formasyon) yazılmaz.
 
-## 4. Doğruluk (kısa)
-- Rakam kaynak tweette ya da güvenilir kaynakta açıkça yazıyor olmalı, yoksa yazılmaz. Söylentiyse "iddia ediliyor" denir. Kaynak tweetin rakamı şüpheliyse tek WebSearch ile bakılır (en çok 2).
-- Rakamı ölçtüğü şeyle yaz (tek ürün ≠ sektör, tahmin ≠ gerçekleşen, mali yıl ≠ takvim yılı). "Gelirse/bekleniyor" demeden olayın bugün olup olmadığına bak.
-- Fed ARTIRIM döngüsünde (09.12 +25 bp, 4,00-4,25); "indirim" çerçevesi yanlış.
-- Portföy, pozisyon, alım-satım, getiri tweette yok. Okura "şu seviyeden al/sat" yok; birinci tekil kendi görüşüm serbest.
+## 4. Doğruluk ve GÖRÜŞ SAĞLAMASI (eski kapsamlı kural geri geldi)
+- Rakam ya kaynakta açıkça yazıyor ya da kendi hesabım (işlemi metinde göster). Güvenilir hesapta (büyük haber/finans hesabı, şirket, kurum) açıkça yazıyorsa tek kaynak yeter; söylenti/çelişkide 2 kaynak (WebSearch en çok 2 arama). Söylentiyse "iddia ediliyor" denir. Kaynağı `alt_veri/arama_ozet.md`'ye TEK satırla yaz: `## GG.AA SS:DD $T` + `- <rakam> | <ne ölçüyor> | <kaynak>`.
+- KAPSAM: rakamı ölçtüğü şeyle yaz (tek ürün ≠ sektör, spot ≠ sözleşme, segment ≠ şirket, tek kurumun tahmini ≠ konsensüs, tahmin ≠ gerçekleşen, mali yıl ≠ takvim yılı).
+- DURUM: "gelirse/açıklanırsa/bekleniyor" yazmadan önce olayın bugün olup olmadığına bak.
+- Görüş cümlesinin dayanağı rakam olmalı; en güçlü karşı görüşü kafanda bir kez kur. Cevaplayamıyorsan görüşü koşullu yaz ya da çıkar.
+- Fed yönü (baglam.json): Fed ARTIRIM döngüsünde (09.12 +25 bp, 4,00-4,25). "İndirim" çerçevesi yanlış. Kişi/şirket durumu bellekten yazılmaz, bugün kontrol edilir.
+- Portföy, pozisyon, alım-satım ve getiri tweette yok. Okura "şu seviyeden al/sat" yok; birinci tekil kendi görüşüm serbest.
+- GÖRÜŞ SAĞLAMASI (sert): görüş/hüküm içeren tweette SAGLAMA zorunlu; dayanak tweetteki bir rakamı içermeli, cevap karşı görüşe veriyle yanıt vermeli. Yazmadan önce sor: rakam bu sonucu gerçekten taşıyor mu, asıl belirleyici kalemi atladım mı, hükmü hisse tepkisinden mi çıkardım? Karşı görüş HAKLIYSA (hüküm KARŞI HAKLI) tweeti ona göre yeniden yaz; KISMEN haklıysa haklı kısmı 'ama/olursa' ile ekle; cevap rakam ya da belge içermiyorsa hüküm SAĞLAM olamaz. Nabız başında nabiz.py son 48 saatin görüşlerini gösterir: yeni veri çürütüyorsa güncelleme tweeti at ('dün X demiştim, yeni veri Y'), eski tweet silinmez.
 
 ## 5. Yazım (insan gibi) — SES
 - Kısa, sade, birinci tekil: "ben/bence/bakacağım". "biz/bizim/görüyoruz" yok. Bilgili bir arkadaşa mesaj yazar gibi, cilasız, kesin sayılarla.
@@ -34,7 +37,9 @@ X'te ilgi alanımızdaki konularda, son 1,5 saatte takipçi sayısına göre aş
 - Dış "insanlaştırma" siteleri kullanılmaz.
 
 ## 6. Kapı (tek komut)
-`printf '%s' "<metin>" | python3 invest/v4/kapi.py <TUR>` → son satır GEÇTİ ya da DUR. DUR: boş metin, yanlış kullanıcı adı, yasak kalıp, 24 saatte aynı konu+rakam. UYARI (ses, insan puanı): 1 dakikadan kısa sürecekse düzelt, yoksa at. DUR'da metni baştan yazma, yalnız işaretli cümleyi düzelt; en çok 3 deneme, geçmezse konuyu bırak. GEÇTİ'den sonra metin değişmez (Buffer kancası onaysız metni durdurur).
+`printf '%s' "<metin>" | SAGLAMA="dayanak: <tweetteki rakam> | karşı: <en güçlü karşı görüş> | cevap: <veriyle neden yine de böyle> | hüküm: SAĞLAM|KISMEN|KARŞI HAKLI" python3 invest/v4/kapi.py <TUR>` → son satır GEÇTİ ya da DUR.
+- DUR (sert): boş metin, yanlış kullanıcı adı, yasak kalıp, Enes düzeltme dersleri, 24 saatte aynı konu+rakam, bağlam çelişkisi (Fed yönü vb.), sağlama eksikliği/açıklanmamış çelişki. UYARI (yumuşak: ses, rakam kaynağı, kapsam, durum, terim, insanlık): 1 dakikadan kısa sürecekse düzelt, yoksa at.
+- DUR'da metni baştan yazma, yalnız işaretli cümleyi düzelt; en çok 3 deneme, geçmezse konuyu bırak. GEÇTİ'den sonra metin değişmez (Buffer kancası onaysız metni durdurur).
 
 ## 7. Görsel ve Buffer
 - Her tweet görselli (alıntı hariç): şirket logosu `python3 -c "import sys;sys.path.insert(0,'invest');import kart6;kart6.logo_tek('NVDA','invest/g/<GGAA_SSDD>_nvda.jpg')"`; yükle `GORSEL_TUR=LOGO bash invest/yayinla_gorsel.sh g/<dosya>` (önce değişiklikleri commit et). Görselde veri/kaynak yazısı yok.
