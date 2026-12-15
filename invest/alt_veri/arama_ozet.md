@@ -1661,3 +1661,15 @@ ikinci derece: talkmarkets.com
 - KAPSAM 20,46: 512Gb TLC NAND wafer | spot | 01-07.12 haftası | TrendForce
 - KAPSAM 1Ç28: DRAM | sözleşme fiyatı tahmini (baz) | TrendForce 27.11
 - KAPSAM 8: 128Gb MLC NAND | sözleşme | Kasım 2026 aylık | vlsi.kr (basın derlemesi)
+
+## 15.12 14:20 KAYNAK NAND vs DRAM değerleme (Enes tweeti)
+- UW OHLC 14.12 kapanış: $MU 739,65; $SNDK 86,20.
+- AV EARNINGS_ESTIMATES 15.12: MU mali 2027 (Ağu-27) HBK 175,04 (35 analist; 30 günde 1 yukarı / 2 aşağı revizyon), mali 2028 203,59. SNDK mali 2027 (Haz-27) 28,40 (21 analist; 30 günde 18 yukarı / 2 aşağı), mali 2028 35,48.
+- Kendi hesap: MU 739,65/175,04 = 4,23; SNDK 86,20/28,40 = 3,04; fark %28. (Mali yıl sonları farklı: Ağustos vs Haziran.)
+- JPM 12.12 (tradingkey 14.12 + 14.12 X hesapları): 2028 ASP NAND -%23, standart DRAM -%10, HBM +%15; NAND önce yumuşar (2Ç27).
+- 128Gb MLC NAND sözleşme Kasım -%8 (23 ayda ilk); DDR4 8Gb sözleşme Kasım +%1,8 (vlsi.kr basın derlemesi).
+- KAPSAM 28: ileri F/K farkı | kendi hesap | mali 2027 konsensüs | AV + UW
+- KAPSAM 23: NAND ortalama satış fiyatı | tahmin (JPM) | 2028 | JPM 12.12
+- KAPSAM 10: standart DRAM ortalama satış fiyatı | tahmin (JPM) | 2028 | JPM 12.12
+- KAPSAM 15: HBM ortalama satış fiyatı | tahmin (JPM) | 2028 | JPM 12.12
+- KAPSAM 8: 128Gb MLC NAND | sözleşme | Kasım 2026 | vlsi.kr
