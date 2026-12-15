@@ -1682,3 +1682,7 @@ ikinci derece: talkmarkets.com
 ## 15.12 14:45 $CLF
 - 100'er bin hisse, 11,13 ve 11,04 $, 10b5-1 yok | CEO L. Goncalves + Başkan/CFO Celso Goncalves Jr. Form 4 P, işlem 10.12 | UW get_insider_transactions
 - KAPSAM 8-9: CLF hisse fiyatı 10,14 $ (UW stock_price) vs alış 11,04-11,13 $ | spot | 15.12 | UW
+
+## 15.12 14:55 $TSLA
+- 27 AB ülkesi oyladı, Komisyon onayı bekleniyor | Tesla açıklaması (Assisted Driving, eski FSD Supervised) | wallstengine 15.12 id 2132789150470549534
+- DURUM-KONTROL $TSLA AB Komisyon onayı yayımı: BEKLİYOR 15.12 wallstengine/Tesla açıklaması

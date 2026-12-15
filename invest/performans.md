@@ -513,3 +513,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 13:35 | AKIS | AMZN karanlık havuz 1;58 mn hisse 405 mn $ blok | kart | 6b2111d31b3609f77ca1f514 |
 | 15.12 | 13:30 | VERI | NAND vs DRAM değerleme: SNDK 3;0 MU 4;2 kat | logo-yan | 6b2116cb63a53c94137ffed9 |
 | 15.12 | 14:50 | INSIDER | $CLF CEO+CFO 100'er bin hisse açık piyasa alım | logo | 6b21265f189bd94cb90d35ad |
+| 15.12 | 14:55 | VIRAL | [alinti] $TSLA AB 27 ülke Assisted Driving oylaması | alinti | 6b2126831900d488d19ac03e |

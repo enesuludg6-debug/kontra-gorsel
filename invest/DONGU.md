@@ -423,3 +423,4 @@
 - 15.12 13:40 PORTFÖYE İLETİ: bellek araştırması 3 ham kayıt (SNDK/MU ileri F/K + revizyon, NAND/DRAM spot-sözleşme ve nedenleri, TrendForce/JPM/Bernstein/Omdia takvimi + arz). KURALLAR §10: araştırma bulgusu elle iletilir (otomatik ileti günlük sınırlı).
 - 14:50 (15.12) AUTO (INSIDER): g/20261215_1450_clf.jpg (logo) - UW get_insider_transactions Form 4 P 10.12; icerik_13 Buffer 6b21265f189bd94cb90d35ad. Son 3 duzen: kart, logo-yan, logo.
 - 15.12 14:40 ENES: tweet tarafı araştırma iletisi günlük sınırı kaldırıldı (portfoye_ilet.py TWEET-ARASTIRMA); VRT emtialaşma araştırması portföye iletildi.
+- 14:55 (15.12) AUTO (VIRAL): yok (alinti) - wallstengine viral alıntı; oran 1.3 beğeni/1000 takipçi Buffer 6b2126831900d488d19ac03e. Son 3 duzen: logo-yan, logo, alinti.
