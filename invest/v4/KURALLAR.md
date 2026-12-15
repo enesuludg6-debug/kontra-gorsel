@@ -36,6 +36,7 @@ Portföy tarafı (portfoy/) bu dosyadan etkilenmez.
 - YASAK: emoji, hashtag, soruyla bitirme, "kritik", "vb.", "katalizör", "asimetri", "işte mesele bu", "asıl önemli olan", "gerçek şu ki", "kısacası", "sonuç olarak", "Bu bir X değil, Y", iki nokta ile etiketli giriş ("Asıl rakam: ..."), "uçtu/çakıldı", kalıp üçlü sıralama, yan yana iki kısa parça ("Hızlı. Basit."), "mesaj net". Tam liste kapıda (yasak.py).
 - Bilanço dönemi: "Eylül 2026 çeyreği (mali 2027 2. çeyrek)". Rehber çeyreklik mi yıllık mı yaz.
 - Alıntı tweet (büyük hesabın tweeti, günde 2-8): Buffer metadata.twitter.retweet.id = tweet id; metin tercüme değil, görüş + rakam. Alıntıda görsel gerekmez.
+- VİRAL BENZER (Enes 15.12, günde EN AZ 5): nabiz.py'deki viral listesinden (beğeni/takipçi oranı en yüksek tweetler) bizim alana uyan, doğrulanabilir rakamı olan ve son 24 saatte bizde olmayan konuyu seç; aynı açıyı kendi sözümle ve kendi hesabımla yaz (kopya yok). Kotada 5'in altındaysak her nabızın en az 1 tweeti buradan. Büyük hesabın tweetiyse alıntı tweet olarak at. Söylentiyse "iddia ediliyor" diye işaretle. kayit.py --tur VIRAL.
 - İyi giden türler (veri, 15.12): SONDAKIKA, VERI, AKIS (opsiyon/blok), EGITICI, BEKLENTI, VADELI. Zayıf: BILANCO-DETAY, uzun 13F detayı, çağrı/yönlendirme.
 
 ## 5. Kapı (ajansız, tek komut)

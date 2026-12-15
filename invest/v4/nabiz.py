@@ -78,6 +78,12 @@ dl = [l for l in open(os.path.join(D, "DONGU.md"), encoding="utf-8").read().spli
 atilan = [l for l in dl if re.search(r"Buffer 6b|shareNow|customScheduled", l)]
 print(f"\n== BUGÜN == {len(atilan)} tweet kaydı. Son konular:")
 for l in atilan[-8:]: print("  " + l[:150])
+# 4-B) VİRAL BENZER (Enes 15.12: günde en az 5 tweet, takipçiye göre çok etkileşim alan gönderilere benzer)
+viral = [l for l in atilan if "(VIRAL" in l]
+print(f"\n== VİRAL BENZER == bugün {len(viral)}/5 (en az 5). " + ("Bu nabızda en az 1 aday buradan." if len(viral) < 5 else "Kota doldu, fazlası serbest."))
+if arg[:1] != ["hizli"]:
+    print("\n".join(x[:300] for x in sh("python3 viral_bul.py 5").splitlines()[:8]))
+
 # 5) Görüş takibi (Enes 15.12: 'sürekli düşün, yanlış sonuca vardık mı'): son 48 saatin görüşleri yeni veriyle hâlâ doğru mu?
 try:
     import json as _j
