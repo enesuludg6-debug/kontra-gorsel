@@ -1718,3 +1718,11 @@ ikinci derece: talkmarkets.com
 ## 15.12 21:50 $SPCX
 - 999.300 hisse x 148,2 $ = 148,1 mn $, günlük hacmin %2,8 (36.150.842 hisse o an) | tek karanlık havuz işlemi (yön yok) | 15.12 15:47 UTC UW get_dark_pool_trades
 - KAPSAM 0,6: tek işlem, o ana kadarki hacme oranı | UW
+## 15.12 22:15 $JBL $LEN
+- 7,2 | JBL bilanço opsiyon beklenen hareketi 17,23$/239,80$ | UW get_upcoming_earnings 15.12
+- 5,4 | LEN bilanço opsiyon beklenen hareketi 3,87$/72,07$ | UW get_upcoming_earnings 15.12
+KAPSAM 7,2: JBL hisse | opsiyonların fiyatladığı bilanço sonrası 1 günlük hareket | Kasım 2026 çeyreği, 16.12 açılış öncesi | UW
+KAPSAM 5,4: LEN hisse | opsiyonların fiyatladığı bilanço sonrası 1 günlük hareket | Kasım 2026 çeyreği, 16.12 kapanış sonrası | UW
+## 15.12 22:20 $COHR $AVGO
+- BofA 2027 çip listesi: AVGO, MRVL, COHR, MU, SNPS; olası dip erken 2027 | tek kurum görüşü | wallstengine 15.12
+- COHR BofA (Arya) al'a yükseltti, hedef 325$ | 14.12 | UW get_analyst_ratings

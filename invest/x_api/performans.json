@@ -1,19 +1,52 @@
 [
 {
-"id": "2132765775467327519",
-"tarih": "Tue Dec 15 09:12:40 +0000 2026",
-"gor": 165,
-"begeni": 3,
+"id": "2132774059968508323",
+"tarih": "Tue Dec 15 09:45:35 +0000 2026",
+"gor": 457,
+"begeni": 2,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
 "yer_imi": 0,
+"metin": "$ORCL yönetimi çağrıda finansmanı açtı. Yaklaşık 110 milyar dolarlık peşin nakit çıkışı ertelenecek. Parçaları 40 milyar müşteri ön ödemesi,"
+},
+{
+"id": "2132773679603839217",
+"tarih": "Tue Dec 15 09:44:04 +0000 2026",
+"gor": 269,
+"begeni": 0,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "BofA aralık fon yöneticisi anketinde nakit oranı yüzde 3,5'e indi. Anketin kendi ifadesiyle \"çok düşük\" seviye.\n\nUzun dolar, Ocak 2023'ten b"
+},
+{
+"id": "2132773522220941443",
+"tarih": "Tue Dec 15 09:43:27 +0000 2026",
+"gor": 923,
+"begeni": 4,
+"yanit": 0,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 0,
+"metin": "$NVDA, Reuters'a göre Çin'e dört yapay zeka çip modelinin sevkiyatını durdurdu: L20, RTX Pro 5000 ve RTX Pro 6000D. Çipler ABD ihracat kural"
+},
+{
+"id": "2132765775467327519",
+"tarih": "Tue Dec 15 09:12:40 +0000 2026",
+"gor": 1115,
+"begeni": 15,
+"yanit": 2,
+"rt": 0,
+"alinti": 0,
+"yer_imi": 2,
 "metin": "$COHR\n\nPiper Sandler, Coherent’i $330 hedef fiyatla Overweight’e yükseltti ve takip ettiği 6 optik şirket arasında ilk tercihi olarak belirl"
 },
 {
 "id": "2132763195156672636",
 "tarih": "Tue Dec 15 09:02:25 +0000 2026",
-"gor": 143,
+"gor": 330,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -24,8 +57,8 @@
 {
 "id": "2132734935744356458",
 "tarih": "Tue Dec 15 07:10:07 +0000 2026",
-"gor": 249,
-"begeni": 1,
+"gor": 367,
+"begeni": 2,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
@@ -35,7 +68,7 @@
 {
 "id": "2132600310556180720",
 "tarih": "Mon Dec 14 22:15:10 +0000 2026",
-"gor": 430,
+"gor": 469,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -46,7 +79,7 @@
 {
 "id": "2132586402235773397",
 "tarih": "Mon Dec 14 21:19:54 +0000 2026",
-"gor": 411,
+"gor": 446,
 "begeni": 1,
 "yanit": 0,
 "rt": 0,
@@ -57,7 +90,7 @@
 {
 "id": "2132568328229278088",
 "tarih": "Mon Dec 14 20:08:05 +0000 2026",
-"gor": 659,
+"gor": 700,
 "begeni": 5,
 "yanit": 0,
 "rt": 0,
@@ -68,7 +101,7 @@
 {
 "id": "2132561350572257327",
 "tarih": "Mon Dec 14 19:40:21 +0000 2026",
-"gor": 482,
+"gor": 500,
 "begeni": 0,
 "yanit": 1,
 "rt": 0,
@@ -79,7 +112,7 @@
 {
 "id": "2132530531808035001",
 "tarih": "Mon Dec 14 17:37:53 +0000 2026",
-"gor": 585,
+"gor": 659,
 "begeni": 3,
 "yanit": 0,
 "rt": 0,
@@ -90,7 +123,7 @@
 {
 "id": "2132524054615605310",
 "tarih": "Mon Dec 14 17:12:09 +0000 2026",
-"gor": 680,
+"gor": 735,
 "begeni": 8,
 "yanit": 0,
 "rt": 0,
@@ -101,8 +134,8 @@
 {
 "id": "2132495073296216319",
 "tarih": "Mon Dec 14 15:16:59 +0000 2026",
-"gor": 2502,
-"begeni": 35,
+"gor": 2725,
+"begeni": 36,
 "yanit": 1,
 "rt": 2,
 "alinti": 0,
@@ -112,8 +145,8 @@
 {
 "id": "2132477445345276154",
 "tarih": "Mon Dec 14 14:06:57 +0000 2026",
-"gor": 911,
-"begeni": 13,
+"gor": 957,
+"begeni": 15,
 "yanit": 1,
 "rt": 0,
 "alinti": 0,
@@ -123,18 +156,18 @@
 {
 "id": "2132456873915715881",
 "tarih": "Mon Dec 14 12:45:12 +0000 2026",
-"gor": 18808,
-"begeni": 32,
+"gor": 22567,
+"begeni": 38,
 "yanit": 7,
-"rt": 3,
+"rt": 4,
 "alinti": 0,
-"yer_imi": 16,
+"yer_imi": 19,
 "metin": "NAND spot fiyatları 7 haftada %45,8 düştü.\n\nTrendForce sözleşme fiyatlarında da ilk çeyrekte %0-5 düşüş bekliyor. İkinci çeyrekten itibaren "
 },
 {
 "id": "2132450561400127901",
 "tarih": "Mon Dec 14 12:20:07 +0000 2026",
-"gor": 1910,
+"gor": 1975,
 "begeni": 4,
 "yanit": 2,
 "rt": 0,
@@ -145,7 +178,7 @@
 {
 "id": "2132432369554424042",
 "tarih": "Mon Dec 14 11:07:50 +0000 2026",
-"gor": 1183,
+"gor": 1202,
 "begeni": 8,
 "yanit": 0,
 "rt": 0,
@@ -156,7 +189,7 @@
 {
 "id": "2132417233770914033",
 "tarih": "Mon Dec 14 10:07:41 +0000 2026",
-"gor": 756,
+"gor": 769,
 "begeni": 5,
 "yanit": 1,
 "rt": 0,
@@ -167,7 +200,7 @@
 {
 "id": "2132402205332230616",
 "tarih": "Mon Dec 14 09:07:58 +0000 2026",
-"gor": 385,
+"gor": 390,
 "begeni": 0,
 "yanit": 0,
 "rt": 0,
@@ -178,45 +211,12 @@
 {
 "id": "2132382606083723610",
 "tarih": "Mon Dec 14 07:50:05 +0000 2026",
-"gor": 612,
+"gor": 618,
 "begeni": 2,
 "yanit": 0,
 "rt": 0,
 "alinti": 0,
 "yer_imi": 0,
 "metin": "VIX 23,25'te, son bir yılın %86'sından yüksek.\n\nVIX piyasanın korku endeksi, yani opsiyonların fiyatladığı oynaklık. Cuma günü %11 düştü ama"
-},
-{
-"id": "2132377687918330079",
-"tarih": "Mon Dec 14 07:30:33 +0000 2026",
-"gor": 428,
-"begeni": 0,
-"yanit": 1,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "Gece 00:05 civarı $ORCL bilançosu geliyor.\n\nOpsiyonlar %13-15 arası hareket fiyatlıyor. Haftanın ilk büyük hareketi bana göre oradan gelir, "
-},
-{
-"id": "2132372329187406236",
-"tarih": "Mon Dec 14 07:09:15 +0000 2026",
-"gor": 473,
-"begeni": 6,
-"yanit": 0,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "Herkese günaydın, yeni hafta bol kazançlı geçsin."
-},
-{
-"id": "2132160973507035372",
-"tarih": "Sun Dec 13 17:09:24 +0000 2026",
-"gor": 1646,
-"begeni": 7,
-"yanit": 3,
-"rt": 0,
-"alinti": 0,
-"yer_imi": 0,
-"metin": "$ORCL yarın akşam bilanço açıklıyor.\nGeçen çeyreğin güçlü nakit rakamının yarısı müşteri ön ödemelerinden geliyordu.\n\nHisse 97 dolarda. Zirv"
 }
 ]
