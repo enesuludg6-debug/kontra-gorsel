@@ -11,6 +11,26 @@ D = os.path.dirname(os.path.abspath(__file__))
 C = json.load(open(f'{D}/etkilesim_konular.json'))
 saat = float(sys.argv[1]) if len(sys.argv) > 1 else C['pencere_saat']
 adet = int(sys.argv[2]) if len(sys.argv) > 2 else 8
+# KREDİ KORUMASI (Enes 15.12: tüm X kredisi, portföy dahil, en az 2 ay yetsin; bakiye/62 gün)
+from datetime import timedelta
+_tsi = datetime.now(timezone(timedelta(hours=3)))
+if _tsi.weekday() >= 5 and _tsi.hour not in C['hafta_sonu_saatleri_tsi'] and os.environ.get('ZORLA') != '1':
+    print(f"HAFTA SONU: {_tsi:%H}:xx taraması atlandı (yalnız {C['hafta_sonu_saatleri_tsi']} saatleri)"); sys.exit(0)
+_bugun = 0
+try:
+    _g = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    for _l in open(f'{D}/kredi_ham.log'):
+        _p = _l.rstrip('\n').split('\t')
+        if len(_p) >= 5 and _p[0][:10] == _g and _p[1] == 'etkilesim.py': _bugun += int(_p[4])
+except FileNotFoundError: pass
+if _bugun >= C['gunluk_tweet_kredi_tavan']:
+    print(f"TWEET KREDİ TAVANI: bugün etkilesim {_bugun} >= {C['gunluk_tweet_kredi_tavan']}; tarama atlandı"); sys.exit(0)
+_eco = False
+try:
+    _bk = xapi.bakiye(); _hiz = max(xapi.gercek_hiz(48), 1)
+    if _bk / _hiz < C['hedef_gun']: _eco = True    # bu hızla 62 günden az yetiyor: ekonomi modu (eşik 2x, tek sorgu)
+    print(f"BAKİYE {_bk} | son 48 s günlük ~{_hiz} (tüm araçlar) | ~{int(_bk/_hiz)} gün" + (' | EKONOMİ MODU' if _eco else ''))
+except Exception as _e: print('bakiye okunamadı', str(_e)[:60])
 if not xapi.butce_ok():
     print(f'BUTCE DUR: bugün {xapi.bugun_kredi()} kredi >= {xapi.gunluk_butce()}; tarama atlandı'); sys.exit(0)
 since = int(time.time() - saat * 3600)
@@ -21,8 +41,10 @@ for x in terimler:
     g.append(x)
 if g: gruplar.append(g)
 ham, kredi = {}, 0
+if _eco: gruplar = gruplar[:1]
 for g in gruplar:
-    q = f"({' OR '.join(g)}) since_time:{since} min_faves:{C['min_begeni']} lang:en -filter:replies -filter:retweets"
+    if kredi >= C['tarama_basi_kredi_tavan']: print('tarama başı kredi tavanı, kalan gruplar atlandı'); break
+    q = f"({' OR '.join(g)}) since_time:{since} min_faves:{C['min_begeni'] * (2 if _eco else 1)} lang:en -filter:replies -filter:retweets"
     try: d = xapi.get('/twitter/tweet/advanced_search', query=q, queryType='Top')
     except Exception as e: print('arama hatası', str(e)[:80]); continue
     tw = d.get('tweets') or []

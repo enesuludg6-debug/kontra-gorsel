@@ -70,7 +70,7 @@
   "semiconductor"
  ],
  "pencere_saat": 1.5,
- "min_begeni": 25,
+ "min_begeni": 60,
  "min_takipci": 3000,
  "en_az_etkilesim_1000": 2.0,
  "sayfa_basi_grup": 1,
@@ -87,5 +87,13 @@
   "bonus code",
   "follow me",
   "🚀🚀"
- ]
+ ],
+ "tarama_basi_kredi_tavan": 450,
+ "gunluk_tweet_kredi_tavan": 5000,
+ "hafta_sonu_saatleri_tsi": [
+  12,
+  18,
+  22
+ ],
+ "hedef_gun": 62
 }
