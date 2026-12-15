@@ -422,3 +422,4 @@
 - 13:30 (15.12) AUTO (VERI): 20261215_1430_sndk_mu.jpg (logo-yan) - Enes isteği; AV tahmin + UW kapanış + JPM 12.12 + vlsi sözleşme; kapı GEÇTİ (KISMEN) Buffer 6b2116cb63a53c94137ffed9. Son 3 duzen: sabit, kart, logo-yan.
 - 15.12 13:40 PORTFÖYE İLETİ: bellek araştırması 3 ham kayıt (SNDK/MU ileri F/K + revizyon, NAND/DRAM spot-sözleşme ve nedenleri, TrendForce/JPM/Bernstein/Omdia takvimi + arz). KURALLAR §10: araştırma bulgusu elle iletilir (otomatik ileti günlük sınırlı).
 - 14:50 (15.12) AUTO (INSIDER): g/20261215_1450_clf.jpg (logo) - UW get_insider_transactions Form 4 P 10.12; icerik_13 Buffer 6b21265f189bd94cb90d35ad. Son 3 duzen: kart, logo-yan, logo.
+- 15.12 14:40 ENES: tweet tarafı araştırma iletisi günlük sınırı kaldırıldı (portfoye_ilet.py TWEET-ARASTIRMA); VRT emtialaşma araştırması portföye iletildi.

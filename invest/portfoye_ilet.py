@@ -40,7 +40,7 @@ def mevcut_refler():
 
 
 # ÜST SINIR (Enes 15.12 02:40: 'en önemlileri at, krediyi az yiyecek sınırda tut'; en düşük paket, haftalık limit 3 gün yetmedi)
-GUNLUK = {"X-TARAMA": 5, "TWEET": 3, "TWEET-ARASTIRMA": 4}
+GUNLUK = {"X-TARAMA": 5, "TWEET": 3, "TWEET-ARASTIRMA": 10**6}   # Enes 15.12: araştırma iletisinde sınır yok
 
 
 def bugun_sayi(tur):
