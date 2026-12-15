@@ -769,3 +769,11 @@ arastirma claude ~1425 kredi
 2026-12-15T13:35:52.952542+00:00 BAKIYE 1647149
 2026-12-15T16:17:52.533645+00:00 tarama 33 tweet ~540 kredi mf20 1.5s
 2026-12-15T16:17:52.533645+00:00 BAKIYE 1643339
+2026-12-15T16:16:59.499480+00:00 portfoy_gunluk_ufe_sonuc ~300 kredi
+2026-12-15T16:17:00.954916+00:00 portfoy_gunluk_ufe_pce ~210 kredi
+2026-12-15T16:17:03.095736+00:00 portfoy_gunluk_ufe_fed ~360 kredi
+2026-12-15T16:17:04.923172+00:00 portfoy_gunluk_ufe_kredi ~285 kredi
+2026-12-15T16:17:06.850583+00:00 portfoy_gunluk_ufe_piyasa ~300 kredi
+2026-12-15T16:17:08.331577+00:00 portfoy_gunluk_ufe_karsit ~300 kredi
+2026-12-15T16:17:15.931743+00:00 portfoy_gunluk_tweet ~45 kredi
+2026-12-15T16:23:08.604305+00:00 portfoy_gunluk_ufe_pce2 ~45 kredi
