@@ -1673,3 +1673,8 @@ ikinci derece: talkmarkets.com
 - KAPSAM 10: standart DRAM ortalama satış fiyatı | tahmin (JPM) | 2028 | JPM 12.12
 - KAPSAM 15: HBM ortalama satış fiyatı | tahmin (JPM) | 2028 | JPM 12.12
 - KAPSAM 8: 128Gb MLC NAND | sözleşme | Kasım 2026 | vlsi.kr
+
+## 15.12 14:30 KAYNAK $VRT emtialaşma sorusu (Enes)
+- UW 14.12 kapanış 170,58; AV 2027 HBK 9,91 (30g 27/1 revizyon) -> 17,2x; portföy notu: 5 yıl ort. 27x (04_portfoy).
+- SEC 8-K 3Ç26: satış +%61, organik +%55, düz. marj %25,2 (+290 bp), ertelenmiş gelir 4,12 Mr $ (31.12.25 1,81), sipariş +%100+, sipariş verisi artık yok (MarketBeat).
+- Rakip birleşmeleri: Ecolab-CoolIT, Schneider-Motivair, Eaton-Boyd (tek kaynak). Dell'Oro VRT sıvı soğutma payı >%11,3 (2025).
