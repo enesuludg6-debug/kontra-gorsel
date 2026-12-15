@@ -779,3 +779,9 @@ arastirma claude ~1425 kredi
 2026-12-15T16:23:08.604305+00:00 portfoy_gunluk_ufe_pce2 ~45 kredi
 2026-12-15T17:35:52.470582+00:00 tarama 25 tweet ~420 kredi mf20 1.5s
 2026-12-15T17:35:52.470582+00:00 BAKIYE 1642739
+2026-12-15T18:27:01.936739+00:00 portfoy_gunluk_skydive_kaynak ~30 kredi
+2026-12-15T18:27:03.994198+00:00 portfoy_gunluk_skydive_ayi ~300 kredi
+2026-12-15T18:27:05.107243+00:00 portfoy_gunluk_cbrs ~45 kredi
+2026-12-15T18:28:35.997751+00:00 portfoy_gunluk_tweet ~30 kredi
+2026-12-15T18:28:38.502947+00:00 portfoy_gunluk_yanit ~150 kredi
+2026-12-15T18:28:40.330576+00:00 portfoy_gunluk_orcl_skydive ~270 kredi

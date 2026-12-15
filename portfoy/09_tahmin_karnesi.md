@@ -39,3 +39,4 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 | 29 | 15.12.2026 | Kasım çekirdek PCE aylık <%0,25 (0,2'ye yuvarlanır) | %52 | 23.12.2026 | | Üç sayı: biz 52 · piyasa bulunamadı · kurum: ÜFE sonrası Oxford 0,2, Capital Economics 0,26, Pantheon 0,26. Muhakeme 20261215_makro_ufe_cekirdek. #7 (≤0,2, %55) değiştirilmedi |
 
 - 15.12.2026: #26 sonuçlandı, YANLIŞ. Brier (0,57 − 0)² = 0,325; piyasa olasılığı yoktu, kurum medyanı (0,2) da yanıldı. Tabloda olmayan yan tahmin: manşet ≤0,0 (%78) doğru.
+| 30 | 15.12.2026 | OpenAI yıllıklandırılmış geliri 31.03.2027'ye kadar ≥60 mr $ (güvenilir basın) | %30 | 31.03.2027 | | Muhakeme 20261215_sektor_skydive_talep |
