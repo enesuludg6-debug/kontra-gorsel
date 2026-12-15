@@ -29,7 +29,9 @@
   "AI hesaplama ve özel çip",
   "Bağlantı çipleri",
   "Büyük platformlar",
-  "Uzay"
+  "Uzay",
+  "Savunma ve kamu güvenliği",
+  "Yarı iletken ekipman ve paketleme"
  ],
  "hisse_kuyrugu": [
   "AVGO",
@@ -41,7 +43,20 @@
   "ALAB",
   "NVT",
   "COHR",
-  "RKLB"
+  "RKLB",
+  "META",
+  "CRDO",
+  "FPS",
+  "ASML",
+  "AXON",
+  "VICR",
+  "CLS",
+  "BE",
+  "PENG",
+  "MELI",
+  "AMKR",
+  "SMTC",
+  "CBRS"
  ],
  "durum": {
   "Elektrik, enerji, soğutma": {
@@ -103,7 +118,7 @@
    "sonraki": "1/3 (16.12, öne alındı): kalıntı değer garantisi ~50 mr $, marj ~%71 rehberi, müşterilerin çipi içeri alması"
   }
  },
- "izinli_liste": "yok (veri/izinli_hisseler.json yok; mevcut evren geçerli)",
+ "izinli_liste": "11.12.2026, 36 hisse (34'ü kullanılabilir): veri/izinli_hisseler.json",
  "x_kredi_13_12": "twitterapi.io ek tarama ~6.000 kredi (28 arama); Apify sabah",
  "sektor_secimi": {
   "tarih": "2026-12-13",
@@ -153,7 +168,7 @@
   ],
   "not": "Kalite puanı 12.12 tarihli; elektrik/soğutma 18/30 ile uyumlular arasında 5. sırada ama 1/5 oturumda yarım kaldığı için kuyrukta önde sürer (12 §4). Savunma ve yarı iletken ekipman 17.12 genel ya da 27.12 derin kontrolde /30 puanlanacak."
  },
- "kapsam": "Enes 14.12: yalnız havuzdaki hisselerin sektörleri (havuz gelene kadar portföy sektörleri); hisse 3 oturum (gerekirse 4); bilanço hazırlığı T-10 iş günü (12 §15); büyük şirket yanlılığı kuralları (12 §16)",
+ "kapsam": "Enes havuzu 36 hisse (15.12). Sıra: önce 10 portföy hissesi, sonra makroya uyumlu (≥5) sektörlerdeki 13 aday (03 uygunluk puanına göre). Uyumsuz sektörlerdekiler (PLTR, NET, CRWD, MU, SNDK, SIMO, SPCX, ASTS, TEM, NBIS, DOCN) izleme: 04 §1c kriteri tetiklenirse çalışılır. Enes 14.12: yalnız havuzdaki hisselerin sektörleri (havuz gelene kadar portföy sektörleri); hisse 3 oturum (gerekirse 4); bilanço hazırlığı T-10 iş günü (12 §15); büyük şirket yanlılığı kuralları (12 §16)",
  "takvim_tahmini": {
   "COHR,RKLB": "15.12 (3/3)",
   "DELL,AMZN": "16-18.12",

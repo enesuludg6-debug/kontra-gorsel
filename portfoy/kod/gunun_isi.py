@@ -44,6 +44,7 @@ for q in oku('bilanco_sorulari.csv'):
 for k in plan.get('hisse_kuyrugu', []):
     d = plan['durum'].get(k, {})
     if 0 < d.get('oturum', 0) < 3: puan[k] = puan.get(k, 0) * 1.3 + 1.0
+    elif d.get('oturum', 0) == 0: puan[k] = puan.get(k, 0) + 0.2  # havuzda hiç çalışılmamış hisse sıraya girebilsin
 zorunlu = [m.split(': ')[1].split(' ')[0] for m in mod if m.startswith('Bilanço hazırlığı')]
 sira = sorted(puan.items(), key=lambda x: -x[1])
 print('\n== Hisse iş sırası (bilginin değeri; zorunlu önce)')

@@ -20,7 +20,7 @@ Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 ·
 Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nakit yakımı · RKLB eşikte · tahmin verisi 44 hafta
 
 ## Bekleyen kararlar / açık işler
-- 15.12 MOTOR: COHR 3/3 ve RKLB 3/3 bitti (tek eksik: X'te sınanmış 3 ayı görüşü; X anahtarı bu oturumda yoktu), sektör güç/soğutma 3/5, makro 3. AVGO 1. oturumu 16.12'ye öne alındı (garanti ~50 mr $, müşterilerin çipi içeri alması, marj). 15.12 ~08:50: X anahtarı geldi, tarama tamamlandı; Ö-30, Ö-31 ve kredi tanımı uygulandı; RKLB 47 → 50. Enes'ten beklenen: FRED + Hazine alan izni, hisse havuzu, COHR/RKLB 'haklıydım' kriterleri (tez kartlarında öneri). COHR pahalı eşiği 304 → 267 önerisi derin modülde (27.12) karara bağlanır.
+- 15.12 MOTOR: COHR 3/3 ve RKLB 3/3 bitti (tek eksik: X'te sınanmış 3 ayı görüşü; X anahtarı bu oturumda yoktu), sektör güç/soğutma 3/5, makro 3. AVGO 1. oturumu 16.12'ye öne alındı (garanti ~50 mr $, müşterilerin çipi içeri alması, marj). 15.12 ~08:50: X anahtarı geldi, tarama tamamlandı; Ö-30, Ö-31 ve kredi tanımı uygulandı; RKLB 47 → 50. Enes'ten beklenen: FRED + Hazine alan izni, COHR/RKLB 'haklıydım' kriterleri (tez kartlarında öneri). COHR pahalı eşiği 304 → 267 önerisi derin modülde (27.12) karara bağlanır.
 - X ÖN TARAMALARI: olay ve rakip görevleri önce arastirma/x/ klasöründeki günün dosyasını okur (ORCL: arastirma/x/20261215_orcl.md; ÜFE: arastirma/x/20261215_ufe.md ~16:55'te gelir).
 - 15.12 10:35 ORCL görevi dikkat: motor ORCL'yi kredi/capex açısından okudu (makro.md oturum 3, kart 20261215_makro_kredi_yer_degistiriyor). Kalan iş: dökümün ikinci yarısı, AMZN/CIEN/DELL payı. Aynı kanıt ikinci kez sayılmaz.
 - ORCL İLK OKUMA (14.12 gece, sohbette): gelir 22,1 mr $ (+%38; beklenti 21,3), OCI +%146, RPO 664→638 mr $ (çeyrekte −26; neden açıklanmadı), 42 mr $ yeni sözleşme (Google, Meta), capex 30,8 mr $ (FY 90-95 korundu), FCF −24,4 mr $ (beklenti ~−14), 20 mr $ hisse+tahvil, 'FY2030'a kadar finanse'. Seans sonrası +%3-6 (kaynaklar çelişiyor). OpenAI adı geçmiyor. Tam işleme 15.12 10:35 görevi + motor; tez olasılığı henüz değişmedi. Tahmin 12 doğru, 22 (15.12 kapanış <97,18) açık.
@@ -42,8 +42,8 @@ Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nak
 - Rakip bilanço görevleri kuruldu: ORCL 15.12 10:35, MU+JBL 18.12 10:35 (send_later, bu portföy oturumuna)
 - X okuma anahtarı 13.12'de geldi ve bu oturumda çalıştı (xapi test: success); bulut oturumları her çalıştırmada yeni kapta açıldığından sonraki görevlerde ~/.gizli yoksa ortam değişkeni TWITTERAPI_KEY gerekir. Eski not: X okuma anahtarı bu hesapta yok (~/.gizli/twitterapi_key; twitterapi.io erişilebilir, anahtar istiyor): 12.12 X taraması tweet tarafının aynı günkü tarama önbelleği + Apify (2 profil) + web ile yapıldı; Enes'ten anahtar istendi
 - OpenAI'ın 750 mr $ taahhüdü ↔ 50 mr $ gelir hızı: ORCL 14.12'de RPO içindeki OpenAI payı ve finansman; AVGO'nun OpenAI özel çip hattı için 03.03'te sorulacak
-- Aday (14.12, Enes'e soruldu, cevap bekliyor): PENG (sunucu; β ~4,1, yükselişte 1,45 / düşüşte 0,88 yakalama/β, göreceli güç 70; temel analiz yok). Havuz gelince havuzda değilse aday olamaz (12 §6). Enes'ten havuz listesi bekleniyor.
-- Aday (Aşama 3 yapılmadan öneri yok): GOOGL (52 hafta dibi, Gemini pay alıyor, TPU üzerinden AVGO'ya da olumlu)
+- HAVUZ KAYITLI (15.12): Enes'in 11.12 komutundaki 36 hisse → veri/izinli_hisseler.json (HPSA ve DATA kullanılamaz). PENG havuzda, aday olabilir; temel analizi yok. GOOGL havuzda DEĞİL: yalnız kıyas.
+- Yalnız kıyas (havuzda yok, aday değil): GOOGL (52 hafta dibi, Gemini pay alıyor, TPU üzerinden AVGO'ya da olumlu)
 - Kredi: HY primi FRED 10.12 %3,76 (22.11 %3,52; 2 haftada +24 bp, tetik %4); CRWV tahvili ~%18-19 (tetik %20)
 
 ## Yaklaşan olaylar
