@@ -6,7 +6,7 @@ X'te ilgi alanımızdaki konularda, son 1,5 saatte takipçi sayısına göre aş
 
 ## 2. Akış (her nabız yeni oturum, model Sonnet)
 1. `printf %s '<anahtar>' | python3 invest/v4/nabiz.py` — hesap kilidi, etkileşim taraması, bugünkü tweetler tek çıktıda. DUR derse bitir.
-2. Listeden konu seç (§3). Uygun konu yoksa tweet yok; "en az şu kadar" zorunluluğu yok. Nabız başına en çok 2 tweet.
+2. Listeden konu seç (§3). GÜNLÜK HEDEF (Enes 15.12): hafta içi en az 20, en çok 25 tweet; hafta sonu 8-12 (X ve piyasa sessiz). Nabız başına 2-3 tweet; sayaç nabız çıktısında. Hedefin gerisindeysen o nabızda 3 at, öndeysen 1-2; kalite için sağlamayı geçmeyen konu atılmaz, hedef bunun için bozulmaz (açık kalan sayı nabız özetine yazılır). Gün içi üst sınır 25'i aşmaz. Alıntı tweet (büyük hesabın tweetine görüşlü alıntı) bu saya dahil, görsel gerekmez.
 3. Doğrula (§4) → yaz (§5) → `python3 invest/v4/kapi.py <TUR>` → görsel (§6) → Buffer (§7) → `python3 invest/kayit.py ...` (§8).
 4. `python3 invest/v4/nabiz.py bitir "<kaç tweet, konular, atlanan ve neden>"`. Enes'e mesaj yok; yalnız sistem hatasında PushNotification (tek satır).
 

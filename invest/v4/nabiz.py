@@ -69,7 +69,8 @@ if "403" in t or "Unauthorized" in t: print("UYARI: X anahtar hatası olabilir -
 bugun = simdi.strftime("%d.%m")
 dl = [l for l in open(os.path.join(D, "DONGU.md"), encoding="utf-8").read().splitlines()[-120:] if l.startswith(f"- {bugun}") or f"({bugun})" in l]
 atilan = [l for l in dl if re.search(r"Buffer 6b|shareNow|customScheduled", l)]
-print(f"\n== BUGÜN == {len(atilan)} tweet kaydı. Son konular:")
+hedef = (20, 25) if simdi.weekday() < 5 else (8, 12)
+print(f"\n== BUGÜN == {len(atilan)} tweet kaydı (hedef {hedef[0]}-{hedef[1]}; kalan en az {max(hedef[0]-len(atilan),0)}, en çok {max(hedef[1]-len(atilan),0)}). Son konular:")
 for l in atilan[-8:]: print("  " + l[:150])
 # 5) Görüş takibi (Enes 15.12: 'sürekli düşün, yanlış sonuca vardık mı'): son 48 saatin görüşleri yeni veriyle hâlâ doğru mu?
 try:
@@ -81,4 +82,4 @@ try:
         print("\n== GÖRÜŞ TAKİBİ (son 48 saat) == Bugünkü taramada/veride bunları çürüten bir şey var mı? Varsa: güncelleme tweeti ('Dün X demiştim, yeni veri Y; görüşüm değişti/daraldı'), eski tweet silinmez.")
         for x in sg: print(f"  {x.get('t','')[5:]} | {x.get('metin','')[:110]} | karşı: {x.get('karşı','')[:80]}")
 except FileNotFoundError: pass
-print("\nKural: invest/v4/KURALLAR.md (tek dosya). Nabız başına en çok 2 tweet; uygun konu yoksa tweet yok.")
+print("\nKural: invest/v4/KURALLAR.md (tek dosya). Nabız başına 2-3 tweet, günlük hedef hafta içi 20-25.")
