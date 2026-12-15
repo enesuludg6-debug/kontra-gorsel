@@ -516,3 +516,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 14:55 | VIRAL | [alinti] $TSLA AB 27 ülke Assisted Driving oylaması | alinti | 6b2126831900d488d19ac03e |
 | 15.12 | 16:08 | SONDAKIKA | $PFE FY27 rehber EPS 2;70-2;90 (bekl 2;95); gelir 58-61 | logo | 6b213b9c4cf9744b83bf0a7d |
 | 15.12 | 16:09 | VIRAL | $MET Group Benefits veri ihlali SEC [kendi] oran 16.5 | logo | 6b213ba0e1a1ca8c1a9471c1 |
+| 15.12 | 16:33 | VERI | ABD kasım ÜFE: manşet -0;1% aylık; çekirdek 0;4% (beklenti 0;2%) | logo | 6b21419d33fce54b328764d5 |
