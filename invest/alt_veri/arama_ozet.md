@@ -1628,3 +1628,6 @@ ikinci derece: talkmarkets.com
 
 ## 15.12 12:50 $NVDA
 - 4 model (L20, RTX Pro 5000, RTX Pro 6000D + RTX Pro 5500 aralik sevkiyati iptal) Cin sevkiyat duraklatma | Reuters aktaran @wallstengine 15.12 + foxbusiness | Reuters
+
+## 15.12 12:55 BofA FMS
+- nakit 3,5%; yumusak inis 59% (onceki 50%); uzun USD en kalabalik (Oca 2023 beri ilk); capex isteyen 14% | BofA aralik FMS | @wallstengine 15.12
