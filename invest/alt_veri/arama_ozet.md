@@ -1616,3 +1616,12 @@ ikinci derece: talkmarkets.com
 - ikinci derece: 2. yarı capex 31-36 Mr ima -> Oracle'ın çip/sunucu/ağ alım temposu ilk yarıya göre yavaşlar (kendi hesap; tedarikçi bağı kaynakta yok, tweete yazılmaz); 110 Mr ertelenmiş ödeme (müşteri ön ödemesi 40, müşteri donanımı 45, tedarikçi finansmanı 25) capex'i bilançodan dışarı taşıyor.
 - sınandı: 59,3 + (30,7..35,7) = 90..95; 6,407 vs 23,1; 11,867-11,4=0,467; RPO 664->638 = -26 Mr.
 - 8-K: net nakit capex (net cash outlay for capex) Q2 25.493, 6 ay 43.459 Mn $; yıl ~70 Mr -> 2. yarı ~26,5 Mr (kendi hesap, aynı ölçü). 1Ç bülteni 2Ç gelir rehberi %30-34 (denetçi: 20,9-21,5 Mr).
+
+## 15.12 08:45 KAYNAK $SNDK yanıt (@chipsinvestNOW, Enes ekran görüntüsü 08:40)
+- UW OHLC: SNDK kapanış 14.12 86,20 $ (15.12 gece seansı 86,80).
+- İleri F/K: mali 2027 HBK konsensüsü 28,40 (Yahoo Finance 09.12, 10.12 22:30 bloğu); 86,20/28,40 = 3,0 (kendi hesap). Mali 2028 konsensüs 35,48 -> 2,4.
+- TrendForce 19.11 basın: NAND sözleşme 1Ç27 -%0-5, 2Ç27'den tüm ürünlerde düşüş (14.12 21:55 bloğu).
+- CFO Visoso UBS 02.12 (tikr): LTA taban fiyatları ~%80 brüt marj (14.12 21:55 bloğu).
+- JPM 12.12 model (birden çok bağımsız hesap + Zhitong/stockstar): NAND ASP 2027 +%24, 2028 ~-%23; LTA NAND bitlerinin %40+.
+- KAPSAM -%0-5: NAND sözleşme fiyatı | tahmin | 1Ç27 | TrendForce
+- KAPSAM -%23: NAND ortalama satış fiyatı | tahmin (tek kurum JPM) | 2028 | JPM 12.12

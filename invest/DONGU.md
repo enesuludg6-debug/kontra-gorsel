@@ -397,3 +397,4 @@
 - 15.12 02:55 KREDİ: takvimden acilis_notu ve kapanis_notu (Enes'e günlük 2 'ben olsam' notu) çıkarıldı; portföy tarafının günlük motoru aynı işi yapıyor (arsiv/takvim_cikarilan_1512.json).
 - 15.12 02:58 ENES ONAY: 'Yedek nöbetçi' görevi kapatıldı (trig_012fBPa4, enabled=false; silinmedi). Eski 'Otomatik paylaşım turu' zincirini arıyordu; gece devri + hesap nöbetçisi aynı işi yapıyor.
 - 15.12 03:00 ENES: portföy motoru kredi kısıtı geri alındı (eski bütçe ve 1 sektör + 2 hisse).
+- 15.12 08:50 YANIT taslağı (@chipsinvestNOW, SNDK F/K, İngilizce) Enes'e: denetçi 2 tur (ETIKET takvim/mali 2028, KAPSAM sözleşme/taban marjı, LTA payı eklendi), 2. tur düzeltmeleri uygulandı. Enes atar.
