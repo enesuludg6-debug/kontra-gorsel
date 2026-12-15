@@ -409,3 +409,4 @@
 - 12:50 (15.12) AUTO (VIRAL): 20261215_1300_bofa.jpg (logo) - BofA FMS via wallstengine; kapı GEÇTİ Buffer 6b210be458b62afa442fc029. Son 3 duzen: yok, logo, logo.
 - 15.12 12:44 V4 2 tweet (NVDA Çin sevkiyat duraklatma, BofA aralık FMS; ikisi VIRAL kendi). ORCL çağrı: transkript bulundu ama kapı TEKRAR DUR (01:14 tweetiyle aynı konu, Enes onayı gerek), atlandı. seri_karanlik/tide bitti (pencere dışı)
 - 13:05 (15.12) AUTO (SONDAKIKA): 20261215_1310_orcl.jpg (logo) - Oracle FY27 Q2 çağrı transkripti (Bigdata); DEVAM=1 kuralı Buffer 6b210c3e86ed1d82475b3fb5. Son 3 duzen: logo, logo, logo.
+- 15.12 09:45 V4 TEK SOHBET (Enes): tweet için canlı sohbet yalnız 465244fb; başka sohbet tweet işi yapmaz. Nabızlar ucuz olsun diye yeni oturumlu sabit görevlerde kaldı (Enes 'hangisi mantıklıysa'). Eski 'Sabit: 13F' (HESAP=E, eski oturum) kapatılamadı (otomatik mod); kilit E≠M olduğu için zaten çalışmaz.

@@ -3,6 +3,7 @@ Tweet tarafında okunacak TEK dosya budur. kitap3/, BASLA.md, KITAP*.md, SADE.md
 Takvim işinin açıklaması eski bir dosyaya ("kitap3/...", skill) atıf yapıyorsa o dosyanın YALNIZ ilgili bölümünü aç (grep ile), tamamını okuma.
 Eski metinlerdeki "kör okur, denetçi, ikili.py, kapi-denetci, yayin_kontrol.sh, X-GORUS bloğu, KUTU" ifadelerinin hepsi artık `v4/kapi.py` demektir. Tweet tarafında Agent ÇAĞRILMAZ.
 Portföy tarafı (portfoy/) bu dosyadan etkilenmez.
+TEK SOHBET (Enes 15.12): Enes'le tweet konusunda canlı iş YALNIZ oturum 465244fb-3b76-5a97-9cf9-e27cff8f306c'de. Başka sohbet tweet atmaz, tweet kuralı değiştirmez, tweet zinciri kurmaz; yalnız V4 nabız/hızlı tarama sabit görevleri (yeni oturum) bu dosyayla tweet atar.
 
 ## 1. Değişmez sınırlar
 - Yayın yalnız Buffer: org 6af5719777bce44fa736607b, X kanalı 6af99a1aece6dfde5fd109c7. LinkedIn (6b1165f28541f09ecb2f4045) ASLA.
