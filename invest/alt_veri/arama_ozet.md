@@ -1710,3 +1710,7 @@ ikinci derece: talkmarkets.com
 ## 15.12 20:50 $NVDA
 - 4,4 mn $ prim, 2.000 sözleşme, ask %100, OI 39.542, hisse 121,31, kullanım 120 | NVDA 17.12.2027 120 put UW alarmı | UW get_flow_alerts 15.12
 - KAPSAM 1: NVDA 17.12.2027 120 put | tek opsiyon alarmı (3 işlem) | 15.12 | UW get_flow_alerts
+
+## 15.12 20:55 $LMND
+- Wininger (President, direktör) 28.000 hisse x 36,08 $ = 1,01 mn $, Form 4 P, 14.12, 10b5-1 değil, sahiplik 4.416.873 -> 4.444.873 | açık piyasa alımı | UW get_insider_transactions
+- KAPSAM 0,6: Wininger'in kendi LMND payı | pozisyon artışı (28.000/4.416.873) | 14.12 | UW Form 4
