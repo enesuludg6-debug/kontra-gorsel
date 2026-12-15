@@ -404,3 +404,4 @@
 - 15.12 09:35 V4 VİRAL BENZER (Enes: 'günde en az 5'): nabiz.py viral_bul listesini + günlük sayaç (kayit --tur VIRAL) gösterir; 5'in altındaysa her nabızın en az 1 tweeti viral benzer. KURALLAR §4.
 - 15.12 10:06 V4 0 tweet. Günaydın: Buffer kancası görselsiz posta DUR dedi (KURALLAR günaydın görselsiz diyor, çelişki). ORCL çağrı: AV 2027Q2 transkript boş, sonraki nabza. UW blok: 22:34:41'de TSLA/AVGO/MSFT aynı saniyede ~500M$ prior_reference_price printi, yapay baskı, tweet değil. Viral adaylar (NVDA finansman iddiası, DDR5) doğrulanmadı, kredi/zaman nedeniyle atlandı.
 - 10:08 (15.12) AUTO (GUNAYDIN): yok (yok) - Enes 15.12: günaydın görselsiz olabilir; buffer_kapi.py muaf Buffer 6b20e74e74ffe4dab461d30a. Son 3 duzen: logo, logo, yok.
+- 15.12 10:08 V4 1 tweet: günaydın (6b20e74e, görselsiz; kanca muaf yapıldı). ORCL çağrı transkript boş, sonraki nabza. UW blok tweetlik değil.

@@ -49,6 +49,7 @@ Portföy tarafı (portfoy/) bu dosyadan etkilenmez.
 ## 6. Görsel (her tweet görselli; Günaydın ve alıntı hariç)
 - Şirket haberi/görüş/bilanço: renkli logo `python3 -c "import sys;sys.path.insert(0,'invest');import kart6;kart6.logo_tek('NVDA','invest/g/<GGAA_SSDD>_nvda.jpg')"`. İki+ şirket: `gorsel_coklu.ciz([...], out)`.
 - Opsiyon akışı / blok işlem / bilanço beklentisi: `sade_kart.py` (opsiyon | akis | bilanco). Grafik YALNIZ teknik analizde (tv_grafik.py --dikey).
+- Günaydın görselsiz (Enes 15.12); buffer_kapi.py "Günaydın" ile başlayan ≤12 kelimelik metni görsel şartından muaf tutar.
 - Görselde kaynak/veri yazısı yok. Logo yoksa logo_orj.al(T); o da yoksa ilgili kurum logosu.
 - Yükleme: `GORSEL_TUR=LOGO|KART|SABIT|HABER|KISI bash invest/yayinla_gorsel.sh <dosya>` (push + raw URL kontrolü).
 
