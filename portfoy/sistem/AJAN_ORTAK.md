@@ -9,7 +9,7 @@ ARAÇLAR (ToolSearch ile şema yükle):
 - Veri: Unusual Whales önce (fiyat yalnız günlük kapanış). Alpha Vantage en çok 2 çağrı. sec.gov ilk denemede açılmazsa tekrar deneme. FRED/Hazine CSV'leri (curl) açık.
 - Sayıya dayalı ölçü kodla (portfoy/kod/, sonuç veri/); fiyat/yüzde iddiası kendi hesabımızla teyit edilmeden kanıt değildir.
 
-DERİNLİK: rehberdeki asgariler (arama özeti kaynak sayılmaz). Her iddia: kim → varsayım → teyit (rakam) → karar. Aynı kökten türeyen tek kanıt.
+DERİNLİK (döküm okunuyorsa soru-cevap bölümü baştan sona, 50 §6 tablosuyla): rehberdeki asgariler (arama özeti kaynak sayılmaz). Her iddia: kim → varsayım → teyit (rakam) → karar. Aynı kökten türeyen tek kanıt.
 
 KAYIT: (1) Defteri doğrudan güncelle (ÖZET KARTI, okunan kaynaklar, "<tarih> · oturum n" girişi, kıyas tablosu). (2) "Bilançoda bakılacak" her yeni soruyu `veri/bilanco_sorulari.csv`'ye ekle (50 §5; flock ile yalnız satır ekle). (3) Kanıt satırları ve ölçülebilir iddialar motorun verdiği scratchpad dosyalarına (kanit_<ad>.csv başlıksız: tarih,kanit,kaynak,kaynak_turu,tezler,yon,guc,ufuk,surpriz,kok_kaynak; iddia_<ad>.csv başlıklı: tarih,kaynak,alan,konu,iddia,yon,vade,not; X hesapları @ ile).
 

@@ -71,3 +71,11 @@ Hazırlık penceresindeki havuz hissesi, motorun iş sırasında zorunlu önceli
    - Anlamını yitiren soru silinmez, "iptal" yapılır ve gerekçesi yazılır.
    - Hazırlık dosyası bütün açık soruları taşır; mesajda yalnız P1'ler yazılır.
 3. **Bağlar:** soru → tez varsayımı ve yanıldım kriteri (04 §4 / tez kartı) → karar ağacı → tahmin (09) → muhakeme kartı → bekleyen karar → karar kartı. Biri değişince bağlı kayıtlar aynı oturumda güncellenir. `ic_baglam.py` 30 gün içinde bilançosu olan hisselerin açık P1 sorularını ve 14 gün içinde tarihi gelen bekleyen kararları her sabah gösterir.
+
+## 6. Analist soruları ve cevapları (Enes 15.12: "analist sorularına ve onların cevaplarına da dikkat et")
+Havuz, rakip, müşteri ve tedarikçi dökümlerinin hepsinde geçerlidir; hisse oturumu 2'de (40 §1) okunan dökümler dahil.
+1. **Soru-cevap bölümü baştan sona okunur.** Özetle yetinilmez; tam metin yoksa "soru-cevap okunamadı" yazılır.
+2. **Deftere tablo:** soran (kurum) · soru tek cümle · cevap tek cümle · tür (rakamla cevaplandı / genel cevap / geçiştirildi / cevaplanmadı) · hangi tez varsayımı.
+3. **Bakılacaklar:** birden çok analistin döndüğü konu (piyasanın asıl kaygısı) · hazırlanmış konuşmada olmayıp yalnız soruyla çıkan bilgi · önceki çeyrekte de sorulup yine rakamsız kalan soru · cevapta değişen ton ya da tanım · kimsenin sormadığı önemli risk.
+4. **Sonuç:** geçiştirilen tez sorusu P1 olarak `veri/bilanco_sorulari.csv`'ye; ölçülebilir söz `veri/yonetim_soz_karnesi.csv`'ye. Geçiştirme tek başına en çok zayıf kanıttır; aynı soru iki çeyrek üst üste geçiştirilirse sarı bayrak.
+5. **Mesaj:** bilanço mesajında "En önemli soru ve cevabı" satırı bulunur (en çok 3).

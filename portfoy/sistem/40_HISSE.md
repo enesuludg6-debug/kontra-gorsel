@@ -10,7 +10,7 @@ Her oturumda en az 20 gerçekten okunan kaynak, 8 ayrı X araması (haber, bilan
    - Takip göstergeleri §3 · kazancın kalitesi §4-1 · gelir yapısı §4-3.
    - Aşağı yön kartı §5 · büyümenin kalitesi §7 · 10-K yıldan yıla fark §4-5.
 2. **Görüşmeler ve dış görüşler**
-   - Son 2-4 görüşme dökümü: rehber, ton değişimi, analistlerin üstüne gittiği riskler, geçiştirilen ve cevapsız soru sayısı.
+   - Son 2-4 görüşme dökümü: rehber, ton değişimi, analistlerin üstüne gittiği riskler, geçiştirilen ve cevapsız soru sayısı. Soru-cevap tablosu 50 §6'ya göre.
    - Yönetim söz karnesi §2.
    - Hisse siteleri ve yazılar, kurum notları ve hedefler (07 §A kurumlarının hisse notları dahil).
    - X'te en güçlü 3 boğa ve 3 ayı görüşü, açığa satıcı raporları.
