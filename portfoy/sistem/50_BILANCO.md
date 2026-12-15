@@ -79,3 +79,8 @@ Havuz, rakip, müşteri ve tedarikçi dökümlerinin hepsinde geçerlidir; hisse
 3. **Bakılacaklar:** birden çok analistin döndüğü konu (piyasanın asıl kaygısı) · hazırlanmış konuşmada olmayıp yalnız soruyla çıkan bilgi · önceki çeyrekte de sorulup yine rakamsız kalan soru · cevapta değişen ton ya da tanım · kimsenin sormadığı önemli risk.
 4. **Sonuç:** geçiştirilen tez sorusu P1 olarak `veri/bilanco_sorulari.csv`'ye; ölçülebilir söz `veri/yonetim_soz_karnesi.csv`'ye. Geçiştirme tek başına en çok zayıf kanıttır; aynı soru iki çeyrek üst üste geçiştirilirse sarı bayrak.
 5. **Mesaj:** bilanço mesajında "En önemli soru ve cevabı" satırı bulunur (en çok 3).
+6. **Cevapsız sorunun üstüne git (Enes 15.12: "cevapsızsa araştırma yap, orada bir sıkıntı olabilir"):** geçiştirilen ya da cevaplanmayan, tez varsayımına dokunan her soru (bilanço başına en önemli 3) aynı oturumda, yetişmezse ertesi motorda araştırılır.
+   - **Nereye bakılır:** 10-Q/10-K dipnotları ve risk bölümü, önceki 2-4 dökümde aynı konu, 8-K'lar, müşteri/tedarikçi/rakip beyanları, kurum notları, X'te karşıt görüş, kendi hesabımız. En az 2 bağımsız kaynak.
+   - **Önce masum açıklama sınanır:** rekabet gizliliği, müşteri anlaşması, çeyrek ortası rehber vermeme politikası, düzenleyici kısıt. Sessizlik tek başına sorun kanıtı değildir.
+   - **Hüküm:** sıkıntı var (kanıtı yaz) / sıkıntı görünmüyor / hâlâ belirsiz. Olasılık yalnız bulunan kanıtla değişir (70 §2), susmayla değil.
+   - Belirsiz kalan soru, netleşeceği kaynak ve tarihle `veri/bilanco_sorulari.csv`'de P1 olarak açık tutulur. "Sıkıntı var" ise 40 §6 hükmü (sarsıldı/bozuldu) işler ve mesajın başına yazılır.

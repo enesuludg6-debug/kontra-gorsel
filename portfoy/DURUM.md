@@ -20,6 +20,7 @@ Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 ·
 Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nakit yakımı · RKLB eşikte · tahmin verisi 44 hafta
 
 ## Bekleyen kararlar / açık işler
+- 16.12 MOTORU (50 §6-6, Enes 15.12): ORCL'nin cevapsız soruları araştırılacak: (1) RPO ve gelirde OpenAI payı, (2) 15,7 mr $ satıcı kredisini veren taraf, (3) çıkarılan sözleşmelerin tutarı. Kaynak: 10-Q, önceki dökümler, OpenAI/tedarikçi beyanları.
 - 15.12 MOTOR: COHR 3/3 ve RKLB 3/3 bitti (tek eksik: X'te sınanmış 3 ayı görüşü; X anahtarı bu oturumda yoktu), sektör güç/soğutma 3/5, makro 3. AVGO 1. oturumu 16.12'ye öne alındı (garanti ~50 mr $, müşterilerin çipi içeri alması, marj). 15.12 ~08:50: X anahtarı geldi, tarama tamamlandı; Ö-30, Ö-31 ve kredi tanımı uygulandı; RKLB 47 → 50. Kurulum tam (FRED, Hazine, X açık). Enes'ten beklenen: COHR/RKLB 'haklıydım' kriterleri (tez kartlarında öneri). COHR pahalı eşiği 304 → 267 önerisi derin modülde (27.12) karara bağlanır.
 - X ÖN TARAMALARI: olay ve rakip görevleri önce arastirma/x/ klasöründeki günün dosyasını okur (ORCL: arastirma/x/20261215_orcl.md; ÜFE: arastirma/x/20261215_ufe.md ~16:55'te gelir).
 - ORCL 2Ç FY27 İŞLENDİ (15.12 telafi; 10:35 görevi kullanım sınırına takılmıştı, döküm baştan sona okundu). Tez olasılıkları aynı, ağırlık önerisi yok. Pay çıkarma:
