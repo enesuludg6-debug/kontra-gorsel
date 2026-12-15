@@ -515,3 +515,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 14:50 | INSIDER | $CLF CEO+CFO 100'er bin hisse açık piyasa alım | logo | 6b21265f189bd94cb90d35ad |
 | 15.12 | 14:55 | VIRAL | [alinti] $TSLA AB 27 ülke Assisted Driving oylaması | alinti | 6b2126831900d488d19ac03e |
 | 15.12 | 16:08 | SONDAKIKA | $PFE FY27 rehber EPS 2;70-2;90 (bekl 2;95); gelir 58-61 | logo | 6b213b9c4cf9744b83bf0a7d |
+| 15.12 | 16:09 | VIRAL | $MET Group Benefits veri ihlali SEC [kendi] oran 16.5 | logo | 6b213ba0e1a1ca8c1a9471c1 |
