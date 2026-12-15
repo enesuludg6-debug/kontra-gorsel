@@ -1,4 +1,53 @@
-# EnesInvestUS — YENİ TWEET KURALLARI
+# EnesInvestUS — TWEET KURALLARI (Enes 15.12.2026, sıfırdan)
+Eski kurallar: invest/arsiv/eski_kurallar_20261215/ (okunmaz, yalnız arşiv). Tweet tarafında Agent çağrılmaz.
 
-Boş. 15.12.2026: Enes eski kuralların tamamını arşivledi (invest/arsiv/eski_kurallar_20261215/). Yeni kurallar Enes ile birlikte buraya yazılacak.
-Tweet görevleri kapalı; Enes "çalışmaya başla" diyene kadar açılmaz.
+## 1. Tek fikir
+X'te ilgi alanımızdaki konularda, son 1,5 saatte takipçi sayısına göre aşırı etkileşim almış tweetlere bakarız; bu konularla ilgili kendi tweetimizi yazarız. Başka tweet kaynağı yok (takvim, bilanço serisi, günlük asgari, kota, viral/eğitici/akış türleri kaldırıldı).
+
+## 2. Akış (her nabız yeni oturum, model Sonnet)
+1. `printf %s '<anahtar>' | python3 invest/v4/nabiz.py` — hesap kilidi, etkileşim taraması, bugünkü tweetler tek çıktıda. DUR derse bitir.
+2. Listeden konu seç (§3). Uygun konu yoksa tweet yok; "en az şu kadar" zorunluluğu yok. Nabız başına en çok 2 tweet.
+3. Doğrula (§4) → yaz (§5) → `python3 invest/v4/kapi.py <TUR>` → görsel (§6) → Buffer (§7) → `python3 invest/kayit.py ...` (§8).
+4. `python3 invest/v4/nabiz.py bitir "<kaç tweet, konular, atlanan ve neden>"`. Enes'e mesaj yok; yalnız sistem hatasında PushNotification (tek satır).
+
+## 3. Konu seçimi
+- Tarama: `x_api/etkilesim.py`. Konular `x_api/etkilesim_konular.json` (tickerlar + kelimeler; Enes değiştirir). Puan = (beğeni + 2·RT + 2·alıntı + yanıt) / takipçi · 1000; takipçisi 3000 altı, reklam/umut satan (gürültü listesi) ve eşik altı tweetler elenir.
+- Sırala: önce `portfoy/veri/ilgili_tickerlar.json` hisseleri ve yapay zeka altyapısı / bağlantı-optik / elektrik-soğutma / sunucu / uzay / siber; sonra genel piyasa. İlgi alanımız dışı konu (ör. restoran zinciri, perakende) atılmaz, konu seçilmez.
+- Tweet o konuyu kendi sözümüzle ve kendi bilgimizle yazar; kopya ya da çeviri değil. Büyük hesabın tweetiyse alıntı tweet olabilir (Buffer metadata.twitter.retweet.id = tweet id). Reklam, umut satan, tahmin sunan hesaplar kaynak olmaz.
+- Aynı $TICKER günde en çok 3 tweet. Son 24 saatte aynı konu+rakam tekrarlanmaz (kapı durdurur).
+- Teknik analiz (destek/direnç/kırılım/formasyon) yazılmaz.
+
+## 4. Doğruluk (kısa)
+- Rakam kaynak tweette ya da güvenilir kaynakta açıkça yazıyor olmalı, yoksa yazılmaz. Söylentiyse "iddia ediliyor" denir. Kaynak tweetin rakamı şüpheliyse tek WebSearch ile bakılır (en çok 2).
+- Rakamı ölçtüğü şeyle yaz (tek ürün ≠ sektör, tahmin ≠ gerçekleşen, mali yıl ≠ takvim yılı). "Gelirse/bekleniyor" demeden olayın bugün olup olmadığına bak.
+- Fed ARTIRIM döngüsünde (09.12 +25 bp, 4,00-4,25); "indirim" çerçevesi yanlış.
+- Portföy, pozisyon, alım-satım, getiri tweette yok. Okura "şu seviyeden al/sat" yok; birinci tekil kendi görüşüm serbest.
+
+## 5. Yazım (insan gibi) — SES
+- Kısa, sade, birinci tekil: "ben/bence/bakacağım". "biz/bizim/görüyoruz" yok. Bilgili bir arkadaşa mesaj yazar gibi, cilasız, kesin sayılarla.
+- İlk cümle haberi verir: rakamla ya da $TICKER ile başlar; girizgâh yok ("Bugün ilginç bir gelişme", "Şuna bakalım"). Yazmadan önce 3 farklı ilk cümle düşün, en somutunu seç.
+- Yapı: 1. paragraf olgu (rakam). 2. paragraf şirket için ne demek (iyi/kötü, tez bozulur mu, ikinci etki). 3. paragraf sonuç: ben ne düşünüyorum. Çıkarım yarım kalmaz (X olursa Y, hisse sahibine etkisi). Paragraf 1-2 cümle, cümle ≤ 25 kelime.
+- $TICKER her zaman; "yapay zeka" şapkasız; ağır terim en çok 1 ve hemen "yani ..." ile sade karşılığı. Mecaz ve süs yok, ne kastediyorsan düz söyle.
+- Yapay zeka izleri YASAK (kapı yasak.py durdurur): emoji, hashtag, soruyla bitirme, "kritik", "vb.", "katalizör", "asimetri", "işte mesele bu", "asıl önemli olan", "gerçek şu ki", "kısacası", "sonuç olarak", "Bu bir X değil, Y", iki nokta ile etiketli giriş, "uçtu/çakıldı", kalıp üçlü sıralama, yan yana iki kısa parça ("Hızlı. Basit."), "mesaj net", belirsiz süre aralığı. Tam liste kodda.
+- Tekrar: görüş işareti ("bence") tweet başına en çok 1; ilk 3 kelime son 20 tweetten biriyle aynı olmaz; aynı kalıp kapanış günde 1.
+- Ölçü: SES_ORNEKLERI.md'den 3 gerçek Enes tweeti oku, kurala değil örneğe benzen. Enes bir tweeti elle düzeltirse fark oraya örnek olarak eklenir.
+- Dış "insanlaştırma" siteleri kullanılmaz.
+
+## 6. Kapı (tek komut)
+`printf '%s' "<metin>" | python3 invest/v4/kapi.py <TUR>` → son satır GEÇTİ ya da DUR. DUR: boş metin, yanlış kullanıcı adı, yasak kalıp, 24 saatte aynı konu+rakam. UYARI (ses, insan puanı): 1 dakikadan kısa sürecekse düzelt, yoksa at. DUR'da metni baştan yazma, yalnız işaretli cümleyi düzelt; en çok 3 deneme, geçmezse konuyu bırak. GEÇTİ'den sonra metin değişmez (Buffer kancası onaysız metni durdurur).
+
+## 7. Görsel ve Buffer
+- Her tweet görselli (alıntı hariç): şirket logosu `python3 -c "import sys;sys.path.insert(0,'invest');import kart6;kart6.logo_tek('NVDA','invest/g/<GGAA_SSDD>_nvda.jpg')"`; yükle `GORSEL_TUR=LOGO bash invest/yayinla_gorsel.sh g/<dosya>` (önce değişiklikleri commit et). Görselde veri/kaynak yazısı yok.
+- Buffer: org 6af5719777bce44fa736607b, X kanalı 6af99a1aece6dfde5fd109c7; LinkedIn (6b1165f28541f09ecb2f4045) ASLA. `upload_asset(url=https://raw.githubusercontent.com/enesuludg6-debug/kontra-gorsel/main/invest/<g/dosya>)` → `create_post` mode shareNow, text = kapıdan GEÇEN metin, assets [{image:{id, metadata:{altText}}}]. "unknown error"da bir kez daha dene, olmazsa görselsiz at ve DONGU'ya yaz.
+- 00:00-10:00 TSİ arası tweet yok.
+
+## 8. Kayıt
+`python3 invest/kayit.py --saat SS:DD --tur <TUR> --konu "<ilk 60 kr>" --duzen logo --buffer <id> --dosya g/<görsel> --dongu "<kaynak hesap + id>"`. Nabız sonunda tweet olmasa da `nabiz.py bitir`.
+
+## 9. Sistem ve devir (kalan kurallar)
+- Enes'in X hesabına girilmez. X yalnız twitterapi.io ile okunur; anahtar yalnız ~/.gizli/twitterapi_key (hiçbir dosyaya, commit'e, mesaja yazılmaz; nabız anahtarı stdin'den alır). Atılmış tweet sorulmadan silinmez.
+- Tek sohbet: Enes'le tweet konusunda canlı iş yalnız oturum 465244fb-3b76-5a97-9cf9-e27cff8f306c'de; başka sohbet tweet kuralı değiştirmez. Nabız oturumları kuralı değiştirmez.
+- Hesap devri: AKTIF_HESAP.md HESAP_ID başka hesapsa ve DONGU son kaydı 150 dk'dan yeniyse DUR; eskiyse bu hesap devralır (nabiz.py yapar, Enes'e tek satır bildir). Ayrıntı: HESAP_DEVRI.md, DEVIR.md, devir.py.
+- Kredi: Büyük dosya okunmaz (DONGU'nun tamamı, performans_veri.csv); `tail`/`grep`. WebSearch tweet başına en çok 2, web-fetch en çok 1. Adım hata verirse 1 kez dene, olmazsa atla ve DONGU'ya yaz. X bütçesi xapi.butce_ok() ile korunur (tarama ~300 kredi/sorgu).
+- Buffer aracı yoksa tweet atma, Enes'e tek PushNotification.
+- Portföy tarafı bu dosyadan etkilenmez; portföye bilgi `portfoye_ilet.py` ile iletilir (tara.py/kayit.py kendisi yapar).
