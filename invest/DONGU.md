@@ -434,3 +434,4 @@
 - 15.12 16:37 V4 HIZLI: 1 tweet $PLAY Q3 tasarruf hedefi 45M$ (SONDAKIKA)
 - 19:21 (15.12) AUTO (SONDAKIKA): g/20261215_1945_nvda.jpg (logo) - Kobeissi/DeItaone NVDA; UW 1D; kapı GEÇTİ Buffer 6b21690f2b8294be757da53d. Son 3 duzen: logo, logo, logo.
 - 19:43 (15.12) AUTO (VERI): yok (alinti) - Mr_Derivatives 2132856905110605949; UW close SPY/QQQ; zamanlı 19:43 Buffer 6b216912063e298edf1b1c50. Son 3 duzen: logo, logo, alinti.
+- 20:06 (15.12) AUTO (SONDAKIKA): g/20261215_2030_tsla.jpg (logo) - ITV 07.12; AV TSLA 14.12; zamanlı 20:06 Buffer 6b2169122b8294be757da542. Son 3 duzen: logo, alinti, logo.
