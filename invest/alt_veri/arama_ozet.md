@@ -1706,3 +1706,7 @@ ikinci derece: talkmarkets.com
 - KAPSAM 20: %10 düzeltme / %20 ayı eşiği tanımı, SPY ve QQQ kapanış fiyatları | kapanış (gün içi 15.12 son dakika verisi) | 6 Ekim zirvesi-15 Aralık | UW get_ticker_close_prices SPY 695,5/779,09; QQQ 634,54/759,66
 - KAPSAM 31: Dan Ives tahmini 475 dolar / TSLA 14.12 kapanışı 362,57 | analist tahmini / kapanış | 7 Aralık / 14 Aralık | ITV 07.12 + Alpha Vantage GLOBAL_QUOTE
 - NVDA: 6 Ekim zirvesinden ~%50, 3 trilyon dolar, 34/48 seans kırmızı | kapanış/gün içi | 49 işlem günü | KobeissiLetter 2132861817336582168, DeItaone; UW 1D (gün içi 120,10-123,02)
+
+## 15.12 20:50 $NVDA
+- 4,4 mn $ prim, 2.000 sözleşme, ask %100, OI 39.542, hisse 121,31, kullanım 120 | NVDA 17.12.2027 120 put UW alarmı | UW get_flow_alerts 15.12
+- KAPSAM 1: NVDA 17.12.2027 120 put | tek opsiyon alarmı (3 işlem) | 15.12 | UW get_flow_alerts

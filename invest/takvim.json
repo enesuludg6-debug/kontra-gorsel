@@ -15,9 +15,9 @@
   },
   "gex": {
    "kural": "haftaici 16:00",
-   "sonraki": "2026-12-15T16:00",
+   "sonraki": "2026-12-16T16:00",
    "ne": "GEX + max pain (UW), Buffer ~17:00",
-   "son": "2026-12-14T17:07"
+   "son": "2026-12-15T20:36"
   },
   "sektor": {
    "kural": "haftaici 20:00",
@@ -284,9 +284,9 @@
   },
   "yonlendirme_taslak": {
    "kural": "gunluk 18:30",
-   "sonraki": "2026-12-15T18:30",
+   "sonraki": "2026-12-16T18:30",
    "ne": "HIBRIT (Enes 12.12 20:23): günde 1 grup/profil yönlendirme TASLAĞI (EU FİNANS grubu, eğitim seti, profil). Sistem ATMAZ: kural 156 portföy/getiri sistem tweetinde yok; metin + görsel Enes'e TEK SendUserMessage, Enes kendisi atar. Bir önceki günün yönlendirme biçimi tekrarlanmaz. Önce/deney raporu: bu tür 30->4'e düştü, takipçi dönüşümü 1.000 gör başına 0,61->0,17.",
-   "son": "2026-12-14T21:08"
+   "son": "2026-12-15T20:36"
   },
   "viral_benzer_3": {
    "kural": "gunluk 12:05",
