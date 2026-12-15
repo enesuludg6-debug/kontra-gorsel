@@ -6,9 +6,9 @@ Haftalık rüya adımı (kapi-kayit.md) her hafta en az 3 kuralı birleştirir y
 """
 import glob, os, sys
 
-BUTCE = 260  # 06.12: 250 dolu satırla başladı, 10 satır pay
+BUTCE = 90  # V4 (Enes 15.12 onayı): tek kural dosyası v4/KURALLAR.md; kitap3 arşiv
 D = os.path.dirname(os.path.abspath(__file__))
-n = sum(sum(1 for s in open(p) if s.strip()) for p in glob.glob(os.path.join(D, "kitap3", "*.md")))
+n = sum(sum(1 for s in open(p) if s.strip()) for p in [os.path.join(D, "v4", "KURALLAR.md")])
 print(f"KURAL BÜTÇESİ: {n}/{BUTCE} dolu satır")
 if n > BUTCE:
     print("BÜTÇE AŞILDI -> yeni kural için önce birleştir/buda (K6)"); sys.exit(1)
