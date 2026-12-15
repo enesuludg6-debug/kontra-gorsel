@@ -45,6 +45,9 @@ for k in plan.get('hisse_kuyrugu', []):
     d = plan['durum'].get(k, {})
     if 0 < d.get('oturum', 0) < 3: puan[k] = puan.get(k, 0) * 1.3 + 1.0
     elif d.get('oturum', 0) == 0: puan[k] = puan.get(k, 0) + 0.2  # havuzda hiç çalışılmamış hisse sıraya girebilsin
+for k in list(puan):  # 3 oturumu bitmiş ve son 30 günde tam analizi yapılmış hisse yalnız tetikleyiciyle açılır (10 §3-4, 40 §1)
+    d = plan['durum'].get(k, {})
+    if d.get('oturum', 0) >= 3 and d.get('son_tam_analiz') and (bug - dt.date.fromisoformat(d['son_tam_analiz'])).days < 30 and d.get('tez_sagligi') not in ('sarsıldı', 'bozuldu'): del puan[k]
 zorunlu = [m.split(': ')[1].split(' ')[0] for m in mod if m.startswith('Bilanço hazırlığı')]
 sira = sorted(puan.items(), key=lambda x: -x[1])
 print('\n== Hisse iş sırası (bilginin değeri; zorunlu önce)')
