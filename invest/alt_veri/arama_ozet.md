@@ -1700,3 +1700,5 @@ ikinci derece: talkmarkets.com
 - KAPSAM 0,1: ABD ÜFE nihai talep genel endeks | aylık değişim, gerçekleşen (beklenti -0,1/-0,2) | kasım 2026 | FirstSquawk 15.12, UW takvim
 - KAPSAM 0,4: ABD ÜFE nihai talep gıda ve enerji hariç | aylık değişim, gerçekleşen (beklenti 0,2, önceki 0,3) | kasım 2026 | FirstSquawk 15.12
 - KAPSAM 5,7: ABD ÜFE genel endeks | yıllık, gerçekleşen (beklenti 5,9, önceki 6,5) | kasım 2026 | REDBOX 15.12
+## 15.12 16:45 $PLAY
+- tasarruf hedefi 15→45 milyon $; Q4 serbest nakit akışı >30 milyon $ | şirket rehberi/Q3 | wallstengine X 2132830847929897172
