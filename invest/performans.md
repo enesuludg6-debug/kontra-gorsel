@@ -524,3 +524,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 20:37 | AKIS | NVDA 17.12.2027 120 put 4;4 mn $ ask %100 (UW balina) | kart | 6b217ad1fa8d7040bdd593f5 |
 | 15.12 | 20:38 | INSIDER | LMND Wininger 28.000 hisse 1;01 mn $ Form 4 alım | logo | 6b217afcdd9e454c6cdf6101 |
 | 15.12 | 21:49 | AKIS | SPCX karanlık havuz 999.300 hisse 148;1 mn $ blok | logo | 6b218b6b93c5b5ab8e471361 |
+| 15.12 | 22:07 | BEKLENTI | Yarın perakende satışlar; PMI; JBL ve LEN bilanço beklenen hareket | logo | 6b218fed8d03dfd0b222a9af |
