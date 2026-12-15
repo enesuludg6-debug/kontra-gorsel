@@ -446,3 +446,4 @@
 - 22:08 (15.12) AUTO (VIRAL): g/20261215_2230_cohr.jpg (logo) - wallstengine BofA; UW analist COHR 14.12 Buffer 6b219010f3e0f254b8fc9214. Son 3 duzen: logo, logo, logo.
 - 15.12 22:08 V4 2 tweet: BEKLENTI yarın perakende/PMI/JBL/LEN (yarin_onizleme), VIRAL BofA çip 2027/COHR (seri_analist+viral). Atlanan: seri_kavram (kota), aksam_besli (22:00 sonrası), LAES açılış işi (piyasa kapalı). Not: nabiz X anahtar uyarısı verdi ama tarama 33 tweet döndü
 - 23:36 (15.12) AUTO (SONDAKIKA): yok (alinti) (alinti) - StockSavvyShay 2132935394060865865; FCC lisans devri Buffer 6b21a4e962f2d14a9b00b19b. Son 3 duzen: logo, logo, alinti.
+- 23:50 (15.12) AUTO (SONDAKIKA): g/20261215_2350_orcl_nvda.jpg (logo) - Semafor (DeItaone/wallstengine); Oracle çağrı; DEVAM; zamanlı 23:50 Buffer 6b21a4f162f2d14a9b00b221. Son 3 duzen: logo, alinti, logo.
