@@ -379,3 +379,10 @@ Kurallar: Ekim revizyonu ±0,2'den büyükse iki ay birlikte okunur. Empire (bek
 | NVT | Üç aylık temettü 0,21 → 0,23 $ | GlobeNewswire 14.12 | Sağlam, 65 |
 | RKLB | 102. Electron görevi başarılı (14.12) | GlobeNewswire | İzlemede, 47 |
 Hedef ağırlıklarla portföy 14.12'de −%0,33; SPY −%1,11, SMH −%2,85 (UW kapanışları, kendi hesap).
+
+
+### 15.12 ek · X taraması (anahtar geldi; makro 6 + güç/soğutma 6 arama)
+- **CRWV:** @FinanceLancelot CDS'in 14.12'de 1.314 bp'ye sıçradığını yazıyor; @wallstengine 2032 tahvilinin ay başında ~%15 getiride olduğunu. Doğruysa Kasım sonundan iyileşme var, ama ay başından bu yana kötüleşme var. **Sabahki "CRWV iyileşti" kanıtı zayıfladı** (ikisi de X, teyitsiz). Kredi tezi 52 aynen.
+- **Tedarikçi mesafesi (@saso_capital 12.12):** AVGO, ANET, SMCI yönetimleri finansmanı belirsiz neocloud'lardan uzak durduğunu söylüyor. Yer değiştirme kartıyla uyumlu: tedarikçi seçici, ama riski taşıyan müşteri sayısı daralıyor.
+- **Tahmin indirimleri (@matthew_sigel 14.12, teyitsiz):** HSBC 2027 hiper ölçekli capex büyümesi %45 → %35; BofA 2028 yarı iletken satış büyümesi %12 → %8. Teyit yarınki makro oturumunda; doğrulanırsa baz senaryoya hafif eksi.
+- **Güç/soğutma:** @499_Group, VRT 2025 yıllık raporuna göre müşterilerin siparişi bazı koşullarda azaltıp erteleyebildiğini hatırlatıyor (VRT-4 ve Ç-5 ile ilgili). @statementdog: Delta sıvı soğutma satışı 9 ayda ~1,9 mr $. Sayısal boğa araması 0 sonuç verdi. Sektör 59 aynen.

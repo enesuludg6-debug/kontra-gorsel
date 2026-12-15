@@ -154,3 +154,5 @@ Hiçbir onaylı kural düşürülmedi. "Değişti" yazanlar Enes'in 14.12 v2 kar
 | Pozisyon büyüklüğü | 70 §11 |
 | Hesaplanmış makro uyum, mekanizma kontrolü, senaryo çeşitliliği | 30 §6 |
 | Sektör içi huni, darboğaz sahibi, elenenlerin takibi | 30 §7 |
+| Ö-30 risk/getiri tek formül (Enes 15.12) | 40 §13-2 |
+| Ö-31 ortak olay notu (Enes 15.12) | 10 §5 |

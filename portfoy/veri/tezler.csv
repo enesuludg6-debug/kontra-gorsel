@@ -4,7 +4,7 @@ Senaryo boğa (~9.450),senaryo,19,—,2026-12-14,,
 Senaryo ayı (~5.700),senaryo,31,—,2026-12-14,,HY >%4; capex kesintisi
 Senaryo kuyruk (Fed 3+ artış ve HY >%5 ya da fiziki Brent >120 $),senaryo,4,—,2026-12-14,,
 Fed 1-2 artışla durur,makro,67,destekleniyor,2026-12-15,"DB/SocGen/GS Mart'ta biter; Musalem ve MS daha fazla artış (dengede, 0)",23.12 PCE · 13.01 TÜFE · 27.01 FOMC
-Kredi stresi neocloud ile sınırlı,makro,52,izlemede,2026-12-15,"ORCL FCF −24,4 mr $ (−) · CDS ve CRWV iyileşti (+) → 0; risk tedarikçi bilançosuna kayıyor (kart 15.12)",ORCL 14.12 · haftalık HY/CCC
+Kredi stresi neocloud + ORCL ile sınırlı (HY <%4),makro,52,izlemede,2026-12-15,"ORCL FCF −24,4 mr $ (−) · CDS ve CRWV iyileşti (+) → 0; risk tedarikçi bilançosuna kayıyor (kart 15.12) · tanım Enes onayıyla netleşti",ORCL 14.12 · haftalık HY/CCC
 Optik darboğaz 2027 boyunca sürer,sektor,75,destekleniyor,2026-12-11,"CIEN birikmiş sipariş 10,9 mr $",COHR/CIEN bilançoları
 Bağlantı çiplerinde kısıt ve fiyatlama gücü,sektor,67,destekleniyor,2026-12-12,CRDO marj rehberi (zayıf −3),ALAB 09.02 · CRDO 01.03
 Güç ve soğutma darboğazı sürer,sektor,59,izlemede,2026-12-15,"VRT stoku +%129, Delta değer düşüklüğü (−) · ETN marj düşüşünün bir kısmı muhasebe (+) → 0",VRT 10.02 rehberi · GEV 27.01
@@ -20,4 +20,4 @@ DELL,hisse,54,sarsıldı (işlendi),2026-12-15,Nvidia mülkiyet modeli + neoclou
 SITM,hisse,60,destekleniyor,2026-12-15,Veri merkezi geliri +%202,03.02 (SITM-1)
 ALAB,hisse,64,izlemede,2026-12-15,"Marvell UALink yorumu, CRDO marj",09.02 (ALAB-1)
 NVT,hisse,65,destekleniyor,2026-12-15,"Satış +%44, organik sipariş düşük çift hane",05.02 (NVT-1)
-RKLB,hisse,47,izlemede · eşik altı (K-002),2026-12-15,"Oturum 3/3: baz getiri +%6, bant pahalı 56,2 $; Iridium borcu 2,16 mr $ → 0",25.02 (RKLB-1..4)
+RKLB,hisse,50,izlemede · eşikte (K-002),2026-12-15,"591 mn $ Viasat siparişi (birikmişin ~%17'si), +1 mr $ opsiyon; teslim takvimi yok, Equatys finansmanı tamam değil (zayıf +3)",25.02 (RKLB-1..4)

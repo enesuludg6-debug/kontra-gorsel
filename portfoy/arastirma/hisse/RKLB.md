@@ -411,3 +411,11 @@ Sınır: puanı veren ajan defteri okumuştu, kör ön puan tam kör değil. Bü
 - **Rakip (UW ile kendi hesabımız, Ö-3):** ASTS 52 hafta zirvesi 133,09 $ → 11.12 kapanış 23,91 $: **−%82**; 3 ayda −%60 (59,86 → 23,91). Uydu takvimi kayması + seyrelme. Uzay sepeti için uyarı: takvim ve finansman riski gerçekleşince düşüş çok sert; RKLB'nin aşağı yakalama/beta 1,21 bulgusuyla tutarlı.
 - **Ayı tarafı:** X'te nitelikli ayı görüşü bulunamadı (ayı araması da boğa paylaşımları döndürdü); en güçlü ayı hâlâ Mizuho 40 $ ve Bleecker Street. Kalabalık tek yönlü boğa (birçok "63% zirveden aşağı, al" paylaşımı) → 08 §1-4.
 - **Sonuç:** RKLB 47 aynen; Neutron kartı değişmedi (yeni takvim bilgisi yok). X arama toplamı 9 + 8 = 17.
+
+
+### 15.12 ek · X taraması (anahtar geldi; 6 arama) + kaçırılan haber
+- **DÜZELTME:** Sabah oturumu 14.12'deki en önemli haberi kaçırdı. Viasat, Equatys takımyıldızı için **160 uydu gövdesini 591 mn $'a** Rocket Lab'a verdi; ~1 mr $ ek opsiyon yalnız Viasat'ın kararında (birincil: Rocket Lab bülteni). Q3 birikmiş siparişinin (3,57 mr $) ~%17'si.
+- **Kısıtlar:** teslim takvimi, marj ve sözleşme türü açıklanmadı. Equatys'e bugüne dek konan nakit 400 mn $; ek 200 mn $ dış yatırımcı şartına bağlı. Bültenin risk bölümü fonlama, onay ve fesih riskini sayıyor. Fırlatma kapsamda görünmüyor.
+- **Etki:** Varsayım 1 (talep) güçlendi; asıl zayıf halkalar (Neutron takvimi, seyrelme) değişmedi → **47 → 50 (zayıf +3)**. Orta (+7) verilmedi: takvim ve müşteri finansmanı belirsiz. Bant ve senaryolar takvim açıklanana kadar aynı.
+- **X ayı görüşleri:** altı aramada nitelikli ayı bulunamadı; en ölçülü değerlendirme hisseyi elinde tutan @SpaceAlphaX11'den (Neutron kaymaları, 8 mr $ satın alma, üstlenilen 1,8 mr $ borç). Olgunluk şartı (3 ayı) hâlâ eksik.
+- **Yeni soru:** teslim takvimi ve birikmişe giriş tarihi (25.02).

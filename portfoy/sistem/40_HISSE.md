@@ -162,7 +162,7 @@ Her başlıkta kendi büyüklük grubundaki yüzdelik de yazılır. Kör ön pua
    - olasılık ve kanıt sağlamlığı
    - aşağı yön kartı özeti, beklenti evresi
    - **ayrışan görüş:** "uzlaşı X'i fiyatlıyor; biz Y diyoruz, çünkü [veri]" ya da "ayrışma yok"
-   - **risk/getiri:** olasılık ağırlıklı yukarı / ayı kaybı. 1,5x'in altında yeni alım ya da artırma önerilmez.
+   - **risk/getiri (tek formül; Ö-30, Enes 15.12):** beklenen yukarı / beklenen kayıp; ikisi de senaryo olasılıklarıyla ağırlıklı (Σ olasılık × yukarı getiri ÷ Σ olasılık × kayıp). 1,5x'in altında yeni alım ya da artırma önerilmez. Ham ayı kaybı (%) yanında ayrıca yazılır.
    - puan kartı toplamı ve portföye katkı
    
    Portföy hisselerinde `04` §4 ile tutarlıdır. Kriterlerin tek kaynağı `04` §4'tür.

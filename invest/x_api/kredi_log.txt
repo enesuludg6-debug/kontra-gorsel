@@ -710,3 +710,27 @@ arastirma claude ~1425 kredi
 2026-12-14T19:22:11.192877+00:00 BAKIYE 1658708
 2026-12-14T19:38:56.989576+00:00 tarama 4 tweet ~75 kredi HIZLI 0.4s
 2026-12-14T19:38:56.989576+00:00 BAKIYE 1658663
+2026-12-15T05:37:45.007437+00:00 portfoy_gunluk_makro_fed ~300 kredi
+2026-12-15T05:37:46.584933+00:00 portfoy_gunluk_makro_enf ~255 kredi
+2026-12-15T05:37:48.363221+00:00 portfoy_gunluk_makro_kredi ~300 kredi
+2026-12-15T05:37:50.122278+00:00 portfoy_gunluk_makro_capex ~285 kredi
+2026-12-15T05:37:51.788027+00:00 portfoy_gunluk_makro_jeo ~300 kredi
+2026-12-15T05:37:53.447516+00:00 portfoy_gunluk_makro_karsit ~285 kredi
+2026-12-15T05:37:54.866886+00:00 portfoy_gunluk_sek_vrt ~240 kredi
+2026-12-15T05:37:56.983068+00:00 portfoy_gunluk_sek_gecikme ~300 kredi
+2026-12-15T05:37:58.293852+00:00 portfoy_gunluk_sek_turbin ~105 kredi
+2026-12-15T05:37:59.896465+00:00 portfoy_gunluk_sek_sogutma ~90 kredi
+2026-12-15T05:38:00.648948+00:00 portfoy_gunluk_sek_boga ~15 kredi
+2026-12-15T05:38:02.225446+00:00 portfoy_gunluk_sek_ayi ~255 kredi
+2026-12-15T05:38:03.663411+00:00 portfoy_gunluk_cohr_ayi ~285 kredi
+2026-12-15T05:38:10.479387+00:00 portfoy_gunluk_cohr_ayi2 ~300 kredi
+2026-12-15T05:38:12.463568+00:00 portfoy_gunluk_cohr_ayi3 ~315 kredi
+2026-12-15T05:38:14.169127+00:00 portfoy_gunluk_rklb_ayi ~300 kredi
+2026-12-15T05:38:15.550726+00:00 portfoy_gunluk_rklb_ayi2 ~225 kredi
+2026-12-15T05:38:19.613714+00:00 portfoy_gunluk_rklb_iridium ~285 kredi
+2026-12-15T05:38:21.177240+00:00 portfoy_gunluk_avgo_garanti ~300 kredi
+2026-12-15T05:38:31.221650+00:00 portfoy_gunluk_tweet ~165 kredi
+2026-12-15T05:38:32.856707+00:00 portfoy_gunluk_rklb_591 ~300 kredi
+2026-12-15T05:38:34.484325+00:00 portfoy_gunluk_rklb_ayi3 ~300 kredi
+2026-12-15T05:38:49.734176+00:00 portfoy_gunluk_tweet ~45 kredi
+2026-12-15T05:38:51.569591+00:00 portfoy_gunluk_avgo72 ~300 kredi

@@ -67,6 +67,7 @@ Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasite
 ## 5. Ajanlar ve kullanım bütçesi
 - Paralel ajan kullanılabilir. Tipik bölüşüm: makro, sektör ve her hisse için birer ajan; en çok 4 ajan.
 - Her ajana ortak kural özeti (`sistem/AJAN_ORTAK.md`), konunun defteri ve rehber bölümü verilir. Ajan defteri kendisi yazar, en çok 600 kelimelik özet döner. Sayıyı kodla hesaplar.
+- **Ortak olay notu (Ö-31, Enes 15.12):** günün ortak olayını (büyük bilanço, veri) ajanlar başlamadan ana oturum birincil belgeden tek sayfa nota döker; ajanlar olayı yeniden okumaz, yalnız kendi konusuna etkisini yazar. Asgari kaynak ve arama sayıları değişmez.
 - Muhakeme kartı, sentez ve karar ana oturumdadır.
 - **Bütçe (Claude kullanımı önceliklidir):**
   - Sıradan gün en çok ~700 bin token.

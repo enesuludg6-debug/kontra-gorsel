@@ -403,3 +403,10 @@ Kör puan, ad ve piyasa değeri çıkarılmış rakam satırlarına verildi. **S
 - **Açık sorular → 4. oturum:** X'te 3 ayı görüşü; Q1 FY27 segment kârı; Barclays birincil dökümü; BofA notunun gerekçesi; Beneish M ve Piotroski F (hâlâ hesaplanmadı).
 
 **DÜZELTME (15.12, bağımsız denetim):** Ciena CFO'sunun "denge 2028'den önce beklenmiyor" sözü genel optik bileşen arzı içindir; örnekleri pompa lazeri ve seramik paketleme, InP adı geçmiyor. LightCounting görüşü Nisan 2026 tarihlidir. InP'ye uyarlama bizim çıkarımımız, bu yüzden InP kıtlığı hükmü **%75 → %70** (ön hükme dönüldü). COHR tezi 55 aynen.
+
+
+### 15.12 ek · X taraması (anahtar geldi; 3 arama)
+- **Ayı 1 (@convequity, 19.11):** lazer kıtlığı dört yönden aşınır (lazer paylaşımı, MicroVCSEL/MicroLED, LiDAR üreticileri, 100 mW CW'de yeni üreticiler). Teyit: marjda henüz görülmüyor (COHR brüt marjı yükseliyor); orta vadeli açık risk.
+- **Ayı 2 (@Schulz_Research, 05.12):** 776 mn $ capex, işletme nakdi −93 mn $; talep tereddüdü hisseyi iki kat vurur. Teyit: rakamlar defterle aynı; nakit kanıtı zaten sayılı.
+- **Karşı kanıt (@statementdog, 24.11):** LandMark 2027 ve 2028'de kapasiteyi 2,5'er kat artırsa da siparişlerin altında kalacağını söylüyor. InP'ye özel, ama X aktarımı; birincilden teyit edilince InP hükmü (%70) gözden geçirilir.
+- Olgunluk: 3 ayıdan 2'si sınandı, 1 eksik. Tez 55 aynen.

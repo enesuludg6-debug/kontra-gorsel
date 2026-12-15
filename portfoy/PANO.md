@@ -1,19 +1,19 @@
-# PANO (OTOMATİK · 15.12.2026 05:02 · kod/pano.py; elle düzenlenmez)
+# PANO (OTOMATİK · 15.12.2026 05:41 · kod/pano.py; elle düzenlenmez)
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
-Makro: Fed 1-2 artışla durur 67 · Kredi stresi neocloud ile sınırlı 52 (izlemede)
+Makro: Fed 1-2 artışla durur 67 · Kredi stresi neocloud + ORCL ile sınırlı (HY <%4) 52 (izlemede)
 Sektör: Optik darboğaz 2027 boyunca sürer 75 · Bağlantı çiplerinde kısıt ve fiyatlama gücü 67 · Güç ve soğutma darboğazı sürer 59 (izlemede) · AI hesaplamada kendi nakdiyle büyüyen kazanır 75 · Sunucu: AI siparişleri gelire döner 54 (izlemede) · Platformlar düşüşte dengeleyici 70
-Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 · VRT 62 (izlemede) · DELL 54 (sarsıldı (işlendi)) · SITM 60 · ALAB 64 (izlemede) · NVT 65 · RKLB 47 (izlemede · eşik altı (K-002))
+Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 · VRT 62 (izlemede) · DELL 54 (sarsıldı (işlendi)) · SITM 60 · ALAB 64 (izlemede) · NVT 65 · RKLB 50 (izlemede · eşikte (K-002))
 
 ## Bekleyen kararlar
 | id | konu | tarih | durum |
 |---|---|---|---|
 | BK-1 | Kalan %40 nakdin kullanımı | 2027-02-11 | bekliyor |
-| BK-2 | RKLB ağırlığı (tez 47, 08 §9 eşik altı) | 2027-02-26 | bekliyor |
+| BK-2 | RKLB ağırlığı (tez 50, eşikte; 15.12 öncesi 47) | 2027-02-26 | bekliyor |
 | BK-3 | COHR ağırlığı (tez 55, finansman riski) | 2027-02-04 | bekliyor |
 
-## Açık bilanço soruları: 38 (P1: 28) · ayrıntı veri/bilanco_sorulari.csv
+## Açık bilanço soruları: 39 (P1: 29) · ayrıntı veri/bilanco_sorulari.csv
 
 ## Tahvil panosu
 | gösterge | son | 5g | eşik | aşıldı |
