@@ -386,3 +386,8 @@ Hedef ağırlıklarla portföy 14.12'de −%0,33; SPY −%1,11, SMH −%2,85 (UW
 - **Tedarikçi mesafesi (@saso_capital 12.12):** AVGO, ANET, SMCI yönetimleri finansmanı belirsiz neocloud'lardan uzak durduğunu söylüyor. Yer değiştirme kartıyla uyumlu: tedarikçi seçici, ama riski taşıyan müşteri sayısı daralıyor.
 - **Tahmin indirimleri (@matthew_sigel 14.12, teyitsiz):** HSBC 2027 hiper ölçekli capex büyümesi %45 → %35; BofA 2028 yarı iletken satış büyümesi %12 → %8. Teyit yarınki makro oturumunda; doğrulanırsa baz senaryoya hafif eksi.
 - **Güç/soğutma:** @499_Group, VRT 2025 yıllık raporuna göre müşterilerin siparişi bazı koşullarda azaltıp erteleyebildiğini hatırlatıyor (VRT-4 ve Ç-5 ile ilgili). @statementdog: Delta sıvı soğutma satışı 9 ayda ~1,9 mr $. Sayısal boğa araması 0 sonuç verdi. Sektör 59 aynen.
+
+
+### 15.12 ek 2 · FRED ve Hazine erişimi açıldı (Enes izin verdi)
+- FRED 11.12: **HY OAS 3,80** (10.12: 3,76; 04.12: 3,55 → 5 işlem gününde +25 bp), CCC 13,80 (1.380 bp, yatay), reel 10y 2,79, VIX 23,25, OVX 40,02. 14.12 değerleri henüz yayımlanmadı.
+- HY eşiğe (%4,0) 20 bp kaldı. 10.12'ye kadarki açılma önceden sayıldı; +4 bp yeni bilgi küçük → kredi tezi 52 aynen. HY >%4,0 olursa makro kartı zorunlu ve tez tanımı (HY <%4) bozulur.

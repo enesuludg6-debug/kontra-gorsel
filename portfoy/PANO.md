@@ -1,4 +1,4 @@
-# PANO (OTOMATİK · 15.12.2026 06:58 · kod/pano.py; elle düzenlenmez)
+# PANO (OTOMATİK · 15.12.2026 07:01 · kod/pano.py; elle düzenlenmez)
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
@@ -27,14 +27,14 @@ Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 ·
 | MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
 | reel10y | 2.8 (2026-12-10) | -10 bp | - | - |
 | CRWV_getiri | 17.91 (2026-11-25) | - | 20.0 | hayır |
-| 2y | 4.72 (2026-12-14) | - | - | - |
-| 10y | 4.86 (2026-12-14) | - | 5.0 | hayır |
-| 2y10y | 14.0 (2026-12-14) | - | - | - |
+| 2y | 4.72 (2026-12-14) | -6 bp | - | - |
+| 10y | 4.86 (2026-12-14) | -6 bp | 5.0 | hayır |
+| 2y10y | 14.0 (2026-12-14) | +0.0 bp | - | - |
 | 2y5y | -2.0 (2026-12-14) | - | - | - |
-| HY_OAS | 3.76 (2026-12-10) | +21 bp | 4.0 | hayır |
-| CCC_OAS | 1381.0 (2026-12-10) | +23.0 bp | 1500 | hayır |
-| MOVE | 104.36 (2026-10-15) | - | 130 | erişilemedi |
-| reel10y | 2.8 (2026-12-10) | -10 bp | - | - |
+| HY_OAS | 3.8 (2026-12-11) | +25 bp | 4.0 | hayır |
+| CCC_OAS | 1380.0 (2026-12-11) | +22.0 bp | 1500 | hayır |
+| MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
+| reel10y | 2.79 (2026-12-11) | -11 bp | - | - |
 | CRWV_getiri | 16.41 (2026-12-14) | - | 20.0 | hayır |
 
 ## Fiyat bandı
