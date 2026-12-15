@@ -8,3 +8,12 @@ pano_tarihi,gosterge,son_tarih,son,onceki_tarih,onceki,degisim_5g,birim,esik,esi
 2026-12-14,MOVE,2026-10-15,104.36,-,-,-,puan,130,hayır,Yahoo ^MOVE önbellek 15.10 (ESKİ; Aralık değeri erişilemedi)
 2026-12-14,reel10y,2026-12-10,2.8,2026-12-04,2.9,-10 bp,%,-,-,FRED csv
 2026-12-14,CRWV_getiri,2026-11-25,17.91,-,-,-,%,20.0,hayır,investinglive 26.11 (2031 %9.75 tahvil 74.2 sent; Aralık değeri yok)
+2026-12-15,2y,2026-12-14,4.72,-,-,-,%,-,-,UW get_yield_curve 14.12
+2026-12-15,10y,2026-12-14,4.86,-,-,-,%,5.0,hayır,UW get_yield_curve 14.12
+2026-12-15,2y10y,2026-12-14,14.0,-,-,-,bp,-,-,türetildi
+2026-12-15,2y5y,2026-12-14,-2.0,-,-,-,bp,-,-,türetildi
+2026-12-15,HY_OAS,2026-12-10,3.76,2026-12-04,3.55,+21 bp,%,4.0,hayır,FRED grafik NLM8 (11.12 yok); 14.12 erişilemedi
+2026-12-15,CCC_OAS,2026-12-10,1381.0,2026-12-04,1358.0,+23.0 bp,bp,1500,hayır,FRED BAMLH0A3HYC seri sayfası; 14.12 erişilemedi
+2026-12-15,MOVE,2026-10-15,104.36,-,-,-,puan,130,erişilemedi,14.12 erişilemedi; son görülen 15.10 (karar için kullanılmaz)
+2026-12-15,reel10y,2026-12-10,2.8,2026-12-04,2.9,-10 bp,%,-,-,FRED DFII10 seri sayfası; 14.12 erişilemedi
+2026-12-15,CRWV_getiri,2026-12-14,16.41,-,-,-,%,20.0,hayır,Bigdata.com tahvil tablosu 14.12 (%9.75 2031 144A US21873SAG30 78.41 sent; Reg S 16.24)

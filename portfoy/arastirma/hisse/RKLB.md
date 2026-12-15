@@ -1,12 +1,29 @@
-# $RKLB defteri · sektör: Uzay · durum: 2/5 oturum · olgun: hayır
+# $RKLB defteri · sektör: Uzay · durum: 3/3 oturum · olgun: hayır (9 şarttan 8'i tam; eksik: X'te sınanmış 3 ayı görüşü)
+
+## TEZ KARTI (15.12.2026, oturum 3; kriterlerin tek kaynağı `04` §4)
+- **Tez, 3 varsayım:** (1) Space Systems ve Electron talebi sürer: satın alma hariç büyüme ≥%30 (taban Q3 +%49), 12 ayda gelire dönecek birikmiş ≥1,18 mr $. (2) Neutron 2027 içinde uçar (taban: "en erken 2027", takvim karnesi 0/9). (3) Iridium'dan sonra hissedar başına değer seyrelmeden büyür: Iridium hariç yıllık ihraç ≤%10 (taban 680,1 mn hisse).
+- **Takip göstergeleri:** aşağıdaki 5 gösterge (`veri/kpi_takip.csv`).
+- **Değerleme bandı (fiyat/satış tabanlı, HBK değil):** pahalı **56,2 $**, ucuz **21,8 $**. Fiyat 56,92 $ (14.12): pahalı eşiğin %1 üstünde. Bant çarpan yargısına çok duyarlı: baz F/S 18x ise pahalı eşik 47 $, 26x ise 65 $.
+- **Senaryolar (Aralık 2027, Iridium kapanmış):** boğa %25 → 105 $ (+%84); baz %45 → 60 $ (+%6); ayı %30 → 23,5 $ (−%59). Beklenen **+%6**.
+- **Risk/getiri:** ağırlıklı yukarı %23,9 / ayı kaybı %58,8 = **0,41x**. Paydayı da olasılıkla ağırlıklandırsak 1,35x. İki tanımda da 1,5x eşiğinin altında: 40 §13 gereği yeni alım ya da artırma önerilmez.
+- **En güçlü boğa:** Stifel 132 $, MS 103 $. Varsayım: Neutron uzun vadeli değerin ana kaynağı. Teyidimiz: 132 $, 2027 satışlarının ~60-65 katı demek, yani zirve çarpanına dönüş; temelle desteklenmiyor. 103 $ bizim boğa senaryomuzla aynı.
+- **En güçlü ayı:** Mizuho 40 $. Varsayım: Neutron kayması ve seyrelme. Teyidimiz: ikisi de gerçekleşti; 40 $ bizim 2028 satışlarımızla ~14x F/S demek, mümkün.
+- **Yanıldım (04 §4):** Neutron 2027'den kayarsa; Iridium hariç hisse 12 ayda >%10 artarsa ya da yeni ATM açılırsa. **Haklıydım (öneri, 04'te RKLB için sayısal kriter yok):** Neutron 31.12.2027'ye kadar yörüngeye ulaşır VE Iridium hariç hisse artışı ≤%5 VE Q4'26-Q3'27'de satın alma hariç büyüme ≥%30.
+- **Olasılık %47, güven %65. Kanıt sağlamlığı:** orta-yüksek (10-K, 10-Q ve dökümler birincil; değerleme çarpanı yargı).
+- **Aşağı yön:** pist Iridium öncesi ~173 ay, sonrası stres 21 ay (Iridium katkısı 0 sayılarak). Ayı değeri 14-24 $.
+- **Beklenti evresi:** 2 (kabul).
+- **Ayrışan görüş:** "Uzlaşı (ortalama hedef 90 $, medyan 95 $) 2028 satışlarına ~34-36x çarpan (bugünkü 25,6x'in üstü) istiyor; biz baz durumda 22x diyoruz, çünkü fiyatın 10 yıl boyunca istediği büyüme %38-48 iken uzlaşının kendi gelir tahmini yılda ~%27."
+- **Puan kartı:** kör 61/110, isimli 60/110 (göreceli güç 2 kat). **Portföye katkı:** nötr-olumsuz (aşağıda).
+- **Ön ölüm (12 ayda yarıya indi, neden?):** (1) Neutron 2028'e kayar ya da ilk uçuş başarısız olur → erken işaret: 25.02'de tarih yok, 1. kademe tankı hâlâ fabrikada. (2) Çarpan rakiplere yakınsar (PL ~9x, FLY ~6,5x) → erken işaret: satın alma hariç büyüme <%30, 12 aylık birikmiş düşer. (3) Seyrelme + borç birlikte: Iridium kapanır, FAVÖK'ü azalır, filo için yeni ATM → erken işaret: Iridium net kaldıraç >4,2x, yeni 424B5. **Ters yön (iki katına çıktı, neden?):** Neutron H1'de başarıyla uçar, ikinci uçuş 2027'de yapılır ve yeni ATM gelmez.
 
 ## ÖZET KARTI (her oturum günceller; önce bu okunur)
 - **Görüş:** Talep tarafı güçlü ve birincil veriyle doğrulanıyor. Q3 2026 geliri 267,8 mn $ (+%72,7). Satın almalar hariç (pro forma) büyüme de güçlü: Q3 +%49, 9 ayda +%47. Birikmiş sipariş 3,57 mr $; 12 ayda gelire dönecek tutar dolar bazında her çeyrek arttı (685 → 1.176 mn $). Hissedar başına değer ise iki yerden aşınıyor: (1) seyrelme son 12 ayda %23, Iridium kapanışında ~%6 daha; (2) gelirin %42'si tek bir ABD kamu müşterisinden geliyor ve bütün sözleşmeler sabit fiyatlı. **Yönetimin söz karnesi ikiye bölünüyor.** Çeyreklik rehberde 9/11 tutuyor. Neutron takviminde 0/9: 2024'ten beri 6 ilk uçuş tarihinin hiçbiri tutmadı. Yönetim artık çeyrek vermiyor, adj FAVÖK hedefi de gevşedi. Neutron'la ilgili her söz indirimli okunmalı. Bilanço riski yok: pist Iridium öncesi ~173 ay, sonrasında baz senaryoda 46 ay, streste 21 ay. Değerleme pahalı: EV/satış son 12 ayda ~38x; ayı senaryosunda hisse başı değer 14-21 $ (fiyat 55,84 $).
-- **Güven %:** 60 (oturum 2; dökümler ve 10-Q birincil kaynaktan okundu, değerleme ve çapraz doğrulama henüz yapılmadı).
+- **Güven %:** 65 (oturum 3; önceki 60, oturum 2: dökümler ve 10-Q birincil kaynaktan okundu, değerleme ve çapraz doğrulama henüz yapılmadı).
 - **Tez olasılığı önerisi:** %47 aynen (0). Olumlu taraf: organik büyüme ve 12 aylık birikmişte dolar artışı. Olumsuz taraf: Neutron söz karnesi 0/9 ve FAVÖK hedefinin kayması. İkisi birbirini dengeliyor. Neutron gecikmesi 13.12'de zaten işlendi, yeniden sayılmadı.
 - **Beklenti evresi (§14-4, yalnız etiket):** Evre 2, kabul (coşkudan dönüş). Gerekçe: al oranı %81 (13/16), zirveden −%63, 2027 HBK konsensüsü 1 yılda 0,16 → 0,03 $.
-- **Açık sorular:** (1) 25.02.2027 bilançosu: Neutron için çeyrek veriliyor mu? Rampaya teslim gerçekleşti mi (Q4 2026 sözü)? (2) 10-K'daki hisse sayısı ve yeni bir 424B5/ATM var mı (K-002)? (3) Iridium için yabancı onaylar ve kapanış tarihi; Iridium'un serbest nakit akışı ve faiz yükü. Pist stres senaryosu Iridium'un net katkısını 0 sayıyor. (4) %42'lik müşteri kim: SDA mı, Space Systems Command mı? 10-K'da adı geçiyor mu? (5) Ters DCF ve senaryolar (oturum 4). (6) Kurum notları ve UW revizyon verisi (oturum 3).
-- **Son güncelleme:** 14.12.2026 (oturum 2)
+- **Oturum 3 hükmü:** iş sağlam, fiyat bunu zaten ödüyor. Baz senaryoda 12 ay getirisi +%6; risk/getiri eşiğin altında. Iridium'un borcu defterde yazılandan yüksek (brüt 2,16 mr $), ama nakit akışı faizini karşılıyor.
+- **Açık sorular:** (1) 25.02.2027: Neutron için çeyrek ve rampaya teslim. (2) 10-K'da hisse sayısı, yeni ATM/424B5. (3) Iridium: hangi yabancı onaylar bekliyor (bulunamadı), FAVÖK düşüşü sürüyor mu. (4) %42'lik müşterinin adı 10-K'da da yok; SDA çıkarımı USAspending'de teyit edilmeli (bu ortamda erişim kapalı). (5) X'te nitelikli ayı görüşü (X okuma anahtarı gelince).
+- **Son güncelleme:** 15.12.2026 (oturum 3)
 
 ### Takip göstergeleri (§7-4; `veri/kpi_takip.csv`)
 1. **Birikmiş sipariş ve 12 ayda gelire dönen payı:** 3,57 mr $ / %32,9. Yanıldım sinyali: iki çeyrek üst üste düşüş ya da pay <%30.
@@ -89,6 +106,32 @@
 63. X @StockMKTNewz: RKLB, 5 yapay zekâ modelinin ortak "sat" listesindeki 8 hisseden biri + yanıtlar · 10.12.2026 · https://x.com/StockMKTNewz/status/2131001589993279989
 64. X @TipRanks/@SpacBobby: Berenberg, RKLB 2027 fırlatma favorisi (Falcon 9 2028'e kadar dolu) · 09.12.2026
 65. X @heeraniparkash, @RealMattMoney, @daveginvesting: Beck ve Spice röportajı (30+ soru, Archimedes henüz nitelendirilmedi) · 21-22.11.2026
+
+**Oturum 3 (15.12.2026)**
+66. UW get_ticker_close_prices RKLB 3M (14.12 kapanış 56,92 $) · 67. UW get_earnings_history · 68. UW get_institutional_ownership (30.09 13F) · 69. UW get_short_data (ödünç ücreti, 14.12) · 70. UW get_analyst_ratings (20.11'den beri yalnız Mizuho)
+71. Rocket Lab FY2025 10-K (442 bin karakterlik PDF kopyasının 0-200 bin ve 260-442 bin aralığı; yoğunlaşma notu dahil) · https://pdf.dfcfw.com/pdf/H2_AN202604071821034321_1.pdf
+72. GlobeNewswire: 102. Electron, 2026'nın 23.'sü · 14.12.2026 · https://www.globenewswire.com/news-release/2026/12/14/3420764/0/en/mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026.html
+73. Orbital Wire: duyurulmamış Electron görevi · https://orbital-wire.com/launch-mission-tracking/rocket-lab-unannounced-electron-mission-confidential-customer/
+74. 6ix: Lockheed HASTE görevi Şubat 2027 · 10.12.2026 · https://6ix.com/news/rocket-lab-to-launch-haste-mission-for-lockheed-martin-demonstration
+75. Iridium Q3 2026 bülteni · https://investingnews.com/iridium-announces-third-quarter-2026-results/
+76. Iridium Q2 2026 bülteni (Aireon finansmanı) · https://investor.iridium.com/2026-07-22-Iridium-Announces-Second-Quarter-2026-Results
+77. Rocket Lab: Iridium tam finanse edildi · https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-fully-funds-iridium-acquisition-including-completion
+78. Nasdaq: Iridium anlaşma bülteni · https://www.nasdaq.com/press-release/rocket-lab-acquire-iridium-historic-deal-creating-fully-vertically-integrated-space-0
+79. SpaceNexus: RKLB SEC dosya listesi (son kayıt 09.11.2026) · https://spacenexus.us/space-stocks/filings?ticker=RKLB
+80. Quartr: Firefly Q3 2026 · https://quartr.com/events/firefly-aerospace-inc-fly-q3-2026_FVwBT4Hp
+81. AST SpaceMobile Q3 2026 bülteni · https://finviz.com/news/419591/ast-spacemobile-provides-business-update-and-third-quarter-2026-results
+82. 24/7 Wall St: ASTS hedefi 45 uydu, 2027 ortası · https://247wallst.com/investing/2026/11/10/ast-spacemobile-wants-45-satellites-in-orbit-by-mid-2027-after-revenue-nearly-tripled/
+83. sec-api.io: SpaceX Q3 2026 · https://sec-api.io/insights/financial-analysis-of-spacex-spcx-q3-2026-earnings
+84. StockAnalysis: SPCX istatistikleri · https://www.stockanalysis.com/stocks/spcx/statistics/
+85. StockAnalysis: RKLB uzlaşı ve hedefler (ort. 90,32, medyan 95, 40-127 $) · https://stockanalysis.com/stocks/rklb/forecast/
+86. Simply Wall St: 21 analist, 2028'e kadar gelir · https://simplywall.st/stocks/us/capital-goods/nasdaq-rklb/rocket-lab/future
+87. Simply Wall St anlatısı: 85 $ senaryolu DCF (29.04.2026) · https://www.simplywall.st/narratives/50lxf6bs-defense-backlog-and-vertical-integration-will-drive-rocket-lab-toward-dollar85-despite-neutron-execution-risk
+88. TIKR: Stifel 132 $ · https://www.tikr.com/ja/blog/stifels-132-target-says-rocket-labs-58-slide-went-too-far
+89. 24/7 Wall St: 100 $'a ne götürür · 11.12.2026 · https://247wallst.com/investing/2026/12/11/rocket-lab-is-down-51-in-six-months-even-as-it-lands-a-new-missile-defense-mission-what-will-it-take-to-get-rklb-stock-back-to-100/
+90. Spaceflight Now: SDA Tranche 3 ihaleleri · https://spaceflightnow.com/2025/12/20/space-development-agency-awards-roughly-3-5-billion-to-4-companies-for-72-missile-tracking-and-warning-satellites/
+91. Rocket Lab HASTE-9 görev sayfası (önemsiz) · https://rocketlabcorp.com/missions/launches/haste-9/
+X: 4 site içi arama; gönderi sayfaları açılmadı (robots), **tam metni okunan gönderi 0**; arama özetleri kanıt sayılmadı.
+Açılamayan (oturum 3): api.usaspending.gov (ağ izni yok), Zacks, Autobound, Advanced Television (Kasım/Ekim notları), Planet bülteni, TIKR Mizuho.
 
 **Erişilemedi:** sec.gov EDGAR (izin isteği zaman aşımına uğradı: browse-edgar ve 10-K htm), investors.rocketlabcorp.com PDF'leri (proxy 403), kurum notlarının tam metni (paralı).
 
@@ -231,8 +274,8 @@ Fiyat 55,84 $ (11.12). Zirve 150,23 $ (27.05.2026) → bugün **−%62,8**; dip 
 | Brüt marj | GAAP %33,6 / non-GAAP %38,4 | n/a | non-GAAP %61 | %23 | faaliyet marjı ~%19 |
 | FCF | son 12 ay −326 | 9A: işletme −315, capex −1.150 | 9A −51 | 9A ~−270 | Q3 capex 19,6 mr $ |
 | Nakit / borç (mr $) | 4,70 / ~0 | 3,2 / 4,1 | 0,79 / 0,46 dönüştürülebilir | 0,53 / 0 (305 mn $ kredi hattı) | 89,9 / ? |
-| Piyasa değeri (mr $) | ~38,0 (680 mn hisse) | 7,2 | 4,1 | 3,4 | 1.192 |
-| EV/satış | son 12 ay ~38x; 2027T ~25x | yıllıklandırılmış Q3 ile ~48x | FY27 ~8,7x | FY26 ~6,5x | yıllıklandırılmış Q3 ile ~19x |
+| Piyasa değeri (mr $) | ~38,0 (680 mn hisse) | 7,2 (yalnız A sınıfı; tüm sınıflar ~9,7) | 4,1 | 3,4 | ~1.890 (düzeltildi 15.12; önceki 1.192 hatalı) |
+| EV/satış | son 12 ay ~38x; 2027T ~25x | yıllıklandırılmış Q3 ile ~48x | FY27 ~8,7x | FY26 ~6,5x | son 12 ay ~61x; yıllıklandırılmış Q3 ile ~32x (düzeltildi 15.12) |
 | Açığa satış (float) | %7,2 | %23,8 | %10,3 | %7,7 | %1,7 |
 | Hisse artışı (4 çeyrek) | %18,3 | %8,3 | %17,5 | %7,9 | n/a |
 | Pist (ay; nakit / son yakım) | ~173 (Iridium sonrası 46, stres 21) | ~20 (3,2 mr $ / 4 çeyrekte 1,9 mr $ yakım; Trefis) | ~46 (9A FCF ile) | ~18 (9A FCF ile; +305 mn $ kredi hattı hariç) | n/a |
@@ -241,9 +284,87 @@ Fiyat 55,84 $ (11.12). Zirve 150,23 $ (27.05.2026) → bugün **−%62,8**; dip 
 | Takvim sözü tutma | Neutron 0/9; rehber 9/11 | uydu takvimi tekrar kaydı (oturum 3'te ölçülecek) | n/a | n/a | n/a |
 
 - **Pro forma Iridium (kaba):** ~723 mn hisse × 55,84 $ = 40,4 mr $; nakit ~1,7 mr $; borç ~1,8 mr $ (Iridium kredisi) → EV ~40,5 mr $. 2027 gelir ~1,34 + ~0,95 = ~2,3 mr $ → EV/S ~18x. Iridium çarpanı düşürüyor ama büyüme oranını da sulandırıyor. Varsayımlar oturum 4'te sınanacak.
-- **Değerleme bandı:** yok (zarar ediyor). Oturum 4'te ters DCF ve senaryolarla kurulacak.
+- **Değerleme bandı:** HBK tabanlı yok (zarar ediyor). 15.12'de F/S tabanlı kuruldu: pahalı 56,2 $, ucuz 21,8 $ (tez kartı).
 - **ASTS'nin çöküşünden (−%82) uzay sepetine ders (14.12):** ASTS'nin düşüşü takvim kaymasının finansman ihtiyacıyla birleştiği yerde geldi: 4 çeyrekte 1,9 mr $ nakit yakımı, borç 0,72 → 4,1 mr $, satışın 3 katını aşan faaliyet zararı. Aynı yıl Iridium iki katına çıktı; yani düşüş sektör çapında değildi. RKLB'de takvim kayması aynı, ama finansman tarafı ters: pist 173 ay, borç ~0, faaliyet zararı satışın ~%30'u. Ders: uzay hissesinde ölçülecek risk takvim kaymasının kendisi değil, **kaymanın pisti 18 ayın altına itip itmediği**. RKLB'de bu risk Iridium sonrası stres senaryosunda (21 ay) belirebilir; tetikleyici, sermaye yoğun Neutron filosu kararı ile yeni ATM'nin birlikte gelmesi.
 - **Göreceli kıyas, ilk izlenim:** RKLB sektörde en güçlü bilançoya ve en dengeli büyüme/nakit profiline sahip. Ama satış çarpanı PL ve FLY'ın 3-5 katı. Primin gerekçesi Neutron ve dikey entegrasyon; Neutron uçana kadar bu prim kanıtlanmamış opsiyon değeri.
+
+### Oturum 3 kıyas tablosu (15.12.2026)
+| | RKLB | FLY | ASTS | PL | SPCX |
+|---|---|---|---|---|---|
+| Büyüme (son çeyrek) | +%73; satın alma hariç +%49 | +%259 (SciTec satın alması dahil; ayrımı bulunamadı) | +%188 (14,7 → 42,3 mn $) | +%32 | +%161; Space segmenti +%6 |
+| Brüt marj (GAAP) | %33,6 | %22,9 | ~%40 (bizim hesap) | non-GAAP %61 | %62,4 |
+| FCF | son 12 ay −326 mn $ | Q3 −85 mn $ | 9A: işletme −315, capex −1.150 mn $ | 9A −51 mn $ | son 12 ay −39,2 mr $ |
+| Hisse artışı (4 çeyrek) | %18,3 (ağırlıklı %23) | %7,9 | %8,3 | %17,5 | %117 (halka arz ve birleşme; anlamsız) |
+| EV/satış | son 12 ay 38,6x; 2027T 25,6x | 2026T ~6,5x | Q3×4 ile ~63x (tüm hisse sınıfları) | FY27 ~8,7x | son 12 ay ~61x; Q3×4 ~32x |
+| Takvim sözü | Neutron 0/9 | Alpha 8. uçuş Q1 2027'ye; Blue Ghost 2 2027 | 45-60 uydu "2026 sonu" → ~45 "2027 ortası"; tutmadı | bulunamadı | Starship yörüngeye çıktı; haftalık uçuş sözü H1 2027 |
+| **Eşdeğer mi?** | — | Kısmen: aynı iş (fırlatma + uzay aracı), ama taban küçük ve büyüme satın almayla şişkin | Hayır: telekom ağı, gelir öncesi, borçlu | Kısmen: uydu verisi, daha yüksek marj, fırlatma yok | Hayır: gelirin %52'si yapay zekâ; yalnız Space segmenti (1,8 mr $, +%6) kıyaslanır |
+- **Okuma:** ölçülebilir en yakın emsal FLY ve PL. RKLB'nin çekirdeğine onların ortalaması (~7,6x) verilirse ~10 mr $ eder. Bugünkü EV 34,0 mr $: yaklaşık **24 mr $ (%70) Neutron, büyüme farkı ve kıtlık primi**. Satın alma hariç %49 büyüme bir primi hak ediyor, ama 3 katını değil.
+- **SPCX'te Falcon fırlatmaları 44 → 35'e düştü** (Q3): CFO'nun "talep Electron'a kayıyor" iddiasıyla uyumlu, ama nedeni Starlink'in Starship'e geçişi de olabilir. Ayırt edici değil.
+
+### Ters değerleme (15.12; `kod/ters_dcf.py`; 10 yıl, uç büyüme %3, marj SBC sonrası FCF)
+Fiyat 56,92 $. Hücreler: fiyatın istediği yıllık gelir büyümesi.
+| İskonto | Iridium öncesi: marj %15 / %20 / %25 / %30 | Iridium sonrası: %15 / %20 / %25 / %30 |
+|---|---|---|
+| %10 | 46 / 42 / 38 / 36 | 37 / 33 / 30 / 27 |
+| %12 | 53 / 48 / 44 / 41 | 43 / 38 / 35 / 33 |
+| %14 | 58 / 53 / 49 / 46 | 48 / 43 / 40 / 37 |
+- Girdiler: önce 680,1 mn hisse, net nakit 4,70 mr $, gelir 881,9 mn $, başlangıç marjı −%46. Sonra 722,6 mn hisse, net borç 0,55 mr $, gelir 1.785 mn $, marj −%9.
+- Yılda %3 seyrelme varsayılırsa her hücre ~4-5 puan artar (Iridium sonrası, %12 ve %20: 38 → 43).
+- **Kıyas:** son 12 ay +%59, satın alma hariç 9 ay +%47. Uzlaşı gelir artışı yılda %26,6; 2028 geliri 1,8 mr $ (21 analist). Fiyat, bugünkü organik hızın **10 yıl** sürmesini ya da Iridium dahil yılda ~%38'i istiyor. Uzlaşının kendi tahmini bunun altında. Şirketin 10-15 yıllık geçmişi yok; yüzdelik yazılamadı. Artımlı ROIC negatif olduğu için yeniden yatırım tutarlılık testi uygulanamadı.
+
+### Senaryolar ve bant (15.12; `kod/rklb_degerleme.py`)
+| | Olasılık | RKLB 2028 geliri | F/S | Iridium FAVÖK × çarpan | Net borç | Ek seyrelme | Hedef | Getiri |
+|---|---|---|---|---|---|---|---|---|
+| Boğa: Neutron 2027'de 2 uçuş | %25 | 2,2 mr $ | 32x | 0,52 × 14 | 0,4 | %2 | 105 $ | +%84 |
+| Baz: H2 2027 uçuş, uzlaşı geliri | %45 | 1,8 mr $ | 22x | 0,50 × 12 | 0,6 | %3 | 60 $ | +%6 |
+| Ayı: 2028'e kayma ya da başarısızlık | %30 | 1,5 mr $ | 10x | 0,48 × 9 | 1,0 | %8 | 23,5 $ | −%59 |
+- Baz çarpan 22x: bugünkü 25,6x'in bir yılda ~%14 daralması. Bu bir yargı; sonucu en çok bu belirliyor (baz hedef 18x'te 51 $, 26x'te 70 $).
+- Önceki oturumdaki ayı aralığı 14-21 $ 2027 satışlarına göreydi; 23,5 $ 2028 satışlarına göre, çelişmiyor.
+
+### Açık soruların cevapları (oturum 3)
+1. **%42'lik müşteri:** 10-K adı vermiyor, yalnız "Government Customer" diyor: 2025 %28, 2024 %11, 2023 <%10. MDA (2024 %23), Northrop (2023 %13) ve Lockheed ayrı satırda; yani bu müşteri şirketle **doğrudan** sözleşme yapan bir devlet kurumu. Doğrudan SDA sözleşmeleri: Tranche 2 515 mn $, Tranche 3 805 mn $ (sabit fiyatlı OTA; şirket 816 diyor, fark 10,45 mn $ opsiyon). Payın artış zamanı bununla örtüşüyor. SDA olma olasılığı tahminim ~%80; USAspending'e bu ortamdan erişilemedi, **doğrulanmadı**. İlk 5 müşteri 2025 gelirinin ~%49'u.
+2. **Iridium nakit akışı ve faizi:** brüt borç 2.159,5 mn $, net 2.061,6 mn $, net kaldıraç 4,2x (Haziran sonunda 3,3x; Aireon alımı). **Defterdeki ~1,8 mr $ yalnız vadeli krediydi.** Ek: 183,4 mn $ satıcı kredisi (kapanıştan 1 yıl sonra vadeli, faizsiz), 154,7 mn $ Aireon kredisi (Ekim 2028). Q3 net faiz 26,8 mn $ (yıllık ~107). FAVÖK 135,6 mn $ (−%1), 9 ayda 371,1 (−%2): gelir %8 artarken FAVÖK azalıyor.
+   - Kaba nakit hesabımız: FAVÖK ~491 − capex ~106 − faiz ~107 = **~278 mn $/yıl** (nakit vergi, işletme sermayesi ve SBC hariç). Bu, RKLB'nin son 12 aydaki 326 mn $ yakımının ~%85'ini karşılar. Stres pistindeki "Iridium katkısı 0" varsayımı ihtiyatlıymış.
+3. **Yabancı onaylar:** şirket yalnız "kalan düzenleyici onaylar" diyor; ülke listesi bulunamadı.
+4. **Revizyon:** 2026 HBK 90 günde −0,268 → −0,308 (kötüleşti). 2027 HBK −0,074 → −0,068, 30 gün önce −0,091 (son ayda iyileşti; 6 yukarı, 5 aşağı). Kaynak Alpha Vantage (12.12, `veri/revizyon.csv`); UW'de revizyon verisi çekilmedi. Mizuho'nun 2028 HBK iddiası teyit edilemedi.
+5. **Bilanço tepkisi:** son 8 çeyrekte HBK 3 aşım, 1 eşit, 4 kaçırma. Ertesi gün fiyatı yalnız son 5'i için var (veri 02.10.2025'te başlıyor): −%1,3, −%4,9, +%34,2, %0,0, +%6,5. HBK sürprizi yönü açıklamıyor: en büyük aşımda −%1,3, %50 kaçırmada +%6,5. Fiyatı sipariş ve Neutron haberi sürüyor.
+6. **Kurumsal sahiplik (30.09):** BlackRock 40,9 mn (+0,35), iki Vanguard birimi 55,0 mn, Invesco 17,6, State Street 16,1. Aktif taraf: JPMorgan 13,8 → 7,6 mn (−%45), Baillie Gifford 10,5 mn (yılın başında 17,9), Capital World 7,1 (16,2'den). Artış endeks fonlarından, azalış aktif yöneticilerden.
+7. **Açığa satış:** ödünç ücreti yıllık %0,28, en az 10 mn hisse ödünç verilebilir (14.12). Açığa satış float'un %7,2'si. Ödünç bol ve ucuz: sıkışma yakıtı yok, yeni yoğun short talebi de yok.
+8. **SEC bayrakları:** okunan dosya listesinde 01.10'dan sonra yalnız 14.10 8-K (7.01, 8.01) ve 09.11 8-K/10-Q var; 4.01, 4.02, 5.02, NT 10-Q ve 424B5 görülmedi. Liste 09.11'de bitiyor; sonrası web aramasında da çıkmadı, ama EDGAR'dan teyit edilemedi.
+
+### Son haberler (14-15.12)
+- **102. Electron, 14.12 (NZ 15.12 01:34):** "Insight In Shining Armor", gizli müşteri, 2026'nın 23. fırlatması, yıl içinde %100 başarı. BlackSky olduğu tahmin, doğrulanmadı. Hüküm: sağlam, teze etkisi 0 (Electron sözü zaten sayıldı).
+- **Düzeltme:** "14.12 HASTE fırlatması" notu doğrulanamadı. Lockheed HASTE görevi **Şubat 2027**; 14.12'de uçan Electron'du.
+
+### Sınanan görüşler (oturum 3)
+**Boğa:** (1) Stifel 132 $: zirve çarpanı gerekiyor; **katılmıyorum**. (2) Simply Wall St anlatısı 85 $: 2029'da 2,4 mr $ gelir ve 22x F/S, 620 mn hisse; bugün zaten 680 mn hisse var, aynı değer 723 mn hisseye bölününce ~73 $; **kısmen**. (3) 24/7 Wall St 100 $: gereken +%77, katalizör Neutron; bizim boğa senaryomuz (%25); **belirsiz**.
+**Ayı:** (1) Mizuho 40 $: baz gelirimizle ~14x F/S; **mümkün**. (2) Seeking Alpha 18,24 $: yalnız sert ayıda; **uç senaryo**. (3) "Iridium sonrası nakit değil borç": doğru ve borç sanılandan 0,38 mr $ büyük, ama Iridium kendi faizini rahat ödüyor; **kısmen**.
+**Kurum:** Stifel (132 $, 10.11; yeni), MS (103 $), Mizuho (40 $). Notların tam metni paralı; hepsi ikinci elden.
+
+### Puan kartı (15.12; `veri/hisse_puan.csv`)
+| Başlık | Kör | İsimli | Gerekçe |
+|---|---|---|---|
+| Rekabet avantajı | 6 | 7 | 2026'da 23/23 fırlatma başarısı; fiyat artırabiliyor |
+| Büyüme kalitesi | 8 | 8 | satın alma hariç +%49 |
+| Marj yapısı | 4 | 4 | GAAP brüt marj üç çeyrektir düşüyor |
+| Nakde dönüşüm | 3 | 3 | son 12 ay FCF marjı −%37 |
+| Bilanço/borç | 8 | 7 | Iridium sonrası net borca dönüş |
+| Yönetim | 4 | 4 | rehber 9/11, Neutron 0/9, seyrelme |
+| Değerleme | 3 | 2 | bant üstünde, risk/getiri <1,5x |
+| Tetikleyiciler | 6 | 6 | 25.02 bilançosu, Neutron, Iridium kapanışı |
+| Risk | 3 | 3 | tek müşteri %42, beta >3 |
+| Göreceli güç (2 kat) | 8 | 8 | grup içi skor 81 |
+| **Toplam /110** | **61** | **60** | fark 1; 100'lükte 55 |
+Sınır: puanı veren ajan defteri okumuştu, kör ön puan tam kör değil. Büyüklük grubu orta (5-50 mr $); grupta puanlanan hisse azlığı nedeniyle yüzdelik yazılmadı.
+
+### Portföye katkı (15.12; yatırılan kısım %100 sayılarak, 05.02-11.12, n=214 gün)
+| | Beta | Yükseliş/β | Düşüş/β | En derin düşüş | Dönem |
+|---|---|---|---|---|---|
+| RKLB %10 | 2,63 | 1,30 | 1,02 | −%40,2 | +%31,9 |
+| RKLB %5 (fark AMZN ve CIEN'de) | 2,56 | 1,29 | 1,00 | −%38,8 | +%32,8 |
+| RKLB %0 | 2,55 | 1,29 | 0,97 | −%37,5 | +%35,5 |
+- Beta ≥2 şartı üç durumda da tutuyor; RKLB betayı sağlamak için gerekli değil. %10 ile %5 arasındaki fark küçük (en derin düşüşte 1,4 puan). Kalan portföyle günlük korelasyon 0,60: çeşitlendirme var ama düşüşte yardımcı olmadı.
+- `kod/evalp.py` çalışmadı (girdi klasörü /home/claude/data bu ortamda yok); aynı ana ölçüler `kod/rklb_degerleme.py`'de `veri/closes.csv` ile hesaplandı. Beta tanımı farklı (tek pencere), 04'teki 2,72 ile birebir kıyaslanmaz.
 
 ## Oturumlar
 - **13.12.2026 · Oturum 1: iş modeli, son 8 çeyrek, bilanço, seyrelme, kazanç kalitesi, ilk kıyas ve değerleme anlık görüntüsü · 25 kaynak + 9 X paylaşımı/yanıt dizisi + önbellek (toplam 35) · 9 X araması** (Neutron ve yönetim, ayı/seyrelme, açığa satıcı, bilanço/görüşme, rakip kıyası, opsiyon ×2 (ikisi de zayıf sonuç verdi; konumlanma UW verisiyle tamamlandı), boğa, haber) · kurum: 16 notun hedef fiyatı UW'den, 07 §A'dan 7 kurum (MS, Citi, BofA, Barclays, GS (Ocak, eski), Wells Fargo, Mizuho), ayrıca Yorkville Ives; notların tam metni paralı.
@@ -273,8 +394,14 @@ Fiyat 55,84 $ (11.12). Zirve 150,23 $ (27.05.2026) → bugün **−%62,8**; dip 
     - Iridium'un serbest nakit akışı ve faiz yükü (pist stres varsayımı).
     - ASTS'de takvim söz karnesi (kıyas için).
 
+- **15.12.2026 · Oturum 3: kıyas, değerleme, hüküm · 26 yeni kaynak (5 UW, 21 web) · X: 4 arama, tam metin 0 · kurum: Stifel yeni, MS ve Mizuho yeniden sınandı.**
+  - **Yeni öğrendiklerim:** (1) fiyat 10 yıl boyunca yılda %38-48 büyüme istiyor, uzlaşı %27; baz getiri +%6, risk/getiri 0,41x. (2) Iridium'un brüt borcu 2,16 mr $ ve kaldıracı 4,2x; ama FAVÖK − capex − faiz ~278 mn $/yıl. (3) %42'lik müşteri 10-K'da adsız ama doğrudan devlet müşterisi; SDA ~%80.
+  - **Önceki görüşle fark:** değerleme artık ölçülü; pahalı eşiği fiyatla aynı yerde. İki defter hatası düzeltildi (SPCX piyasa değeri, Iridium borcu).
+  - **Görüşüm şimdi:** tez olasılığı **%47 aynen (0)**. Değerleme tezin doğru olup olmadığını değil ne kazandırdığını söyler; seyrelme, Neutron ve yoğunlaşma daha önce sayıldı. Iridium borcu (olumsuz) ile nakit katkısı (olumlu) dengeleniyor.
+  - **Olgunluk:** sağlanan: 3 oturum · 40+ kaynak (91) · 4+ çeyrek ve 4 döküm · 3+ kurum (ikinci elden) · 2+ rakip · bant · tez kartı · muhakeme kartları (14.12 ve 15.12). **Eksik: X'te sınanmış 3 ayı görüşü** (ayı tarafı yalnız yazı sitelerinden). 4. tamamlama oturumu yalnız bunu ve USAspending teyidini kapsamalı.
+
 ## Tez, "yanıldım" kriterleri, olasılık (olgunlaşınca)
-(Oturum 5'te yazılacak. Taslak yanıldım kriterleri: Neutron 31.12.2027'ye kadar uçmazsa; Iridium dışında yıllık %10'u aşan yeni ihraç; non-GAAP brüt marj iki çeyrek üst üste %37'nin altında; birikmiş siparişin iki çeyrek üst üste düşmesi.)
+(Tez kartı defterin başında, 15.12. Önceki taslak, kayıt için. Taslak yanıldım kriterleri: Neutron 31.12.2027'ye kadar uçmazsa; Iridium dışında yıllık %10'u aşan yeni ihraç; non-GAAP brüt marj iki çeyrek üst üste %37'nin altında; birikmiş siparişin iki çeyrek üst üste düşmesi.)
 
 
 ### 13.12 ek · X taraması twitterapi.io ile (8 arama, son 72 saat, ~2.025 kredi) + UW fiyat teyidi

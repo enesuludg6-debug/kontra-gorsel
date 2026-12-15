@@ -1,7 +1,7 @@
 {
  "not": "12_gunluk_arastirma.md §4. Sıralama ilk oturumda makro uyum puanıyla yeniden kurulur.",
- "son_oturum": "2026-12-14",
- "oturum_sayisi": 2,
+ "son_oturum": "2026-12-15",
+ "oturum_sayisi": 3,
  "makro_uyum": {
   "tarih": "2026-12-13",
   "olcut": "faiz duyarlılığı, capex bağımlılığı, finansman ihtiyacı, fiyatlama gücü, değerleme, kalabalık; makro: Fed Ocak+Mart artış sonra bekleme, kredi nakit akışına göre ayrışıyor, 2027 hiper ölçekli capex 1,1-1,4 tn $",
@@ -32,71 +32,75 @@
   "Uzay"
  ],
  "hisse_kuyrugu": [
-  "COHR",
-  "RKLB",
+  "AVGO",
   "DELL",
   "AMZN",
-  "AVGO",
   "CIEN",
   "VRT",
   "SITM",
   "ALAB",
-  "NVT"
+  "NVT",
+  "COHR",
+  "RKLB"
  ],
  "durum": {
   "Elektrik, enerji, soğutma": {
    "tur": "sektor",
-   "oturum": 2,
-   "sonraki": "3: kurum/banka görüşleri + X boğa/ayı",
+   "oturum": 3,
+   "sonraki": "4: finansal kıyas (VRT avans/stok bileşimi, ETN amortisman hariç F/K, GEV 2027 EPS)",
    "defter": "arastirma/sektor/elektrik_enerji_sogutma.md",
-   "kaynak_toplam": 66,
+   "kaynak_toplam": 89,
    "x_arama_toplam": 18,
-   "kurum_toplam": 16,
+   "kurum_toplam": 26,
    "olgun": false,
    "gorus_guven": 59
   },
   "COHR": {
    "tur": "hisse",
-   "oturum": 2,
-   "sonraki": "3/3: kıyas, değerleme ve hüküm (ters değerleme ızgarası, tez kartı, risk/getiri); şart eksikse 4. oturum",
+   "oturum": 3,
+   "sonraki": "Kısa tamamlama: X'te 3 ayı görüşü (X anahtarı gelince); sonra bakım",
    "defter": "arastirma/hisse/COHR.md",
-   "kaynak_toplam": 50,
+   "kaynak_toplam": 72,
    "x_arama_toplam": 26,
    "kurum_toplam": 18,
    "olgun": false,
    "tez_sagligi": "izlemede",
-   "son_tam_analiz": null,
-   "son_kontrol": "2026-12-14",
-   "bekleyen": "tam (1/5 sürüyor)",
+   "son_tam_analiz": "2026-12-15",
+   "son_kontrol": "2026-12-15",
+   "bekleyen": "yok",
    "beklenti_evresi": "2 (kabul)",
    "pist_ay": "10,5 (Q1 FY27 hızı) / 19,9 (4Ç ort.)"
   },
   "RKLB": {
    "tur": "hisse",
-   "oturum": 2,
-   "sonraki": "3/3: kıyas, değerleme ve hüküm (ters değerleme ızgarası, tez kartı, risk/getiri); şart eksikse 4. oturum",
+   "oturum": 3,
+   "sonraki": "Kısa tamamlama: X'te 3 ayı görüşü (X anahtarı gelince); sonra bakım",
    "defter": "arastirma/hisse/RKLB.md",
-   "kaynak_toplam": 65,
+   "kaynak_toplam": 91,
    "x_arama_toplam": 25,
    "kurum_toplam": 10,
    "olgun": false,
    "tez_sagligi": "izlemede",
-   "son_tam_analiz": null,
-   "son_kontrol": "2026-12-14",
-   "bekleyen": "tam (1/5 sürüyor)",
+   "son_tam_analiz": "2026-12-15",
+   "son_kontrol": "2026-12-15",
+   "bekleyen": "yok",
    "beklenti_evresi": "2 (kabul)",
    "pist_ay": "173 (Iridium öncesi) / 46 baz, 21 stres (sonrası)",
    "neutron_soz_karnesi": "0/9"
   },
   "makro": {
-   "oturum": 2,
-   "kaynak": 90,
+   "oturum": 3,
+   "kaynak": 130,
    "x_arama": 21,
    "kurum": 14
   },
   "AVGO": {
    "enes_paylasimi": "14.12 yorum: hiper ölçekli/lab'ların çipi içeri alması (pay/marj riski) → AVGO 1. oturumda muhakeme kartı · 14.12 BofA notu: düşük marjlı özel çip, satıcı finansmanı, FY28 harcama riski; FY27 AI hedefi 115→125 mr $ (9.12 bilanço) dosyalara işlenecek; iki müşteride kalıntı değer garantisi iddiası 10-K'dan doğrulanacak",
-   "oncelik": "AVGO bilanço sonrası ilk oturum: 'AI gelir hedefi 125 mr $ / marj seyreltmesi / garantiler' çelişki kartı"
+   "oncelik": "AVGO bilanço sonrası ilk oturum: 'AI gelir hedefi 125 mr $ / marj seyreltmesi / garantiler' çelişki kartı",
+   "oturum": 0,
+   "tez_sagligi": "sağlam",
+   "son_kontrol": "2026-12-15",
+   "sonraki": "1/3 (16.12, öne alındı): kalıntı değer garantisi ~50 mr $, marj ~%71 rehberi, müşterilerin çipi içeri alması"
   }
  },
  "izinli_liste": "yok (veri/izinli_hisseler.json yok; mevcut evren geçerli)",

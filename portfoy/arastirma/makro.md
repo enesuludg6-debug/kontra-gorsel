@@ -1,11 +1,11 @@
 # Makro defteri (birikimli; 12_gunluk_arastirma.md)
 
 ## ÖZET KARTI (her oturum günceller; önce bu okunur)
-- **Tahvil panosu (11.12 kapanış; `kod/tahvil_panosu.py` → `veri/tahvil_panosu.csv`):** 2y 4,74 (5g −12 bp) · 10y 4,88 (−19 bp; 4.12'de 5,07 ile eşik üstündeydi) · 2y/10y +14 bp · 2y/5y −1 bp (ters) · HY 3,76 (10.12; +21 bp) · CCC 1.381 bp (+23 bp) · MOVE erişilemedi (son 104, 15.10) · reel 10y 2,80 (−10 bp) · CRWV 2031 ~%17,9 (25.11, Aralık verisi yok). **Eşik aşımı yok.**
-- **Görüş (14.12):** Fed 2 artış daha yapıp (Ocak + Mart, %4,50-4,75) bekleme yoluna en yakın; 3. artış kuyruk. Cuma uzun uç Fed'e itiraz etti: 10y 5,07'den 4,88'e, 2y/5y ters döndü, Brent ~83 $; tahvil piyasası "tepe faiz ve büyüme yavaşlaması" fiyatlıyor, kurumlar da ikiye ayrıldı (HSBC/Citi/Yardeni ≤1 artış; PGIM %5,00; BII 10y >%5 kalır). Kredide ceza borçlu halkada (CRWV, IREN, DELL'in bölgesel bulut müşterileri) yoğunlaşıyor, ekipman/çip tarafı toparlanıyor; ama HY 5 günde +21 bp ve CCC 1.381 ile genel stres de sürüyor. İlk test bu akşam ORCL (bilanço günü ima ~±%10,5), sonra 15.12 ÜFE.
-- **Güven %:** Fed 1-2 artışla durur **67** (değişmedi) · Kredi stresi neocloud'la sınırlı **52** (değişmedi) · Senaryo önerisi baz 46 / boğa 19 / ayı 31 / kuyruk 4 (değişmedi)
-- **Açık sorular:** (1) ORCL 14.12 sonuçları: RPO, 12 aylık pay, capex ve serbest nakit, bilanço dışı kiralama; 09 #12 (≥90 mr $ FY27 gelir tabanı) 15.12'de işlenecek. (2) 15.12 ÜFE (beklenti manşet −%0,2, çekirdek +%0,2) + Bowman Senato ifadesi; 16.12 perakende (0,0) ve PMI. (3) 23.12 Kasım çekirdek PCE ≥0,25 / ≤0,21. (4) HY OAS 11.12 ve 14.12 değerleri; MOVE için erişilebilir kaynak; CRWV tahvil fiyatı Aralık. (5) Trump-Xi (15.12 yemek) sonucu: ateşkes uzatma süresi; NDAA çip kısıtları (AI Overwatch / Chip Security / Match) oylaması. (6) Cook duruşması (14.12, Cook katılmıyor) sonrası görevden alma girişimi var mı? (7) 17.12 ECB (%2,75) / BoE, 18.12 BoJ (%1,5): yen 160-162, müdahale riski. (8) DrJStrategy'nin "SF Fed talep kaynaklı çekirdek PCE %1,27" iddiası birincilden teyit.
-- **Son güncelleme:** 14.12.2026 · oturum 2
+- **Tahvil panosu (14.12 kapanış):** 2y 4,72 · 5y 4,70 · 10y 4,86 · 30y 5,24 (11.12'ye göre −2/−3/−2/−2 bp) · 2y/10y +14 bp · 2y/5y −2 bp (ters) · CRWV 2031 %16,2-16,4 (25.11'de %17,9) · HY 3,76, CCC 1.381, reel 10y 2,80 **hepsi 10.12 değeri, 14.12 erişilemedi** · MOVE erişilemedi · VIX 24,2-24,6 · SPY 1a/3a IV 20,9/20,8 (düz). **Görülebilen göstergelerde eşik aşımı yok; HY/CCC/MOVE için 14.12 söylenemez.**
+- **Görüş (15.12):** Fed yolu aynı: Ocak + Mart, sonra %4,50-4,75'te bekleme; Ocak fiyatlaması bir haftada %65'ten %80'e çıktı (FedWatch). ORCL "para bitti" korkusunu azalttı (CDS −20 bp → 375,8) ama notu yatırım yapılabilir olan bir şirketin 5-10 yıllık tahvili hâlâ 336-386 bp primle, yani ortalama çöp tahvil düzeyinde. Kredi stresi yayılmıyor, ama artık yalnız neocloud'da da değil. Sıradaki test bugün 16:30 ÜFE.
+- **Güven %:** Fed 1-2 artışla durur **67** (öneri: değişmedi) · Kredi stresi neocloud'la sınırlı **52** (öneri: değişmedi, tanım netleşmeli) · Senaryo baz 46 / boğa 19 / ayı 31 / kuyruk 4 (değişmedi)
+- **Açık sorular:** (1) 15.12 ÜFE sonucu: eşik tablosu 15.12 girişinde; **portföy yönetimi ÜFE'si artık PCE'ye doğrudan girmiyor**. (2) Bowman (15:00 ve 18:00 TSİ). (3) HY/CCC 11-14.12 ve MOVE: erişilebilir kaynak yok. (4) ORCL: 2Y FY27 capex 31-36 mr $'a iniyor mu (1Y 59,3); CDS 350 altı mı 400 üstü mü; refinansman takvimi. (5) Temsilciler Meclisi NDAA usul oylaması 15.12 (çip kısıtları). (6) Trump-Xi yemeği 15.12 gecesi; ateşkes 10.01'de bitiyor. (7) Cook: komitenin Trump'a tavsiyesi. (8) 16.12 perakende/PMI, TeraWulf çöp tahvil fiyatlaması; 17.12 ECB/BoE; 18.12 BoJ; 23.12 PCE. (9) SF Fed talep kaynaklı çekirdek PCE %1,27 iddiası hâlâ teyitsiz.
+- **Son güncelleme:** 15.12.2026 · oturum 3
 
 Başlangıç: 01_asama1_makro.md (11.12.2026) ve DURUM.md. Fed artırım döngüsünde (09.12 25 bp, %4,00-4,25); senaryolar baz %48 · boğa %19 · ayı %33 (12.12 itibarıyla 46/19/35).
 
@@ -77,6 +77,13 @@ Başlangıç: 01_asama1_makro.md (11.12.2026) ve DURUM.md. Fed artırım döngü
 - X (twitterapi, 8 arama + 4 tam metin + 2 yanıt): @DrJStrategy (karşıt Fed) 2131502917815284177 · @HabeshaTechBro (RMP + 2y/5y) 2131887102883209281 · @GlobalMktObserv (CCC 1.139) 2131449567216300340 · @DeItaone (Yardeni kapitülasyon) 2131362145203847465 · @Moelis_Capital (yığın ayrışması) · @pequityresearch (JPM AVGO-xAI, ikinci görülüş) · @Kalshi_Finance (MS RKLB Neutron) · @wallstreetbets (DELL −16 mr $) · @Polymarket (ORCL beat %66) · @KobeissiLetter/@DustyBC (haftalık takvim) · @GuntherEagleman/@bennyjohnson (Xi Miami'de)
 - Açıldı ama eski/ilgisiz, sayılmadı: thenextweb (Haziran 2026), BGov MOVE (Eylül), convextrade MOVE (Ocak-Nisan), Yahoo ^MOVE (15.10 önbellek), investing MOVE (30.09), ING FX Daily (Aralık 2025), stockmarketwatch (30.11). Erişilemedi: FRED BAMLH0A0HYM2 seri sayfası ve tüm FRED/Hazine CSV (proxy 403), Treasury TextView (izin zaman aşımı), fourweekmba CRWV.
 - Açıldı ama yanlış yıl/ilgisiz olduğu için sayılmadı: bondbuyer Goolsbee/Schmid (2025), inkl "Nasdaq leads" (2025), Yahoo/AP oil (2025), StreetInsider "Oil posts weekly loss" (2025), Börse Express RKLB (01.2026), @AhmedShaaban3m (04.2026)
+**15.12 oturum 3 eklemeleri** (T = belgenin tamamı/sayfa çıkarımı, P = yalnız ilgili paragraf okundu)
+- Birincil/veri: T Oracle 8-K Ex. 99.1 (14.12) https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm · P Oracle 2Ç görüşme dökümü (CFO bölümü) https://app.bigdata.com/documents/9B0B514F766EB37A020D7B24DB8930BF · T BLS ÜFE sayfası (Ekim) https://www.bls.gov/ppi/ · UW getiri eğrisi 14.12 · UW SPY IV vade yapısı, HYG/SPY kapanış, takvim · Bigdata.com CRWV ve ORCL tahvil tabloları (14.12 fiyatlı)
+- Tahmin piyasası: Kalshi (EconoTimes 13.12 ve 14.12) https://app.bigdata.com/documents/D30EE561B671D98CB5D5F76EEB3A3EEA
+- Kurum: T Deutsche Bank (14.12) https://app.bigdata.com/documents/BE564F0825EF38D0DA5D426B1AB99CC7 · T Morgan Stanley/Wilson ses dökümü (14.12) https://app.bigdata.com/documents/546C7C893F204B2B4BEF12AFA5927DCC · T Continuum ÜFE önizleme (23.11, 14.12'de güncel) https://continuumeconomics.com/a/50beb291/preview-due-december-15-us-november-ppi-energy-to-correct-lower-with-moderate-core-rates · P Goldman PCE izlemesi (10.12, ikinci el) https://app.bigdata.com/documents/68EC1B91706FA92A2209D5657FEC82C9 · P Société Générale/Kabra (14.12, ikinci el) https://app.bigdata.com/documents/76D61885AF6918A503109F875DAC85B8 · P TD/Mikkelsen + Apollo/Slok (11.12, ikinci el) https://app.bigdata.com/documents/A3542C6771A1CF273C206E0ED80C22A3 · P Morgan Stanley faiz + ING (WSJ/Yahoo 14.12) https://app.bigdata.com/documents/0DDFA3C2A96B6D81782A146089478D2F · P Moody's podcast, PCE yöntem değişikliği (11.09) https://app.bigdata.com/documents/44F65FAF6F22865D56D1D3F01D14939C
+- Basın: T TIKR ORCL CDS (09.12, 11.12) · T CBS Cook (14.12) · T Axios Cook (14.12) · P CNBC Musalem https://app.bigdata.com/documents/E7599C1667EE87C17B1A84AC0566F464 · P MT Newswires kapanış https://app.bigdata.com/documents/43CBF6DCA60D37526DA931B1A98BEC51 · P Anadolu kapanış · P BigGo kapanış · P Reuters/StreetInsider ORCL RPO https://app.bigdata.com/documents/6D0D1EC6BCCCF732E89CAB29E3529AB6 · P Nasdaq ORCL görüşme özeti https://app.bigdata.com/documents/5C6B3228921C4F490C38DC5337549B2F · P Morningstar ORCL RPO beklentisi · P Yahoo ORCL FCF beklentisi · P UDN ORCL CDS sonrası (ICE) https://app.bigdata.com/documents/B2EDBDDB3F1D3DED0E63F8B56EA40453 · P Reuters/Fidelity CRWV %15,7 https://app.bigdata.com/documents/86F849D641DBBD417B21188D7F8757B1 · P Yahoo/TIKR CRWV 4,3 mr $ kredi https://app.bigdata.com/documents/F0729BEAAA871747D49F9049F1A57F9A · P CNN kredi primleri (11.12) · P Financial Express/Reuters kredi (13.12) https://app.bigdata.com/documents/55DED42290F6A713173B3BC178811021 · P Yonhap TeraWulf/Anthropic (15.12) https://app.bigdata.com/documents/E75FFD9B819BCA2163FC847C59BE0F53 · P Asia Economy HY 3,72 · P Reuters G20 (https://app.bigdata.com/documents/6DE9E059289294599CB39A5B6BAE7683) · P Morningstar çip satışı/NDAA https://app.bigdata.com/documents/48FCB1F2116D07C044331EA68F268BBB · P AOL/The Hill NDAA kural oylaması https://app.bigdata.com/documents/D4B68E7C26DC8A34B24218B985A3ECA2 · P Epoch NDAA içeriği · P StockTitan ÜFE→PCE kalemleri (13.11) https://app.bigdata.com/documents/0F19529F4F991DF09882F7305C33987E · P CryptoWire/BEA yöntem (04.09)
+- X: 6 site aramasında 60 sonuç başlığı görüldü, hepsi kırpık; iki gönderi açılmaya çalışıldı, x.com robots kuralı reddetti. **Tam okunan gönderi 0; hiçbiri kaynak ya da kanıt sayılmadı.**
+- Erişilemedi/sayılmadı: FRED BAMLH0A0HYM2 sayfası (izin zaman aşımı), aa.com.tr (robots), wsbtv (Eylül), CME econoday (Ocak 2026), bgov Cook (yalnız duruşma öncesi; dünkü kaynak).
 
 ## Günlük girişler
 
@@ -258,3 +265,117 @@ Sabah X Apify/Google üzerinden okunmuştu; bu tur doğrudan X araması (en çok
 5. Cook duruşmasının sonucu (görevden alma girişimi?).
 6. @DrJStrategy'nin "SF Fed talep kaynaklı çekirdek PCE %1,27" iddiası: SF Fed arz/talep ayrıştırması birincil.
 7. JPMAM 2027 capex konsensüsü (~%44) birincil teyit (dünden devam).
+
+### 15.12.2026 · oturum 3 · Salı (son 24 saat) · ORCL kredi okuması, ÜFE öncesi eşikler, Ocak fiyatlaması
+**Sayılar:** Okunan kaynak 40: 9'u tam/sayfa çıkarımı, 3'ü veri tablosu, 28'i yalnız ilgili paragraf (birincil-veri 6, tahmin piyasası 1, kurum 8, basın 25). Tür 4 (birincil-veri, tahmin piyasası, kurum, basın). **X: 6 arama, 0 okunan gönderi** (anahtar yok, sayfalar kapalı), dolayısıyla X yanıt ve karşıt görüş okuması bugün eksik. Yeni kurum yayını 6: DB, MS (strateji ve faiz ekibi), SocGen, TD, Apollo, Goldman; son dördü ikinci el alıntı.
+
+**Tahvil ve volatilite panosu (14.12 kapanış)**
+| Gösterge | Son | Değişim (11.12'ye göre) | Eşik | Not |
+|---|---|---|---|---|
+| 2y | 4,72 | −2 bp | — | 5 günlük fark hesaplanamadı (7-9.12 gözlemi yok) |
+| 5y | 4,70 | −3 bp | — | 2y/5y −2 bp, ters dönüş derinleşiyor |
+| 10y | 4,86 | −2 bp | 5,0 → hayır | 2y/10y +14 bp (aynı) |
+| 30y | 5,24 | −2 bp | — | |
+| HY OAS (ICE) | 14.12 erişilemedi; son 3,76 (10.12) | — | 4,0 → son görülende hayır | Basında 2. hafta sonu 3,72 (+24 bp/hafta), farklı endeks olabilir. HYG 76,12 → 76,10 (yatay) |
+| CCC OAS | 14.12 erişilemedi; son 1.381 (10.12) | — | 1.500 → son görülende hayır | |
+| MOVE | erişilemedi | — | 130 | |
+| Reel 10y | 14.12 erişilemedi; son 2,80 (10.12) | — | — | |
+| CRWV %9,75 2031 | %16,41 (144A) / %16,24 (Reg S) | 25.11'deki %17,91'e göre ~−150 bp | %20 → hayır | fiyat 78,4; %9,625 2032: %16,0-16,2 |
+| VIX | 24,61 (AA) / 24,23 (BigGo) | 23,25'ten yukarı | 30 → hayır | iki kaynak farklı kapanış veriyor, çözülmedi |
+| SPY ATM IV | 4 gün 27,4 · 32 gün 20,86 · 95 gün 20,82 · 1 yıl 21,3 | — | 1a > 3a, 3 gün üst üste | fark 0,04 puan: pratikte düz, sayılırsa 1. gün |
+
+**14.12 piyasa:** S&P 6.984,58 (−%1,15; zirveden yaklaşık −%10,7), Nasdaq 23.308,75 (−%1,18), Dow −%1,01. Gün içi +%0,9'dan döndü. META −%4,1, NVDA −%3,1, JPM −%2,9, MSFT −%2,7, SOX −%3+. Basının gösterdiği nedenler: YZ fonlama endişesi, ORCL öncesi temkin, Microsoft yazılımını hedefleyen saldırılar ve META/Azure kesintileri. Brent 84,73 (yatay), WTI 77,44. ORCL sonrası SPY gece seansında 702,9 (+%0,8).
+
+**Yeni öğrendiklerim:**
+1. **ÜFE → PCE haritası değişti.** BEA Eylül 2026 yıllık güncellemesinden beri portföy yönetimi ÜFE'sini PCE fiyatına doğrudan sokmuyor (istihdam ve saat verisiyle ölçüyor); hukuk hizmetlerinde ise artık ÜFE kullanıyor. Üç kaynak aynı yönde (StockTitan'ın BEA alıntısı, BEA ön duyurusunu aktaran haber, Moody's); BEA metnini kendim açmadım. Deutsche Bank'ın 14.12 notu hâlâ portföy yönetimini PCE kalemi sayıyor, yani çelişiyor. Pratik sonuç: bugün o kalem sıçrarsa "PCE yükseldi" deme. Bakılacaklar: hekim, hastane (ayakta/yatan), iç hat havayolu, hukuk.
+2. **ORCL nakdi bitmemiş ama öne çekmiş.** 2Ç serbest nakit −24,4 mr $ (beklenti ~−14,4), capex 30,8. Yıllık capex rehberi 90-95 değişmedi, demek ki 2. yarıya 30,7-35,7 kalıyor: çeyrekte ~15-18 mr $, 2Ç'nin yarısı (kendi hesabım). FY27 serbest nakit ≈ −29,8 − 5 = ~−35 mr $, beklentiye (−33,2/−34,7) yakın. Sapma büyük ölçüde zamanlama.
+3. **Kredi piyasası ORCL'yi zaten çöp gibi fiyatlıyor.** Notu BBB−; 14.12 fiyatıyla 2031 tahvili %8,09 (Hazine +336 bp), 2035 %8,71 (+386 bp). ICE HY ortalaması 376 (10.12). Kasım'da %7,45 kuponla çıkan 5 yıllık tahvil 97,4'te.
+
+**ORCL 2Ç FY27, yalnız kredi/capex (ayrıntılı tez işlemesi 10:35 görevinde)**
+| Kalem | Rakam | Krediye etkisi |
+|---|---|---|
+| Serbest nakit 2Ç / 1Y | −24,4 / −29,8 mr $ | 1Y faaliyet nakdinin (29,5) 11,9'u müşteri ön ödemesi. Ön ödeme hariç 1Y ≈ −41,7 (kendi hesabım; satırın faaliyet nakdinde olduğu varsayımıyla) |
+| ~110 mr $ ertelenen ödeme | 40 ön ödeme + 45 müşterinin getirdiği donanım + 25 satıcı finansmanı | Capex yok olmuyor, el değiştiriyor: 45'i müşteri bilançosuna geçiyor, 25'i borç benzeri, 40'ı hizmet borcu |
+| 15,7 mr $ satıcı kredisi | %5,5 sabit, 5 yıl itfa, donanım teminatlı | ORCL'nin 5 yıllık piyasa faizinden ~260 bp ucuz: satıcı müşterisini sübvanse ediyor; risk tedarikçi bilançosuna taşınıyor (satıcı açıklanmadı) |
+| 20 mr $ sermaye | 10 hisse (86,2 mn × 116 $) + 10 tahvil | Plan tamamlandı; hisse 98,60'a indiği için ikinci tur çok daha seyreltici olur |
+| Borç | 134,9 mr $ (önceki çeyrek ~125,3); çeyreklik faiz 1,53 mr $ | "FY27-30 tam fonlandı" ifadesi **mevcut borcun refinansmanını hariç tutuyor** |
+| RPO | 638 (önceki 664, beklenti 692) | Düşüş talep iptali değil: Ticaret Bakanlığı'nın uzaktan erişim kuralı nedeniyle sözleşme çıkarıldı. 42 mr $ yeni imza; şirkete göre çıkanın tamamı Aralık başında yerine kondu (denetlenmemiş beyan). %15'i 12 ayda gelire dönecek |
+| Piyasa tepkisi | CDS −20 bp'ye kadar, 375,8 (3.12'den beri en düşük); hisse kapanış sonrası +%1 ile +%5 arası | Sonuç sonrası tahvil fiyatı doğrulanamadı (tablo 14.12 tarihli) |
+
+**Çelişki / muhakeme kartı: ORCL sonucu "kredi stresi neocloud'la sınırlı" tezini doğruluyor mu?**
+- Ölçülebilir soru: 31.01.2027'de HY OAS <4,0 ve ORCL 5y CDS <400 bp mi (A: sınırlı), yoksa ikisinden biri aşıldı mı (B: yayılıyor)?
+- A savunucuları: Morgan Stanley/Wilson (piyasa 2027'de ~%7 kâr daralması fiyatlıyor, fazla kötümser, 14.12), CRWV'ye 4,3 mr $ yatırım yapılabilir notlu kredi veren bankalar (%7,4). B savunucuları: TD/Mikkelsen (YZ fonlama çöküşü 2Y27), Apollo/Slok (veri merkezi ABS primleri açılıyor, capex yavaşlar), Amundi ve Lombard Odier (primler daha da açılır).
+- Ayrışma türü: kısmen tanım (ORCL "neocloud" mu?), kısmen ufuk (6 hafta / 2Y27).
+- A lehine: ORCL fonlama açığı açıklanmadı, CDS geriledi; CRWV 2031 ~150 bp toparladı; HYG yatay. Ayırt edici olan CRWV: aynı şirket sözleşme teminatlı %7,4, teminatsız ~%16 ödüyor, yani piyasa sözleşmeye değil bilançoya ceza kesiyor.
+- B lehine: ORCL BBB− iken HY priminde; Applied Digital %9,6 ile borçlandı (benzer işlemden 2,6 puan pahalı); HY fonlarında 2023'ten beri en uzun aylık çıkış serisi (30.11'e kadar); TeraWulf tahvili Google garantisi ve Anthropic'in faiz desteğiyle çıkabiliyor.
+- Mekanizma: borç pahalanıyor (doğrulandı) → yük müşteri ve satıcı bilançosuna kayıyor (doğrulandı: 45 + 25 mr $) → borçlu halkanın capex'i düşüyor (rehbere göre ORCL 2Y −%40-48; gerçekleşme doğrulanamadı) → tedarikçi geliri düşüyor (doğrulanamadı; müşterinin getirdiği donanım bunu telafi edebilir).
+- Ön hüküm: A %55. Belirleyici: HY OAS ve ORCL CDS'i haftalık; TeraWulf fiyatlaması 16.12.
+- **Tez etkisi: 52 → 52.** Dünkü ayı +3 şartı (derin negatif serbest nakit **ve** yeni bilanço dışı yük) yarı gerçekleşti: birinci ayak oldu, ikincisinde yönetim yeni kira/yapılandırılmış araç olmadığını söylüyor ama 25 mr $ satıcı finansmanı borç benzeri. Karşısında CDS ve CRWV iyileşmesi var. ORCL tahvil priminin yüksekliği 14.12 öncesinden geliyor, yeni kanıt sayılmadı.
+- **Tanım önerisi:** tez adı "kredi stresi borçla büyüyen YZ halkasıyla (neocloud + ORCL) sınırlı; genel HY <4,0" olmalı. Harfiyen okunursa tez zaten aşıldı.
+
+**Kurum tablosu (yeni)**
+| Kurum (tarih) | Ne diyor | Varsayım | Teyidimiz | Karar |
+|---|---|---|---|---|
+| Deutsche Bank (14.12) | Ocak + Mart 25'er bp; Kasım çekirdek PCE izlemesi 0,17 (yıllık 3,28); ÜFE manşet 0,0, çekirdek 0,2 | Faaliyet sağlam kalır (kontrol grubu +0,5) | Goldman 0,18 ile aynı yerde; Ocak fiyatlaması ~%80 | **Katılıyorum** (yol); portföy yönetimi kalemi notu güncel değil |
+| Morgan Stanley, Wilson (14.12) | Şahinlik zirvesi geçti; "Buy the retest"; 2027 EPS +%14 | Enflasyon söner, YZ capex yavaşlaması dezenflasyonist | 2y zirveden indi (doğru), ama Ocak olasılığı haftada 65 → 80 yükseldi; S&P aynı gün −%1,15 | **Belirsiz**; kurum içi çelişki var |
+| Morgan Stanley faiz ekibi (14.12, WSJ) | Ekonomistleri Ocak, Mart **ve Nisan** artışı bekliyor; eğri daha da düzleşir | Art arda sıkılaşma | 2y/10y +14, 2y/5y −2 bp: düzleşme doğru; 3. artış medyan noktada yok | Düzleşmeye **katılıyorum**, 3. artışa **katılmıyorum** |
+| Société Générale, Kabra (14.12, ikinci el) | Artışlar Mart'ta biter, ABD hisse iskontosu 2027'de döner | Mart son artış | Vadeliler zirveyi Temmuz'da fiyatlıyor | **Katılıyorum** (yol), zamanlama belirsiz |
+| TD, Mikkelsen (11.12, ikinci el) | YZ fonlama çöküşü 2Y27; Fed durur ya da indirir | Marj baskısı YZ liderlerini vurur | ORCL 2Y28'de pozitif serbest nakit diyor; CRWV faizi düşüyor | **Belirsiz**, kuyruk |
+| Apollo, Slok (11.12, ikinci el) | Geniş primler YZ capex'ini yavaşlatır | Dış finansmana bağımlılık | ORCL capex toplamı değişmedi, 45 mr $ müşteriye kaydı | **Kısmen**: önce finansman biçimi değişiyor |
+| Goldman (10.12, ikinci el) | Üçüncü ve son artış Mart'ta; çekirdek PCE 0,18 | Çekirdek ılımlı | DB 0,17 | Yolun sonuna **katılıyorum**, Ocak'ı atlamasına değil |
+
+**Fed ve olaylar:** Musalem (14.12, oy hakkı 2028): bahara kadar "a few more" artış; finansal koşullar henüz kısıtlayıcı değil, çekirdek ~%3,5. Bugün Bowman: 15:00 TSİ (FSB, kayıtlı) ve 18:00 TSİ (Senato). **Cook:** kapalı duruşma Cook'suz yapıldı; komite Adalet Bakanlığı'nda aktif ceza soruşturması olmadığını yazdı, Trump'a tavsiye verecek, takvim yok. Görevden alma kararı bulunamadı. **Trump-Xi:** ikili yemek bu akşam (ABD saati); Trump uzatmaya "yeah" dedi, Çin teyit etmedi, Beyaz Saray büyük duyuru beklemiyor; ateşkes 10.01'de bitiyor. **NDAA:** usul oylaması 10.12'de 197-224 kaybetti; Kurallar Komitesi 14.12'de 8-3 yeniden geçirdi, Genel Kurul usul oylaması 15.12. AI Overwatch, Chip Security ve MATCH metinde; Trump İran kısıtı eklenirse veto ima etti; bu ay geçmezse Ocak Kongresi'nde öncelik olması bekleniyor. Portföy için kuyruk sürüyor, zamanı belirsizleşti.
+
+**Üç sayı (kalibrasyon)**
+| Soru | Biz | Piyasa | Kurum |
+|---|---|---|---|
+| 27.01 FOMC 25 bp artış | %78 | FedWatch %80 (bir hafta önce 65) · Kalshi %79 (13.12: 72,4) · LSEG %83 | 8 kurumdan 6'sı evet (DB, MS, Citi, UBS, Barclays, JPM; hayır: GS, HSBC) |
+| Kasım çekirdek ÜFE aylık ≤0,2 | %57 (0,3: %30 · ≥0,4: %13) | doğrulanamadı (kontrat bulunamadı) | medyan 0,2 (takvim 0,2 · DB 0,2 · Continuum 0,3) |
+| Kasım manşet ÜFE aylık ≤0,0 | %78 | doğrulanamadı | medyan −0,1 (takvim −0,2 · Continuum −0,1 · DB 0,0) |
+| Kasım çekirdek PCE ≤0,21 (23.12) | %72 | doğrulanamadı | DB 0,17 · GS 0,18 · BofA 0,21 |
+Bizim ÜFE olasılıklarımız yargıdır, model çıktısı değil. Piyasadan 15 puanı aşan ayrışma yok.
+
+**ÜFE (15.12 16:30 TSİ): önceki ve beklenti.** Ekim: manşet +0,3, yıllık 6,5; çekirdek +0,3; mal +0,5, hizmet +0,2. Beklenti: manşet −0,2, çekirdek +0,2. Yıllık konsensüs doğrulanamadı; yalnız Continuum: manşet 5,9, çekirdek 5,1 (Ekim 5,1), gıda-enerji-ticaret hariç 4,8 (Ekim 4,9).
+**Ekim'de PCE'ye giren kalemler:** hekim +0,1 · ayakta hastane +0,8 · yatan hastane −0,1 · havayolu −1,2 (yıllık +15,0) · hukuk −0,2. Portföy yönetimi +0,7 (yıllık +18,5), **artık PCE'ye doğrudan girmiyor**. Havayolu düşük tabandan geldiği için geri sıçrama yukarı risktir.
+
+**17:15 OLAY GÖREVİ İÇİN EŞİK TABLOSU (önce PCE kalemleri, sonra çekirdek, en son manşet)**
+| Sonuç | Okuma | Fed tezi (67) | Senaryo | Yapılacak |
+|---|---|---|---|---|
+| **Yumuşak:** çekirdek ≤0,1 ve hekim/hastane/havayolu toplamı ılımlı | PCE izlemesi 0,17 ve altında kalır | +3 → 70 en çok; yalnız 2y düşer ve izleme ≤0,18 ise | boğa +3 **ancak** HY <3,6 da görülürse (bugün erişilemiyor) | Ocak olasılığı 70 altına indi mi bak |
+| **Beklenen:** çekirdek 0,2, manşet −0,3 ile 0,0 | Yeni bilgi yok, enerji düzeltmesi | değişmez | değişmez | Yalnız PCE izlemesini güncelle |
+| **Ilık:** çekirdek 0,3 | Neden hangi kalemde? Ticaret marjı ya da portföy yönetimi ise PCE'ye geçmez | değişmez; havayolu ≥+2 ya da hastane ayakta ≥+0,8 ise izleme 0,20+ olabilir, yine 23.12 beklenir | değişmez | Kalem tablosunu yaz |
+| **Sıcak:** çekirdek ≥0,4 ve çekirdek mal ≥0,5 | Mallarda yeniden hızlanma, dünkü ayı tetiği | −3 → 64; kurum izlemesi ≥0,25'e çıkarsa −7'ye kadar | ayı +3 (baz −3) | 2y >4,85 ve Mart olasılığı >%65 teyit arar |
+| **Yanıltıcı düşük:** manşet ≤−0,3, çekirdek ≥0,3 | Yalnız enerji düştü | değişmez | değişmez | "ÜFE düştü" başlığına aldanma |
+| **Yanıltıcı yüksek:** çekirdek ≥0,3 ama fark portföy yönetimi/ticaret hizmetlerinden | PCE etkisi sınırlı | değişmez | değişmez | Kurumun izlemesi eski kalem haritasını mı kullanıyor, kontrol et |
+Kurallar: Ekim revizyonu ±0,2'den büyükse iki ay birlikte okunur. Empire (beklenti 10,5; önceki 7,8) aynı anda gelir, tepki karışabilir. Kalem eşikleri (+2, +0,8) ve 2y/Mart teyit düzeyleri bizim yargımızdır. ÜFE tek başına ±3'ü geçmez; ±7 yalnız kurum izlemesi de kayarsa.
+
+**Kıyas tablosu (15.12 sütunu):** Politika yolu: medyan 2 artış, Ocak ~%80; MS ekonomistleri 3. artışta kalıyor. Uzun uç: 10y 4,86, 30y 5,24. Kredi: ORCL CDS 375,8; CRWV ~%16,3; HY 14.12 erişilemedi. Petrol: Brent 84,73. ECB 17.12: 25 bp artış tam fiyatlı (LSEG). DXY 105,9, 21 ayın zirvesi.
+
+**Önceki görüşle fark:** Olasılık değişmedi. Fed: A lehine DB, SocGen, GS (son artış Mart) ve Ocak fiyatlaması; B lehine Musalem ve MS ekonomistleri; kurumların çoğu önceki günlerin görüşünü tekrar ediyor, çifte sayılmadı. Değişen iki şey: ÜFE'de bakılacak kalemler ve kredi tezinin tanımı.
+
+**Dünkü açık sorular:** ORCL işlendi (kredi yönü) · Cook duruşması yapıldı, karar yok · CRWV Aralık fiyatı bulundu · NDAA: oylama bugün · HY/CCC/MOVE 14.12 **açık** · SF Fed %1,27 ve JPMAM %44 **açık** (bugün bakılmadı).
+
+**MAKRO GÖRÜŞ CÜMLESİ (15.12):** Fed'in en olası yolu hâlâ Ocak ve Mart'ta birer artış, ardından %4,50-4,75'te uzun bekleme; piyasa Ocak'ı artık ~%80 fiyatlıyor, yani yumuşak bir ÜFE beklenenden çok iş yapar, sıcak bir ÜFE Mart sonrasını tartışmaya açar. Tahvil piyasası büyümeden kuşkulu: 10y %4,86, 2y/5y −2 bp. ORCL fonlama kazası korkusunu azalttı ama yükü müşteri ve satıcı bilançosuna kaydırdı; tahvili hâlâ çöp tahvil priminde. Stres genel krediye yayılmış görünmüyor, fakat bunu 14.12 HY verisiyle doğrulayamadık. Dün hisseler ORCL'den önce düştü; tepkinin kalıcılığını ÜFE, yarın perakende satış ve NDAA oylaması sınayacak.
+
+**Açık sorular → yarın ilk iş:**
+1. ÜFE sonucu eşik tablosuna göre işlendi mi; DB/GS izlemesi kaça geldi?
+2. HY/CCC 11-15.12 ve MOVE.
+3. ORCL CDS ve 2031/2035 tahvil primi 15.12 kapanışında: 14.12 tabanı +336/+386 bp.
+4. ORCL'nin 15,7 mr $ satıcı kredisini kim verdi (10-Q/8-K)? Tedarikçi bilançosuna risk.
+5. NDAA usul oylaması ve Trump-Xi sonucu.
+6. BEA'nın portföy yönetimi yöntem notunu birincilden aç.
+7. SF Fed talep kaynaklı çekirdek PCE; JPMAM 2027 capex konsensüsü (devam).
+
+**Haber kontrolü (40 §6; 14.12 - 15.12 sabahı, ana oturum):**
+| Hisse | Haber | Teyit | Hüküm |
+|---|---|---|---|
+| AMZN | Stifel 2027 AWS +%42, 2027 favorisi (14.12) | GuruFocus, tek kaynak | Sağlam, 70 |
+| AVGO | Kalıntı değer garantisi 1,5 mr $ → mali 2027 sonu ~50 mr $ beklentisi; 1Ç brüt marj rehberi ~%71; BofA 460 → 425 | HyperFRAME, Encyclopedia of Stocks, TheStreet; 10-K bekleniyor | Sağlam, 75; AVGO oturumu 16.12'ye alındı |
+| COHR | BofA Nötr → Al, 325 $ (14.12) | UW | İzlemede, 55 |
+| CIEN | 14.12 +%2,9; haber sayfası açılmadı | nedeni doğrulanamadı | Sağlam, 75 |
+| VRT | Yönetim kurulu üyesi Monser 15.287 hisse sattı (01.12, 200 $) | MarketBeat | İzlemede, 62 |
+| DELL | 11.12'den sonra yeni olgu yok; Nscale kiralaması ~2,54 mr $ | BigGo (11.12) | Sarsıldı (önceden işlendi), 54 |
+| SITM, ALAB | Yeni şirket haberi bulunamadı; SITM −%4,5 (SMH −%2,8) | UW fiyat | Sağlam 60 · izlemede 64 |
+| NVT | Üç aylık temettü 0,21 → 0,23 $ | GlobeNewswire 14.12 | Sağlam, 65 |
+| RKLB | 102. Electron görevi başarılı (14.12) | GlobeNewswire | İzlemede, 47 |
+Hedef ağırlıklarla portföy 14.12'de −%0,33; SPY −%1,11, SMH −%2,85 (UW kapanışları, kendi hesap).

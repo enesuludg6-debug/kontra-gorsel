@@ -292,3 +292,11 @@ Her FOMC'de: metinde değişen kelime oranı, oy dağılımı, muhalefet; veri/f
 
 ### Ö-29 · KALİTE · hisse · Short raporu protokolü
 Portföy hissesine short raporu gelirse: iddialar 3 maddeye → her biri birincil veriyle teyit → short satıcının geçmiş isabeti ve kapama beyanı → şirket yanıtı. İlk 24 saatte (şirket yanıtına kadar) ağırlık önerisi yok; tez olasılığı yalnız teyit edilen iddiayla değişir.
+
+### Ö-30 · KALİTE · hisse · Risk/getiri oranının tek tanımı (15.12, ONAY BEKLİYOR)
+Gözlem: 40 §13-2 "olasılık ağırlıklı yukarı / ayı kaybı" diyor. COHR ve RKLB ajanları aynı gün iki farklı paydayla hesapladı: COHR 1,31x (ağırlıklı kayıp), RKLB 0,41x (ham ayı kaybı). Aynı tanımla COHR 1,31x / RKLB 1,34x ya da 0,39x / 0,40x.
+Öneri: payda da olasılıkla ağırlıklandırılır (beklenen yukarı / beklenen kayıp), eşik 1,5x aynı kalır. Fayda: hisseler kıyaslanabilir. Risk: ham ayı kaybı görünmez olur; bu yüzden ayı kaybı yanında ayrıca yazılır. Ham tanımda 1,5x pratikte ulaşılamaz (ayı %30 iken yukarının ayı kaybının 1,5 katı olması gerekir).
+
+### Ö-31 · VERİM · hepsi · Günün ortak olayı bir kez okunur (15.12, ONAY BEKLİYOR)
+Gözlem: ORCL bilançosunu dört ajan ve ana oturum ayrı ayrı okudu.
+Öneri: ajanlar başlamadan ana oturum günün ortak olayını (büyük bilanço, veri) birincil kaynaktan tek sayfa nota döker; ajanlar yalnız kendi konusuna etkisini yazar. Asgari kaynak sayıları değişmez. Fayda: gün başına tahminen 4 tekrar okuma azalır. Risk: nottaki hata herkese yayılır; not birincil belgeden yazılır.

@@ -1,23 +1,23 @@
 tez,katman,olasilik,durum,son_kontrol,son_kanit,belirleyici_degisken
-Senaryo baz (yatırım sürüyor; S&P ~8.060),senaryo,46,—,2026-12-14,"13.12: kuyruk ayrı yazıldı",27.01-04.02 capex rehberleri
+Senaryo baz (yatırım sürüyor; S&P ~8.060),senaryo,46,—,2026-12-14,13.12: kuyruk ayrı yazıldı,27.01-04.02 capex rehberleri
 Senaryo boğa (~9.450),senaryo,19,—,2026-12-14,,
 Senaryo ayı (~5.700),senaryo,31,—,2026-12-14,,HY >%4; capex kesintisi
 Senaryo kuyruk (Fed 3+ artış ve HY >%5 ya da fiziki Brent >120 $),senaryo,4,—,2026-12-14,,
-Fed 1-2 artışla durur,makro,67,destekleniyor,2026-12-14,"Nokta grafiği 9/18 iki, 8/18 üç artış; MS her toplantı (zayıf −3)",23.12 PCE · 13.01 TÜFE · 27.01 FOMC
-Kredi stresi neocloud ile sınırlı,makro,52,izlemede,2026-12-14,"BIS: HY temerrüt +%40, CCC +31 bp (zayıf −3)",ORCL 14.12 · haftalık HY/CCC
+Fed 1-2 artışla durur,makro,67,destekleniyor,2026-12-15,"DB/SocGen/GS Mart'ta biter; Musalem ve MS daha fazla artış (dengede, 0)",23.12 PCE · 13.01 TÜFE · 27.01 FOMC
+Kredi stresi neocloud ile sınırlı,makro,52,izlemede,2026-12-15,"ORCL FCF −24,4 mr $ (−) · CDS ve CRWV iyileşti (+) → 0; risk tedarikçi bilançosuna kayıyor (kart 15.12)",ORCL 14.12 · haftalık HY/CCC
 Optik darboğaz 2027 boyunca sürer,sektor,75,destekleniyor,2026-12-11,"CIEN birikmiş sipariş 10,9 mr $",COHR/CIEN bilançoları
-Bağlantı çiplerinde kısıt ve fiyatlama gücü,sektor,67,destekleniyor,2026-12-12,"CRDO marj rehberi (zayıf −3)",ALAB 09.02 · CRDO 01.03
-Güç ve soğutma darboğazı sürer,sektor,59,izlemede,2026-12-14,"Beyaz alan kısıtı 2027 sonu çözülüyor, marj kanıtı yalnız VRT'de (zayıf −3)",VRT 10.02 rehberi · GEV 27.01
+Bağlantı çiplerinde kısıt ve fiyatlama gücü,sektor,67,destekleniyor,2026-12-12,CRDO marj rehberi (zayıf −3),ALAB 09.02 · CRDO 01.03
+Güç ve soğutma darboğazı sürer,sektor,59,izlemede,2026-12-15,"VRT stoku +%129, Delta değer düşüklüğü (−) · ETN marj düşüşünün bir kısmı muhasebe (+) → 0",VRT 10.02 rehberi · GEV 27.01
 AI hesaplamada kendi nakdiyle büyüyen kazanır,sektor,75,destekleniyor,2026-12-11,"AVGO yıllık FCF 45,3 mr $; FY27 AI hedefi 125 mr $",AVGO 03.03
-Sunucu: AI siparişleri gelire döner,sektor,54,izlemede,2026-12-12,"Neocloud finansman gecikmesi (zayıf −3)",DELL 25.02
+Sunucu: AI siparişleri gelire döner,sektor,54,izlemede,2026-12-12,Neocloud finansman gecikmesi (zayıf −3),DELL 25.02
 Platformlar düşüşte dengeleyici,sektor,70,destekleniyor,2026-12-11,"6 Ekim'den beri sepet −%12,6",AMZN 04.02 capex
-AMZN,hisse,70,destekleniyor,2026-12-11,"AWS +%39, birikmiş gelir 578 mr $",04.02 (AMZN-1/2)
-AVGO,hisse,75,destekleniyor,2026-12-14,"FY27 AI hedefi 125 mr $; BofA 'düşük marjlı özel çip' (işlenecek)",03.03 (AVGO-1/2/3)
-COHR,hisse,55,izlemede · finansman riski,2026-12-14,"Pist 10,5 ay; bağlayıcı taban %4,2 (zayıf −3)",03.02 (COHR-1..7)
-CIEN,hisse,75,destekleniyor,2026-12-11,"Birikmiş sipariş 10,9 mr $",~05.03 (CIEN-1)
-VRT,hisse,62,izlemede,2026-12-12,"Neocloud kümesi (zayıf −3)",10.02 (VRT-1/2/3)
-DELL,hisse,54,sarsıldı (işlendi),2026-12-12,"Nvidia mülkiyet modeli + neocloud",25.02 (DELL-1..4)
-SITM,hisse,60,destekleniyor,2026-12-11,"Veri merkezi geliri +%202",03.02 (SITM-1)
-ALAB,hisse,64,izlemede,2026-12-12,"Marvell UALink yorumu, CRDO marj",09.02 (ALAB-1)
-NVT,hisse,65,destekleniyor,2026-12-11,"Satış +%44, organik sipariş düşük çift hane",05.02 (NVT-1)
-RKLB,hisse,47,izlemede · eşik altı (K-002),2026-12-14,"Seyrelme %23/yıl; Neutron söz karnesi 0/9",25.02 (RKLB-1..4)
+AMZN,hisse,70,destekleniyor,2026-12-15,"AWS +%39, birikmiş gelir 578 mr $",04.02 (AMZN-1/2)
+AVGO,hisse,75,destekleniyor,2026-12-15,"Kalıntı değer garantisi 1,5 → ~50 mr $; BofA 460 → 425 (AVGO oturumunda işlenecek)",03.03 (AVGO-1/2/3)
+COHR,hisse,55,izlemede · finansman riski,2026-12-15,"Oturum 3/3: risk/getiri 1,31x; Ciena CFO InP 2028 öncesi dengelenmez (+), ROIC %5,8 (−) → 0",03.02 (COHR-1..7)
+CIEN,hisse,75,destekleniyor,2026-12-15,"Birikmiş sipariş 10,9 mr $",~05.03 (CIEN-1)
+VRT,hisse,62,izlemede,2026-12-15,"Stok +%129 / satış +%61 (zayıf, 0)",10.02 (VRT-1/2/3)
+DELL,hisse,54,sarsıldı (işlendi),2026-12-15,Nvidia mülkiyet modeli + neocloud,25.02 (DELL-1..4)
+SITM,hisse,60,destekleniyor,2026-12-15,Veri merkezi geliri +%202,03.02 (SITM-1)
+ALAB,hisse,64,izlemede,2026-12-15,"Marvell UALink yorumu, CRDO marj",09.02 (ALAB-1)
+NVT,hisse,65,destekleniyor,2026-12-15,"Satış +%44, organik sipariş düşük çift hane",05.02 (NVT-1)
+RKLB,hisse,47,izlemede · eşik altı (K-002),2026-12-15,"Oturum 3/3: baz getiri +%6, bant pahalı 56,2 $; Iridium borcu 2,16 mr $ → 0",25.02 (RKLB-1..4)

@@ -62,3 +62,37 @@ tarih,kaynak,alan,konu,iddia,yon,vade,sonuc,not
 2026-12-14,Rocket Lab (Spice),hisse,RKLB fırlatma,"2027'de küçük fırlatmada %20+ büyüme, ~15 HASTE",yukari,2027-12-31,,2026: 21 → ~24 fırlatma
 2026-12-14,Morgan Stanley (Liwag),hisse,Neutron kadansı,"Neutron 2027'de 2 fırlatma, 2030'da 10",yukari,2030-12-31,,Kaynak X @Kalshi_Finance 13.12; MS hedefi 103 $ Overweight
 2026-12-14,Rocket Lab (Spice),hisse,RKLB gelir 2027,2027 geliri ~2 mr $ (Iridium dahil),yukari,2027-12-31,,Iridium kapanış tarihine bağlı
+2026-12-14,Deutsche Bank,makro,Fed,Ocak ve Mart 2027'de 25'er bp artış,yukarı,2027-03-17,,
+2026-12-14,Deutsche Bank,makro,PCE,"Kasım çekirdek PCE aylık 0.17, yıllık 3.28",aşağı,2026-12-23,,ÜFE öncesi izleme
+2026-12-14,Deutsche Bank,makro,ÜFE,"Kasım ÜFE manşet 0.0, çekirdek 0.2",-,2026-12-15,,
+2026-11-23,Continuum Economics,makro,ÜFE,"Kasım ÜFE manşet -0.1, çekirdek 0.3; yıllık 5.9/5.1",-,2026-12-15,,14.12'de güncel
+2026-12-10,Goldman Sachs,makro,PCE,"Kasım çekirdek PCE aylık 0.18, yıllık 3.29; son artış Mart",-,2026-12-23,,ikinci el (Eastmoney)
+2026-12-14,Morgan Stanley (faiz/ekonomi),makro,Fed,"Ocak, Mart ve Nisan 2027'de artış",yukarı,2027-04-30,,WSJ aktarımı
+2026-12-14,Morgan Stanley (Wilson),makro,S&P 500,Üç-altı aylık yükseliş görüşü; 2027 EPS +%14,yukarı,2027-06-14,,S&P 14.12 kapanış 6984.58
+2026-12-14,Société Générale (Kabra),makro,Fed,Fed artışları Mart 2027'de biter,-,2027-03-17,,ikinci el
+2026-12-11,TD (Mikkelsen),makro,kredi,YZ fonlama çöküşü 2Y27'de,aşağı,2027-12-31,,ikinci el; zamanlama zor diyor
+2026-12-11,Apollo (Slok),makro,capex,Genişleyen primler YZ capex'ini yavaşlatabilir,aşağı,-,,ikinci el; vade yok
+2026-12-14,Oracle,makro,capex,"FY27 capex 90-95 mr $, 2Y serbest nakit ~-5 mr $",-,2027-06,,1Y capex 59.3
+2026-12-15,bizim,makro,Fed,27.01 FOMC 25 bp artış %78,yukarı,2027-01-27,,piyasa %79-83; kurum 6/8
+2026-12-15,bizim,makro,ÜFE,Kasım çekirdek ÜFE aylık <=0.2 %57,-,2026-12-15,,piyasa doğrulanamadı; kurum medyanı 0.2
+2026-12-15,bizim,makro,ÜFE,Kasım manşet ÜFE aylık <=0.0 %78,-,2026-12-15,,piyasa doğrulanamadı; kurum medyanı -0.1
+2026-12-15,bizim,makro,PCE,Kasım çekirdek PCE aylık <=0.21 %72,-,2026-12-23,,piyasa doğrulanamadı; DB 0.17 GS 0.18 BofA 0.21
+2026-12-15,bizim,makro,kredi,31.01.2027'de HY OAS <4.0 ve ORCL 5y CDS <400 bp %55,-,2027-01-31,,
+2026-12-04,Rothschild & Co Redburn (Toyne),sektor,gaz türbini arzı,Gaz türbininde 2030'lara uzanan belirgin arz fazlası; GEV hedef 590 $,-,2030+,,Bir yılda Sat 475 -> Al 1.200 -> Nötr 590
+2026-07-07,Barclays (Sergievskii),sektor,gaz türbini talebi,"Sürdürülebilir talep 80-90 GW/yıl; sipariş, nakit ve sıkılık 2026'da zirve",-,2027-12,,Siemens Energy Underweight 130 €; ikincil kaynak
+2026-10-27,Barclays (TechNews aktarımı),sektor,800V DC,"800V benimsemesi 2027 sonunda genişler, 2029'da yeni kapasitenin ~%30'u",+,2029-12,,ikincil kaynak
+2026-12-04,BMO (DiCicco),hisse,VRT,"VRT hedef 279 $, Outperform",+,2027-12,,331'den indirildi; vade 12 ay varsayıldı
+2026-12-04,Jefferies (Volkmann),hisse,VRT,"VRT hedef 210 $, Hold",-,2027-12,,"UW kaydı; Mart gerekçesi: %25 marj bir yıl erken varsayılıyor, 3Ç26'da %25,2 görüldü"
+2026-12-14,Citigroup (Kaplowitz),hisse,GEV,"GEV Al'a yükseltme, hedef 988 $",+,2027-12,,UW kaydı; gerekçe doğrulanamadı
+2026-12-14,Oracle yönetimi,sektor,capex,FY27 capex 90-95 mr $; 2. yarı serbest nakit akışı ~-5 mr $,0,2027-05-31,,8-K
+2026-10-30,Delta yönetimi,sektor,marj,"4Ç26 brüt marjı 3Ç'nin (%34,08) altına inmez",+,2026-12-31,,Taipei Times
+2026-12-15,BofA (Arya),hisse,COHR,"12 ay hedef 325 $, Al",+,2027-12-14,,"14.12 kapanışı 252,12"
+2026-12-15,LightCounting,sektor,InP / alıcı-verici,Kıtlık 2026 sonunda hafifler,-,2026-12-31,,Tom's Hardware 31.07 aktarımı
+2026-12-15,Ciena CFO,sektor,Optik bileşen,Denge 2028 öncesi gelmez,+,2027-12-31,,MarketBeat özeti 10.12
+2026-12-15,Simply Wall St anlatısı,hisse,COHR,Adil değer 228 $,-,2027-11-14,,"18,7x, yılda %7 seyrelme varsayımı"
+2026-12-15,Northland,hisse,COHR,"Outperform, 280 $",+,2027-11-02,,Stocktwits aktarımı
+2026-12-15,Stifel (Rasmussen),hisse,RKLB,Hedef 132 $,yukari,2027-11-10,,TIKR üzerinden; 10.11.2026 notu
+2026-12-15,Rocket Lab,hisse,RKLB HASTE,Lockheed HASTE görevi Şubat 2027'de uçar,yukari,2027-02-28,,10.12 duyurusu
+2026-12-15,AST SpaceMobile,hisse,ASTS,2027 ortasına kadar yörüngede ~45 BlueBird,yukari,2027-06-30,,"önceki söz 45-60, 2026 sonu: tutmadı"
+2026-12-15,SpaceX,hisse,SPCX Starship,H1 2027'de haftalık uçuş,yukari,2027-06-30,,sec-api Q3 analizi
+2026-12-15,Claude,hisse,RKLB,"15.12.2027'de fiyat 56,92 $'ın üstünde: %50; 23,5 $ altı: %15",notr,2027-12-15,,oturum 3 senaryoları
