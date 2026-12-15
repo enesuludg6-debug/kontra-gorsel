@@ -70,6 +70,13 @@ if arg[:1] != ["hizli"]:
 t = sh("HIZLI=1 python3 x_api/tara.py 0.5" if arg[:1] == ["hizli"] else "python3 x_api/tara.py 1.5")
 satir = [l for l in t.splitlines() if l.strip() and not l.startswith(("BAKIYE", "TR tarama", "TA taraması"))]
 print("\n== X TARAMASI ==\n" + "\n".join(x[:330] for x in satir[:16]))
+if arg[:1] == ["hizli"] and 33 <= simdi.minute <= 50:   # yalnız :35 hızlı tarama (ÜFE gibi tek seferlik işler hizli kilidini başka dakikada kullanır)
+    # Kredi (Enes 15.12): yaşı 0,5 saatten küçük aday yoksa model düşünmeden bitir
+    taze = [l for l in satir if re.match(r"^[\d.]+ \S+ ([\d.]+) s ", l) and float(re.match(r"^[\d.]+ \S+ ([\d.]+) s ", l).group(1)) < 0.5 and "HEMEN" not in l]
+    if not taze and "HEMEN" not in t.replace("HEMEN yok", ""):
+        with open(os.path.join(D, "DONGU.md"), "a", encoding="utf-8") as f: f.write(f"- {simdi:%d.%m %H:%M} V4 HIZLI: iş yok (taze aday yok)\n")
+        git_push("V4 hızlı tarama boş")
+        print("\nHIZLI: İŞ YOK -> başka hiçbir şey yapma, bitir (kayıt yazıldı)."); sys.exit()
 if "403" in t or "Unauthorized" in t: print("UYARI: X anahtar hatası olabilir -> Enes'e PushNotification")
 
 # 4) sayaç + son konular

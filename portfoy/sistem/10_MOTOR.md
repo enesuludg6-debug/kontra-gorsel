@@ -5,7 +5,7 @@ Bütün portföy işi tek bir zincir görevle yürür: **"Portföy: günlük ara
 Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 
 ## 1. Adım 0: hazırlık (her gün)
-1. **Zincir:** ertesi gün 07:43 için aynı ad ve aynı mesajla `send_later` kurulur (aynı adlı bekleyen varsa kurulmaz), sonra `python3 invest/devir.py kaydet`.
+1. **Zamanlama (Enes 15.12 kredi):** motor her gün 07:43'te YENİ OTURUMLU sabit görevle ("Portföy: motor") çalışır; `send_later` zinciri KURULMAZ (uzun oturum her gün bütün geçmişi yeniden öder). Başta `python3 portfoy/kod/motor_kilit.py al` → 'DUR' derse hiçbir şey yapma (aynı gün ikinci çalışma). X anahtarı görev mesajından stdin ile `invest/v4/anahtar.py`'ye verilir.
 2. **Kilit:** `invest/AKTIF_HESAP.md` AKTIF satırı mesajdaki HESAP etiketiyle aynı değilse hiçbir şey yapılmaz. Kural 146 oturum kilidi portföyde uygulanmaz.
 3. `git pull --rebase`.
 4. **Kurulum kontrolü:** `python3 portfoy/kod/kurulum_kontrol.py` çalıştırılır. Ayrıca ToolSearch ile Unusual Whales, Alpha Vantage ve Apify, list_triggers ile görevler kontrol edilir. Eksik varsa mesajın en başına "Kurulum eksik:" satırı yazılır (ne eksik, nasıl eklenir, bugün ne yapılamadı). Eksik giderilene kadar her gün bir kez tekrarlanır; giderildiği gün "Kurulum tamam" yazılır.
@@ -66,6 +66,12 @@ Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasite
 
 ## 5. Ajanlar ve kullanım bütçesi
 - Paralel ajan kullanılabilir. Tipik bölüşüm: makro, sektör ve her hisse için birer ajan; en çok 4 ajan.
+- **Kredi verimi (Enes 15.12: aynı iş, aynı kalite, daha az kredi):**
+  - Kaynak okuyup defter yazan ajanlar `model: sonnet` ile çağrılır; muhakeme kartı, sentez, tez olasılığı ve karar ana oturumda (Opus) kalır. Asgari kaynak, X arama ve oturum sayıları DEĞİŞMEZ.
+  - Rehberler (20-90) bütün olarak değil, bugünkü modülün bölümüyle okunur (`grep -n "^## "` ile bölüm bulunur, yalnız o aralık açılır). Anayasa (00) ve bu dosya her gün tam okunur.
+  - Uzun komut çıktıları dosyaya yazılır, ekrana yalnız özet (`| tail`/`| head`). `list_triggers` yalnız telafi gerektiğinde ve `limit` küçük tutularak çağrılır.
+  - Aynı kaynak gün içinde iki kez okunmaz: ajan "okunan kaynaklar" listesine bakar; ortak olay notu (Ö-31) tek kez yazılır.
+  - Enes'e günlük mesaj §7 biçiminde ve kısa; ayrıca ara mesaj yok.
 - Her ajana ortak kural özeti (`sistem/AJAN_ORTAK.md`), konunun defteri ve rehber bölümü verilir. Ajan defteri kendisi yazar, en çok 600 kelimelik özet döner. Sayıyı kodla hesaplar.
 - **Ortak olay notu (Ö-31, Enes 15.12):** günün ortak olayını (büyük bilanço, veri) ajanlar başlamadan ana oturum birincil belgeden tek sayfa nota döker; ajanlar olayı yeniden okumaz, yalnız kendi konusuna etkisini yazar. Asgari kaynak ve arama sayıları değişmez.
 - Muhakeme kartı, sentez ve karar ana oturumdadır.
@@ -80,8 +86,8 @@ Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasite
 - **Kapsam:** ABD makro verileri (TÜFE, ÜFE, PCE, istihdam) ve gerekirse büyük bir gün içi olay.
 - **Zamanlama:** veriden ~45 dakika sonra tek seferlik görev çalışır: "Portföy: olay <ad>".
 - **Kurulum:** motor, takvimdeki bir sonraki veri günü için görevi en geç 3 gün önce kurar ve `devir.py kaydet` ile kaydeder (aynı adlı varsa kurmaz).
-- **Mesaj şablonu:** `HESAP=<etiket>. PORTFÖY: OLAY <ad> (v2). Kilit: invest/AKTIF_HESAP.md AKTIF satırı HESAP etiketiyle aynı değilse hiçbir şey yapma (kural 146 uygulanmaz). git -C /home/claude/kontra-gorsel pull (depo yoksa add_repo enesuludg6-debug/kontra-gorsel ve klon). portfoy/sistem/10_MOTOR.md §6 ve 20 §5'i bu olay için uygula. Tweet atma, Buffer'a dokunma. Commit + push. Enes'e tek kısa mesaj (SendUserMessage). Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."`
-- **X ön taraması (Enes 15.12: "sen otomatik hallet"):** X anahtarı yalnız motorun çalıştığı oturumda durur; ayrı oturumdaki görevler anahtar istemez. Motor oturumu olay görevinden ~25 dakika önce `send_later` ile "Portföy: X ön taraması <ad>" çalıştırır (6 arama + 3 tam metin) ve özeti `arastirma/x/<YYYYAAGG>_<ad>.md`'ye koyar (gönderi metni kopyalanmaz: kendi özetimiz + bağlantı). Olay ve rakip görevleri önce bu dosyayı okur. Motor yeni olay görevi kurarken ön taramasını da kurar. Dosya yoksa mesajda "X okunamadı" yazılır.
+- **Mesaj şablonu:** `HESAP=<etiket>. PORTFÖY: OLAY <ad> (v2). Kilit: invest/AKTIF_HESAP.md AKTIF satırı HESAP etiketiyle aynı değilse hiçbir şey yapma (kural 146 uygulanmaz). git -C /home/claude/kontra-gorsel pull (depo yoksa add_repo enesuludg6-debug/kontra-gorsel ve klon). printf %s '<motorun kendi görev mesajındaki X anahtarı>' | python3 invest/v4/anahtar.py. portfoy/sistem/10_MOTOR.md §6 ve 20 §5'i bu olay için uygula. Tweet atma, Buffer'a dokunma. Commit + push. Enes'e tek kısa mesaj (SendUserMessage). Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."`
+- **X taraması (Enes 15.12 kredi):** olay görevi yeni oturumda çalışır ve X anahtarını kendi mesajından stdin ile alır (`invest/v4/anahtar.py`); X aramasını (6 arama + 3 tam metin) kendisi yapar. Ayrı "X ön taraması" görevi artık kurulmaz (eski kurulanlar çalışmaya devam eder).
 - **Olay görevinin işi:**
   - Veriyi birincil kaynaktan okumak; beklentiyle kıyaslamak.
   - Makro muhakeme kartlarını ve bağlı tahminleri işlemek.
@@ -106,10 +112,9 @@ Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasite
 ## 8. Kesinti ve telafi (Enes 15.12: "kredi bittiği için durursan kredi geri gelince otomatik olarak yaparsın")
 Kullanım sınırı ya da hata yüzünden yarım kalan iş, Enes bir şey yazmadan tamamlanır.
 1. **Yarım iş kaydı:** sohbette ya da görevde birden çok adımlı bir işe başlanırken önce `python3 kod/telafi.py ac "<işin tam tarifi>" <kaynak>` ile `veri/yarim_isler.csv`'ye yazılır; iş bitince `kapat <no>`. Tarif, başka bir oturumun işi sıfırdan bitirebileceği kadar açık olur.
-2. **Her portföy görevinin başında (motor, olay, rakip bilanço, telafi):** kilitten hemen sonra telafi kontrolü yapılır:
-   a) `list_triggers` (include_completed): son 48 saatte FAILED olan "Portföy:" görevleri, aynı adla sonradan başarılı çalışan yoksa yeniden çalıştırılır (tekrarlayan: fire_trigger; tek seferlik: aynı ad ve prompt ile şimdi + 3 dk). En çok 3 deneme; sonra Enes'e bildirilir.
-   b) Gelecekte bekleyen "Portföy: günlük araştırma" yoksa zincir yeniden kurulur (`telafi.py` "MOTOR EKSİK" diyorsa şimdi + 3 dk, yoksa sonraki 07:43), `devir.py kaydet` ile kaydedilir.
-   c) `python3 kod/telafi.py` → "YARIM" satırları bu oturumda tamamlanır ya da ayrı tek seferlik görev ("Portföy: telafi <no>") kurulur.
-   Eksik yoksa bu adım sessizdir (mesaj yok). Bir şey yeniden çalıştırıldıysa günlük mesajda tek satır: "Telafi: ...".
-3. **Telafi nöbetçisi** (tekrarlayan görev, Enes onayıyla 15.12 kuruldu, 08:19-22:19 TSİ iki saatte bir): yalnız 2. maddeyi yapar. Kullanım sınırı kalkınca ilk çalışmasında eksikleri tamamlar. Kurulu değilse 2. madde diğer görevlerin başında yine çalışır.
+2. **Telafi kontrolü (ucuz yol, Enes 15.12 kredi):** önce yalnız betikler: `python3 kod/telafi.py` ve `python3 kod/motor_kilit.py durum`. İkisi de sorun göstermiyorsa (TAMAM + CALISTI ya da saat 11:00'den önce) hiçbir şey yapılmaz, `list_triggers` ÇAĞRILMAZ.
+   a) "MOTOR EKSİK" / CALISMADI (11:00 sonrası): `list_triggers` (enabled true, limit 20) ile "Portföy: motor" görevini bul, `fire_trigger`. Görev yoksa Enes'e PushNotification.
+   b) "YARIM <no>": işi bu oturumda tamamla ya da tek seferlik görev ("Portföy: telafi <no>") kur; en çok 3 deneme.
+   c) Olay görevinin (TÜFE, ÜFE, PCE, istihdam) bugün çalışıp çalışmadığına yalnız olay günü ve olay saatinden sonra bakılır (`list_triggers` include_completed, limit 20); FAILED ise aynı ad ve prompt ile şimdi + 3 dk.
+3. **Telafi nöbetçisi:** günde 3 kez (09:19, 13:19, 19:19 TSİ). Yalnız 2. maddeyi yapar.
 4. Telafi işi yeni analiz üretmez; yalnız yarım kalanı bitirir. Aynı iş iki kez yapılmışsa (görev + telafi) ikinci sonuç yalnız farkı yazar.

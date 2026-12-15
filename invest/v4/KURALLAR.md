@@ -68,3 +68,5 @@ Nabız sonunda (tweet olmasa da) `python3 invest/v4/nabiz.py bitir "<tek satır 
 - Tweet tarafında Agent yok. WebSearch tweet başına en çok 2, web-fetch en çok 1 sayfa.
 - Büyük dosya okunmaz (DONGU'nun tamamı, arama_ozet'in tamamı, performans_veri.csv). `tail`/`grep` kullan.
 - Bir adım hata verirse 1 kez dene, olmazsa atla, DONGU'ya yaz.
+- Kapı DUR derse metni baştan yazma; yalnız işaretlenen cümleyi düzelt. Aynı dosyayı aynı nabızda iki kez okuma; komut çıktısını `| tail -20` ile sınırla.
+- Hızlı taramada nabiz.py "İŞ YOK" derse hiçbir şey yapma, bitir (kayıt yazılmıştır).
