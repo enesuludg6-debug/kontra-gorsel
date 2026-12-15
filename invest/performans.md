@@ -521,3 +521,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 19:21 | SONDAKIKA | $NVDA zirveden ~%50; 120 altı; 34/48 seans kırmızı | logo | 6b21690f2b8294be757da53d |
 | 15.12 | 19:43 | VERI | $SPY zirveden %10;7; $QQQ %16;5 aşağı (alıntı Mr_Derivatives) | alinti | 6b216912063e298edf1b1c50 |
 | 15.12 | 20:06 | SONDAKIKA | $TSLA-$SPCX birleşme bitti; 475$ Ives; 400x çarpan | logo | 6b2169122b8294be757da542 |
+| 15.12 | 20:37 | AKIS | NVDA 17.12.2027 120 put 4;4 mn $ ask %100 (UW balina) | kart | 6b217ad1fa8d7040bdd593f5 |

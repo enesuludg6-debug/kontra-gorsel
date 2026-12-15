@@ -436,3 +436,4 @@
 - 19:43 (15.12) AUTO (VERI): yok (alinti) - Mr_Derivatives 2132856905110605949; UW close SPY/QQQ; zamanlı 19:43 Buffer 6b216912063e298edf1b1c50. Son 3 duzen: logo, logo, alinti.
 - 20:06 (15.12) AUTO (SONDAKIKA): g/20261215_2030_tsla.jpg (logo) - ITV 07.12; AV TSLA 14.12; zamanlı 20:06 Buffer 6b2169122b8294be757da542. Son 3 duzen: logo, alinti, logo.
 - 15.12 19:21 V4 Elle tarama (Enes isteği): 3 tweet, takipçiye göre etkileşim: NVDA düşüş (19:21), SPY/QQQ alıntı (19:43), TSLA-SPCX (20:06)
+- 20:37 (15.12) AUTO (AKIS): g/20261215_2055_nvda_opsiyon.jpg (kart) - UW get_flow_alerts 15.12; balina_yon YONLU_ZAYIF; seri_balina Buffer 6b217ad1fa8d7040bdd593f5. Son 3 duzen: alinti, logo, kart.
