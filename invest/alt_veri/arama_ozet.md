@@ -1702,3 +1702,7 @@ ikinci derece: talkmarkets.com
 - KAPSAM 5,7: ABD ÜFE genel endeks | yıllık, gerçekleşen (beklenti 5,9, önceki 6,5) | kasım 2026 | REDBOX 15.12
 ## 15.12 16:45 $PLAY
 - tasarruf hedefi 15→45 milyon $; Q4 serbest nakit akışı >30 milyon $ | şirket rehberi/Q3 | wallstengine X 2132830847929897172
+## 15.12 19:40 $SPY $QQQ $TSLA $NVDA
+- KAPSAM 20: %10 düzeltme / %20 ayı eşiği tanımı, SPY ve QQQ kapanış fiyatları | kapanış (gün içi 15.12 son dakika verisi) | 6 Ekim zirvesi-15 Aralık | UW get_ticker_close_prices SPY 695,5/779,09; QQQ 634,54/759,66
+- KAPSAM 31: Dan Ives tahmini 475 dolar / TSLA 14.12 kapanışı 362,57 | analist tahmini / kapanış | 7 Aralık / 14 Aralık | ITV 07.12 + Alpha Vantage GLOBAL_QUOTE
+- NVDA: 6 Ekim zirvesinden ~%50, 3 trilyon dolar, 34/48 seans kırmızı | kapanış/gün içi | 49 işlem günü | KobeissiLetter 2132861817336582168, DeItaone; UW 1D (gün içi 120,10-123,02)
