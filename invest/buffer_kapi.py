@@ -19,7 +19,8 @@ if __name__ == "__main__":
     if not metin.strip(): sys.exit(0)
     # Enes 09.12 17:01: tweetlerimiz GÖRSELLİ olmalı (alıntı tweet ve taslak hariç)
     alinti = ((ti.get("metadata") or {}).get("twitter") or {}).get("retweet")
-    if not ti.get("assets") and not alinti and not ti.get("saveToDraft") and "edit_post" not in (j.get("tool_name") or ""):
+    gunaydin = bool(re.match(r"\s*g[üu]naydın", metin, re.I)) and len(metin.split()) <= 12  # Enes 15.12: günaydın görselsiz olabilir
+    if not ti.get("assets") and not alinti and not gunaydin and not ti.get("saveToDraft") and "edit_post" not in (j.get("tool_name") or ""):
         print("GÖRSEL DUR (Enes 09.12 17:01): tweetlerimiz görselli olmalı. assets ile görsel ekle (logo/kart/fiyat; yayinla_gorsel.sh).", file=sys.stderr)
         sys.exit(2)
     f = os.path.join(D, ozet(metin))
