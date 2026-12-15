@@ -1726,3 +1726,7 @@ KAPSAM 5,4: LEN hisse | opsiyonların fiyatladığı bilanço sonrası 1 günlü
 ## 15.12 22:20 $COHR $AVGO
 - BofA 2027 çip listesi: AVGO, MRVL, COHR, MU, SNPS; olası dip erken 2027 | tek kurum görüşü | wallstengine 15.12
 - COHR BofA (Arya) al'a yükseltti, hedef 325$ | 14.12 | UW get_analyst_ratings
+
+## 15.12 23:45 $RKLB $ORCL $NVDA
+- ~8 Mr $ Iridium alımı; FCC uydu ve spektrum lisans devrini onayladı | düzenleyici adım, kapanış değil | StockSavvyShay 2132935394060865865 (15.12), SpaceInvestor_D
+- 15,7 Mr $ Oracle tedarikçi finansmanının arkasında NVDA (iddia) | kaynaklara dayalı haber | Semafor (DeItaone, wallstengine 15.12)
