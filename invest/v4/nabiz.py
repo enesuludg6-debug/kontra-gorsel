@@ -71,14 +71,4 @@ dl = [l for l in open(os.path.join(D, "DONGU.md"), encoding="utf-8").read().spli
 atilan = [l for l in dl if re.search(r"Buffer 6b|shareNow|customScheduled", l)]
 print(f"\n== BUGÜN == {len(atilan)} tweet kaydı. Son konular:")
 for l in atilan[-8:]: print("  " + l[:150])
-# 5) Görüş takibi (Enes 15.12: 'sürekli düşün, yanlış sonuca vardık mı'): son 48 saatin görüşleri yeni veriyle hâlâ doğru mu?
-try:
-    import json as _j
-    sg = [_j.loads(l) for l in open(os.path.join(D, "alt_veri", "saglama_v4.jsonl"), encoding="utf-8") if l.strip()]
-    sinir = (simdi - dt.timedelta(hours=48)).replace(tzinfo=None).isoformat(timespec="minutes")
-    sg = [x for x in sg if x.get("t", "") >= sinir][-4:]
-    if sg:
-        print("\n== GÖRÜŞ TAKİBİ (son 48 saat) == Bugünkü taramada/veride bunları çürüten bir şey var mı? Varsa: güncelleme tweeti ('Dün X demiştim, yeni veri Y; görüşüm değişti/daraldı'), eski tweet silinmez.")
-        for x in sg: print(f"  {x.get('t','')[5:]} | {x.get('metin','')[:110]} | karşı: {x.get('karşı','')[:80]}")
-except FileNotFoundError: pass
 print("\nKural: invest/v4/KURALLAR.md (tek dosya). Nabız başına en çok 2 tweet; uygun konu yoksa tweet yok.")
