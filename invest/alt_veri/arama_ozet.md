@@ -1692,3 +1692,11 @@ ikinci derece: talkmarkets.com
 ## 15.12 16:15 $MET
 - MetLife US Group Benefits portal veri ihlali, 18 Kasım fark edildi, SEC bildirimi | şirket açıklaması | wallstengine/Kobeissi 15.12
 - DURUM-KONTROL $MET ihlal bildirimi: OLDU 15.12 SEC dosyası (Kobeissi/wallstengine)
+
+## 15.12 16:35 FED-YON
+- Fed 9.12 +25 bp (4,00-4,25) ARTIRIM döngüsü; ocak artırım olasılığı ~%77-85 (Polymarket %77 13.12, tahmin piyasaları %78-80, FedWatch ~%85) | yön ARTIRIM | UW haftaya bakış 13.12 + X taraması 15.12
+## 15.12 16:36 ÜFE
+- KAPSAM 0,3: ABD ÜFE nihai talep genel endeks | aylık değişim, önceki ay (ekim) | ekim 2026 | FirstSquawk/REDBOX 15.12 (BLS verisi)
+- KAPSAM 0,1: ABD ÜFE nihai talep genel endeks | aylık değişim, gerçekleşen (beklenti -0,1/-0,2) | kasım 2026 | FirstSquawk 15.12, UW takvim
+- KAPSAM 0,4: ABD ÜFE nihai talep gıda ve enerji hariç | aylık değişim, gerçekleşen (beklenti 0,2, önceki 0,3) | kasım 2026 | FirstSquawk 15.12
+- KAPSAM 5,7: ABD ÜFE genel endeks | yıllık, gerçekleşen (beklenti 5,9, önceki 6,5) | kasım 2026 | REDBOX 15.12
