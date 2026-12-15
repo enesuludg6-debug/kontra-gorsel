@@ -1,3 +1,5 @@
+> ARŞİV (Enes 15.12.2026 V4): tweet tarafının TEK kural dosyası artık invest/v4/KURALLAR.md. Bu dosya yalnız geçmiş başvuru içindir; nabız/hızlı tarama/takvim işleri bunu OKUMAZ.
+
 # NABIZ — her saat çalışan tek görevin adımları (KITAP2 Bölüm 0.3 ve 9)
 Temiz oturumda çalışır. Kural kaynağı yalnız invest/KITAP2.md. Uzun dosya okunmaz, gerekirse grep.
 

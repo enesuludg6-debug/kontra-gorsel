@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""V4 NABIZ BAŞLANGICI (Enes 15.12: her nabız yeni oturum, ajansız, kısa).
+  printf %s '<anahtar>' | python3 invest/v4/nabiz.py      -> kilit + takvim + tarama + sayaç (tek çıktı)
+  python3 invest/v4/nabiz.py hizli                        -> hızlı tarama (yalnız son dakika)
+  python3 invest/v4/nabiz.py bitir "<özet>"               -> DONGU tek satır + commit + push
+Kilit (hesap): AKTIF_HESAP.md HESAP_ID bu hesap değilse ve DONGU son kaydı 150 dk'dan yeniyse DUR;
+eskiyse (öbür hesabın kredisi bitmiş) bu hesap devralır (HESAP_ID yazılır) ve devam eder."""
+import os, re, sys, subprocess, datetime as dt
+D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # invest/
+R = os.path.dirname(D)
+TZ = dt.timezone(dt.timedelta(hours=3)); simdi = dt.datetime.now(TZ)
+arg = sys.argv[1:]
+
+def sh(cmd, t=300):
+    p = subprocess.run(cmd, shell=True, cwd=D, capture_output=True, text=True, timeout=t)
+    return (p.stdout + p.stderr).strip()
+
+def git_push(msg):
+    sid = os.environ.get("CLAUDE_CODE_SESSION_ID", "")
+    m = msg + "\n\nCo-Authored-By: Claude <noreply@anthropic.com>" + (f"\nClaude-Session: https://claude.ai/code/{sid}" if sid else "")
+    subprocess.run(["git", "add", "-A", "invest"], cwd=R)
+    subprocess.run(["git", "commit", "-qm", m], cwd=R, capture_output=True)
+    for _ in range(2):
+        subprocess.run(["git", "pull", "-q", "--rebase"], cwd=R, capture_output=True)
+        if subprocess.run(["git", "push", "-q"], cwd=R, capture_output=True).returncode == 0: return True
+    return False
+
+if arg[:1] == ["bitir"]:
+    ozet = " ".join(arg[1:]) or "nabız bitti"
+    with open(os.path.join(D, "DONGU.md"), "a", encoding="utf-8") as f:
+        f.write(f"- {simdi:%d.%m %H:%M} V4 {ozet}\n")
+    print("kayıt", "push tamam" if git_push(f"V4 nabız {simdi:%d.%m %H:%M}") else "PUSH HATA"); sys.exit()
+
+# 0) anahtar stdin'den (dosyaya yalnız ~/.gizli)
+if not sys.stdin.isatty():
+    k = sys.stdin.read().strip()
+    if len(k) >= 16 and "<" not in k:
+        os.makedirs(os.path.expanduser("~/.gizli"), exist_ok=True)
+        p = os.path.expanduser("~/.gizli/twitterapi_key"); open(p, "w").write(k); os.chmod(p, 0o600)
+
+# 1) kilit
+ak_yol = os.path.join(D, "AKTIF_HESAP.md"); ak = open(ak_yol, encoding="utf-8").read()
+ben = os.environ.get("CLAUDE_CODE_ACCOUNT_UUID", "")
+m = re.search(r"^HESAP_ID: *(\S+)", ak, re.M); aktif = m.group(1) if m else ""
+son = None
+for l in reversed(open(os.path.join(D, "DONGU.md"), encoding="utf-8").read().splitlines()[-40:]):
+    a = re.match(r"^- (\d\d)\.(\d\d) (\d\d):(\d\d)", l); b = None if a else re.match(r"^- (\d\d):(\d\d) \((\d\d)\.(\d\d)\)", l)
+    if a: g, ay, s, d = a.groups()
+    elif b: s, d, g, ay = b.groups()
+    else: continue
+    son = dt.datetime(simdi.year, int(ay), int(g), int(s), int(d), tzinfo=TZ); break
+sessiz = int((simdi - son).total_seconds() // 60) if son else 99999
+if aktif and ben and aktif != ben:
+    if sessiz < 150:
+        print(f"DUR: aktif hesap başka ({aktif[:8]}), {sessiz} dk önce çalıştı. Hiçbir şey yapma."); sys.exit()
+    ak = re.sub(r"^HESAP_ID: *\S+", f"HESAP_ID: {ben}", ak, flags=re.M)
+    open(ak_yol, "w", encoding="utf-8").write(ak)
+    with open(os.path.join(D, "DONGU.md"), "a", encoding="utf-8") as f:
+        f.write(f"- {simdi:%d.%m %H:%M} V4 DEVRAL: önceki hesap {sessiz} dk sessizdi, HESAP_ID {ben[:8]}\n")
+    git_push("V4 hesap devri")
+    print(f"DEVRAL: önceki hesap {sessiz} dk sessizdi; bu hesap devam ediyor. Enes'e PushNotification ile tek satır bildir.")
+print(f"KİLİT TAMAM ({simdi:%d.%m %H:%M} TSİ, son kayıt {sessiz} dk önce)")
+
+# 2) takvim
+if arg[:1] != ["hizli"]:
+    v = sh("python3 takvim.py vadesi")
+    print("\n== TAKVİM (vadesi gelen; en çok 2 tanesini yap) ==\n" + (v[:3000] or "yok"))
+
+# 3) tarama
+t = sh("HIZLI=1 python3 x_api/tara.py 0.5" if arg[:1] == ["hizli"] else "python3 x_api/tara.py 1.5")
+satir = [l for l in t.splitlines() if l.strip() and not l.startswith(("BAKIYE", "TR tarama", "TA taraması"))]
+print("\n== X TARAMASI ==\n" + "\n".join(x[:330] for x in satir[:16]))
+if "403" in t or "Unauthorized" in t: print("UYARI: X anahtar hatası olabilir -> Enes'e PushNotification")
+
+# 4) sayaç + son konular
+bugun = simdi.strftime("%d.%m")
+dl = [l for l in open(os.path.join(D, "DONGU.md"), encoding="utf-8").read().splitlines()[-120:] if l.startswith(f"- {bugun}") or f"({bugun})" in l]
+atilan = [l for l in dl if re.search(r"Buffer 6b|shareNow|customScheduled", l)]
+print(f"\n== BUGÜN == {len(atilan)} tweet kaydı. Son konular:")
+for l in atilan[-8:]: print("  " + l[:150])
+print("\nKOTA: en az 4 aday seç, en az 2'sini at (KURALLAR §2). Kural: invest/v4/KURALLAR.md")

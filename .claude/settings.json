@@ -2,8 +2,13 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "mcp__buffer__create_post|mcp__buffer__edit_post",
-        "hooks": [{"type": "command", "command": "python3 /home/claude/kontra-gorsel/invest/buffer_kapi.py"}]
+        "matcher": "mcp__buffer__create_post|mcp__buffer__edit_post|mcp__afc01b01-cad0-4786-a1df-e89fbeabffed__create_post|mcp__afc01b01-cad0-4786-a1df-e89fbeabffed__edit_post|mcp__Buffer__create_post|mcp__Buffer__edit_post",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /home/claude/kontra-gorsel/invest/buffer_kapi.py"
+          }
+        ]
       }
     ]
   }

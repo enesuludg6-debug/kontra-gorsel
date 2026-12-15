@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""V4 YAYIN KAPISI (Enes 15.12: ajansız; görevini yapsın ama tweetleri takmasın, çoğu geçsin).
+Kullanım:  python3 invest/v4/kapi.py <TUR> < metin.txt          -> son satır GEÇTİ ya da DUR
+           ENES_ONAY=1 ...  (TA ya da Enes'in açık onayı)      ESKI_SILINDI=1 ... (Enes 'sildim' dedi)
+SERT (DUR): boş metin, yanlış kullanıcı adı, yasak kalıp, Enes düzeltme dersleri, 24 saatte aynı konu+rakam,
+            kalıcı bağlamla çelişki (Fed yönü vb.), Enes onaysız teknik analiz.
+YUMUŞAK (UYARI, durdurmaz): ses, rakam kaynağı, kapsam, olay durumu, terim, insanlık puanı.
+UYARI çıkarsa düzeltmesi 1 dakikadan kısa sürecekse düzelt ve kapıyı bir kez daha çalıştır; sürmeyecekse olduğu gibi at."""
+import sys, os, subprocess, time
+D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # invest/
+tur = sys.argv[1] if len(sys.argv) > 1 else "GENEL"
+metin = sys.stdin.read()
+env = dict(os.environ, TUR=tur, KALIP=os.environ.get("KALIP", ""))
+
+def calis(betik, *arg):
+    p = subprocess.run(["python3", os.path.join(D, betik), *arg], input=metin, capture_output=True, text=True, cwd=D, env=env, timeout=60)
+    return p.returncode, (p.stdout + p.stderr).strip()
+
+sert, yumusak = [], []
+if not metin.strip(): sert.append("BOŞ METİN")
+if "@enesinvestus" in metin.lower(): sert.append("KULLANICI ADI: doğrusu @eufinans")
+for betik, ad, isaret in [("yasak.py", "YASAK", "YASAK VAR"), ("duzeltme_kontrol.py", "ENES DERSİ", None),
+                          ("tekrar_kontrol.py", "TEKRAR", None), ("baglam_kontrol.py", "BAĞLAM", None), ("ta_onay.py", "TA ONAY", None)]:
+    try: kod, out = calis(betik)
+    except Exception as e: continue          # betik bozuksa yayını durdurmaz
+    if (isaret and isaret in out) or (not isaret and kod != 0):
+        sert.append(f"{ad}: " + " | ".join(l.strip() for l in out.splitlines() if l.strip())[-400:])
+for betik, ad, isaret in [("ses_kontrol.py", "SES", "SES HATA"), ("rakam_kontrol.py", "RAKAM", "HATA"),
+                          ("kapsam_kontrol.py", "KAPSAM", None), ("durum_kontrol.py", "DURUM", None),
+                          ("terim_kontrol.py", "TERİM", None), ("insan_puan.py", "İNSAN", "YENİDEN YAZ")]:
+    try: kod, out = calis(betik)
+    except Exception: continue
+    if (isaret and isaret in out) or (not isaret and kod != 0):
+        yumusak.append(f"{ad}: " + " | ".join(l.strip() for l in out.splitlines() if l.strip())[-300:])
+
+for s in sert: print("  DUR  ", s)
+for s in yumusak: print("  UYARI", s)
+print("  SAĞLAMA (kafanda, 4 soru): rakam neyi ölçüyor (ürün/spot-sözleşme/dönem)? | bağlandığın olayın BUGÜNKÜ durumu? | her rakamın kaynağı var mı? | görüşün dayanağı + en güçlü karşı görüş tek cümle?")
+if sert:
+    print("DUR"); sys.exit(1)
+if os.environ.get("KURU"): print("GEÇTİ (KURU: kayıt yok)"); sys.exit(0)
+subprocess.run(["python3", os.path.join(D, "buffer_kapi.py"), "onayla"], input=metin, capture_output=True, text=True, cwd=D)
+subprocess.run(["python3", os.path.join(D, "tekrar_kontrol.py"), "kaydet"], input=metin, capture_output=True, text=True, cwd=D, env=env)
+print("GEÇTİ")

@@ -1,3 +1,5 @@
+> ARŞİV (Enes 15.12.2026 V4): tweet tarafının TEK kural dosyası artık invest/v4/KURALLAR.md. Bu dosya yalnız geçmiş başvuru içindir; nabız/hızlı tarama/takvim işleri bunu OKUMAZ.
+
 # NABIZ — 90 dakikada bir tek görev (KITAP3)
 NABIZ 90 DK + ZORUNLU TWEET (Enes 15.12 01:45: 'nabız taramayı 1.5 saatte bir yap ama hepsinde kesinlikle bir tweet atmak zorundasın'; bu kural aşağıdaki saatlik/2 saatlik ve 'tweetsiz kapanış' kurallarının ÖNÜNDEDİR):
 - Saatler her gün (hafta sonu dahil): 10:05 11:35 13:05 14:35 16:05 17:35 19:05 20:35 22:05 23:35 TSİ; sıradaki zaman `python3 invest/nabiz_zaman.py`.

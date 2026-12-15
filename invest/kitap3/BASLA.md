@@ -1,3 +1,5 @@
+> ARŞİV (Enes 15.12.2026 V4): tweet tarafının TEK kural dosyası artık invest/v4/KURALLAR.md. Bu dosya yalnız geçmiş başvuru içindir; nabız/hızlı tarama/takvim işleri bunu OKUMAZ.
+
 # ENESINVESTUS — GİRİŞ (KITAP3, Enes 04.12.2026 22:41 "her şeyi onaylıyorum")
 Tek kural kaynağı bu klasör. Eski dosyalar (KURAL_DIZINI, SADE, KITAP, KITAP2, eski BASLA, gorevler/) arsiv/ altında, okunmaz.
 Bu dosya her oturumda okunur; ayrıntı ilgili skill dosyasında, yalnız o iş yapılırken açılır.
