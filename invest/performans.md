@@ -526,3 +526,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 21:49 | AKIS | SPCX karanlık havuz 999.300 hisse 148;1 mn $ blok | logo | 6b218b6b93c5b5ab8e471361 |
 | 15.12 | 22:07 | BEKLENTI | Yarın perakende satışlar; PMI; JBL ve LEN bilanço beklenen hareket | logo | 6b218fed8d03dfd0b222a9af |
 | 15.12 | 22:08 | VIRAL | [kendi] BofA 2027 çip listesi; COHR al yükseltme (viral_bul 1.0) | logo | 6b219010f3e0f254b8fc9214 |
+| 15.12 | 23:36 | SONDAKIKA | RKLB Iridium FCC onayı (alıntı) | alinti | 6b21a4e962f2d14a9b00b19b |
