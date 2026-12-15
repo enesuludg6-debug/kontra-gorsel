@@ -1714,3 +1714,7 @@ ikinci derece: talkmarkets.com
 ## 15.12 20:55 $LMND
 - Wininger (President, direktör) 28.000 hisse x 36,08 $ = 1,01 mn $, Form 4 P, 14.12, 10b5-1 değil, sahiplik 4.416.873 -> 4.444.873 | açık piyasa alımı | UW get_insider_transactions
 - KAPSAM 0,6: Wininger'in kendi LMND payı | pozisyon artışı (28.000/4.416.873) | 14.12 | UW Form 4
+
+## 15.12 21:50 $SPCX
+- 999.300 hisse x 148,2 $ = 148,1 mn $, günlük hacmin %2,8 (36.150.842 hisse o an) | tek karanlık havuz işlemi (yön yok) | 15.12 15:47 UTC UW get_dark_pool_trades
+- KAPSAM 0,6: tek işlem, o ana kadarki hacme oranı | UW
