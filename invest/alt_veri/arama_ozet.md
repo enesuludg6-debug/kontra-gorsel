@@ -1643,3 +1643,5 @@ ikinci derece: talkmarkets.com
 - KAPSAM 322: standart DRAM | fiyat tahmini (Omdia) | 2026 yıllık | Reuters
 - KAPSAM 30: standart DRAM | fiyat tahmini (Omdia) | 2027 artış ve 2029 düşüş | Reuters
 - KAPSAM 12: standart DRAM | fiyat tahmini (Omdia) | 2028 | Reuters
+- KAPSAM 45,8: 512Gb TLC NAND wafer | spot | 19.10-08.12 | TrendForce haftalık (14.12 21:55 bloğu)
+- KAPSAM 0-5: NAND | sözleşme fiyatı tahmini | 1Ç27 | TrendForce 19.11
