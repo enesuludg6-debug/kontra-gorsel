@@ -9,6 +9,10 @@ D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GORUS = r"\b(bence|bana göre|beğendim|beğenmedim|düşünüyorum|bekliyorum|sanmıyorum|ucuz|pahalı|abartılı|gürültü|tezi bozar|tezi bozmaz|olumlu|olumsuz|zayıf|güçlü|demek ki|bu yüzden|bu da gösteriyor|işaret ediyor|tutuyorum|eklemem|ekleyeceğim|bakacağım|endişe|risk)"
 gorus = re.findall(GORUS, tl)
 cikti = []
+# VADELİ (Enes 15.12): sabah vadeliler tweetinde yalnız bilgi, görüş yok
+if os.environ.get("TUR", "").upper().startswith("VADELI") and gorus:
+    cikti.append(f"DUR VADELİ GÖRÜŞSÜZ (Enes 15.12): vadeliler tweetinde yalnız bilgi verilir, görüş/yorum yok ({', '.join(sorted(set(gorus))[:4])}). Görüş cümlesini sil.")
+    gorus = []
 if gorus:
     s = os.environ.get("SAGLAMA", "")
     p = {k.strip().lower(): v.strip() for k, v in (x.split(":", 1) for x in s.split("|") if ":" in x)}

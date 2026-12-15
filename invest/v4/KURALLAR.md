@@ -73,6 +73,7 @@ Nabız sonunda (tweet olmasa da) `python3 invest/v4/nabiz.py bitir "<tek satır 
 - Hızlı taramada nabiz.py "İŞ YOK" derse hiçbir şey yapma, bitir (kayıt yazılmıştır).
 
 ## 10. Eski kurallardan taşınanlar (15.12 karşılaştırması; ayrıntı gerekirse kitap3'te grep)
+- VADELİ (Enes 15.12): sabah vadeliler tweeti (TUR=VADELI) YALNIZ BİLGİ: endeks vadelileri, yüzde değişim, varsa günün olayı; görüş, yorum, 'bence', beklenti yok. Kapı durdurur.
 - GÜNAYDIN 10:05: görselsiz, en çok 12 kelime, rakam/$TICKER/link yok. Sabah dörtlüsü, vadeli, GEX, sektör: takvim işi + varsa `brif/<is>.py` (ham veri modele yüklenmez). Hafta sonu VIX/korku yerine haftalık değişim ve kripto korku endeksi.
 - GÜNLÜK ASGARİLER: en az 1 opsiyon akışı (kontrat UW get_flow_alerts ile doğrulanır), en az 1 favori analist fikri (Shay, Serenity, Venu, Akdağ), en az 2 UZUN tweet (4+ paragraf; konu zayıfsa uzatılmaz), 2-8 alıntı, 5+ viral benzer. Flood (3-5 parça) günde en çok 2. Neden→sonuç zincir cümlesi günde en çok 1. Seri adları tweette başlık olmaz.
 - HEMEN: önce 1-2 cümlelik kısa tweet + logo, shareNow (hedef haberden yayına 15 dk); ayrıntı 30 dk içinde kendi tweetini alıntılayan ikinci tweetle. Büyük konuda (bilanço, büyük son dakika) `x_api/arastir.py "<sorgu>"` bir kez; uzman görüşü kendi sözümle, @hesap yazmadan.
