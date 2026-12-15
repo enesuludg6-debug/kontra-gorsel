@@ -89,22 +89,11 @@
   "🚀🚀"
  ],
  "tarama_basi_kredi_tavan": 450,
- "gunluk_tweet_kredi_tavan": 8000,
+ "gunluk_tweet_kredi_tavan": 6500,
  "hafta_sonu_saatleri_tsi": [
-  10,
-  11,
   12,
-  13,
-  14,
-  15,
-  16,
-  17,
   18,
-  19,
-  20,
-  21,
-  22,
-  23
+  22
  ],
  "hedef_gun": 62
 }

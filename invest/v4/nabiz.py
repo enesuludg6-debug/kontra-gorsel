@@ -82,4 +82,4 @@ try:
         print("\n== GÖRÜŞ TAKİBİ (son 48 saat) == Bugünkü taramada/veride bunları çürüten bir şey var mı? Varsa: güncelleme tweeti ('Dün X demiştim, yeni veri Y; görüşüm değişti/daraldı'), eski tweet silinmez.")
         for x in sg: print(f"  {x.get('t','')[5:]} | {x.get('metin','')[:110]} | karşı: {x.get('karşı','')[:80]}")
 except FileNotFoundError: pass
-print("\nKural: invest/v4/KURALLAR.md (tek dosya). Nabız başına 1-3 tweet (aralıklarla, sabit olmayan zamanlarda), günlük hedef hafta içi 20-25.")
+print("\nKural: invest/v4/KURALLAR.md (tek dosya). Nabız başına 2-3 tweet, günlük hedef hafta içi 20-25.")
