@@ -439,3 +439,4 @@
 - 20:37 (15.12) AUTO (AKIS): g/20261215_2055_nvda_opsiyon.jpg (kart) - UW get_flow_alerts 15.12; balina_yon YONLU_ZAYIF; seri_balina Buffer 6b217ad1fa8d7040bdd593f5. Son 3 duzen: alinti, logo, kart.
 - 20:38 (15.12) AUTO (INSIDER): g/20261215_2100_lmnd.jpg (logo) - UW get_insider_transactions Form 4 P 14.12; seri_iceriden Buffer 6b217afcdd9e454c6cdf6101. Son 3 duzen: logo, kart, logo.
 - 15.12 20:38 V4 2 tweet: AKIS (NVDA 120 put 4,4 mn $ balina), INSIDER (LMND Wininger 1,01 mn $). Takvim: gex/yonlendirme_taslak anı geçmiş bitti; oi_birikim/sektor/uzun_yazi/viral_4 3 tweet işi sınırı ve kota nedeniyle gün/pencere dışı bitti (ertelenemedi). MU balinası 13:30 MU tweetiyle TEKRAR DUR, atlandı; CLF zaten 14:50'de atılmıştı.
+- 15.12 21:36 V4 HIZLI: HEMEN yok; adaylar (Williams 2027 faiz artışı, RBA altın satışı) birincil kaynakla doğrulanamadı, tweet yok
