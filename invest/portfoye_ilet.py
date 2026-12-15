@@ -4,7 +4,7 @@ X taramasında çıkan şeyler portföyü ilgilendiriyorsa ona iletilecek; o tam
 
 Tweet tarafı yalnız HAM bilgi iletir: ne, kim, kaynak, bağlantı. Yorum, öneri, 'ben olsam' YOK.
 Kutu: portfoy/gelen/tweet_tarafi.jsonl  (aynı ref ikinci kez yazılmaz)
-ÜST SINIR: günde X-TARAMA 5, TWEET 3, TWEET-ARASTIRMA 4 (en önemliler önce: portföy hissesi > rakamlı/yüksek puan > çoklu sinyal).
+ÜST SINIR: günde X-TARAMA 5, TWEET 3, TWEET-ARASTIRMA 10 (en önemliler önce: portföy hissesi > rakamlı/yüksek puan > çoklu sinyal).
 İlgili hisseler: portfoy/veri/ilgili_tickerlar.json (portföy + 07 izleme listesi B rakip/emsal; portföy tarafı günceller)
 
 OTOMATİK:
@@ -40,7 +40,7 @@ def mevcut_refler():
 
 
 # ÜST SINIR (Enes 15.12 02:40: 'en önemlileri at, krediyi az yiyecek sınırda tut'; en düşük paket, haftalık limit 3 gün yetmedi)
-GUNLUK = {"X-TARAMA": 5, "TWEET": 3, "TWEET-ARASTIRMA": 10**6}   # Enes 15.12: araştırma iletisinde sınır yok
+GUNLUK = {"X-TARAMA": 5, "TWEET": 3, "TWEET-ARASTIRMA": 10}   # Enes 15.12 (sonra): araştırma iletisinde günlük üst sınır 10
 
 
 def bugun_sayi(tur):
