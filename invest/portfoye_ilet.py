@@ -105,7 +105,7 @@ def oku():
     yeni = L[son:]
     for l in yeni:
         k = json.loads(l)
-        print(f"- [{k['z']}] {k['tur']} {','.join(k['tik'])} {k.get('kim', '')}: {k['bilgi'][:400]} | {k.get('kaynak', '')}")
+        print(f"- [{k['z']}] {k['tur']} {','.join(k['tik'])} {k.get('kim', '')}: {k['bilgi'][:400]} | {k.get('kaynak', '')}" + (f"\n    ARAŞTIRILACAK SORU/KUŞKU: {k['soru']}" if k.get('soru') else ""))
     if not yeni: print("İLETİ KUTUSU: yeni kayıt yok")
     os.makedirs(os.path.dirname(OKUNDU), exist_ok=True); open(OKUNDU, "w").write(str(len(L)))
 
@@ -121,8 +121,13 @@ if __name__ == "__main__":
         bilgi = g("--bilgi")
         if re.search(r"(?i)\b(bence|ben olsam|öneri|al\b|sat\b|azalt|artır)", bilgi):
             sys.exit("İLET HATA: yalnız ham bilgi (Enes 15.12: tweet tarafı yorum yapmaz). Yorum/öneri kelimesini çıkar.")
-        n = yaz([{"tur": "TWEET-ARASTIRMA", "tik": tk, "bilgi": bilgi, "kim": "tweet tarafı", "kaynak": g("--kaynak"),
-                  "ref": "m:" + hashlib.sha1(bilgi.encode()).hexdigest()[:16]}])
+        soru = g("--soru")   # Enes 15.12: piyasadaki kuşku / açık soru da iletilir, portföy tarafı araştırır (yorum değil, soru)
+        if re.search(r"(?i)\b(bence|ben olsam|öneri|al\b|sat\b|azalt|artır)", soru):
+            sys.exit("İLET HATA: --soru yalnız soru/kuşku olmalı, öneri/yorum değil.")
+        kayit = {"tur": "TWEET-ARASTIRMA", "tik": tk, "bilgi": bilgi, "kim": "tweet tarafı", "kaynak": g("--kaynak"),
+                 "ref": "m:" + hashlib.sha1((bilgi + soru).encode()).hexdigest()[:16]}
+        if soru: kayit["soru"] = soru
+        n = yaz([kayit])
         print("portföye iletildi" if n else "zaten iletilmiş")
     elif a[0] == "kayit":  # kayit.py çağırır: konu + kaynak satırı
         konu, dongu = a[1], a[2] if len(a) > 2 else ""
