@@ -1631,3 +1631,6 @@ ikinci derece: talkmarkets.com
 
 ## 15.12 12:55 BofA FMS
 - nakit 3,5%; yumusak inis 59% (onceki 50%); uzun USD en kalabalik (Oca 2023 beri ilk); capex isteyen 14% | BofA aralik FMS | @wallstengine 15.12
+
+## 15.12 13:05 $ORCL
+- 110 Mr ertelenen nakit (40 onodeme/45 musteri donanim/25 vendor); 15,7 Mr vendor kredi %5,5 5y; net capex ~70 Mr; 2Y FCF ~-5 Mr | Oracle FY27 Q2 cagri transkripti (14.12) | Bigdata.com Quartr
