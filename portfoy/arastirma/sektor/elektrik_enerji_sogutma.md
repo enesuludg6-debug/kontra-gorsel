@@ -324,3 +324,5 @@ Barclays için yeni bulgu sektör düzeyinde (türbin, 800V). DB ve Wolfe'un gü
 - **Siyaset:** Sacks moratoryumları eleştirdi (@TheChiefNerd 12.12): federal tarafta moratoryuma karşı ses, eyalet riskini azaltmaz.
 - **Çapraz not (makro):** Deloitte'a göre belleğin capex payı %30 → %36 (2027); capex toplamı aynı kalırsa veri merkezi binası/güç payı sıkışabilir. Ayı tezine yeni mekanizma, oturum 3'te kurum görüşleriyle sınanacak.
 - **Sonuç:** sektör tez olasılığı 62 aynen; sıvı soğutma araması sonuç vermedi (0 tweet, sorgu daraltılacak). X arama toplamı 6 + 6 = 12.
+
+**DÜZELTME (15.12, bağımsız denetim):** Delta'nın CFO'su stok değer düşüklüğünü başlıca müşteri sipariş ayarlamalarına bağladı; saha gecikmesi ve parça kıtlığı stok artışının nedenleri arasında (Taipei Times 31.10, bnext). Yukarıdaki "saha gecikmesi yüzünden değer düşüklüğü" ifadesi yanlıştı. Kanıt gecikme (B) yönünde zayıflar; VRT kartında hazırlık %60 ve sektör tezi 59 değişmedi (kanıt olasılığa zaten işlenmemişti).

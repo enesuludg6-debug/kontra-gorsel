@@ -17,3 +17,5 @@
 3. **Ayırt edici:** Q2 10-Q'nun zamanında gelmesi ve Madde 4'te "önemli kontrol değişikliği" yazıp yazmaması. "Anlaşmazlık yok" kalıp ifadedir, ayırt edici değildir.
 4. **Hüküm:** 4.02 ~%3, geç dosyalama ~%5, önemli zayıflık ~%8 (yargı; taban oran ölçülmedi). Tez etkisi 0.
 5. **Fikrimi ne değiştirir:** NT 10-Q, EY değişimi, Mocciaro'nun 01.03'ten önce tamamen ayrılması ya da CFO'nun ayrılması → en az ±7 ve tam yeniden analiz.
+
+**DÜZELTME (15.12, bağımsız denetim):** Ciena CFO'sunun "denge 2028'den önce beklenmiyor" sözü genel optik bileşen arzı içindir; örnekleri pompa lazeri ve seramik paketleme, InP adı geçmiyor. LightCounting görüşü Nisan 2026 tarihlidir. InP'ye uyarlama bizim çıkarımımız, bu yüzden InP kıtlığı hükmü **%75 → %70** (ön hükme dönüldü). COHR tezi 55 aynen.

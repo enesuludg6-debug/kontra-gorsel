@@ -401,3 +401,5 @@ Kör puan, ad ve piyasa değeri çıkarılmış rakam satırlarına verildi. **S
 - **Görüşüm şimdi:** %55, değişmedi. Ciena/BofA (+) ile ROIC/değerleme (−) dengeleniyor; nakit, pist, ön ödeme ve stok daha önce sayıldı, tekrar sayılmadı. Değerleme tezin doğruluğunu değil alım kararını etkiler.
 - **Olgunluk:** 3 oturum ✓ · ≥40 kaynak ✓ (72) · 4 çeyrek ve ≥2 döküm ✓ · ≥3 kurum ✓ (not özeti düzeyinde) · 2 rakip ✓ · band ✓ · tez kartı ✓ · muhakeme ✓ · **X'te 3 boğa + 3 ayı ✗** (X'te ciddi ayı bulunamadı; bu oturumda X okunamadı, ayı görüşleri web'den sınandı). → **Olgun değil;** X erişimi gelince kısa 4. oturum yalnız bu iş için.
 - **Açık sorular → 4. oturum:** X'te 3 ayı görüşü; Q1 FY27 segment kârı; Barclays birincil dökümü; BofA notunun gerekçesi; Beneish M ve Piotroski F (hâlâ hesaplanmadı).
+
+**DÜZELTME (15.12, bağımsız denetim):** Ciena CFO'sunun "denge 2028'den önce beklenmiyor" sözü genel optik bileşen arzı içindir; örnekleri pompa lazeri ve seramik paketleme, InP adı geçmiyor. LightCounting görüşü Nisan 2026 tarihlidir. InP'ye uyarlama bizim çıkarımımız, bu yüzden InP kıtlığı hükmü **%75 → %70** (ön hükme dönüldü). COHR tezi 55 aynen.

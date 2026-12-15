@@ -35,4 +35,4 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 | 25 | 15.12.2026 | 27.01.2027 FOMC'de 25 bp artış | %78 | 27.01.2027 | | Üç sayı: biz 78 · piyasa 80 (FedWatch) · kurum 6/8 evet |
 | 26 | 15.12.2026 | Kasım çekirdek ÜFE aylık ≤ %0,2 | %57 | 15.12.2026 | | Üç sayı: biz 57 · piyasa yok · kurum medyanı 0,2; olay görevi 17:15 işler |
 | 27 | 15.12.2026 | RKLB 15.12.2027 kapanışı >61,2 $ (+%7,5) | %45 | 15.12.2027 | | Muhakeme 20261215_rklb_degerleme_carpani |
-| 28 | 15.12.2026 | InP kıtlığı Aralık 2027'ye kadar sürer (ölçü: LITE karşılayamadığı talep oranı ≥%15) | %75 | 31.12.2027 | | Muhakeme 20261215_cohr_cao_inp |
+| 28 | 15.12.2026 | InP kıtlığı Aralık 2027'ye kadar sürer (ölçü: LITE karşılayamadığı talep oranı ≥%15) | %70 | 31.12.2027 | | Muhakeme 20261215_cohr_cao_inp |

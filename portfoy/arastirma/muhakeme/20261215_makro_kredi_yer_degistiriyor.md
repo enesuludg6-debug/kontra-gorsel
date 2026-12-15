@@ -2,7 +2,7 @@
 
 1. **Soru:** 31.01.2027'de HY OAS <%4,0 **ve** ORCL 5 yıllık CDS <400 bp mi (A: sınırlı), yoksa en az biri aşıldı mı (B: yayılıyor)? Katman: makro.
 2. **Pozisyonlar:**
-   - A: MS/Wilson (14.12); CRWV'ye sözleşme teminatıyla %7,4'ten 4,3 mr $ veren kreditörler; ORCL CDS'inin sonuç sonrası gerilemesi. Bağımsız hat: 2 (CRWV kredisi ve CDS aynı piyasa kökü sayılabilir).
+   - A: (MS/Wilson 14.12 notu hisse ve kâr üzerine, kredi yayılımına dair söz yok; denetimle A hattından çıkarıldı) CRWV'ye sözleşme teminatıyla %7,4'ten 4,3 mr $ veren kreditörler; ORCL CDS'inin sonuç sonrası gerilemesi. Bağımsız hat: 1-2 (CRWV kredisi ve CDS aynı piyasa kökü sayılabilir).
    - B: TD, Apollo, Amundi (ikinci el); ORCL'nin BBB− notla HY priminde işlem görmesi. Bağımsız hat: 2.
 3. **Anlaşmazlık türü:** tanım ("neocloud" ORCL'yi kapsıyor mu?) ve ufuk (6 hafta / 2027 2. yarı). Tanım eşitlenince ("borçla büyüyen YZ halkası") bugünkü veride iki taraf çelişmiyor.
 4. **Taban oran:** HY OAS 3,76'dan 6-7 haftada 24 bp açılması nadir değil; 09 #11'deki tahminimiz (<%4,0 olasılığı %70) dışarıdan bakış. ORCL CDS şartı eklenince ~%58.
