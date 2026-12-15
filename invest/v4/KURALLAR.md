@@ -85,5 +85,5 @@ Nabız sonunda (tweet olmasa da) `python3 invest/v4/nabiz.py bitir "<tek satır 
 - KUYRUK: customScheduled tweet atılmadan önce fiyat %3+ saptıysa `tazelik.py` ile düzelt, edit_post.
 - KAPI 3. deneme: kalan tek mekanik hata (tek kelime, ek, ad biçimi, kaynak satırı) düzeltilip 4. kez denenir; Enes'e sorulmaz.
 - ÖĞRENME: Enes bir tweeti siler/düzeltirse `duzeltme_kontrol.py ekle` + `olcum.py geri ekle`; haftalık rüya ve karne takvim işleriyle (kural bütçesi artık bu dosya, 90 satır).
-- PORTFÖY: tara.py ve kayit.py ham bilgiyi portföye kendisi iletir; tweet tarafı portföy yorumu yapmaz, Enes'e portföy mesajı atmaz. Enes portföy görseli isterse (yalnız canlı sohbet): `portfoy/kod/portfoy_rapor_nakit.py`, yalnız Enes'e, ASLA tweet/Buffer.
+- PORTFÖY: tara.py ve kayit.py ham bilgiyi portföye kendisi iletir (günlük üst sınırlı); portföy ya da ilgili hisseyi (portfoy/veri/ilgili_tickerlar.json) etkileyen ARAŞTIRMA bulgusu (rakam, kurum tahmini, belge) ayrıca `portfoye_ilet.py ilet --tik .. --bilgi .. --kaynak ..` ile elle iletilir; tweet tarafı portföy yorumu yapmaz, Enes'e portföy mesajı atmaz. Enes portföy görseli isterse (yalnız canlı sohbet): `portfoy/kod/portfoy_rapor_nakit.py`, yalnız Enes'e, ASLA tweet/Buffer.
 - BAĞLAYICI: Buffer aracı yoksa tweet atma, Enes'e tek PushNotification; Unusual Whales yoksa opsiyon işlerini atla.
