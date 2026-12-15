@@ -39,7 +39,8 @@ Portföy tarafı (portfoy/) bu dosyadan etkilenmez.
 - İyi giden türler (veri, 15.12): SONDAKIKA, VERI, AKIS (opsiyon/blok), EGITICI, BEKLENTI, VADELI. Zayıf: BILANCO-DETAY, uzun 13F detayı, çağrı/yönlendirme.
 
 ## 5. Kapı (ajansız, tek komut)
-`printf '%s' "<metin>" | python3 invest/v4/kapi.py <TUR>`  → son satır GEÇTİ ya da DUR.
+`printf '%s' "<metin>" | SAGLAMA="dayanak: <tweetteki rakam> | karşı: <en güçlü karşı görüş> | cevap: <veriyle neden yine de böyle>" python3 invest/v4/kapi.py <TUR>`  → son satır GEÇTİ ya da DUR.
+- GÖRÜŞ SAĞLAMASI (Enes 15.12, sert): görüş/hüküm içeren tweette SAGLAMA zorunlu; dayanak tweetteki bir rakamı içermeli, cevap karşı görüşe veriyle yanıt vermeli. Yazmadan önce sor: rakam bu sonucu gerçekten taşıyor mu, asıl belirleyici kalemi atladım mı, hükmü hisse tepkisinden mi çıkardım? Cevap yoksa görüşü koşullu yaz ya da çıkar. Kapı ayrıca açıklanmamış çelişkiyi (beğendim + beklentinin altında) durdurur; fiyattan hüküm, aşırı kesinlik, yarım çıkarım ve nedensellik hatası için uyarır.
 - DUR (sert): yasak kalıp, Enes'in düzeltme dersleri, 24 saatte aynı konu+rakam, bağlam çelişkisi, onaysız TA, yanlış kullanıcı adı. Düzelt, en çok 2 kez dene; geçmezse adayı bırak, sıradakine geç.
 - UYARI (yumuşak: ses, rakam kaynağı, kapsam, durum, terim, insanlık): durdurmaz. Hızlı düzelebiliyorsa düzelt, yoksa at.
 - Kapı GEÇTİ'den sonra metin DEĞİŞMEZ (Buffer kancası onaysız metni durdurur).
