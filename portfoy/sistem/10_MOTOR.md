@@ -1,6 +1,6 @@
 # 10 · Motor: tek günlük görev ve olay görevleri
 
-Bütün portföy işi tek bir zincir görevle yürür: **"Portföy: günlük araştırma"**, her gün 07:43 TSİ. Eski ayrı görevler (genel kontrol 5 günde bir, X taraması 10 günde bir, derin kontrol 15 günde bir, rakip ve kendi bilanço görevleri, 13F, çeyreklik inceleme) bu motorun **modülleridir**. Takvime göre aynı oturumda çalışırlar, ayrı görev olarak kurulmazlar.
+Bütün portföy işi tek bir günlük görevle yürür: **"Portföy: motor"** (yeni oturumlu sabit görev, her gün 07:43 TSİ; Enes 15.12 kredi, eski "Portföy: günlük araştırma" zinciri kapatıldı). Eski ayrı görevler (genel kontrol 5 günde bir, X taraması 10 günde bir, derin kontrol 15 günde bir, rakip ve kendi bilanço görevleri, 13F, çeyreklik inceleme) bu motorun **modülleridir**. Takvime göre aynı oturumda çalışırlar, ayrı görev olarak kurulmazlar.
 
 Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 

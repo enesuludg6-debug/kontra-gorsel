@@ -1634,3 +1634,12 @@ ikinci derece: talkmarkets.com
 
 ## 15.12 13:05 $ORCL
 - 110 Mr ertelenen nakit (40 onodeme/45 musteri donanim/25 vendor); 15,7 Mr vendor kredi %5,5 5y; net capex ~70 Mr; 2Y FCF ~-5 Mr | Oracle FY27 Q2 cagri transkripti (14.12) | Bigdata.com Quartr
+
+## 15.12 13:10 KAYNAK Omdia DRAM (Emir yanıtı, Enes ekran görüntüsü)
+- Omdia (Reuters, @wallstengine 15.12): standart DRAM fiyatı 2026 +%322, 2027 +%30, 2028 -%12, 2029 -%30 | tahmin | yıllık
+- Kendi hesap: 4,22 x 1,30 x 0,88 x 0,70 = 3,38 -> 2029 fiyatı 2025'in ~3,4 katı
+- KAPSAM 75: Micron üretimi (bit) | sözleşmeye bağlı pay | mali 2027 | Micron 4Ç26 görüşmesi 30.09 (stockanalysis, fool)
+- MU bilanço 17.12 (takvim, DURUM-KONTROL BEKLİYOR)
+- KAPSAM 322: standart DRAM | fiyat tahmini (Omdia) | 2026 yıllık | Reuters
+- KAPSAM 30: standart DRAM | fiyat tahmini (Omdia) | 2027 artış ve 2029 düşüş | Reuters
+- KAPSAM 12: standart DRAM | fiyat tahmini (Omdia) | 2028 | Reuters

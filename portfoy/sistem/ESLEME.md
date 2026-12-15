@@ -156,6 +156,6 @@ Hiçbir onaylı kural düşürülmedi. "Değişti" yazanlar Enes'in 14.12 v2 kar
 | Sektör içi huni, darboğaz sahibi, elenenlerin takibi | 30 §7 |
 | Ö-30 risk/getiri tek formül (Enes 15.12) | 40 §13-2 |
 | Ö-31 ortak olay notu (Enes 15.12) | 10 §5 |
-| X ön taraması motor oturumunda (Enes 15.12) | 10 §6 |
+| X taraması olay görevinin kendi oturumunda, anahtar stdin (Enes 15.12 kredi; eski: ön tarama motor oturumunda) | 10 §6 |
 | Analist soru-cevap okuması (Enes 15.12) | 50 §6 |
 | Cevapsız analist sorusunun araştırılması (Enes 15.12) | 50 §6-6 |

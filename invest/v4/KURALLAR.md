@@ -15,7 +15,8 @@ TEK SOHBET (Enes 15.12): Enes'le tweet konusunda canlı iş YALNIZ oturum 465244
 
 ## 2. Nabız akışı (her nabız yeni oturum, model Sonnet)
 1. `python3 invest/v4/nabiz.py` — kilit, takvim vadesi, X taraması, bugünkü tweet sayısı ve son konular tek çıktıda. DUR derse hiçbir şey yapma, bitir.
-2. Takvim vadesi gelen işleri yap (en fazla 2; fazlası sonraki nabza, `takvim.py` zaten bekletir). Bitince `python3 invest/takvim.py bitti <ad>`. Saati geçmiş zamana bağlı iş: tweet yok, yalnız bitti.
+2. Takvim vadesi gelen işlerin HEPSİNE bak: anı geçmiş olanları hemen `bitti` yap, tweet üreten işlerden en çok 3'ünü yap (kotaya sayılır), kalanı sonraki nabza (birikme olmasın). Bitince `python3 invest/takvim.py bitti <ad>`. Nabız 90 dk arayla geldiği için takvim işi gecikmeli de yapılır; yalnız ANI geçmiş iş (veri açıklaması, açılış/kapanış anı, bilanço saati, 'pencere dışı' notlu deney işi) tweetsiz bitti olur. nabiz.py'nin DAKİKA İŞİ listesindeki tek seferlik işler için hemen `create_trigger` (run_once_at = işin saati, yeni oturum, mesajı ÜFE V4 görevinin biçiminde) kur.
+2-A. AÇIK İŞLER: nabiz.py'nin gösterdiği bugünkü `acik_isler.md` satırlarını yap; biten satırı sil.
 3. TARAMA KOTASI (Enes 15.12): her nabız en az 4 aday seçer, EN AZ 2'sini atar. Takvim işinden çıkan tweet bu 2'ye sayılır. Aday sırası: tara.py HEMEN > yüksek puanlı taze konu (≤3 saat, rakamlı, $TICKER) > UW verisi (akış, karanlık havuz, içeriden alım, analist notu, GEX) > eğitici/bağlam tweeti. Aynı $TICKER günde en çok 5.
 4. Her aday: doğrula (§3) → yaz (§4) → kapı (§5) → görsel (§6) → Buffer shareNow (§7) → kayıt (§8).
 5. Enes'e mesaj yok; yalnız (a) TA taslağı, (b) büyük hesaba yanıt taslağı (tara.py 'YANIT'), (c) sistem hatası. Bunlar PushNotification ile (tek satır).
@@ -70,3 +71,18 @@ Nabız sonunda (tweet olmasa da) `python3 invest/v4/nabiz.py bitir "<tek satır 
 - Bir adım hata verirse 1 kez dene, olmazsa atla, DONGU'ya yaz.
 - Kapı DUR derse metni baştan yazma; yalnız işaretlenen cümleyi düzelt. Aynı dosyayı aynı nabızda iki kez okuma; komut çıktısını `| tail -20` ile sınırla.
 - Hızlı taramada nabiz.py "İŞ YOK" derse hiçbir şey yapma, bitir (kayıt yazılmıştır).
+
+## 10. Eski kurallardan taşınanlar (15.12 karşılaştırması; ayrıntı gerekirse kitap3'te grep)
+- GÜNAYDIN 10:05: görselsiz, en çok 12 kelime, rakam/$TICKER/link yok. Sabah dörtlüsü, vadeli, GEX, sektör: takvim işi + varsa `brif/<is>.py` (ham veri modele yüklenmez). Hafta sonu VIX/korku yerine haftalık değişim ve kripto korku endeksi.
+- GÜNLÜK ASGARİLER: en az 1 opsiyon akışı (kontrat UW get_flow_alerts ile doğrulanır), en az 1 favori analist fikri (Shay, Serenity, Venu, Akdağ), en az 2 UZUN tweet (4+ paragraf; konu zayıfsa uzatılmaz), 2-8 alıntı, 5+ viral benzer. Flood (3-5 parça) günde en çok 2. Neden→sonuç zincir cümlesi günde en çok 1. Seri adları tweette başlık olmaz.
+- HEMEN: önce 1-2 cümlelik kısa tweet + logo, shareNow (hedef haberden yayına 15 dk); ayrıntı 30 dk içinde kendi tweetini alıntılayan ikinci tweetle. Büyük konuda (bilanço, büyük son dakika) `x_api/arastir.py "<sorgu>"` bir kez; uzman görüşü kendi sözümle, @hesap yazmadan.
+- OPSİYON/BALİNA: tweetten önce `balina_yon.py`; dil YONLU -> "bahsi gibi duruyor", KORUNMA_OLASI -> "korunma olabilir", BELIRSIZ -> yön yok. "Yeni pozisyon" yalnız ertesi gün OI artışıyla. Kullanım fiyatına uzaklık % ve vade gün yazılır. Yayından sonra `balina_yon.py takip ...` (7 gün; yalnız tutan bahis tweetlenir).
+- BİLANÇO: beklenti tweeti = opsiyonların fiyatladığı hareket + son 8 bilançonun ortalama hareketi (UW). Açıklanınca 15-30 dk içinde TEK tweet: rakam şablonu (sablonlar.md 3: "$T <MALİ YIL> <N>. ÇEYREK BİLANÇOSU", "• Gelir: x / Beklenti: y", "• Hisse başı kâr: x / Beklenti: y", şirkete özgü •, sonraki çeyrek tahmini) + altında 6-12 paragraf analiz (1500-4000 kr) + beğendim/beğenmedim; ayrı rakam tweeti yok. Büyük bilançoda 2-6 saat sonra konferans görüşmesi tweeti (birebir doğrulanmış kısa alıntı, DEVAM=1). Bilanço günü o hissenin tweetleri 5 sınırına sayılmaz.
+- EK TÜRLER: içeriden alım alarmı (CEO/CFO/YK, açık piyasa, 1 mn $+, Form 4 P) aynı gün; "X yıldan beri en/tarihte ilk" iddiası kodla doğrulanmadan atılmaz; dev kıyas ve "o bahis ne oldu" haftada en çok 2; gece seansında (05-12 TSİ) %5+ hareket eden büyük hisse kısa HABER (10:00 sonrası). Rotasyon/sektör akışı 2 hafta sonra tutarsa "ben demiştim" alıntısı.
+- TÜRKÇE BOŞLUK: seçilen konuda `x_api/tr_bosluk.py '$T'`: KALABALIK/DOLU ise farklı açı (Türkçe hesapların söylemediği rakam/görüş), yoksa atla (Fed/NVDA gibi büyük haberde yalnız açı farklılaşır).
+- KAYNAK ARAÇLARI: Bigdata.com (transkript, aracı kurum, 10-Q/8-K) birincil belge; Alpha Vantage (beklenti, transkript) günde ~25 sorgu; değerleme Alpha Spread + Simply Wall St birlikte, tek model "ucuz/pahalı" hükmü değildir. TA fikrini Enes gönderir; sistem TA aramaz.
+- KUYRUK: customScheduled tweet atılmadan önce fiyat %3+ saptıysa `tazelik.py` ile düzelt, edit_post.
+- KAPI 3. deneme: kalan tek mekanik hata (tek kelime, ek, ad biçimi, kaynak satırı) düzeltilip 4. kez denenir; Enes'e sorulmaz.
+- ÖĞRENME: Enes bir tweeti siler/düzeltirse `duzeltme_kontrol.py ekle` + `olcum.py geri ekle`; haftalık rüya ve karne takvim işleriyle (kural bütçesi artık bu dosya, 90 satır).
+- PORTFÖY: tara.py ve kayit.py ham bilgiyi portföye kendisi iletir; tweet tarafı portföy yorumu yapmaz, Enes'e portföy mesajı atmaz. Enes portföy görseli isterse (yalnız canlı sohbet): `portfoy/kod/portfoy_rapor_nakit.py`, yalnız Enes'e, ASLA tweet/Buffer.
+- BAĞLAYICI: Buffer aracı yoksa tweet atma, Enes'e tek PushNotification; Unusual Whales yoksa opsiyon işlerini atla.

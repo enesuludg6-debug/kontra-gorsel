@@ -64,10 +64,37 @@ print(f"KİLİT TAMAM ({simdi:%d.%m %H:%M} TSİ, son kayıt {sessiz} dk önce)")
 # 2) takvim
 if arg[:1] != ["hizli"]:
     v = sh("python3 takvim.py vadesi")
-    print("\n== TAKVİM (vadesi gelen; en çok 2 tanesini yap) ==\n" + (v[:3000] or "yok"))
+    print("\n== TAKVİM (vadesi gelen: ANI geçmişleri hemen bitti yap, tweet işlerinden en çok 3; kalan sonraki nabza) ==\n" + (v[:4000] or "yok"))
+
+    # 2-A) DAKİKA İŞLERİ: sonraki nabızdan önce saati gelen tek seferlik işler (veri, bilanço) -> ayrı tek seferlik görev
+    import json as _js
+    SAAT = [(10,5),(11,35),(13,5),(14,35),(16,5),(17,35),(19,5),(20,35),(22,5),(23,35)]
+    sonr = None
+    for g in range(2):
+        for h, mi in SAAT:
+            t0 = (simdi + dt.timedelta(days=g)).replace(hour=h, minute=mi, second=0, microsecond=0)
+            if t0 > simdi + dt.timedelta(minutes=5): sonr = t0; break
+        if sonr: break
+    try:
+        isler = _js.load(open(os.path.join(D, "takvim.json"), encoding="utf-8"))["isler"]
+        dk = []
+        for ad, x in isler.items():
+            z = dt.datetime.fromisoformat(x.get("sonraki", "2000-01-01T00:00")).replace(tzinfo=TZ)
+            if x.get("kural") == "tek" and simdi < z <= sonr: dk.append(f"  {ad} {z:%d.%m %H:%M}: {x.get('ne','')[:160]}")
+            # gece özeti (00:00) son nabızda yapılır
+            if ad == "gece" and simdi.hour == 23 and z <= simdi + dt.timedelta(hours=1): dk.append(f"  gece (ŞİMDİ yap, 00:00 nabzı yok): {x.get('ne','')[:120]}")
+        if dk: print("\n== DAKİKA İŞİ (sonraki nabız " + f"{sonr:%H:%M}" + " öncesi) == tek seferlikler için create_trigger kur; 'gece' işini bu nabızda yap:\n" + "\n".join(dk))
+    except Exception as e: print("dakika işi kontrolü atlandı:", e)
+    # 2-B) AÇIK İŞLER: bugün vadesi olanlar
+    try:
+        ac = [l for l in open(os.path.join(D, "acik_isler.md"), encoding="utf-8").read().splitlines() if l.startswith("- [")]
+        gun = simdi.strftime("%d.%m"); bug = [l for l in ac if gun in l[:40] or "her açılış" in l[:30] or ("her Cuma" in l[:40] and simdi.weekday() == 4)]
+        print(f"\n== AÇIK İŞLER == toplam {len(ac)}, bugün vadeli {len(bug)}:")
+        for l in bug[:8]: print("  " + l[:220])
+    except FileNotFoundError: pass
 
 # 3) tarama
-t = sh("HIZLI=1 python3 x_api/tara.py 0.5" if arg[:1] == ["hizli"] else "python3 x_api/tara.py 1.5")
+t = sh("HIZLI=1 python3 x_api/tara.py 0.5" if arg[:1] == ["hizli"] else "ZORLA=1 python3 x_api/tara.py 1.5")   # V4: nabız zaten 90 dk; 206-C tek saat atlaması kapalı
 satir = [l for l in t.splitlines() if l.strip() and not l.startswith(("BAKIYE", "TR tarama", "TA taraması"))]
 print("\n== X TARAMASI ==\n" + "\n".join(x[:330] for x in satir[:16]))
 if arg[:1] == ["hizli"] and 33 <= simdi.minute <= 50:   # yalnız :35 hızlı tarama (ÜFE gibi tek seferlik işler hizli kilidini başka dakikada kullanır)

@@ -61,6 +61,6 @@ Her gösterge için yıllık değişim, 3 aylık eğilim ve rehberle uyum yazıl
 - Defterlerin özet kartları ve `plan.json` okunur.
 - Bilanço soruları, bekleyen kararlar ve kural önerileri okunur.
 - **Hesaba özel ayarlar:** izinli alan adları (api.twitterapi.io, fred.stlouisfed.org, home.treasury.gov ve `invest/YENI_HESAP_KURULUM.md` listesi), X anahtarı, bağlayıcılar (UW, AV, Apify), görevler.
-- **Görevler:** "Portföy: günlük araştırma" zinciri, takvimdeki olay görevleri ve tekrarlayan "Portföy: telafi nöbetçisi" (10 §8; tekrarlayan olduğu için devir.py taşımaz, yeni hesapta elle kurulur). Ayrıntı `gorevler.md`.
+- **Görevler:** "Portföy: motor" (yeni oturumlu sabit görev, 07:43), takvimdeki olay görevleri ve tekrarlayan "Portföy: telafi nöbetçisi" (10 §8; tekrarlayan olduğu için devir.py taşımaz, yeni hesapta elle kurulur). Ayrıntı `gorevler.md`.
 
 Eksikler Enes'e tek mesajda sorulur; giderilene kadar günlük mesajda hatırlatılır.

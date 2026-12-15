@@ -5,8 +5,8 @@ Kural: `sistem/10_MOTOR.md`. Eski görev listeleri `arsiv_v1/gorevler.md`'de.
 ## Görevler
 | Ad | Zaman (TSİ) | Ne yapar |
 |---|---|---|
-| Portföy: günlük araştırma | Her gün 07:43 (zincir) | Motor: makro, haber ve tez sağlığı, takvim modülleri (bilanço, rakip, veri, haftalık, derin, çeyreklik), bilginin değerine göre 1 sektör + 2 hisse, muhakeme, sentez, karar, mesaj |
-| Portföy: telafi nöbetçisi | 08:19-22:19, iki saatte bir (tekrarlayan; kuruldu 15.12, trig_0111cMxFpgowbS7w3AZTPsg8) | 10 §8: başarısız portföy görevlerini yeniden çalıştırır, kopan motor zincirini kurar, yarım işleri (veri/yarim_isler.csv) bitirir; eksik yoksa sessiz |
+| Portföy: motor | Her gün 07:43 (yeni oturumlu sabit görev, trig_01RrFHUw; eski zincir 15.12 kapatıldı) | Motor: makro, haber ve tez sağlığı, takvim modülleri (bilanço, rakip, veri, haftalık, derin, çeyreklik), bilginin değerine göre 1 sektör + 2 hisse, muhakeme, sentez, karar, mesaj |
+| Portföy: telafi nöbetçisi | 09:19, 13:19, 19:19 (Sonnet, önce betik) (tekrarlayan; kuruldu 15.12, trig_0111cMxFpgowbS7w3AZTPsg8) | 10 §8: başarısız portföy görevlerini yeniden çalıştırır, kopan motor zincirini kurar, yarım işleri (veri/yarim_isler.csv) bitirir; eksik yoksa sessiz |
 | Portföy: olay <ad> | Veri yayınından ~45 dk sonra, tek seferlik | ABD makro verisi (TÜFE, ÜFE, PCE, istihdam) aynı gün; motor takvimden en geç 3 gün önce kurar |
 
 Kapatılanlar (14.12): genel kontrol, X taraması, derin kontrol, rakip bilanço ORCL ve MU/JBL, FOMC ve META/CLS, COHR/SITM/AMZN, NVT/ALAB/VRT, DELL, CRDO ve AVGO, 13F, çeyreklik inceleme. İşleri motorun modülleridir; görevler silinmedi, devre dışı bırakıldı.
