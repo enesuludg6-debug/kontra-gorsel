@@ -1625,3 +1625,6 @@ ikinci derece: talkmarkets.com
 - JPM 12.12 model (birden çok bağımsız hesap + Zhitong/stockstar): NAND ASP 2027 +%24, 2028 ~-%23; LTA NAND bitlerinin %40+.
 - KAPSAM -%0-5: NAND sözleşme fiyatı | tahmin | 1Ç27 | TrendForce
 - KAPSAM -%23: NAND ortalama satış fiyatı | tahmin (tek kurum JPM) | 2028 | JPM 12.12
+
+## 15.12 12:50 $NVDA
+- 4 model (L20, RTX Pro 5000, RTX Pro 6000D + RTX Pro 5500 aralik sevkiyati iptal) Cin sevkiyat duraklatma | Reuters aktaran @wallstengine 15.12 + foxbusiness | Reuters
