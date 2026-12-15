@@ -427,3 +427,4 @@
 - 15.12 14:50 ENES KURAL (genel): portföye iletilerde piyasadaki kuşku/açık soru da --soru ile gider; portföy motoru bunu P2 soru işi olarak iki tarafıyla araştırır (10_MOTOR §1-6). KURALLAR §10 güncellendi. VRT emtialaşma ve bellek döngüsü soruları iletildi.
 - 16:08 (15.12) AUTO (SONDAKIKA): g/20261215_1615_pfe.jpg (logo) - wallstengine PFE rehber; kapı GEÇTİ Buffer 6b213b9c4cf9744b83bf0a7d. Son 3 duzen: logo, alinti, logo.
 - 16:09 (15.12) AUTO (VIRAL): g/20261215_1620_met.jpg (logo) - Kobeissi/wallstengine MET ihlali; kapı GEÇTİ Buffer 6b213ba0e1a1ca8c1a9471c1. Son 3 duzen: alinti, logo, logo.
+- 15.12 16:07 V4 2 tweet: PFE FY27 rehber (SONDAKIKA), MET veri ihlali (VIRAL kendi). Atlanan: KOD +13% (kota doldu), TSLA (bugün yapıldı), gex (sonraki nabza), soru/icerik_15 tweetsiz bitti. UFE 16:20 görevi zaten kurulu.
