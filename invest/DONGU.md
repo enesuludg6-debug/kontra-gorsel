@@ -438,3 +438,4 @@
 - 15.12 19:21 V4 Elle tarama (Enes isteği): 3 tweet, takipçiye göre etkileşim: NVDA düşüş (19:21), SPY/QQQ alıntı (19:43), TSLA-SPCX (20:06)
 - 20:37 (15.12) AUTO (AKIS): g/20261215_2055_nvda_opsiyon.jpg (kart) - UW get_flow_alerts 15.12; balina_yon YONLU_ZAYIF; seri_balina Buffer 6b217ad1fa8d7040bdd593f5. Son 3 duzen: alinti, logo, kart.
 - 20:38 (15.12) AUTO (INSIDER): g/20261215_2100_lmnd.jpg (logo) - UW get_insider_transactions Form 4 P 14.12; seri_iceriden Buffer 6b217afcdd9e454c6cdf6101. Son 3 duzen: logo, kart, logo.
+- 15.12 20:38 V4 2 tweet: AKIS (NVDA 120 put 4,4 mn $ balina), INSIDER (LMND Wininger 1,01 mn $). Takvim: gex/yonlendirme_taslak anı geçmiş bitti; oi_birikim/sektor/uzun_yazi/viral_4 3 tweet işi sınırı ve kota nedeniyle gün/pencere dışı bitti (ertelenemedi). MU balinası 13:30 MU tweetiyle TEKRAR DUR, atlandı; CLF zaten 14:50'de atılmıştı.
