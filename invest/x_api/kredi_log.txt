@@ -740,3 +740,8 @@ arastirma claude ~1425 kredi
 2026-12-15T05:52:25.211609+00:00 BAKIYE 1652225
 2026-12-15T06:12:06.363230+00:00 tarama 7 tweet ~150 kredi mf20 1.5s
 2026-12-15T06:12:06.363230+00:00 BAKIYE 1652105
+2026-12-15T06:56:04.917149+00:00 portfoy_gunluk_orcl_rpo ~270 kredi
+2026-12-15T06:56:06.593539+00:00 portfoy_gunluk_orcl_nakit ~300 kredi
+2026-12-15T06:56:08.283169+00:00 portfoy_gunluk_orcl_ayi ~300 kredi
+2026-12-15T06:56:10.001288+00:00 portfoy_gunluk_orcl_pay ~225 kredi
+2026-12-15T06:56:11.125191+00:00 portfoy_gunluk_tweet ~45 kredi

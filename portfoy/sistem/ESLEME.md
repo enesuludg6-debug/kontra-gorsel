@@ -156,3 +156,4 @@ Hiçbir onaylı kural düşürülmedi. "Değişti" yazanlar Enes'in 14.12 v2 kar
 | Sektör içi huni, darboğaz sahibi, elenenlerin takibi | 30 §7 |
 | Ö-30 risk/getiri tek formül (Enes 15.12) | 40 §13-2 |
 | Ö-31 ortak olay notu (Enes 15.12) | 10 §5 |
+| X ön taraması motor oturumunda (Enes 15.12) | 10 §6 |

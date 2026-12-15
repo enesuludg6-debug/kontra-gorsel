@@ -81,6 +81,7 @@ Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasite
 - **Zamanlama:** veriden ~45 dakika sonra tek seferlik görev çalışır: "Portföy: olay <ad>".
 - **Kurulum:** motor, takvimdeki bir sonraki veri günü için görevi en geç 3 gün önce kurar ve `devir.py kaydet` ile kaydeder (aynı adlı varsa kurmaz).
 - **Mesaj şablonu:** `HESAP=<etiket>. PORTFÖY: OLAY <ad> (v2). Kilit: invest/AKTIF_HESAP.md AKTIF satırı HESAP etiketiyle aynı değilse hiçbir şey yapma (kural 146 uygulanmaz). git -C /home/claude/kontra-gorsel pull (depo yoksa add_repo enesuludg6-debug/kontra-gorsel ve klon). portfoy/sistem/10_MOTOR.md §6 ve 20 §5'i bu olay için uygula. Tweet atma, Buffer'a dokunma. Commit + push. Enes'e tek kısa mesaj (SendUserMessage). Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."`
+- **X ön taraması (Enes 15.12: "sen otomatik hallet"):** X anahtarı yalnız motorun çalıştığı oturumda durur; ayrı oturumdaki görevler anahtar istemez. Motor oturumu olay görevinden ~25 dakika önce `send_later` ile "Portföy: X ön taraması <ad>" çalıştırır (6 arama + 3 tam metin) ve özeti `arastirma/x/<YYYYAAGG>_<ad>.md`'ye koyar (gönderi metni kopyalanmaz: kendi özetimiz + bağlantı). Olay ve rakip görevleri önce bu dosyayı okur. Motor yeni olay görevi kurarken ön taramasını da kurar. Dosya yoksa mesajda "X okunamadı" yazılır.
 - **Olay görevinin işi:**
   - Veriyi birincil kaynaktan okumak; beklentiyle kıyaslamak.
   - Makro muhakeme kartlarını ve bağlı tahminleri işlemek.
