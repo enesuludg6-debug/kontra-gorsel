@@ -429,3 +429,4 @@
 - 16:09 (15.12) AUTO (VIRAL): g/20261215_1620_met.jpg (logo) - Kobeissi/wallstengine MET ihlali; kapı GEÇTİ Buffer 6b213ba0e1a1ca8c1a9471c1. Son 3 duzen: alinti, logo, logo.
 - 15.12 16:07 V4 2 tweet: PFE FY27 rehber (SONDAKIKA), MET veri ihlali (VIRAL kendi). Atlanan: KOD +13% (kota doldu), TSLA (bugün yapıldı), gex (sonraki nabza), soru/icerik_15 tweetsiz bitti. UFE 16:20 görevi zaten kurulu.
 - 16:33 (15.12) AUTO (VERI): g/20261215_1635_ufe.jpg (logo) - ufe_1512; FirstSquawk/REDBOX X; UW takvim; kapi GEÇTİ Buffer 6b21419d33fce54b328764d5. Son 3 duzen: logo, logo, logo.
+- 15.12 16:33 V4 ÜFE: manşet -0,1% a/a (yıllık 5,7%), çekirdek 0,4% (bek. 0,2%); tweet atıldı Buffer 6b21419d33fce54b328764d5
