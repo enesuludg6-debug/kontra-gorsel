@@ -506,3 +506,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 11.12 | 19:21 | HABER | Petrol -%6; 77 $ altı; 10 yıllık %4;86; Fed ocak artırım gerekçesi | logo | 6b1c23042db604a5088d4094 |
 | 15.12 | 01:15 | BILANCO-ANALIZ | $ORCL mali 27 2Ç bilanço: rakam+analiz tek tweet (RPO 664->638; FCF -24;4) | logo | 6b206a6d48a3319c55ffa416 |
 | 15.12 | 10:08 | GUNAYDIN | Günaydın; Salı başladı | yok | 6b20e74e74ffe4dab461d30a |
+| 15.12 | 12:45 | VIRAL | NVDA Çin 4 model sevkiyat duraklatma [kendi] viral_bul wallstengine | logo | 6b210bbed3d7766111932a22 |
