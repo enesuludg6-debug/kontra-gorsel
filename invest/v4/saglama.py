@@ -13,9 +13,16 @@ if gorus:
     s = os.environ.get("SAGLAMA", "")
     p = {k.strip().lower(): v.strip() for k, v in (x.split(":", 1) for x in s.split("|") if ":" in x)}
     eksik = [k for k in ("dayanak", "karşı", "cevap") if len(p.get(k, "")) < 8]
-    if eksik:
-        cikti.append(f"DUR SAĞLAMA YOK: görüş var ({', '.join(sorted(set(gorus))[:4])}). SAGLAMA=\"dayanak: <tweetteki rakam/olgu> | karşı: <en güçlü karşı görüş> | cevap: <veriyle neden yine de böyle>\" ver. Cevap veremiyorsan görüşü koşullu yaz ya da çıkar.")
+    hk = p.get("hüküm", p.get("hukum", "")).upper().replace("İ", "I")
+    if eksik or not hk:
+        cikti.append(f"DUR SAĞLAMA YOK: görüş var ({', '.join(sorted(set(gorus))[:4])}). SAGLAMA=\"dayanak: <tweetteki rakam/olgu> | karşı: <en güçlü karşı görüş> | cevap: <veriyle neden yine de böyle> | hüküm: SAĞLAM|KISMEN|KARŞI HAKLI\" ver.")
+    elif "KAR" in hk:
+        cikti.append("DUR KARŞI GÖRÜŞ HAKLI: görüşü bırak, tweeti karşı görüşün söylediği sonuca göre yeniden yaz (o artık senin görüşün); sonra yeni görüş için yeniden sağlama yap.")
     else:
+        if "KISMEN" in hk and not re.search(r"\b(ama|ancak|öte yandan|riski|olursa|eğer|şartıyla|sürece)\b", tl):
+            cikti.append("DUR KISMEN HAKLI: karşı görüşün haklı kısmı tweette yok. 'ama/olursa/riski' ile tek cümle ekle ya da görüşü daralt.")
+        if not re.search(r"\d", p["cevap"]) and not re.search(r"\b(10-q|8-k|rehber|bilanço|transkript|açıklama|rapor)", p["cevap"].lower()):
+            cikti.append("DUR SAĞLAMA: cevap veriye dayanmıyor (rakam ya da belge yok). Veriyle cevap veremiyorsan hüküm KISMEN ya da KARŞI HAKLI'dır.")
         rak = set(re.findall(r"\d+(?:[.,]\d+)?", p["dayanak"]))
         if not rak or not any(r in t for r in rak):
             cikti.append("DUR SAĞLAMA: dayanakta tweette geçen bir rakam/olgu yok. Görüşün dayanağı tweetteki veri olmalı.")
