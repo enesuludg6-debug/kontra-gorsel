@@ -509,3 +509,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 12:45 | VIRAL | NVDA Çin 4 model sevkiyat duraklatma [kendi] viral_bul wallstengine | logo | 6b210bbed3d7766111932a22 |
 | 15.12 | 12:50 | VIRAL | BofA aralık FMS nakit 3;5 [kendi] wallstengine | logo | 6b210be458b62afa442fc029 |
 | 15.12 | 13:05 | SONDAKIKA | ORCL çağrı: 110 Mr ertelenen nakit; vendor finansman | logo | 6b210c3e86ed1d82475b3fb5 |
+| 15.12 | 13:10 | VADELI | ABD vadelileri yükselişte S&P 500 %0;59 Nasdaq 100 %0;59 | sabit | 6b2111951b3609f77ca1e62d |
