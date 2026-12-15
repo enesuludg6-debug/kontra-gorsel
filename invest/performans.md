@@ -525,3 +525,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 20:38 | INSIDER | LMND Wininger 28.000 hisse 1;01 mn $ Form 4 alım | logo | 6b217afcdd9e454c6cdf6101 |
 | 15.12 | 21:49 | AKIS | SPCX karanlık havuz 999.300 hisse 148;1 mn $ blok | logo | 6b218b6b93c5b5ab8e471361 |
 | 15.12 | 22:07 | BEKLENTI | Yarın perakende satışlar; PMI; JBL ve LEN bilanço beklenen hareket | logo | 6b218fed8d03dfd0b222a9af |
+| 15.12 | 22:08 | VIRAL | [kendi] BofA 2027 çip listesi; COHR al yükseltme (viral_bul 1.0) | logo | 6b219010f3e0f254b8fc9214 |

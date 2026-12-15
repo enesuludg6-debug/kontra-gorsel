@@ -443,3 +443,4 @@
 - 21:49 (15.12) AUTO (AKIS): g/20261215_2150_spcx.jpg (logo) - UW get_dark_pool_trades 15.12; yön yok Buffer 6b218b6b93c5b5ab8e471361. Son 3 duzen: kart, logo, logo.
 - 15.12 21:48 V4 Enes isteğiyle 1 tweet: SPCX karanlık havuz bloğu (AKIS)
 - 22:07 (15.12) AUTO (BEKLENTI): g/20261215_2215_jbl.jpg (logo) - UW get_upcoming_earnings + get_market_events 16.12 Buffer 6b218fed8d03dfd0b222a9af. Son 3 duzen: logo, logo, logo.
+- 22:08 (15.12) AUTO (VIRAL): g/20261215_2230_cohr.jpg (logo) - wallstengine BofA; UW analist COHR 14.12 Buffer 6b219010f3e0f254b8fc9214. Son 3 duzen: logo, logo, logo.
