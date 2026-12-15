@@ -23,3 +23,7 @@
    - (3) Reel faizin düşüşü büyüme beklentisini yansıtıyor olabilir.
    - Çürütülemeyen nokta: (1).
 10. **Fikrimi ne değiştirir:** HY >%4,0 ya da 2y/10y ≤0 (31.01'den önce) → B ≥%60. Bkz. 09 #18.
+
+
+## Ek 15.12 (Kasım ÜFE)
+Enerji −6,8 ile manşet düştü (A lehine), çekirdek 0,4 (B'yi ayırt etmez). 10y 4,85, 10 yıllık başabaş 2,08 (14.12). HY 15.12 için yok. A %55 aynen.

@@ -33,6 +33,9 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 | 23 | 15.12.2026 | 31.01.2027'de HY OAS <%4,0 ve ORCL 5y CDS <400 bp | %55 | 31.01.2027 | | Muhakeme 20261215_makro_kredi_yer_degistiriyor |
 | 24 | 15.12.2026 | VRT Q4 2026 satışı ≥4,4 mr $ ve stok <3,29 mr $ | %45 | 10.02.2027 | | Muhakeme 20261215_sektor_vrt_stok; hazırlık okuması %60, iki şart birlikte %45 |
 | 25 | 15.12.2026 | 27.01.2027 FOMC'de 25 bp artış | %78 | 27.01.2027 | | Üç sayı: biz 78 · piyasa 80 (FedWatch) · kurum 6/8 evet |
-| 26 | 15.12.2026 | Kasım çekirdek ÜFE aylık ≤ %0,2 | %57 | 15.12.2026 | | Üç sayı: biz 57 · piyasa yok · kurum medyanı 0,2; olay görevi 17:15 işler |
+| 26 | 15.12.2026 | Kasım çekirdek ÜFE aylık ≤ %0,2 | %57 | 15.12.2026 | YANLIŞ (15.12: 0,4; BLS/FRED PPIFES 0,44) | Üç sayı: biz 57 · piyasa yok · kurum medyanı 0,2; olay görevi 17:15 işler |
 | 27 | 15.12.2026 | RKLB 15.12.2027 kapanışı >61,2 $ (+%7,5) | %45 | 15.12.2027 | | Muhakeme 20261215_rklb_degerleme_carpani |
 | 28 | 15.12.2026 | InP kıtlığı Aralık 2027'ye kadar sürer (ölçü: LITE karşılayamadığı talep oranı ≥%15) | %70 | 31.12.2027 | | Muhakeme 20261215_cohr_cao_inp |
+| 29 | 15.12.2026 | Kasım çekirdek PCE aylık <%0,25 (0,2'ye yuvarlanır) | %52 | 23.12.2026 | | Üç sayı: biz 52 · piyasa bulunamadı · kurum: ÜFE sonrası Oxford 0,2, Capital Economics 0,26, Pantheon 0,26. Muhakeme 20261215_makro_ufe_cekirdek. #7 (≤0,2, %55) değiştirilmedi |
+
+- 15.12.2026: #26 sonuçlandı, YANLIŞ. Brier (0,57 − 0)² = 0,325; piyasa olasılığı yoktu, kurum medyanı (0,2) da yanıldı. Tabloda olmayan yan tahmin: manşet ≤0,0 (%78) doğru.

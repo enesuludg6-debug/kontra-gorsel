@@ -1,4 +1,4 @@
-# PANO (OTOMATİK · 15.12.2026 12:42 · kod/pano.py; elle düzenlenmez)
+# PANO (OTOMATİK · 15.12.2026 16:16 · kod/pano.py; elle düzenlenmez)
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
@@ -13,7 +13,7 @@ Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 ·
 | BK-2 | RKLB ağırlığı (tez 50, eşikte; 15.12 öncesi 47) | 2027-02-26 | bekliyor |
 | BK-3 | COHR ağırlığı (tez 55, finansman riski) | 2027-02-04 | bekliyor |
 
-## Açık bilanço soruları: 39 (P1: 29) · ayrıntı veri/bilanco_sorulari.csv
+## Açık bilanço soruları: 40 (P1: 29) · ayrıntı veri/bilanco_sorulari.csv
 
 ## Tahvil panosu
 | gösterge | son | 5g | eşik | aşıldı |

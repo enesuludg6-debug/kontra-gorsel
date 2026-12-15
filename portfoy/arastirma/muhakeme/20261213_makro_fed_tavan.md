@@ -30,3 +30,7 @@
 - Hüküm: A %52, kanıt sağlamlığı zayıf-orta.
 - Tez: "kredi stresi neocloud ile sınırlı" 55 → 52 (zayıf −3).
 - Belirleyici değişken: ORCL 14.12 finansman yapısı ile haftalık HY ve CCC verisi. 09 #11 (%70) aynen kalır, çünkü soru farklı: o tahmin 29.01'deki seviyeye bakıyor, bu kart tarihe kadar herhangi bir anda aşılmasına.
+
+
+## Ek 15.12 (Kasım ÜFE)
+Çekirdek 0,4, Ekim 0,0'a revize; iki ay ortalaması 0,21. Capital Economics ve Pantheon PCE izlemesi 0,26 (B sınırı 0,25 üstünde), Oxford 0,2. A %65 aynen; karar 23.12 ve 13.01'de. Ayrıntı: 20261215_makro_ufe_cekirdek.

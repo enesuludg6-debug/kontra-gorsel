@@ -120,3 +120,6 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
 - 15.12 ~12:50 · TELAFİ: 'rakip bilanço ORCL' (10:35, kullanım sınırı) bu oturumda tamamlandı (yeni görev kurmaya izin çıkmadı). Tez değişikliği yok: AMZN 70, AVGO 75, COHR 55, CIEN 75, ALAB 64, VRT 62, DELL 54, kredi 52; kanıtlar zayıf ve karışık, kredi/FCF kanıtı motorda sayılmıştı. Öneri: tut. Ayrıntı DURUM.md, kanıt defteri 5 satır.
 - 15.12 · ENES: dökümlerde analist sorularına ve cevaplarına dikkat → 50 §6 eklendi (40 §1 ve AJAN_ORTAK bağlandı); ilk uygulama 16.12 AVGO ve DELL.
 - 15.12 · ENES: cevapsız analist soruları araştırılsın, 'orada bir sıkıntı olabilir' → 50 §6-6. İlk uygulama 16.12: ORCL (OpenAI payı, 15,7 mr $ satıcı kredisinin tarafı), sonra AVGO ve DELL.
+
+- 15.12 ~19:30 · OLAY GÖREVİ Kasım ÜFE: Fed, eski %67, kanıt (ÜFE çekirdek 0,4 / Ekim revizyonu / PCE izlemesi; zayıf, 0), yeni %67. Senaryolar 46/19/31/4 aynı: önceden yazılmış 'sıcak' şartının ikinci ayağı (çekirdek mal ≥0,5) dolmadı. Tahmin #26 YANLIŞ, #29 eklendi. Ağırlık önerisi yok. X okunamadı.
+- 15.12 ÜFE mesajı bağımsız denetimden geçti: 17 iddia, 2 düzeltme (çekirdek tanımı, DELL'in iki yönlü etkisi); ikisi de uygulandı.
