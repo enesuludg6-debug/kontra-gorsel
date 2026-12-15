@@ -1649,3 +1649,15 @@ ikinci derece: talkmarkets.com
 ## 15.12 13:35 $AMZN
 - 1.582.335 hisse x 255,88 = 404,9 mn $; 43,2 mn ort. hacim; NBBO ask 254,72 | tek karanlık havuz işlemi, 14.12 19:44 UTC, UW get_dark_pool_trades | Unusual Whales
 - KAPSAM 0,5: AMZN karanlık havuz işlem fiyatı ile o anki en iyi satış teklifi farkı | anlık | 14.12 22:44 TSİ | Unusual Whales
+## 15.12 13:40 KAYNAK bellek fiyatı düşer mi (Enes 'iyice araştır')
+- TrendForce 09.12 (xenospectrum): 512Gb TLC NAND wafer spot haftada -%20,46 (07.12, 10,069 $), 19.10'dan -%45,8. Neden (TrendForce): zayıf son ürün talebi, fazla stok, dağıtıcıların nakit sıkışması -> stok satışı.
+- UBS 11.12 (vlsi.kr): Çinli hiper ölçekleyiciler kurumsal SSD siparişini kesti; Çinli modül üreticileri stok eritiyor. Kore Ekim yarı iletken stoku aylık +%12,2 (Statistics Korea, vlsi).
+- DRAM spot (vlsi.kr, basın derlemesi, tek kaynak): DDR5 16Gb 59,00 -> 55,00 $ (11.12), 5. hafta düşüş. Sözleşme: DDR4 8Gb Kasım +%1,8, 28 $ (8. ay artış); Samsung 4Ç DRAM sözleşmesi ~+%20 (iddia).
+- NAND sözleşme 128Gb MLC Kasım -%8,0, 23 ayda ilk düşüş (vlsi).
+- TrendForce 27.11 (birincil): baz senaryo DRAM sözleşme artışı 2027 boyunca daralır, 2Y27 yatay, 1Ç28'den düşüş; kötü senaryo 4Ç27.
+- Bernstein Mark Li 07.12: NAND 6 ay, DRAM 12 ay içinde tepe, 2028'den kademeli düşüş. BNP 24.11: arz-talep dengesi 2028 ortası -> 2027 ortası. UBS 11.12: düşüş 2028, HBM ve LTA tampon.
+- Arz: Micron ID1 + Tongluo 2027 ortası, ID2 2028; Samsung P5-1 kurulum Haziran 2027'ye çekildi (UBS); YMTC 2027 +~60 bin wafer/ay (UBS tahmini).
+- Karşı: Micron 2027 arzının %75'i satıldı, 26 anlaşma 32 Mr $; Samsung/SK hynix 10+ çok yıllı sözleşme (techspot); KB Jeff Kim: HBM4 talebi ilk beklentinin 2 katı.
+- KAPSAM 20,46: 512Gb TLC NAND wafer | spot | 01-07.12 haftası | TrendForce
+- KAPSAM 1Ç28: DRAM | sözleşme fiyatı tahmini (baz) | TrendForce 27.11
+- KAPSAM 8: 128Gb MLC NAND | sözleşme | Kasım 2026 aylık | vlsi.kr (basın derlemesi)
