@@ -408,3 +408,4 @@
 - 12:45 (15.12) AUTO (VIRAL): 20261215_1255_nvda.jpg (logo) - Reuters via wallstengine; kapı GEÇTİ Buffer 6b210bbed3d7766111932a22. Son 3 duzen: logo, yok, logo.
 - 12:50 (15.12) AUTO (VIRAL): 20261215_1300_bofa.jpg (logo) - BofA FMS via wallstengine; kapı GEÇTİ Buffer 6b210be458b62afa442fc029. Son 3 duzen: yok, logo, logo.
 - 15.12 12:44 V4 2 tweet (NVDA Çin sevkiyat duraklatma, BofA aralık FMS; ikisi VIRAL kendi). ORCL çağrı: transkript bulundu ama kapı TEKRAR DUR (01:14 tweetiyle aynı konu, Enes onayı gerek), atlandı. seri_karanlik/tide bitti (pencere dışı)
+- 13:05 (15.12) AUTO (SONDAKIKA): 20261215_1310_orcl.jpg (logo) - Oracle FY27 Q2 çağrı transkripti (Bigdata); DEVAM=1 kuralı Buffer 6b210c3e86ed1d82475b3fb5. Son 3 duzen: logo, logo, logo.

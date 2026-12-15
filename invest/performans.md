@@ -508,3 +508,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 10:08 | GUNAYDIN | Günaydın; Salı başladı | yok | 6b20e74e74ffe4dab461d30a |
 | 15.12 | 12:45 | VIRAL | NVDA Çin 4 model sevkiyat duraklatma [kendi] viral_bul wallstengine | logo | 6b210bbed3d7766111932a22 |
 | 15.12 | 12:50 | VIRAL | BofA aralık FMS nakit 3;5 [kendi] wallstengine | logo | 6b210be458b62afa442fc029 |
+| 15.12 | 13:05 | SONDAKIKA | ORCL çağrı: 110 Mr ertelenen nakit; vendor finansman | logo | 6b210c3e86ed1d82475b3fb5 |
