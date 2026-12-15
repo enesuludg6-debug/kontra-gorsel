@@ -1678,3 +1678,7 @@ ikinci derece: talkmarkets.com
 - UW 14.12 kapanış 170,58; AV 2027 HBK 9,91 (30g 27/1 revizyon) -> 17,2x; portföy notu: 5 yıl ort. 27x (04_portfoy).
 - SEC 8-K 3Ç26: satış +%61, organik +%55, düz. marj %25,2 (+290 bp), ertelenmiş gelir 4,12 Mr $ (31.12.25 1,81), sipariş +%100+, sipariş verisi artık yok (MarketBeat).
 - Rakip birleşmeleri: Ecolab-CoolIT, Schneider-Motivair, Eaton-Boyd (tek kaynak). Dell'Oro VRT sıvı soğutma payı >%11,3 (2025).
+
+## 15.12 14:45 $CLF
+- 100'er bin hisse, 11,13 ve 11,04 $, 10b5-1 yok | CEO L. Goncalves + Başkan/CFO Celso Goncalves Jr. Form 4 P, işlem 10.12 | UW get_insider_transactions
+- KAPSAM 8-9: CLF hisse fiyatı 10,14 $ (UW stock_price) vs alış 11,04-11,13 $ | spot | 15.12 | UW
