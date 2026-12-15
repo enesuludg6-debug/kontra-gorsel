@@ -125,3 +125,4 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
 - 15.12 ÜFE mesajı bağımsız denetimden geçti: 17 iddia, 2 düzeltme (çekirdek tanımı, DELL'in iki yönlü etkisi); ikisi de uygulandı.
 - 15.12 ~19:30 · X ÜFE taraması Enes onayıyla yapıldı (olay görevinden sonra): GS 0,21 / BofA 0,25 izlemesi eklendi; tez değişikliği yok.
 - 15.12 ~21:40 · Enes paylaşımı (@michaelsikand, Skydive → CBRS/ORCL): kart 20261215_sektor_skydive_talep; tez değişikliği yok, #30 eklendi.
+- 15.12 23:55 · Enes ekran görüntüsü (23:51): 10 hisse 1.571,38 $, nakit %31 (önceki kayıtla aynı, yeni işlem yok). YTD %70,77, gün +%0,27 (SPY -%0,91, QQQ -%0,32). Gerçek ağırlıklar gercek_agirliklar.csv'ye; hisse içi sapma en fazla COHR +1,57, CIEN −1,46 puan (alarm eşiği 3). Görsel gorsel/portfoy_rapor_2026-12-15.png.
