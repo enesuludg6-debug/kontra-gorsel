@@ -425,3 +425,4 @@
 - 15.12 14:40 ENES: tweet tarafı araştırma iletisi günlük sınırı kaldırıldı (portfoye_ilet.py TWEET-ARASTIRMA); VRT emtialaşma araştırması portföye iletildi.
 - 14:55 (15.12) AUTO (VIRAL): yok (alinti) - wallstengine viral alıntı; oran 1.3 beğeni/1000 takipçi Buffer 6b2126831900d488d19ac03e. Son 3 duzen: logo-yan, logo, alinti.
 - 15.12 14:50 ENES KURAL (genel): portföye iletilerde piyasadaki kuşku/açık soru da --soru ile gider; portföy motoru bunu P2 soru işi olarak iki tarafıyla araştırır (10_MOTOR §1-6). KURALLAR §10 güncellendi. VRT emtialaşma ve bellek döngüsü soruları iletildi.
+- 16:08 (15.12) AUTO (SONDAKIKA): g/20261215_1615_pfe.jpg (logo) - wallstengine PFE rehber; kapı GEÇTİ Buffer 6b213b9c4cf9744b83bf0a7d. Son 3 duzen: logo, alinti, logo.

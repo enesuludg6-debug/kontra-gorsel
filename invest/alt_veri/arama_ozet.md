@@ -1691,3 +1691,4 @@ ikinci derece: talkmarkets.com
 - FY27 adj EPS 2,70-2,90 (bekl 2,95); gelir 58-61 mlr (bekl 60,8); ~5 mlr patent kaybı; 2026 rehber korundu | şirket rehberi | wallstengine 15.12
 ## 15.12 16:15 $MET
 - MetLife US Group Benefits portal veri ihlali, 18 Kasım fark edildi, SEC bildirimi | şirket açıklaması | wallstengine/Kobeissi 15.12
+- DURUM-KONTROL $MET ihlal bildirimi: OLDU 15.12 SEC dosyası (Kobeissi/wallstengine)
