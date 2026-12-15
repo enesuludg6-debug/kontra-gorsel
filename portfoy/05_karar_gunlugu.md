@@ -123,3 +123,4 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
 
 - 15.12 ~19:30 · OLAY GÖREVİ Kasım ÜFE: Fed, eski %67, kanıt (ÜFE çekirdek 0,4 / Ekim revizyonu / PCE izlemesi; zayıf, 0), yeni %67. Senaryolar 46/19/31/4 aynı: önceden yazılmış 'sıcak' şartının ikinci ayağı (çekirdek mal ≥0,5) dolmadı. Tahmin #26 YANLIŞ, #29 eklendi. Ağırlık önerisi yok. X okunamadı.
 - 15.12 ÜFE mesajı bağımsız denetimden geçti: 17 iddia, 2 düzeltme (çekirdek tanımı, DELL'in iki yönlü etkisi); ikisi de uygulandı.
+- 15.12 ~19:30 · X ÜFE taraması Enes onayıyla yapıldı (olay görevinden sonra): GS 0,21 / BofA 0,25 izlemesi eklendi; tez değişikliği yok.

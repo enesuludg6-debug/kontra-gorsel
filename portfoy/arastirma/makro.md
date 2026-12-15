@@ -412,3 +412,7 @@ Ticaret marjı +0,8 (akaryakıt perakende marjı +27,4; hizmet artışının %40
 **X okunamadı** (ön tarama izin denetimine takıldı; bu görevin mesajında anahtar yok). Bowman'ın Senato konuşmasının içeriği bulunamadı.
 Kaynaklar: BLS (üstte) ve Ekim bülteni https://www.bls.gov/news.release/archives/ppi_11132026.htm · FRED PPIFES, WPSFD49116, WPSFD413, WPS1178, WPU115, WPS3022, WPS4511, WPU1175 · Reuters https://app.bigdata.com/documents/E1E2FBF921AA21BBC3D3F37040BB1947 · ING https://think.ing.com/snaps/ppi-falls-but-sticky-core-will-do-little-to-placate-the-hawks/ · Capital Economics https://www.fxbus.com/en/news/20261215224826886813.html · Oxford ve Pantheon https://stocknow.ai/en/breaking-news/o2kqux5n5xz0e8xpm40vjgkd/us-pce-forecasts · AP https://app.bigdata.com/documents/6F454DAECB1BC55B1F60D2CE70EFDCC1 · Bloomberg https://app.bigdata.com/documents/138B80C8F86DF850D16580A21C45BE19 · Empire https://stockanalysis.com/news/empire-state-manufacturing-index-december-2026 (yalnız başlık). BLS ve FRED dışındakiler alıntı parçasından okundu.
 **Yarın:** GS/DB/BofA/MS izlemeleri; Bowman; Mart olasılığı; 16.12 perakende satış.
+
+
+### 15.12 ek 4 · ÜFE X taraması (19:20, olay görevinden sonra)
+Yeni: GS izlemesi 0,18 → 0,21, BofA 0,21 → 0,25 (X aktarımı). Beş kurumun orta değeri 0,25: PCE yuvarlama sınırında. GS 2027 büyümesini %2,0'a indirdi, resesyon %20 (X aktarımı, teyit 16.12). Fed 67 ve senaryolar aynen. Ayrıntı: arastirma/x/20261215_ufe.md.
