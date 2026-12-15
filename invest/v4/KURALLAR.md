@@ -4,9 +4,10 @@ Eski kurallar: invest/arsiv/eski_kurallar_20261215/ (okunmaz, yalnız arşiv). T
 ## 1. Tek fikir
 X'te ilgi alanımızdaki konularda, son 1,5 saatte takipçi sayısına göre aşırı etkileşim almış tweetlere bakarız; bu konularla ilgili kendi tweetimizi yazarız. Başka tweet kaynağı yok (takvim, bilanço serisi, günlük asgari, kota, viral/eğitici/akış türleri kaldırıldı).
 
-## 2. Akış (her nabız yeni oturum, model Sonnet)
+## 2. Akış (saatlik nabız 10:05-23:05 TSİ, her nabız yeni oturum, model Sonnet; hafta sonu da saatlik)
 1. `printf %s '<anahtar>' | python3 invest/v4/nabiz.py` — hesap kilidi, etkileşim taraması, bugünkü tweetler tek çıktıda. DUR derse bitir.
-2. Listeden konu seç (§3). GÜNLÜK HEDEF (Enes 15.12): hafta içi en az 20, en çok 25 tweet; hafta sonu 8-12 (X ve piyasa sessiz). Nabız başına 2-3 tweet; sayaç nabız çıktısında. Hedefin gerisindeysen o nabızda 3 at, öndeysen 1-2; kalite için sağlamayı geçmeyen konu atılmaz, hedef bunun için bozulmaz (açık kalan sayı nabız özetine yazılır). Gün içi üst sınır 25'i aşmaz. Alıntı tweet (büyük hesabın tweetine görüşlü alıntı) bu saya dahil, görsel gerekmez.
+2. Listeden konu seç (§3). GÜNLÜK HEDEF (Enes 15.12): hafta içi en az 20, en çok 25 tweet; hafta sonu 8-12 (X ve piyasa sessiz). Nabız başına 1-3 tweet (14 nabız); sayaç nabız çıktısında. Hedefin gerisindeysen o nabızda 3 at, öndeysen 1-2; kalite için sağlamayı geçmeyen konu atılmaz, hedef bunun için bozulmaz (açık kalan sayı nabız özetine yazılır). Gün içi üst sınır 25'i aşmaz. Alıntı tweet (büyük hesabın tweetine görüşlü alıntı) bu saya dahil, görsel gerekmez.
+2-B. ZAMANLAMA (Enes 15.12): bir nabızdaki tweetler tek seferde atılmaz. İlki hemen (shareNow), diğerleri customScheduled (+03:00) ile nabız içine yayılır; aralıklar HER SEFERİNDE FARKLI ve rastgele (örn. 7, 19, 12 dk), sabit aralık ya da sabit dakika yok. Hepsi 23:59'dan önce; o saatte atılamayacak tweet sonraki güne bırakılmaz, atlanır.
 3. Doğrula (§4) → yaz (§5) → `python3 invest/v4/kapi.py <TUR>` → görsel (§6) → Buffer (§7) → `python3 invest/kayit.py ...` (§8).
 4. `python3 invest/v4/nabiz.py bitir "<kaç tweet, konular, atlanan ve neden>"`. Enes'e mesaj yok; yalnız sistem hatasında PushNotification (tek satır).
 
