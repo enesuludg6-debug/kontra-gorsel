@@ -511,3 +511,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 13:05 | SONDAKIKA | ORCL çağrı: 110 Mr ertelenen nakit; vendor finansman | logo | 6b210c3e86ed1d82475b3fb5 |
 | 15.12 | 13:10 | VADELI | ABD vadelileri yükselişte S&P 500 %0;59 Nasdaq 100 %0;59 | sabit | 6b2111951b3609f77ca1e62d |
 | 15.12 | 13:35 | AKIS | AMZN karanlık havuz 1;58 mn hisse 405 mn $ blok | kart | 6b2111d31b3609f77ca1f514 |
+| 15.12 | 13:30 | VERI | NAND vs DRAM değerleme: SNDK 3;0 MU 4;2 kat | logo-yan | 6b2116cb63a53c94137ffed9 |
