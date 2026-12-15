@@ -519,3 +519,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 16:33 | VERI | ABD kasım ÜFE: manşet -0;1% aylık; çekirdek 0;4% (beklenti 0;2%) | logo | 6b21419d33fce54b328764d5 |
 | 15.12 | 16:45 | SONDAKIKA | $PLAY Q3 sonrası %19; tasarruf hedefi 15→45 milyon $ | logo | 6b21428cfa4786e10719b338 |
 | 15.12 | 19:21 | SONDAKIKA | $NVDA zirveden ~%50; 120 altı; 34/48 seans kırmızı | logo | 6b21690f2b8294be757da53d |
+| 15.12 | 19:43 | VERI | $SPY zirveden %10;7; $QQQ %16;5 aşağı (alıntı Mr_Derivatives) | alinti | 6b216912063e298edf1b1c50 |
