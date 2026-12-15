@@ -1645,3 +1645,7 @@ ikinci derece: talkmarkets.com
 - KAPSAM 12: standart DRAM | fiyat tahmini (Omdia) | 2028 | Reuters
 - KAPSAM 45,8: 512Gb TLC NAND wafer | spot | 19.10-08.12 | TrendForce haftalık (14.12 21:55 bloğu)
 - KAPSAM 0-5: NAND | sözleşme fiyatı tahmini | 1Ç27 | TrendForce 19.11
+
+## 15.12 13:35 $AMZN
+- 1.582.335 hisse x 255,88 = 404,9 mn $; 43,2 mn ort. hacim; NBBO ask 254,72 | tek karanlık havuz işlemi, 14.12 19:44 UTC, UW get_dark_pool_trades | Unusual Whales
+- KAPSAM 0,5: AMZN karanlık havuz işlem fiyatı ile o anki en iyi satış teklifi farkı | anlık | 14.12 22:44 TSİ | Unusual Whales
