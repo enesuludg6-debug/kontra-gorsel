@@ -161,6 +161,7 @@ for h, x, n, notlar in SAT:
     if x["guv"] == "düşük" and sec in SMU: hm = 0.5 * hm + 0.5 * SMU[sec]; notlar = notlar + ["güven düşük: hisse puanı sektöre %50 çekildi"]
     smu = SMU.get(sec, hm); sg = SEKTOR_GORUS.get(sec, (5.0, "yok"))[0]
     top = 0.5 * hm + 0.25 * smu + 0.25 * sg  # U10 bileşik
+    top = 5 + {"yüksek": 1.0, "orta": 0.7, "düşük": 0.4}[x["guv"]] * (top - 5)  # U21 güven ayarı: güvenmediğimiz puan nötre (5) çekilir
     if sec in SMU and abs(hm - SMU[sec]) > 3: notlar = notlar + [f"sektörüyle çelişki (hisse {hm:.1f} / sektör {SMU[sec]:.1f}) → sektör oturumunda kart"]
     SON.append((top, h, x, n, notlar, (hm, smu, sg)))
 print("\nHİSSE bileşik uyum (0-10) = 0,5 hisse makro + 0,25 sektör makro + 0,25 sektör görüşü · güven · ayı (makro + stres + değerleme + finansman)")
