@@ -7,7 +7,7 @@ Defter: `arastirma/makro.md` (özet kartı + günlük girişler; 30 günden eski
 
 ## 1. Tahvil panosu (adımın ilk satırı)
 `python3 portfoy/kod/tahvil_panosu.py`.
-- **Kaynak sırası:** FRED ve Hazine CSV'si; erişilemezse UW get_yield_curve; o da olmazsa tek WebFetch. Aynı değer ikinci kaynakta aranmaz.
+- **Kaynak sırası:** FRED ve Hazine CSV'si; erişilemezse o da olmazsa tek WebFetch. Aynı değer ikinci kaynakta aranmaz.
 - **Göstergeler:** 2y, 10y, 2y/10y, 2y/5y, HY primi (BAMLH0A0HYM2), CCC primi (BAMLH0A3HYC), MOVE, reel 10y (DFII10), CRWV tahvili. Her biri için son değer ve 5 günlük değişim.
 - **Eşikler:** 10y >%5,0 · HY >%4,0 · CCC >1.500 bp · MOVE >130 · CRWV >%20. Eşik aşılırsa o gün makro muhakeme kartı zorunludur ve mesajın başına yazılır.
 - Brent tetiği vadeli fiyattır (ICE ön ay); fiziki fiyat yalnız bilgi notudur (Enes 13.12).
@@ -84,7 +84,7 @@ Haftalık işlem:
 Amaç: düşüşün hisseye/sektöre mi özgü, yoksa sistemik mi olduğunu ve piyasanın korunmak için para ödeyip ödemediğini görmek. Kayıt: `veri/vol_panosu.csv` (tarih, gosterge, deger, degisim_1h, yuzdelik_1y, kaynak, teyit).
 
 **Göstergeler** (tam tur haftalık modülde, pazartesi; günlük panoda yalnız VIX ve SPY vade yapısı):
-- **Hisse:** VIX seviyesi ve haftalık değişimi · VIX/VIX3M (vade yapısı) · SPY ATM IV vade yapısı (UW `get_implied_volatility_term_structure`: ~1 hafta, ~1 ay, ~1 yıl) · 1 aylık 25 delta risk reversal skew ve 1 yıllık yüzdeliği · Cboe SKEW · VVIX (konveksite).
+- **Hisse:** VIX seviyesi ve haftalık değişimi · VIX/VIX3M (vade yapısı) · SPY ATM IV vade yapısı (90 §3-b: AV HISTORICAL_OPTIONS SPY, haftada 1; eski UW `get_implied_volatility_term_structure`: ~1 hafta, ~1 ay, ~1 yıl) · 1 aylık 25 delta risk reversal skew ve 1 yıllık yüzdeliği · Cboe SKEW · VVIX (konveksite).
 - **Faiz:** MOVE (eşik 130, §1).
 - **Kredi:** CDX HY/IG primi; kredi opsiyon volatilitesi bulunamazsa HY OAS 5 günlük değişimi vekildir.
 - **Petrol:** OVX (FRED OVXCLS) ve Brent vadeli.
@@ -96,9 +96,9 @@ Amaç: düşüşün hisseye/sektöre mi özgü, yoksa sistemik mi olduğunu ve p
 4. **Kanıt gücü:** volatilite verisi "pozisyonlanma" türü kanıttır; en çok orta güçtedir ve bir tez olasılığını tek başına ±3 puandan fazla değiştirmez. Aynı haftanın fiyat hareketiyle aynı kökten sayılır (00 §3-3).
 5. **Yüzdelik:** mümkünse kendi 1 yıllık serimizden hesaplanır; dış kaynağın yüzdeliği kullanılırsa "aktarım" diye işaretlenir.
 6. **Alarm eşikleri:** VIX >30 · VIX/VIX3M >1 · MOVE >130 · OVX >50 · 25 delta skew yüzdeliği >90 (düşüşle birlikte). Biri aşılırsa o gün makro muhakeme kartı zorunlu, mesajın başına yazılır.
-7. **Portföy bağlantısı:** haftalık modülde portföy hisselerinin IV yüzdeliği (UW) listelenir; yüzdeliği >80 olan hisse için haber/bilanço nedeni aranır. Portföy betası (2,72) ile SPY'nin ima edilen haftalık hareketi çarpılıp "portföyün ima edilen haftalık aralığı" yazılır.
+7. **Portföy bağlantısı:** haftalık modülde portföy hisselerinin IV yüzdeliği (90 §3-b; gelmezse "veri yok") listelenir; yüzdeliği >80 olan hisse için haber/bilanço nedeni aranır. Portföy betası (2,72) ile SPY'nin ima edilen haftalık hareketi çarpılıp "portföyün ima edilen haftalık aralığı" yazılır.
 8. **Dış volatilite yazıları** (Enes'in paylaştıkları dahil) §3 tablosuyla işlenir: her rakam kendi verimizle teyit edilir, teyit edilemeyen "doğrulanamadı" diye işaretlenir; kaynaklar çelişiyorsa ikisi de yazılır.
-9. **Piyasa yapıcı pozisyonlanması (haftalık; Ö-22):** SPX/SPY gamma dönüş seviyesi, en büyük put/call açık pozisyon kümeleri ve gamma işareti (UW `get_gex_levels`, greek exposure). Tek cümlelik mekanizma yazılır: "X'in altında piyasa yapıcılar düştükçe satar, Y'nin üstünde hedge geri alımı başlar". Pozisyonlanma kanıtıdır, 4. maddedeki ±3 sınırı geçerlidir.
+9. **Piyasa yapıcı pozisyonlanması (haftalık; Ö-22):** SPX/SPY gamma dönüş seviyesi, en büyük put/call açık pozisyon kümeleri ve gamma işareti (90 §3-b: AV HISTORICAL_OPTIONS SPY ile OI×gamma kendi hesabımız; gelmezse "veri yok"; eski UW `get_gex_levels`). Tek cümlelik mekanizma yazılır: "X'in altında piyasa yapıcılar düştükçe satar, Y'nin üstünde hedge geri alımı başlar". Pozisyonlanma kanıtıdır, 4. maddedeki ±3 sınırı geçerlidir.
 10. **Akış verisi (haftalık; Ö-23):** erişilebilirse bir kurum akış verisi (prime book: hedge fonların net alımı, brüt/net kaldıraç) ve ilgili emtiada (petrol, bakır) CFTC COT spekülatif pozisyonu. Erişilemezse "yok" yazılır, başka kaynakta aranmaz.
 
 ## 10. FOMC metin farkı (her FOMC kararında; Ö-27)

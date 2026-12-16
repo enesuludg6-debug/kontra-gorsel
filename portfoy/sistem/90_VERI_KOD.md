@@ -42,10 +42,34 @@ Her yeni betik ilk çalıştırmada elle bir kez doğrulanır.
 
 ## 3. Kaynak kuralları
 - **X:** önce twitterapi.io (`invest/x_api`; anahtar `~/.gizli/twitterapi_key`, depoya yazılmaz). Dar sorgu. Yanıtlar ve uzun metinler okunur. Apify yalnız yedektir (maxResults 2). Günde en çok ~12.000 kredi; kredi kaydı `invest/x_api/kredi_log.txt`.
-- **Piyasa verisi:** önce Unusual Whales. Fiyat için günlük kapanış (`get_ticker_close_prices` 3M/1Y ya da ohlc limit=1); 10 dakikalık mum çekilmez. Alpha Vantage tweet tarafıyla ortak, günde ~25 istek; yalnız eksikler ve görüşme dökümleri için.
+- **Piyasa verisi:** §3-b sırası (Enes 16.12: UW kapanıyor; UW yalnız son yedek). Fiyat yalnız günlük kapanış; 10 dakikalık mum çekilmez. Alpha Vantage tweet tarafıyla ortak, günde ~25 istek; yalnız eksikler ve görüşme dökümleri için.
 - **Makro:** FRED ve Hazine CSV'leri önce.
-- **SEC:** sec.gov ilk denemede açılmazsa tekrar denenmez. Şirket yatırımcı ilişkileri sayfası, UW tabloları, sec-api ya da last10k özetleri kullanılır.
+- **SEC:** sec.gov ilk denemede açılmazsa tekrar denenmez. Şirket yatırımcı ilişkileri sayfası, `kod/sec_tablo.py` (data.sec.gov izinliyse), AV tabloları, sec-api ya da last10k özetleri kullanılır.
 - **Web:** WebSearch "standard", aramalar aynı turda. Paralı ya da girişli sayfa dolanılmaz.
+
+## 3-b. Unusual Whales yokken (Enes 16.12: "üyeliği bitireceğim, işler ona bağlı olmadan sorunsuz gitsin")
+Genel kural ve tweet tarafı: `invest/UW_YOK.md` (tweet sohbeti, 16.12 19:54; ikisi tutarlı, AV bölüşümü portföy 10 / tweet 10). Bu bölüm portföyün ayrıntılı sırasıdır. UW bağlayıcısı ToolSearch'te çıkmazsa ya da hata verirse iş DURMAZ, "Kurulum eksik" sayılmaz; aşağıdaki sıra kullanılır. UW varken de bu sıra geçerlidir (UW yalnız son yedek). Asgariler (kaynak, X araması, kart, oturum) değişmez. Bir veri hiçbir yoldan gelmezse "veri yok (UW kapalı)" yazılır: olumsuz puan değildir, yalnız kanıt sağlamlığını düşürür (40 §9).
+
+**Alpha Vantage bütçesi:** ücretsiz plan, günde 25 istek, tweet tarafıyla ortak. Portföy en çok **10/gün** kullanır (sabah motoru 6, hisse hattı 4); toplu fiyat (REALTIME_BULK_QUOTES) paralı, kullanılmaz. Kullanılan istek sayısı `05`'teki günlük satıra yazılır.
+
+| Veri | 1. yol | 2. yol | 3. yol |
+|---|---|---|---|
+| Günlük kapanış (`veri/closes.csv`) | `kod/fiyat.py` (stooq CSV) ya da Yahoo chart (UW_YOK.md); hangisi izinliyse | AV TIME_SERIES_DAILY compact: önce 10 portföy hissesi + SPY, günde en çok 6; gelen değer `fiyat.py --elle` | AV GLOBAL_QUOTE ya da WebFetch (şirket/borsa sayfası) → `--elle`. Gelmeyen hisse o gün fiyat ölçüsünde "veri yok" |
+| Beta, göreceli güç, korelasyon | `closes.csv`'den kendi hesabımız (değişmez) | — | — |
+| Çeyreklik mali tablolar (kalite.py girdisi) | `kod/sec_tablo.py <T>` (SEC XBRL, birincil; izin gerekir) | AV INCOME_STATEMENT + BALANCE_SHEET + CASH_FLOW (3 istek, yalnız hissenin 1. oturumunda) | Şirket bültenleri + 10-Q'ya bölüme özgü WebFetch, rakamlar elle JSON'a |
+| Konsensüs, revizyon (80 §2) | AV EARNINGS_ESTIMATES (1 istek; 7/30/60/90 gün revizyonları içinde) | WebSearch kurum notu haberleri | — |
+| Kurum notları ve hedefler | WebSearch + haber sayfası (TipRanks/MarketBeat özetleri ikincil sayılır) | AV EARNINGS_ESTIMATES analist sayısı | — |
+| İçeriden işlemler (Form 4) | AV INSIDER_TRANSACTIONS (1 istek) | EDGAR Form 4 (sec.gov izinliyse) | openinsider WebFetch |
+| Kurumsal sahiplik / 13F | AV INSTITUTIONAL_HOLDINGS (1 istek) | EDGAR 13F | WebSearch |
+| Açığa satış | Nasdaq/FINRA ayda iki yayımlanan short interest (WebFetch) | X/haber (iddia olarak) | Ödünç ücreti ve kullanım oranı bulunamazsa "veri yok"; 40 §14-4 eksik satırı yazılır |
+| Opsiyon akışı, put/call (Ö-1 zayıf kanıt) | AV HISTORICAL_OPTIONS (dünkü zincir: OI, IV, greek; 1 istek) | X'teki akış hesapları (iddia) | Atlanır, "veri yok" |
+| SPY IV vade yapısı, GEX (20 §9) | VIX: FRED `VIXCLS`, VIX3M: FRED `VXVCLS` | AV HISTORICAL_OPTIONS SPY (haftalık 1 istek): ATM IV'ler ve OI×gamma kendi hesabımız | Atlanır, vol panosunda "veri yok" |
+| Getiri eğrisi, kredi primi | FRED / Hazine CSV (değişmez) | — | — |
+| Bilanço takvimi | AV EARNINGS_CALENDAR (haftada 1 istek, 3 ay, bütün hisseler) | Şirket IR sayfası | — |
+| Sektör ETF getirileri | `closes.csv` (SMH, IGV, QQQ, SPY sütunları) | — | — |
+| Karanlık havuz, piyasa/sektör "tide", sektör akışı | Yok: kullanılmaz, yerine fiyat ve ETF getirisi | — | — |
+
+**Gerekli izinler (Enes, Ayarlar > Capabilities):** `stooq.com` (fiyat), `data.sec.gov` ve `www.sec.gov` (mali tablolar, Form 4, 13F). İzin yokken 2. ve 3. yollar çalışır; `kurulum_kontrol.py` her gün durumu yazar.
 
 ## 4. Öncü gösterge sepeti (aylık, her ayın 10-15'i)
 `veri/oncu_aylik.csv` ve `kod/oncu.py`. İçerik:

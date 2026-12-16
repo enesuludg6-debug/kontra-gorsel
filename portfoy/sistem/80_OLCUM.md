@@ -30,7 +30,7 @@ Amaç: sistemin daha iyi karar üretip üretmediğini ölçmek ve değer katmaya
 
 ## 3. Derin modül (son derinden 14 gün geçtiyse)
 1. Kurumsal raporlar: son 15 günün makro, sektör, hisse ve rakip notları (07 §A).
-2. Konsensüs revizyonları (30/90 gün) → `veri/revizyon.csv`. Önce UW; Alpha Vantage yalnız eksikler için (günlük 25 istek tweet tarafıyla ortak).
+2. Konsensüs revizyonları (30/90 gün) → `veri/revizyon.csv`. AV EARNINGS_ESTIMATES (90 §3-b; portföy AV bütçesi 10/gün, tweet tarafıyla ortak 25).
 3. İçeriden işlemler ve kurumsal sahiplik.
 4. Değerleme bandı güncellemesi (70 §6).
 5. Kapsam sektörlerinin kalite ve uyum puanları; giriş/çıkış kriterleri (04 §1c).

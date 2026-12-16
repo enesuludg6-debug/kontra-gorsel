@@ -49,8 +49,9 @@ Bağlam (yalnız bu satırlar): `grep -n {T} portfoy/04_portfoy_ve_tezler.md por
 {('EK ODAK: ' + EK) if EK else ''}
 
 === KREDİ VERİMİ (asgariler değişmez; Enes 16.12) ===
-- Kazanç kalitesi için betik YAZMA: UW çeyreklik gelir/bilanço/nakit tablolarındaki 8 çeyreği /home/claude/scratch/kalite_{T}.json'a yaz (alanlar `head -12 portfoy/kod/kalite.py`), `python3 portfoy/kod/kalite.py /home/claude/scratch/kalite_{T}.json --yaz`. Şirkete özgü rakamlar "ek" alanına. Başka hesap gerekiyorsa küçük python satırı, ayrı betik dosyası yalnız tekrar kullanılacaksa.
+- Kazanç kalitesi için betik YAZMA: `python3 portfoy/kod/sec_tablo.py {T} > /home/claude/scratch/kalite_{T}.json` (ERISIM YOK/EKSIK derse 90 §3-b: AV INCOME_STATEMENT+BALANCE_SHEET+CASH_FLOW ya da bültenler; alanlar `head -12 portfoy/kod/kalite.py`), `python3 portfoy/kod/kalite.py /home/claude/scratch/kalite_{T}.json --yaz`. Şirkete özgü rakamlar "ek" alanına. Başka hesap gerekiyorsa küçük python satırı, ayrı betik dosyası yalnız tekrar kullanılacaksa.
 - Uzun belge (10-K/10-Q/S-1/döküm): metnin tamamını bağlama çekme. WebFetch'e BÖLÜME ÖZGÜ soru sor ("müşteri yoğunlaşması notundaki %10+ müşteriler ve oranları", "risk faktörlerinde geçen yıl olmayan yeni maddeler" gibi); her bölüm ayrı çağrı. Bölümü okuyup rakamını aldığın belge kaynak sayılır. Görüşme dökümünde soru-cevap bölümü baştan sona okunur (50 §6), sunum kısmı rehber ve rakam sorusuyla.
+- Unusual Whales YOK sayılır (Enes 16.12): veri sırası 90 §3-b (`sed -n '/^## 3-b/,/^## 4/p' portfoy/sistem/90_VERI_KOD.md`); AV en çok 4 istek. Gelmeyen veri 'veri yok', olumsuz puan değil.
 - X: sorgu boş olamaz, `--help` yazma. Komut çıktısını `| head -40` ile sınırla. Aynı sorguyu tekrar etme.
 - Uzun komut çıktısını dosyaya yaz, ekrana özet.
 - Dönüş ≤600 kelime (AJAN_ORTAK DÖNÜŞ biçimi) + önerilen tez etkisi + 3 ana varsayım taslağı (oturum 1) / 3 boğa + 3 ayı sınaması (oturum 2) / puan kartı ve tez kartı özeti (oturum 3).

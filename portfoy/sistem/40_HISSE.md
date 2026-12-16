@@ -111,7 +111,8 @@ Pist 18 ayın altındaysa tez kartında "finansman riski" satırı zorunludur.
    - açığa satış ve ödünç maliyeti
    - opsiyon akışı (en çok zayıf kanıt; Ö-1)
    - kurumsal sahiplik ve 13F
-   - içeriden işlemler (UW Form 4)
+   - içeriden işlemler (Form 4; kaynak sırası 90 §3-b)
+   - Bu verilerden gelmeyen "veri yok" yazılır, olumsuz puan değildir (Enes 16.12: UW kapanıyor).
    
    Bunlardan sonra "herkes aynı yerde mi?" sorusu yazılır.
 

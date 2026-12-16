@@ -9,8 +9,8 @@ Depo /home/claude/kontra-gorsel (Türkçe yaz). İlkeler `portfoy/sistem/00_ANAY
 ARAÇLAR (ToolSearch ile şema yükle):
 - X: `python3 /home/claude/kontra-gorsel/portfoy/kod/xara.py "<sorgu>" [saat] [min_faves] [etiket]`; tam metin `--tweet <id,id>`; yanıtlar `--yanit <id>`. Arama başı ~300 kredi; asgari + 2 ek arama + 3 tam metin/yanıt çağrısı. Dar sorgu, uzun ve rakamlı metinler, yanıtlardaki itirazlar. Apify yalnız twitterapi hata verirse.
 - Web: `select:WebSearch,WebFetch` (standard; aramalar aynı turda). Paralı/girişli sayfa yok. Alıntı ≤15 kelime.
-- Veri: Unusual Whales önce (fiyat yalnız günlük kapanış). Alpha Vantage en çok 2 çağrı. sec.gov ilk denemede açılmazsa tekrar deneme. FRED/Hazine CSV'leri (curl) açık.
-- Kazanç kalitesi: hisse başına yeni betik YAZILMAZ; UW 8 çeyrek → `/home/claude/scratch/kalite_<T>.json` → `python3 portfoy/kod/kalite.py <json> --yaz` (Enes 16.12 kredi; DELL ile birebir aynı sonuç sınandı).
+- Veri: `sistem/90_VERI_KOD.md` §3-b sırası (Enes 16.12: Unusual Whales kapanıyor; UW yoksa iş durmaz, gelmeyen veri "veri yok" ve olumsuz puan değil). Fiyat yalnız günlük kapanış. Alpha Vantage en çok 2 çağrı. sec.gov ilk denemede açılmazsa tekrar deneme. FRED/Hazine CSV'leri (curl) açık.
+- Kazanç kalitesi: hisse başına yeni betik YAZILMAZ; 8 çeyrek `python3 portfoy/kod/sec_tablo.py <T> [fiyat] > /home/claude/scratch/kalite_<T>.json` (olmazsa AV 3 tablo ya da bültenler, 90 §3-b) → → `python3 portfoy/kod/kalite.py <json> --yaz` (Enes 16.12 kredi; DELL ile birebir aynı sonuç sınandı).
 - Uzun belge (10-K/10-Q/S-1/döküm) tamamen bağlama çekilmez: WebFetch'e bölüme özgü soru, her bölüm ayrı çağrı; bölümü okunan belge kaynak sayılır. Döküm soru-cevabı baştan sona okunur (50 §6). Komut çıktıları `| head`/dosya.
 - Sayıya dayalı ölçü kodla (portfoy/kod/, sonuç veri/); fiyat/yüzde iddiası kendi hesabımızla teyit edilmeden kanıt değildir.
 

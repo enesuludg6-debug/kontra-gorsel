@@ -11,7 +11,7 @@ Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 1. **Zamanlama (Enes 15.12 kredi):** motor her gün 07:43'te YENİ OTURUMLU sabit görevle ("Portföy: motor") çalışır; `send_later` zinciri KURULMAZ (uzun oturum her gün bütün geçmişi yeniden öder). Başta `python3 portfoy/kod/motor_kilit.py al` → 'DUR' derse hiçbir şey yapma (aynı gün ikinci çalışma). X anahtarı görev mesajından stdin ile `invest/v4/anahtar.py`'ye verilir.
 2. **Kilit:** `invest/AKTIF_HESAP.md` AKTIF satırı mesajdaki HESAP etiketiyle aynı değilse hiçbir şey yapılmaz. Kural 146 oturum kilidi portföyde uygulanmaz.
 3. `git pull --rebase`.
-4. **Kurulum kontrolü:** `python3 portfoy/kod/kurulum_kontrol.py` çalıştırılır. Ayrıca ToolSearch ile Alpha Vantage ve Apify (Unusual Whales EKSİK SAYILMAZ, UW_YOK.md), list_triggers ile görevler kontrol edilir. Eksik varsa mesajın en başına "Kurulum eksik:" satırı yazılır (ne eksik, nasıl eklenir, bugün ne yapılamadı). Eksik giderilene kadar her gün bir kez tekrarlanır; giderildiği gün "Kurulum tamam" yazılır.
+4. **Kurulum kontrolü:** `python3 portfoy/kod/kurulum_kontrol.py` çalıştırılır. Ayrıca ToolSearch ile Alpha Vantage ve Apify (Unusual Whales EKSİK SAYILMAZ, UW_YOK.md), list_triggers ile görevler kontrol edilir. Fiyat için her gün önce `python3 portfoy/kod/fiyat.py`; portföyün ayrıntılı veri sırası 90 §3-b. Eksik varsa mesajın en başına "Kurulum eksik:" satırı yazılır (ne eksik, nasıl eklenir, bugün ne yapılamadı). Eksik giderilene kadar her gün bir kez tekrarlanır; giderildiği gün "Kurulum tamam" yazılır.
 5. **İç bağlam ve pano:** önce `python3 portfoy/kod/pano.py` çalıştırılır (`PANO.md` ve DURUM'un rakam bölümleri üretilir), sonra `python3 portfoy/kod/ic_baglam.py`, en son `python3 portfoy/kod/gunun_isi.py` (bugünün modülleri ve bilginin değerine göre iş sırası).
 6. **Tweet tarafından gelenler (Enes 15.12):** `python3 invest/portfoye_ilet.py oku` -> tweet tarafının X taramasında ve tweet araştırmasında bulduğu, portföy ve ilgili hisselerle (veri/ilgili_tickerlar.json) ilgili HAM bilgiler. Tweet tarafı yorum yapmaz; değerlendirme tamamen burada yapılır (doğrula, kanıt defteri, tez etkisi, gerekirse karar kartı). İletide "ARAŞTIRILACAK SORU/KUŞKU" satırı varsa (Enes 15.12, genel kural) o soru bugünün iş listesine P2 soru odaklı iş olarak girer (`arastirma/plan.json`): kuşku iki tarafıyla araştırılır (lehte ve aleyhte kanıt, ölçülebilir işaret, eşik), hüküm muhakeme kartına ve mesajın 'Bugün öğrenilenler' bölümüne yazılır. Önemsiz olanlar sessizce geçilir. Olay görevleri (§6) ve rakip bilanço görevleri de başta okur.
 6. **Okuma:**
@@ -86,7 +86,7 @@ Günlük kapasite: 1 sektör oturumu + 4 hisse oturumu (Enes 16.12: sabah motoru
   - Hisse hattı ayrı bütçedir: ~750 bin token, X en çok ~7.000 kredi (Enes 16.12).
   - X kredisi sabah motorunda en çok ~12.000.
   - Bütçe aşılacaksa asgariler korunur; düşük puanlı iş ertesi güne kalır. Bu durum mesajda tek satırla yazılır.
-- Kaynak kuralları: 90 §3 (FRED/Hazine önce, sec.gov ilk denemede açılmazsa tekrar yok, UW fiyat için günlük kapanış, Apify yalnız yedek).
+- Kaynak kuralları: 90 §3 (FRED/Hazine önce, sec.gov ilk denemede açılmazsa tekrar yok, UW yok sayılır, veri 90 §3-b; AV portföyde en çok 10/gün, Apify yalnız yedek).
 
 ## 6. Olay görevi (aynı gün tepki gereken olaylar)
 - **Kapsam:** ABD makro verileri (TÜFE, ÜFE, PCE, istihdam) ve gerekirse büyük bir gün içi olay.
