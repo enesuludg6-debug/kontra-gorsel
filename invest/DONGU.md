@@ -451,3 +451,4 @@
 - 15.12 23:37 V4 2 tweet: RKLB Iridium FCC (alıntı 23:36), ORCL/NVDA 15,7 mr finansman iddiası (23:50). Atlanan: karanlık havuz/tide/düşüş kontrol (deney, 22:00 sonrası). Gece özeti DONGU'da.
 - 10:03 (16.12) AUTO (GUNAYDIN): yok (yok) - günaydın görselsiz Buffer 6b22379485f64a73a3a56f25. Son 3 duzen: alinti, logo, yok.
 - 10:04 (16.12) AUTO (SONDAKIKA): g/20261216_1015_nvda.jpg (logo) - wallstengine/Xinhua 16.12; UW NVDA Buffer 6b2237e5ade794bd06ae352f. Son 3 duzen: logo, yok, logo.
+- 16.12 10:04 V4 2 tweet: GUNAYDIN, SONDAKIKA Trump-Xi çip/NVDA. karne Enes'e gitti. Atlanan: korku endeksi (veri eski, WebFetch yok), olaylar/VIX sabah dörtlüsü, AMZN-STM (rakamsız, 2. kaynak okunamadı, Agent yok), AAOI/Trump-Xi YANIT taslağı, LAES (piyasa kapalı)
