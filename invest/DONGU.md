@@ -456,3 +456,4 @@
 - 10:25 (16.12) AUTO (AKIS): g/1612_1030_mu.jpg (logo) - UW flow alerts 15.12; zamanlı 10:25 Buffer 6b2238b6ad98db79675b3b34. Son 3 duzen: logo, alinti, logo.
 - 16.12 10:07 V4 2 tweet: STM-AMZN alıntı (10:07), MU put akışı (zamanlı 10:25). Atlanan: Samsung KV cache ve Micron HBM (2. kaynak yok, Kore basını), AAOI (rakamlar doğrulanmadı, yanıt taslağı Enes'e), META Muse (zayıf), LAES (seans kapalı). Aynı saatte 10:04 nabzı da 2 tweet atmıştı.
 - 11:39 (16.12) AUTO (SONDAKIKA): yok (alinti) - V5 nabız; zamanlı Buffer 6b224d8ed2119598fa42b205. Son 3 duzen: alinti, logo, alinti.
+- 12:09 (16.12) AUTO (VIRAL): yok (alinti) - V5 nabız; zamanlı Buffer 6b224d8fdce9e2108cf37c11. Son 3 duzen: logo, alinti, alinti.
