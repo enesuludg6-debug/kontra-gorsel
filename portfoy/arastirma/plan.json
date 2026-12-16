@@ -185,8 +185,11 @@
    "son_kontrol": "2026-12-16"
   },
   "ALAB": {
-   "oturum": 0,
-   "son_kontrol": "2026-12-16"
+   "oturum": 1,
+   "son_kontrol": "2026-12-16",
+   "oturum_tarih": "2026-12-16",
+   "tez_sagligi": "izlemede",
+   "sonraki": "2/3: Müşteri A kim, Marvell'in müşterisi (Amazon/AMD), Piper/Canaccord gerekçeleri, Barclays/Citi/MS, tedarik zinciri izi (Amazon/AMD dosyaları), FY2024 10-K risk farkı, 2Ç26 net kâr > faaliyet kârı nedeni, XBRL 2Ç25 alacağını bültenden düzelt ve Beneish'i yeniden hesapla"
   }
  },
  "izinli_liste": "11.12.2026, 36 hisse (34'ü kullanılabilir): veri/izinli_hisseler.json",

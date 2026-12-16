@@ -62,3 +62,8 @@ NVT,2026Q3,sp_duz_faaliyet_marji,0.23,"3Ç25 %20,4 (+260 bp); Electrical Connect
 NVT,2026Q3,brut_marj_gaap,0.3584,"3Ç25 %37,4; son 8 çeyrekte 39,8 → 35,8 (−400 bp) ama faaliyet marjı 15,6 → 18,6; yanıldım: 4Ç yoy −200 bp'den kötü (NVT-S1)"
 NVT,2026Q3,fcf_mn,265.8,"işletme nakdi 302,8 − capex 37,0; 9 ay (şirket tanımı) 489,0; TTM işletme nakdi/net kâr 1,14; yanıldım: 2 çeyrek üst üste OCF/net kâr <0,8"
 NVT,2026Q3,net_borc_ebitda_proforma,2.1,"yaklaşık: net borç ~2.810 mn (Maverick sonrası) / FAVÖK ~1.310 (TTM + Maverick 150); sözleşme sınırı 3,75x; yanıldım: >3,0x"
+ALAB,2026Q3,musteri_A_pay,0.53,Doğrudan müşteri A gelir payı (10-Q); yıl önce %23; alacakta %58; yanıldım: >%60
+ALAB,2026Q3,scorpio_yillik_hiz_mn,1000,Scorpio >1 mr $ yıllık hız (yönetim); X-Serisi P'nin üstünde; haklıydım: yeni X müşterisi eklenir
+ALAB,2026Q3,brut_marj_nongaap,0.724,"GAAP %72,3; Q4 rehberi ~%72; yanıldım: <%70"
+ALAB,2026Q3,isletme_nakdi_mn,179.2,"TTM 436,7; 9 ay 341,5; capex 45,3; FCF 133,9"
+ALAB,2026Q3,dso_gun,44.2,"4Ç25 28,0 → 1Ç26 39,8 → 2Ç26 44,6; alacak 284,3 mn $; yanıldım: >55"
