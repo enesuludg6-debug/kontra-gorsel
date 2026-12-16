@@ -217,26 +217,34 @@ def _yuz(v): return (10 * sum(1 for x in _hv if x <= v) / len(_hv)) if v > 0 and
 EG = {t: _yuz(v) for t, v in EG_tam.items()}; EG1 = {t: _yuz(v) for t, v in EG_tek.items()}
 ES = len(PF)
 # ---------- B10-B11 hisse göreceli gücü (Enes 17.12 00:54: "göreceli güçlerine de genel olarak bakılsın") ----------
+XB = {h: x["b"] for h, x, n, notlar in SAT if x}
 def rs_ham(h):
     if not P.get(h): return None
+    b_ = XB.get(h)
     def ex(k):
-        if len(haf) <= k: return None
+        if len(haf) <= k: return None, None
         a_ = haf[-1 - k]; g = hg(h)(a_, son_h)
-        return None if g is None else g - (F["SPY"][son_h] / F["SPY"][a_] - 1)
-    e4, e13, e26 = ex(4), ex(13), ex(26)
+        if g is None: return None, None
+        sp = F["SPY"][son_h] / F["SPY"][a_] - 1; sm = F["SMH"][son_h] / F["SMH"][a_] - 1
+        alf = (g - float(b_[0]) * sp - float(b_[1]) * (sm - sp)) if b_ is not None else None  # D-R1 betadan ve yarı iletken etkisinden arındırılmış fazla getiri
+        return g - sp, alf
+    (e4, a4), (e13, a13), (e26, a26) = ex(4), ex(13), ex(26)
     if e13 is None: return None
     v = 0.2 * (e4 if e4 is not None else e13) + 0.4 * e13 + 0.4 * (e26 if e26 is not None else e13)
+    al = None if a13 is None else 0.2 * (a4 if a4 is not None else a13) + 0.4 * a13 + 0.4 * (a26 if a26 is not None else a13)
     ma = [yakin(P[h], d) for d in haf[-40:]]; ma = [m for m in ma if m]; son = yakin(P[h], son_h)
     trend = (son > float(np.mean(ma))) if (ma and son) else None
-    return v, trend
+    return v, trend, al, e4
 RSH = {h: rs_ham(h) for h, x, n, notlar in SAT if x}
 _rv = sorted(v[0] for h, v in RSH.items() if v and ETK.get(h) == "havuz")
-RS = {}
+_ra = sorted(v[2] for h, v in RSH.items() if v and v[2] is not None and ETK.get(h) == "havuz")
+RS, UZ = {}, {}
 for h, v in RSH.items():
     if not v or not _rv: RS[h] = 5.0; continue
     r_ = 10 * sum(1 for z in _rv if z <= v[0]) / len(_rv)
+    if v[2] is not None and _ra: r_ = 0.5 * r_ + 0.5 * 10 * sum(1 for z in _ra if z <= v[2]) / len(_ra)  # D-R1: ham güç ile betadan arındırılmış güç eşit ağırlık (yüksek betalı hisse yükselen piyasada güçlü görünmesin)
     if v[1] is False: r_ = max(r_ - 1.5, 0)  # 40 haftalık ortalamanın altındaysa trend cezası
-    RS[h] = r_
+    RS[h] = r_; UZ[h] = v[3] is not None and v[3] > 0.40  # D-R3 4 haftada SPY'yi %40'tan fazla geçti: aşırı uzama
 _ust = [h for h, v in RSH.items() if v and ETK.get(h) == "havuz" and v[1]]
 _hv2 = [h for h, v in RSH.items() if v and ETK.get(h) == "havuz"]
 print(f"\nGÖRECELİ GÜÇ GENEL (B13): havuzun %{100*len(_ust)/max(len(_hv2),1):.0f}'i 40 haftalık ortalamasının üstünde · en güçlü sektörler: " + ", ".join(f"{s_} {MOMP[s_]:.1f}" for s_ in sorted(MOMP, key=lambda z: -MOMP[z])[:4]) + " · en zayıf: " + ", ".join(f"{s_} {MOMP[s_]:.1f}" for s_ in sorted(MOMP, key=lambda z: MOMP[z])[:3]))
@@ -264,10 +272,23 @@ for h, x, n, notlar in SAT:
     if eg >= 7 and rs >= 7: notlar = notlar + [f"GÜVEN+GÜÇ: rakip güveni {eg:.1f}, göreceli güç {rs:.1f} → bonus +{bon:.2f}"]
     if eg >= 7 and rs <= 3: notlar = notlar + [f"güven yüksek ama göreceli güç zayıf ({rs:.1f}): rakipler tutuyor, fiyat doğrulamıyor"]
     if eg == 0 and rs <= 3: bon -= 0.5; notlar = notlar + ["kimse tutmuyor ve göreceli güç zayıf: −0,5"]
+    if UZ.get(h): bon *= 0.5; notlar = notlar + ["aşırı uzama: 4 haftada SPY'yi %40'tan fazla geçti, bonus yarıya indi (D-R3)"]
     top = min(top + bon, 10)
     if False: top = 0.8 * top + 0.2 * EG.get(h, 0.0)  # eski B1: 0,4 hisse makro + 0,4 sektör performansı + 0,2 rakip güveni (B2 ölçekli); E1-E6 (Enes 17.12): gönderdiği portföylerdeki ağırlıklar = Enes'in güven seviyesi
     if sec in SMU and abs(hm - SMU[sec]) > 3: notlar = notlar + [f"sektörüyle çelişki (hisse {hm:.1f} / sektör {SMU[sec]:.1f}) → sektör oturumunda kart"]
     SON.append((top, h, x, n, notlar, (hm, smu, sg, eg), (round(harman, 2), round(rs, 2), round(bon, 2))))
+# D-P2 ağırlık duyarlılığı: bileşen ağırlıkları ±0,10 oynatılınca ilk 10'da kalma oranı → sağlam / kırılgan
+_sv = [(t_, h_, ek_) for t_, h_, x_, n_, no_, pa_, ek_ in SON if t_ is not None and ETK.get(h_) == "havuz" and h_ not in ("HPSA", "DATA")]
+_eg = {h_: pa_[3] for t_, h_, x_, n_, no_, pa_, ek_ in SON if t_ is not None}
+_say, _N = {}, 0
+for wg in (0.25, 0.35, 0.45):
+    for wr in (0.10, 0.20, 0.30):
+        wh = 1 - wg - wr
+        if wh < 0.25: continue
+        _N += 1; sira = sorted(_sv, key=lambda z: -(wh * z[2][0] + wg * _eg[z[1]] + wr * z[2][1] + z[2][2]))[:10]
+        for z in sira: _say[z[1]] = _say.get(z[1], 0) + 1
+SAGLAM = {h_: _say.get(h_, 0) / max(_N, 1) for _, h_, _ in _sv}
+SON = [(t_, h_, x_, n_, (no_ + [("SAĞLAM: ağırlıklar oynatılınca ilk 10'da %{:.0f}" if SAGLAM[h_] >= 0.8 else "KIRILGAN: ağırlıklar oynatılınca ilk 10'da yalnız %{:.0f}").format(100 * SAGLAM[h_])] if h_ in SAGLAM and SAGLAM[h_] > 0 else no_), pa_, ek_) for t_, h_, x_, n_, no_, pa_, ek_ in SON]
 print("\nHİSSE PUANI (0-10; B10) = 0,35 rakip güveni + 0,45 makro-sektör harmanı + 0,20 göreceli güç + ortak güç bonusu (B11)")
 for top, h, x, n, notlar, parca, ek in sorted(SON, key=lambda z: -(z[0] if z[0] is not None else -9)):
     if top is None: print(f"  {h:11s} [{ETK.get(h,'')}] veri yok/yetersiz ({n} hafta)"); continue

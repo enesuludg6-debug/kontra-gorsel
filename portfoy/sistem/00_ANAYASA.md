@@ -36,6 +36,8 @@ Her bilgi tek bir yerde tutulur; diğer yerler oradan okur ya da programla üret
 - Tahminler: `09`
 - Durum ekranı `PANO.md` her gün `kod/pano.py` ile üretilir.
 
+- Derinlik, araştırma ve muhakeme kuralları: `sistem/65_DERINLIK.md` (her bileşen için; her oturum yalnız ilgili bölümü okur).
+
 Elle yazılan özet (`DURUM.md`) yalnız yorum ve büyük resim hükmü taşır; rakam taşımaz, rakamları PANO'dan alır.
 
 ## 5. Kayıt ilkesi

@@ -90,6 +90,9 @@ def aciklama(t, v, hb):
     if "KALABALIK" in no: eks.append("kalabalık işlem: çok rakipte ama makro-sektör harmanı zayıf")
     if "fiyat doğrulamıyor" in no: eks.append("rakipler tutuyor, fiyat doğrulamıyor")
     if "finansman riski" in no: eks.append("finansman/nakit yakımı riski")
+    if "SAĞLAM:" in no: art.append("sıralaması sağlam (ağırlıklar değişse de üstte)")
+    if "KIRILGAN:" in no: eks.append("sıralaması kırılgan (ağırlık varsayımına bağlı)")
+    if "aşırı uzama" in no: eks.append("son 4 haftada aşırı yükseldi (geri çekilme riski)")
     return rol, art, eks
 if "--cok" in a:  # 70 §12 K10 (Enes 17.12): her gün 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler
     out = {}; DET = {}
