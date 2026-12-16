@@ -33,7 +33,7 @@ Her gün, bu sırayla. Bir adım bitmeden sonrakinin puanı yayımlanmaz (P1).
 3. **Bugünün haberleri:** en çok 5 madde (25 H22).
 4. **Sektörler:** performans puanına göre ilk 5 ve son 3, değişenler ve tek satır neden.
 5. **Günün hisseleri:** ilk 10 (puan, güven), portföy hisselerinin sırası, listeye girenler/çıkanlar ve en zayıf 5. Her biri tek satır "çünkü".
-6. **Beta merdiveni** (70 §12 K10): 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler, her biri tek satır (hisseler ve ağırlıklar, uyum, ayı kaybı, ilk-2 olasılığı).
+6. **Beta merdiveni** (70 §12 K10, §18 B23): 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler. Her basamakta önce özet satırı (hisseler ve ağırlıklar, uyum, ayı kaybı, ilk-2 olasılığı), sonra HER hisse için rolü, avantajları (+) ve dezavantajları (−) (`kurgu.py --cok` çıktısı, veri/kurgu_gunluk_detay.json). Merdiven bölümü satır sınırına sayılmaz.
 7. **Fikrimi ne değiştirir:** en yakın tetikleyici ve tarihi.
 8. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 

@@ -179,3 +179,11 @@ Amaç zinciri: makro → sektör performansı → günün hisse listesi → beta
 - **B20 Doğrulanmayan genişlik geri alınır:** ≥2 rakipte olup göreceli gücü ≤3 olan hisse ya da ≥3 rakipte olup makro-sektör harmanı <5 olan hisse ("KALABALIK İŞLEM") genişlik avantajını kaybeder ve tek rakip gibi sayılır. Kalabalık işlemde ortak güç bonusu (B12) da sıfırlanır. Bugün RKLB bu durumda.
 - **B21 Tek rakip tavanı:** yalnız bir rakipte olan hissenin güven puanı en çok 7. Tek bir yatırımcının inancı tek başına "yüksek güven" sayılmaz. Bugün PLTR bu durumda (9,7 → 7).
 - **B22 Rapor:** her hissede kaç rakipte olduğu, hangileri, etkin sayı ve derinlik yazılır; tavan ya da geri alma uygulandıysa nedeni de belirtilir.
+
+## 18. Her hisse için rol, avantaj ve dezavantaj (Enes 17.12 01:06: "her portföyü paylaşırken her hissenin rolünü, avantajını, dezavantajını yazacaksın")
+- **B23:** kurduğum her portföyde (merdivenin her basamağı, tek kurgu, "ben olsam" önerisi) her hisse için üç bilgi yazılır.
+  - **Rol:** "çekirdek" (≥%15), "ana pozisyon" ya da "tamamlayıcı" (≤%3,5). Gerekiyorsa ek rol: hedefin 0,8 üstünde betası olan "betayı yukarı taşıyor", 0,8 altında olan "betayı düşürüp dengeliyor"; hiçbir rakipte olmayıp harmanı ≥5,5 olan "farklılaştırıcı".
+  - **Avantajlar (+):** ≥2 rakipte olması (hangileri), güven ≥7, göreceli güç ≥7, güven ve güç birlikte yüksek (bonus), makro ≥6,5, sektörü ilk 3'te, ayı senaryosunda kaybı ≤%25.
+  - **Dezavantajlar (−):** yalnız 1 rakipte (tavanlı), hiçbir rakipte yok, güven ≤4, göreceli güç ≤4, makro ≤4, sektörü son 3'te, ayıda kaybı ≥%55, ölçüm güveni düşük, kalabalık işlem, "rakipler tutuyor fiyat doğrulamıyor", finansman ya da nakit yakımı riski.
+- **B24:** eşikler sabittir; avantaj ya da dezavantaj yalnız ölçülmüş veriden yazılır, yorumla eklenmez. Bir hissenin hiç dezavantajı yoksa "—" yazılır; yapay dezavantaj uydurulmaz.
+- **B25:** aynı hisse birden çok basamakta varsa ilk geçtiği yerde tam yazılır; sonrakilerde rol yazılır ve "+/− aynı" denir. Rol değiştiyse (ör. çekirdekten tamamlayıcıya) yeni rol yazılır.

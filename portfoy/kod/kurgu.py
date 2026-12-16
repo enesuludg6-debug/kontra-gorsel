@@ -55,8 +55,44 @@ def coz(hb, tol, dus_kisit=True):
     w = w.copy(); w[w < WMIN - 1e-3] = 0; w = w / w.sum(); w = np.round(w * 200) / 2; w[np.argmax(w)] += 100 - w.sum()
     return r, w
 BND = None
+# B23 (Enes 17.12 01:06): her portföyde her hissenin rolü, avantajları ve dezavantajları
+import re as _re
+_sg = [r for r in csv.DictReader(open(V("uyum_gecmis.csv"))) if r["tur"] == "sektor"]
+_sson = max(r["tarih"] for r in _sg) if _sg else ""
+SRK = {r["ad"]: int(r["sira"]) for r in _sg if r["tarih"] == _sson}; NS = max(SRK.values()) if SRK else 0
+def aciklama(t, v, hb):
+    u = U[t]; i = T.index(t); g = _f(t, "enes_guveni"); rs = _f(t, "goreceli_guc"); hm = _f(t, "hisse_makro"); ay = _f(t, "ayi"); bon = _f(t, "bonus")
+    no = u.get("notlar", ""); m = _re.search(r"(\d) rakipte \(([A-Z/]+)", no); nr, kim = (int(m.group(1)), m.group(2)) if m else (0, "")
+    sk = u["sektor"]; sr = SRK.get(sk)
+    rol = []
+    if v >= 15: rol.append("çekirdek")
+    elif v <= 3.5: rol.append("tamamlayıcı")
+    else: rol.append("ana pozisyon")
+    if B[i] >= hb + 0.8: rol.append("betayı yukarı taşıyor")
+    elif B[i] <= hb - 0.8: rol.append("betayı düşürüp dengeliyor")
+    if nr == 0 and float(u["uyum_0_10"]) >= 5.5: rol.append("farklılaştırıcı (rakiplerde yok)")
+    art, eks = [], []
+    if nr >= 2 and "genişlik avantajı geri alındı" not in no: art.append(f"{nr} rakipte ({kim})")
+    if g >= 7 and "tek rakipte" not in no: art.append(f"güven yüksek {g:.1f}")
+    if "tek rakipte" in no: eks.append(f"yalnız 1 rakipte ({kim}), güven 7'de tavanlı")
+    elif nr == 0: eks.append("hiçbir rakipte yok")
+    elif g <= 4: eks.append(f"güven düşük {g:.1f}" + (f" ({nr} rakipte ama küçük pozisyon)" if nr >= 2 else ""))
+    if rs >= 7: art.append(f"göreceli güç yüksek {rs:.1f}")
+    elif rs <= 4: eks.append(f"göreceli güç zayıf {rs:.1f}")
+    if bon >= 0.2: art.append("güven ve güç birlikte yüksek (bonus)")
+    if hm >= 6.5: art.append(f"makroya uyuyor {hm:.1f}")
+    elif hm <= 4: eks.append(f"makroya uymuyor {hm:.1f}")
+    if sr and sr <= 3: art.append(f"en iyi sektörlerden ({sk}, {sr}.)")
+    elif sr and sr >= NS - 2: eks.append(f"sektörü zayıf ({sk}, {sr}./{NS})")
+    if ay >= -0.25: art.append(f"ayıda dayanıklı {ay*100:+.0f}%")
+    elif ay <= -0.55: eks.append(f"ayıda sert düşer {ay*100:+.0f}%")
+    if u["guven"] == "düşük": eks.append("ölçüm güveni düşük (makro ilişkisi zayıf ölçülmüş)")
+    if "KALABALIK" in no: eks.append("kalabalık işlem: çok rakipte ama makro-sektör harmanı zayıf")
+    if "fiyat doğrulamıyor" in no: eks.append("rakipler tutuyor, fiyat doğrulamıyor")
+    if "finansman riski" in no: eks.append("finansman/nakit yakımı riski")
+    return rol, art, eks
 if "--cok" in a:  # 70 §12 K10 (Enes 17.12): her gün 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler
-    out = {}
+    out = {}; DET = {}
     for hb in (1.5, 2.0, 2.5, 3.0, 3.5):
         r_, w = coz(hb, 0.015); wf = w / 100
         ok_ = r_.success and abs(B @ wf - hb) <= 0.07
@@ -64,8 +100,12 @@ if "--cok" in a:  # 70 §12 K10 (Enes 17.12): her gün 1,5 / 2 / 2,5 / 3 / 3,5 b
         dus = sum(v for v, t in sec_ if U[t]["guven"] == "düşük")
         print(f"\nBETA {hb} · {'tamam' if ok_ else 'ULAŞILAMADI'} · gerçek beta {B @ wf:.2f} · uyum {F @ wf:.2f} · ayıda {AY @ wf * 100:+.0f}% · {len(sec_)} hisse · düşük güvenli %{dus:.0f}{' UYARI' if dus > 20 else ''}")
         print("  " + " · ".join(f"{t} %{v:g}" for v, t in sec_))
+        DET.setdefault(str(hb), {})
+        for v, t in sec_:
+            rol, art, eks = aciklama(t, v, hb); DET[str(hb)][t] = {"agirlik": float(v), "rol": rol, "avantaj": art, "dezavantaj": eks}
+            if "--kisa" not in a: print(f"    {t} %{v:g} · {', '.join(rol)}\n      + {' · '.join(art) or '—'}\n      − {' · '.join(eks) or '—'}")
         out[str(hb)] = {t: float(v) for v, t in sec_}
-    json.dump(out, open("/home/claude/scratch/kurgu_cok.json", "w")); json.dump(out, open(V("kurgu_gunluk.json"), "w"), indent=1)
+    json.dump(out, open("/home/claude/scratch/kurgu_cok.json", "w")); json.dump(out, open(V("kurgu_gunluk.json"), "w"), indent=1); json.dump(DET, open(V("kurgu_gunluk_detay.json"), "w"), indent=1, ensure_ascii=False)
     sys.exit()
 hedef = arg("--beta", round(bh, 2))
 n = len(T); x0 = np.ones(n) / n
