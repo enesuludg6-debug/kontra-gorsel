@@ -108,3 +108,14 @@ Her iki durumda da karşıt görüşün en güçlü hali yazılır.
 ## 2-ek. Olasılık bandı kuralları (Enes 14.12 tartışması; §2'ye eklenir)
 - Kanıt sağlamlığı zayıfsa olasılık 35-65 aralığının dışına çıkamaz.
 - Bir senaryoya %50'den fazla vermek için en az iki bağımsız, en az orta güçte kanıt hattı gerekir.
+
+## 12. Serbest ağırlık kurgusu (Enes 17.12 00:39: "ağırlıkları serbest yap, kurallara da ekle")
+- **K1 Sabit kalıp yok:** ağırlıklar eşit (%10) ya da sabit (%20) kalıplara bağlı değildir; `kod/kurgu.py` belirler. §11'deki eski formül ve "her pozisyon %10" yaklaşımı kullanılmaz.
+- **K2 Amaç:** Σ ağırlık × güven ayarlı bileşik uyum (30 §6-c U21, 10 §0 P3) en büyük olsun.
+- **K3 Risk eşitliği:** ağırlıklı beta, Enes'in gerçek portföyünün betasına eşit (±0,02; `gercek_agirliklar.csv`'deki son kayıt, son 1 yıl günlük SPY betası). Enes başka beta isterse `--beta`.
+- **K4 Yoğunlaşma cezası, sınır değil:** tavan yok (Enes 16.12). Tek hisseye yığılmayı önlemek için amaçtan k × Σ ağırlık² düşülür; varsayılan k = 4 (17.12'de en büyük ağırlık ~%21, 14 hisse). k=2 daha yoğun (~%35), k=8 daha dağınık (~%15). k yalnız Enes onayıyla değişir; her öneride k yazılır.
+- **K5 Evren:** yalnız önerilebilir havuz hisseleri (U13). %2'nin altındaki ağırlık atılır, kalan 0,5 puana yuvarlanır.
+- **K6 Sınamalar (her kurguda):** ilk-2 olasılığı `yaris.py olasilik --beklenti --aday` (75 §3); ayı senaryosu ağırlıklı kaybı; sektör dağılımı ve en büyük ağırlık; düşük güvenli hisselerin toplam payı (%20'yi geçerse uyarı).
+- **K7 Bugünkü portföyle kıyas:** her kurgu mesajında gerçek portföy ile yan yana: uyum, beta, ayı kaybı, ilk-2 olasılığı, giren/çıkan hisseler ve ağırlık farkları.
+- **K8 Sıklık:** pazartesi haftalık kurgu; sektör performans sırası ya da senaryo değişince aynı gün. Fark küçükse (uyum <0,2 puan ve ilk-2 <3 puan) "değişiklik gerekmiyor" yazılır; işlem maliyeti ve vergi için gereksiz döndürme önerilmez.
+- **K9 Karar Enes'indir:** kurgu "ben olsam"dır; ağırlıkları hiçbir görev kendiliğinden değiştirmez (00 §2-4).
