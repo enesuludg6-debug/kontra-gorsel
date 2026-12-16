@@ -15,6 +15,8 @@ V5 (Enes 16.12): tweet üretimi günde 10 hafif nabızla (nabız başına 2 twee
 - Teknik analiz (destek/direnç/kırılım/formasyon) tweeti Enes onayı olmadan atılmaz: taslak + görsel Enes'e gider (kapı ENES_ONAY=1 ister).
 - 00:00-10:00 TSİ arası tweet yok (bilanço rakamı hariç).
 
+GÜNLÜK PLAN (Enes 16.12 'kur'): `v4/plan.py` sabah 09:24 görevinde 5-6 konuluk planı `v4/plan.json`'a yazar (fikir havuzu + okur soruları + tutan tweetler); nabızlar `toplu.py tara` çıktısında görür (V5.md madde 13). Pazar günü aynı görev okur sorularını yeniler (`plan.py kitle`). Kütüphane: `v4/kutuphane.json`.
+
 ## 2. Nabız akışı (her nabız yeni oturum, model Sonnet)
 1. `python3 invest/v4/nabiz.py` — kilit, takvim vadesi, X taraması, bugünkü tweet sayısı ve son konular tek çıktıda. DUR derse hiçbir şey yapma, bitir.
 2. Takvim vadesi gelen işlerin HEPSİNE bak: anı geçmiş olanları hemen `bitti` yap, tweet üreten işlerden en çok 3'ünü yap (kotaya sayılır), kalanı sonraki nabza (birikme olmasın). Bitince `python3 invest/takvim.py bitti <ad>`. Nabız 90 dk arayla geldiği için takvim işi gecikmeli de yapılır; yalnız ANI geçmiş iş (veri açıklaması, açılış/kapanış anı, bilanço saati, 'pencere dışı' notlu deney işi) tweetsiz bitti olur. nabiz.py'nin DAKİKA İŞİ listesindeki tek seferlik işler için hemen `create_trigger` (run_once_at = işin saati, yeni oturum, mesajı ÜFE V4 görevinin biçiminde) kur.

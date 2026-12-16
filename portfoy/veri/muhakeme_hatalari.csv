@@ -7,3 +7,4 @@ tarih,kart,katman,hata_turu,aciklama,etki,duzeltme
 2026-12-15,09 #26,makro,aşırı güven (dar dağılım),"çekirdek ÜFE ≥0,4 olasılığına %13 verildi, 0,4 geldi","tez etkisi yok; Brier 0,325",aylık ÜFE çekirdeğinde kuyruk payı artırılır
 2026-12-16,09 #22,hisse,konumlanmayı hafife alma,"ORCL bilanço tepkisi aşağı (%55) beklendi; 11.12 → 15.12 +%11,5","tez etkisi yok; Brier 0,303",karamsar konumlanma + beklenti aşımı serisi varken yön tahmini %50 sayılır
 2026-12-16,ORCL satıcı kredisi notu (15.12),makro,çekilmemiş hat kullanılmış gibi yazıldı,"15,7 mr $ hat 30.11 itibarıyla çekilmemiş (10-Q)",olasılığa etki 0,hat ile çekilen tutar ayrı yazılır
+2026-12-16,20261216_sektor_vrt_emtialasma,sektör,yanlış etiket,VRT %38;1 brüt marj GAAP iken 'düzeltilmiş' yazıldı (sabah mesajı dahil),olasılığa etki 0,tweet planı hazırlanırken 10-Q ile düzeltildi

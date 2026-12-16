@@ -1,6 +1,6 @@
 # Muhakeme kartı · 16.12.2026 · SEKTÖR (VRT, NVT) · Çarpan emtialaşma yüzünden mi düştü? (Enes'in sorusu, 15.12)
 
-1. **Soru:** VRT 4Ç26'da (10.02.2027) düzeltilmiş brüt marj ≥%36,5 kalır ve ertelenmiş gelir 4.120 mn $'ın üstünde olur mu?
+1. **Soru:** VRT 4Ç26'da (10.02.2027) brüt marj (GAAP) ≥%36,5 kalır ve ertelenmiş gelir 4.120 mn $'ın üstünde olur mu?
 2. **Pozisyonlar:** A (emtialaşma): Eaton-Boyd, Ecolab-CoolIT (4,75 mr $), Samsung-Modine, ~100 soğutma dağıtım ünitesi satıcısı (Dell'Oro), Morningstar'ın dar hendek görüşü. B (tema ve finansman): Baird "alıcı grevi", neocloud gecikmeleri, faiz. Okunan not indirimlerinin hiçbiri neden olarak emtialaşmayı göstermiyor.
 3. **Anlaşmazlık türü:** farklı ufuk. Emtialaşma 2027 sonu-2028 sorusu, çarpan bugün düştü.
 4. **Taban oran / dış bakış (kendi hesap, 14.05 → 14.12):** VRT −%54,7; emsal medyanı −%35,5 (NVT −37, ETN −22, GEV −36, CIEN −58, COHR −38, AVGO −21, SMH −28). Emtialaşma sorunu olmayan CIEN daha çok düştü. Düşüşün ~%56'sı temayla açıklanıyor (son 90 günde ~%81'i); kalan ~19 puan VRT'ye özgü, ama zirvede ~55x ileri F/K ile başlaması tek başına güçlü bir açıklama.

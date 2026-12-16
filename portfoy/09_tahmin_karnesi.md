@@ -40,7 +40,7 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 
 - 15.12.2026: #26 sonuçlandı, YANLIŞ. Brier (0,57 − 0)² = 0,325; piyasa olasılığı yoktu, kurum medyanı (0,2) da yanıldı. Tabloda olmayan yan tahmin: manşet ≤0,0 (%78) doğru.
 | 30 | 15.12.2026 | OpenAI yıllıklandırılmış geliri 31.03.2027'ye kadar ≥60 mr $ (güvenilir basın) | %30 | 31.03.2027 | | Muhakeme 20261215_sektor_skydive_talep |
-| 31 | 16.12.2026 | VRT 4Ç26 düzeltilmiş brüt marj ≥%36,5 ve ertelenmiş gelir >4.120 mn $ | %70 | 10.02.2027 | | Muhakeme 20261216_sektor_vrt_emtialasma |
+| 31 | 16.12.2026 | VRT 4Ç26 brüt marj (GAAP; aynı gün etiket düzeltmesi) ≥%36,5 ve ertelenmiş gelir >4.120 mn $ | %70 | 10.02.2027 | | Muhakeme 20261216_sektor_vrt_emtialasma |
 | 32 | 16.12.2026 | AVGO 03.03 raporunda FY27 YZ geliri hedefi ≥125 mr $ ve üçüncü bir kalıntı değer garantisi yok | %75 | 03.03.2027 | | Muhakeme 20261216_avgo_garanti_marj |
 | 33 | 16.12.2026 | AMZN 4Ç26 nakit capex <65 mr $ ve AWS büyümesi ≥%35 | %65 | 04.02.2027 | | Muhakeme 20261216_amzn_dengeleyici; nakit capex rehberi ~45-48 ima ediyor |
 | 34 | 16.12.2026 | MU mali 2Ç27 gelir rehberi orta noktası, açıklanan mali 1Ç gelirinin üstünde | %80 | 17.12.2026 | | Muhakeme 20261216_bellek_nand_dram |

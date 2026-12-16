@@ -1,0 +1,142 @@
+[
+ {
+  "id": "48cc7153",
+  "tur": "fikir",
+  "tarih": "2026-11-20",
+  "metin": "Substack (Macleod Finance) | 20 beğeni | Altın ve gümüş satışının tahvil tarafında likidite sıkışmasının işareti olabileceği tezi (Mart 2020 benzetmesi) | makro | yeni (alan dışıysa ele; Nasdaq'a etkisiyle bağlanırsa kullan)",
+  "durum": "yeni"
+ },
+ {
+  "id": "4ed58654",
+  "tur": "fikir",
+  "tarih": "2026-12-11",
+  "metin": "portföy taraması (derin kontrol) | — | 10 Aralık satışının arka planı: Nscale, Anthropic için West Virginia sahasında finansman ararken işi durdurdu; neocloud finansman sorunu fiziksel inşaata dokunmaya başladı, aynı gün bankalar ayı eşiğine geldi. Hiper ölçeklilerin kendi nakdiyle yaptığı yatırımla borçla kurulan sahaları ayırmak gerekiyor | VRT NVT CRWV AVGO | aday (son karar tweet tarafında)",
+  "durum": "yeni"
+ },
+ {
+  "id": "978c9326",
+  "tur": "fikir",
+  "tarih": "2026-12-11",
+  "metin": "portföy taraması (derin kontrol) | — | Aynı hafta iki altyapı bilançosu, iki farklı tepki: AVGO endeks −%2,9 iken +%2, CIEN rekor birikmiş siparişe rağmen −%11,6 (stok gideri, marj sorusu). Piyasa artık bilançonun kalitesine bakıyor | AVGO CIEN | aday (son karar tweet tarafında)",
+  "durum": "yeni"
+ },
+ {
+  "id": "8507560f",
+  "tur": "fikir",
+  "tarih": "2026-12-12",
+  "metin": "portföy taraması (genel kontrol) | — | Aynı gün iki AI donanım hissesi zıt yönde: AVGO yükseltilmiş AI rehberiyle +%8,7, DELL −%8,9. Ayrışma talepten değil, değer zincirindeki konumdan: Nvidia yurt dışı bölgesel bulutlarda sistemlerin mülkiyetini kendinde tutunca aracı (sunucu montajcısı) sıkışıyor, kendi çipini ve ağını yapan güçleniyor. Açı: \"AI talebi aynı, kazananın kim olduğu değişiyor\" | AVGO DELL NVDA | aday (son karar tweet tarafında; rakamları 2 kaynakla doğrula)",
+  "durum": "yeni"
+ },
+ {
+  "id": "fb2c738a",
+  "tur": "fikir",
+  "tarih": "2026-12-12",
+  "metin": "portföy taraması (X taraması) | wallstengine 70 bin görüntülenme + WSJ | OpenAI'ın yıllık gelir hızı iki aydır ~50 mr $'da dururken on yıl sonuna kadar ~750 mr $ hesaplama taahhüdü var (~15 kat). Açı: talep bitmedi, model şirketleri arasında yer değiştiriyor (Anthropic büyüyor, Gemini pay alıyor); risk borçla kurulan halkada (ORCL 14.12 bilançosu test). Rakamlar 2 kaynakla (WSJ + ikinci aktarım) | ORCL AVGO GOOGL | aday (son karar tweet tarafında)",
+  "durum": "yeni"
+ },
+ {
+  "id": "6420e19d",
+  "tur": "fikir",
+  "tarih": "2026-12-12",
+  "metin": "portföy taraması (X taraması) | SEC 10-Q (9.12) | Nvidia artık neocloud'ların sigortası gibi: ortaklar kapasiteyi satamazsa 2028'den itibaren 32 mr $'lık kapasiteyi kendisi alacak, azami garanti yükü 118 mr $ (çoğu henüz yürürlükte değil, şimdiye kadar ödeme yok). Açı: talep sorunu değil finansman sorunu; kendi nakdiyle harcayan hiper ölçekliler ayrı | NVDA CRWV NBIS | aday (son karar tweet tarafında)",
+  "durum": "yeni"
+ },
+ {
+  "id": "948e8c8a",
+  "tur": "fikir",
+  "tarih": "2026-12-12",
+  "metin": "portföy taraması (derin kontrol) | Alpha Vantage konsensüsü + tikr/BMO 9.12 | Kâr tahmini yükselirken çarpan çöktü: Vertiv'in 2027 hisse başı kâr tahmini 3 ayda ~9,1'den ~9,9 $'a çıktı, ileri F/K ~17-19x'e indi (5 yıllık ortalama ~27x); aynı hafta Samsung bir veri merkezi soğutma şirketini (Modexus) ~31x ileri kârla aldı. Açı: düşüşü kâr değil korku taşıyor, özel piyasa çok daha yüksek fiyat ödüyor | VRT NVT | aday (son karar tweet tarafında; rakamları 2 kaynakla doğrula)",
+  "durum": "yeni"
+ },
+ {
+  "id": "887af9f5",
+  "tur": "fikir",
+  "tarih": "2026-12-12",
+  "metin": "portföy taraması (derin kontrol) | FRED BAMLH0A0HYM2 + Cryptobriefing 22.11 | ABD yüksek getirili tahvil primi iki haftada %3,52'den %3,76'ya çıktı (10.12), CoreWeave tahvili ~%18-19. Açı: stres borçla kurulan halkada (neocloud, Oracle), genel kredide değil; izlenecek eşik %4 ve 14.12 Oracle bilançosu | CRWV ORCL | aday (son karar tweet tarafında; Enes görüş filtresi: 'talep değil finansman' diliyle)",
+  "durum": "yeni"
+ },
+ {
+  "id": "9d23c2e4",
+  "tur": "fikir",
+  "tarih": "2026-12-15",
+  "metin": "portföy taraması (ORCL rakip bilançosu) | Oracle görüşme dökümü 14.12 (yönetim beyanı, tek örnek) | Microsoft'un yenilemediği üç yıllık GPU kümesi boşta kalmadı: Oracle aynı kümeyi %12 daha pahalıya başka müşteriye sattı, devir 6,5 saat sürdü. Açı: 'eski çipler hızla değersizleşir' tezine karşı somut ama tek bir örnek; belirleyici olan kapasitenin kıt kalması | ORCL MSFT NVDA | aday (son karar tweet tarafında)",
+  "durum": "yeni"
+ },
+ {
+  "id": "5a2e49d2",
+  "tur": "fikir",
+  "tarih": "2026-12-16",
+  "metin": "portföy taraması (ORCL rakip bilançosu) | Oracle 10-Q 30.11.2026 (SEC); Semafor/Reuters 15.12 | Oracle'a açılan 15,7 mr $'lık tedarikçi kredi hattının faizi %5,50; Kasım'da sattığı teminatsız 2031 tahvilinin kuponu %7,45 (denetçi 10-Q okuması; yazmadan önce teyit et; kredi teminatlı, kıyas birebir değil). Semafor'a göre hattı veren Nvidia (Reuters doğrulayamadı), 30.11'de hiç çekilmemişti. Açı: ucuz kredi, adı konmamış bir fiyat indirimi olabilir",
+  "durum": "yeni"
+ },
+ {
+  "id": "15b53674",
+  "tur": "fikir",
+  "tarih": "2026-12-16",
+  "metin": "portföy taraması (bellek) | Alpha Vantage, kendi hesap | Micron'un hisse zirvesi ile en kârlı çeyreğinin bitişi arasında beş döngüde 0-5 ay vardı (ortanca 2). Bu döngünün aylık kapanış zirvesi Haziran'dı, konsensüs ise kârın mali 2027 boyunca artmasını bekliyor. 17.12 bilançosu öncesi",
+  "durum": "yeni"
+ },
+ {
+  "id": "ee298cad",
+  "tur": "soru",
+  "tarih": "2026-12-16",
+  "metin": "F/K'sı düşük $MU ve $SNDK gibi bellek hisseleri fırsat mı? (benzer 2 yorum; MU,SNDK)",
+  "durum": "yeni"
+ },
+ {
+  "id": "c0640f7c",
+  "tur": "soru",
+  "tarih": "2026-12-16",
+  "metin": "$MU bilançosu piyasayı taşır mı? (benzer 2 yorum; MU)",
+  "durum": "yeni"
+ },
+ {
+  "id": "e5c21d5a",
+  "tur": "soru",
+  "tarih": "2026-12-16",
+  "metin": "$AMZN yerine $GOOGL mantıklı mı? (benzer 1 yorum; AMZN,GOOGL)",
+  "durum": "yeni"
+ },
+ {
+  "id": "c465498e",
+  "tur": "soru",
+  "tarih": "2026-12-16",
+  "metin": "$NVDA eski zirvesine döner mi, bu fiyattan alınır mı? (benzer 3 yorum; NVDA)",
+  "durum": "yeni"
+ },
+ {
+  "id": "70538398",
+  "tur": "soru",
+  "tarih": "2026-12-16",
+  "metin": "Piyasa ne zaman düzelir, her yükseliş satılacak mı? (benzer 3 yorum; SPY,QQQ)",
+  "durum": "yeni"
+ },
+ {
+  "id": "43fc5794",
+  "tur": "soru",
+  "tarih": "2026-12-16",
+  "metin": "Hisse bir günde çok yükselmişse geç mi kalınmış olur? (benzer 1 yorum; )",
+  "durum": "yeni"
+ },
+ {
+  "id": "ce452a10",
+  "tur": "soru",
+  "tarih": "2026-12-16",
+  "metin": "Teknoloji hisselerinde 17 F/K, yüksek faizde makul mü? (benzer 1 yorum; QQQ)",
+  "durum": "yeni"
+ },
+ {
+  "id": "408200e1",
+  "tur": "soru",
+  "tarih": "2026-12-16",
+  "metin": "Güncel F/K ve kâr tahminleri ücretsiz nereden takip edilir? (benzer 1 yorum; )",
+  "durum": "yeni"
+ },
+ {
+  "id": "bae14f06",
+  "tur": "soru",
+  "tarih": "2026-12-16",
+  "metin": "Fed iki kez daha faiz artırırsa altın ne olur? (benzer 2 yorum; GLD)",
+  "durum": "yeni"
+ }
+]

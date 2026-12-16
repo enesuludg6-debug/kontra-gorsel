@@ -50,6 +50,7 @@ def tara():
     for l in [l for l in dongu()[-150:] if (l.startswith(f"- {g}") or f"({g})" in l) and "Buffer" in l]:
         print("  " + l[:170])
 
+    print("\n" + sh(["python3", "v4/plan.py", "goster"]).stdout.rstrip())
     print("\n== @eufinans HESABINDA YAYINDA, son 24 saat (ENES = elle attığı; bu konulara taslak YAZMA) ==")
     print(sh(["python3", "hesap_kontrol.py", "liste"]).stdout.rstrip())
 
@@ -86,7 +87,7 @@ def hazirla(yol):
             else:
                 yeni["nabiz"] = 1; yeni[gun] = yeni.get(gun, 0) + 1
         tik = (t.get("tik") or "").lstrip("$").upper(); x = {"metin": t["metin"], "tur": t.get("tur", "VIRAL"), "tik": tik,
-             "dueAt": s.strftime("%Y-%m-%dT%H:%M:00+03:00"), "retweet": t.get("retweet", ""), "asset": "", "dosya": "yok", "kaydet": bool(t.get("kaydet"))}
+             "dueAt": s.strftime("%Y-%m-%dT%H:%M:00+03:00"), "retweet": t.get("retweet", ""), "asset": "", "dosya": "yok", "kaydet": bool(t.get("kaydet")), "plan": t.get("plan", "")}
         if not x["retweet"] and tik:
             x["asset"] = cache.get(tik, "")
             x["dosya"] = f"g/v5_{tik}.jpg"
@@ -116,6 +117,7 @@ def kaydet(yol):
         if r.returncode: print("KAYIT HATA", i, (r.stdout + r.stderr)[-150:])
         else:
             n += 1
+            if x.get("plan"): sh(["python3", "v4/plan.py", "kullan", str(x["plan"]), bid])
             if x.get("kaydet"):
                 open(DENEY, "a", encoding="utf-8").write(json.dumps({"gun": x["dueAt"][8:10] + "." + x["dueAt"][5:7], "buffer": bid, "metin": x["metin"]}, ensure_ascii=False) + "\n")
     r = sh(["python3", "v4/nabiz.py", "bitir", f"V5 nabız: {n} tweet zamanlandı"])

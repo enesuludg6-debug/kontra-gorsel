@@ -1,0 +1,41 @@
+{
+ "gun": "2026-12-16",
+ "isler": [
+  {
+   "no": 1,
+   "konu": "Bellek hisselerinin çok düşük F/K'sı tek başına ucuzluk göstergesi değil",
+   "tik": "SNDK",
+   "aci": "Döngüsel hissede F/K en düşük göründüğünde kâr zirveye yakın olabilir; asıl soru 2027 kâr beklentisinin tutup tutmayacağı. Karşı görüş: SanDisk 2028 üretiminin büyük kısmını sözleşmeye bağladı, bu düşüşü yumuşatabilir",
+   "rakam": "SNDK 15 Aralık kapanışı 82,25 dolar / mali 2027 kâr beklentisi 28,40 dolar = 2,9 F/K; 128Gb MLC NAND sözleşme fiyatı Kasım'da %8 düştü, 23 ayda ilk düşüş; mali 2028 üretiminin yaklaşık üçte ikisi uzun vadeli sözleşmede",
+   "kaynak": "UW kapanış, Alpha Vantage konsensüs, DRAMeXchange aktarımı, SanDisk CFO 2 Aralık",
+   "kaynak_tarih": "2026-12-15",
+   "tur": "VERI",
+   "kut": "ee298cad",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 2,
+   "konu": "Amazon mu Google mı: iki şirketin güçlü yanı farklı",
+   "tik": "GOOGL",
+   "aci": "Google daha ucuz ve serbest nakdi artıda; Amazon son düşüşte çok daha dayanıklı. İkisinde de belirleyici olan 2027 yatırım harcaması. Al/sat tavsiyesi verme",
+   "rakam": "2027 kâr beklentisine göre F/K GOOGL 17,6, AMZN 23,5 (15 Aralık kapanışı); son 12 ay serbest nakit GOOGL +19,7 milyar dolar, AMZN -42,4 milyar dolar; 6 Ekim'den 15 Aralık'a GOOGL -%24, AMZN -%2",
+   "kaynak": "Alphabet 3Ç dökümü, Amazon 3Ç bülteni, Alpha Vantage, UW",
+   "kaynak_tarih": "2026-12-15",
+   "tur": "VERI",
+   "kut": "e5c21d5a",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 3,
+   "konu": "Vertiv Mayıs zirvesinden beri yarıdan fazla düştü ama marjı bozulmadı",
+   "tik": "VRT",
+   "aci": "Piyasa rekabetin marjı yiyeceğinden korkuyor; rakamlarda henüz görünmüyor. İlk sınav Şubat'taki bilançoda brüt marj. Karşı görüş: marjdaki artış hızı yavaşladı",
+   "rakam": "Hisse 14 Mayıs'tan 14 Aralık'a -%55; üçüncü çeyrek brüt marjı %38,1, yıl önce %37,8; müşterilerden peşin alınan ödemeyi gösteren ertelenmiş gelir yıl başından beri 1,8 milyardan 4,1 milyar dolara çıktı",
+   "kaynak": "Vertiv 3Ç 2026 8-K, UW",
+   "kaynak_tarih": "2026-12-14",
+   "tur": "VERI",
+   "kut": "948e8c8a",
+   "durum": "bekliyor"
+  }
+ ]
+}
