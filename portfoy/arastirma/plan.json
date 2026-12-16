@@ -168,8 +168,10 @@
    "sonraki": "2/3: görüşmeler ve dış görüşler (söz karnesi, kurum notları, konferans dökümleri, Investor Day birincil PDF, 800V ve hizmet); X'te 3 boğa + 3 ayı; Texas moratoryum iddiası (tek kaynak) teyidi; 10-K %10+ müşteri"
   },
   "NVT": {
-   "oturum": 0,
-   "son_kontrol": "2026-12-16"
+   "oturum": 1,
+   "son_kontrol": "2026-12-16",
+   "oturum_tarih": "2026-12-16",
+   "sonraki": "2/3: görüşmeler ve dış görüşler (UBS/Goldman, söz karnesi, tedarik zinciri izi, X 3 boğa + 3 ayı); 10-K borç vadeleri ve %10 müşterinin geçmiş payı; 5-8 yıllık brüt marj; oturum 1'de 2 kaynak eskiydi → oturum 2'de 2-3 ek kaynak"
   },
   "CIEN": {
    "oturum": 1,

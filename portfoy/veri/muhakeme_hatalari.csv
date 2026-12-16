@@ -9,3 +9,4 @@ tarih,kart,katman,hata_turu,aciklama,etki,duzeltme
 2026-12-16,ORCL satıcı kredisi notu (15.12),makro,çekilmemiş hat kullanılmış gibi yazıldı,"15,7 mr $ hat 30.11 itibarıyla çekilmemiş (10-Q)",olasılığa etki 0,hat ile çekilen tutar ayrı yazılır
 2026-12-16,20261216_sektor_vrt_emtialasma,sektör,yanlış etiket,VRT %38;1 brüt marj GAAP iken 'düzeltilmiş' yazıldı (sabah mesajı dahil),olasılığa etki 0,tweet planı hazırlanırken 10-Q ile düzeltildi
 2026-12-16,CIEN oturum 1,süreç,asgari altı ajan dönüşü,"Kısa talimatla ajan 9/20 kaynak, 3/8 X ile döndü; kredi verimi bölümü asgarilerin önüne geçti",ana oturum yakaladı; kabul edilmedi,"ajan_istem.py: pazarlıksız asgari kapısı + SAYIM satırı; SAYIM tutmazsa ajan geri gönderilir"
+2026-12-16,CIEN oturum 1,hisse,kapsam hatası,"Ajan kısa vadeli ertelenmiş geliri müşteri avansı toplamı gibi yazdı (290 → 195); toplam 303,8 → 296,7",denetçi yakaladı; kart ve tez satırı düzeltildi,"ölçünün kapsamı (kısa/uzun vade, toplam) yazılır"
