@@ -532,3 +532,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 16.12 | 10:04 | SONDAKIKA | Trump-Xi çip işbirliği; NVDA gece seansı %1;1 | logo | 6b2237e5ade794bd06ae352f |
 | 16.12 | 10:07 | VIRAL | $STM $AMZN lazer anlaşması; gece +%5;1 (alıntı) | alinti | 6b2238ae85f64a73a3a60712 |
 | 16.12 | 10:25 | AKIS | $MU bilanço öncesi 46;5 mn $ put alışı | logo | 6b2238b6ad98db79675b3b34 |
+| 16.12 | 11:39 | SONDAKIKA | $GOOGL tarafında yeni nesil yapay zekâ çipi TPUv9 için seri  | alinti | 6b224d8ed2119598fa42b205 |
