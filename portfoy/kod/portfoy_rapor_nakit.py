@@ -23,10 +23,10 @@ cl = lambda v: "" if v is None else ("n" if v < 0 else "p")
 para = lambda v: f"{v:,.0f}".replace(",", ".")
 T = {}
 for t, v in W: T[B[t][1]] = T.get(B[t][1], 0) + v
-T = sorted(T.items(), key=lambda x: -x[1]) + [("Nakit", nw)]
+T = sorted(T.items(), key=lambda x: -x[1]) + ([("Nakit", nw)] if nw > 0.005 else [])
 R = ["#DDE3EA", "#C3CCD7", "#A9B6C6", "#8F9FB4", "#7C8DA3", "#667890", "#566981", "#2A3646"]
 sat = "".join(f'<tr><td class=t>{t}<td class=a>{B[t][0]}<td class=m>{B[t][1]}<td class=w>{tr(v)}' for t, v in sorted(W, key=lambda x: -x[1]))
-sat += f'<tr class=nk><td class=t>Nakit<td class=a>Dolar ve TL<td class=m>Bekleyen<td class=w>{tr(nw)}'  # Enes 11.12 18:15: görselde para tutarı YOK, yalnız yüzde
+if nw > 0.005: sat += f'<tr class=nk><td class=t>Nakit<td class=a>Dolar ve TL<td class=m>Bekleyen<td class=w>{tr(nw)}'  # Enes 11.12 18:15: görselde para tutarı YOK, yalnız yüzde
 band = "".join(f'<i style="flex:{v};background:{c}"></i>' for (_, v), c in zip(T, R))
 lej = "".join(f'<div><b><i style="background:{c}"></i>{tr(v, 1)}</b><span>{k}</span></div>' for (k, v), c in zip(T, R))
 b = d["buyuk"]
@@ -42,12 +42,12 @@ table{{border-collapse:collapse;width:100%}}.k{{align-self:end}}.k td,.k th{{fon
 .h tr.nk td{{border-top:2px solid #3A4A60}}.h tr.nk .t,.h tr.nk .w{{color:#C9D2DC}}.p{{color:#6CCB9F}}.n{{color:#EE7C72}}
 .band{{display:flex;gap:4px;height:20px;flex-shrink:0;margin-top:12px}}.lej{{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;margin-top:14px}}
 .lej b{{display:flex;align-items:center;gap:8px;font-size:23px}}.lej b i{{width:12px;height:12px;display:inline-block}}.lej span{{display:block;font-size:18px;color:#9AA7B6;margin-top:3px;padding-left:20px}}
-.alt{{display:flex;justify-content:space-between;font-size:20px;color:#9AA7B6;border-top:1px solid #263342;margin-top:22px;padding-top:18px}}</style>
+.alt{{display:flex;justify-content:space-between;font-size:20px;color:#9AA7B6;border-top:1px solid #263342;margin-top:auto;padding-top:18px}}</style>
 <div class=top><h1>Portföy Raporu</h1><span>{d["ust_etiket"]}</span></div>
 <div class=perf><div><div class=l>{d["buyuk_etiket"]}</div><div class=y>{"-" if b < 0 else ""}{tr(b)}</div></div>
 <table class=k><tr><th><th>Gün<th>YTD<tr class=b><td>Portföy<td class={cl(d["portfoy_gun"])}>{im(d["portfoy_gun"])}<td>{im(d["portfoy_ytd"])}<tr><td>S&amp;P 500<td>{im(d["spx"][0])}<td>{im(d["spx"][1])}<tr><td>Nasdaq 100<td>{im(d["ndx"][0])}<td>{im(d["ndx"][1])}</table></div>
 <table class=h><tr><th>Hisse<th>Şirket<th>Tema<th class=r>Ağırlık{sat}</table>
-<div class=l>Dağılım (nakit dahil)</div><div class=band>{band}</div><div class=lej>{lej}</div>
+<div class=l>Dağılım{' (nakit dahil)' if nw > 0.005 else ''}</div><div class=band>{band}</div><div class=lej>{lej}</div>
 <div class=alt><span>{d["alt_not"]}</span><span>@eufinans</span></div>"""
 with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as f: f.write(h)
 subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--hide-scrollbars", "--force-device-scale-factor=2", "--window-size=1080,1350", f"--screenshot={os.path.abspath(out)}", "file://" + f.name], check=True, capture_output=True)
