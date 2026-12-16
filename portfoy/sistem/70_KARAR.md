@@ -120,3 +120,26 @@ Her iki durumda da karşıt görüşün en güçlü hali yazılır.
 - **K8 Sıklık:** pazartesi haftalık kurgu; sektör performans sırası ya da senaryo değişince aynı gün. Fark küçükse (uyum <0,2 puan ve ilk-2 <3 puan) "değişiklik gerekmiyor" yazılır; işlem maliyeti ve vergi için gereksiz döndürme önerilmez.
 - **K9 Karar Enes'indir:** kurgu "ben olsam"dır; ağırlıkları hiçbir görev kendiliğinden değiştirmez (00 §2-4).
 - **K10 Beta merdiveni (Enes 17.12 00:41: "her gün makro ve sektörü harmanlayarak 1,5 / 2 / 2,5 / 3,0 / 3,5 betalı en iyi portföyleri vereceksin"):** her gün `python3 portfoy/kod/kurgu.py --cok` beş beta hedefi için serbest kurgu üretir (K2-K5 aynı; `veri/kurgu_gunluk.json`). Her biri `yaris.py olasilik --beklenti --aday` ile sınanır. Mesajda her beta için tek satır: hisseler ve ağırlıkları, uyum, ayı kaybı, ilk-2 olasılığı, düşük güvenli pay (>%20 UYARI). Bir beta hedefine ulaşılamazsa "ULAŞILAMADI" ve en yakın beta yazılır. Gerçek portföyün betasına en yakın basamak, gerçek portföyle kıyaslanır (K7). Merdivenin ilk-2 olasılığı en yüksek basamağı ayrıca belirtilir; bu bir tercih önerisi değil, bilgidir.
+
+## 13. Enes güveni: gönderilen portföylerin ağırlıkları (Enes 17.12 00:43: "sana attığım hisselerin ağırlıklarını güven seviyem olarak düşün")
+İki ayrı "güven" vardır, karıştırılmaz: **ölçüm güveni** (30 §6-c U11: makro ölçümünün sağlamlığı) ve **Enes güveni** (bu bölüm).
+- **E1 Ölçü:** her gönderilen portföyde (bizimki ve rakipler, `veri/rakip_portfoyler.json`'daki son anlık) hisse ağırlığı o portföyün en büyük pozisyonuna bölünür (en büyük pozisyon = tam güven). Böylece çok hisseli portföy seyrelmez.
+- **E2 Kaynak ağırlığı:** Enes'in kendi portföyü 2 kat, rakip portföyler 1 kat.
+- **E3 Tazelik:** 30 günden eski görüntü yarım ağırlık alır; Enes yeni görüntü atınca o portföyün yeni anlığı geçerli olur.
+- **E4 Puan:** Enes güveni (0-10) = 10 × Σ (kaynak ağırlığı × göreli ağırlık) / Σ kaynak ağırlığı. Gönderilen hiçbir portföyde olmayan hisse 0.
+- **E5 Kullanım:** günün listesi ve kurgu puanı = 0,8 × makro-sektör harmanı (ölçüm güveni ayarlı, U21) + 0,2 × Enes güveni. Oran yalnız Enes onayıyla değişir.
+- **E6 Çelişki kuralı:** Enes güveni ≥5 ama harman ≤4,5 ise (ya da tersi: harman ≥6, Enes güveni ≤1) mesajda "görüş farkı" satırı: hangi makro/sektör varsayımı ayrışıyor, hangi veri bunu çözer. Enes güveni harmanı hiçbir zaman tek başına ezmez; çelişki muhakeme kartıyla çözülür.
+- **E7 Dürüstlük:** Enes güveni bir kanıt değil tercihtir; mesajda ayrı sütun olarak gösterilir, kanıt sayımına (70 §2) girmez.
+- **E8 Yeni görüntü gelince (aynı gün):** ağırlıklar okunur (75 §2), `faktor.py --yaz` ve `kurgu.py --cok` yeniden çalışır; Enes güveni ≥2 puan değişen hisseler mesajda listelenir.
+
+## 14. Sistem geliştirmeleri (Enes 17.12 00:43: "sistemi amacımıza uygun geliştir")
+Amaç zinciri: makro → sektör performansı → günün hisse listesi → beta merdiveni → yarışta ilk 2.
+- **G1 Senaryo duyarlılık testi (haftalık, pazartesi):** senaryo olasılıkları ±10 puan kaydırılır (ayı↔baz, boğa↔baz); liste ve merdivenin ne kadar değiştiği yazılır. Her durumda ilk 10'da kalan hisseler "sağlam" etiketi alır.
+- **G2 Senaryo başına merdiven:** boğa ve ayı ayrı ayrı gerçekleşirse merdivenin hangi basamağının yarışta öne geçtiği tek satırla (yalnız o senaryonun değişken farkıyla).
+- **G3 Rakip görüntülerinin tazeliği:** bir rakibin son görüntüsü 7 günden eskiyse mesajda tek satır: "yeni görüntü atarsan yarış güncellenir".
+- **G4 Aktif pay:** merdiven portföylerinin ve gerçek portföyün rakiplerden farklı tuttuğu pay (75 §3-3); aktif pay <%30 ise "rakiplere benziyoruz, ilk 2 için fark yaratmıyor" uyarısı.
+- **G5 Kurgu istikrarı:** merdivende bir günde ≥5 puan değişen ağırlığın nedeni yazılır (hangi bileşen değişti).
+- **G6 Bileşen kalibrasyonu (aylık):** makro uyumu, sektör performans puanı, göreceli güç, haber akışı ve Enes güveninin sonraki 1 ve 3 aylık göreli getiriyle sıra korelasyonu ayrı ayrı ölçülür; işe yaramayan bileşen için Enes'e ağırlık önerisi (80 §5).
+- **G7 Veri sağlığı:** `faktor.py` ve `kurgu.py` her çalıştığında eksik fiyat, kısa veri ve başarısız çözüm sayılır; sorun varsa mesajın başında.
+- **G8 Ufuk ayrımı:** yarış 63 işlem günü, uyum puanları 12 ay; mesajda ikisi karıştırılmaz.
+- **G9 Kod durumu:** G1, G2, G4 ve G6 için kod 17.12'de henüz yazılmadı; ilk pazartesi motoru `kod/duyarlilik.py` olarak yazar ve sınar. Yazılana kadar mesajda "henüz ölçülmedi" denir.

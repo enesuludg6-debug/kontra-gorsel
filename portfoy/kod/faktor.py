@@ -183,6 +183,19 @@ print("SEKTÖR (0-10) · makro uyum = (ölçülmüş + mekanizma)/2 · görüş 
 for s, b, r2, sen, e, sk, n in sorted(SS, key=lambda z: -SMU[z[0]]):
     m = mek.get(s); o = olcek(sk, slo, shi); g = SEKTOR_GORUS.get(s, (5.0, "yok"))
     print(f"  {s:36s} uyum {SMU[s]:4.1f} (ölçülmüş {o:.1f}, mekanizma {m if m is None else round(m,1)}{' KART' if m is not None and abs(o-m)>3 else ''}) · görüş {g[0]:.1f} ({g[1]}) · 12 ay {e*100:+.1f}% · ayı {sen['ayi']*100:+.0f}% · R² {r2:.2f}")
+# ---------- E1-E6 Enes güveni (portföy ağırlıklarından; 70 §13) ----------
+from datetime import date as _d
+RP = json.load(open(V("rakip_portfoyler.json"))); EG_ham, ES = {}, 0.0
+for pk, pv in RP["portfoyler"].items():
+    an = pv["anliklar"][-1]; w_ = {t: float(v) for t, v in an["agirlik"].items() if t != "NAKIT"}
+    if not w_: continue
+    mx = max(w_.values()); yas = (_d.today() - _d.fromisoformat(an["tarih"])).days
+    agr = (2.0 if pk == "BIZ" else 1.0) * (0.5 if yas > 30 else 1.0)  # E2 Enes'in kendi portföyü 2 kat; E3 30 günden eski görüntü yarım
+    ES += agr
+    for t, v in w_.items():
+        t2 = {"000660": "SKHYNIX", "MUR1": "MURATA", "TPRO": "TECHNOPROBE", "8996": "KAORI", "4979": "LUXNET"}.get(t, t)
+        EG_ham[t2] = EG_ham.get(t2, 0) + agr * v / mx  # E1 portföy içindeki en büyük pozisyon = tam güven
+EG = {t: 10 * v / ES for t, v in EG_ham.items()}
 SON = []
 for h, x, n, notlar in SAT:
     if not x: SON.append((None, h, x, n, notlar, None)); continue
@@ -191,18 +204,19 @@ for h, x, n, notlar in SAT:
     smu = SMU.get(sec, hm); sg = SEKTOR_GORUS.get(sec, (5.0, "yok"))[0]
     top = 0.5 * hm + 0.5 * SPP.get(sec, 0.5 * smu + 0.5 * sg)  # P3 (17.12): 0,5 hisse makro + 0,5 sektör performans puanı
     top = 5 + {"yüksek": 1.0, "orta": 0.7, "düşük": 0.4}[x["guv"]] * (top - 5)  # U21 güven ayarı: güvenmediğimiz puan nötre (5) çekilir
+    top = 0.8 * top + 0.2 * EG.get(h, 0.0)  # E1-E6 (Enes 17.12): gönderdiği portföylerdeki ağırlıklar = Enes'in güven seviyesi
     if sec in SMU and abs(hm - SMU[sec]) > 3: notlar = notlar + [f"sektörüyle çelişki (hisse {hm:.1f} / sektör {SMU[sec]:.1f}) → sektör oturumunda kart"]
-    SON.append((top, h, x, n, notlar, (hm, smu, sg)))
+    SON.append((top, h, x, n, notlar, (hm, smu, sg, EG.get(h, 0.0))))
 print("\nHİSSE bileşik uyum (0-10; P3) = 0,5 hisse makro + 0,5 sektör performans puanı · güven · ayı (makro + stres + değerleme + finansman)")
 for top, h, x, n, notlar, parca in sorted(SON, key=lambda z: -(z[0] if z[0] is not None else -9)):
     if top is None: print(f"  {h:11s} [{ETK.get(h,'')}] veri yok/yetersiz ({n} hafta)"); continue
-    print(f"  {h:11s} {top:4.1f} (hisse {parca[0]:.1f} · sektör {parca[1]:.1f} · görüş {parca[2]:.1f}) · güven {x['guv']}{' · KISA VERİ' if n < 52 else ''} · 12 ay {x['e']*100:+.1f}% · ayı {x['sen']['ayi']*100:+.0f}% · [{ETK.get(h,'')[:22]}]" + ("\n      ↳ " + "; ".join(notlar) if notlar else ""))
+    print(f"  {h:11s} {top:4.1f} (hisse {parca[0]:.1f} · sektör {parca[1]:.1f} · görüş {parca[2]:.1f} · Enes güveni {parca[3]:.1f}) · güven {x['guv']}{' · KISA VERİ' if n < 52 else ''} · 12 ay {x['e']*100:+.1f}% · ayı {x['sen']['ayi']*100:+.0f}% · [{ETK.get(h,'')[:22]}]" + ("\n      ↳ " + "; ".join(notlar) if notlar else ""))
 if "--yaz" in sys.argv:
     bug = datetime.now().strftime("%Y-%m-%d")
     with open(V("makro_uyum_hisse.csv"), "w", newline="") as f:
-        w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "hisse", "etiket", "sektor", "uyum_0_10", "hisse_makro", "sektor_makro", "sektor_gorus", "guven", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk"] + ["b_" + a for a in ADI] + ["r2", "hafta", "notlar"])
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "hisse", "etiket", "sektor", "uyum_0_10", "hisse_makro", "sektor_makro", "sektor_gorus", "enes_guveni", "guven", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk"] + ["b_" + a for a in ADI] + ["r2", "hafta", "notlar"])
         for top, h, x, n, notlar, parca in SON:
-            if top is None: w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, "")] + [""] * 20 + [n, ""]); continue
+            if top is None: w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, "")] + [""] * 21 + [n, ""]); continue
             w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, ""), round(top, 2)] + [round(v, 2) for v in parca] + [x["guv"], round(x["e"], 4)] + [round(x["sen"][k], 4) for k in ("baz", "boga", "ayi", "kuyruk")] + [round(c, 5) for c in x["b"]] + [round(x["r2"], 3), n, "; ".join(notlar)])
     with open(V("makro_uyum_sektor.csv"), "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "sektor", "uyum_0_10", "olculmus_0_10", "mekanizma_0_10", "gorus_0_10", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk", "r2"])
