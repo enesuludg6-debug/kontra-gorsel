@@ -544,3 +544,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 16.12 | 18:09 | SONDAKIKA | $WULF; New York'ta 168 MW'lık yapay zeka veri merkezini devr | logo | 6b22a20ea6454a97727a9ff3 |
 | 16.12 | 19:09 | VERI | $SNDK mali 2027 kâr beklentisinin yalnızca 2;9 katından işle | logo | 6b22b72172ac5a2e507efcbf |
 | 16.12 | 19:39 | VERI | $GOOGL 2027 kâr beklentisinin 17;6 katından; $AMZN ise 23;5  | logo | 6b22b7228014a41d8daac260 |
+| 16.12 | 19:42 | SONDAKIKA | $ANT ve $ARM; 1 yıldır birlikte geliştirdikleri standardı la | logo | 6b22becfa1a061ab95c213a9 |
