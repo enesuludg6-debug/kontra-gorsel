@@ -1,0 +1,104 @@
+# $DELL defteri · sektör: Sunucu / altyapı (AI sunucu montajı + geleneksel sunucu/depolama + PC) · durum: 1/3 oturum · olgun: hayır
+
+## ÖZET KARTI (her oturum günceller; önce bu okunur)
+- **Görüş (16.12.2026, oturum 1: rakamlar ve risk):** Kâr ve nakit tarafı sağlam, ama tezin "AI siparişleri gelire döner" halkası üç yerden müşteri finansmanına bağlı. Q3 FY27 (30.10.2026): gelir 54,9 mr $ (+%103), ISG 42,0 mr $ (+%198, faaliyet marjı %17,0), AI sunucu geliri 22,0 mr $, AI siparişi 60,2 mr $, birikmiş AI siparişi 132,3 mr $ (Q2 95, Q1 51,3, Oca 43), FY27 gelir rehberi 202 mr $, AI geliri 78 mr $ (şubatta 50). Nakit: son 4 çeyrek işletme nakdi / net kâr 1,00 (8 çeyrek 1,09), serbest nakit / net kâr 0,74. Karşı kefe: (1) **DFS net finansman alacağı 14,3 → 20,9 mr $ (+%46, 9 ayda)**, 9 ayda yeni finansman 16,8 mr $ (yıl önce 7,1); net silinen oran %0,1; (2) **stok 10,4 → 29,4 mr $** (stok günü 29,5 → 61,8 yıl/yıl), tedarikçi borcu 57,8 mr $ (DPO 121 gün), özkaynak −0,46 mr $; (3) **10-K FY26: tek müşteri gelirin %12'si (~13,6 mr $)**, adı yok; (4) **AI marjı ayrışması:** yönetim AI sunucu marjına "orta tek hane" diyor, ISG %17; AI payı 22,0/42,0 olduğuna göre AI dışı ISG marjı ~%30 ima ediyor (aşağıda).
+- **Nscale (odak 1):** 2,54 mr $ rakamı birincil teyitli: Nscale S-1/A (12.11), DFS çerçeve sözleşmeleri, 04.09 itibarıyla başlangıç dönemi toplam kira. Kapsam: Texas ve Kuzey Karolina; kira dönemi 3-4 ay (+1-2 ay uzatma; 1 Ağustos/1 Eylül başlangıç → Kasım-Aralık'ta doluyor), ekipman teminatlı + Nscale Global Holdings kurumsal garantisi; Nscale'in 3,05 mr $'lık gecikmeli çekim kredileri ilk GPU sunucu partisinin Dell finansmanını kapatabilir. **Duraklayan Monarch (West Virginia) bu kiralarda değil.** "Mali 2028 gelirinin %12'si riskte": Jefferies (J. Favuzza) Reuters aktarımı; iki ikincil kaynak aynı kökten; notun kendisi okunamadı, Dell/Nscale teyidi yok → **"doğrulanamadı"**. Aynı rakam bir yerde karışıyor: Bernstein'ın %12'si FAALİYET KÂRI payı ve %27'si gelir payı (AI bulutları toplamı, FY27), Nscale'e özgü değil. Bizim hesap: 2,54 mr $ kira = DFS net alacağının %12,1'i, Q3 AI gelirinin %11,5'i; kurtarma %70'te kayıp ~0,76 mr $ (vergi sonrası EPS −0,95 $, TTM net kârın %3,9'u); %50'de 1,27 mr $ (EPS −1,58 $, %6,6). Gelir tarafı: FY28 gelirinin %12'si, FY28 geliri 202 × 1,15-1,30 varsayımıyla 28-31 mr $; marj %5 ise faaliyet kârı 1,4-1,6 mr $, %15 ise 4,2-4,7 mr $ (marj varsayımı belirleyici). Dell'in hâlâ yok dediği: Nscale'e özgü açıklama (yalnız genel "kredi kalitesi güçlü").
+- **Güven %:** mevcut tez olasılığı 54 (tezler.csv); bu oturumdan **−3 önerisi (54 → 51)** (aşağıda). Kanıt sağlamlığı: orta (10-Q/10-K ana metni okunamadı; sec.gov engelli; DFS ve müşteri yoğunlaşması aktarımlardan).
+- **Açık sorular (P1):** DELL-1 .. DELL-5 (önceki), yeni: DELL-6 (%12 müşteri kim), DELL-7 (AI marjı vs AI dışı marj), DELL-8 (DFS vadesi geçmiş, Nscale uzatma), DELL-9 (iptal bedeli/depozito; Wamsi'nin cevapsız sorusu), DELL-10 (Rubin payı ve etkilenen pay).
+- **Son güncelleme:** 16.12.2026 (oturum 1/3). Fiyat: 300,80 $ (11.12 kapanışı), 16.12 sabahı ~311 $ (Russell Top 50 haberi); ileri F/K ~10,5x (FY27 GAAP dışı EPS rehberi 29,68), ~10,2x (FY28 konsensüsü 30,55). Çok önemli: hisse 17.09 zirvesinden −%54'e kadar indi (Bernstein/TIKR).
+- **Bayraklar (40 §4-1):** Beneish M ≈ −1,49 (> −1,78 bayrak eşiği; DSRI 1,35 ve SGI 1,72 çok hızlı büyümeden, SG&A ve amortisman verisi eksik olduğu için yaklaşık; yanlış alarm olasılığı yüksek); Altman Z piyasa değeriyle 2,69 (gri bölge 1,8-3,0), defter özkaynağıyla Z'' 1,46 (<1,8; negatif özkaynak ve finansman kolu nedeniyle çarpık); Piotroski F 7/9 (nakit>kâr ve brüt marj iyileşmesi hariç). Nakit/kâr bayrağı yok; DSO bayrağı yok (ticari DSO 47,9 gün); stok günü ikiye katlandı (bayrak değil, gerekçeli: AI sevkiyatı için konumlama; ama aşağıda). 8-K 4.01/4.02 yok; 5.02: CAO R. Sharp 11.12'de 1.177 hisse sattı (küçük). İçeriden alım yok.
+
+## Okunan kaynaklar (tekrar okunmaz) · 16.12 oturum 1: 33 kaynak
+Birincil / birincile yakın: (1) Q3 FY27 görüşme dökümü, tam metin, soru-cevap baştan sona, Alpha Vantage (24.11) · (2) Q4 FY26 görüşme dökümü, tam metin, Alpha Vantage · (3) Q3 FY27 basın bülteni (techpowerup aynası) · (4) Q3 FY26 görüşme (investors.delltechnologies.com) · (5) Q1 FY27 10-Q (fortune/quartr PDF; ilk 100 bin karakter: finansman alacağı, DFS borcu, satın alma taahhüdü, stok) · (6) 10-K FY26 özeti (sec-api: %12 müşteri, DFS, tedarikçi alacakları) · (7) Q3 FY27 sec-api analizi (10-Q aktarımı) · (8) Nscale S-1/A 12.11 (sec.gov; yalnız ilk 100 bin karakter, 2,54 mr $ ve Anthropic/Microsoft; borç bölümü okunamadı) · (9-11) Unusual Whales gelir tablosu, bilanço, nakit akışı (çeyreklik) · (12) UW Form 4 · (13) UW ödünç · (14) UW analist notları · (15) UW opsiyon akışı.
+İkincil: (16) finimize, Nscale maruziyeti · (17) cryptobasic (S-1 ayrıntıları, 10-Q finansman) · (18) Investing.com 16.12 (Jefferies %12) · (19) Longbridge 11.12 (Jefferies, StoneX, Wells Fargo) · (20) TIKR, Bernstein (%27/%12, $580) · (21) Stocktwits, hedef kesintileri 25.11 · (22) TIKR, "hiçbir müşteri ertelemedi" · (23) TIKR, Nvidia kiralama · (24) Trefis, gelir karışımı · (25) Futurum Q3 · (26) Futurum Q2 · (27) Dell blogu Q2 · (28) Nasdaq/Motley, Q1 FY27 · (29) Webull, Rubin payı · (30) eWeek, Nvidia mülkiyet modeli · (31) neoteo (Super Micro/Nvidia) · (32) Khaleej Times (Reuters, kiralama riski) · (33) TheNextWeb (FT, Nscale kurul seçenekleri) · (34) investinglive (Nscale duraklama, Anyscale) · 
+X: 8 ayrı arama (haber, bilanço, yönetim, boğa, ayı, short, opsiyon, rakip) + 6 tam metin (@rdd147, @TheWiseAdapter, @KnowCompounder ×2, @thedailyblock, @rohanpaul_ai; ek 4: @smartertrader, @BonkDaCarnivore, @VulcanMK5, @macropaperr) + 4 yanıt dizisi (@TheWiseAdapter, @rdd147, @thedailyblock, @BullTheoryio). Tahmini X kredisi ~2.600-3.000 (log diğer ajanlarla paylaşımlı).
+Okunamadı/engelli: sec.gov submissions ve 10-Q/10-K ana belgeleri (data.sec.gov proxy 403), Jefferies notu (yok), Dell Q2 FY27 ISG marjı (hiçbir sayfada rakam yok), Tom's Hardware (URL çok uzun), nextplatform (yönlendirme), Barclays/Bernstein ham notları.
+
+## Rakamlar (son 8 çeyrek, mn $) · `kod/dell_kalite.py`, `kod/dell_ai_marj_nscale.py`, sonuç `veri/temel_kalite.csv` (221 satır), takip `veri/kpi_takip.csv`
+Etiket: bitiş tarihinin takvim çeyreği (Oca 2025 = 2025Q1 ... 30.10.2026 = 2026Q4). Mali: 2026Q1 = 4Ç FY26, 2026Q4 = 3Ç FY27.
+
+| Çeyrek | Gelir | Brüt marj (GAAP) | Faaliyet marjı (GAAP) | İşl. nakdi | Capex | Serbest nakit | Stok | Stok günü | Borç | Net borç | Hisse (mn) | Geri alım |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2025Q1 | 23.806 | %23,0 | %9,1 | 585 | 735 | −150 | 6.716 | 33,4 | 24.567 | 20.934 | 713 | 751 |
+| 2025Q2 | 23.378 | %21,1 | %5,3 | 2.796 | 568 | 2.228 | 7.415 | 36,6 | 28.781 | 21.081 | 702 | 2.332 |
+| 2025Q3 | 29.776 | %18,3 | %6,0 | 2.543 | 675 | 1.868 | 7.211 | 27,0 | 29.479 | 21.188 | 702 | 945 |
+| 2025Q4 | 27.005 | %20,7 | %8,0 | 1.172 | 669 | 503 | 6.949 | 29,5 | 31.243 | 21.674 | 680 | 1.269 |
+| 2026Q1 | 33.379 | %20,2 | %9,4 | 4.674 | 721 | 3.953 | 10.437 | 35,6 | 31.503 | 19.975 | 670 | 1.468 |
+| 2026Q2 | 43.842 | %17,7 | %8,3 | 4.081 | 963 | 3.118 | 15.052 | 38,0 | 31.161 | 19.583 | 656 | 1.628 |
+| 2026Q3 | 46.971 | %20,9 | %11,6 | 2.225 | 1.239 | 986 | 21.290 | 52,2 | 34.466 | 22.897 | 652 | 3.796 |
+| 2026Q4 | 54.937 | %21,0 | %13,5 | 4.459 | 985 | 3.474 | 29.444 | 61,8 | 37.697 | 24.144 | 643 | 4.391 |
+
+- **AI sunucu (görüşmeler, 10-Q):** (mn $) gelir 9.000 (2026Q1) → 16.132 → 16.400 → 22.030; sipariş 34.100 → 24.400 → 60.900 → 60.200; birikmiş sipariş 43.000 → 51.300 → 95.000 → 132.300. Son 4 çeyrek sipariş 179,6 mr $, sevkiyat ~66 mr $ (CEO). Q4 FY27 rehberi: AI geliri ~23,5 mr $, gelir 56,25 mr $, EPS 8,40 $ (Q3'ün %11 altı; "Kuzey Amerika karışımı normalleşince marj gerileyecek"). Birikmiş siparişin geliri: 132,3/78 (FY27 AI geliri) = 1,7 kat; FY28 AI gelirini 100 mr $'ın üzerine taşıyacak ölçekte, ama kalite için aşağıya bak.
+- **Segmentler (Q3 FY27):** ISG 42,0 mr $ (AI 22,0, geleneksel sunucu+ağ 15,0 (+%235), depolama 4,9 (+%24)), faaliyet kârı 7,1 mr $ (%17,0; yıl önce %12,4); CSG 12,9 mr $ (+%3), faaliyet kârı 704 mn $ (%5,5). ISG faaliyet marjı: Q4 FY26 %14,8, Q1 FY27 %10,5, Q2 FY27 yok (bulunamadı), Q3 %17,0. Operasyonel gider gelirin %7'si (tarihi en düşük).
+- **Sermaye iadesi:** Q3'te 4,9 mr $ (4,4 mr $ geri alım, 9 milyon hisse ort. 488 $ ve 398 mn $ temettü); 25 mr $ ek yetki (kalan ~29 mr $); 9 ayda ~9,8 mr $ geri alım. Hisse sayısı 713 → 643 mn (−%9,8 yıl/yıl): seyrelme yok, tersine azalma; SBC gelirin %0,33'ü (184 mn $/çeyrek).
+- **Borç:** toplam 37,7 mr $ (Oca 31,5), kısa vade 6,5 mr $; DFS ile ilgili borç Q2'de 20,7 mr $ (çekirdek 14,0); çekirdek kaldıraç Q3'te 0,7x (Q4 FY26'da 1,4x). Özkaynak −456 mn $. Nakit 13,6 mr $ (yönetim "nakit ve yatırım" 16,3 mr $).
+- **Müşteri yoğunlaşması (10-K FY26; FY27 10-K Mart 2027):** bir müşteri net gelirin %12'si (~13,6 mr $), ISG; FY24-25'te kimse %10 değildi. Q2 FY27 görüşmesinde adı geçen müşteriler: CoreWeave, Nscale (Futurum). 7.500+ AI Factory müşterisi (9 ayda +4.500). Ek: Bernstein, AI bulutlarının ~%27 gelir / %12 faaliyet kâr payını tahmin ediyor. Tedarikçi: sözleşmeli üreticilerden 13,2 mr $ ticari olmayan alacak (13,0 mr $'ı borçla netleşiyor).
+- **DFS:** net finansman alacağı 14,3 (Oca) → 13,95 (Nis) → 20,9 mr $ (Eki); kısa vadeli ~13,2 mr $ (Oca 8,5). Yeni finansman 9 ayda 16,8 mr $ (Q1: 2,8 mr $ vs 1,6). Nis 2026'da vadesi geçmiş 31-90 gün 120 mn $, >90 gün 123 mn $; provizyon 212 mn $ (alacağın %1,5'i); net silinen %0,1. DFS borcu (Nis) 9,28 mr $; çekirdek dışı DFS tahsisli borç ayrıca. CFO: finansman "seçici, kısa vadeli, PO'dan kümenin devreye girişine köprü"; Q3'te alacak +0,5 mr $ q/q; yatırım yapılabilir kredili müşteri DFS orijinasyonu +%55. Cevapsız: finansmanın AI birikmiş siparişine oranı.
+
+## Kazancın kalitesi (40 §4-1) · kodla
+| Ölçü | Sonuç | Eşik | Hüküm |
+|---|---|---|---|
+| İşletme nakdi / net kâr (4 / 8 çeyrek) | 1,00 / 1,09 | <0,8 iki çeyrek | Temiz |
+| Serbest nakit / net kâr (4 / 8 çeyrek) | 0,74 / 0,77 | | Capex ve stok emilimi; 9 ayda ortak temettü+geri alım ödemesi 11,2 mr $ serbest nakdi (Dell tanımıyla 7,6 mr $) aştı → fark borçla kapandı (net yeni borç 6,4 mr $) |
+| Tahakkuk oranı (TTM) | ~0,00 | | Temiz |
+| SBC / gelir | %0,33 | | Önemsiz |
+| DSO (toplam alacak / ticari) | 69,8 / 47,9 gün | 2 çeyrekte +%20 | Bayrak yok; toplam alacak finansman alacağı içeriyor |
+| Stok günü | 61,8 (yıl önce 29,5) | | AI sevkiyatı için konumlama (CFO); tehlike: ertelenen sipariş = stok |
+| DPO | 121 gün | | Tedarikçi finansmanı bilançoyu şişiriyor (nakit dönüşüm döngüsü yönetim tanımıyla −32 gün) |
+| Beneish M (yaklaşık) | −1,49 | > −1,78 bayrak | Bayrak, ama hızlı büyüme + eksik veri; yanlış alarm olasılığı yüksek |
+| Altman Z (piyasa / defter) | 2,69 / 1,46 | <1,8 | Piyasa-bazlı gri bölge; defter versiyonu negatif özkaynak yüzünden güvenilmez |
+| Piotroski F | 7 / 9 | | İyi (nakit > kâr ve brüt marj düşük) |
+| GAAP-GAAP dışı fark | EPS 8,82 vs 9,45 (%7) | | Fark: kâr (edinim amortismanı, SBC, tek seferlik); tekrar eden "tek seferlik" 40 §4-1 oturum 2'ye |
+
+**Kâr kalitesi hükmü:** Nakit kalitesi sorun değil. Kalite sorunu iki yerde: (a) kârın bir kısmı **geleneksel sunucu fiyat enflasyonundan** geliyor (bellek fiyatları +4-5,5 kat; "birim ↓ içerik ↑"; sunucu fiyatları 10 Aralık'ta artırıldı); (b) **finansman ve stok ayaklarında** nakit tutuyor (DPO 121 gün; DFS +%46).
+
+## AI sunucu marjı (odak 4) · kod/dell_ai_marj_nscale.py
+Yönetim ("AI sunucu faaliyet marjı orta tek hane", Q4 FY26 ve Q3 FY27) ile ISG marjı çelişmiyor görünüyor, ama birlikte okununca bilgi veriyor:
+| Çeyrek (fiş.) | ISG marjı | AI dışı ISG geliri | AI marjı %5 iken AI dışı marj | AI dışı %20 iken AI marjı | AI dışı %25 iken AI marjı |
+|---|---|---|---|---|---|
+| Q4 FY26 | %14,8 | 10,6 mr $ | %23 | %8,7 | %2,8 |
+| Q1 FY27 | %10,5 | 12,9 mr $ | %17 | %2,9 | −%1,1 |
+| Q3 FY27 | %16,9 | 20,0 mr $ | **%30** | %14,1 | %9,6 |
+Okuma: Q3'te AI "orta tek hane" ise, geleneksel sunucu+depolama marjı ~%30'a çıkmış demek (Q4 FY26'da %23, Q1 FY27'de %17). Bu, fiyat artırımı (bellek enflasyonunun müşteriye fazlasıyla yansıması) ve Dell IP depolama karışımıyla açıklanabilir (Newman'ın sorusu da bunu söylüyor: maliyet artışından fazlasını fiyata yansıtmış). Alternatif: AI marjı beyan edilenden yüksek. Hangisi doğru olursa olsun, ISG marjı %17 "AI'nın ölçeği" ile değil **geleneksel sunucu fiyatlaması** ile açıklanıyor; bu enflasyon bellek fiyatları yatarsa ya da talep (ya da PC'den kayan gofret) azalırsa geri alınır. Yönetimin kendi sözü: Q4'te marj Kuzey Amerika karışımı normalleşince gerileyecek. **Hüküm:** AI marjı varsayımı sağlam bir kanıtla teyit edilmedi (segment dipnotu yok); "doğrulanamadı".
+
+## Birikmiş siparişin kalitesi (40 §4-3)
+- **Büyüklük:** 132,3 mr $ = FY27 AI gelirinin (78 mr $) 1,7 katı, son çeyrek AI gelirinin 6,0 katı (22,0). Sipariş/sevkiyat (Q3): 60,2/22,0 = 2,7x; backlog'u sevk etmek ~6 çeyrek, ama tarihi rehber yok ("çok çeyrekli"). Dell sevkiyat sınırını açıkça tedarikte (DRAM, sürücü, optik) görüyor.
+- **Bağlayıcı mı?** Dell: "fully vetted"; her sipariş finansman erişimi, uç müşteri kalitesi, ihracat uyumu ve arazi/güç için PO'da ve üretimden önce yeniden denetleniyor; "hiçbir müşteri yeniden planlamadı" (24.11). **Kanıt eksiği:** iptal bedeli/depozito yok; Wamsi Mohan'ın "gecikirse envanter ve fiyat riskini kim taşır" sorusu cevapsız kaldı (cevap yalnız kredi süreciydi); FT: Dell/SMCI/HPE/Lenovo müşterilerden teslimatta %25-45 daha fazla ödeme istiyor (sipariş sonrası fiyat yenileme). Nscale (9 Aralık) bu sözden 15 gün sonra durdu; Dell'in Nscale'in Texas/NC siparişleri teslim edilmiş, WV birikmiş siparişte olabilir (açık).
+- **Karışım:** Q4 FY26'da birikmiş sipariş "ezici çoğunlukla Grace Blackwell, Rubin yok"; Q3 FY27'de yeni siparişlerin çoğunluğu Rubin NVL72 (fiyat teslim tarihiyle sabitlenmiş). Yani 132,3 mr $'ın Rubin kısmı, Nvidia'nın yeni kiralama modelinin kapsayabileceği (yurt dışı bölgesel bulut) siparişlerle örtüşebilir. Pay yok (DELL-1, DELL-10).
+- **Hüküm:** manşet doğru; bağlayıcı kısım ölçülemiyor. Sözleşmeli taban: açıklanmamış.
+
+## Büyümenin kalitesi (40 §7)
+- Organik: satın alma yok; büyüme AI (22,0 mr $, +291%) + geleneksel sunucu (+235%, fiyat ve PC gofretinin sunucuya kaydırılması) + depolama (+24%). CSG (+3%) büyümeyi yavaşlatıyor, ama CSG sermaye açısından verimli; payı %23 gelir / %9 segment kârı.
+- Konsolide marj ile segment marjı aynı yönde (ters yön bayrağı yok). Ana girdi maliyeti (bellek) gelire göre büyüyor; fiyata yansıtma kısmen kanıtlı (brüt marj %21,0, yıl önce %20,7).
+- Geçiştirilen soru: Q3 FY27'de 8 sorunun 1'i (Mohan) cevapsız, 1'i (Woodring: Q4 ISG marj köprüsü) kısmen geçiştirildi; Nscale ve müşteri yoğunlaşması hiç sorulmadı (analistler 24.11'de bilmiyordu; 9 Aralık sonrası sorulacak).
+- **Sermaye getirisi (kaba):** özkaynak negatif olduğundan ROIC yerine ROA: TTM net kâr 15,5 mr $ / ortalama varlık 116 mr $ = %13,3; toplam varlık bir yılda 87,5 → 145,2 mr $ (+57,7 mr $; çoğu finansman alacağı, stok ve tedarikçi borcuyla finanse edilen çalışma sermayesi), net kâr (TTM) aynı sürede 5,2 → 15,5 mr $. Büyüme değer yaratıyor; ama bunun çoğu çalışma sermayesi ve bilançoya alınan müşteri riski.
+
+## Dış görüşler: boğa (varsayım → teyit) | ayı (varsayım → teyit)
+**Boğa**
+1. *Bernstein (Newman): hedef 580 $, en sevdiği AI altyapı hissesi; AI bulutları gelirin %27'si ama kârın %12'si; 14x FY29 EPS ima eder, konsensüsün %16 üstü kâr gerekir.* Varsayım: AI marjı düşük olduğundan neocloud kaybı kâra az dokunur. Teyit: "%12 kâr payı" ikincil; AI dışı marj ima analizimiz (yukarıda) bu savı **zayıflatmıyor** (AI marjı düşük olduğu için kâra az dokunur), ama kârın asıl kaynağı geleneksel sunucu fiyatlaması → ayrı risk.
+2. *@BonkDaCarnivore: "bir müşteri giderse dört sırada" (Nvidia tahsisatı için).* Varsayım: arz kısıtı. Teyit: CEO "talep arzın önünde, CY27'de CY26'dan da önde". Kısmen teyit; ama Nscale sorunu talep değil finansman.
+3. *@VulcanMK5 / sisteme dayalı: ~10x FY27 EPS.* Teyit: kendi hesabımız 10,5x (GAAP dışı); EPS'nin sürdürülebilirliği ayrı.
+**Ayı**
+1. *Jefferies (Favuzza): Nscale en büyük 2027 müşterisi, FY28 gelirinin %12'si riskte.* Doğrulanamadı (yukarıda).
+2. *@rdd147: "2 mr $'a kadar kayıp".* Teyit: 2,54 mr $ sözleşme tutarı doğru; "kayıp" kanıtsız (teminatlı + garanti), "1 yıllık kira" yanlış (3-4 ay).
+3. *@KnowCompounder: stok ve DFS nakit emilimi.* Teyit: stok 29,4, DFS 16,8 mr $ doğru. Net yeni borç 6,4 mr $ (9 ay) doğru yön.
+4. *BofA (Mohan): çarpanı düşürdü; AI yapım riski ve neocloud'a maruziyet.* İkincil (Stocktwits).
+**Kurum hedefleri (UW + Stocktwits + TIKR):** Bernstein 580 (al), RBC 550 (al), Raymond James 570 (al), Piper 555 (al), BofA 500, JPM 515, Evercore 400 (al), Wells 400 (al), DB 400 (tut), Morgan Stanley 435 (tut; 07.12), TD Cowen 325 (tut), Barclays 344 (~−%40). Ortalama ~579 (24.11 TIKR). Kurum karnesi 07 §A ile çapraz oturum 2.
+
+## Konumlanma (40 §8-5, oturum 2'nin ön okuması)
+- **Ödünç:** ücret %0,43 yıllık (09.12 %0,41; 30.11 %0,25), komisyon iadesi %3,70; ödünç verilebilir 3,2-5,0 mn hisse (11.12: 3,7 mn; 16.12: 4,0 mn), yani sığ ödünç havuzu ama ücret sakin. 40 §14-4: ödünç stoğu düşmüyor, ücret yükselmiyor → yeni short talebi yok. Açığa satıcı raporu yok.
+- **Opsiyon akışı (UW, 08-15.12; zayıf kanıt, Ö-1):** en büyük 12 uyarının 9'u put (ask tarafı), ağırlıklı Ocak/Haziran 2027-2028 vadeli: 15.12 Haz 2028 300 put 1,09 mr $ prim; 14.12 18 Aralık 315 put 1,42 mr $ prim; 11.12 Aralık 2028 195 put 1,10 mr $ prim; ama 8-9 Aralık'ta 18 Aralık 310/322,5 call'larına 3,8 mr $ (bid tarafı) ve ~1,1 mr $ prim, yani çift yönlü. Ima edilen oynaklık %75-95: opsiyon fiyatı hâlâ yüksek risk. Karar: "herkes aynı yerde değil"; korunma talebi ağır ama yön net değil.
+- **İçeriden:** alım yok; Silver Lake hisse dağıtımı (15.10, J kodu), Radakovich 10b5-1 satış (2026-10: 460 $, 2026-11: 379 $), CFO Kennedy yalnız vergi stopajı (F), CAO Sharp 1.177 hisse satış (11.12, 301 $); 3 aylık toplam içeriden satış ~1,08 mr $ (Nasdaq/Motley; çoğu Silver Lake).
+
+## Nvidia mülkiyet modeli (odak 3)
+Kapsam dar ve belirsiz: Huang 10 Aralık ifadesi (Meclis İstihbarat Komitesi): yurt dışı bölgesel bulut sağlayıcılarına Vera Rubin'den itibaren sistemler satılmayacak, Nvidia mülkiyeti elinde tutup kiralayacak (sızıntı denetimi). Nvidia gelirinin %52'si hiper ölçekli (etkilenmez), %41'i AI veri merkezi/AI fabrikası (kısmen etkilenebilir); StoneX: FY28'de ~31 mr $ satış kiralamaya kayar, Nvidia geliri −%3,3. **Kimin sistemleri kuracağı açıklanmadı** (eWeek, neoteo: Huang hiçbir sistem üreticisini adlandırmadı). Dell için üç olası sonuç: (a) Dell Nvidia adına rack üretici/entegratör olur (kiralanan sistem de birisi tarafından monte edilmeli; marj Nvidia'nın fiyatlamasına bağlı; JPMorgan/Tom's Hardware'e göre Nvidia tam sunucu/rack satışına gidiyor, "üretici marjları dar" başlığı); (b) Dell bu müşteri sınıfında dışarıda kalır (birikmiş siparişin yurt dışı bölgesel bulut payı kadar); (c) Dell hiper ölçekli/kurumsal/sovereign tarafında etkilenmez. Karşı kanıt: Nvidia daha önce DGX Cloud'u (kanal çatışması) ve Ağustos'ta bulut programını geri çekti (05 günlüğü). Dell yönetimi bu konuda yorum yapmadı (CEO'nun WSJ röportajı genel). **Hüküm:** doğrulanamadı; etki belirsiz ve payı bilinmiyor (DELL-1, DELL-10).
+
+## Rakip kıyası ve değerleme bandı (oturum 3'te tamamlanacak)
+Ön not: SMCI (DOJ iddianamesi, ihracat kontrolü davası) ve HPE aynı Nvidia kiralama haberinde −%2,7 / −%2,4, Dell −%7,5-9. SMCI için "müşteri finansmanı ve sermaye ihtiyacı azalır" boğa görüşü X'te var (@MadisonReend). Değerleme: ileri F/K ~10,2-10,5x, 5 yıl ort. 12x; değerleme bandı (12.12): pahalı 340 / ucuz 227 (EPS FY28 30,49'a göre), şu an ~311, bant içi. 
+
+## Oturumlar
+**16.12.2026 · Oturum 1/3 · Rakamlar ve risk · 33 kaynak (15 birincil/birincile yakın), 8 X araması + 6 tam metin + 4 yanıt dizisi**
+- Yeni öğrendiklerim: (1) 2,54 mr $ birincil teyitli ama kapsamı dar: 3-4 aylık kira, teminatlı, garantili, Monarch değil; Jefferies %12 doğrulanamadı; (2) DFS net finansman alacağı 9 ayda +%46 (20,9 mr $) ve bir müşteri gelirin %12'si (10-K), ikisi de önceki tez notunda yoktu; (3) ISG marjı %17 ile AI marjı "orta tek hane" birlikte AI dışı ISG marjını ~%30 ima ediyor (Q4 FY26 %23) → kâr kalitesinin kaynağı geleneksel sunucu fiyatlaması.
+- Önceki görüşle fark: "Nscale pay bilinmiyor" doğru kalıyor; ama Nscale tek başına tezi sarsmıyor (kâr payı küçük); asıl yapısal risk DFS+stok+müşteri yoğunlaşması.
+- Görüşüm şimdi: tez olasılığı 54 → 51 önerisi (güven: orta-düşük).
+- Açık sorular → yarın: DELL-6..10; Q3 10-Q ana metni (müşteri yoğunlaşması, DFS vadesi geçmiş, satın alma taahhüdü, risk faktörü farkı); Nvidia 10-Q'daki neocloud garanti; X'te Nscale finansman kapanışı.

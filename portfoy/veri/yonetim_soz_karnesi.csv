@@ -100,3 +100,8 @@ AMZN,2026-10-29,"Q4'te reklam gelirinin yıllık büyümesi 'high teens' (%17-19
 AMZN,2026-10-29,Leo ticari hizmeti 2026'da başlar; maliyet aktifleştirme 1Ç27'den (önceki tahminden geç),2026-12-31,bekliyor,kategori=takvim; Leo 'initial service this year'; aktifleştirme tarihi önceki çeyreklere göre ertelendi (CFO 'later than I've been predicting')
 AMZN,2026-10-29,Trainium AWS dışına 2027 sonlarında satılacak,2027-12-31,bekliyor,kategori=takvim; 2Ç'de 'real chance' (tarihsiz) → 3Ç'de 'late 2027' (kesinleşti)
 AMZN,2026-07-30,"2Ç görüşme: AWS marjı oynak, güç kapasitesi 2027 sonunda 2025'e göre 2 kat",2027-12-31,bekliyor,kategori=takvim; 2Ç dökümü (fool.com aktarımı)
+DELL,2026-02-26,"FY27 AI sunucu geliri ~50 mr $ (Q4 FY26 görüşmesi, CFO)",2027-01-31,tuttu,"Rehber 74 (Q2), 78 mr $'a (Q3) yükseltildi; kategori=rehber"
+DELL,2026-02-26,AI sunucu faaliyet marjı 'orta tek hane'; birikmiş sipariş bu marjla sevk edilir (CEO),2027-01-31,bekliyor,ISG marjı %17 ama AI marjı açıklanmıyor; AI dışı ISG marjı ima edilen ~%30; kategori=bilanço sözü
+DELL,2026-02-26,ISG ve CSG faaliyet marjı uzun vadeli çerçevenin alt ucunda (FY27),2027-01-31,tuttu,"ISG %17 (çerçeve üstü), FY27 faaliyet marjı +350 bp; kategori=rehber"
+DELL,2026-02-26,CSG fiyat artışı 6 Ocak'ta marjı istikrara kavuşturur,2026-07-31,kismen,"CSG marjı Q4 FY26 %4,7, Q3 FY27 %5,5; PC birimi zayıf; kategori=bilanço sözü"
+DELL,2026-11-24,"'Hiçbir müşteri iş planını yeniden ertelemedi' (CEO, görüşme)",2027-02-25,bekliyor,9 Aralık'ta Nscale Monarch inşaatını durdurdu; Dell'in sözü Nscale için sınanıyor; kategori=bilanço sözü

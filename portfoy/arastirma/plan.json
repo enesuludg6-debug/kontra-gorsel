@@ -154,10 +154,11 @@
   },
   "DELL": {
    "tur": "hisse",
-   "oturum": 0,
-   "tez_sagligi": "sarsıldı",
+   "oturum": 1,
+   "tez_sagligi": "izlemede",
    "son_kontrol": "2026-12-16",
-   "sonraki": "1/3 (17.12, zorunlu öncelik: sarsıldı): Nscale payı ve DFS alacağı, Nvidia mülkiyet modeli, marj; görüşme soru-cevabı"
+   "sonraki": "2/3: görüşmeler ve dış görüşler (Barclays/UBS konferansları, kurum notları, SMCI/HPE kıyası, Nvidia 10-Q neocloud garantisi); Q3 10-Q ana metni: %10+ müşteri, DFS vadesi geçmiş, risk faktörü farkı; X'te 3 boğa + 3 ayı sınaması",
+   "oturum_tarih": "2026-12-16"
   },
   "VRT": {
    "oturum": 0,
