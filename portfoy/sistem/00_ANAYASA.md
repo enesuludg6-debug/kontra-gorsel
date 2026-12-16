@@ -2,12 +2,12 @@
 
 Bu sayfa değişmeyen ilkelerdir. Diğer bütün dosyalar (10-90) bu ilkelerin uygulamasıdır; çelişki olursa bu sayfa kazanır. Eski kuralların (v1: 06, 08, 12, 13, gorevler.md) her birinin v2'de nereye gittiği `ESLEME.md`'de. Eski dosyalar `arsiv_v1/` klasöründe okunabilir, ama uygulanmaz.
 
-## 1. Amaç
-Enes'in portföyü için en doğru kararı vermek. Sistem konuya göre değil, **karara göre** çalışır: her araştırma açık bir kararı, ya da o karara bağlı bir soruyu ilerletmelidir (10 §3 bilginin değeri).
+## 1. Amaç (Enes 16.12 21:02: "tek amacımız bu")
+**Bizim portföyün getirisi, Enes'in gönderdiği rakip portföyler arasında İLK 2'de olsun.** Ölçü, program ve karar kuralları `75_YARIS.md`'de. Her karar bu amaca hizmet eder: araştırma, bu amaca giden kararı ilerletmeli. Sistem konuya göre değil, **karara göre** çalışır: her araştırma açık bir kararı, ya da o karara bağlı bir soruyu ilerletmelidir (10 §3 bilginin değeri).
 
 ## 2. Sabit hedef ve sınırlar
-1. **Asimetri:** yükselişte betasının ima ettiğinden fazla, düşüşte az hareket eden hisseler; aynı betadaki hisselerden daha iyi (40 §8). Mutlak kayıp her zaman yazılır.
-2. **Portföy betası en az 2:** hedef ağırlıklarla, SPY'ye karşı. Betayı 2'nin altına indiren öneri yapılmaz; 2,2'ye yaklaşınca uyarı. Nakit dahil beta ayrıca raporlanır.
+1. **Kaldırılan hedefler (Enes 16.12):** asimetri, portföy betası ≥2 ve "göreceli güç seçimin ana ölçütü" artık hedef değildir. Göreceli güç hisse seçiminde önemli bir ayrıntı olarak kalır (40 §8, 75 §3-5). Beta ve ayı kaybı bilgi olarak yazılmaya devam eder (75 §3-6 dürüstlük).
+2. **Rakip portföyler havuz değildir:** yalnız kıyas içindir (75 §2).
 3. **Kapsam = Enes'in havuzu:** gönderdiği hisse havuzu hem hisse hem sektör evrenidir. Öneri yalnız havuzdan çıkar. Havuz dışı hisse ve sektörler yalnız rakip, müşteri, tedarikçi ya da kıyas olarak okunur. Havuz gelene kadar evren, portföy hisseleri ve sektörleridir.
 4. **Son karar Enes'in:** Claude "ben olsam" diliyle, gerekçe ve güven yüzdesiyle önerir. Portföy ağırlığı hiçbir görevle doğrudan değişmez. Onaylanmayan öneri günlükte "öneri" olarak kalır.
 5. **Kural yalnız Enes'in onayıyla değişir.** Öneriler 80 §5 yoluyla sunulur.

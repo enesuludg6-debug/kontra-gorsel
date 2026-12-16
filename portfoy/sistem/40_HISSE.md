@@ -100,9 +100,9 @@ Pist 18 ayın altındaysa tez kartında "finansman riski" satırı zorunludur.
 3. Ana girdi maliyetinin gelire oranı izlenir.
 4. Geçiştirilen ve cevapsız soru sayısı yazılır.
 
-## 8. Betaya göre göreceli güç (seçimin ana ölçütü; Enes 12.12)
+## 8. Betaya göre göreceli güç (önemli ayrıntı; Enes 16.12: artık hedef/ana ölçüt değil, 75 §3-5)
 1. `kod/goreceli_guc.py` haftalık çalışır: beta (63/126/252 gün), yukarı ve aşağı yakalama ÷ beta, aynı beta grubunda (±0,3) yüzdelik. Sonuç `veri/goreceli_guc.csv`.
-2. Puan kartında 2 kat ağırlıklıdır. İki benzer temel arasında belirleyicidir. Zayıf temeli tek başına öneriye taşımaz.
+2. Puan kartında normal (1 kat) ağırlıklıdır (16.12'ye kadar 2 kat). İki benzer temel arasında belirleyicidir. Zayıf temeli tek başına öneriye taşımaz.
 3. Fiyat kanıt değildir; temel hikâyenin fiyatta doğrulanıp doğrulanmadığını gösteren ayrı bir satırdır.
 4. Pazartesi mesajında en iyi ve en kötü 5 yazılır.
 5. **Konumlanma (oturum 2):**
@@ -133,7 +133,7 @@ Pist 18 ayın altındaysa tez kartında "finansman riski" satırı zorunludur.
 - Ağırlık düzeltmesi, karneyle sınandıktan sonra Enes onayıyla açılır.
 
 ## 11. Portföye katkı
-`kod/evalp.py` ile önce ve sonra ölçülür: beta (≥2 şartı), yükseliş/beta, düşüş/beta, korelasyon, ayı kaybı. Tek başına iyi ama portföyü kötüleştiren hisse önerilmez.
+Önce `kod/yaris.py olasilik --beklenti --aday` ile ilk-2 olasılığına etkisi (ana ölçü, 75 §3), sonra `kod/evalp.py` ile bilgi olarak: beta, yükseliş/beta, düşüş/beta, korelasyon, ayı kaybı. Tek başına iyi ama portföyü kötüleştiren hisse önerilmez.
 
 ## 12. Puan kartı
 `veri/hisse_puan.csv`'de 10 başlık, her biri 1-10:
@@ -146,7 +146,7 @@ Pist 18 ayın altındaysa tez kartında "finansman riski" satırı zorunludur.
 7. değerleme (ters DCF)
 8. yakın tetikleyiciler
 9. risk
-10. betaya göre göreceli güç (2 kat ağırlıklı)
+10. betaya göre göreceli güç (1 kat; önemli ayrıntı)
 
 Her başlıkta kendi büyüklük grubundaki yüzdelik de yazılır. Kör ön puan ve isimli puan birlikte tutulur. Havuz bu puanla sıralanır.
 

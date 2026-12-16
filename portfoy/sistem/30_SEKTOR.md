@@ -65,7 +65,7 @@ Bütün kapsam sektörleri olgunlaşınca ve havuza yeni sektör gelmediğinde, 
 1. **Sert eleme:**
    - pist ≥18 ay ya da kendi nakdiyle büyüme (40 §5)
    - kazanç kalitesinde kırmızı bayrak yok (40 §4-1)
-   - göreceli güç kendi beta grubunda alt %25'te değil (40 §8)
+   - (16.12'den beri eleme değil, not: göreceli güç kendi beta grubunda alt %25'te mi; 40 §8, 75 §3-5)
    
    Eleme nedeni yazılır.
 2. **Sıralama:** isimsiz ön puan ve puan kartı (40 §9, §12), risk/getiri (40 §13). Önce isimsiz, sonra isimli.

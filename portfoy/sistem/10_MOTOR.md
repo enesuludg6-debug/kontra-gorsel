@@ -103,6 +103,7 @@ Günlük kapasite: 1 sektör oturumu + 4 hisse oturumu (Enes 16.12: sabah motoru
 
 ## 7. Oturum sonu özeti (Enes 16.12: "kısa basit özetler; neden neden neden"; sabah motoru VE hisse hattı aynı biçim)
 Sade Türkçe, kısa cümle, terim yok ya da açıklamalı. Hedef 40-50 satır. Her hüküm "çünkü" ile gerekçelenir. Değişmeyen gerekçe bir cümleye iner; bugün değişen kalın yazılır. Sıralama `python3 portfoy/kod/begeni.py` çıktısından gelir, elle değiştirilmez; katılmıyorsan nedenini yaz.
+00. **Yarış** (her mesajda, Enes 16.12; 75 §4): `yaris.py durum` sırası ve `olasilik --beklenti` ilk-2 olasılığı, değiştiyse neden. Nakit payının etkisi tek satır.
 0. **Uyarı** (yalnız varsa): kurulum eksiği, sarsılan/bozulan tez, öneri, eşik aşımı.
 1. **Bugün ne değişti?** Çalışılan hisseler (n/3), öğrenilen en önemli 1-2 şey, olasılık önce → sonra ve nedeni.
 2. **Makro görüşüm:** 2-3 cümle + neden + neyle değişir.
@@ -135,7 +136,7 @@ Kullanım sınırı ya da hata yüzünden yarım kalan iş, Enes bir şey yazmad
 - **Aday hisse (portföyde olmayan):** tez olasılığı 3. oturumda `veri/tezler.csv`'ye girer; o zamana kadar defterde kalır. 3. oturum sonunda puan kartı ve isimsiz kıyas yazılır. Ekleme önerisi yalnız 70 §4 ve §9 ile.
 - **Kayıt:** defter, kart, kanıt, sorular, `plan.json` (`oturum`, `oturum_tarih`, `sonraki`), `05`, `pano.py`, commit + push. Sabah motorunun dosyalarına (makro, sektör defteri) dokunulmaz.
 - **Mesaj:** §7 oturum sonu özeti, aynı biçim (Enes 16.12). Makro ve sektör satırları sabahki görüşten alınır; bu oturumun hisseleri öne yazılır.
-- **Bitiş:** kuyrukta 3 oturumu dolmamış hisse kalmayınca görev Enes'e bildirir ve kendini durdurur (`update_trigger enabled=false`). Bakım döngüsü sabah motorunda sürer.
+- **Bitiş YOK (Enes 16.12):** kuyrukta 3 oturumu dolmamış hisse kalmayınca görev durmaz; Enes'e bir kez "ilk tarama bitti, derinleşme moduna geçildi" yazar ve §11'e geçer.
 
 ## 10. Enes'in "hisse oturumu yap" komutu (Enes 16.12: "hisse oturumu yap yazarsam nerede kaldıysan oradan devam edersin")
 - **Tetik:** Enes sohbette "hisse oturumu yap" yazar. Onay sorulmaz, hemen başlanır. Günlük 4 oturumun ÜSTÜNE eklenir; 07:43 ve 15:12 görevleri aynen çalışır, `motor_kilit.py` alınmaz.
@@ -145,3 +146,23 @@ Kullanım sınırı ya da hata yüzünden yarım kalan iş, Enes bir şey yazmad
 - **Derinlik:** §9 ile birebir aynı (20 kaynak, 8 X araması, 1 muhakeme kartı); hız için asgari düşürülmez.
 - **Kredi:** Claude kullanım sınırı önceden görülemez. X ve Alpha Vantage sınırı başta ölçülür; X yetmezse Enes'e bir satır yazılır, eksik X araması sonraki oturuma soru olarak kalır. Bir hisse bitmeden sonrakine geçilmez, her hisse bitince commit + push (sınır gelirse biten iş kaybolmaz).
 - **Bitiş:** kayıt §9'daki gibi, `telafi.py kapat <no>`, mesaj §7 özeti.
+- İlk tarama bittiyse "hisse oturumu yap" da §11 derinleşme oturumu açar.
+
+## 11. Derinleşme modu: ilk tarama bittikten sonra (Enes 16.12: "hisse taramaları boş geçmemeli")
+Havuzun bütün hisseleri 3/3 olunca hisse hattı, sabah motorunun hisse oturumları ve "hisse oturumu yap" komutu boş geçmez; her oturum aşağıdaki işlerden birini yapar. Asgariler aynıdır: oturum başına en az 20 gerçekten okunan YENİ kaynak, 8 ayrı X araması, 1 muhakeme kartı (konu iş türüne göre). Oturum, defterine "derinleşme: <iş türü>" diye yazılır.
+
+**Seçim (puanla, `gunun_isi.py`):** puan = yarış etkisi (o işin karara bağlanınca ilk-2 olasılığını ne kadar değiştirebileceği; `yaris.py marjinal --beklenti` ve portföy ağırlığı) × önem × yakınlık (14/(14+gün)) × eşik yakınlığı (§3). Aynı hisse 7 gün içinde aynı iş türüyle tekrar açılmaz. Zorunlu öncelikler §3-2 gibi.
+
+**İş türleri:**
+1. **Kafa kafaya kıyas (yarış):** portföyün en zayıf hissesi ile havuzun en iyi adayı ya da aynı sektörde iki hisse; 70 §9 eşleşme kartı + `yaris.py --aday`. İlk-2 olasılığını ≥3 puan artıran değişim varsa 70 §4 karar kartı.
+2. **Rakip farkı:** rakiplerin ağır tutup bizim tutmadığımız havuz hissesi (16.12 örnek: MU, BE, SNDK, META, AXON, CRDO) ya da bizim ağır tutup rakiplerin hiç tutmadığı hisse: "neden onlar haklı / neden biz haklıyız", sayılarla. Havuz dışı rakip hissesi önerilmez, yalnız açıklama için okunur (75 §2).
+3. **Kırmızı takım:** portföy hissesinin tez kartındaki en zayıf varsayımına karşı yalnız ayı kanıtı toplanır (açığa satıcı raporları, rakip beyanları, kanal kontrolleri); sonuç ön ölüm satırına ve yanıldım kriterlerine işlenir.
+4. **Bilanço öncesi derin hazırlık (T-10'dan önce de):** konsensüs ile bizim tahminimiz (gelir, marj, rehber), görüşmede sorulacak 5 soru, opsiyonun fiyatladığı hareket (90 §3-b), senaryo başına yarış etkisi.
+5. **Tedarik zinciri ve kanal kontrolü:** müşteri, tedarikçi ve rakiplerin dosya ve görüşmelerinde hissenin izi (40 §14-2), öncü sepet (90 §4); yalnız yeni çeyrek verisiyle.
+6. **Değerleme ve senaryo güncellemesi:** fiyat bandından çıkan ya da ±%15 hareket eden hissede ters DCF ızgarası, değerleme bandı ve senaryo getirileri yeniden; tez kartının beklenen getirisi değişirse `yaris.py --beklenti` yeniden.
+7. **Kör yeniden puanlama:** sektör içinde isimsiz rakam tablosuyla puan kartı baştan (40 §9-3); isimli puanla fark >1,5 ise gerekçe.
+8. **Karne ve hata incelemesi:** geçmiş kartların ve tahminlerin (09) sonucu, `muhakeme_hatalari.csv` dersleri; tekrar eden hata türü için kural önerisi (80 §5).
+9. **Şok testi:** yarış portföylerine şok senaryosu (AI capex −%20, faiz +100 bp, tek müşteri kaybı, ihracat kısıtı) `yaris.py` ile; hangi şokta ilk-2'den düşeriz, korunma hangi havuz hissesiyle olur.
+10. **Bakım:** olgun hissenin 30 günlük yeniden açılışı (40 §1) ve portföy hissesinin 60 günlük tam yenilemesi bu moda dahildir; öncelik sırası puanla.
+
+**Kayıt ve mesaj:** §9 ile aynı; mesajın "Bugün ne değişti?" bölümü iş türünü ve yarışa etkisini söyler. Derinleşme oturumunun sonunda en çok 1 kural önerisi (80 §5).

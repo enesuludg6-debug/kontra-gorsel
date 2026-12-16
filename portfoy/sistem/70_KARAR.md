@@ -27,7 +27,7 @@ Ek kurallar:
 - Yalnız yanıldım kriteri gerçekleşirse tam çıkış önerilir.
 - Tek seferde 10 puandan büyük değişiklik ya da çıkış önerisinde, kriter yoksa 24 saat soğuma uygulanır.
 - Sektör ağırlığı ayda en çok 5 puan değişir.
-- Beta ≥2 şartı bozulmaz (00 §2).
+- İlk-2 olasılığını düşüren öneri yapılmaz (75 §3-1; Enes 16.12; eski 'beta ≥2' şartının yerine).
 - Eşikler çeyreklik karneyle (80 §4) ve Enes onayıyla ayarlanabilir.
 
 **Fikir değiştirme gerekçeleri:**
@@ -88,8 +88,8 @@ Her iki durumda da karşıt görüşün en güçlü hali yazılır.
   - kanıt sağlamlığı, aşağı yön pisti
   - katalizör takvimi (önümüzdeki 90 gün)
   - göreceli güç
-  - portföye marjinal katkı (`evalp.py`: beta ≥2 şartı, düşüş/beta, yükseliş/beta, mevcut hisselerle korelasyon, ayı senaryosu kaybı)
-- **Karar ölçütü:** portföye marjinal katkıdır, tek başına puan değildir.
+  - yarışa etkisi (`yaris.py olasilik --beklenti --aday`: ilk-2 olasılığı farkı, hangi rakibe karşı ne değişiyor) ve bilgi olarak portföye marjinal katkı (`evalp.py`: beta, düşüş/beta, yükseliş/beta, mevcut hisselerle korelasyon, ayı senaryosu kaybı)
+- **Karar ölçütü:** ilk-2 olasılığına katkıdır (75), tek başına puan değildir.
 
 ## 10. Fırsat maliyeti taraması (haftalık)
 - Her hafta portföydeki en zayıf hisse ile havuzdaki en iyi aday kıyaslanır. Kıyas risk/getiri ve olasılık üzerinden yapılır.
@@ -101,7 +101,7 @@ Her iki durumda da karşıt görüşün en güçlü hali yazılır.
   - Olasılık katsayısı: (olasılık − 50) / 30, 0 ile 1 arasında sınırlı.
   - Kanıt sağlamlığı: zayıf 0,5 · orta 0,8 · güçlü 1,0.
   - Aşağı yön: ayı kaybı %50'yi geçerse 0,7.
-- Tek hisse tavanı %18, sektör tavanı %25. Beta ≥2 şartı korunur.
+- Tek hisse tavanı %18, sektör tavanı %25 (risk sınırı; Enes kaldırmadıkça). Beta şartı kaldırıldı (Enes 16.12); ağırlık ilk-2 olasılığıyla sınanır (75 §3).
 - Formül öneri içindir. Son karar Enes'indir. Enes'in bilinçli tercihleri (K-002) ayrı kartta izlenir.
 
 ## 2-ek. Olasılık bandı kuralları (Enes 14.12 tartışması; §2'ye eklenir)

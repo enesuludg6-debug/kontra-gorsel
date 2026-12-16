@@ -68,6 +68,25 @@ for h in zorunlu:
     if h not in aday: print(f'- {h}: ZORUNLU bilanço hazırlığı (50 §1; seçimden birinin yerine)')
 for h in aday[:2]: print(f"- {h}: oturum {K(h).get('oturum', 0) + 1}/3" + (' · ZORUNLU' if zor(h) else '') + f" · puan {puan.get(h, 0):.2f} · tez {tez.get(h, '-')}")
 print(f"sıradaki: {', '.join(aday[2:8]) or 'yok'} | kalan {kalan} oturum, günde 4 ile {-(-kalan // 4)} gün")
+if not aday:  # 10 §11 derinleşme modu (Enes 16.12: tarama bitince hisse oturumları boş geçmez)
+    son_is = {h: K(h).get('derin', {}) for h in kuyruk}  # durum.<T>.derin = {"<iş türü>": "YYYY-AA-GG"}
+    def taze(h, t):
+        d = son_is[h].get(t); return d and (bug - datetime.date.fromisoformat(d)).days < 7
+    IS = ['kafa kafaya kıyas', 'rakip farkı', 'kırmızı takım', 'bilanço öncesi derin hazırlık', 'tedarik zinciri', 'değerleme/senaryo güncellemesi', 'kör yeniden puanlama', 'karne/hata', 'şok testi', 'bakım']
+    ol = []
+    for h in kuyruk:
+        if h in mesgul or K(h).get('oturum_tarih') == bug.isoformat(): continue
+        w = agirlik.get(h, 0) or 5  # portföy ağırlığı; aday 5
+        for i, t in enumerate(IS):
+            if taze(h, t): continue
+            ol.append((w * (1.5 if zor(h) else 1) * (1.3 if (h in agirlik) == (t in ('kırmızı takım', 'bilanço öncesi derin hazırlık', 'değerleme/senaryo güncellemesi')) else 1) / (1 + 0.1 * i), h, t))
+    ol.sort(reverse=True); sec, gor = [], set()
+    for q, h, t in ol:
+        if h not in gor: sec.append((h, t, q)); gor.add(h)
+        if len(sec) == 2: break
+    print('\n== DERİNLEŞME MODU (10 §11; ilk tarama bitti) ==')
+    for h, t, q in sec: print(f"- {h}: {t} · puan {q:.1f} (yarış etkisini `yaris.py marjinal --beklenti` ile doğrula; seçimi değiştirirsen gerekçe yaz)")
+    print("Kayıt: plan.json durum.<T>.derin['<iş türü>'] = bugün")
 sk = plan.get('sektor_kuyrugu', [])
 yarim = [s for s in sk if 0 < plan['durum'].get(s, {}).get('oturum', 0) < 5]
 print('\n== Sektör: ' + (f'{yarim[0]} (yarım, sürer)' if yarim else (sk[0] if sk else 'bakım döngüsü (30 §5)')))
