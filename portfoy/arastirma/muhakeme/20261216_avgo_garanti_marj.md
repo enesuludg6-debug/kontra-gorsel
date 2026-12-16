@@ -4,8 +4,8 @@
 1. **Soru:** 03.03.2027 raporunda garanti maruziyeti ≤50 mr $ beklentisiyle uyumlu ve üçüncü bir garanti yok mu; FY27 YZ hedefi 125 mr $ duruyor mu?
 2. **Pozisyonlar:** A (bağlıyor): BofA kredi ekibi (Piyasa ağırlık), S&P ("kredi açısından olumsuz", not değişmedi), @RyanColeCap. B (sınırlı): CFO ("de minimis"), BofA hisse (Al), A- not.
 3. **Tür:** veri eksikliği (10-K yok) ve varsayım (rafın ikinci el değeri).
-4. **Stres (kendi hesap):** 50 mr $'ın %25'i kaybolursa 12,5 mr $ = FY26 serbest nakit akışının %28'i; %50'si 25 mr $ = %55'i. İki dosyadaki azami tavanların toplamı ~72 mr $; tamamı kaybolsa hisse başına ~14,6 $ (fiyatın %4,2'si).
-5. **Ayırt edici kanıt:** görülen A: maruziyet 1,5 → ~50 mr $, alacak 7,1 → 19,9 mr $ (+%179; gelir +%97), tek distribütör gelirin %50'si. Görülen B: net borç 28,6 mr $, FY27'de vade yok, FCF 45,3 mr $, kira temerrüdü bildirimi bulunamadı.
+4. **Stres (kendi hesap):** 50 mr $'ın %25'i kaybolursa 12,5 mr $ = FY26 serbest nakit akışının %28'i; %50'si 25 mr $ = %55'i. Kayıp kira süresine yayılır, tek yılda doğmaz. Dosyalardaki tavanlar 29 mr $ (10-Q) ve ~43 mr $ (8-K aktarımı); toplanabilir olup olmadıkları belirsiz (10-K bekleniyor).
+5. **Ayırt edici kanıt:** görülen A: maruziyet 1,5 → ~50 mr $, alacak 7,1 → 19,9 mr $ (+%179 yıllık; 4Ç çeyreklik geliri +%97 yıllık, FY26 tam yıl büyümesi daha düşük), tek distribütör gelirin %50'si. Görülen B: net borç 28,6 mr $, FY27'de vade yok, FCF 45,3 mr $, kira temerrüdü bildirimi bulunamadı.
 6. **Mekanizma:** model şirketi ödeyemez → kiralık raf değeri eşiğin (%72,5-85) altına iner → AVGO farkı öder (bilanço kaldırır) **ve aynı müşterinin siparişi kaybolur** (asıl zarar).
 7. **Hüküm:** bilançoyu yıkan bir risk değil (%90); ama "büyümeyi yalnız kendi nakdiyle finanse ediyor" cümlesi artık tam doğru değil. Risk gelir tarafında: müşteri ile kefil aynı zincirde.
 

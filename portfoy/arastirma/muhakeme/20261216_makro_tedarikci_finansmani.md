@@ -6,7 +6,7 @@
 3. **Anlaşmazlık türü:** aynı veri, farklı ufuk. Üç ay içinde para bulunuyor; parayı verenin kim olduğu 2027 2. yarısının riskini belirliyor.
 4. **Taban oran:** HY 3,85 (14.12, FRED), eşiğe 15 bp; son 5 günde +20 bp. 6 haftada 15 bp açılma sık görülür: dışarıdan bakış B ~%45.
 5. **Ayırt edici kanıtlar:**
-   - **ORCL 10-Q (birincil, 15.12 okuması):** 15,7 mr $'lık "Supplier Credit Agreement": teminatlı, sabit %5,50, her dilim 5 yıl, 29.03.2029'a kadar çekilebilir; **30.11.2026'da çekilen tutar sıfır.** Tedarikçi adı yazmıyor. Semafor (15.12) kaynaklarına göre Nvidia; Reuters bağımsız doğrulayamadı. Kredi ORCL tahvil faizinin (Kasım ihracı %7,00-8,65 kupon) belirgin altında: fark, satıcının verdiği gizli fiyat indirimi olarak okunabilir.
+   - **ORCL 10-Q (birincil, 15.12 okuması):** 15,7 mr $'lık "Supplier Credit Agreement": teminatlı, sabit %5,50, her dilim 5 yıl, 29.03.2029'a kadar çekilebilir; **30.11.2026'da çekilen tutar sıfır.** Tedarikçi adı yazmıyor. Semafor (15.12) kaynaklarına göre Nvidia; Reuters bağımsız doğrulayamadı. Aynı vadeye yakın teminatsız 2031 tahvilinin kuponu %7,45; teminat farkın bir kısmını açıklar, kalanı satıcının gizli fiyat indirimi olabilir.
    - 10-Q'da 134,9 mr $ borç (gerçeğe uygun değeri 105,5 mr $), henüz başlamamış 263 mr $ kira yükümlülüğü (özet okuma).
    - TeraWulf 5,25 mr $ 2031: fiyat konuşması kaynaklarda çelişiyor (~%10,25 Sigel, ~%11 Bloomberg aktarımı); sonuç bulunamadı.
    - NVDA 5y CDS 146 (Kasım tepesi) → 135,7 bp (08.12); yeni değer yok.
