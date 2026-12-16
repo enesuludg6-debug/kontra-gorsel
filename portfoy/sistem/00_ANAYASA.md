@@ -3,7 +3,13 @@
 Bu sayfa değişmeyen ilkelerdir. Diğer bütün dosyalar (10-90) bu ilkelerin uygulamasıdır; çelişki olursa bu sayfa kazanır. Eski kuralların (v1: 06, 08, 12, 13, gorevler.md) her birinin v2'de nereye gittiği `ESLEME.md`'de. Eski dosyalar `arsiv_v1/` klasöründe okunabilir, ama uygulanmaz.
 
 ## 1. Amaç (Enes 16.12 21:02: "tek amacımız bu")
-**Bizim portföyün getirisi, Enes'in gönderdiği rakip portföyler arasında İLK 2'de olsun.** Ölçü, program ve karar kuralları `75_YARIS.md`'de. Her karar bu amaca hizmet eder: araştırma, bu amaca giden kararı ilerletmeli. Sistem konuya göre değil, **karara göre** çalışır: her araştırma açık bir kararı, ya da o karara bağlı bir soruyu ilerletmelidir (10 §3 bilginin değeri).
+**Bizim portföyün getirisi, Enes'in gönderdiği rakip portföyler arasında İLK 2'de olsun.** Ölçü, program ve karar kuralları `75_YARIS.md`'de.
+
+**İş (Enes 16.12 22:28: "hisse analizini kaldırıyorum; tek amacımız makroyu çok iyi analiz etmek, sektörleri çok iyi analiz etmek ve havuzdaki sektörlerden hangilerinin makro görüşümüze en çok uyduğunu analiz etmek"):**
+1. **Makro** (20): her gün sıkı; senaryolar ve senaryo matrisi (`veri/senaryo_matrisi.csv`) güncel tutulur.
+2. **Sektörler** (30): havuzun 13 sektörü, 5 oturum + bakım; günde 2 sektör oturumu.
+3. **Makro uyumu** (30 §6): `kod/faktor.py` her sektöre ve her havuz hissesine 0-10 makro uyum puanı verir; ağırlık kararı buna dayanır (70 §11).
+4. **Hisse analizi YOK:** hisse oturumu, hisse defteri, hisse tez kartı ve hisse tez olasılığı güncellemesi yapılmaz (40 askıda). Hisse rakamları (bilanço, müşteri, marj) yalnız sektör defterine girdi olarak okunur. Sistem konuya göre değil, **karara göre** çalışır: her araştırma açık bir kararı, ya da o karara bağlı bir soruyu ilerletmelidir (10 §3 bilginin değeri).
 
 ## 2. Sabit hedef ve sınırlar
 1. **Kaldırılan hedefler (Enes 16.12):** asimetri, portföy betası ≥2 ve "göreceli güç seçimin ana ölçütü" artık hedef değildir. Göreceli güç hisse seçiminde önemli bir ayrıntı olarak kalır (40 §8, 75 §3-5). Beta ve ayı kaybı bilgi olarak yazılmaya devam eder (75 §3-6 dürüstlük).

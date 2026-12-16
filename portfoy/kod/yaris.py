@@ -6,7 +6,7 @@ Kullanım:
         # --aday: {"AMZN":15,...,"NAKIT":10} biçiminde bizim için alternatif ağırlık; ikisi yan yana yazılır
   python3 kod/yaris.py marjinal [--gun 63]
   --drift0: geçmiş yılın ortalama getirisini sıfırlar (yalnız oynaklık/korelasyon).
-  --beklenti: ANA OKUMA. Yön = bizim tez kartlarımızın beklenen getirisi (p x baz + (1-p) x ayı), araştırılmamış hisse 0; oynaklık/korelasyon geçmişten.
+  --beklenti: ANA OKUMA. Yön = bizim makro görüşümüz (veri/makro_uyum_hisse.csv beklenen 12 ay; havuz dışı hisse 0); oynaklık/korelasyon geçmişten.
   Karar için üçü birlikte okunur (geçmiş, sıfır, beklenti); öneri --beklenti'ye dayanır, diğer ikisi ters sınamadır.         # havuzdaki her hisseye nakitten +5 puan verince ilk-2 olasılığı ne olur
 Fiyat: Yahoo chart v8 (90 §3-b), yerel para → USD (kur). veri/rakip_fiyat.csv önbellek (günde bir çekilir).
 Sınırlar (raporda yazılır): rakipler ekran görüntüsü anındaki ağırlıkla al-tut sayılır; yeni görüntü gelince güncellenir.
@@ -100,18 +100,11 @@ for j in range(len(cols)):  # ileri doldur
 R = M[1:] / M[:-1] - 1; R = np.nan_to_num(R)
 if "--drift0" in a or "--beklenti" in a: R = R - R.mean(axis=0)  # geçmiş yılın yönünü (momentum) çıkar
 BEK = {}
-if "--beklenti" in a:  # bizim tez kartlarımız: beklenen 12 ay = p x baz + (1-p) x ayı (begeni.py ile aynı bant); araştırılmamış hisse 0
-    import contextlib, io, importlib.util
-    _av = sys.argv; sys.argv = [_av[0]]
-    with contextlib.redirect_stdout(io.StringIO()):
-        sp = importlib.util.spec_from_file_location("b", os.path.join(K, "kod/gunluk_bant.py")); b = importlib.util.module_from_spec(sp); sp.loader.exec_module(b)
-    sys.argv = _av
-    tz = {r["tez"]: int(r["olasilik"]) for r in csv.DictReader(open(os.path.join(K, "veri/tezler.csv"), encoding="utf-8")) if r["katman"] == "hisse"}
-    for h, pr in tz.items():
-        if h in b.BANT and h in b.son and h in cols:
-            x = b.son[h][1]; pa, uc = b.BANT[h]; bz = pa * 1.075 / x - 1; ay = uc * 1.075 / x - 1
-            e = pr / 100 * bz + (1 - pr / 100) * ay; BEK[h] = e; R[:, cols.index(h)] += (1 + e) ** (1 / 252) - 1
-    print("Beklenti (12 ay, tez kartlarından): " + " · ".join(f"{h} {v*100:+.0f}%" for h, v in sorted(BEK.items(), key=lambda z: -z[1])))
+if "--beklenti" in a:  # 16.12 22:28'den beri: bizim MAKRO görüşümüz (faktor.py: senaryo matrisi x ölçülmüş duyarlılık); 75 §3-2
+    for r in csv.DictReader(open(os.path.join(K, "veri/makro_uyum_hisse.csv"))):
+        h = r["hisse"]
+        if h in cols: e = float(r["beklenen_12ay"]); BEK[h] = e; R[:, cols.index(h)] += (1 + e) ** (1 / 252) - 1
+    print("Beklenti (12 ay, makro görüşümüzden; faktor.py): " + " · ".join(f"{h} {v*100:+.0f}%" for h, v in sorted(BEK.items(), key=lambda z: -z[1])))
 idx = rng.integers(0, len(R), size=(N, H)); kum = np.prod(1 + R[idx], axis=1) - 1  # N x hisse
 ci = {t: j for j, t in enumerate(cols)}
 def sim(w): return sum(v * kum[:, ci[t]] for t, v in w.items() if t in ci)

@@ -49,7 +49,7 @@ try:
     _kalan = any(_p['durum'].get(h, {}).get('oturum', 0) < 3 for h in _p['hisse_kuyrugu'])
     _f = os.path.join(KOK, 'veri', 'hisse_son.txt'); _s = open(_f).read().strip() if os.path.exists(_f) else ''
     if _kalan and simdi.hour >= 18 and simdi.date() >= dt.date(2026, 12, 17) and _s != simdi.strftime('%Y-%m-%d'):
-        print(f"HİSSE HATTI EKSİK (son {_s or 'yok'}): 'Portföy: hisse hattı' görevini çalıştır"); eksik = True
+        print(f"HİSSE HATTI EKSİK (son {_s or 'yok'}): 'Portföy: sektör hattı' görevini çalıştır (16.12'den beri eski hisse hattı)"); eksik = True
 except Exception as e: print('hisse hattı kontrolü atlandı:', e)
 # 2) Yarım kalan işler (sohbet ya da görev ortasında kesilen)
 for r in oku():

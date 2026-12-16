@@ -1,7 +1,7 @@
 # 30 · Sektör modülü
 
 ## 1. Kapsam ve seçim (iki aşama; Enes 13-14.12)
-- **Kapsam:** yalnız havuzdaki hisselerin sektörleri (00 §2-3). Havuz gelene kadar 7 portföy sektörü: optik, bağlantı çipleri, elektrik/soğutma, AI hesaplama, sunucu, büyük platformlar, uzay. Havuz dışı sektörlere derin oturum açılmaz.
+- **Kapsam (Enes 16.12 22:28):** havuzun 13 sektörü (`veri/sectors.json`). Havuz dışı sektörlere derin oturum açılmaz. Sektör çalışması artık ana iştir (00 §1): günde 2 sektör oturumu (sabah motoru 1, sektör hattı 1; 10 §2, §9).
 - **Aşama A, makro uyum filtresi:** her kapsam sektörüne 0-10 uyum puanı verilir. Ölçütler: faiz duyarlılığı, capex döngüsüne bağımlılık, finansman ihtiyacı, makro rejimde fiyatlama gücü. Puanı ≥5 olan sektör uyumludur. Puanın girdileri kaynaklı tabloda tutulur (`veri/sektor_puan_girdi.csv`).
 - **Aşama B, uyumlular arasında en iyisi:** sıralama kalite puanıyla yapılır (/30, 02 §7B.4 yöntemi). Kalite girdileri:
   - talep görünürlüğü
@@ -61,7 +61,16 @@ Bütün kapsam sektörleri olgunlaşınca ve havuza yeni sektör gelmediğinde, 
 4. **Mekanizma kontrolü:** geçmiş duyarlılık geleceği göstermeyebilir; yeni sektörlerde veri kısa olabilir. Hesaplanan puan ile mekanizma muhakemesi 3 puandan fazla ayrışırsa muhakeme kartı açılır. Kartın hükmü puana yazılır ve gerekçesi görünür.
 5. **Senaryo çeşitliliği:** ağırlık önerilen sektörlerin hepsi aynı değişkene bağlı olamaz. En az biri ayı senaryosunda sektör ortalamasından iyi davranmalıdır. Sağlanamıyorsa mesajda açıkça "tek bahis" uyarısı yazılır.
 
-## 7. Sektör içinde en iyi hisseyi seçme hunisi (yalnız havuz hisseleri)
+## 6-b. Makro uyum programı (Enes 16.12 22:28)
+- `python3 portfoy/kod/faktor.py --yaz`: her gün sektör hattında, senaryo olasılığı ya da `senaryo_matrisi.csv` değişince aynı gün. Çıktılar `veri/makro_uyum_sektor.csv`, `veri/makro_uyum_hisse.csv`, `veri/sektor_duyarlilik.csv`.
+- **Senaryo matrisi** (12 ay; SPY, yarı iletken fazlası, 10y, HY, dolar, petrol) makro modülün işidir: senaryo tanımı değişince değişkenler de güncellenir, gerekçesi makro defterine yazılır.
+- **Okuma:** ölçülmüş puan yalnız makro bileşendir (şirkete özgü getiri yok). R² <0,25 olan sektör/hissede puan zayıf kanıttır ve öyle yazılır. Ölçülmüş ile mekanizma puanı (stageA_scores) >3 ayrışırsa sektör oturumunda muhakeme kartı (§6-4).
+- Mekanizma puanı olmayan sektörün (16.12: savunma, yazılım/siber, uzay, neocloud, yarı iletken ekipman, sağlıkta AI, bellek) ilk sektör oturumunun 5. gününde mekanizma puanı yazılır.
+
+## 7. Sektör içinde hisse ayrımı (hisse analizi YOK (Enes 16.12 22:28))
+Sektör oturumunun finansal kıyas tablosu (§2-4) sektördeki her havuz hissesi için satır içerir: büyüme, marj, nakit, borç, değerleme, kazanç kalitesi bayrakları (`kalite.py` + `sec_tablo.py`), satın alma hariç büyüme, makro uyum puanı (`faktor.py`). Aşağıdaki huni bu tabloya uygulanır; ayrı hisse oturumu açılmaz.
+
+## 7-eski. Sektör içinde en iyi hisseyi seçme hunisi (yalnız havuz hisseleri)
 1. **Sert eleme:**
    - pist ≥18 ay ya da kendi nakdiyle büyüme (40 §5)
    - kazanç kalitesinde kırmızı bayrak yok (40 §4-1)

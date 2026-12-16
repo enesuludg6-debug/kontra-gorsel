@@ -1,5 +1,7 @@
 # 40 · Hisse modülü
 
+> **ASKIDA (Enes 16.12 22:28):** hisse analizi kaldırıldı. Bu dosyadaki oturumlar, defterler, tez kartları ve tez olasılığı güncellemeleri yapılmaz. Yürürlükte kalan yalnız: §4 kazanç kalitesi ölçüleri ve §7 satın alma hariç büyüme, sektör oturumunun finansal kıyas tablosunda (30 §2-4) hisse başına satır olarak. Mevcut defterler arşivdir; okunabilir, güncellenmez.
+
 > UNUSUAL WHALES YOK KURALI (Enes 16.12): UW araçları yoksa/hata veriyorsa ya da invest/uw_kapali.txt 'evet' ise invest/UW_YOK.md bu dosyadaki her UW maddesinden önceliklidir; görev durmaz, UW eksik uyarısı yazılmaz.
 
 

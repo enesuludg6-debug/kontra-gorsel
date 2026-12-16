@@ -63,12 +63,15 @@ aday = [h for h in kuyruk if K(h).get('oturum', 0) < 3 and K(h).get('oturum_tari
 zor = lambda h: h in zorunlu or str(K(h).get('tez_sagligi', '')).startswith(('sarsıldı', 'bozuldu'))
 aday.sort(key=lambda h: (not zor(h), h not in agirlik, K(h).get('oturum', 0) == 0, -puan.get(h, 0), kuyruk.index(h)))
 kalan = sum(3 - min(K(h).get('oturum', 0), 3) for h in kuyruk)
-print('\n== HİSSE SEÇİMİ (bu oturumda bu 2 hisse) ==')
+if plan.get('hisse_analizi') is False:
+    print('\n== HİSSE ANALİZİ KALDIRILDI (Enes 16.12 22:28): hisse oturumu yok; yerine sektör oturumu (10 §9-10) ==')
+    aday = []; zorunlu = []
+else: print('\n== HİSSE SEÇİMİ (bu oturumda bu 2 hisse) ==')
 for h in zorunlu:
     if h not in aday: print(f'- {h}: ZORUNLU bilanço hazırlığı (50 §1; seçimden birinin yerine)')
 for h in aday[:2]: print(f"- {h}: oturum {K(h).get('oturum', 0) + 1}/3" + (' · ZORUNLU' if zor(h) else '') + f" · puan {puan.get(h, 0):.2f} · tez {tez.get(h, '-')}")
-print(f"sıradaki: {', '.join(aday[2:8]) or 'yok'} | kalan {kalan} oturum, günde 4 ile {-(-kalan // 4)} gün")
-if not aday:  # 10 §11 derinleşme modu (Enes 16.12: tarama bitince hisse oturumları boş geçmez)
+if plan.get('hisse_analizi') is not False: print(f"sıradaki: {', '.join(aday[2:8]) or 'yok'} | kalan {kalan} oturum, günde 4 ile {-(-kalan // 4)} gün")
+if not aday and plan.get('hisse_analizi') is not False:  # 10 §11 (eski) derinleşme modu (Enes 16.12: tarama bitince hisse oturumları boş geçmez)
     son_is = {h: K(h).get('derin', {}) for h in kuyruk}  # durum.<T>.derin = {"<iş türü>": "YYYY-AA-GG"}
     def taze(h, t):
         d = son_is[h].get(t); return d and (bug - datetime.date.fromisoformat(d)).days < 7

@@ -31,7 +31,11 @@
   "Büyük platformlar",
   "Uzay",
   "Savunma ve kamu güvenliği",
-  "Yarı iletken ekipman ve paketleme"
+  "Yarı iletken ekipman ve paketleme",
+  "Yazılım ve siber güvenlik",
+  "Bellek ve depolama",
+  "Neocloud",
+  "Sağlıkta AI"
  ],
  "hisse_kuyrugu": [
   "AVGO",
@@ -265,5 +269,6 @@
  "secim_17_12": "Seçimi artık kod/gunun_isi.py 'HİSSE SEÇİMİ' yapar (sabah 2 + hisse hattı 2).",
  "secim_16_12": "AMZN 3,35 ve AVGO 3,32 en yüksek puan; sektör yarım (4/5). Soru odaklı ek: bellek döngüsü, VRT emtialaşma, ORCL cevapsız sorular.",
  "kuyruk_notu": "16.12 Enes: havuz 36 hisse. Makro uyum filtresiyle dışarıda bırakılan 11 hisse kuyruğa eklendi; toplam 34 kullanılabilir (10 portföy + 24 aday). HPSA ve DATA kullanılamıyor.",
- "hiz": "Enes 16.12: 34 hissenin hepsi 3 oturum, derinlik aynı, günde 4 hisse oturumu."
+ "hiz": "Enes 16.12: 34 hissenin hepsi 3 oturum, derinlik aynı, günde 4 hisse oturumu.",
+ "hisse_analizi": false
 }

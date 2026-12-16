@@ -15,11 +15,11 @@
 
 ## 3. Karar kuralları (70 ile birlikte)
 1. Her ağırlık önerisi `yaris.py olasilik --beklenti --aday` ile ilk-2 olasılığını ölçer. **İlk-2 olasılığını düşüren öneri yapılmaz**; artış ≥3 puan değilse "fark küçük" diye yazılır.
-2. Beklenen getiri yalnız bizim tez kartlarımızdan gelir (p × baz + (1−p) × ayı; araştırılmamış hisse 0). Geçmiş yılın momentumu ve sıfır yön yalnız ters sınamadır; üçü ters yönü gösteriyorsa öneri güveni düşürülür.
+2. Beklenen getiri (16.12 22:28'den beri) bizim MAKRO görüşümüzden gelir: `veri/makro_uyum_hisse.csv` beklenen 12 ay (senaryo matrisi × ölçülmüş duyarlılık; `faktor.py`). Hisse tez kartları dondurulduğu için kullanılmaz. Geçmiş yılın momentumu ve sıfır yön yalnız ters sınamadır; üçü ters yönü gösteriyorsa öneri güveni düşürülür.
 3. **Rakip farkı (aktif pay):** rakiplerle aynı hisseyi tutmak sırayı değiştirmez; sıra, rakiplerden FARKLI tuttuğumuz ve haklı çıktığımız yerden gelir. Öneri kartında "bu öneri hangi rakibe karşı neyi değiştiriyor" satırı zorunlu.
 4. **Nakit:** rakiplerin nakdi ~%0. Bizim nakit payı ilk-2 olasılığına etkisiyle her mesajda yazılır; nakdi kullanma kararı Enes'indir (00 §2-4), Claude yalnız ölçer ve "ben olsam" der.
 5. Göreceli güç (40 §8) artık hedef değil, **önemli bir ayrıntı**: puan kartında normal ağırlık (1 kat), iki benzer aday arasında belirleyici, fiyatın temel hikâyeyi doğrulayıp doğrulamadığını gösteren ayrı satır.
-6. **Dürüstlük:** sıralama hedefi yoğunlaşmayı ve riski artırmaya iter. Her öneride ilk-2 olasılığının yanında son sıraya düşme olasılığı ve ayı senaryosu kaybı da yazılır. Tek hisse %18 ve sektör %25 tavanları risk sınırı olarak durur (Enes ayrıca kaldırmadıkça).
+6. **Dürüstlük:** sıralama hedefi yoğunlaşmayı ve riski artırmaya iter. Her öneride ilk-2 olasılığının yanında son sıraya düşme olasılığı ve ayı senaryosu kaybı da yazılır. Tavanlar kaldırıldı (Enes 16.12 22:22); bu yüzden yoğunlaşma payı (en büyük hisse ve sektör) her öneride yazılır.
 
 ## 4. Mesaja yansıma
 10 §7 özetinin en başına iki satır: **Yarış:** sıra (baz tarihten bu yana) ve ilk-2 olasılığı (--beklenti; değişim neden). Pazartesi mesajında ayrıca marjinal tablo (en çok 5 hisse).

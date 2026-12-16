@@ -101,7 +101,8 @@ Her iki durumda da karşıt görüşün en güçlü hali yazılır.
   - Olasılık katsayısı: (olasılık − 50) / 30, 0 ile 1 arasında sınırlı.
   - Kanıt sağlamlığı: zayıf 0,5 · orta 0,8 · güçlü 1,0.
   - Aşağı yön: ayı kaybı %50'yi geçerse 0,7.
-- Tek hisse tavanı %18, sektör tavanı %25 (risk sınırı; Enes kaldırmadıkça). Beta şartı kaldırıldı (Enes 16.12); ağırlık ilk-2 olasılığıyla sınanır (75 §3).
+- Tek hisse ve sektör tavanı YOK (Enes 16.12 22:22: "kalksın"). Beta şartı kaldırıldı. Ağırlık ilk-2 olasılığıyla sınanır (75 §3); yoğunlaşma ve ayı kaybı bilgi olarak yazılır (75 §3-6).
+- **Hisse analizi kalktığı için (Enes 16.12 22:28) ağırlık yolu:** sektör ağırlığı = sektörün makro uyum puanı (30 §6; ölçülmüş + mekanizma) ve sektör defterinin hükmü; sektör içinde hisse ağırlığı = hissenin makro uyum puanı (`faktor.py`) ve sektör oturumunun finansal kıyas tablosundaki kalite bayrakları (30 §2-4). Yukarıdaki olasılık katsayılı formül hisse tez olasılığı güncellenmediği için kullanılmaz.
 - Formül öneri içindir. Son karar Enes'indir. Enes'in bilinçli tercihleri (K-002) ayrı kartta izlenir.
 
 ## 2-ek. Olasılık bandı kuralları (Enes 14.12 tartışması; §2'ye eklenir)

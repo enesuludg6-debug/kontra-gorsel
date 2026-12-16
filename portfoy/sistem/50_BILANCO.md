@@ -1,5 +1,7 @@
 # 50 · Bilanço modülü: hazırlık, gün, sonrası, rakipler, sorular
 
+> **(Enes 16.12 22:28):** hisse analizi kaldırıldı. Havuz ve rakip bilançoları SEKTÖR girdisidir: rakamlar ve rehber sektör defterine (talep, marj, sipariş, müşteri yoğunlaşması) işlenir; hisse tez kartı ve hisse olasılığı yazılmaz. Bilanço hazırlığı (§1) sektör sorusu olarak yapılır.
+
 Kayıtlar:
 - `veri/bilanco_takvimi.csv`: havuz ve rakipler; tahmini tarihler teyit edilince güncellenir.
 - `veri/bilanco_sorulari.csv`
