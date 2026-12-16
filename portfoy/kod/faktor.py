@@ -185,21 +185,37 @@ for s, b, r2, sen, e, sk, n in sorted(SS, key=lambda z: -SMU[z[0]]):
     print(f"  {s:36s} uyum {SMU[s]:4.1f} (ölçülmüş {o:.1f}, mekanizma {m if m is None else round(m,1)}{' KART' if m is not None and abs(o-m)>3 else ''}) · görüş {g[0]:.1f} ({g[1]}) · 12 ay {e*100:+.1f}% · ayı {sen['ayi']*100:+.0f}% · R² {r2:.2f}")
 # ---------- E1-E6 Enes güveni (portföy ağırlıklarından; 70 §13) ----------
 from datetime import date as _d
-RP = json.load(open(V("rakip_portfoyler.json"))); EG_ham, ES = {}, 0.0
+RP = json.load(open(V("rakip_portfoyler.json")))
+# B16-B20 (Enes 17.12 01:00): birden çok rakipte olmak avantaj sağlar ama azalan getiriyle ve tavanlı; yanlış güveni önleyen korumalar
+ESIK = 2.0  # B17: portföyün %2'sinin altındaki pozisyon "tutuyor" sayılmaz
+PF = {}
 for pk, pv in RP["portfoyler"].items():
-    if pk == "BIZ": continue  # E2 (Enes 17.12 00:46): kendi portföyü katılmaz, yalnız rakip portföyler
+    if pk == "BIZ": continue  # E2: kendi portföyü katılmaz
     an = pv["anliklar"][-1]; w_ = {t: float(v) for t, v in an["agirlik"].items() if t != "NAKIT"}
     if not w_: continue
-    mx = max(w_.values()); yas = (_d.today() - _d.fromisoformat(an["tarih"])).days
-    agr = (2.0 if pk == "BIZ" else 1.0) * (0.5 if yas > 30 else 1.0)  # E2 Enes'in kendi portföyü 2 kat; E3 30 günden eski görüntü yarım
-    ES += agr
-    for t, v in w_.items():
-        t2 = {"000660": "SKHYNIX", "MUR1": "MURATA", "TPRO": "TECHNOPROBE", "8996": "KAORI", "4979": "LUXNET"}.get(t, t)
-        EG_ham[t2] = EG_ham.get(t2, 0) + agr * v / mx  # E1 portföy içindeki en büyük pozisyon = tam güven
-EG0 = {t: 10 * v / ES for t, v in EG_ham.items()}
-# B2 (Enes 17.12 00:48): bileşenler aynı ölçeğe getirilir. Rakip güveni havuz içinde yüzdelik sıraya çevrilir (0-10); hiçbir rakipte olmayan 0 kalır.
-_hv = sorted(v for t, v in EG0.items() if t in ETK and ETK[t] == "havuz" and v > 0)
-EG = {t: (10 * (sum(1 for x in _hv if x <= v) / len(_hv)) if v > 0 and _hv else 0.0) for t, v in EG0.items()}
+    top_ = sum(w_.values()); w_ = {{"000660": "SKHYNIX", "MUR1": "MURATA", "TPRO": "TECHNOPROBE", "8996": "KAORI", "4979": "LUXNET"}.get(t, t): 100 * v / top_ for t, v in w_.items()}
+    yas = (_d.today() - _d.fromisoformat(an["tarih"])).days
+    guv_ = (0.5 if yas > 30 else 1.0) * (0.75 if "piksel" in an.get("kaynak", "") or "tahmin" in an.get("kaynak", "") else 1.0)  # E3 eski görüntü yarım; B19 tahmini ağırlık (ısı haritası) 0,75
+    PF[pk] = {"w": w_, "mx": max(w_.values()), "g": guv_, "tut": {t for t, v in w_.items() if v >= ESIK}}
+def jac(a_, b_): return len(PF[a_]["tut"] & PF[b_]["tut"]) / max(len(PF[a_]["tut"] | PF[b_]["tut"]), 1)
+EGD = {}  # hisse -> (derinlik, etkin rakip sayısı, ham sayı, tutanlar)
+for t in set().union(*[set(v["w"]) for v in PF.values()]) if PF else []:
+    tut = [pk for pk, v in PF.items() if t in v["tut"]]
+    if not tut: continue
+    der = sum(PF[pk]["g"] * PF[pk]["w"][t] / PF[pk]["mx"] for pk in tut) / sum(PF[pk]["g"] for pk in tut)  # B16 derinlik: tutanların ortalama inancı (küçük pozisyon çoğalınca güven şişmez)
+    ne = sum(PF[pk]["g"] for pk in tut)
+    if len(tut) >= 2:  # B18 benzer portföyler bağımsız sayılmaz: ortalama örtüşmenin yarısı kadar indirim
+        cif = [jac(a_, b_) for i_, a_ in enumerate(tut) for b_ in tut[i_ + 1:]]; ne *= 1 - 0.5 * float(np.mean(cif))
+    EGD[t] = (der, ne, len(tut), tut)
+def carpan(ne):  # B16 genişlik çarpanı: 1 rakip 0,70 · 2 ≈0,87 · 3 ≈0,96 · 4 = 1,00 (en çok +%43, azalan getiri, tavanlı)
+    if ne <= 1: return 0.7 * ne
+    return min(0.7 + 0.3 * (1 - 0.5 ** (ne - 1)) / 0.875, 1.0)
+EG_tam = {t: d[0] * carpan(d[1]) for t, d in EGD.items()}
+EG_tek = {t: d[0] * 0.7 * min(PF and max(PF[pk]["g"] for pk in d[3]), 1) for t, d in EGD.items()}  # genişlik avantajı kaldırılmış hâli (B20 korumalarında kullanılır)
+_hv = sorted(v for t, v in EG_tam.items() if ETK.get(t) == "havuz" and v > 0)
+def _yuz(v): return (10 * sum(1 for x in _hv if x <= v) / len(_hv)) if v > 0 and _hv else 0.0  # B2 yüzdelik ölçek
+EG = {t: _yuz(v) for t, v in EG_tam.items()}; EG1 = {t: _yuz(v) for t, v in EG_tek.items()}
+ES = len(PF)
 # ---------- B10-B11 hisse göreceli gücü (Enes 17.12 00:54: "göreceli güçlerine de genel olarak bakılsın") ----------
 def rs_ham(h):
     if not P.get(h): return None
@@ -234,17 +250,24 @@ for h, x, n, notlar in SAT:
     top = 5 + {"yüksek": 1.0, "orta": 0.7, "düşük": 0.4}[x["guv"]] * (top - 5)  # U21 güven ayarı: güvenmediğimiz puan nötre (5) çekilir
     harman = top
     eg, rs = EG.get(h, 0.0), RS.get(h, 5.0)
+    d_ = EGD.get(h)
+    if d_: notlar = notlar + [f"{d_[2]} rakipte ({'/'.join(d_[3])} · etkin {d_[1]:.1f} · derinlik {d_[0]:.2f})"]
+    kalabalik = bool(d_ and d_[2] >= 3 and harman < 5)
+    if d_ and d_[2] == 1 and eg > 7.0:  # B21 tek rakibin inancı tek başına "yüksek güven" sayılmaz: tavan 7
+        notlar = notlar + [f"tek rakipte: güven {eg:.1f} → 7,0 tavan"]; eg = 7.0
+    if d_ and d_[2] >= 2 and (rs <= 3 or kalabalik):  # B20 genişlik avantajı fiyat ya da makro doğrulamıyorsa geri alınır
+        eg = EG1.get(h, eg); notlar = notlar + ["genişlik avantajı geri alındı: " + ("KALABALIK İŞLEM (≥3 rakip, harman <5)" if kalabalik else f"fiyat doğrulamıyor (güç {rs:.1f})")]
     # B10 (Enes 17.12 00:54): güven puanı en önemli gösterge → 0,35 rakip güveni + 0,45 makro-sektör harmanı + 0,20 hisse göreceli gücü
     top = 0.45 * harman + 0.35 * eg + 0.20 * rs
     # B11 ortak güç bonusu: güven de göreceli güç de yüksekse ek puan (en çok +1,0); güven yüksek ama güç çok zayıfsa bonus yok ve uyarı
-    bon = 0.04 * max(eg - 5, 0) * max(rs - 5, 0)
+    bon = 0.0 if kalabalik else 0.04 * max(eg - 5, 0) * max(rs - 5, 0)
     if eg >= 7 and rs >= 7: notlar = notlar + [f"GÜVEN+GÜÇ: rakip güveni {eg:.1f}, göreceli güç {rs:.1f} → bonus +{bon:.2f}"]
     if eg >= 7 and rs <= 3: notlar = notlar + [f"güven yüksek ama göreceli güç zayıf ({rs:.1f}): rakipler tutuyor, fiyat doğrulamıyor"]
     if eg == 0 and rs <= 3: bon -= 0.5; notlar = notlar + ["kimse tutmuyor ve göreceli güç zayıf: −0,5"]
     top = min(top + bon, 10)
     if False: top = 0.8 * top + 0.2 * EG.get(h, 0.0)  # eski B1: 0,4 hisse makro + 0,4 sektör performansı + 0,2 rakip güveni (B2 ölçekli); E1-E6 (Enes 17.12): gönderdiği portföylerdeki ağırlıklar = Enes'in güven seviyesi
     if sec in SMU and abs(hm - SMU[sec]) > 3: notlar = notlar + [f"sektörüyle çelişki (hisse {hm:.1f} / sektör {SMU[sec]:.1f}) → sektör oturumunda kart"]
-    SON.append((top, h, x, n, notlar, (hm, smu, sg, EG.get(h, 0.0)), (round(harman, 2), round(rs, 2), round(bon, 2))))
+    SON.append((top, h, x, n, notlar, (hm, smu, sg, eg), (round(harman, 2), round(rs, 2), round(bon, 2))))
 print("\nHİSSE PUANI (0-10; B10) = 0,35 rakip güveni + 0,45 makro-sektör harmanı + 0,20 göreceli güç + ortak güç bonusu (B11)")
 for top, h, x, n, notlar, parca, ek in sorted(SON, key=lambda z: -(z[0] if z[0] is not None else -9)):
     if top is None: print(f"  {h:11s} [{ETK.get(h,'')}] veri yok/yetersiz ({n} hafta)"); continue

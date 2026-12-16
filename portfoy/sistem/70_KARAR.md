@@ -167,3 +167,15 @@ Amaç zinciri: makro → sektör performansı → günün hisse listesi → beta
 - **B13 Genel göreceli güç:** her gün havuzun yüzde kaçının 40 haftalık ortalamanın üstünde olduğu, en güçlü 4 ve en zayıf 3 sektör (13 hafta) mesajda verilir. Bu oran %30'un altındaysa piyasa geniş değil sayılır ve düşük beta basamakları öne alınır.
 - **B14 Güvenin yönü:** bir rakip aynı hissenin ağırlığını bir sonraki görüntüde artırdıysa "güven artıyor", azalttıysa "güven azalıyor" notu; ikinci görüntü geldikçe hesaplanır (kod: yaris.py zinciri).
 - **B15 Bileşen karnesi:** B3 aylık karnesi yeni dört bileşenle (güven, harman, göreceli güç, bonus) yapılır. Güven bileşeni iki ay üst üste sonraki getiriyi tahmin edemezse 0,35 → 0,30 önerilir (Enes onayıyla).
+
+## 17. Birden çok rakipte olmak: avantaj ama yanlış güven yok (Enes 17.12 01:00: "hissenin 2'sinde veya hepsinde olması avantaj sağlasın ama yanlış güven vermesin, gereğinden fazla almasın")
+- **B16 Derinlik × genişlik:**
+  - Rakip güveni = derinlik × genişlik çarpanı.
+  - Derinlik, hisseyi tutan rakiplerdeki ortalama inançtır (pozisyon ÷ o portföyün en büyük pozisyonu). Toplam değil ortalama alınır, böylece birçok portföydeki küçük pozisyonlar güveni şişirmez.
+  - Genişlik çarpanı azalan getirili ve tavanlı: 1 rakip 0,70 · 2 rakip ≈0,87 · 3 rakip ≈0,96 · 4 rakip 1,00. Bütün rakiplerde olmak, tek rakipte olmaya göre en çok %43 avantaj sağlar.
+- **B17 Eşik:** bir portföyün %2'sinin altındaki pozisyon "tutuyor" sayılmaz.
+- **B18 Bağımsızlık:** birbirine çok benzeyen portföyler iki ayrı onay sayılmaz. Tutan rakiplerin hisse listeleri ne kadar örtüşüyorsa (ortalama Jaccard), etkin rakip sayısı örtüşmenin yarısı kadar düşürülür.
+- **B19 Kaynak güvenilirliği:** ısı haritası ya da tahmini ağırlık 0,75; 30 günden eski görüntü 0,5 sayılır (etkin sayıya da bu oranla girer).
+- **B20 Doğrulanmayan genişlik geri alınır:** ≥2 rakipte olup göreceli gücü ≤3 olan hisse ya da ≥3 rakipte olup makro-sektör harmanı <5 olan hisse ("KALABALIK İŞLEM") genişlik avantajını kaybeder ve tek rakip gibi sayılır. Kalabalık işlemde ortak güç bonusu (B12) da sıfırlanır. Bugün RKLB bu durumda.
+- **B21 Tek rakip tavanı:** yalnız bir rakipte olan hissenin güven puanı en çok 7. Tek bir yatırımcının inancı tek başına "yüksek güven" sayılmaz. Bugün PLTR bu durumda (9,7 → 7).
+- **B22 Rapor:** her hissede kaç rakipte olduğu, hangileri, etkin sayı ve derinlik yazılır; tavan ya da geri alma uygulandıysa nedeni de belirtilir.
