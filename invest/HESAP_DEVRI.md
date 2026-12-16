@@ -1,3 +1,5 @@
+# >>> 16.12.2026: GÜNCEL DEVİR NOTU invest/DEVIR_GUNCEL.md. Yalnız onu uygula; aşağısı tarihçe. <<<
+
 # >>> 30.11.2026 GÜNCEL — SONRAKİ HESAP DEVRİ (E -> F) <<<
 Eski devir notları aşağıda yalnız tarihçe; içlerindeki eski kurallar (Anthropic yasağı, 20 dk aralık, 20-40 tweet) GEÇERSİZ. Güncel adımlar: invest/BASLA.md ikinci mesaj + YONETICI §5 '30.11 GÜNCEL YOL' (devir.py). Güncel tercihler TERCIHLER.md '30.11 ENES TERCİHLERİ', kurallar KURAL_DIZINI.md (en yeni satırlar geçerli).
 
