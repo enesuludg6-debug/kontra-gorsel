@@ -8,3 +8,4 @@ tarih,kart,katman,hata_turu,aciklama,etki,duzeltme
 2026-12-16,09 #22,hisse,konumlanmayı hafife alma,"ORCL bilanço tepkisi aşağı (%55) beklendi; 11.12 → 15.12 +%11,5","tez etkisi yok; Brier 0,303",karamsar konumlanma + beklenti aşımı serisi varken yön tahmini %50 sayılır
 2026-12-16,ORCL satıcı kredisi notu (15.12),makro,çekilmemiş hat kullanılmış gibi yazıldı,"15,7 mr $ hat 30.11 itibarıyla çekilmemiş (10-Q)",olasılığa etki 0,hat ile çekilen tutar ayrı yazılır
 2026-12-16,20261216_sektor_vrt_emtialasma,sektör,yanlış etiket,VRT %38;1 brüt marj GAAP iken 'düzeltilmiş' yazıldı (sabah mesajı dahil),olasılığa etki 0,tweet planı hazırlanırken 10-Q ile düzeltildi
+2026-12-16,CIEN oturum 1,süreç,asgari altı ajan dönüşü,"Kısa talimatla ajan 9/20 kaynak, 3/8 X ile döndü; kredi verimi bölümü asgarilerin önüne geçti",ana oturum yakaladı; kabul edilmedi,"ajan_istem.py: pazarlıksız asgari kapısı + SAYIM satırı; SAYIM tutmazsa ajan geri gönderilir"

@@ -28,6 +28,12 @@ pl = json.load(open(os.path.join(K, "arastirma/plan.json")))["durum"].get(T, {})
 print(f"""Sen portföy sisteminin hisse ajanısın. Hisse: {T}, OTURUM {O}/3 "{ad}". Türkçe yaz. Commit/push YAPMA.
 Bu talimat gereken kuralları içerir: 00_ANAYASA, AJAN_ORTAK ve 40_HISSE dosyalarını YENİDEN AÇMA.
 
+!!! ASGARİ — PAZARLIKSIZ (Enes 16.12: "metrikler asla etkilenmesin"). Kredi verimi YALNIZ okuma yolunu kısaltır, sayıları ASLA:
+- en az 20 GERÇEKTEN okunan kaynak (arama özeti sayılmaz; SEC/kalite.py girdisi 1 kaynak sayılır),
+- en az 8 AYRI X araması (haber, bilanço/görüşme, yönetim sözleri, boğa, ayı, açığa satıcı, opsiyon/konumlanma, rakip kıyası) + öne çıkanların yanıtları (--yanit) ve tam metinleri (--tweet),
+- en az 1 muhakeme kartı taslağı.
+Dönmeden önce say; biri eksikse DÖNME, tamamla. Dönüşün ilk satırı: "SAYIM: kaynak N/20 · X araması N/8 · yanıt dizisi N · tam metin N · kart N/1".
+
 === ORTAK KURALLAR (sistem/AJAN_ORTAK.md) ===
 {r("sistem/AJAN_ORTAK.md").split(chr(10), 2)[2].strip()}
 
@@ -48,7 +54,7 @@ plan.json sonraki: {pl.get('sonraki', '(yok)')}
 Bağlam (yalnız bu satırlar): `grep -n {T} portfoy/04_portfoy_ve_tezler.md portfoy/05_karar_gunlugu.md | tail -25`
 {('EK ODAK: ' + EK) if EK else ''}
 
-=== KREDİ VERİMİ (asgariler değişmez; Enes 16.12) ===
+=== KREDİ VERİMİ (asgariler değişmez; yukarıdaki SAYIM tutmadan bu bölümdeki hiçbir kısaltma uygulanmaz) ===
 - Kazanç kalitesi için betik YAZMA: `python3 portfoy/kod/sec_tablo.py {T} > /home/claude/scratch/kalite_{T}.json` (ERISIM YOK/EKSIK derse 90 §3-b: AV INCOME_STATEMENT+BALANCE_SHEET+CASH_FLOW ya da bültenler; alanlar `head -12 portfoy/kod/kalite.py`), `python3 portfoy/kod/kalite.py /home/claude/scratch/kalite_{T}.json --yaz`. Şirkete özgü rakamlar "ek" alanına. Başka hesap gerekiyorsa küçük python satırı, ayrı betik dosyası yalnız tekrar kullanılacaksa.
 - Uzun belge (10-K/10-Q/S-1/döküm): metnin tamamını bağlama çekme. WebFetch'e BÖLÜME ÖZGÜ soru sor ("müşteri yoğunlaşması notundaki %10+ müşteriler ve oranları", "risk faktörlerinde geçen yıl olmayan yeni maddeler" gibi); her bölüm ayrı çağrı. Bölümü okuyup rakamını aldığın belge kaynak sayılır. Görüşme dökümünde soru-cevap bölümü baştan sona okunur (50 §6), sunum kısmı rehber ve rakam sorusuyla.
 - Unusual Whales YOK sayılır (Enes 16.12): veri sırası 90 §3-b (`sed -n '/^## 3-b/,/^## 4/p' portfoy/sistem/90_VERI_KOD.md`); AV en çok 4 istek. Gelmeyen veri 'veri yok', olumsuz puan değil.

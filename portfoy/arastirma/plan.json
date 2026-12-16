@@ -172,8 +172,11 @@
    "son_kontrol": "2026-12-16"
   },
   "CIEN": {
-   "oturum": 0,
-   "son_kontrol": "2026-12-16"
+   "oturum": 1,
+   "son_kontrol": "2026-12-16",
+   "oturum_tarih": "2026-12-16",
+   "tez_sagligi": "izlemede",
+   "sonraki": "2/3: görüşmeler ve dış görüşler (söz karnesi, Forum 16.09 soru-cevap, kurum notları, X 3 boğa + 3 ayı); 10-K %10+ müşteri notu tam metni, Q4 %42 yoğunlaşma iddiası, 5-8 yıllık GAAP brüt marj birincil; bilanço tarihi (~05.03) teyidi"
   },
   "SITM": {
    "oturum": 0,
