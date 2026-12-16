@@ -1730,3 +1730,9 @@ KAPSAM 5,4: LEN hisse | opsiyonların fiyatladığı bilanço sonrası 1 günlü
 ## 15.12 23:45 $RKLB $ORCL $NVDA
 - ~8 Mr $ Iridium alımı; FCC uydu ve spektrum lisans devrini onayladı | düzenleyici adım, kapanış değil | StockSavvyShay 2132935394060865865 (15.12), SpaceInvestor_D
 - 15,7 Mr $ Oracle tedarikçi finansmanının arkasında NVDA (iddia) | kaynaklara dayalı haber | Semafor (DeItaone, wallstengine 15.12)
+## 16.12 10:10 $NVDA
+- Trump ve Xi Miami akşam yemeğinde çip işbirliğine vardı, Trump ABD Çin'e daha fazla çip ihraç etmeye istekli | Xinhua haberi, niyet beyanı | wallstengine 16.12 (Xinhua'dan)
+- 120,57 | NVDA gece seansı son fiyat (16.12) | UW get_ticker_ohlc_latest_or_date
+- 119,22 | NVDA 15.12 kapanış, 14.12 kapanış 123,62 (-%3,6) | UW get_ticker_ohlc_latest_or_date
+KAPSAM 1,1: NVDA hisse | spot, gece seansı | 15.12 kapanışına göre | UW
+DURUM-KONTROL $NVDA Çin çip ihracat lisansı: BEKLİYOR 16.12 wallstengine/Xinhua (yalnız niyet beyanı, lisans kararı yok)
