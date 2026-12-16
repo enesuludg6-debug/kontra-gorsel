@@ -49,6 +49,7 @@ V5 (Enes 16.12): tweet üretimi günde 10 hafif nabızla (nabız başına 2 twee
 - DUR (sert): yasak kalıp, Enes'in düzeltme dersleri, 24 saatte aynı konu+rakam, bağlam çelişkisi, onaysız TA, yanlış kullanıcı adı. Düzelt, en çok 2 kez dene; geçmezse adayı bırak, sıradakine geç.
 - UYARI (yumuşak: ses, rakam kaynağı, kapsam, durum, terim, insanlık): durdurmaz. Hızlı düzelebiliyorsa düzelt, yoksa at.
 - DEVAM TWEETİ (Enes 15.12 13:00): aynı şirketin son 24 saatteki tweetinin devamı olan, yeni açı ya da yeni kaynak taşıyan tweet (bilanço sonrası konferans görüşmesi, 'dün X demiştim' güncellemesi, aynı olayın yeni verisi) Enes'e taslak göndermeden atılır. Kapıya `DEVAM=1` ile ver: `printf ... | DEVAM=1 SAGLAMA=... python3 invest/v4/kapi.py <TUR>`. Eski tweetteki cümle ve gerekçe tekrarlanmaz; silinmiş konu için kural değişmez (ESKI_SILINDI).
+- ENES'İN TWEETİ ÖNCELİKLİ (Enes 16.12, $UNH): @eufinans'ta son 24 saatte aynı konu varsa (Enes'in elle attığı dahil) sistem o konuyu atmaz; metin değiştirilip yeniden denenmez. Kapı `hesap_kontrol.py` ile canlı hesaba bakar. DEVAM=1 yalnız sistemin kendi tweeti için geçer, Enes'in tweetine devam yazılmaz; Enes o metne açıkça 'at' derse ENES_ONAY=1. Çakışma olmuşsa iki tweet de silinmez, Enes'e bildirilir.
 - Kapı GEÇTİ'den sonra metin DEĞİŞMEZ (Buffer kancası onaysız metni durdurur).
 
 ## 6. Görsel (her tweet görselli; Günaydın ve alıntı hariç)

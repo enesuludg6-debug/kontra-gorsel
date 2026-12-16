@@ -50,6 +50,9 @@ def tara():
     for l in [l for l in dongu()[-150:] if (l.startswith(f"- {g}") or f"({g})" in l) and "Buffer" in l]:
         print("  " + l[:170])
 
+    print("\n== @eufinans HESABINDA YAYINDA, son 24 saat (ENES = elle attığı; bu konulara taslak YAZMA) ==")
+    print(sh(["python3", "hesap_kontrol.py", "liste"]).stdout.rstrip())
+
 ALINTI_GUNLUK = 3   # Enes 16.12: günde en fazla 3 alıntı tweeti
 
 def alinti_say(gun):
@@ -65,6 +68,8 @@ def hazirla(yol):
     kuru = os.environ.get("KURU")
     for i, t in enumerate(T):
         if len(gecen) >= 2: break
+        sys.path.insert(0, D); import hesap_kontrol
+        if any(hesap_kontrol.ayni(t["metin"], g["metin"]) for g in gecen): print(f"DUR #{i}: aynı nabızdaki öbür taslakla aynı konu"); continue
         env = dict(os.environ, SAGLAMA=t.get("saglama", ""))
         r = sh(["python3", "v4/kapi.py", t.get("tur", "VIRAL")], input=t["metin"], env=env)
         if r.returncode:
