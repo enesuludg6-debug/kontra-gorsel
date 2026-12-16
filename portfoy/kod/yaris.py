@@ -103,7 +103,7 @@ BEK = {}
 if "--beklenti" in a:  # 16.12 22:28'den beri: bizim MAKRO görüşümüz (faktor.py: senaryo matrisi x ölçülmüş duyarlılık); 75 §3-2
     for r in csv.DictReader(open(os.path.join(K, "veri/makro_uyum_hisse.csv"))):
         h = r["hisse"]
-        if h in cols: e = float(r["beklenen_12ay"]); BEK[h] = e; R[:, cols.index(h)] += (1 + e) ** (1 / 252) - 1
+        if h in cols and r["beklenen_12ay"]: e = float(r["beklenen_12ay"]); BEK[h] = e; R[:, cols.index(h)] += (1 + e) ** (1 / 252) - 1
     print("Beklenti (12 ay, makro görüşümüzden; faktor.py): " + " · ".join(f"{h} {v*100:+.0f}%" for h, v in sorted(BEK.items(), key=lambda z: -z[1])))
 idx = rng.integers(0, len(R), size=(N, H)); kum = np.prod(1 + R[idx], axis=1) - 1  # N x hisse
 ci = {t: j for j, t in enumerate(cols)}
