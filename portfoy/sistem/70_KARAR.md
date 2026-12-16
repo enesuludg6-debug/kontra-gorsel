@@ -154,3 +154,16 @@ Amaç zinciri: makro → sektör performansı → günün hisse listesi → beta
 - **B7 Basamak raporu:** her basamak için hisseler ve ağırlıklar, harman, ayı kaybı, ilk-2 olasılığı, aktif pay (§14 G4), kalabalık ve farklılaştırıcı hisseler.
 - **B8 Gerçek portföyle eşleme:** gerçek portföyün betasına en yakın basamak gerçek portföyle yan yana verilir; fark büyükse (harman ≥0,3 ya da ayı ≥5 puan) "ben olsam" önerisi K8'e göre.
 - **B9 Pozisyon sayısı (Enes 17.12 00:49):** kurduğum her portföy (merdivenin her basamağı ve tek kurgu) en az 8, en çok 12 pozisyondan oluşur; her pozisyon en az %3. Çözücü 12'den fazla çıkarırsa en büyük 12 tutulup yeniden çözülür; 8'den azsa harmanı en yüksek ve hedef betaya en yakın hisselerle 8'e tamamlanıp yeniden çözülür (`kurgu.py` NMIN/NMAX/WMIN).
+
+## 16. Güven en önemli gösterge, göreceli güç ve ortak güç (Enes 17.12 00:54: "güven puanları en önemli gösterge kabul edilsin… hem güven puanı yüksekse hem göreceli gücü yüksekse daha da yüksek ağırlığa sahip olsun; göreceli güçlerine de genel olarak bakılsın")
+- **B10 Yeni hisse puanı:** 0,35 rakip güveni + 0,45 makro-sektör harmanı (0,5 hisse makro + 0,5 sektör performansı, ölçüm güveni ayarlı) + 0,20 hisse göreceli gücü. Rakip güveni tek başına en ağır bileşendir; B1'in yerine geçer.
+- **B11 Hisse göreceli gücü:** SPY'ye göre fazla getiri, 0,2 × 4 hafta + 0,4 × 13 hafta + 0,4 × 26 hafta; havuz içinde yüzdelik sıra (0-10). Fiyat 40 haftalık ortalamasının altındaysa −1,5 trend cezası.
+- **B12 Ortak güç:**
+  - Puan bonusu = 0,04 × (güven − 5) × (güç − 5), yalnız ikisi de 5'in üstündeyse; en çok +1,0.
+  - İkisi de ≥7 olan hisselerde kurgunun yoğunlaşma cezası %40 düşük, yani bu hisseler daha yüksek ağırlık alır.
+  - Güven ≥7 ama güç ≤3: bonus yok, "rakipler tutuyor, fiyat doğrulamıyor" uyarısı (ör. RKLB, VRT, DOCN bugün).
+  - Hiçbir rakipte olmayan ve gücü ≤3 olan hisse: −0,5.
+- **B12-k:** puan aralığı genişlediği için kurgu k'si 4 → 8 (dağılım eskisiyle benzer). Değişiklik Enes onayıyla.
+- **B13 Genel göreceli güç:** her gün havuzun yüzde kaçının 40 haftalık ortalamanın üstünde olduğu, en güçlü 4 ve en zayıf 3 sektör (13 hafta) mesajda verilir. Bu oran %30'un altındaysa piyasa geniş değil sayılır ve düşük beta basamakları öne alınır.
+- **B14 Güvenin yönü:** bir rakip aynı hissenin ağırlığını bir sonraki görüntüde artırdıysa "güven artıyor", azalttıysa "güven azalıyor" notu; ikinci görüntü geldikçe hesaplanır (kod: yaris.py zinciri).
+- **B15 Bileşen karnesi:** B3 aylık karnesi yeni dört bileşenle (güven, harman, göreceli güç, bonus) yapılır. Güven bileşeni iki ay üst üste sonraki getiriyi tahmin edemezse 0,35 → 0,30 önerilir (Enes onayıyla).

@@ -26,7 +26,13 @@ T = [t for t in U if beta(t) is not None]; B = np.array([beta(t) for t in T]); F
 G = [r for r in csv.reader(open(V("gercek_agirliklar.csv")))][1:]; son = max(r[0] + r[1] for r in G)
 gw = {r[2]: float(r[6]) for r in G if r[0] + r[1] == son and r[2] != "NAKIT" and r[6]}
 bh = sum(gw[t] * (beta(t) or 0) for t in gw) / max(sum(gw.values()), 1e-9)
-k = arg("--k", 4.0)
+k = arg("--k", 8.0)  # B12: puan aralığı genişlediği için 4→8 (17.12; dağılım eskiyle benzer kalsın)
+# B12 (Enes 17.12 00:54): güveni de göreceli gücü de yüksek (ikisi ≥7) hisselerde yoğunlaşma cezası %40 düşük → daha yüksek ağırlık alabilir
+def _f(t, c):
+    try: return float(U[t].get(c) or 0)
+    except ValueError: return 0.0
+GG = np.array([1.0 if _f(t, "enes_guveni") >= 7 and _f(t, "goreceli_guc") >= 7 else 0.0 for t in T])
+KI = k * (1 - 0.4 * GG)
 NMIN, NMAX, WMIN = 8, 12, 0.03  # B9 (Enes 17.12 00:49): her portföy en az 8, en çok 12 pozisyon; her pozisyon ≥%3
 def coz(hb, tol, dus_kisit=True):
     DUS = np.array([1.0 if U[t]["guven"] == "düşük" else 0.0 for t in T])
@@ -34,9 +40,9 @@ def coz(hb, tol, dus_kisit=True):
         cons = [{"type": "eq", "fun": lambda w: w.sum() - 1}, {"type": "ineq", "fun": lambda w: tol - abs(B @ w - hb)}]
         if dus_kisit: cons.append({"type": "ineq", "fun": lambda w: 0.20 - DUS @ w})
         ac = np.array([1.0 if h > 0 else 0.0 for _, h in BND]); x0 = ac / ac.sum()
-        return minimize(lambda w: -(F @ w - k * (w @ w)), x0, bounds=BND, constraints=cons, method="SLSQP", options={"maxiter": 800})
+        return minimize(lambda w: -(F @ w - (KI * w) @ w), x0, bounds=BND, constraints=cons, method="SLSQP", options={"maxiter": 800})
     global BND
-    BND = [(0, 1)] * len(T); r = tek([0] * len(T)); w = r.x
+    BND = [(0, 1)] * len(T); r = tek(None); w = r.x
     for _ in range(6):
         sec = [i for i in np.argsort(-w) if w[i] >= 0.01][:NMAX]
         if len(sec) < NMIN:  # eksikse harmanı en yüksek dışarıdakilerle tamamla, beta hedefine en az zarar verenden

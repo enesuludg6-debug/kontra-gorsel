@@ -200,28 +200,62 @@ EG0 = {t: 10 * v / ES for t, v in EG_ham.items()}
 # B2 (Enes 17.12 00:48): bileşenler aynı ölçeğe getirilir. Rakip güveni havuz içinde yüzdelik sıraya çevrilir (0-10); hiçbir rakipte olmayan 0 kalır.
 _hv = sorted(v for t, v in EG0.items() if t in ETK and ETK[t] == "havuz" and v > 0)
 EG = {t: (10 * (sum(1 for x in _hv if x <= v) / len(_hv)) if v > 0 and _hv else 0.0) for t, v in EG0.items()}
+# ---------- B10-B11 hisse göreceli gücü (Enes 17.12 00:54: "göreceli güçlerine de genel olarak bakılsın") ----------
+def rs_ham(h):
+    if not P.get(h): return None
+    def ex(k):
+        if len(haf) <= k: return None
+        a_ = haf[-1 - k]; g = hg(h)(a_, son_h)
+        return None if g is None else g - (F["SPY"][son_h] / F["SPY"][a_] - 1)
+    e4, e13, e26 = ex(4), ex(13), ex(26)
+    if e13 is None: return None
+    v = 0.2 * (e4 if e4 is not None else e13) + 0.4 * e13 + 0.4 * (e26 if e26 is not None else e13)
+    ma = [yakin(P[h], d) for d in haf[-40:]]; ma = [m for m in ma if m]; son = yakin(P[h], son_h)
+    trend = (son > float(np.mean(ma))) if (ma and son) else None
+    return v, trend
+RSH = {h: rs_ham(h) for h, x, n, notlar in SAT if x}
+_rv = sorted(v[0] for h, v in RSH.items() if v and ETK.get(h) == "havuz")
+RS = {}
+for h, v in RSH.items():
+    if not v or not _rv: RS[h] = 5.0; continue
+    r_ = 10 * sum(1 for z in _rv if z <= v[0]) / len(_rv)
+    if v[1] is False: r_ = max(r_ - 1.5, 0)  # 40 haftalık ortalamanın altındaysa trend cezası
+    RS[h] = r_
+_ust = [h for h, v in RSH.items() if v and ETK.get(h) == "havuz" and v[1]]
+_hv2 = [h for h, v in RSH.items() if v and ETK.get(h) == "havuz"]
+print(f"\nGÖRECELİ GÜÇ GENEL (B13): havuzun %{100*len(_ust)/max(len(_hv2),1):.0f}'i 40 haftalık ortalamasının üstünde · en güçlü sektörler: " + ", ".join(f"{s_} {MOMP[s_]:.1f}" for s_ in sorted(MOMP, key=lambda z: -MOMP[z])[:4]) + " · en zayıf: " + ", ".join(f"{s_} {MOMP[s_]:.1f}" for s_ in sorted(MOMP, key=lambda z: MOMP[z])[:3]))
 SON = []
 for h, x, n, notlar in SAT:
-    if not x: SON.append((None, h, x, n, notlar, None)); continue
+    if not x: SON.append((None, h, x, n, notlar, None, None)); continue
     sec = sec_of.get(h); hm = olcek(x["sk"], lo, hi)
     if x["guv"] == "düşük" and sec in SMU: hm = 0.5 * hm + 0.5 * SMU[sec]; notlar = notlar + ["güven düşük: hisse puanı sektöre %50 çekildi"]
     smu = SMU.get(sec, hm); sg = SEKTOR_GORUS.get(sec, (5.0, "yok"))[0]
     top = 0.5 * hm + 0.5 * SPP.get(sec, 0.5 * smu + 0.5 * sg)  # P3 (17.12): 0,5 hisse makro + 0,5 sektör performans puanı
     top = 5 + {"yüksek": 1.0, "orta": 0.7, "düşük": 0.4}[x["guv"]] * (top - 5)  # U21 güven ayarı: güvenmediğimiz puan nötre (5) çekilir
-    top = 0.8 * top + 0.2 * EG.get(h, 0.0)  # B1: 0,4 hisse makro + 0,4 sektör performansı + 0,2 rakip güveni (B2 ölçekli); E1-E6 (Enes 17.12): gönderdiği portföylerdeki ağırlıklar = Enes'in güven seviyesi
+    harman = top
+    eg, rs = EG.get(h, 0.0), RS.get(h, 5.0)
+    # B10 (Enes 17.12 00:54): güven puanı en önemli gösterge → 0,35 rakip güveni + 0,45 makro-sektör harmanı + 0,20 hisse göreceli gücü
+    top = 0.45 * harman + 0.35 * eg + 0.20 * rs
+    # B11 ortak güç bonusu: güven de göreceli güç de yüksekse ek puan (en çok +1,0); güven yüksek ama güç çok zayıfsa bonus yok ve uyarı
+    bon = 0.04 * max(eg - 5, 0) * max(rs - 5, 0)
+    if eg >= 7 and rs >= 7: notlar = notlar + [f"GÜVEN+GÜÇ: rakip güveni {eg:.1f}, göreceli güç {rs:.1f} → bonus +{bon:.2f}"]
+    if eg >= 7 and rs <= 3: notlar = notlar + [f"güven yüksek ama göreceli güç zayıf ({rs:.1f}): rakipler tutuyor, fiyat doğrulamıyor"]
+    if eg == 0 and rs <= 3: bon -= 0.5; notlar = notlar + ["kimse tutmuyor ve göreceli güç zayıf: −0,5"]
+    top = min(top + bon, 10)
+    if False: top = 0.8 * top + 0.2 * EG.get(h, 0.0)  # eski B1: 0,4 hisse makro + 0,4 sektör performansı + 0,2 rakip güveni (B2 ölçekli); E1-E6 (Enes 17.12): gönderdiği portföylerdeki ağırlıklar = Enes'in güven seviyesi
     if sec in SMU and abs(hm - SMU[sec]) > 3: notlar = notlar + [f"sektörüyle çelişki (hisse {hm:.1f} / sektör {SMU[sec]:.1f}) → sektör oturumunda kart"]
-    SON.append((top, h, x, n, notlar, (hm, smu, sg, EG.get(h, 0.0))))
-print("\nHİSSE bileşik uyum (0-10; P3) = 0,5 hisse makro + 0,5 sektör performans puanı · güven · ayı (makro + stres + değerleme + finansman)")
-for top, h, x, n, notlar, parca in sorted(SON, key=lambda z: -(z[0] if z[0] is not None else -9)):
+    SON.append((top, h, x, n, notlar, (hm, smu, sg, EG.get(h, 0.0)), (round(harman, 2), round(rs, 2), round(bon, 2))))
+print("\nHİSSE PUANI (0-10; B10) = 0,35 rakip güveni + 0,45 makro-sektör harmanı + 0,20 göreceli güç + ortak güç bonusu (B11)")
+for top, h, x, n, notlar, parca, ek in sorted(SON, key=lambda z: -(z[0] if z[0] is not None else -9)):
     if top is None: print(f"  {h:11s} [{ETK.get(h,'')}] veri yok/yetersiz ({n} hafta)"); continue
-    print(f"  {h:11s} {top:4.1f} (hisse {parca[0]:.1f} · sektör {parca[1]:.1f} · görüş {parca[2]:.1f} · Enes güveni {parca[3]:.1f}) · güven {x['guv']}{' · KISA VERİ' if n < 52 else ''} · 12 ay {x['e']*100:+.1f}% · ayı {x['sen']['ayi']*100:+.0f}% · [{ETK.get(h,'')[:22]}]" + ("\n      ↳ " + "; ".join(notlar) if notlar else ""))
+    print(f"  {h:11s} {top:4.1f} (harman {ek[0]:.1f} · rakip güveni {parca[3]:.1f} · göreceli güç {ek[1]:.1f} · bonus {ek[2]:+.2f} · hisse {parca[0]:.1f} · sektör {parca[1]:.1f}) · güven {x['guv']}{' · KISA VERİ' if n < 52 else ''} · 12 ay {x['e']*100:+.1f}% · ayı {x['sen']['ayi']*100:+.0f}% · [{ETK.get(h,'')[:22]}]" + ("\n      ↳ " + "; ".join(notlar) if notlar else ""))
 if "--yaz" in sys.argv:
     bug = datetime.now().strftime("%Y-%m-%d")
     with open(V("makro_uyum_hisse.csv"), "w", newline="") as f:
-        w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "hisse", "etiket", "sektor", "uyum_0_10", "hisse_makro", "sektor_makro", "sektor_gorus", "enes_guveni", "guven", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk"] + ["b_" + a for a in ADI] + ["r2", "hafta", "notlar"])
-        for top, h, x, n, notlar, parca in SON:
-            if top is None: w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, "")] + [""] * 21 + [n, ""]); continue
-            w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, ""), round(top, 2)] + [round(v, 2) for v in parca] + [x["guv"], round(x["e"], 4)] + [round(x["sen"][k], 4) for k in ("baz", "boga", "ayi", "kuyruk")] + [round(c, 5) for c in x["b"]] + [round(x["r2"], 3), n, "; ".join(notlar)])
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "hisse", "etiket", "sektor", "uyum_0_10", "hisse_makro", "sektor_makro", "sektor_gorus", "enes_guveni", "guven", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk"] + ["b_" + a for a in ADI] + ["r2", "hafta", "notlar", "harman", "goreceli_guc", "bonus"])
+        for top, h, x, n, notlar, parca, ek in SON:
+            if top is None: w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, "")] + [""] * 21 + [n, "", "", "", ""]); continue
+            w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, ""), round(top, 2)] + [round(v, 2) for v in parca] + [x["guv"], round(x["e"], 4)] + [round(x["sen"][k], 4) for k in ("baz", "boga", "ayi", "kuyruk")] + [round(c, 5) for c in x["b"]] + [round(x["r2"], 3), n, "; ".join(notlar)] + list(ek))
     with open(V("makro_uyum_sektor.csv"), "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "sektor", "uyum_0_10", "olculmus_0_10", "mekanizma_0_10", "gorus_0_10", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk", "r2"])
         for s, b, r2, sen, e, sk, n in SS: w.writerow([bug, s, round(SMU[s], 2), round(olcek(sk, slo, shi), 2), round(mek.get(s, float("nan")), 2), round(SEKTOR_GORUS.get(s, (5.0,))[0], 2), round(e, 4)] + [round(sen[k], 4) for k in ("baz", "boga", "ayi", "kuyruk")] + [round(r2, 3)])
@@ -234,7 +268,7 @@ if "--yaz" in sys.argv:
         for r in csv.DictReader(open(G, encoding="utf-8")):
             if r["tarih"] < bug: onceki[(r["tur"], r["ad"])] = (r["tarih"], float(r["puan"]), int(r["sira"]))
     satir = [(bug, "sektor", s, round(v, 2), i) for i, (s, v) in enumerate(sorted(SPP.items(), key=lambda z: -z[1]), 1)]
-    hs_ = [(t, h) for t, h, x, n, no, pa in SON if t is not None and ETK.get(h) == "havuz" and h not in ("HPSA", "DATA")]
+    hs_ = [(t, h) for t, h, x, n, no, pa, _ek in SON if t is not None and ETK.get(h) == "havuz" and h not in ("HPSA", "DATA")]
     satir += [(bug, "hisse", h, round(t, 2), i) for i, (t, h) in enumerate(sorted(hs_, reverse=True), 1)]
     eski = [r for r in csv.DictReader(open(G, encoding="utf-8"))] if not yeni else []
     with open(G, "w", newline="", encoding="utf-8") as f:
