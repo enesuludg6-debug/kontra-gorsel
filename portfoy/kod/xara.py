@@ -6,6 +6,8 @@ from datetime import datetime, timezone, timedelta
 sys.path.insert(0, '/home/claude/kontra-gorsel/invest/x_api'); import xapi
 def log(k, ad): open('/home/claude/kontra-gorsel/invest/x_api/kredi_log.txt','a').write(f"{datetime.now(timezone.utc).isoformat()} portfoy_gunluk_{ad} ~{k} kredi\n")
 a = sys.argv[1:]
+if not a or a[0].startswith('-h') or a[0] in ('--help','') or (a[0] not in ('--tweet','--yanit') and len(a[0].strip())<3):
+    print(__doc__); sys.exit(1)  # Enes 16.12 kredi: bos/yardim sorgusu kredi harcamaz
 if a[0] == '--tweet':
     d = xapi.get('/twitter/tweets', tweet_ids=a[1]); tw = d.get('tweets', [])
     for t in tw: print(f"=== @{t['author']['userName']} {t.get('likeCount')}♥ {t.get('createdAt','')[:16]} id{t['id']}\n{t.get('text','')[:4000]}\n")
