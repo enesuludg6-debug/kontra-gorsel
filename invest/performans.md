@@ -534,3 +534,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 16.12 | 10:25 | AKIS | $MU bilanço öncesi 46;5 mn $ put alışı | logo | 6b2238b6ad98db79675b3b34 |
 | 16.12 | 11:39 | SONDAKIKA | $GOOGL tarafında yeni nesil yapay zekâ çipi TPUv9 için seri  | alinti | 6b224d8ed2119598fa42b205 |
 | 16.12 | 12:09 | VIRAL | $NBIS ve $IREN altyapısını kullanan Baseten; büyük bulut şir | alinti | 6b224d8fdce9e2108cf37c11 |
+| 16.12 | 13:09 | VIRAL | $META; yapay zekâ ürünü Muse'u Hindistan'da kullanıma açtı.  | alinti | 6b2262a20a8d40d498ce7700 |
