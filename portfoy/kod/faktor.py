@@ -187,6 +187,7 @@ for s, b, r2, sen, e, sk, n in sorted(SS, key=lambda z: -SMU[z[0]]):
 from datetime import date as _d
 RP = json.load(open(V("rakip_portfoyler.json"))); EG_ham, ES = {}, 0.0
 for pk, pv in RP["portfoyler"].items():
+    if pk == "BIZ": continue  # E2 (Enes 17.12 00:46): kendi portföyü katılmaz, yalnız rakip portföyler
     an = pv["anliklar"][-1]; w_ = {t: float(v) for t, v in an["agirlik"].items() if t != "NAKIT"}
     if not w_: continue
     mx = max(w_.values()); yas = (_d.today() - _d.fromisoformat(an["tarih"])).days

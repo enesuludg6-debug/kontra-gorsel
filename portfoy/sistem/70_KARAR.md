@@ -123,8 +123,8 @@ Her iki durumda da karşıt görüşün en güçlü hali yazılır.
 
 ## 13. Enes güveni: gönderilen portföylerin ağırlıkları (Enes 17.12 00:43: "sana attığım hisselerin ağırlıklarını güven seviyem olarak düşün")
 İki ayrı "güven" vardır, karıştırılmaz: **ölçüm güveni** (30 §6-c U11: makro ölçümünün sağlamlığı) ve **Enes güveni** (bu bölüm).
-- **E1 Ölçü:** her gönderilen portföyde (bizimki ve rakipler, `veri/rakip_portfoyler.json`'daki son anlık) hisse ağırlığı o portföyün en büyük pozisyonuna bölünür (en büyük pozisyon = tam güven). Böylece çok hisseli portföy seyrelmez.
-- **E2 Kaynak ağırlığı:** Enes'in kendi portföyü 2 kat, rakip portföyler 1 kat.
+- **E1 Ölçü:** her rakip portföyde ( `veri/rakip_portfoyler.json`'daki son anlık) hisse ağırlığı o portföyün en büyük pozisyonuna bölünür (en büyük pozisyon = tam güven). Böylece çok hisseli portföy seyrelmez.
+- **E2 Kaynak (Enes 17.12 00:46: "benim portföyümü katma, sadece rakip portföylere bak"):** yalnız rakip portföyler (A, B, C, D ve sonradan gelenler), her biri 1 kat. Enes'in kendi portföyü Enes güvenine girmez.
 - **E3 Tazelik:** 30 günden eski görüntü yarım ağırlık alır; Enes yeni görüntü atınca o portföyün yeni anlığı geçerli olur.
 - **E4 Puan:** Enes güveni (0-10) = 10 × Σ (kaynak ağırlığı × göreli ağırlık) / Σ kaynak ağırlığı. Gönderilen hiçbir portföyde olmayan hisse 0.
 - **E5 Kullanım:** günün listesi ve kurgu puanı = 0,8 × makro-sektör harmanı (ölçüm güveni ayarlı, U21) + 0,2 × Enes güveni. Oran yalnız Enes onayıyla değişir.
