@@ -5,6 +5,8 @@ Eski metinlerdeki "kör okur, denetçi, ikili.py, kapi-denetci, yayin_kontrol.sh
 Portföy tarafı (portfoy/) bu dosyadan etkilenmez.
 TEK SOHBET (Enes 15.12): Enes'le tweet konusunda canlı iş YALNIZ oturum 465244fb-3b76-5a97-9cf9-e27cff8f306c'de. Başka sohbet tweet atmaz, tweet kuralı değiştirmez, tweet zinciri kurmaz; yalnız V4 nabız/hızlı tarama sabit görevleri (yeni oturum) bu dosyayla tweet atar.
 
+V5 (Enes 16.12): tweet üretimi günde 2 toplu oturumla `v4/V5.md` + `v4/toplu.py` ile yapılır; o oturumlar bu dosyayı okumaz. Nabız akışı (§2) kapalıdır.
+
 ## 1. Değişmez sınırlar
 - Yayın yalnız Buffer: org 6af5719777bce44fa736607b, X kanalı 6af99a1aece6dfde5fd109c7. LinkedIn (6b1165f28541f09ecb2f4045) ASLA.
 - Enes'in X hesabına girilmez. X yalnız twitterapi.io ile okunur (x_api/). Anahtar hiçbir dosyaya/commit'e/mesaja yazılmaz (yalnız ~/.gizli/).
