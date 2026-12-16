@@ -89,6 +89,7 @@ Program `kod/faktor.py`; U1-U11 kodda, diğerleri süreç kuralıdır. Formül v
 - **U18 Bayat sektör görüşü:** kalite /30 puanı 30 günden eskiyse ya da sektör "uyumsuz/izleme" etiketiyle hiç oturum görmediyse sektör oturumunda yenilenir; o zamana kadar görüş bileşeni "geçici" yazılır.
 - **U19 Karne:** 3 ayda bir bileşik uyum sırası ile sonraki 3 ayın göreli getirisi arasındaki sıra korelasyonu ölçülür (80 §4); ≤0 ise formül ağırlıkları için Enes'e kural önerisi.
 - **U21 Güven ayarlı sıra (Enes 16.12 22:45: "en çok güvendiğimden en az güvendiğime"):** sıralamanın tek ölçüsü güven ayarlı bileşik uyumdur: 5 + k × (bileşik − 5), k = yüksek 1,0 · orta 0,7 · düşük 0,4. Ölçümüne güvenmediğimiz hisse ne kadar yüksek ya da düşük çıkarsa çıksın nötre yaklaşır; mesajdaki sıra budur.
+- **U22 Sektör sırası (Enes 17.12):** sektörler mesajda güven ayarlı birleşik puanla sıralanır: (makro uyumu + sektör görüşü)/2, güven R² ile (≥0,4 yüksek, ≥0,25 orta, altı düşük; mekanizma puanı yoksa en çok orta), U21'deki gibi nötre çekilir. Yalnız makro sırası yanında parantezle verilir.
 - **U20 Mesajda dürüstlük:** her uyum satırında güven etiketi; düşük güvenli hisse ilk 5'e girerse "zayıf ölçüm" uyarısı; puanı en çok değiştiren kısıt (U3/U6/U7/U8) bir kelimeyle yazılır.
 
 ## 7. Sektör içinde hisse ayrımı (hisse analizi YOK (Enes 16.12 22:28))
