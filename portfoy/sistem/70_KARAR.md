@@ -143,3 +143,13 @@ Amaç zinciri: makro → sektör performansı → günün hisse listesi → beta
 - **G7 Veri sağlığı:** `faktor.py` ve `kurgu.py` her çalıştığında eksik fiyat, kısa veri ve başarısız çözüm sayılır; sorun varsa mesajın başında.
 - **G8 Ufuk ayrımı:** yarış 63 işlem günü, uyum puanları 12 ay; mesajda ikisi karıştırılmaz.
 - **G9 Kod durumu:** G1, G2, G4 ve G6 için kod 17.12'de henüz yazılmadı; ilk pazartesi motoru `kod/duyarlilik.py` olarak yazar ve sınar. Yazılana kadar mesajda "henüz ölçülmedi" denir.
+
+## 15. Harman ve beta merdiveni kurgusu (Enes 17.12 00:48: "makro görüşü, sektörel görüşü ve benimkiler dışında attığım tüm portföylerin güven puanını en iyi şekilde harmanlayarak dediğim farklı betalarda portföy yap")
+- **B1 Harman:** hisse puanı = 0,40 × hisse makro uyumu (30 §6-c, ölçüm güveni ayarlı) + 0,40 × sektör performans puanı (10 §0 P2) + 0,20 × rakip güveni (§13). Üç bileşen ayrı sütunda tutulur.
+- **B2 Aynı ölçek:** bileşenler 0-10 ölçeğinde ve havuz içinde göreli olmalıdır. Rakip güveni ham hâliyle sıkışık dağıldığı için (çoğu 0-2) havuz içinde yüzdelik sıraya çevrilir; hiçbir rakipte olmayan hisse 0. Böylece 0,20 ağırlık gerçekten 0,20 etki yapar.
+- **B3 Ağırlıkların öğrenilmesi:** B1 oranları başlangıçtır. Aylık bileşen karnesi (§14 G6): her bileşenin sonraki 1 ve 3 aylık göreli getiriyle sıra korelasyonu. İki ay üst üste işe yarayan bileşenin payı +0,05, yaramayanınki −0,05 önerilir (her bileşen 0,20-0,60 arasında); değişiklik yalnız Enes onayıyla.
+- **B4 Rakip kalitesi:** rakip güveninde her rakip eşit sayılır. Baz tarihten 20 işlem günü sonra yarış performansı ölçülür; en iyi iki rakip 1,25, en kötü iki rakip 0,75 kat sayılır (Enes onayıyla açılır).
+- **B5 Konsensüs ve aykırılık:** rakiplerin çoğunun ağır tuttuğu (≥3 portföyde) ama harmanı zayıf hisse "kalabalık işlem" etiketi alır; rakiplerin hiç tutmadığı ama harmanı yüksek hisse "farklılaştırıcı" etiketi alır (ilk 2 için aktif pay kaynağı, 75 §3-3).
+- **B6 Merdiven kısıtları:** her basamak `kurgu.py --cok` ile: amaç Σ ağırlık × harman − k × Σ ağırlık² (k=4); beta hedefi ±0,015; ölçüm güveni düşük hisselerin toplam payı ≤%20 (kısıt, eskiden yalnız uyarıydı); yalnız önerilebilir havuz (U13).
+- **B7 Basamak raporu:** her basamak için hisseler ve ağırlıklar, harman, ayı kaybı, ilk-2 olasılığı, aktif pay (§14 G4), kalabalık ve farklılaştırıcı hisseler.
+- **B8 Gerçek portföyle eşleme:** gerçek portföyün betasına en yakın basamak gerçek portföyle yan yana verilir; fark büyükse (harman ≥0,3 ya da ayı ≥5 puan) "ben olsam" önerisi K8'e göre.

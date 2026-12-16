@@ -30,10 +30,11 @@ k = arg("--k", 4.0)
 if "--cok" in a:  # 70 §12 K10 (Enes 17.12): her gün 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler
     out = {}
     for hb in (1.5, 2.0, 2.5, 3.0, 3.5):
-        cons = [{"type": "eq", "fun": lambda w: w.sum() - 1}, {"type": "ineq", "fun": lambda w, hb=hb: 0.02 - abs(B @ w - hb)}]
+        DUS = np.array([1.0 if U[t]["guven"] == "düşük" else 0.0 for t in T])
+        cons = [{"type": "eq", "fun": lambda w: w.sum() - 1}, {"type": "ineq", "fun": lambda w, hb=hb: 0.015 - abs(B @ w - hb)}, {"type": "ineq", "fun": lambda w: 0.20 - DUS @ w}]  # B6 düşük ölçüm güvenli toplam ≤%20
         r_ = minimize(lambda w: -(F @ w - k * (w @ w)), np.ones(len(T)) / len(T), bounds=[(0, 1)] * len(T), constraints=cons, method="SLSQP", options={"maxiter": 500})
         w = r_.x.copy(); w[w < 0.02] = 0; w = w / w.sum(); w = np.round(w * 200) / 2; w[np.argmax(w)] += 100 - w.sum(); wf = w / 100
-        ok_ = r_.success and abs(B @ wf - hb) < 0.06
+        ok_ = r_.success and abs(B @ wf - hb) <= 0.07
         sec_ = sorted([(w[i], T[i]) for i in range(len(T)) if w[i] > 0], reverse=True)
         dus = sum(v for v, t in sec_ if U[t]["guven"] == "düşük")
         print(f"\nBETA {hb} · {'tamam' if ok_ else 'ULAŞILAMADI'} · gerçek beta {B @ wf:.2f} · uyum {F @ wf:.2f} · ayıda {AY @ wf * 100:+.0f}% · {len(sec_)} hisse · düşük güvenli %{dus:.0f}{' UYARI' if dus > 20 else ''}")

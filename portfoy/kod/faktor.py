@@ -196,7 +196,10 @@ for pk, pv in RP["portfoyler"].items():
     for t, v in w_.items():
         t2 = {"000660": "SKHYNIX", "MUR1": "MURATA", "TPRO": "TECHNOPROBE", "8996": "KAORI", "4979": "LUXNET"}.get(t, t)
         EG_ham[t2] = EG_ham.get(t2, 0) + agr * v / mx  # E1 portföy içindeki en büyük pozisyon = tam güven
-EG = {t: 10 * v / ES for t, v in EG_ham.items()}
+EG0 = {t: 10 * v / ES for t, v in EG_ham.items()}
+# B2 (Enes 17.12 00:48): bileşenler aynı ölçeğe getirilir. Rakip güveni havuz içinde yüzdelik sıraya çevrilir (0-10); hiçbir rakipte olmayan 0 kalır.
+_hv = sorted(v for t, v in EG0.items() if t in ETK and ETK[t] == "havuz" and v > 0)
+EG = {t: (10 * (sum(1 for x in _hv if x <= v) / len(_hv)) if v > 0 and _hv else 0.0) for t, v in EG0.items()}
 SON = []
 for h, x, n, notlar in SAT:
     if not x: SON.append((None, h, x, n, notlar, None)); continue
@@ -205,7 +208,7 @@ for h, x, n, notlar in SAT:
     smu = SMU.get(sec, hm); sg = SEKTOR_GORUS.get(sec, (5.0, "yok"))[0]
     top = 0.5 * hm + 0.5 * SPP.get(sec, 0.5 * smu + 0.5 * sg)  # P3 (17.12): 0,5 hisse makro + 0,5 sektör performans puanı
     top = 5 + {"yüksek": 1.0, "orta": 0.7, "düşük": 0.4}[x["guv"]] * (top - 5)  # U21 güven ayarı: güvenmediğimiz puan nötre (5) çekilir
-    top = 0.8 * top + 0.2 * EG.get(h, 0.0)  # E1-E6 (Enes 17.12): gönderdiği portföylerdeki ağırlıklar = Enes'in güven seviyesi
+    top = 0.8 * top + 0.2 * EG.get(h, 0.0)  # B1: 0,4 hisse makro + 0,4 sektör performansı + 0,2 rakip güveni (B2 ölçekli); E1-E6 (Enes 17.12): gönderdiği portföylerdeki ağırlıklar = Enes'in güven seviyesi
     if sec in SMU and abs(hm - SMU[sec]) > 3: notlar = notlar + [f"sektörüyle çelişki (hisse {hm:.1f} / sektör {SMU[sec]:.1f}) → sektör oturumunda kart"]
     SON.append((top, h, x, n, notlar, (hm, smu, sg, EG.get(h, 0.0))))
 print("\nHİSSE bileşik uyum (0-10; P3) = 0,5 hisse makro + 0,5 sektör performans puanı · güven · ayı (makro + stres + değerleme + finansman)")
