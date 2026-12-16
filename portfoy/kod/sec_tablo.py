@@ -19,14 +19,14 @@ cm = json.load(open(CJ)) if os.path.exists(CJ) else {}
 cik = cm.get(T) or next((v["cik_str"] for v in get("https://www.sec.gov/files/company_tickers.json").values() if v["ticker"] == T), None)
 if cik and T not in cm: cm[T] = cik; json.dump(cm, open(CJ, "w"), indent=0, sort_keys=True)
 if not cik: print("CIK bulunamadi: WebSearch '<şirket> CIK' ile bul, veri/cik.json'a ekle (www.sec.gov e-postalı UA ister; SEC_UA ortam değişkeni)", file=sys.stderr); sys.exit(2)
-F = get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")["facts"]
+CF = get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json"); F = CF["facts"]; print("SIRKET:", CF.get("entityName"), "CIK", cik, file=sys.stderr)
 G = {**F.get("us-gaap", {}), **F.get("dei", {})}
 def seri(adlar, birim="USD"):
     for a in adlar:
         if a in G and birim in G[a]["units"]: return a, G[a]["units"][birim]
     return None, []
 d_ = lambda s: date.fromisoformat(s)
-def akis(adlar):
+def akis1(adlar):
     """çeyrek sonu -> çeyreklik değer (mn)."""
     ad, v = seri(adlar)
     if not v: return ad, {}
@@ -46,12 +46,22 @@ def akis(adlar):
                 ic = [q[k] for k in q if d_(s) < d_(k) < d_(e)]
                 if len(ic) == round(g / 91) - 1: q[e] = val - sum(ic)
     return ad, {k: v / 1e6 for k, v in q.items()}
-def stok(adlar, birim="USD", bol=1e6):
+def stok1(adlar, birim="USD", bol=1e6):
     ad, v = seri(adlar, birim)
     o = {}
     for x in v:
         if x.get("form") in ("10-Q", "10-K", "10-Q/A", "10-K/A") and "start" not in x: o[x["end"]] = x["val"] / bol
     return ad, o
+def birlestir(f, adlar, *a):
+    """Etiketleri öncelik sırasıyla birleştirir: her çeyrek için ilk dolu etiket."""
+    o, kul = {}, []
+    for ad in adlar:
+        _, m = f([ad], *a)
+        yeni = {k: v for k, v in m.items() if k not in o}
+        if yeni: o.update(yeni); kul.append(ad)
+    return "+".join(kul) or None, o
+def akis(adlar): return birlestir(akis1, adlar)
+def stok(adlar, birim="USD", bol=1e6): return birlestir(stok1, adlar, birim, bol)
 A = {
  "rev": (akis, ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"]),
  "cogs": (akis, ["CostOfRevenue", "CostOfGoodsAndServicesSold", "CostOfGoodsSold"]),
@@ -61,14 +71,14 @@ A = {
  "cfo": (akis, ["NetCashProvidedByUsedInOperatingActivities", "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]),
  "capex": (akis, ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"]),
  "sbc": (akis, ["ShareBasedCompensation", "AllocatedShareBasedCompensationExpense"]),
- "sga": (akis, ["SellingGeneralAndAdministrativeExpense"]),
+ "sga": (akis, ["SellingGeneralAndAdministrativeExpense", "GeneralAndAdministrativeExpense"]),
  "dep": (akis, ["DepreciationDepletionAndAmortization", "DepreciationAndAmortization", "Depreciation"]),
  "buy": (akis, ["PaymentsForRepurchaseOfCommonStock"]),
  "div": (akis, ["PaymentsOfDividends", "PaymentsOfDividendsCommonStock"]),
  "inv": (stok, ["InventoryNet"]),
- "rec": (stok, ["AccountsReceivableNetCurrent", "ReceivablesNetCurrent"]),
+ "rec": (stok, ["AccountsReceivableNetCurrent", "ReceivablesNetCurrent", "AccountsAndOtherReceivablesNetCurrent", "AccountsNotesAndLoansReceivableNetCurrent", "AccountsReceivableNet"]),
  "ap": (stok, ["AccountsPayableCurrent", "AccountsPayableAndAccruedLiabilitiesCurrent"]),
- "cash": (stok, ["CashAndCashEquivalentsAtCarryingValue", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]),
+ "cash": (stok, ["CashAndCashEquivalentsAtCarryingValue", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents", "Cash"]),
  "eq": (stok, ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]),
  "ta": (stok, ["Assets"]), "tl": (stok, ["Liabilities"]),
  "ca": (stok, ["AssetsCurrent"]), "cl": (stok, ["LiabilitiesCurrent"]),
