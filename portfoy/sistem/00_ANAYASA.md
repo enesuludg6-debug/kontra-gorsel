@@ -8,11 +8,12 @@ Bu sayfa değişmeyen ilkelerdir. Diğer bütün dosyalar (10-90) bu ilkelerin u
 **İş (Enes 16.12 22:28: "hisse analizini kaldırıyorum; tek amacımız makroyu çok iyi analiz etmek, sektörleri çok iyi analiz etmek ve havuzdaki sektörlerden hangilerinin makro görüşümüze en çok uyduğunu analiz etmek"):**
 1. **Makro** (20): her gün sıkı; senaryolar ve senaryo matrisi (`veri/senaryo_matrisi.csv`) güncel tutulur.
 2. **Sektörler** (30): havuzun 13 sektörü, 5 oturum + bakım; günde 2 sektör oturumu.
-3. **Makro uyumu** (30 §6): `kod/faktor.py` her sektöre ve her havuz hissesine 0-10 makro uyum puanı verir; ağırlık kararı buna dayanır (70 §11).
-4. **Hisse analizi YOK:** hisse oturumu, hisse defteri, hisse tez kartı ve hisse tez olasılığı güncellemesi yapılmaz (40 askıda). Hisse rakamları (bilanço, müşteri, marj) yalnız sektör defterine girdi olarak okunur. Sistem konuya göre değil, **karara göre** çalışır: her araştırma açık bir kararı, ya da o karara bağlı bir soruyu ilerletmelidir (10 §3 bilginin değeri).
+3. **Haber ve yeni bulgular** (25): her gün haber kartlarıyla makro ve sektör sinyaline çevrilir.
+4. **Makro uyumu** (30 §6): `kod/faktor.py` her sektöre ve her havuz hissesine 0-10 makro uyum puanı verir; ağırlık kararı buna dayanır (70 §11).
+5. **Hisse analizi YOK:** hisse oturumu, hisse defteri, hisse tez kartı ve hisse tez olasılığı güncellemesi yapılmaz (40 KALDIRILDI (Enes 17.12), `sistem/arsiv/`). Hisse rakamları (bilanço, müşteri, marj) yalnız sektör defterine girdi olarak okunur. Sistem konuya göre değil, **karara göre** çalışır: her araştırma açık bir kararı, ya da o karara bağlı bir soruyu ilerletmelidir (10 §3 bilginin değeri).
 
 ## 2. Sabit hedef ve sınırlar
-1. **Kaldırılan hedefler (Enes 16.12):** asimetri, portföy betası ≥2 ve "göreceli güç seçimin ana ölçütü" artık hedef değildir. Göreceli güç hisse seçiminde önemli bir ayrıntı olarak kalır (40 §8, 75 §3-5). Beta ve ayı kaybı bilgi olarak yazılmaya devam eder (75 §3-6 dürüstlük).
+1. **Kaldırılan hedefler (Enes 16.12):** asimetri, portföy betası ≥2 ve "göreceli güç seçimin ana ölçütü" artık hedef değildir. Göreceli güç hisse seçiminde önemli bir ayrıntı olarak kalır (75 §3-5). Beta ve ayı kaybı bilgi olarak yazılmaya devam eder (75 §3-6 dürüstlük).
 2. **Rakip portföyler havuz değildir:** yalnız kıyas içindir (75 §2).
 3. **Kapsam = Enes'in havuzu:** gönderdiği hisse havuzu hem hisse hem sektör evrenidir. Öneri yalnız havuzdan çıkar. Havuz dışı hisse ve sektörler yalnız rakip, müşteri, tedarikçi ya da kıyas olarak okunur. Havuz gelene kadar evren, portföy hisseleri ve sektörleridir.
 4. **Son karar Enes'in:** Claude "ben olsam" diliyle, gerekçe ve güven yüzdesiyle önerir. Portföy ağırlığı hiçbir görevle doğrudan değişmez. Onaylanmayan öneri günlükte "öneri" olarak kalır.
@@ -22,7 +23,7 @@ Bu sayfa değişmeyen ilkelerdir. Diğer bütün dosyalar (10-90) bu ilkelerin u
 1. **Hiyerarşi:** birincil veri (SEC, şirket rakamı, resmi istatistik, fiyat verisi) > şirketin rehberi ve sipariş verisi > görüşmedeki somut söz > isabetli kurumun notu > diğer kurumlar > X ve haber yorumları. X hipotez kaynağıdır, kurumlar karşı kontroldür, birincil veri hakemdir.
 2. **Körü körüne inanma yok:** her iddia, kim söylüyor → neden söylüyor (çıkar) → dayandığı varsayım → bizim birincil veriyle teyidimiz → karar. Kalabalık, fiyat ve anlatı tek başına kanıt değildir. Fiyat ya da yüzde iddiası kendi hesabımızla teyit edilmeden kullanılmaz. Teyit edilemeyen "doğrulanamadı" diye işaretlenir.
 3. **Çifte sayım yok:** aynı kökten türeyen kanıtlar tek kanıt sayılır.
-4. **Kanıt miktarı ≠ kanıt yönü:** kaynak bolluğu güveni şişirmez, kaynak azlığı olumsuz puan değildir (40 §9 büyük şirket yanlılığı).
+4. **Kanıt miktarı ≠ kanıt yönü:** kaynak bolluğu güveni şişirmez, kaynak azlığı olumsuz puan değildir (60 §9 büyük şirket yanlılığı).
 5. **Hüküm yalnız kanıttan çıkar:** uzlaşıya katılmak da ayrışmak da hedef değildir. Uzlaşı yalnız "ne fiyatlanmış" sorusu için yazılır.
 6. **Kapsam ve bağımsız denetim (Enes 14.12 21:49, invest kural 212 + 221):** her rakam neyi ölçüyorsa onunla yazılır (ürün/segment/bölge, spot/sözleşme/ortalama, gerçekleşen/tahmin, dönem); alt kalemin rakamı bütün için kullanılmaz (512Gb TLC wafer spotu "NAND fiyatı" değildir). Enes'e giden her analiz mesajı ve karar kartı gönderilmeden önce yazımı görmemiş yeni bir Agent'a `python3 invest/denetci.py istem < metin` ile denetletilir; işaretli iddia düzeltilir ya da çıkarılır, sonuç `denetci.py kaydet` ile kaydedilir. Denetçi sorun bulduysa ve çözülemediyse mesajda açıkça "doğrulanamadı" yazılır.
 

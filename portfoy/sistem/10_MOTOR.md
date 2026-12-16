@@ -25,7 +25,7 @@ Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 |---|---|---|
 | **Makro** | Her gün, sıkı (Enes 14.12) | 20 |
 | **Araştırma işleri** (Enes 16.12 22:28) | Her gün: sabah 1 sektör oturumu; sektör hattında (15:12, §9) 1 sektör oturumu + makro uyum (`faktor.py`). Hisse oturumu YOK | 30 |
-| **Haber ve tez sağlığı** | Her gün: havuz ve portföy hisseleri | 40 §6 |
+| **Haber ve yeni bulgular** (Enes 17.12) | Her gün: makro, 13 sektör, havuz ve rakip şirketleri (yalnız sektör sinyali) | 25 |
 | **Bilanço hazırlığı** | Havuz bilançosundan 10 iş günü önce, 2 iş günü öncesine kadar | 50 §1 |
 | **Bilanço günü / sonrası** | Havuz hissesinin açıklamasından sonraki ilk iki oturum | 50 §3 |
 | **Rakip bilançosu** | Rakip, müşteri ya da tedarikçi açıklamasından sonraki ilk oturum | 50 §4 |
@@ -39,7 +39,7 @@ Takvim: `veri/takvim.csv` (makro olaylar ve dönemsel modüller) ve `veri/bilanc
 
 ## 3. Bilginin değeri: hangi işi bugün yapalım?
 Günlük kapasite (Enes 16.12 22:28): makro (sıkı) + 2 sektör oturumu (sabah 1, sektör hattı 1) + makro uyum tablosu. Hisse oturumu yok; aşağıdaki HİSSE SEÇİMİ kuralı askıda. Hisseyi `gunun_isi.py` "HİSSE SEÇİMİ" bölümü seçer: zorunlu (sarsıldı/bozuldu, bilanço hazırlığı) → portföy → yarım kalan → puan; aynı hisse aynı gün iki kez çalışılmaz (`durum.<T>.oturum_tarih` her oturumda yazılır). Bu kapasitenin neye harcanacağını `gunun_isi.py` puanla sıralar.
-1. **Puan:** her aday iş (yarım sektör/hisse oturumu, açık P1/P2 soru, bekleyen karar) için:
+1. **Puan:** her aday iş (yarım sektör oturumu, açık P1/P2 soru, bekleyen karar, eksik sektör haber kapsamı) için:
    - **Önem:** P1 = 3, P2 = 2, P3 = 1.
    - **Yakınlık:** bağlı karar ya da bilanço tarihi ne kadar yakın: 14 / (14 + gün).
    - **Eşik yakınlığı:** bağlı tez olasılığı 30, 50 ya da 80 eşiğine 10 puandan yakınsa ×1,5.
@@ -47,15 +47,15 @@ Günlük kapasite (Enes 16.12 22:28): makro (sıkı) + 2 sektör oturumu (sabah 
    - **Süreklilik:** yarım kalan oturum ×1,3. Bir konu yarım kalınca ertesi gün sürer, keyfi atlama yok.
 2. **Zorunlu öncelikler** (puandan önce):
    - bilanço hazırlık penceresindeki havuz hissesi;
-   - tez sağlığı "sarsıldı/bozuldu" olan hisse (40 §6);
+   - rejim değişikliği sınıfında haber kartı olan sektör (25 §5);
    - Enes'in istediği konu.
 3. **Sonuç:** ilk 3 iş seçilir: en çok 1 sektör, en çok 2 hisse ya da hisse yerine soru odaklı kısa iş. Seçim gerekçesiyle `arastirma/plan.json`'a yazılır.
-4. Olgunlaşmış konu yeniden ancak tetikleyiciyle ya da bakım döngüsüyle açılır (30 §5, 40 §6).
+4. Olgunlaşmış konu yeniden ancak tetikleyiciyle ya da bakım döngüsüyle açılır (30 §5, 25 §5).
 
 ## 4. Günlük akış (sırayla)
 1. Adım 0 (§1).
 2. Makro modülü (20). Her gün en az 1 makro muhakeme kartı.
-3. Haber ve tez sağlığı (40 §6). "Sarsıldı" ve "bozuldu" mesajın başına yazılır.
+3. Haber ve yeni bulgular (25): en az 8 haber kartı; rejim değişikliği sınıfı mesajın başına.
 4. Takvim modülleri: bilanço, rakip, veri, haftalık, derin, çeyreklik (50, 80).
 5. Araştırma işleri (§3; 30, 40). Her çalışılan konu için en önemli 1-3 çelişki muhakeme kartından geçer (60).
 6. Sentez (60 §5): kanıt defteri, çifte sayım, belirleyici değişken, tez olasılıkları (`veri/tezler.csv`).

@@ -23,7 +23,7 @@ Hazırlık penceresindeki havuz hissesi, motorun iş sırasında zorunlu önceli
    - AMZN öncesi: MSFT, GOOGL, META capex rehberleri
 4. **Güncel sektör kıyas tablosu;** sektör defterine çapraz not.
 5. **Önceden yazılmış karar ağacı:**
-   - "Şu olursa tez güçlenir / zayıflar / bozulur" eşikleri rakamla; tez kartının varsayımlarına ve yanıldım kriterlerine bağlı.
+   - "Şu olursa tez güçlenir / zayıflar / bozulur" eşikleri rakamla; sektör tezinin varsayımlarına ve sektör görüş puanına bağlı.
    - Her dal için önceden yazılmış eylem: tut, izleme, kısmi yeniden analiz ya da karar kartı.
    - Eşikler bilançodan sonra esnetilmez.
 6. **Sorular:** o hissenin bütün açık soruları (§5), öncelik sırasıyla.
@@ -32,7 +32,7 @@ Hazırlık penceresindeki havuz hissesi, motorun iş sırasında zorunlu önceli
 **Sezon öncesi sektör hazırlığı:** havuz sektörlerinin defterleri, sezonun ilk havuz bilançosundan 10 iş günü önce güncellenir: talep göstergeleri, öncü sepet, rakip takvimi, kıyas tablosu.
 
 ## 2. Bilançodan önce tez değişirse
-Önce 40 §6 hükmü verilir. Sonra:
+Önce haber kartı (25 §2) ve sektöre etkisi yazılır. Sonra:
 - **Yanıldım kriteri gerçekleştiyse:** bilanço beklenmez; 70 çerçevesi ve karar kartı.
 - **"Sarsıldı" ve belirleyici değişken bilançoda netleşecekse:** "bilançoyu bekle" ancak şu üç şart birlikte varsa verilir:
   1. Yanıldım kriteri gerçekleşmemiş.
@@ -46,7 +46,7 @@ Hazırlık penceresindeki havuz hissesi, motorun iş sırasında zorunlu önceli
 1. **İlk oturum (açıklamadan sonraki ilk motor ya da olay görevi):** rakamlar karar ağacına karşı tutulur ve ön hüküm yazılır. Açık soruların her biri işaretlenir: cevaplandı, kısmen, cevapsız/geçiştirildi.
 2. **İkinci oturum:** görüşme dökümü okunur. Söz karnesi güncellenir. Geçiştirilen P1 sorular sarı bayraktır ve sonraki çeyreğe "devredildi" diye taşınır.
 3. Son hüküm ve olasılık (70 §2) verilir. Bağlı tahminler (09) ve muhakeme kartları sonuçlandırılır. Bekleyen karar varsa karar verilir (70 §5).
-4. Bilanço sonrası en az kısmi yeniden analiz zorunludur (40 §6).
+4. Bilanço sonrası sektör defterinin "sektörün nabzı" tablosu (30 §8-S9) güncellenir.
 
 ## 4. Rakip, müşteri ve tedarikçi bilançoları
 - `bilanco_takvimi.csv`'deki rakip açıklamasından sonraki ilk motor oturumunda işlenir.
@@ -72,10 +72,10 @@ Hazırlık penceresindeki havuz hissesi, motorun iş sırasında zorunlu önceli
    - Cevabı bilançodan önce gelen soru "bilanço öncesi cevaplandı" diye kapatılır ve işlenir.
    - Anlamını yitiren soru silinmez, "iptal" yapılır ve gerekçesi yazılır.
    - Hazırlık dosyası bütün açık soruları taşır; mesajda yalnız P1'ler yazılır.
-3. **Bağlar:** soru → tez varsayımı ve yanıldım kriteri (04 §4 / tez kartı) → karar ağacı → tahmin (09) → muhakeme kartı → bekleyen karar → karar kartı. Biri değişince bağlı kayıtlar aynı oturumda güncellenir. `ic_baglam.py` 30 gün içinde bilançosu olan hisselerin açık P1 sorularını ve 14 gün içinde tarihi gelen bekleyen kararları her sabah gösterir.
+3. **Bağlar:** soru → sektör tezi varsayımı ve sektör görüş puanı → karar ağacı → tahmin (09) → muhakeme kartı → bekleyen karar → karar kartı. Biri değişince bağlı kayıtlar aynı oturumda güncellenir. `ic_baglam.py` 30 gün içinde bilançosu olan hisselerin açık P1 sorularını ve 14 gün içinde tarihi gelen bekleyen kararları her sabah gösterir.
 
 ## 6. Analist soruları ve cevapları (Enes 15.12: "analist sorularına ve onların cevaplarına da dikkat et")
-Havuz, rakip, müşteri ve tedarikçi dökümlerinin hepsinde geçerlidir; hisse oturumu 2'de (40 §1) okunan dökümler dahil.
+Havuz, rakip, müşteri ve tedarikçi dökümlerinin hepsinde geçerlidir.
 1. **Soru-cevap bölümü baştan sona okunur.** Özetle yetinilmez; tam metin yoksa "soru-cevap okunamadı" yazılır.
 2. **Deftere tablo:** soran (kurum) · soru tek cümle · cevap tek cümle · tür (rakamla cevaplandı / genel cevap / geçiştirildi / cevaplanmadı) · hangi tez varsayımı.
 3. **Bakılacaklar:** birden çok analistin döndüğü konu (piyasanın asıl kaygısı) · hazırlanmış konuşmada olmayıp yalnız soruyla çıkan bilgi · önceki çeyrekte de sorulup yine rakamsız kalan soru · cevapta değişen ton ya da tanım · kimsenin sormadığı önemli risk.
@@ -85,4 +85,4 @@ Havuz, rakip, müşteri ve tedarikçi dökümlerinin hepsinde geçerlidir; hisse
    - **Nereye bakılır:** 10-Q/10-K dipnotları ve risk bölümü, önceki 2-4 dökümde aynı konu, 8-K'lar, müşteri/tedarikçi/rakip beyanları, kurum notları, X'te karşıt görüş, kendi hesabımız. En az 2 bağımsız kaynak.
    - **Önce masum açıklama sınanır:** rekabet gizliliği, müşteri anlaşması, çeyrek ortası rehber vermeme politikası, düzenleyici kısıt. Sessizlik tek başına sorun kanıtı değildir.
    - **Hüküm:** sıkıntı var (kanıtı yaz) / sıkıntı görünmüyor / hâlâ belirsiz. Olasılık yalnız bulunan kanıtla değişir (70 §2), susmayla değil.
-   - Belirsiz kalan soru, netleşeceği kaynak ve tarihle `veri/bilanco_sorulari.csv`'de P1 olarak açık tutulur. "Sıkıntı var" ise 40 §6 hükmü (sarsıldı/bozuldu) işler ve mesajın başına yazılır.
+   - Belirsiz kalan soru, netleşeceği kaynak ve tarihle `veri/bilanco_sorulari.csv`'de P1 olarak açık tutulur. "Sıkıntı var" ise haber kartı sinyal ya da rejim değişikliği sınıfıyla işler ve mesajın başına yazılır.

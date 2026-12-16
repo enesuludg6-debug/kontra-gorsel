@@ -108,3 +108,19 @@ Amaç: düşüşün hisseye/sektöre mi özgü, yoksa sistemik mi olduğunu ve p
 
 ## 11. Mevsimsel ve akış anlatıları (Ö-28)
 "Yıl sonu rallisi", "Ocak etkisi", "seçim yılı" gibi iddialar takvimle değil mekanizmanın ön koşuluyla sınanır: yılbaşından beri büyük kazananlar var mı, fonlar endeksin önünde mi geride mi (yetişme alımı), vergi ertelemesi anlamlı mı, sistematik fonların konumu ne. Ön koşul yoksa iddia kanıt sayılmaz; §3 tablosunda "ön koşul yok" diye işlenir.
+
+## 12. Genişletilmiş makro kurallar (Enes 17.12)
+Hisse analizi kalktı; makro, işin merkezidir. Aşağıdakiler 1-11'e eklenir. Haberlerin işlenişi 25'tedir.
+- **M1 Rejim kadranı (haftalık, pazartesi):** büyüme (ISM, istihdam, GSYH öncüleri) × enflasyon (çekirdek PCE/TÜFE eğilimi) dört kadran + likidite yönü. Rejim değişince sektörlerin o rejimdeki tarihsel davranışı (ESLEME, tarihsel analog) yazılır ve sektör görüşleri sınanır.
+- **M2 Senaryo matrisi bakımı:** `senaryo_matrisi.csv`'nin her değişkeni için kaynak (vadeli faiz, kurum tahmini, opsiyon ima, kendi hesabımız) ve tarih makro defterine yazılır; 2 haftada bir kalibrasyon. Senaryo tanımı ya da olasılığı değişince matris ve `faktor.py --yaz` aynı gün.
+- **M3 Tetikleyici panosu:** her senaryo için 3 öncü gösterge ve eşik (ör. ayı: HY >%4, neocloud borç ihracı iptali, ISM yeni sipariş <48). Eşik aşılınca 70 §2 ölçeğiyle olasılık değişikliği önerisi ve mesajın başında uyarı.
+- **M4 Likidite (haftalık):** Fed bilançosu, Hazine hesabı (TGA), ters repo, banka rezervleri, Hazine ihraç takvimi; yön ve senaryo etkisi.
+- **M5 Kredi (her gün):** HY ve IG primleri, kaldıraçlı kredi ve özel kredi haberleri, AI/neocloud borç ihraçları ve koşulları; basit kredi stres göstergesi (HY primi, değişim hızı, ihraç iptali) makro panosunda.
+- **M6 AI capex köprüsü:** hiper ölçekli şirketlerin capex rehberi toplamı, finansman karışımı (nakit / borç / kira), sipariş ve birikmiş sipariş sinyalleri; makro ile sektör arasındaki ana köprüdür, her çeyrek ve her büyük rehber değişikliğinde güncellenir.
+- **M7 Küresel:** Çin büyüme ve ihracat, Japonya faiz/yen (taşıma işlemi), Avrupa, Tayvan ve Kore ihracat verisi (yarı iletken öncüsü), haftalık.
+- **M8 Enerji ve emtia:** petrol, doğalgaz, ABD elektrik fiyatları ve şebeke bağlantı kuyrukları (veri merkezi), bakır; ilgili sektörlere etkisiyle.
+- **M9 Politika ve düzenleme:** ihracat kontrolleri, gümrük, veri merkezi izin ve moratoryumları, enerji politikası, Fed üye değişiklikleri; karar tarihleri olay takvimine (25 H8).
+- **M10 Piyasa ile görüş farkı tablosu (her gün):** Fed yolu, 10y, HY, SPY, yarı iletken fazlası için piyasanın fiyatladığı ile senaryolarımızın ağırlıklı beklentisi yan yana; fark büyükse neden bizim farklı düşündüğümüz yazılır (6. bölümle birlikte).
+- **M11 Kırmızı takım (haftalık):** en güçlü karşıt makro tez tek başına savunulur; çürütülemeyen kısmı ayı ya da boğa olasılığına yansır.
+- **M12 Tahmin karnesi:** her makro tahmin ölçülebilir ve tarihli `09`'a girer; senaryo isabeti aylık (80).
+- **M13 Makro → sektör aktarımı:** makro görüş cümlesi değişince 13 sektörün her biri için tek satır "bu değişiklik sektöre ne yapar" yazılır; puanı değişen sektör mesaja girer.

@@ -61,7 +61,7 @@ Genel kural ve tweet tarafı: `invest/UW_YOK.md` (tweet sohbeti, 16.12 19:54; ik
 | Kurum notları ve hedefler | WebSearch + haber sayfası (TipRanks/MarketBeat özetleri ikincil sayılır) | AV EARNINGS_ESTIMATES analist sayısı | — |
 | İçeriden işlemler (Form 4) | AV INSIDER_TRANSACTIONS (1 istek) | EDGAR Form 4 (sec.gov izinliyse) | openinsider WebFetch |
 | Kurumsal sahiplik / 13F | AV INSTITUTIONAL_HOLDINGS (1 istek) | EDGAR 13F | WebSearch |
-| Açığa satış | Nasdaq/FINRA ayda iki yayımlanan short interest (WebFetch) | X/haber (iddia olarak) | Ödünç ücreti ve kullanım oranı bulunamazsa "veri yok"; 40 §14-4 eksik satırı yazılır |
+| Açığa satış | Nasdaq/FINRA ayda iki yayımlanan short interest (WebFetch) | X/haber (iddia olarak) | Ödünç ücreti ve kullanım oranı bulunamazsa "veri yok"; sektör tablosunda "veri yok" |
 | Opsiyon akışı, put/call (Ö-1 zayıf kanıt) | AV HISTORICAL_OPTIONS (dünkü zincir: OI, IV, greek; 1 istek) | X'teki akış hesapları (iddia) | Atlanır, "veri yok" |
 | SPY IV vade yapısı, GEX (20 §9) | VIX: FRED `VIXCLS`, VIX3M: FRED `VXVCLS` | AV HISTORICAL_OPTIONS SPY (haftalık 1 istek): ATM IV'ler ve OI×gamma kendi hesabımız | Atlanır, vol panosunda "veri yok" |
 | Getiri eğrisi, kredi primi | FRED / Hazine CSV (değişmez) | — | — |
@@ -81,7 +81,7 @@ Genel kural ve tweet tarafı: `invest/UW_YOK.md` (tweet sohbeti, 16.12 19:54; ik
 - Kore yarı iletken ihracatı
 - ERCOT/PJM büyük yük verileri
 
-Her gösterge için yıllık değişim, 3 aylık eğilim ve rehberle uyum yazılır. ±%15 sapma 40 §6 tetikleyicisidir. Gösterge önce 4-8 çeyreklik geçmişle sınanır; ilişkisi zayıfsa sepetten çıkarılır.
+Her gösterge için yıllık değişim, 3 aylık eğilim ve rehberle uyum yazılır. ±%15 sapma haber kartı (25) ve sektör oturumu tetikleyicisidir. Gösterge önce 4-8 çeyreklik geçmişle sınanır; ilişkisi zayıfsa sepetten çıkarılır.
 
 ## 5. Devir (yeni hesap ya da sohbet)
 `README.md` "Devir kontrol listesi" eksiksiz uygulanır:

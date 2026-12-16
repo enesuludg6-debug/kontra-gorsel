@@ -1,5 +1,7 @@
 # Eşleme: v1 kuralı → v2'deki yeri (14.12.2026)
 
+> 17.12: 40_HISSE kaldırıldı (sistem/arsiv/). Aşağıdaki eşlemelerde 40 geçen satırlar tarihsel kayıttır.
+
 Hiçbir onaylı kural düşürülmedi. "Değişti" yazanlar Enes'in 14.12 v2 kararıyla birleştirildi ya da sadeleştirildi. Eski metinler `arsiv_v1/` içinde.
 
 ## 12_gunluk_arastirma.md

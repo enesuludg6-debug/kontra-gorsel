@@ -23,7 +23,7 @@
 5. **Hüküm:** makro uyum, en iyi havuz hisseleri (hisse kuyruğuna), ağırlık önerisi (70 çerçevesiyle).
 
 - **Her oturumda asgari:** 15 okunan kaynak; 6 ayrı X araması (talep, arz/fiyat, rakipler, tedarik zinciri, boğa, ayı); en az bir başka sektörle kıyas; 1 muhakeme kartı.
-- **Beklenti evresi etiketi:** 40 §10. 13.03.2027'ye kadar yalnız etiket olarak yazılır.
+- **Beklenti evresi etiketi:** `veri/sektor_evre.csv` (tanım arşiv 40 §10). 13.03.2027'ye kadar yalnız etiket olarak yazılır.
 
 ## 3. Defter
 `arastirma/sektor/<sektör>.md` dosyası iki bölümden oluşur:
@@ -95,14 +95,17 @@ Program `kod/faktor.py`; U1-U11 kodda, diğerleri süreç kuralıdır. Formül v
 ## 7. Sektör içinde hisse ayrımı (hisse analizi YOK (Enes 16.12 22:28))
 Sektör oturumunun finansal kıyas tablosu (§2-4) sektördeki her havuz hissesi için satır içerir: büyüme, marj, nakit, borç, değerleme, kazanç kalitesi bayrakları (`kalite.py` + `sec_tablo.py`), satın alma hariç büyüme, makro uyum puanı (`faktor.py`). Aşağıdaki huni bu tabloya uygulanır; ayrı hisse oturumu açılmaz.
 
-## 7-eski. Sektör içinde en iyi hisseyi seçme hunisi (yalnız havuz hisseleri)
-1. **Sert eleme:**
-   - pist ≥18 ay ya da kendi nakdiyle büyüme (40 §5)
-   - kazanç kalitesinde kırmızı bayrak yok (40 §4-1)
-   - (16.12'den beri eleme değil, not: göreceli güç kendi beta grubunda alt %25'te mi; 40 §8, 75 §3-5)
-   
-   Eleme nedeni yazılır.
-2. **Sıralama:** isimsiz ön puan ve puan kartı (40 §9, §12), risk/getiri (40 §13). Önce isimsiz, sonra isimli.
-3. **Seçim:** portföye marjinal katkı ve eşleşme kartı (70 §9).
-4. **Darboğaz sahibi:** sektörde fiyatlama gücünün kimde olduğu ölçülür: girdi maliyeti artarken brüt marjı rakiplere göre korumak ya da artırmak (son 4-8 çeyrek). Darboğazı tutan öne, darboğazın çözüldüğü yerdeki geriye yazılır.
-5. **Elenenlerin takibi:** her aşamada elenenler ve nedenleri `veri/huni_elenenler.csv`'ye yazılır. Getirileri çeyreklik modülde seçilenlerle kıyaslanır; elenenler sürekli daha iyi gidiyorsa eleme kuralları gözden geçirilir.
+## 8. Genişletilmiş sektör kuralları (Enes 17.12)
+Hisse analizi kalktı; şirket verisi yalnız sektör sinyalidir. Aşağıdakiler 1-7'ye eklenir.
+- **S1 Makro köprü:** her sektörün defterinde hangi makro değişkene nasıl bağlı olduğu (mekanizma) ve senaryo başına mekanizma puanı (U17) yazılır; `faktor.py` ölçümüyle >3 farkta kart.
+- **S2 Döngü evresi:** talep, kapasite/arz, fiyatlama gücü ve stok dört satırla; evre etiketi (erken / orta / geç / düşüş) gerekçesiyle `veri/sektor_evre.csv`'de.
+- **S3 Öncü göstergeler:** sektör başına en az 3 (90 §4), aylık; ±%15 sapma haber kartı ve sektör oturumu tetikleyicisi.
+- **S4 Haber akışı:** sektör defterinde "son 30 gün" bölümü: 25'teki haber kartlarının tek satırlık özeti; sektör haftada en az 3 kart.
+- **S5 Sektörler arası yayılım:** `veri/zincir.csv` (müşteri → tedarikçi → rakip). Bir sektörde sinyal sınıfı haber, zincirdeki sektörlerin defterine de tek satır yazılır.
+- **S6 Sektör değerlemesi:** sepet ileri F/K ve tarihsel aralığı, ters DCF ile ima edilen büyüme; "makro uyumu iyi ama pahalı" ayrımı yazılır.
+- **S7 Rakip portföy kıyası:** rakiplerin sektör ağırlıkları (75) ile bizim sektör sıramız haftalık; en büyük fark için "hangi makro varsayım onları haklı çıkarır".
+- **S8 Sektör karnesi:** sektör sırası ile sonraki 1 ve 3 ayın sektör sepeti getirisi arasındaki sıra korelasyonu aylık (80).
+- **S9 Sektörün nabzı:** havuz şirketlerinin bilanço ve rehberleri sektör tablosuna satır olarak girer (gelir büyümesi, marj, sipariş, rehber, müşteri yoğunlaşması, yönetim sözleri); şirket hükmü yazılmaz, sektör hükmü yazılır.
+- **S10 Görüş puanı tazeliği:** 13 sektörün hepsi kalite /30 ile puanlanır; puanı olmayan ya da 30 günden eski sektör kuyrukta öne alınır (17.12: savunma, yazılım/siber, uzay, neocloud, yarı iletken ekipman, sağlıkta AI, bellek).
+- **S11 Ağırlık sırası:** önce sektör ağırlıkları (birleşik sektör puanı, U22), sonra sektör içinde hisseler güven ayarlı uyum sırasıyla (U21); her öneri `yaris.py --aday` ile.
+- **S12 Asgariler:** sektör oturumu 15 gerçekten okunan kaynak, 6 ayrı X araması, en az 1 başka sektörle kıyas, 1 muhakeme kartı; ajanın SAYIM satırı tutmazsa geri gönderilir.

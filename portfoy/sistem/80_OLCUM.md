@@ -14,7 +14,7 @@ Amaç: sistemin daha iyi karar üretip üretmediğini ölçmek ve değer katmaya
   - Sonuç `veri/kaynak_agirlik.csv`.
 - **Muhakeme hataları:** `veri/muhakeme_hatalari.csv`; hata türleri sayılır. Ayda bir en sık 2 tür `11_dersler.md`'ye yazılır ve kartlarda ek kontrol olur. Süreç ile sonuç ayrı değerlendirilir.
 - **Hakem karnesi:** `veri/hakem_karnesi.csv`.
-- **Söz karnesi:** 40 §2.
+- **Söz karnesi:** yönetim sözleri sektör oturumunda sektör düzeyinde izlenir (30 §8-S9); `veri/yonetim_soz_karnesi.csv`.
 
 ## 2. Haftalık modül (her pazartesi)
 0. 14.12 eklenenler: senaryo işaret panosu (20 §7), kör nokta taraması (20 §8), faktör maruziyeti (§7), isimsiz tablo (70 §8), fırsat maliyeti (70 §10), Brier biz/piyasa/kurum (§6). 14.12 akşam: volatilite ve koruma talebi panosu + piyasa yapıcı pozisyonlanması + akış verisi (20 §9), korelasyon riski (§8).
@@ -43,7 +43,7 @@ Amaç: sistemin daha iyi karar üretip üretmediğini ölçmek ve değer katmaya
 3. Enes ile Claude isabeti.
 4. En az 5 karar varsa eşik ayarı (`10_karar_karnesi.md`). Dersler `11_dersler.md`'ye.
 5. Kapsam sektörlerinin tam yenilenmesi (02 yöntemi; hedef sektör ağırlıkları).
-6. Büyük şirket yanlılığı denetimi (40 §9-6).
+6. Büyük şirket yanlılığı denetimi (60 §9).
 7. **Sistem denetimi:**
    - Hangi modül ya da kural karar kalitesine katkı yaptı (tahmin isabeti, karar sonucu), hangisi yapmadı?
    - Katkısızlar kaldırma önerisi olarak Enes'e gider.

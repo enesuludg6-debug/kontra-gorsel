@@ -94,7 +94,7 @@ Her iki durumda da karşıt görüşün en güçlü hali yazılır.
 ## 10. Fırsat maliyeti taraması (haftalık)
 - Her hafta portföydeki en zayıf hisse ile havuzdaki en iyi aday kıyaslanır. Kıyas risk/getiri ve olasılık üzerinden yapılır.
 - Fark iki hafta üst üste eşiği geçerse (risk/getiride +0,5x ve olasılıkta +10 puan) eşleşme kartıyla değişim önerisi değerlendirilir. Tek haftalık fark gürültü sayılır.
-- Aday yalnız havuzdan seçilir ve olgun olmalıdır (40 §1).
+- Aday yalnız havuzdan seçilir; makro uyum puanı güncel ve sektörü en az 1 oturum görmüş olmalıdır (30 §6-c).
 
 ## 11. Pozisyon büyüklüğü önerisi
 - Önerilen ağırlık şu formülle bulunur: temel ağırlık × olasılık katsayısı × kanıt sağlamlığı katsayısı × aşağı yön katsayısı.

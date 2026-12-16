@@ -18,7 +18,7 @@
 2. Beklenen getiri (16.12 22:28'den beri) bizim MAKRO görüşümüzden gelir: `veri/makro_uyum_hisse.csv` beklenen 12 ay (senaryo matrisi × ölçülmüş duyarlılık; `faktor.py`). Hisse tez kartları dondurulduğu için kullanılmaz. Geçmiş yılın momentumu ve sıfır yön yalnız ters sınamadır; üçü ters yönü gösteriyorsa öneri güveni düşürülür.
 3. **Rakip farkı (aktif pay):** rakiplerle aynı hisseyi tutmak sırayı değiştirmez; sıra, rakiplerden FARKLI tuttuğumuz ve haklı çıktığımız yerden gelir. Öneri kartında "bu öneri hangi rakibe karşı neyi değiştiriyor" satırı zorunlu.
 4. **Nakit:** rakiplerin nakdi ~%0. Bizim nakit payı ilk-2 olasılığına etkisiyle her mesajda yazılır; nakdi kullanma kararı Enes'indir (00 §2-4), Claude yalnız ölçer ve "ben olsam" der.
-5. Göreceli güç (40 §8) artık hedef değil, **önemli bir ayrıntı**: puan kartında normal ağırlık (1 kat), iki benzer aday arasında belirleyici, fiyatın temel hikâyeyi doğrulayıp doğrulamadığını gösteren ayrı satır.
+5. Göreceli güç (betaya göre fazla getiri; tanım arşiv 40 §8) artık hedef değil, **önemli bir ayrıntı**: puan kartında normal ağırlık (1 kat), iki benzer aday arasında belirleyici, fiyatın temel hikâyeyi doğrulayıp doğrulamadığını gösteren ayrı satır.
 6. **Dürüstlük:** sıralama hedefi yoğunlaşmayı ve riski artırmaya iter. Her öneride ilk-2 olasılığının yanında son sıraya düşme olasılığı ve ayı senaryosu kaybı da yazılır. Tavanlar kaldırıldı (Enes 16.12 22:22); bu yüzden yoğunlaşma payı (en büyük hisse ve sektör) her öneride yazılır.
 
 ## 4. Mesaja yansıma

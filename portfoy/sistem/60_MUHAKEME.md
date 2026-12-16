@@ -89,4 +89,4 @@ Her katmanın en önemli çelişkisi 2-3 satırla yazılır: "A diyor X, B diyor
 - sahiplik etkisi ("bugün sıfırdan alır mıydık?")
 - aşırı güven (karne ne diyor?)
 - kayıp korkusu ve FOMO
-- büyük şirket yanlılığı (40 §9)
+- büyük şirket yanlılığı: kaynak ve kurum notu bolluğu güveni şişirmez, az izlenen şirket ve sektör eşit standartla tartılır
