@@ -48,7 +48,7 @@ Her yeni betik ilk çalıştırmada elle bir kez doğrulanır.
 - **Web:** WebSearch "standard", aramalar aynı turda. Paralı ya da girişli sayfa dolanılmaz.
 
 ## 3-b. Unusual Whales yokken (Enes 16.12: "üyeliği bitireceğim, işler ona bağlı olmadan sorunsuz gitsin")
-Genel kural ve tweet tarafı: `invest/UW_YOK.md` (tweet sohbeti, 16.12 19:54; ikisi tutarlı, AV bölüşümü portföy 10 / tweet 10). Bu bölüm portföyün ayrıntılı sırasıdır. UW bağlayıcısı ToolSearch'te çıkmazsa ya da hata verirse iş DURMAZ, "Kurulum eksik" sayılmaz; aşağıdaki sıra kullanılır. UW varken de bu sıra geçerlidir (UW yalnız son yedek). Asgariler (kaynak, X araması, kart, oturum) değişmez. Bir veri hiçbir yoldan gelmezse "veri yok (UW kapalı)" yazılır: olumsuz puan değildir, yalnız kanıt sağlamlığını düşürür (40 §9).
+Genel kural ve tweet tarafı: `invest/UW_YOK.md` (tweet sohbeti, 16.12 19:54; ikisi tutarlı, AV bölüşümü portföy 10 / tweet 10). Bu bölüm portföyün ayrıntılı sırasıdır. UW bağlayıcısı ToolSearch'te çıkmazsa ya da hata verirse iş DURMAZ, "Kurulum eksik" sayılmaz; aşağıdaki sıra kullanılır. UW varken de bu sıra geçerlidir (UW yalnız son yedek). Asgariler (kaynak, X araması, kart, oturum) değişmez. Bir veri hiçbir yoldan gelmezse "veri yok (UW kapalı)" yazılır: olumsuz puan değildir, yalnız kanıt sağlamlığını düşürür (60 §9).
 
 **Alpha Vantage bütçesi:** ücretsiz plan, günde 25 istek, tweet tarafıyla ortak. Portföy en çok **10/gün** kullanır (sabah motoru 6, hisse hattı 4); toplu fiyat (REALTIME_BULK_QUOTES) paralı, kullanılmaz. Kullanılan istek sayısı `05`'teki günlük satıra yazılır.
 
