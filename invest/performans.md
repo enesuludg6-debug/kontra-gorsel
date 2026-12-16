@@ -546,3 +546,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 16.12 | 19:39 | VERI | $GOOGL 2027 kâr beklentisinin 17;6 katından; $AMZN ise 23;5  | logo | 6b22b7228014a41d8daac260 |
 | 16.12 | 19:42 | SONDAKIKA | $ANT ve $ARM; 1 yıldır birlikte geliştirdikleri standardı la | logo | 6b22becfa1a061ab95c213a9 |
 | 16.12 | 20:40 | VERI | $VRT 14 Mayıs'tan 14 Aralık'a kadar %55 düştü; ama üçüncü çe | logo | 6b22cc691ef302c1842eebb1 |
+| 16.12 | 21:10 | SONDAKIKA | Anthropic ($ANT); Nvidia ($NVDA) çipi almak için 17 milyar d | logo | 6b22cc691ef302c1842eed8e |
