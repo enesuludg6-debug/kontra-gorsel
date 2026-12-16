@@ -27,14 +27,15 @@ Her gün, bu sırayla. Bir adım bitmeden sonrakinin puanı yayımlanmaz (P1).
 
 **P8 Karne (aylık, 80):** günlük listenin ilk 10'u ile son 10'unun sonraki 1 ve 3 aylık getiri farkı; sektör sırasının isabeti. İsabet zayıfsa formül için Enes'e kural önerisi.
 
-**P10 Mesaj biçimi** (§7'nin yerine geçer; en çok 40 satır):
+**P10 Mesaj biçimi** (§7'nin yerine geçer; en çok 50 satır):
 1. **Yarış:** sıra ve ilk-2 olasılığı (75).
 2. **Makro:** görüş cümlesi (en çok 3 satır), senaryo olasılıkları, değiştiyse neden.
 3. **Bugünün haberleri:** en çok 5 madde (25 H22).
 4. **Sektörler:** performans puanına göre ilk 5 ve son 3, değişenler ve tek satır neden.
 5. **Günün hisseleri:** ilk 10 (puan, güven), portföy hisselerinin sırası, listeye girenler/çıkanlar ve en zayıf 5. Her biri tek satır "çünkü".
-6. **Fikrimi ne değiştirir:** en yakın tetikleyici ve tarihi.
-7. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
+6. **Beta merdiveni** (70 §12 K10): 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler, her biri tek satır (hisseler ve ağırlıklar, uyum, ayı kaybı, ilk-2 olasılığı).
+7. **Fikrimi ne değiştirir:** en yakın tetikleyici ve tarihi.
+8. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 
 **P11 Zamanlama:** sabah motoru adım 1 + `faktor.py --yaz`; sektör hattı (15:12) 1 sektör oturumu + adım 2-3 yeniden + günün listesi mesajı. Rejim değişikliği sınıfında bir haber gelirse (25 H12) üç adım gün içinde yeniden çalışır.
 
