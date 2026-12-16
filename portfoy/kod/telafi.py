@@ -42,6 +42,15 @@ if m and simdi.hour >= 11:
     son = dt.date(int(m[3]), int(m[2]), int(m[1]))
     if son < simdi.date():
         print(f'MOTOR EKSİK (DURUM son güncelleme {son}, bugün {simdi.date()})'); eksik = True
+# 1b) Hisse hattı (Enes 16.12: günde 4 hisse oturumu; 15:12 görevi) bugün çalıştı mı? 18:00'den sonra bakılır
+try:
+    import json
+    _p = json.load(open(os.path.join(KOK, 'arastirma', 'plan.json'), encoding='utf-8'))
+    _kalan = any(_p['durum'].get(h, {}).get('oturum', 0) < 3 for h in _p['hisse_kuyrugu'])
+    _f = os.path.join(KOK, 'veri', 'hisse_son.txt'); _s = open(_f).read().strip() if os.path.exists(_f) else ''
+    if _kalan and simdi.hour >= 18 and simdi.date() >= dt.date(2026, 12, 17) and _s != simdi.strftime('%Y-%m-%d'):
+        print(f"HİSSE HATTI EKSİK (son {_s or 'yok'}): 'Portföy: hisse hattı' görevini çalıştır"); eksik = True
+except Exception as e: print('hisse hattı kontrolü atlandı:', e)
 # 2) Yarım kalan işler (sohbet ya da görev ortasında kesilen)
 for r in oku():
     if r['durum'] == 'acik':

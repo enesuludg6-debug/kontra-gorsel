@@ -21,7 +21,7 @@ Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 | Modül | Ne zaman | Rehber |
 |---|---|---|
 | **Makro** | Her gün, sıkı (Enes 14.12) | 20 |
-| **Araştırma işleri** | Her gün: 1 sektör + 2 hisse oturumu, §3'e göre seçilir | 30, 40 |
+| **Araştırma işleri** | Her gün: sabah 1 sektör + 2 hisse oturumu; hisse hattında (15:12, §9) 2 hisse oturumu daha; §3'e göre seçilir | 30, 40 |
 | **Haber ve tez sağlığı** | Her gün: havuz ve portföy hisseleri | 40 §6 |
 | **Bilanço hazırlığı** | Havuz bilançosundan 10 iş günü önce, 2 iş günü öncesine kadar | 50 §1 |
 | **Bilanço günü / sonrası** | Havuz hissesinin açıklamasından sonraki ilk iki oturum | 50 §3 |
@@ -35,7 +35,7 @@ Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 Takvim: `veri/takvim.csv` (makro olaylar ve dönemsel modüller) ve `veri/bilanco_takvimi.csv` (havuz ve rakipler). Yeni olay öğrenilince aynı gün takvime eklenir.
 
 ## 3. Bilginin değeri: hangi işi bugün yapalım?
-Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasitenin neye harcanacağını `gunun_isi.py` puanla sıralar.
+Günlük kapasite: 1 sektör oturumu + 4 hisse oturumu (Enes 16.12: sabah motorunda 2, hisse hattında 2; derinlik ve asgariler aynı, havuzdaki 34 hissenin hepsi 3 oturum). Hisseyi `gunun_isi.py` "HİSSE SEÇİMİ" bölümü seçer: zorunlu (sarsıldı/bozuldu, bilanço hazırlığı) → portföy → yarım kalan → puan; aynı hisse aynı gün iki kez çalışılmaz (`durum.<T>.oturum_tarih` her oturumda yazılır). Bu kapasitenin neye harcanacağını `gunun_isi.py` puanla sıralar.
 1. **Puan:** her aday iş (yarım sektör/hisse oturumu, açık P1/P2 soru, bekleyen karar) için:
    - **Önem:** P1 = 3, P2 = 2, P3 = 1.
    - **Yakınlık:** bağlı karar ya da bilanço tarihi ne kadar yakın: 14 / (14 + gün).
@@ -78,7 +78,8 @@ Günlük kapasite: 1 sektör oturumu + 2 hisse oturumu (Enes 12.12). Bu kapasite
 - **Bütçe (Claude kullanımı önceliklidir):**
   - Sıradan gün en çok ~700 bin token.
   - Bilanço, veri ve derin modül günleri en çok ~1,1 milyon token.
-  - X kredisi günde en çok ~12.000.
+  - Hisse hattı ayrı bütçedir: ~750 bin token, X en çok ~7.000 kredi (Enes 16.12).
+  - X kredisi sabah motorunda en çok ~12.000.
   - Bütçe aşılacaksa asgariler korunur; düşük puanlı iş ertesi güne kalır. Bu durum mesajda tek satırla yazılır.
 - Kaynak kuralları: 90 §3 (FRED/Hazine önce, sec.gov ilk denemede açılmazsa tekrar yok, UW fiyat için günlük kapanış, Apify yalnız yedek).
 
@@ -114,7 +115,17 @@ Kullanım sınırı ya da hata yüzünden yarım kalan iş, Enes bir şey yazmad
 1. **Yarım iş kaydı:** sohbette ya da görevde birden çok adımlı bir işe başlanırken önce `python3 kod/telafi.py ac "<işin tam tarifi>" <kaynak>` ile `veri/yarim_isler.csv`'ye yazılır; iş bitince `kapat <no>`. Tarif, başka bir oturumun işi sıfırdan bitirebileceği kadar açık olur.
 2. **Telafi kontrolü (ucuz yol, Enes 15.12 kredi):** önce yalnız betikler: `python3 kod/telafi.py` ve `python3 kod/motor_kilit.py durum`. İkisi de sorun göstermiyorsa (TAMAM + CALISTI ya da saat 11:00'den önce) hiçbir şey yapılmaz, `list_triggers` ÇAĞRILMAZ.
    a) "MOTOR EKSİK" / CALISMADI (11:00 sonrası): `list_triggers` (enabled true, limit 20) ile "Portföy: motor" görevini bul, `fire_trigger`. Görev yoksa Enes'e PushNotification.
+   a2) "HİSSE HATTI EKSİK" (18:00 sonrası): `list_triggers` ile "Portföy: hisse hattı" görevini bul, `fire_trigger`.
    b) "YARIM <no>": işi bu oturumda tamamla ya da tek seferlik görev ("Portföy: telafi <no>") kur; en çok 3 deneme.
    c) Olay görevinin (TÜFE, ÜFE, PCE, istihdam) bugün çalışıp çalışmadığına yalnız olay günü ve olay saatinden sonra bakılır (`list_triggers` include_completed, limit 20); FAILED ise aynı ad ve prompt ile şimdi + 3 dk.
 3. **Telafi nöbetçisi:** günde 3 kez (09:19, 13:19, 19:19 TSİ). Yalnız 2. maddeyi yapar.
 4. Telafi işi yeni analiz üretmez; yalnız yarım kalanı bitirir. Aynı iş iki kez yapılmışsa (görev + telafi) ikinci sonuç yalnız farkı yazar.
+
+## 9. Hisse hattı (Enes 16.12: "hepsini 3 oturumda yap, derinlik aynı kalsın, günde 4 hisse oturumu")
+- **Görev:** "Portföy: hisse hattı", her gün 15:12 TSİ, yeni oturum. Makro, sektör ve takvim modülü çalıştırmaz.
+- **Başlangıç:** `motor_kilit.py al hisse`; `pano.py`, `ic_baglam.py`, `gunun_isi.py`. Sabah motoru o gün çalışmadıysa yine devam eder.
+- **İş:** `gunun_isi.py` "HİSSE SEÇİMİ"ndeki 2 hisse. Her hisse için 1 ajan (sonnet, `AJAN_ORTAK.md` + 40 ilgili oturum bölümü + defter). Asgariler 40 §1'deki gibi: 20 kaynak, 8 X araması, 1 muhakeme kartı. Kart, tez olasılığı ve karar ana oturumda.
+- **Aday hisse (portföyde olmayan):** tez olasılığı 3. oturumda `veri/tezler.csv`'ye girer; o zamana kadar defterde kalır. 3. oturum sonunda puan kartı ve isimsiz kıyas yazılır. Ekleme önerisi yalnız 70 §4 ve §9 ile.
+- **Kayıt:** defter, kart, kanıt, sorular, `plan.json` (`oturum`, `oturum_tarih`, `sonraki`), `05`, `pano.py`, commit + push. Sabah motorunun dosyalarına (makro, sektör defteri) dokunulmaz.
+- **Mesaj:** kısa (en çok 12 satır): hisse başına 2-3 satır (ne öğrendim, olasılık değişti mi, açık risk) + kalan oturum sayısı. Denetim kuralı (00 §3-6) geçerlidir.
+- **Bitiş:** kuyrukta 3 oturumu dolmamış hisse kalmayınca görev Enes'e bildirir ve kendini durdurur (`update_trigger enabled=false`). Bakım döngüsü sabah motorunda sürer.

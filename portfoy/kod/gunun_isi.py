@@ -50,9 +50,17 @@ for k in list(puan):  # 3 oturumu bitmiş ve son 30 günde tam analizi yapılmı
     if d.get('oturum', 0) >= 3 and d.get('son_tam_analiz') and (bug - dt.date.fromisoformat(d['son_tam_analiz'])).days < 30 and d.get('tez_sagligi') not in ('sarsıldı', 'bozuldu'): del puan[k]
 zorunlu = [m.split(': ')[1].split(' ')[0] for m in mod if m.startswith('Bilanço hazırlığı')]
 sira = sorted(puan.items(), key=lambda x: -x[1])
-print('\n== Hisse iş sırası (bilginin değeri; zorunlu önce)')
-for h in zorunlu: print(f'- {h}: ZORUNLU (bilanço hazırlığı)')
-for h, v in sira[:6]: print(f'- {h}: {v:.2f}  (oturum {plan["durum"].get(h, {}).get("oturum", 0)}, tez {tez.get(h, "-")})')
+# Seçim (Enes 16.12: günde 4 hisse oturumu = sabah 2 + hisse hattı 2; herkese 3 oturum): önce zorunlu, sonra portföy, yarım kalan, puan
+kuyruk = plan.get('hisse_kuyrugu', []); K = lambda h: plan['durum'].get(h, {})
+aday = [h for h in kuyruk if K(h).get('oturum', 0) < 3 and K(h).get('oturum_tarih') != bug.isoformat()]
+zor = lambda h: h in zorunlu or str(K(h).get('tez_sagligi', '')).startswith(('sarsıldı', 'bozuldu'))
+aday.sort(key=lambda h: (not zor(h), h not in agirlik, K(h).get('oturum', 0) == 0, -puan.get(h, 0), kuyruk.index(h)))
+kalan = sum(3 - min(K(h).get('oturum', 0), 3) for h in kuyruk)
+print('\n== HİSSE SEÇİMİ (bu oturumda bu 2 hisse) ==')
+for h in zorunlu:
+    if h not in aday: print(f'- {h}: ZORUNLU bilanço hazırlığı (50 §1; seçimden birinin yerine)')
+for h in aday[:2]: print(f"- {h}: oturum {K(h).get('oturum', 0) + 1}/3" + (' · ZORUNLU' if zor(h) else '') + f" · puan {puan.get(h, 0):.2f} · tez {tez.get(h, '-')}")
+print(f"sıradaki: {', '.join(aday[2:8]) or 'yok'} | kalan {kalan} oturum, günde 4 ile {-(-kalan // 4)} gün")
 sk = plan.get('sektor_kuyrugu', [])
 yarim = [s for s in sk if 0 < plan['durum'].get(s, {}).get('oturum', 0) < 5]
 print('\n== Sektör: ' + (f'{yarim[0]} (yarım, sürer)' if yarim else (sk[0] if sk else 'bakım döngüsü (30 §5)')))

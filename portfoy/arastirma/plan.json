@@ -133,7 +133,8 @@
    "x_arama_toplam": 10,
    "kurum_toplam": 12,
    "olgun": false,
-   "beklenti_evresi": "2 (kabul)"
+   "beklenti_evresi": "2 (kabul)",
+   "oturum_tarih": "2026-12-16"
   },
   "AMZN": {
    "tur": "hisse",
@@ -148,7 +149,8 @@
    "son_kontrol": "2026-12-16",
    "bekleyen": "yok",
    "beklenti_evresi": "2 (kabul)",
-   "pist_ay": "9,8 (3Ç hızı) / 18 (hatlarla) / 29 (12 ay)"
+   "pist_ay": "9,8 (3Ç hızı) / 18 (hatlarla) / 29 (12 ay)",
+   "oturum_tarih": "2026-12-16"
   },
   "DELL": {
    "tur": "hisse",
@@ -246,7 +248,8 @@
  },
  "sistem": "v2 (14.12.2026; sistem/10_MOTOR.md)",
  "son_derin": "2026-12-12",
- "secim_17_12": "DELL 1/3 (zorunlu, 10 §3-2) + AVGO 2/3 (yarım, 10 §3-1) + elektrik 5/5; JBL rakip bilançosu. AMZN 2/3 18.12 (MU bilançosu ile aynı gün).",
+ "secim_17_12": "Seçimi artık kod/gunun_isi.py 'HİSSE SEÇİMİ' yapar (sabah 2 + hisse hattı 2).",
  "secim_16_12": "AMZN 3,35 ve AVGO 3,32 en yüksek puan; sektör yarım (4/5). Soru odaklı ek: bellek döngüsü, VRT emtialaşma, ORCL cevapsız sorular.",
- "kuyruk_notu": "16.12 Enes: havuz 36 hisse. Makro uyum filtresiyle dışarıda bırakılan 11 hisse kuyruğa eklendi; toplam 34 kullanılabilir (10 portföy + 24 aday). HPSA ve DATA kullanılamıyor."
+ "kuyruk_notu": "16.12 Enes: havuz 36 hisse. Makro uyum filtresiyle dışarıda bırakılan 11 hisse kuyruğa eklendi; toplam 34 kullanılabilir (10 portföy + 24 aday). HPSA ve DATA kullanılamıyor.",
+ "hiz": "Enes 16.12: 34 hissenin hepsi 3 oturum, derinlik aynı, günde 4 hisse oturumu."
 }
