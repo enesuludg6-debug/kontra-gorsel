@@ -11,7 +11,8 @@ OTOMATİK:
   x_api/tara.py her taramanın sonunda `tara` modunu çağırır -> ilgili $TICKER geçen X gönderileri kutuya (tweet atılsın atılmasın).
   kayit.py her tweet kaydında ilgili $TICKER geçiyorsa konu + kaynak satırını kutuya yazar.
 ELLE (tweet tarafı araştırmada bulduğu ham bilgi için, ör. bülten rakamı, 8-K, analist notu):
-  python3 invest/portfoye_ilet.py ilet --tik ORCL,AMZN --bilgi "<ham olgu, rakamıyla>" --kaynak "<URL ya da belge>"
+  python3 invest/portfoye_ilet.py ilet --tik ORCL,AMZN --bilgi "<ham olgu, rakamıyla>" --kaynak "<URL ya da belge>" [--cikarim "<etki yolu>"] [--soru ".."]
+  (Enes 16.12 19:44) Haberdeki şirket portföyde/listede olmasa da portföyü dolaylı etkiliyorsa iletilir: --tik'e etkilenen portföy/ilgili hisseleri yaz, --cikarim'a kısa etki yolu.
 PORTFÖY TARAFI:
   python3 invest/portfoye_ilet.py oku      -> okunmamışları yazar ve okundu işaretler (portfoy/gelen/.okundu)
   python3 invest/portfoye_ilet.py durum    -> okunmamış sayısı"""
@@ -105,7 +106,7 @@ def oku():
     yeni = L[son:]
     for l in yeni:
         k = json.loads(l)
-        print(f"- [{k['z']}] {k['tur']} {','.join(k['tik'])} {k.get('kim', '')}: {k['bilgi'][:400]} | {k.get('kaynak', '')}" + (f"\n    ARAŞTIRILACAK SORU/KUŞKU: {k['soru']}" if k.get('soru') else ""))
+        print(f"- [{k['z']}] {k['tur']} {','.join(k['tik'])} {k.get('kim', '')}: {k['bilgi'][:400]} | {k.get('kaynak', '')}" + (f"\n    TWEET TARAFI ÇIKARIMI (doğrula, karar sende): {k['cikarim']}" if k.get('cikarim') else "") + (f"\n    ARAŞTIRILACAK SORU/KUŞKU: {k['soru']}" if k.get('soru') else ""))
     if not yeni: print("İLETİ KUTUSU: yeni kayıt yok")
     os.makedirs(os.path.dirname(OKUNDU), exist_ok=True); open(OKUNDU, "w").write(str(len(L)))
 
@@ -127,6 +128,12 @@ if __name__ == "__main__":
         kayit = {"tur": "TWEET-ARASTIRMA", "tik": tk, "bilgi": bilgi, "kim": "tweet tarafı", "kaynak": g("--kaynak"),
                  "ref": "m:" + hashlib.sha1((bilgi + soru).encode()).hexdigest()[:16]}
         if soru: kayit["soru"] = soru
+        # Enes 16.12 19:44: portföyde/izleme listesinde OLMAYAN şirketin haberi de, portföyü dolaylı etkiliyorsa iletilir; çıkarım (--cikarim) kısa ve gerekçeli yazılır
+        # (hangi portföy/ilgili hisseyi neden etkiler). Al/sat/ağırlık önerisi YOK; karar ve değerlendirme portföy tarafında.
+        cikarim = g("--cikarim")
+        if re.search(r"(?i)\b(ben olsam|öneri|al\b|sat\b|azalt|artır)", cikarim):
+            sys.exit("İLET HATA: --cikarim yalnız etki yolu olmalı (hangi hisse, neden); al/sat/ağırlık önerisi yok.")
+        if cikarim: kayit["cikarim"] = cikarim; kayit["ref"] = "m:" + hashlib.sha1((bilgi + soru + cikarim).encode()).hexdigest()[:16]
         n = yaz([kayit])
         print("portföye iletildi" if n else "zaten iletilmiş")
     elif a[0] == "kayit":  # kayit.py çağırır: konu + kaynak satırı
