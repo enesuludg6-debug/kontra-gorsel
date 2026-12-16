@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""V5 TOPLU ÜRETİM (Enes 16.12: az kredi, günde 20 tweet). Günde 2 oturum x 10 tweet, Buffer'a zamanlı.
+"""V5 HAFİF NABIZ (Enes 16.12: az kredi, günde 20 tweet). Günde 10 nabız x 2 tweet.
   printf %s '<anahtar>' | python3 v4/toplu.py tara     -> kilit + geniş tarama + bugünkü konular (tek çıktı)
   python3 v4/toplu.py hazirla <taslak.json>            -> kapı + logo + saatler; create_post listesi
   python3 v4/toplu.py kaydet <sonuc.json>              -> kayıt + asset önbelleği + push
@@ -29,7 +29,7 @@ def tara():
     ben = os.environ.get("CLAUDE_CODE_ACCOUNT_UUID", ""); m = re.search(r"^HESAP_ID: *(\S+)", ak, re.M)
     if m and ben and m.group(1) != ben:
         print("DUR: aktif hesap başka. Hiçbir şey yapma."); return
-    saat = "12" if simdi.hour < 14 else "7"
+    saat = "12" if simdi.hour == 10 else "2"
     r = sh(["python3", "x_api/tara.py", saat], env=dict(os.environ, ZORLA="1"))
     R = oku(os.path.join(D, "x_api", "tarama_son.json"), [])
     if r.returncode or not R: print("TARAMA HATA:", (r.stdout + r.stderr)[-400:])
@@ -44,16 +44,13 @@ def tara():
 
 def saatler(n):
     bas = simdi + dt.timedelta(minutes=3)
-    bit = simdi.replace(hour=16 if simdi.hour < 16 else 23, minute=50, second=0, microsecond=0)
-    if bit <= bas: return []
-    ara = max(dt.timedelta(minutes=12), (bit - bas) / max(n - 1, 1))
-    return [t for t in (bas + ara * i for i in range(n)) if t <= bit + dt.timedelta(minutes=1)]
+    return [bas + dt.timedelta(minutes=30) * i for i in range(n)]
 
 def hazirla(yol):
     T = json.load(open(yol, encoding="utf-8")); cache = oku(CACHE, {}); gecen = []
     kuru = os.environ.get("KURU")
     for i, t in enumerate(T):
-        if len(gecen) >= 10: break
+        if len(gecen) >= 2: break
         env = dict(os.environ, SAGLAMA=t.get("saglama", ""))
         r = sh(["python3", "v4/kapi.py", t.get("tur", "VIRAL")], input=t["metin"], env=env)
         if r.returncode:
@@ -88,10 +85,10 @@ def kaydet(yol):
     for i, bid in s.get("post", {}).items():
         x = L[int(i)]
         r = sh(["python3", "kayit.py", "--saat", x["dueAt"][11:16], "--tur", x["tur"], "--konu", x["metin"][:60],
-                "--duzen", "alinti" if x["retweet"] else "logo", "--buffer", bid, "--dosya", x["dosya"], "--dongu", "V5 toplu; zamanlı"])
+                "--duzen", "alinti" if x["retweet"] else "logo", "--buffer", bid, "--dosya", x["dosya"], "--dongu", "V5 nabız; zamanlı"])
         if r.returncode: print("KAYIT HATA", i, (r.stdout + r.stderr)[-150:])
         else: n += 1
-    r = sh(["python3", "v4/nabiz.py", "bitir", f"V5 toplu: {n} tweet zamanlandı"])
+    r = sh(["python3", "v4/nabiz.py", "bitir", f"V5 nabız: {n} tweet zamanlandı"])
     print(n, "kayıt |", r.stdout.strip()[-60:])
 
 if __name__ == "__main__":
