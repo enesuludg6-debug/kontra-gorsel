@@ -42,6 +42,12 @@ def tara():
     for l in [l for l in dongu()[-150:] if (l.startswith(f"- {g}") or f"({g})" in l) and "Buffer" in l]:
         print("  " + l[:170])
 
+ALINTI_GUNLUK = 3   # Enes 16.12: günde en fazla 3 alıntı tweeti
+
+def alinti_say(gun):
+    """DONGU.md'ye göre o gün (GG.AA) atılan/zamanlanan alıntı sayısı."""
+    return sum(1 for l in dongu() if f"({gun})" in l and "(alinti)" in l and "Buffer" in l)
+
 def saatler(n):
     bas = simdi + dt.timedelta(minutes=3)
     return [bas + dt.timedelta(minutes=30) * i for i in range(n)]
@@ -56,8 +62,16 @@ def hazirla(yol):
         if r.returncode:
             print(f"DUR #{i}:", " | ".join(l.strip() for l in r.stdout.splitlines() if "DUR  " in l)[:300]); continue
         gecen.append(t)
-    z = saatler(len(gecen)); liste = []
+    z = saatler(len(gecen)); liste = []; yeni = {}
     for t, s in zip(gecen, z):
+        gun = s.strftime("%d.%m")
+        if t.get("retweet"):
+            # günlük sınır ve nabız başına 1; fazlası logolu tweete döner
+            if yeni.get("nabiz", 0) >= 1 or alinti_say(gun) + yeni.get(gun, 0) >= ALINTI_GUNLUK:
+                t = dict(t, retweet="")
+                print("ALINTI SINIRI: logoya çevrildi:", t["metin"][:50])
+            else:
+                yeni["nabiz"] = 1; yeni[gun] = yeni.get(gun, 0) + 1
         tik = (t.get("tik") or "").lstrip("$").upper(); x = {"metin": t["metin"], "tur": t.get("tur", "VIRAL"), "tik": tik,
              "dueAt": s.strftime("%Y-%m-%dT%H:%M:00+03:00"), "retweet": t.get("retweet", ""), "asset": "", "dosya": "yok"}
         if not x["retweet"] and tik:
