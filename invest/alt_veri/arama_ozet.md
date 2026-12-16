@@ -1736,3 +1736,12 @@ KAPSAM 5,4: LEN hisse | opsiyonların fiyatladığı bilanço sonrası 1 günlü
 - 119,22 | NVDA 15.12 kapanış, 14.12 kapanış 123,62 (-%3,6) | UW get_ticker_ohlc_latest_or_date
 KAPSAM 1,1: NVDA hisse | spot, gece seansı | 15.12 kapanışına göre | UW
 DURUM-KONTROL $NVDA Çin çip ihracat lisansı: BEKLİYOR 16.12 wallstengine/Xinhua (yalnız niyet beyanı, lisans kararı yok)
+
+## 16.12 10:12 $STM $AMZN
+- çok yıllı, milyarlarca dolarlık lazer anlaşması; bu yıl ikinci; Amazon'a varant | STM-AWS anlaşması (toplam tutar açıklanan "multibillion") | STMicroelectronics basın bülteni (globenewswire 16.12) + wallstengine
+- 39,96 -> 42,00 $ (+%5,1) | STM 15.12 kapanış -> gece seansı | UW ohlc
+
+## 16.12 10:12 $MU
+- 780/760/710 $ 15.01 putları 18,9+15,1+12,6 = 46,5 mn $ alış tarafı | 15.12 UW flow alerts | UW
+- 720/735/750/780 $ callarda 13,9+11,1+10,1+7,6 = 42,7 mn $ satış tarafı | aynı | UW
+- bilanço 17.12 kapanış sonrası; gün geneli ayı primi 823 mn $, boğa 715 mn $ | UW
