@@ -530,3 +530,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 23:50 | SONDAKIKA | ORCL 15;7 mr tedarikçi finansmanı arkasında NVDA iddiası | logo | 6b21a4f162f2d14a9b00b221 |
 | 16.12 | 10:03 | GUNAYDIN | Günaydın | yok | 6b22379485f64a73a3a56f25 |
 | 16.12 | 10:04 | SONDAKIKA | Trump-Xi çip işbirliği; NVDA gece seansı %1;1 | logo | 6b2237e5ade794bd06ae352f |
+| 16.12 | 10:07 | VIRAL | $STM $AMZN lazer anlaşması; gece +%5;1 (alıntı) | alinti | 6b2238ae85f64a73a3a60712 |

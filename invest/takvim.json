@@ -309,6 +309,11 @@
    "kural": "tek",
    "sonraki": "2026-12-18T10:30",
    "ne": "TAKİP (14.12 NAND tweeti 6b1fdbfc): 'Perşembe $MU bilançosuna kadar $SNDK daha çok düşer, $MU daha dayanıklı kalır.' 14.12 açılış -> 17.12 kapanış SNDK vs MU getirisi (UW ohlc). TUTTUYSA Enes'e 'ne demiştik' taslağı (Enes onayı şart); TUTMADIYSA hiçbir şey atılmaz (Enes 12.12 kuralı), yalnız DONGU notu."
+  },
+  "bahis_mu_1216": {
+   "kural": "tek",
+   "sonraki": "2026-12-23T19:30",
+   "ne": "K8 O BAHİS NE OLDU: $MU MU270115P00780000 (16.12 balina kartı, Buffer 6b2238b6ad98db79675b3b34, giriş primi 18,912,374 $, yön etiketi KORUNMA_OLASI). UW'den bugünkü değer + açık pozisyon; kazanç da kayıp da yazılır, sade_kart opsiyon (giriş/bugün). Yön tahmini tuttu mu -> alt_veri/bahis_takip.jsonl 'sonuc' alanı. Kapanmış/eşleşikse 'pozisyon kapanmış görünüyor' yazılır."
   }
  }
 }
