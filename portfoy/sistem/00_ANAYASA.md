@@ -6,6 +6,7 @@ Bu sayfa değişmeyen ilkelerdir. Diğer bütün dosyalar (10-90) bu ilkelerin u
 **Bizim portföyün getirisi, Enes'in gönderdiği rakip portföyler arasında İLK 2'de olsun.** Ölçü, program ve karar kuralları `75_YARIS.md`'de.
 
 **İş (Enes 16.12 22:28: "hisse analizini kaldırıyorum; tek amacımız makroyu çok iyi analiz etmek, sektörleri çok iyi analiz etmek ve havuzdaki sektörlerden hangilerinin makro görüşümüze en çok uyduğunu analiz etmek"):**
+0. **Günlük üç adım** (10 §0, Enes 17.12): makroyu oku → bu makroda hangi sektörler en iyi performansı verir → havuzdan hangi hisseler makro ve sektör harmanına uyar; her gün liste.
 1. **Makro** (20): her gün sıkı; senaryolar ve senaryo matrisi (`veri/senaryo_matrisi.csv`) güncel tutulur.
 2. **Sektörler** (30): havuzun 13 sektörü, 5 oturum + bakım; günde 2 sektör oturumu.
 3. **Haber ve yeni bulgular** (25): her gün haber kartlarıyla makro ve sektör sinyaline çevrilir.

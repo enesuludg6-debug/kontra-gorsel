@@ -7,6 +7,39 @@ Bütün portföy işi tek bir günlük görevle yürür: **"Portföy: motor"** (
 
 Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 
+
+## 0. Günlük üç adım (Enes 17.12 00:32: "önce makroyu çok iyi okuyacağız; sonra bu makro ortamda ve genel gelişmelerde hangi sektörlerin en iyi performansı vereceğini anlayacağız; sonra havuzdan her gün hangi hissenin sektör ve makro harmanına uyduğunu söyleyeceksin")
+Her gün, bu sırayla. Bir adım bitmeden sonrakinin puanı yayımlanmaz (P1).
+
+**Adım 1 · Makroyu oku** (20; sabah motoru): tahvil panosu, olaylar ve haber kartları (25), makro görüş cümlesi, senaryolar, senaryo matrisi, tetikleyici panosu (20 M3), piyasa ile görüş farkı (M10). Çıktı: "senaryolar değişti mi, neden" + matris.
+
+**Adım 2 · Sektör performansı** (30; `faktor.py`):
+- **P2 Sektör performans puanı (0-10)** = 0,40 makro uyumu (U9) + 0,30 sektör görüşü (kalite /30) + 0,15 haber akışı (son 14 gün haber kartları; sinyal ±1, rejim ±2) + 0,15 göreceli güç (sepetin 13 haftalık getirisi − SPY). Güven ayarlı (U22). Ağırlıklar yalnız Enes onayıyla değişir.
+- **P4 Göreceli güç fiyatın doğrulamasıdır:** makro ve görüşe ters güçlü bir eğilim varsa (ör. görüşümüz zayıf ama sektör SPY'yi 13 haftada %10'dan fazla geçiyor) muhakeme kartı: "piyasa neyi biliyor?" Kart çözülmeden görüş puanı değişmez.
+- Her sektör için tek satır neden: puanı en çok hangi bileşen taşıyor.
+
+**Adım 3 · Günün hisse listesi** (`faktor.py`):
+- **P3 Hisse puanı** = 0,5 × hissenin makro uyumu + 0,5 × sektörünün performans puanı; güven ayarlı (U21). Yalnız önerilebilir havuz hisseleri sıralanır (U13); havuz dışı ve ABD dışı ayrı satırda.
+- **P5 Değişim:** `veri/uyum_gecmis.csv` her gün yazılır. Sırası ≥3 basamak ya da puanı ≥0,5 değişen hisse ve sektör nedeniyle yazılır.
+- **P6 İstikrar:** sıra yalnız kanıtla değişir. Nedeni bulunmayan büyük değişim veri hatası sayılır ve kontrol edilir (fiyat, XBRL, eksik hafta).
+- **P7 Ufuk:** puanlar 12 aylık makro ve sektör görüşüdür. Gün içi fiyat hareketi tek başına sırayı değiştirmez; göreceli güç haftalık veriyle girer.
+- **P9 Yarış:** listenin ilk 10'u ve portföyün sırası yan yana; ağırlık önerisi gerekiyorsa `yaris.py --aday` (75).
+
+**P8 Karne (aylık, 80):** günlük listenin ilk 10'u ile son 10'unun sonraki 1 ve 3 aylık getiri farkı; sektör sırasının isabeti. İsabet zayıfsa formül için Enes'e kural önerisi.
+
+**P10 Mesaj biçimi** (§7'nin yerine geçer; en çok 40 satır):
+1. **Yarış:** sıra ve ilk-2 olasılığı (75).
+2. **Makro:** görüş cümlesi (en çok 3 satır), senaryo olasılıkları, değiştiyse neden.
+3. **Bugünün haberleri:** en çok 5 madde (25 H22).
+4. **Sektörler:** performans puanına göre ilk 5 ve son 3, değişenler ve tek satır neden.
+5. **Günün hisseleri:** ilk 10 (puan, güven), portföy hisselerinin sırası, listeye girenler/çıkanlar ve en zayıf 5. Her biri tek satır "çünkü".
+6. **Fikrimi ne değiştirir:** en yakın tetikleyici ve tarihi.
+7. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
+
+**P11 Zamanlama:** sabah motoru adım 1 + `faktor.py --yaz`; sektör hattı (15:12) 1 sektör oturumu + adım 2-3 yeniden + günün listesi mesajı. Rejim değişikliği sınıfında bir haber gelirse (25 H12) üç adım gün içinde yeniden çalışır.
+
+**P12 Dürüstlük:** liste "makro ve sektör harmanına uyum" sırasıdır, getiri tahmini değildir. Her satırda güven etiketi; düşük güvenli hisse ilk 10'a girerse uyarı.
+
 ## 1. Adım 0: hazırlık (her gün)
 1. **Zamanlama (Enes 15.12 kredi):** motor her gün 07:43'te YENİ OTURUMLU sabit görevle ("Portföy: motor") çalışır; `send_later` zinciri KURULMAZ (uzun oturum her gün bütün geçmişi yeniden öder). Başta `python3 portfoy/kod/motor_kilit.py al` → 'DUR' derse hiçbir şey yapma (aynı gün ikinci çalışma). X anahtarı görev mesajından stdin ile `invest/v4/anahtar.py`'ye verilir.
 2. **Kilit:** `invest/AKTIF_HESAP.md` AKTIF satırı mesajdaki HESAP etiketiyle aynı değilse hiçbir şey yapılmaz. Kural 146 oturum kilidi portföyde uygulanmaz.

@@ -150,6 +150,35 @@ for r in csv.DictReader(open(V("stageA_scores.csv"))):
 SMU = {}
 for s, b, r2, sen, e, sk, n in SS:
     o = olcek(sk, slo, shi); m = mek.get(s); SMU[s] = (o + m) / 2 if m is not None else o  # U9 sektör uyumu = ölçülmüş + mekanizma ortalaması
+# ---------- P1-P4 sektör performans puanı (Enes 17.12: "bu makro ortamda hangi sektörler en iyi performansı verir") ----------
+son_h = haf[-1]
+def mom(hs, k=13):  # 13 haftalık sepet getirisi − SPY (göreceli güç, fiyatın doğrulaması)
+    a_ = haf[-1 - k] if len(haf) > k else haf[0]; v = [hg(h)(a_, son_h) for h in hs if P.get(h)]; v = [x for x in v if x is not None]
+    return (float(np.mean(v)) - (F["SPY"][son_h] / F["SPY"][a_] - 1)) if v else None
+MOM = {s: mom(hs) for s, hs in SEC.items()}; mv = [v for v in MOM.values() if v is not None]
+MOMP = {s: (olcek(v, min(mv), max(mv)) if v is not None else 5.0) for s, v in MOM.items()}
+HAB = {s: 0.0 for s in SEC}  # 25: son 14 gün haber kartları (sinyal ±1, rejim ±2)
+try:
+    from datetime import timedelta
+    sinir = (datetime.now() - timedelta(days=14)).strftime("%Y-%m-%d")
+    for r in csv.DictReader(open(V("haber_kartlari.csv"), encoding="utf-8")):
+        if r["tarih"] < sinir or r["sinif"] not in ("sinyal", "rejim"): continue
+        w_ = 2 if r["sinif"] == "rejim" else 1; yon = 1 if r["yon"].strip().startswith("+") else -1 if r["yon"].strip().startswith("-") else 0
+        for s_ in [x.strip() for x in r["sektorler"].split(";")]:
+            if s_ in HAB: HAB[s_] += w_ * yon
+except FileNotFoundError: pass
+HABP = {s: 5 + max(min(v, 5), -5) for s, v in HAB.items()}
+SPP, SPG = {}, {}
+for s, b, r2, sen, e, sk, n in SS:
+    g_ = SEKTOR_GORUS.get(s, (5.0, "yok"))[0]
+    ham = 0.40 * SMU[s] + 0.30 * g_ + 0.15 * HABP.get(s, 5) + 0.15 * MOMP.get(s, 5)
+    gv = "yüksek" if r2 >= 0.4 else "orta" if r2 >= 0.25 else "düşük"
+    if mek.get(s) is None and gv == "yüksek": gv = "orta"
+    SPG[s] = gv; SPP[s] = 5 + {"yüksek": 1.0, "orta": 0.7, "düşük": 0.4}[gv] * (ham - 5)
+print("SEKTÖR PERFORMANS PUANI (0-10; P2) = 0,40 makro uyum + 0,30 sektör görüşü + 0,15 haber akışı (14 gün) + 0,15 göreceli güç (13 hafta), güven ayarlı")
+for i, (s, v) in enumerate(sorted(SPP.items(), key=lambda z: -z[1]), 1):
+    print(f"  {i:2d}. {s:36s} {v:4.1f} · makro {SMU[s]:.1f} · görüş {SEKTOR_GORUS.get(s,(5.0,))[0]:.1f} · haber {HABP.get(s,5):.1f} · güç {MOMP.get(s,5):.1f} ({(MOM.get(s) or 0)*100:+.0f}% vs SPY) · güven {SPG[s]}")
+print()
 print("SEKTÖR (0-10) · makro uyum = (ölçülmüş + mekanizma)/2 · görüş = sektör seçimi kalite/30")
 for s, b, r2, sen, e, sk, n in sorted(SS, key=lambda z: -SMU[z[0]]):
     m = mek.get(s); o = olcek(sk, slo, shi); g = SEKTOR_GORUS.get(s, (5.0, "yok"))
@@ -160,11 +189,11 @@ for h, x, n, notlar in SAT:
     sec = sec_of.get(h); hm = olcek(x["sk"], lo, hi)
     if x["guv"] == "düşük" and sec in SMU: hm = 0.5 * hm + 0.5 * SMU[sec]; notlar = notlar + ["güven düşük: hisse puanı sektöre %50 çekildi"]
     smu = SMU.get(sec, hm); sg = SEKTOR_GORUS.get(sec, (5.0, "yok"))[0]
-    top = 0.5 * hm + 0.25 * smu + 0.25 * sg  # U10 bileşik
+    top = 0.5 * hm + 0.5 * SPP.get(sec, 0.5 * smu + 0.5 * sg)  # P3 (17.12): 0,5 hisse makro + 0,5 sektör performans puanı
     top = 5 + {"yüksek": 1.0, "orta": 0.7, "düşük": 0.4}[x["guv"]] * (top - 5)  # U21 güven ayarı: güvenmediğimiz puan nötre (5) çekilir
     if sec in SMU and abs(hm - SMU[sec]) > 3: notlar = notlar + [f"sektörüyle çelişki (hisse {hm:.1f} / sektör {SMU[sec]:.1f}) → sektör oturumunda kart"]
     SON.append((top, h, x, n, notlar, (hm, smu, sg)))
-print("\nHİSSE bileşik uyum (0-10) = 0,5 hisse makro + 0,25 sektör makro + 0,25 sektör görüşü · güven · ayı (makro + stres + değerleme + finansman)")
+print("\nHİSSE bileşik uyum (0-10; P3) = 0,5 hisse makro + 0,5 sektör performans puanı · güven · ayı (makro + stres + değerleme + finansman)")
 for top, h, x, n, notlar, parca in sorted(SON, key=lambda z: -(z[0] if z[0] is not None else -9)):
     if top is None: print(f"  {h:11s} [{ETK.get(h,'')}] veri yok/yetersiz ({n} hafta)"); continue
     print(f"  {h:11s} {top:4.1f} (hisse {parca[0]:.1f} · sektör {parca[1]:.1f} · görüş {parca[2]:.1f}) · güven {x['guv']}{' · KISA VERİ' if n < 52 else ''} · 12 ay {x['e']*100:+.1f}% · ayı {x['sen']['ayi']*100:+.0f}% · [{ETK.get(h,'')[:22]}]" + ("\n      ↳ " + "; ".join(notlar) if notlar else ""))
@@ -181,4 +210,20 @@ if "--yaz" in sys.argv:
     with open(V("sektor_duyarlilik.csv"), "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "sektor"] + ADI + ["r2", "hafta"])
         for s, b, r2, sen, e, sk, n in SS: w.writerow([bug, s] + [round(c, 5) for c in b] + [round(r2, 3), n])
+    G = V("uyum_gecmis.csv"); yeni = not os.path.exists(G)
+    onceki = {}
+    if not yeni:
+        for r in csv.DictReader(open(G, encoding="utf-8")):
+            if r["tarih"] < bug: onceki[(r["tur"], r["ad"])] = (r["tarih"], float(r["puan"]), int(r["sira"]))
+    satir = [(bug, "sektor", s, round(v, 2), i) for i, (s, v) in enumerate(sorted(SPP.items(), key=lambda z: -z[1]), 1)]
+    hs_ = [(t, h) for t, h, x, n, no, pa in SON if t is not None and ETK.get(h) == "havuz" and h not in ("HPSA", "DATA")]
+    satir += [(bug, "hisse", h, round(t, 2), i) for i, (t, h) in enumerate(sorted(hs_, reverse=True), 1)]
+    eski = [r for r in csv.DictReader(open(G, encoding="utf-8"))] if not yeni else []
+    with open(G, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "tur", "ad", "puan", "sira"])
+        for r in eski:
+            if r["tarih"] != bug: w.writerow([r["tarih"], r["tur"], r["ad"], r["puan"], r["sira"]])
+        w.writerows(satir)
+    deg = [(abs(si - onceki[(tu, ad)][2]), tu, ad, onceki[(tu, ad)][2], si, pu - onceki[(tu, ad)][1]) for _, tu, ad, pu, si in satir if (tu, ad) in onceki and (abs(si - onceki[(tu, ad)][2]) >= 3 or abs(pu - onceki[(tu, ad)][1]) >= 0.5)]
+    if deg: print("DEĞİŞENLER (P5; önceki gün → bugün): " + " · ".join(f"{ad} {o}.→{y}. ({d:+.1f})" for _, tu, ad, o, y, d in sorted(deg, reverse=True)[:8]))
     print("yazildi")
