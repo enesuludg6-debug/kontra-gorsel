@@ -467,3 +467,4 @@
 - 16:09 (16.12) AUTO (VERI): g/v5_JBL.jpg (logo) - V5 nabız; zamanlı Buffer 6b228ced9fca6025d09a4a21. Son 3 duzen: logo, logo, logo.
 - 16:39 (16.12) AUTO (SONDAKIKA): g/v5_UNH.jpg (logo) - V5 nabız; zamanlı Buffer 6b228cee44b66d63ec8c4de8. Son 3 duzen: logo, logo, logo.
 - 16.12 16:07 V4 V5 nabız: 2 tweet zamanlandı
+- 17:39 (16.12) AUTO (SONDAKIKA): g/v5_MU.jpg (logo) - V5 nabız; zamanlı Buffer 6b22a20d66e21c629ae995eb. Son 3 duzen: logo, logo, logo.
