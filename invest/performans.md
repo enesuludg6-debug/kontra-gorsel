@@ -536,3 +536,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 16.12 | 12:09 | VIRAL | $NBIS ve $IREN altyapısını kullanan Baseten; büyük bulut şir | alinti | 6b224d8fdce9e2108cf37c11 |
 | 16.12 | 13:09 | VIRAL | $META; yapay zekâ ürünü Muse'u Hindistan'da kullanıma açtı.  | alinti | 6b2262a20a8d40d498ce7700 |
 | 16.12 | 13:39 | SONDAKIKA | %15 oranında Samsung hissesi talebi gündemde. FT'ye göre ABD | alinti | 6b2262a32991220855a0ddfa |
+| 16.12 | 14:39 | SONDAKIKA | $NET tarafındaki 8;6 milyar dolarlık yapay zekâ anlaşmasının | logo | 6b2277d649baafa0cb883efc |
