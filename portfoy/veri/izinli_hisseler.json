@@ -40,7 +40,7 @@
   "HPSA"
  ],
  "kullanilamaz": {
-  "HPSA": "ABD kotasyonu bulunamadı (Kanada)",
-  "DATA": "hangi şirket olduğu doğrulanamadı"
+  "HPSA": "ABD kotasyonu yok (Kanada, HPS-A.TO); makro uyumu Kanada fiyatıyla hesaplandı, komut §6 gereği portföye alınmaz",
+  "DATA": "halka açık değil: Databricks 04.12.2026 itibarıyla özel şirket (naga.com IPO sayfası), Yahoo'da fiyat yok; Family Portfolio'daki 'DATA' satırı doğrulanamadı"
  }
 }
