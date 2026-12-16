@@ -472,3 +472,4 @@
 - 16.12 17:37 V4 V5 nabız: 2 tweet zamanlandı
 - 16.12 18:04 KURAL (Enes, $UNH çift tweet): hesap_kontrol.py + kapı + V5 madde 12 + KURALLAR §5; Enes'in hesapta attığı konu yeniden atılmaz. Portföy sohbetinden Enes'in isteğiyle eklendi; tweet silinmedi.
 - 16.12 18:12 KURULUM (Enes 'kur'): v4/plan.py (günlük plan + kütüphane + pazar okur soruları), görev 'Günlük içerik planı' 09:24, V5 madde 13; bu akşam için 3 konu yazıldı.
+- 19:09 (16.12) AUTO (VERI): g/v5_SNDK.jpg (logo) - V5 nabız; zamanlı Buffer 6b22b72172ac5a2e507efcbf. Son 3 duzen: logo, logo, logo.
