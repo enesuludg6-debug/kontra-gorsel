@@ -161,8 +161,11 @@
    "oturum_tarih": "2026-12-16"
   },
   "VRT": {
-   "oturum": 0,
-   "son_kontrol": "2026-12-16"
+   "oturum": 1,
+   "son_kontrol": "2026-12-16",
+   "oturum_tarih": "2026-12-16",
+   "tez_sagligi": "izlemede",
+   "sonraki": "2/3: görüşmeler ve dış görüşler (söz karnesi, kurum notları, konferans dökümleri, Investor Day birincil PDF, 800V ve hizmet); X'te 3 boğa + 3 ayı; Texas moratoryum iddiası (tek kaynak) teyidi; 10-K %10+ müşteri"
   },
   "NVT": {
    "oturum": 0,

@@ -874,3 +874,33 @@ arastirma claude ~1425 kredi
 2026-12-16T15:57:15.912640+00:00 portfoy_gunluk_canli ~45 kredi
 2026-12-16T16:05:50.922167+00:00 tarama 73 tweet ~1140 kredi mf20 2.0s
 2026-12-16T16:05:50.922167+00:00 BAKIYE 1590626
+2026-12-16T16:33:29.196683+00:00 portfoy_gunluk_ara ~300 kredi
+2026-12-16T16:34:28.919239+00:00 portfoy_gunluk_dell_haber ~255 kredi
+2026-12-16T16:34:30.891101+00:00 portfoy_gunluk_dell_bilanco ~225 kredi
+2026-12-16T16:34:35.880416+00:00 portfoy_gunluk_dell_yonetim ~300 kredi
+2026-12-16T16:34:37.219540+00:00 portfoy_gunluk_dell_boga ~300 kredi
+2026-12-16T16:34:38.891936+00:00 portfoy_gunluk_dell_ayi ~300 kredi
+2026-12-16T16:34:40.179400+00:00 portfoy_gunluk_dell_short ~90 kredi
+2026-12-16T16:34:41.786070+00:00 portfoy_gunluk_dell_opsiyon ~300 kredi
+2026-12-16T16:34:43.398507+00:00 portfoy_gunluk_dell_rakip ~285 kredi
+2026-12-16T16:34:48.996564+00:00 portfoy_gunluk_tweet ~90 kredi
+2026-12-16T16:34:49.935695+00:00 portfoy_gunluk_yanit ~165 kredi
+2026-12-16T16:34:50.912696+00:00 portfoy_gunluk_yanit ~180 kredi
+2026-12-16T16:36:50.056204+00:00 portfoy_gunluk_vrt_e0cb ~15 kredi
+2026-12-16T16:36:51.596081+00:00 portfoy_gunluk_vrt_64d7 ~255 kredi
+2026-12-16T16:36:52.793823+00:00 portfoy_gunluk_vrt_ca34 ~15 kredi
+2026-12-16T16:36:54.365259+00:00 portfoy_gunluk_vrt_9d9a ~240 kredi
+2026-12-16T16:36:55.979059+00:00 portfoy_gunluk_vrt_1ff4 ~255 kredi
+2026-12-16T16:36:58.118975+00:00 portfoy_gunluk_vrt_047b ~225 kredi
+2026-12-16T16:37:05.033673+00:00 portfoy_gunluk_vrt_612e ~255 kredi
+2026-12-16T16:37:06.609568+00:00 portfoy_gunluk_vrt_75c6 ~270 kredi
+2026-12-16T16:37:07.715471+00:00 portfoy_gunluk_vrt_e8a1 ~30 kredi
+2026-12-16T16:37:09.311110+00:00 portfoy_gunluk_vrt_1653 ~285 kredi
+2026-12-16T16:37:10.690182+00:00 portfoy_gunluk_tweet ~60 kredi
+2026-12-16T16:37:17.667303+00:00 portfoy_gunluk_tweet ~45 kredi
+2026-12-16T16:37:18.679208+00:00 portfoy_gunluk_yanit ~30 kredi
+2026-12-16T16:37:20.834275+00:00 portfoy_gunluk_yanit ~90 kredi
+2026-12-16T16:39:22.217571+00:00 portfoy_gunluk_vrt_ae22 ~195 kredi
+2026-12-16T16:39:23.627898+00:00 portfoy_gunluk_vrt_2035 ~195 kredi
+2026-12-16T16:39:25.900219+00:00 portfoy_gunluk_vrt_9c6e ~300 kredi
+2026-12-16T16:40:31.342430+00:00 portfoy_gunluk_tweet ~60 kredi
