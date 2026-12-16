@@ -134,3 +134,4 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
   - Tahmin #22 YANLIŞ (ORCL 108,32 $; Brier 0,303); #31-35 eklendi. Ağırlık önerisi yok. Enes'in bekleyen iki AVGO paylaşımı işlendi.
   - Düzeltme: 15.12'de "15,7 mr $ satıcı kredisi" diye yazılan tutar, 30.11 itibarıyla çekilmemiş kredi hattıdır.
 - 16.12 günlük mesaj iki tur bağımsız denetimden geçti: 1. tur 5, 2. tur 14 işaret. 12'si metinde düzeltildi; ikisi (RKLB 17.12 kapanışı, Fed %67) birincil kayıtla çürütüldü (Rocket Lab 8-K 15.12; tezler.csv).
+- 16.12 · ENES paylaşımı (Ahmet Sunelcan, çekirdek enflasyon 2027): iddia denetimi yapıldı, kart 20261216_makro_cekirdek_tufe_2027, tahmin #36; tez değişikliği yok.

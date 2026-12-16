@@ -47,3 +47,4 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 | 35 | 16.12.2026 | MU mali 2027 HBK'sı 16.12.2026 konsensüsünün (175,04 $) altında gerçekleşir | %60 | 30.09.2027 | | Aynı kart; dayanak beş döngülük 0-5 ay örüntüsü (n=5) |
 
 - 16.12.2026: #22 sonuçlandı, YANLIŞ. Brier (0,55 − 0)² = 0,303. Ders: finansman korkusu zaten fiyattaydı; bilanço tepkisinde konumlanma (aşırı karamsarlık) ağırlığı düşük tutulmuştu.
+| 36 | 16.12.2026 | Aralık 2027 çekirdek TÜFE yıllık ≥%3,5 | %17 | Ocak 2028 | | Üç sayı: biz 17 · piyasa bulunamadı · kurum medyanı %2,6 (SPF, SIFMA). Muhakeme 20261216_makro_cekirdek_tufe_2027 |
