@@ -67,3 +67,8 @@ ALAB,2026Q3,scorpio_yillik_hiz_mn,1000,Scorpio >1 mr $ yıllık hız (yönetim);
 ALAB,2026Q3,brut_marj_nongaap,0.724,"GAAP %72,3; Q4 rehberi ~%72; yanıldım: <%70"
 ALAB,2026Q3,isletme_nakdi_mn,179.2,"TTM 436,7; 9 ay 341,5; capex 45,3; FCF 133,9"
 ALAB,2026Q3,dso_gun,44.2,"4Ç25 28,0 → 1Ç26 39,8 → 2Ç26 44,6; alacak 284,3 mn $; yanıldım: >55"
+SITM,2026Q3,tpd_gelir_mn,86.3,"Renesas zamanlama işi; 2Ç 83,7 (+%3 çeyreklik), 1Ç 69,3; wafer kısıtlı; 4Çten itibaren birleşik raporlama"
+SITM,2026Q3,cekirdek_gelir_mn,212.4,"+%154 yıllık, +%35 çeyreklik; içinde Apple tipi tek tüketici müşteri 42,7"
+SITM,2026Q3,nongaap_brut_marj,0.707,Çekirdek ima ~%68 (TPD %77 varsayımı); 4Ç rehber %70±1
+SITM,2026Q3,isletme_nakdi_mn,-6.6,"Renesas alacağı 69,8 mn $ (AR 202,9; Renesas hariç 133,1 ≈ 41 gün); 1Ç27 eşik: alacak <30 ve nakit >0"
+SITM,2026Q3,ced_gelir_mn,127.3,Çekirdek CED +%202; birleşik CED ~%66 (TPD %80 varsayımı)

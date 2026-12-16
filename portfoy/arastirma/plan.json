@@ -181,8 +181,10 @@
    "sonraki": "2/3: görüşmeler ve dış görüşler (söz karnesi, Forum 16.09 soru-cevap, kurum notları, X 3 boğa + 3 ayı); 10-K %10+ müşteri notu tam metni, Q4 %42 yoğunlaşma iddiası, 5-8 yıllık GAAP brüt marj birincil; bilanço tarihi (~05.03) teyidi"
   },
   "SITM": {
-   "oturum": 0,
-   "son_kontrol": "2026-12-16"
+   "oturum": 1,
+   "son_kontrol": "2026-12-16",
+   "oturum_tarih": "2026-12-16",
+   "sonraki": "2/3: görüşmeler ve dış görüşler (söz karnesi, Needham/Rosenblatt/Barclays gerekçeleri, X boğa/ayı — X'te konuşma ince), tedarik zinciri izi (Apple, dağıtıcılar), Renesas hisse kilidi, Bosch MEMS wafer sözleşmesi, 10-Q Not 9 yasal işlemler, açığa satış güncel veri"
   },
   "ALAB": {
    "oturum": 1,

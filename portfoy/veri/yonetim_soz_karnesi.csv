@@ -105,3 +105,7 @@ DELL,2026-02-26,AI sunucu faaliyet marjı 'orta tek hane'; birikmiş sipariş bu
 DELL,2026-02-26,ISG ve CSG faaliyet marjı uzun vadeli çerçevenin alt ucunda (FY27),2027-01-31,tuttu,"ISG %17 (çerçeve üstü), FY27 faaliyet marjı +350 bp; kategori=rehber"
 DELL,2026-02-26,CSG fiyat artışı 6 Ocak'ta marjı istikrara kavuşturur,2026-07-31,kismen,"CSG marjı Q4 FY26 %4,7, Q3 FY27 %5,5; PC birimi zayıf; kategori=bilanço sözü"
 DELL,2026-11-24,"'Hiçbir müşteri iş planını yeniden ertelemedi' (CEO, görüşme)",2027-02-25,bekliyor,9 Aralık'ta Nscale Monarch inşaatını durdurdu; Dell'in sözü Nscale için sınanıyor; kategori=bilanço sözü
+SITM,2026-02-04,TPD (Renesas zamanlama) kapanıştan sonraki 12 ayda ~300 mn $ gelir ve ~%70 brüt marj,2027-07-01,tutuyor (ara),"3Ç26 TPD 86,3 mn $ (yıllık hız 345); 1Ç26 carve-out brüt marj %77 (itfa öncesi); 4Ç27 teyit; kategori=entegrasyon"
+SITM,2026-11-04,"TPD wafer kısıtı: ciddi sorunlar 3Ç çıkışından 1Ç-2Ç'ye hafifler, 1Ç27'de TPD ""pozitif arz""; genel kısıt 2027 boyunca",2027-03-31,,kategori=wafer_arz; ölçü: TPD geliri 1Ç27 ve yönetimin 05.02 sonrası dili
+SITM,2026-11-04,"4Ç26 gelir 331-341 mn $, non-GAAP brüt marj %70±1, gider yatay, çekirdek ve TPD ikisi de çeyreklik büyür",2027-02-03,,"kategori=çeyrek_rehber; 3Ç rehber (285-295) aşıldı (298,7)"
+SITM,2026-02-04,SiTime CED payı anlaşma sonrası >%60,2026-12-31,tutuyor (kendi hesabımız ~%66),kategori=karışım; TPD'nin %80+ CED varsayımıyla
