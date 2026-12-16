@@ -27,13 +27,32 @@ G = [r for r in csv.reader(open(V("gercek_agirliklar.csv")))][1:]; son = max(r[0
 gw = {r[2]: float(r[6]) for r in G if r[0] + r[1] == son and r[2] != "NAKIT" and r[6]}
 bh = sum(gw[t] * (beta(t) or 0) for t in gw) / max(sum(gw.values()), 1e-9)
 k = arg("--k", 4.0)
+NMIN, NMAX, WMIN = 8, 12, 0.03  # B9 (Enes 17.12 00:49): her portföy en az 8, en çok 12 pozisyon; her pozisyon ≥%3
+def coz(hb, tol, dus_kisit=True):
+    DUS = np.array([1.0 if U[t]["guven"] == "düşük" else 0.0 for t in T])
+    def tek(lo):
+        cons = [{"type": "eq", "fun": lambda w: w.sum() - 1}, {"type": "ineq", "fun": lambda w: tol - abs(B @ w - hb)}]
+        if dus_kisit: cons.append({"type": "ineq", "fun": lambda w: 0.20 - DUS @ w})
+        ac = np.array([1.0 if h > 0 else 0.0 for _, h in BND]); x0 = ac / ac.sum()
+        return minimize(lambda w: -(F @ w - k * (w @ w)), x0, bounds=BND, constraints=cons, method="SLSQP", options={"maxiter": 800})
+    global BND
+    BND = [(0, 1)] * len(T); r = tek([0] * len(T)); w = r.x
+    for _ in range(6):
+        sec = [i for i in np.argsort(-w) if w[i] >= 0.01][:NMAX]
+        if len(sec) < NMIN:  # eksikse harmanı en yüksek dışarıdakilerle tamamla, beta hedefine en az zarar verenden
+            dis = sorted([i for i in range(len(T)) if i not in sec], key=lambda i: -(F[i] - 0.5 * abs(B[i] - hb)))
+            sec += dis[:NMIN - len(sec)]
+        BND = [(WMIN, 1) if i in sec else (0, 0) for i in range(len(T))]
+        r = tek(None); w2 = r.x
+        if r.success and sum(1 for v in w2 if v >= WMIN - 1e-4) == len(sec): w = w2; break
+        w = w2
+    w = w.copy(); w[w < WMIN - 1e-3] = 0; w = w / w.sum(); w = np.round(w * 200) / 2; w[np.argmax(w)] += 100 - w.sum()
+    return r, w
+BND = None
 if "--cok" in a:  # 70 §12 K10 (Enes 17.12): her gün 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler
     out = {}
     for hb in (1.5, 2.0, 2.5, 3.0, 3.5):
-        DUS = np.array([1.0 if U[t]["guven"] == "düşük" else 0.0 for t in T])
-        cons = [{"type": "eq", "fun": lambda w: w.sum() - 1}, {"type": "ineq", "fun": lambda w, hb=hb: 0.015 - abs(B @ w - hb)}, {"type": "ineq", "fun": lambda w: 0.20 - DUS @ w}]  # B6 düşük ölçüm güvenli toplam ≤%20
-        r_ = minimize(lambda w: -(F @ w - k * (w @ w)), np.ones(len(T)) / len(T), bounds=[(0, 1)] * len(T), constraints=cons, method="SLSQP", options={"maxiter": 500})
-        w = r_.x.copy(); w[w < 0.02] = 0; w = w / w.sum(); w = np.round(w * 200) / 2; w[np.argmax(w)] += 100 - w.sum(); wf = w / 100
+        r_, w = coz(hb, 0.015); wf = w / 100
         ok_ = r_.success and abs(B @ wf - hb) <= 0.07
         sec_ = sorted([(w[i], T[i]) for i in range(len(T)) if w[i] > 0], reverse=True)
         dus = sum(v for v, t in sec_ if U[t]["guven"] == "düşük")
@@ -44,9 +63,7 @@ if "--cok" in a:  # 70 §12 K10 (Enes 17.12): her gün 1,5 / 2 / 2,5 / 3 / 3,5 b
     sys.exit()
 hedef = arg("--beta", round(bh, 2))
 n = len(T); x0 = np.ones(n) / n
-cons = [{"type": "eq", "fun": lambda w: w.sum() - 1}, {"type": "ineq", "fun": lambda w: 0.02 - abs(B @ w - hedef)}]
-res = minimize(lambda w: -(F @ w - k * (w @ w)), x0, bounds=[(0, 1)] * n, constraints=cons, method="SLSQP", options={"maxiter": 500})
-w = res.x; w[w < 0.02] = 0; w = w / w.sum(); w = np.round(w * 200) / 2; w[np.argmax(w)] += 100 - w.sum()
+res, w = coz(hedef, 0.02, dus_kisit=False)
 sec = sorted([(w[i], T[i]) for i in range(n) if w[i] > 0], reverse=True)
 wf = w / 100
 print(f"SERBEST KURGU · hedef beta {hedef} (gerçek portföy {bh:.2f}) · k={k} · {len(sec)} hisse")
