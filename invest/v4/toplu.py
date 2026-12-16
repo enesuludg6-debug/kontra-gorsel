@@ -9,6 +9,7 @@ D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = dt.timezone(dt.timedelta(hours=3)); simdi = dt.datetime.now(TZ)
 CACHE = os.path.join(D, "v4", "logo_asset.json")
 HAZIR = os.path.join(D, "alt_veri", "toplu_hazir.json")
+DENEY = os.path.join(D, "v4", "kaydet_deney.jsonl")
 
 def oku(p, v):
     try: return json.load(open(p, encoding="utf-8"))
@@ -41,6 +42,10 @@ def tara():
     n = alinti_say(g)
     print(f"\nBUGÜN ALINTI: {n} (günde en az 1, en fazla {ALINTI_GUNLUK}). " + ("İlk taslağı ALINTI yap (retweet = aday id)." if n == 0 else
           "Alıntı hakkı doldu, retweet boş." if n >= ALINTI_GUNLUK else "Alıntı isteğe bağlı."))
+    if simdi.date() >= dt.date(2026, 12, 17) and simdi.date() <= dt.date(2026, 12, 23):
+        var = os.path.exists(DENEY) and any(f'"gun": "{g}"' in l for l in open(DENEY, encoding="utf-8"))
+        print("KAYDET DENEMESİ: bugünkü yapıldı, \"kaydet\" verme." if var else
+              "KAYDET DENEMESİ: bugün henüz yok. İLK taslak kaydedilecek biçimde olsun (V5.md madde 7), \"kaydet\": true.")
     print("\n== BUGÜN ATILAN (tekrar etme) ==")
     for l in [l for l in dongu()[-150:] if (l.startswith(f"- {g}") or f"({g})" in l) and "Buffer" in l]:
         print("  " + l[:170])
@@ -76,7 +81,7 @@ def hazirla(yol):
             else:
                 yeni["nabiz"] = 1; yeni[gun] = yeni.get(gun, 0) + 1
         tik = (t.get("tik") or "").lstrip("$").upper(); x = {"metin": t["metin"], "tur": t.get("tur", "VIRAL"), "tik": tik,
-             "dueAt": s.strftime("%Y-%m-%dT%H:%M:00+03:00"), "retweet": t.get("retweet", ""), "asset": "", "dosya": "yok"}
+             "dueAt": s.strftime("%Y-%m-%dT%H:%M:00+03:00"), "retweet": t.get("retweet", ""), "asset": "", "dosya": "yok", "kaydet": bool(t.get("kaydet"))}
         if not x["retweet"] and tik:
             x["asset"] = cache.get(tik, "")
             x["dosya"] = f"g/v5_{tik}.jpg"
@@ -104,7 +109,10 @@ def kaydet(yol):
         r = sh(["python3", "kayit.py", "--saat", x["dueAt"][11:16], "--tur", x["tur"], "--konu", x["metin"][:60],
                 "--duzen", "alinti" if x["retweet"] else "logo", "--buffer", bid, "--dosya", x["dosya"], "--dongu", "V5 nabız; zamanlı"])
         if r.returncode: print("KAYIT HATA", i, (r.stdout + r.stderr)[-150:])
-        else: n += 1
+        else:
+            n += 1
+            if x.get("kaydet"):
+                open(DENEY, "a", encoding="utf-8").write(json.dumps({"gun": x["dueAt"][8:10] + "." + x["dueAt"][5:7], "buffer": bid, "metin": x["metin"]}, ensure_ascii=False) + "\n")
     r = sh(["python3", "v4/nabiz.py", "bitir", f"V5 nabız: {n} tweet zamanlandı"])
     print(n, "kayıt |", r.stdout.strip()[-60:])
 

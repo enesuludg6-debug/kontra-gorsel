@@ -1,0 +1,20 @@
+== HAFTALIK 16.12.2026 (ölçülen 110 / çekilen 121) ==
+HEPSİ: 110 tweet | izlenme medyan 706 | 1000 izlenmede yer imi 0.50, yanıt 0.42, RT+alıntı 0.16, beğeni 4.36
+KAYDET denemesi: 0 tweet
+Diğerleri: 110 tweet | izlenme medyan 706 | 1000 izlenmede yer imi 0.50, yanıt 0.42, RT+alıntı 0.16, beğeni 4.36
+Alıntı: 10 tweet | izlenme medyan 711 | 1000 izlenmede yer imi 0.22, yanıt 0.27, RT+alıntı 0.11, beğeni 2.83
+Alıntısız: 100 tweet | izlenme medyan 706 | 1000 izlenmede yer imi 0.53, yanıt 0.44, RT+alıntı 0.17, beğeni 4.53
+$ ile başlayan: 50 tweet | izlenme medyan 772 | 1000 izlenmede yer imi 0.38, yanıt 0.54, RT+alıntı 0.14, beğeni 4.61
+Rakam/kelime ile başlayan: 60 tweet | izlenme medyan 620 | 1000 izlenmede yer imi 0.58, yanıt 0.34, RT+alıntı 0.17, beğeni 4.18
+
+EN İYİ 3
+- 14.12 15:45 | izlenme 23695 | yer imi 19 | NAND spot fiyatları 7 haftada %45,8 düştü. TrendForce sözleşme fiyatlarında da ilk çeyrekte %0-5 düşüş bekliyor. İkinci çeyrekten itibaren t
+- 10.12 22:30 | izlenme 22254 | yer imi 10 | Elon Musk, RAM fiyatları düşer mi sorusuna bellek hisselerini gösterdi. Üreticilerin F/K'sına göre fiyatlar düşecek ama piyasa sık sık yanıl
+- 09.12 11:47 | izlenme 12030 | yer imi 1 | $NVDA'nın 10-Q'su temiz gelecek iddiası 196 bin kez okundu. Bir kısmı tutmaz. Kaynak gösterilmiyor, sadece birçok kaynak deniyor. Gecikmenin
+
+EN KÖTÜ 3
+- 15.12 16:07 | izlenme 289 | yer imi 0 | $MET, ABD Group Benefits portallarındaki müşteri verisinin bir siber ihlalde açığa çıktığını SEC dosyasında bildirdi. Şirket ihlali 18 Kasım
+- 15.12 22:07 | izlenme 288 | yer imi 0 | Yarın 16:30 TSİ Kasım perakende satışları açıklanıyor. Beklenti %0, önceki %0,2. 17:45 TSİ Aralık öncü imalat PMI beklentisi 54, hizmet PMI 
+- 15.12 12:44 | izlenme 288 | yer imi 0 | BofA aralık fon yöneticisi anketinde nakit oranı yüzde 3,5'e indi. Anketin kendi ifadesiyle "çok düşük" seviye. Uzun dolar, Ocak 2023'ten be
+
+TAKİPÇİ: 2286 (2026-12-08 tarihinde 2221, fark +65)
