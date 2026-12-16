@@ -1,5 +1,8 @@
 # 80 · Ölçüm, karne, öğrenme ve dönemsel modüller
 
+> UNUSUAL WHALES YOK KURALI (Enes 16.12): UW araçları yoksa/hata veriyorsa ya da invest/uw_kapali.txt 'evet' ise invest/UW_YOK.md bu dosyadaki her UW maddesinden önceliklidir; görev durmaz, UW eksik uyarısı yazılmaz.
+
+
 Amaç: sistemin daha iyi karar üretip üretmediğini ölçmek ve değer katmayan parçaları kesmek.
 
 ## 1. Karneler

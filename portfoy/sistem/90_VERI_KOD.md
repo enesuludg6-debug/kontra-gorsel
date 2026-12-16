@@ -1,5 +1,8 @@
 # 90 · Veri, kod, kaynaklar, devir
 
+> UNUSUAL WHALES YOK KURALI (Enes 16.12): UW araçları yoksa/hata veriyorsa ya da invest/uw_kapali.txt 'evet' ise invest/UW_YOK.md bu dosyadaki her UW maddesinden önceliklidir; görev durmaz, UW eksik uyarısı yazılmaz.
+
+
 ## 1. Tek doğru kaynak dosyaları
 | Bilgi | Dosya |
 |---|---|

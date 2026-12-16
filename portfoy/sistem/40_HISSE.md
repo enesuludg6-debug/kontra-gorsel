@@ -1,5 +1,8 @@
 # 40 · Hisse modülü
 
+> UNUSUAL WHALES YOK KURALI (Enes 16.12): UW araçları yoksa/hata veriyorsa ya da invest/uw_kapali.txt 'evet' ise invest/UW_YOK.md bu dosyadaki her UW maddesinden önceliklidir; görev durmaz, UW eksik uyarısı yazılmaz.
+
+
 Defter: `arastirma/hisse/<TICKER>.md`. Başında ÖZET KARTI ve olgunlaşınca TEZ KARTI bulunur.
 
 ## 1. Üç oturum, gerekirse dört (Enes 14.12)

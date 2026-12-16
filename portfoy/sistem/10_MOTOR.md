@@ -1,5 +1,8 @@
 # 10 · Motor: tek günlük görev ve olay görevleri
 
+> UNUSUAL WHALES YOK KURALI (Enes 16.12): UW araçları yoksa/hata veriyorsa ya da invest/uw_kapali.txt 'evet' ise invest/UW_YOK.md bu dosyadaki her UW maddesinden önceliklidir; görev durmaz, UW eksik uyarısı yazılmaz.
+
+
 Bütün portföy işi tek bir günlük görevle yürür: **"Portföy: motor"** (yeni oturumlu sabit görev, her gün 07:43 TSİ; Enes 15.12 kredi, eski "Portföy: günlük araştırma" zinciri kapatıldı). Eski ayrı görevler (genel kontrol 5 günde bir, X taraması 10 günde bir, derin kontrol 15 günde bir, rakip ve kendi bilanço görevleri, 13F, çeyreklik inceleme) bu motorun **modülleridir**. Takvime göre aynı oturumda çalışırlar, ayrı görev olarak kurulmazlar.
 
 Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
@@ -8,7 +11,7 @@ Tek istisna aynı gün tepki gereken olaylardır (§6 olay görevi).
 1. **Zamanlama (Enes 15.12 kredi):** motor her gün 07:43'te YENİ OTURUMLU sabit görevle ("Portföy: motor") çalışır; `send_later` zinciri KURULMAZ (uzun oturum her gün bütün geçmişi yeniden öder). Başta `python3 portfoy/kod/motor_kilit.py al` → 'DUR' derse hiçbir şey yapma (aynı gün ikinci çalışma). X anahtarı görev mesajından stdin ile `invest/v4/anahtar.py`'ye verilir.
 2. **Kilit:** `invest/AKTIF_HESAP.md` AKTIF satırı mesajdaki HESAP etiketiyle aynı değilse hiçbir şey yapılmaz. Kural 146 oturum kilidi portföyde uygulanmaz.
 3. `git pull --rebase`.
-4. **Kurulum kontrolü:** `python3 portfoy/kod/kurulum_kontrol.py` çalıştırılır. Ayrıca ToolSearch ile Unusual Whales, Alpha Vantage ve Apify, list_triggers ile görevler kontrol edilir. Eksik varsa mesajın en başına "Kurulum eksik:" satırı yazılır (ne eksik, nasıl eklenir, bugün ne yapılamadı). Eksik giderilene kadar her gün bir kez tekrarlanır; giderildiği gün "Kurulum tamam" yazılır.
+4. **Kurulum kontrolü:** `python3 portfoy/kod/kurulum_kontrol.py` çalıştırılır. Ayrıca ToolSearch ile Alpha Vantage ve Apify (Unusual Whales EKSİK SAYILMAZ, UW_YOK.md), list_triggers ile görevler kontrol edilir. Eksik varsa mesajın en başına "Kurulum eksik:" satırı yazılır (ne eksik, nasıl eklenir, bugün ne yapılamadı). Eksik giderilene kadar her gün bir kez tekrarlanır; giderildiği gün "Kurulum tamam" yazılır.
 5. **İç bağlam ve pano:** önce `python3 portfoy/kod/pano.py` çalıştırılır (`PANO.md` ve DURUM'un rakam bölümleri üretilir), sonra `python3 portfoy/kod/ic_baglam.py`, en son `python3 portfoy/kod/gunun_isi.py` (bugünün modülleri ve bilginin değerine göre iş sırası).
 6. **Tweet tarafından gelenler (Enes 15.12):** `python3 invest/portfoye_ilet.py oku` -> tweet tarafının X taramasında ve tweet araştırmasında bulduğu, portföy ve ilgili hisselerle (veri/ilgili_tickerlar.json) ilgili HAM bilgiler. Tweet tarafı yorum yapmaz; değerlendirme tamamen burada yapılır (doğrula, kanıt defteri, tez etkisi, gerekirse karar kartı). İletide "ARAŞTIRILACAK SORU/KUŞKU" satırı varsa (Enes 15.12, genel kural) o soru bugünün iş listesine P2 soru odaklı iş olarak girer (`arastirma/plan.json`): kuşku iki tarafıyla araştırılır (lehte ve aleyhte kanıt, ölçülebilir işaret, eşik), hüküm muhakeme kartına ve mesajın 'Bugün öğrenilenler' bölümüne yazılır. Önemsiz olanlar sessizce geçilir. Olay görevleri (§6) ve rakip bilanço görevleri de başta okur.
 6. **Okuma:**

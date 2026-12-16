@@ -1,0 +1,1 @@
+UW_KAPALI: hayir  # UW araçları çalışıyorsa hayir; Enes üyeliği bitirince 'evet' yaz ya da araçlar yoksa kural kendiliğinden geçerli (invest/UW_YOK.md)

@@ -1,5 +1,8 @@
 # 20 · Makro modülü (her gün, sıkı; Enes 14.12: "makro aynı kalsın sıkı devam")
 
+> UNUSUAL WHALES YOK KURALI (Enes 16.12): UW araçları yoksa/hata veriyorsa ya da invest/uw_kapali.txt 'evet' ise invest/UW_YOK.md bu dosyadaki her UW maddesinden önceliklidir; görev durmaz, UW eksik uyarısı yazılmaz.
+
+
 Defter: `arastirma/makro.md` (özet kartı + günlük girişler; 30 günden eski girişler `arastirma/arsiv/`).
 
 ## 1. Tahvil panosu (adımın ilk satırı)

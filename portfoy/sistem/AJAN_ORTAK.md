@@ -1,5 +1,8 @@
 # Ajan ortak kuralları (v2; motor ajanlara bu dosyayı verir)
 
+> UNUSUAL WHALES YOK KURALI (Enes 16.12): UW araçları yoksa/hata veriyorsa ya da invest/uw_kapali.txt 'evet' ise invest/UW_YOK.md bu dosyadaki her UW maddesinden önceliklidir; görev durmaz, UW eksik uyarısı yazılmaz.
+
+
 Depo /home/claude/kontra-gorsel (Türkçe yaz). İlkeler `portfoy/sistem/00_ANAYASA.md`; konunun rehberi (20 makro, 30 sektör, 40 hisse, 50 bilanço) ve muhakeme (60) ilgili bölümleriyle okunur. Commit/push YAPMA, tweet atma, Buffer'a dokunma, ağırlık önerme.
 Önce defterin ÖZET KARTI ve "açık sorular → yarın" okunur; oturum bunlardan başlar. "Okunan kaynaklar" listesindeki kaynak yeniden özetlenmez.
 
