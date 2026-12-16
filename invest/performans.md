@@ -541,3 +541,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 16.12 | 16:09 | VERI | $JBL son çeyrekte 12;55 milyar dolar gelir açıkladı; beklent | logo | 6b228ced9fca6025d09a4a21 |
 | 16.12 | 16:39 | SONDAKIKA | $UNH; 2027 sonuna kadar tıbben gerekli ön onay başvurularını | logo | 6b228cee44b66d63ec8c4de8 |
 | 16.12 | 17:39 | SONDAKIKA | $AAPL ve $MU; 5G modemleri için ABD'de bellek üretmek üzere  | logo | 6b22a20d66e21c629ae995eb |
+| 16.12 | 18:09 | SONDAKIKA | $WULF; New York'ta 168 MW'lık yapay zeka veri merkezini devr | logo | 6b22a20ea6454a97727a9ff3 |
