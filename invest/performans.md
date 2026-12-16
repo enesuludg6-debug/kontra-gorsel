@@ -539,3 +539,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 16.12 | 14:39 | SONDAKIKA | $NET tarafındaki 8;6 milyar dolarlık yapay zekâ anlaşmasının | logo | 6b2277d649baafa0cb883efc |
 | 16.12 | 15:09 | SONDAKIKA | $TSM Teksas'ta 22;6 milyar dolarlık yeni bir çip üretim yerl | logo | 6b2277d749baafa0cb883efe |
 | 16.12 | 16:09 | VERI | $JBL son çeyrekte 12;55 milyar dolar gelir açıkladı; beklent | logo | 6b228ced9fca6025d09a4a21 |
+| 16.12 | 16:39 | SONDAKIKA | $UNH; 2027 sonuna kadar tıbben gerekli ön onay başvurularını | logo | 6b228cee44b66d63ec8c4de8 |
