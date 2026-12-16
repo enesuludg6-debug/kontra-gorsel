@@ -24,6 +24,7 @@
 - `kurulum_kontrol.py`
 - `tahvil_panosu.py`
 - `gunluk_bant.py`
+- `begeni.py`: beğeni sırası (tez olasılığı + bugünkü fiyatın verdiği pay); oturum özetinin kaynağı
 - `goreceli_guc.py`
 - `evalp.py`, `golge.py`, `sim.py`
 - `karne.py`: Brier

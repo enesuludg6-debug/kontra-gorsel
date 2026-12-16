@@ -96,19 +96,21 @@ Günlük kapasite: 1 sektör oturumu + 4 hisse oturumu (Enes 16.12: sabah motoru
   - Kısa mesaj göndermek: ne geldi, ne değişti, öneri var mı.
 - Şirket bilançoları için ayrı görev kurulmaz: ABD kapanış sonrası açıklamalar ertesi sabah motorda işlenir.
 
-## 7. Enes'e günlük mesaj (sabit biçim, kısa)
-1. "Kurulum eksik:" (varsa) ve "sarsıldı/bozuldu" uyarıları (varsa).
-2. **Karar panosu:** değişen tez olasılıkları (önce → sonra, tek cümle gerekçe), tarihi yaklaşan bekleyen kararlar, öneri varsa karar kartıyla.
-3. **Makro görüş:** 3-5 cümle; değişti mi?
-4. **Bugün öğrenilenler:** en önemli 3 şey, oturum sayılarıyla (ör. COHR 3/3).
-5. **Çelişkiler:** her katmanın en önemli çelişkisi ve hükmü (60 §8), 2-3 satır.
-6. **Tek satırlar:** fiyat bandı (pahalandı/ucuzladı), tahvil panosu eşikleri, işlenen paylaşımlar.
-7. Varsa "Tweet fikri" (en çok 2; `invest/fikir_havuzu.md`'ye de; son karar tweet tarafının).
-8. "Kural önerisi" (en çok 2; kalite ve verim ayrı) ve "Senden beklenenler" (onay, havuz, ayar).
-9. Pazartesi: göreceli güç sıralaması (en iyi ve en kötü 5). Ayda bir: en isabetli ve en isabetsiz kaynaklar.
+## 7. Oturum sonu özeti (Enes 16.12: "kısa basit özetler; neden neden neden"; sabah motoru VE hisse hattı aynı biçim)
+Sade Türkçe, kısa cümle, terim yok ya da açıklamalı. Hedef 40-50 satır. Her hüküm "çünkü" ile gerekçelenir. Değişmeyen gerekçe bir cümleye iner; bugün değişen kalın yazılır. Sıralama `python3 portfoy/kod/begeni.py` çıktısından gelir, elle değiştirilmez; katılmıyorsan nedenini yaz.
+0. **Uyarı** (yalnız varsa): kurulum eksiği, sarsılan/bozulan tez, öneri, eşik aşımı.
+1. **Bugün ne değişti?** Çalışılan hisseler (n/3), öğrenilen en önemli 1-2 şey, olasılık önce → sonra ve nedeni.
+2. **Makro görüşüm:** 2-3 cümle + neden + neyle değişir.
+3. **Sektör görüşüm:** sektörler beğeni sırasıyla, her biri tek satır: neden beğeniyorum / neden temkinliyim.
+4. **En çok beğendiğim hisseler:** 10 portföy hissesi sıralı; güçlü / orta / zayıf; her biri tek satır "çünkü". İnceleme sayısı (n/3) yazılır; 3/3 olmayan "ön görüş"tür. 3/3 olan adaylar listeye girer.
+5. **Neden bunları seçtim?** Üç soru: makroda neye göre · sektörde neye göre · sektörün içinde neden o hisse (yanında elenen rakip). Seçim aynıysa her sektör tek satır.
+6. **Portföydeki görevi:** her hissenin rolü ve neden (koruma, çekirdek, hızlandırıcı, dengeleyici, bilinçli risk).
+7. **En büyük risk** ve **fikrimi ne değiştirir** (tarih ve sayıyla).
+8. **Fiyat açısından şimdi:** pahalı / makul / ucuza yakın olanlar. "Al" denmez; alım önerisi yalnız 70 §4 karar kartıyla.
+9. **Sıradaki:** sonraki oturumun hisseleri, kalan oturum, yaklaşan tarih. Varsa en çok 1 tweet fikri ve 1 kural önerisi, tek satır.
 10. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 
-Önemli bir şey varsa ayrıca PushNotification gönderilir: eşik aşımı, bozulan tez, öneri, kurulum eksiği. Sıradan günde bildirim yoktur.
+Ayrıntı (kanıt, çelişki kartı, tahmin) mesajda değil dosyadadır. Gönderimden önce 00 §3-6 denetimi. PushNotification yalnız eşik aşımı, bozulan tez, öneri ya da kurulum eksiğinde.
 
 ## 8. Kesinti ve telafi (Enes 15.12: "kredi bittiği için durursan kredi geri gelince otomatik olarak yaparsın")
 Kullanım sınırı ya da hata yüzünden yarım kalan iş, Enes bir şey yazmadan tamamlanır.
@@ -127,5 +129,5 @@ Kullanım sınırı ya da hata yüzünden yarım kalan iş, Enes bir şey yazmad
 - **İş:** `gunun_isi.py` "HİSSE SEÇİMİ"ndeki 2 hisse. Her hisse için 1 ajan (sonnet, `AJAN_ORTAK.md` + 40 ilgili oturum bölümü + defter). Asgariler 40 §1'deki gibi: 20 kaynak, 8 X araması, 1 muhakeme kartı. Kart, tez olasılığı ve karar ana oturumda.
 - **Aday hisse (portföyde olmayan):** tez olasılığı 3. oturumda `veri/tezler.csv`'ye girer; o zamana kadar defterde kalır. 3. oturum sonunda puan kartı ve isimsiz kıyas yazılır. Ekleme önerisi yalnız 70 §4 ve §9 ile.
 - **Kayıt:** defter, kart, kanıt, sorular, `plan.json` (`oturum`, `oturum_tarih`, `sonraki`), `05`, `pano.py`, commit + push. Sabah motorunun dosyalarına (makro, sektör defteri) dokunulmaz.
-- **Mesaj:** kısa (en çok 12 satır): hisse başına 2-3 satır (ne öğrendim, olasılık değişti mi, açık risk) + kalan oturum sayısı. Denetim kuralı (00 §3-6) geçerlidir.
+- **Mesaj:** §7 oturum sonu özeti, aynı biçim (Enes 16.12). Makro ve sektör satırları sabahki görüşten alınır; bu oturumun hisseleri öne yazılır.
 - **Bitiş:** kuyrukta 3 oturumu dolmamış hisse kalmayınca görev Enes'e bildirir ve kendini durdurur (`update_trigger enabled=false`). Bakım döngüsü sabah motorunda sürer.
