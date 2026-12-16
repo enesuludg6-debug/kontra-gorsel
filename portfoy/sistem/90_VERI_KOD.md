@@ -54,9 +54,9 @@ Genel kural ve tweet tarafı: `invest/UW_YOK.md` (tweet sohbeti, 16.12 19:54; ik
 
 | Veri | 1. yol | 2. yol | 3. yol |
 |---|---|---|---|
-| Günlük kapanış (`veri/closes.csv`) | `kod/fiyat.py` (stooq CSV) ya da Yahoo chart (UW_YOK.md); hangisi izinliyse | AV TIME_SERIES_DAILY compact: önce 10 portföy hissesi + SPY, günde en çok 6; gelen değer `fiyat.py --elle` | AV GLOBAL_QUOTE ya da WebFetch (şirket/borsa sayfası) → `--elle`. Gelmeyen hisse o gün fiyat ölçüsünde "veri yok" |
+| Günlük kapanış (`veri/closes.csv`) | `kod/fiyat.py` (Yahoo chart v8; seans sürerken o günün fiyatını yazmaz) | AV TIME_SERIES_DAILY compact: önce 10 portföy hissesi + SPY, günde en çok 6; gelen değer `fiyat.py --elle` | AV GLOBAL_QUOTE ya da WebFetch (şirket/borsa sayfası) → `--elle`. Gelmeyen hisse o gün fiyat ölçüsünde "veri yok" |
 | Beta, göreceli güç, korelasyon | `closes.csv`'den kendi hesabımız (değişmez) | — | — |
-| Çeyreklik mali tablolar (kalite.py girdisi) | `kod/sec_tablo.py <T>` (SEC XBRL, birincil; izin gerekir) | AV INCOME_STATEMENT + BALANCE_SHEET + CASH_FLOW (3 istek, yalnız hissenin 1. oturumunda) | Şirket bültenleri + 10-Q'ya bölüme özgü WebFetch, rakamlar elle JSON'a |
+| Çeyreklik mali tablolar (kalite.py girdisi) | `kod/sec_tablo.py <T>` (SEC XBRL, birincil; 16.12 DELL ile sınandı: UW ile aynı, Beneish artık tam; CIK `veri/cik.json`, yoksa WebSearch ile eklenir) | AV INCOME_STATEMENT + BALANCE_SHEET + CASH_FLOW (3 istek, yalnız hissenin 1. oturumunda) | Şirket bültenleri + 10-Q'ya bölüme özgü WebFetch, rakamlar elle JSON'a |
 | Konsensüs, revizyon (80 §2) | AV EARNINGS_ESTIMATES (1 istek; 7/30/60/90 gün revizyonları içinde) | WebSearch kurum notu haberleri | — |
 | Kurum notları ve hedefler | WebSearch + haber sayfası (TipRanks/MarketBeat özetleri ikincil sayılır) | AV EARNINGS_ESTIMATES analist sayısı | — |
 | İçeriden işlemler (Form 4) | AV INSIDER_TRANSACTIONS (1 istek) | EDGAR Form 4 (sec.gov izinliyse) | openinsider WebFetch |
@@ -69,7 +69,7 @@ Genel kural ve tweet tarafı: `invest/UW_YOK.md` (tweet sohbeti, 16.12 19:54; ik
 | Sektör ETF getirileri | `closes.csv` (SMH, IGV, QQQ, SPY sütunları) | — | — |
 | Karanlık havuz, piyasa/sektör "tide", sektör akışı | Yok: kullanılmaz, yerine fiyat ve ETF getirisi | — | — |
 
-**Gerekli izinler (Enes, Ayarlar > Capabilities):** `stooq.com` (fiyat), `data.sec.gov` ve `www.sec.gov` (mali tablolar, Form 4, 13F). İzin yokken 2. ve 3. yollar çalışır; `kurulum_kontrol.py` her gün durumu yazar.
+**İzinler (16.12 durum):** `query1.finance.yahoo.com` ve `data.sec.gov` çalışıyor. `stooq.com` tarayıcı doğrulaması istiyor, kullanılmaz (doğrulama dolanılmaz). `www.sec.gov` (Form 4, 13F, CIK listesi) e-postalı kimlik ister; SEC_UA verilene kadar AV ve WebSearch yolu. `kurulum_kontrol.py` her gün durumu yazar.
 
 ## 4. Öncü gösterge sepeti (aylık, her ayın 10-15'i)
 `veri/oncu_aylik.csv` ve `kod/oncu.py`. İçerik:

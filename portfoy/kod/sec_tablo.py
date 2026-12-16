@@ -14,8 +14,11 @@ def get(u):
     except Exception as e:
         print(f"ERISIM YOK: {u} ({e})", file=sys.stderr); sys.exit(2)
 T = sys.argv[1].upper(); FIYAT = float(sys.argv[2]) if len(sys.argv) > 2 else None
-cik = next((v["cik_str"] for v in get("https://www.sec.gov/files/company_tickers.json").values() if v["ticker"] == T), None)
-if not cik: print("CIK bulunamadi", file=sys.stderr); sys.exit(2)
+CJ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "veri", "cik.json")  # www.sec.gov e-postalı UA ister; önce yerel harita
+cm = json.load(open(CJ)) if os.path.exists(CJ) else {}
+cik = cm.get(T) or next((v["cik_str"] for v in get("https://www.sec.gov/files/company_tickers.json").values() if v["ticker"] == T), None)
+if cik and T not in cm: cm[T] = cik; json.dump(cm, open(CJ, "w"), indent=0, sort_keys=True)
+if not cik: print("CIK bulunamadi: WebSearch '<şirket> CIK' ile bul, veri/cik.json'a ekle (www.sec.gov e-postalı UA ister; SEC_UA ortam değişkeni)", file=sys.stderr); sys.exit(2)
 F = get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json")["facts"]
 G = {**F.get("us-gaap", {}), **F.get("dei", {})}
 def seri(adlar, birim="USD"):
