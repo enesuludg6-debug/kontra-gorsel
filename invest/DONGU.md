@@ -453,3 +453,4 @@
 - 10:04 (16.12) AUTO (SONDAKIKA): g/20261216_1015_nvda.jpg (logo) - wallstengine/Xinhua 16.12; UW NVDA Buffer 6b2237e5ade794bd06ae352f. Son 3 duzen: logo, yok, logo.
 - 16.12 10:04 V4 2 tweet: GUNAYDIN, SONDAKIKA Trump-Xi çip/NVDA. karne Enes'e gitti. Atlanan: korku endeksi (veri eski, WebFetch yok), olaylar/VIX sabah dörtlüsü, AMZN-STM (rakamsız, 2. kaynak okunamadı, Agent yok), AAOI/Trump-Xi YANIT taslağı, LAES (piyasa kapalı)
 - 10:07 (16.12) AUTO (VIRAL): yok (alinti) - wallstengine + STM bülteni (globenewswire); UW STM Buffer 6b2238ae85f64a73a3a60712. Son 3 duzen: yok, logo, alinti.
+- 10:25 (16.12) AUTO (AKIS): g/1612_1030_mu.jpg (logo) - UW flow alerts 15.12; zamanlı 10:25 Buffer 6b2238b6ad98db79675b3b34. Son 3 duzen: logo, alinti, logo.
