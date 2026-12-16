@@ -56,7 +56,18 @@
   "MELI",
   "AMKR",
   "SMTC",
-  "CBRS"
+  "CBRS",
+  "PLTR",
+  "DOCN",
+  "NBIS",
+  "SPCX",
+  "NET",
+  "TEM",
+  "CRWD",
+  "ASTS",
+  "MU",
+  "SNDK",
+  "SIMO"
  ],
  "durum": {
   "Elektrik, enerji, soğutma": {
@@ -236,5 +247,6 @@
  "sistem": "v2 (14.12.2026; sistem/10_MOTOR.md)",
  "son_derin": "2026-12-12",
  "secim_17_12": "DELL 1/3 (zorunlu, 10 §3-2) + AVGO 2/3 (yarım, 10 §3-1) + elektrik 5/5; JBL rakip bilançosu. AMZN 2/3 18.12 (MU bilançosu ile aynı gün).",
- "secim_16_12": "AMZN 3,35 ve AVGO 3,32 en yüksek puan; sektör yarım (4/5). Soru odaklı ek: bellek döngüsü, VRT emtialaşma, ORCL cevapsız sorular."
+ "secim_16_12": "AMZN 3,35 ve AVGO 3,32 en yüksek puan; sektör yarım (4/5). Soru odaklı ek: bellek döngüsü, VRT emtialaşma, ORCL cevapsız sorular.",
+ "kuyruk_notu": "16.12 Enes: havuz 36 hisse. Makro uyum filtresiyle dışarıda bırakılan 11 hisse kuyruğa eklendi; toplam 34 kullanılabilir (10 portföy + 24 aday). HPSA ve DATA kullanılamıyor."
 }
