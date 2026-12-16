@@ -47,14 +47,20 @@ for a, b in zip(haf[:-1], haf[1:]):
     X.append(row); tar.append((a, b))
 X = np.array(X); ADI = ["spy", "yariiletken_fazla", "faiz10y_bp", "hy_bp", "dolar", "petrol"]
 P = {h: yahoo(YS.get(h, h)) for h in HAV}
-def reg(get):
-    y, xs = [], []
-    for (a, b), x in zip(tar, X):
+def reg(get, idx=None):
+    """OLS + standart hata. idx: yalnız bu hafta indeksleri (alt dönem sınaması)."""
+    y, xs, sp = [], [], []
+    for i, ((a, b), x) in enumerate(zip(tar, X)):
+        if idx is not None and i not in idx: continue
         r = get(a, b)
-        if r is not None: y.append(r); xs.append(x)
+        if r is not None: y.append(r); xs.append(x); sp.append(x[0])
     if len(y) < 20: return None, len(y)
-    A = np.column_stack([np.ones(len(y)), np.array(xs)]); co, *_ = np.linalg.lstsq(A, np.array(y), rcond=None)
-    res = np.array(y) - A @ co; r2 = 1 - res.var() / np.var(y); return (co[1:], r2), len(y)
+    y = np.array(y); A = np.column_stack([np.ones(len(y)), np.array(xs)]); co, *_ = np.linalg.lstsq(A, y, rcond=None)
+    res = y - A @ co; r2 = 1 - res.var() / np.var(y); dof = max(len(y) - A.shape[1], 1)
+    se = np.sqrt(np.diag(np.linalg.pinv(A.T @ A)) * (res @ res) / dof)
+    sp = np.array(sp); kt = sp <= np.quantile(sp, 0.1)  # SPY'nin en kötü %10 haftası
+    stres = float(y[kt].mean() / sp[kt].mean()) if kt.sum() >= 4 else None
+    return {"b": co[1:], "t": co[1:] / np.where(se[1:] > 0, se[1:], 1e9), "r2": r2, "n": len(y), "stres": stres}, len(y)
 def yakin(seri, d):  # d'den önceki en yakın kapanış (≤7 gün; ABD dışı borsaların hafta damgası farklı)
     k = [x for x in seri if x <= d]
     if not k: return None
@@ -64,56 +70,114 @@ def hg(h):
         x, y = yakin(P[h], a), yakin(P[h], b); return (y / x - 1) if (x and y) else None
     return f
 SM = list(csv.DictReader(open(V("senaryo_matrisi.csv"))))
-def senaryo(co):
-    o = {}
-    for s in SM:
-        d = np.array([float(s["spy_pct"]) / 100, float(s["yariiletken_fazla_pct"]) / 100, float(s["faiz10y_bp"]), float(s["hy_bp"]), float(s["dolar_pct"]) / 100, float(s["petrol_pct"]) / 100])
-        o[s["senaryo"]] = max(float(co @ d), -0.95)  # doğrusal model uçta −%100'ü aşmasın
-    return o
 pr = {s["senaryo"]: float(s["olasilik"]) / 100 for s in SM}
+DV = {s["senaryo"]: np.array([float(s["spy_pct"]) / 100, float(s["yariiletken_fazla_pct"]) / 100, float(s["faiz10y_bp"]), float(s["hy_bp"]), float(s["dolar_pct"]) / 100, float(s["petrol_pct"]) / 100]) for s in SM}
+def senaryo(b): return {k: max(float(b @ d), -0.95) for k, d in DV.items()}
 def ozet(sen):
     e = sum(pr[s] * sen[s] for s in sen); asagi = sum(pr[s] * min(sen[s], 0) for s in ("ayi", "kuyruk")) / max(pr["ayi"] + pr["kuyruk"], 1e-9)
     return e, e + 0.5 * (pr["ayi"] + pr["kuyruk"]) * asagi
-SAT = []
-for h in HAV:
-    if not P[h]: continue
-    rr, n = reg(hg(h))
-    if not rr: SAT.append((h, None, n)); continue
-    co, r2 = rr; sen = senaryo(co); e, sk = ozet(sen); SAT.append((h, (co, r2, sen, e, sk), n))
-SS = []
+YARI = set(range(0, len(tar) // 2)); YARI2 = set(range(len(tar) // 2, len(tar)))
+
+# ---------- U1-U4: sektör sepeti (eşit ağırlık) ----------
+SR = {}
 for s, hs in SEC.items():
     hs = [h for h in hs if P.get(h)]
     def g(a, b, hs=hs):
-        v = [P[h][b] / P[h][a] - 1 for h in hs if a in P[h] and b in P[h]]; return float(np.mean(v)) if v else None
-    rr, n = reg(g)
-    if rr: co, r2 = rr; sen = senaryo(co); e, sk = ozet(sen); SS.append((s, co, r2, sen, e, sk, n))
-def olcek(v, lo, hi): return 10 * (v - lo) / (hi - lo) if hi > lo else 5
-ok = [x for x in SAT if x[1] and ETK.get(x[0]) == "havuz"]; lo, hi = min(x[1][4] for x in ok), max(x[1][4] for x in ok)
+        v = [hg(h)(a, b) for h in hs]; v = [x for x in v if x is not None]; return float(np.mean(v)) if v else None
+    r, n = reg(g)
+    if r:
+        r["b_ham"] = r["b"].copy(); r["b"] = r["b"] * (r["t"] ** 2 / (r["t"] ** 2 + 1))  # U1 sektörde de zayıf etkiyi küçült
+        SR[s] = r
+sec_of = {h: s for s, hs in SEC.items() for h in hs}
+sec_of.update({"GOOGL": "Büyük platformlar", "AMD": "AI hesaplama ve özel çip", "INTC": "AI hesaplama ve özel çip", "ANT": "AI hesaplama ve özel çip", "SKHYNIX": "Bellek ve depolama", "MURATA": "Bağlantı çipleri", "TECHNOPROBE": "Yarı iletken ekipman ve paketleme", "KAORI": "Elektrik, enerji, soğutma", "LUXNET": "Optik ağ"})  # havuz dışı: yalnız kıyas için sektör eşlemesi
+# ---------- mekanizma tablosu (U3) ----------
+PE = {r["t"]: float(r["pe"]) for r in csv.DictReader(open(V("stageA_scores.csv"))) if r["pe"]}
+SURV = {r["t"]: r for r in csv.DictReader(open(V("survival.csv")))}
+TEZ = {r["tez"]: r for r in csv.DictReader(open(V("tezler.csv"), encoding="utf-8")) if r["katman"] == "hisse"}
+def finansman_riski(h):
+    s_ = SURV.get(h)
+    if s_ and s_["ocf_B"] not in ("", None) and float(s_["ocf_B"]) < 0: return "işletme nakdi eksi (survival.csv)"
+    if h in TEZ and "finansman" in TEZ[h]["durum"]: return "tezler.csv finansman riski"
+    if h == "RKLB": return "nakit yakımı (rklb_asagi_yon.csv)"
+    return None
+SEKTOR_GORUS = {}
+ss = json.load(open(os.path.join(K, "arastirma", "plan.json")))["sektor_secimi"]
+for ad, kal, mu in ss["uyumlu_sira"]: SEKTOR_GORUS[ad] = (kal / 3.0, "kalite /30")
+for ad in ss.get("uyumlu_puanlanmadi", []): SEKTOR_GORUS[ad] = (5.0, "puanlanmadı (nötr)")
+for ad in ss.get("uyumsuz_izleme", []): SEKTOR_GORUS[ad if ad in SEC else "Yazılım ve siber güvenlik" if ad.startswith("Yazılım") else ad] = (3.0, "uyumsuz/izleme")
+# ---------- hisseler ----------
+SAT = []
+for h in HAV:
+    if not P[h]: SAT.append((h, None, 0, [])); continue
+    r, n = reg(hg(h))
+    if not r: SAT.append((h, None, n, [])); continue
+    notlar = []; b = r["b"].copy(); t = r["t"]; sec = sec_of.get(h)
+    # U1 anlamlılık + U2 sektöre çekme (kısmi havuzlama)
+    w = t ** 2 / (t ** 2 + 4); bs = SR[sec]["b"] if sec in SR else np.zeros(6)
+    b = w * b + (1 - w) * bs
+    # U5 alt dönem istikrarı: iki yarıda işaret değişiyorsa ve ikisi de zayıfsa yarıya indir
+    r1, _ = reg(hg(h), YARI); r2_, _ = reg(hg(h), YARI2)
+    if r1 and r2_:
+        for k in range(6):
+            if np.sign(r1["b"][k]) != np.sign(r2_["b"][k]) and abs(r1["t"][k]) < 2 and abs(r2_["t"][k]) < 2: b[k] *= 0.5
+    # U3 mekanizma işaret kısıtları
+    if b[3] > 0: notlar.append("kredi primine + tepki mekanizmaya ters → 0"); b[3] = 0.0
+    if b[4] > 0: notlar.append("güçlü dolara + tepki mekanizmaya ters → 0"); b[4] = 0.0
+    pe = PE.get(h)
+    if pe and pe > 40 and b[2] > 0: notlar.append(f"F/K {pe:.0f}: faize + tepki → 0"); b[2] = 0.0
+    sen = senaryo(b)
+    # U6 stres davranışı: SPY'nin en kötü haftalarındaki gerçek beta ile ayı/kuyruk harmanı
+    if r["stres"] is not None:
+        for k, spy in (("ayi", DV["ayi"][0]), ("kuyruk", DV["kuyruk"][0])): sen[k] = max(0.5 * sen[k] + 0.5 * r["stres"] * spy, -0.95)
+    # U7 değerleme: F/K > 50 → ayı ve kuyrukta ek çarpan daralması
+    if pe and pe > 50: sen["ayi"] -= 0.05; sen["kuyruk"] -= 0.08; notlar.append(f"F/K {pe:.0f}: ayıda ek −5 puan")
+    # U8 finansman riski: ayı/kuyrukta ek kayıp
+    fr = finansman_riski(h)
+    if fr: sen["ayi"] -= 0.08; sen["kuyruk"] -= 0.12; notlar.append("finansman riski: " + fr)
+    sen = {k: max(v, -0.95) for k, v in sen.items()}
+    e, sk = ozet(sen)
+    guv = "yüksek" if (r["r2"] >= 0.4 and n >= 104) else "orta" if (r["r2"] >= 0.25 and n >= 52) else "düşük"
+    SAT.append((h, {"b": b, "r2": r["r2"], "sen": sen, "e": e, "sk": sk, "guv": guv, "stres": r["stres"]}, n, notlar))
+SS = []
+for s, r in SR.items():
+    sen = senaryo(r["b"]); e, sk = ozet(sen); SS.append((s, r["b"], r["r2"], sen, e, sk, r["n"]))
+def olcek(v, lo, hi): return min(max(10 * (v - lo) / (hi - lo), 0), 10) if hi > lo else 5
+ok = [x for x in SAT if x[1] and ETK.get(x[0]) == "havuz"]; lo, hi = min(x[1]["sk"] for x in ok), max(x[1]["sk"] for x in ok)
 slo, shi = min(x[5] for x in SS), max(x[5] for x in SS)
 mek = {}
 for r in csv.DictReader(open(V("stageA_scores.csv"))):
-    mek[r["sec"]] = (pr["baz"] * float(r["baz"]) + pr["boga"] * float(r["boga"]) + (pr["ayi"] + pr["kuyruk"]) * float(r["ayi"])) / 1.0
-sec_of = {h: s for s, hs in SEC.items() for h in hs}
-print("SEKTÖR makro uyumu (0-10; ölçülmüş = senaryo matrisi × 2 yıllık duyarlılık · mekanizma = sektör senaryo muhakemesi)")
-for s, co, r2, sen, e, sk, n in sorted(SS, key=lambda z: -z[5]):
-    m = mek.get(s); o = olcek(sk, slo, shi); bay = " KART" if m is not None and abs(o - m) > 3 else ""
-    print(f"  {s:38s} ölçülmüş {o:4.1f} · mekanizma {m if m is None else round(m, 1)} · beklenen 12 ay {e*100:+5.1f}% (baz {sen['baz']*100:+.0f} boğa {sen['boga']*100:+.0f} ayı {sen['ayi']*100:+.0f} kuyruk {sen['kuyruk']*100:+.0f}) · R² {r2:.2f}{bay}")
-print("\nHİSSE makro uyumu (0-10, havuz içinde göreli; beklenen 12 ay yalnız makro bileşen, şirkete özgü alfa yok)")
-for h, x, n in sorted(SAT, key=lambda z: -(z[1][4] if z[1] else -9)):
-    if not x: print(f"  {h:11s} [{ETK.get(h,'')}] veri yok/yetersiz ({n} hafta)"); continue
-    co, r2, sen, e, sk = x; m = mek.get(sec_of.get(h)); o = olcek(sk, lo, hi)
-    print(f"  {h:11s} [{ETK.get(h,'')[:14]}] {'KISA VERİ ' if n < 52 else ''}{o:4.1f} · beklenen {e*100:+5.1f}% (ayı {sen['ayi']*100:+.0f}, kuyruk {sen['kuyruk']*100:+.0f}) · SPY β {co[0]:.2f} · yarı il. {co[1]:+.2f} · HY {co[3]*100:+.2f}%/100bp · R² {r2:.2f} · sektör mekanizma {m if m is None else round(m, 1)}")
+    mek[r["sec"]] = pr["baz"] * float(r["baz"]) + pr["boga"] * float(r["boga"]) + (pr["ayi"] + pr["kuyruk"]) * float(r["ayi"])
+SMU = {}
+for s, b, r2, sen, e, sk, n in SS:
+    o = olcek(sk, slo, shi); m = mek.get(s); SMU[s] = (o + m) / 2 if m is not None else o  # U9 sektör uyumu = ölçülmüş + mekanizma ortalaması
+print("SEKTÖR (0-10) · makro uyum = (ölçülmüş + mekanizma)/2 · görüş = sektör seçimi kalite/30")
+for s, b, r2, sen, e, sk, n in sorted(SS, key=lambda z: -SMU[z[0]]):
+    m = mek.get(s); o = olcek(sk, slo, shi); g = SEKTOR_GORUS.get(s, (5.0, "yok"))
+    print(f"  {s:36s} uyum {SMU[s]:4.1f} (ölçülmüş {o:.1f}, mekanizma {m if m is None else round(m,1)}{' KART' if m is not None and abs(o-m)>3 else ''}) · görüş {g[0]:.1f} ({g[1]}) · 12 ay {e*100:+.1f}% · ayı {sen['ayi']*100:+.0f}% · R² {r2:.2f}")
+SON = []
+for h, x, n, notlar in SAT:
+    if not x: SON.append((None, h, x, n, notlar, None)); continue
+    sec = sec_of.get(h); hm = olcek(x["sk"], lo, hi)
+    if x["guv"] == "düşük" and sec in SMU: hm = 0.5 * hm + 0.5 * SMU[sec]; notlar = notlar + ["güven düşük: hisse puanı sektöre %50 çekildi"]
+    smu = SMU.get(sec, hm); sg = SEKTOR_GORUS.get(sec, (5.0, "yok"))[0]
+    top = 0.5 * hm + 0.25 * smu + 0.25 * sg  # U10 bileşik
+    if sec in SMU and abs(hm - SMU[sec]) > 3: notlar = notlar + [f"sektörüyle çelişki (hisse {hm:.1f} / sektör {SMU[sec]:.1f}) → sektör oturumunda kart"]
+    SON.append((top, h, x, n, notlar, (hm, smu, sg)))
+print("\nHİSSE bileşik uyum (0-10) = 0,5 hisse makro + 0,25 sektör makro + 0,25 sektör görüşü · güven · ayı (makro + stres + değerleme + finansman)")
+for top, h, x, n, notlar, parca in sorted(SON, key=lambda z: -(z[0] if z[0] is not None else -9)):
+    if top is None: print(f"  {h:11s} [{ETK.get(h,'')}] veri yok/yetersiz ({n} hafta)"); continue
+    print(f"  {h:11s} {top:4.1f} (hisse {parca[0]:.1f} · sektör {parca[1]:.1f} · görüş {parca[2]:.1f}) · güven {x['guv']}{' · KISA VERİ' if n < 52 else ''} · 12 ay {x['e']*100:+.1f}% · ayı {x['sen']['ayi']*100:+.0f}% · [{ETK.get(h,'')[:22]}]" + ("\n      ↳ " + "; ".join(notlar) if notlar else ""))
 if "--yaz" in sys.argv:
     bug = datetime.now().strftime("%Y-%m-%d")
     with open(V("makro_uyum_hisse.csv"), "w", newline="") as f:
-        w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "hisse", "etiket", "sektor", "uyum_0_10", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk"] + ["b_" + a for a in ADI] + ["r2", "hafta"])
-        for h, x, n in SAT:
-            if x: co, r2, sen, e, sk = x; w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, ""), round(olcek(sk, lo, hi), 2), round(e, 4)] + [round(sen[s], 4) for s in ("baz", "boga", "ayi", "kuyruk")] + [round(c, 5) for c in co] + [round(r2, 3), n])
-            else: w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, ""), "", "", "", "", "", ""] + [""] * 6 + ["", n])
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "hisse", "etiket", "sektor", "uyum_0_10", "hisse_makro", "sektor_makro", "sektor_gorus", "guven", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk"] + ["b_" + a for a in ADI] + ["r2", "hafta", "notlar"])
+        for top, h, x, n, notlar, parca in SON:
+            if top is None: w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, "")] + [""] * 20 + [n, ""]); continue
+            w.writerow([bug, h, ETK.get(h, ""), sec_of.get(h, ""), round(top, 2)] + [round(v, 2) for v in parca] + [x["guv"], round(x["e"], 4)] + [round(x["sen"][k], 4) for k in ("baz", "boga", "ayi", "kuyruk")] + [round(c, 5) for c in x["b"]] + [round(x["r2"], 3), n, "; ".join(notlar)])
     with open(V("makro_uyum_sektor.csv"), "w", newline="") as f:
-        w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "sektor", "olculmus_0_10", "mekanizma_0_10", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk", "r2"])
-        for s, co, r2, sen, e, sk, n in SS: w.writerow([bug, s, round(olcek(sk, slo, shi), 2), round(mek.get(s, float("nan")), 2), round(e, 4)] + [round(sen[x], 4) for x in ("baz", "boga", "ayi", "kuyruk")] + [round(r2, 3)])
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "sektor", "uyum_0_10", "olculmus_0_10", "mekanizma_0_10", "gorus_0_10", "beklenen_12ay", "baz", "boga", "ayi", "kuyruk", "r2"])
+        for s, b, r2, sen, e, sk, n in SS: w.writerow([bug, s, round(SMU[s], 2), round(olcek(sk, slo, shi), 2), round(mek.get(s, float("nan")), 2), round(SEKTOR_GORUS.get(s, (5.0,))[0], 2), round(e, 4)] + [round(sen[k], 4) for k in ("baz", "boga", "ayi", "kuyruk")] + [round(r2, 3)])
     with open(V("sektor_duyarlilik.csv"), "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow(["tarih", "sektor"] + ADI + ["r2", "hafta"])
-        for s, co, r2, sen, e, sk, n in SS: w.writerow([bug, s] + [round(c, 5) for c in co] + [round(r2, 3), n])
+        for s, b, r2, sen, e, sk, n in SS: w.writerow([bug, s] + [round(c, 5) for c in b] + [round(r2, 3), n])
     print("yazildi")

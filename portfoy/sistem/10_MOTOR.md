@@ -108,7 +108,7 @@ Sade Türkçe, kısa cümle, terim yok ya da açıklamalı. Hedef 40-50 satır. 
 1. **Bugün ne değişti?** Çalışılan sektörler (n/5) ve makro, öğrenilen en önemli 1-2 şey, olasılık/uyum puanı önce → sonra ve nedeni.
 2. **Makro görüşüm:** 2-3 cümle + neden + neyle değişir.
 3. **Sektör görüşüm:** sektörler beğeni sırasıyla, her biri tek satır: neden beğeniyorum / neden temkinliyim.
-4. **Makro görüşüme en çok uyanlar** (Enes 16.12 22:28): `faktor.py` çıktısından sektörler (ilk 5 ve son 3) ve hisseler (portföy hisseleri + havuzun ilk 5'i), uyum puanı ve tek satır "çünkü" (hangi senaryo değişkeni). R² düşükse "zayıf ölçüm".
+4. **Makro görüşüme en çok uyanlar** (Enes 16.12 22:28): `faktor.py` çıktısından sektörler (ilk 5 ve son 3, U9) ve hisseler (portföy hisseleri + havuzun ilk 5'i, U10 bileşik uyum), güven etiketi ve tek satır "çünkü" (hangi senaryo değişkeni ya da kısıt; 30 §6-c U20).
 5. **Neden bunları seçtim?** Üç soru: makroda neye göre · sektörde neye göre · sektörün içinde neden o hisse (yanında elenen rakip). Seçim aynıysa her sektör tek satır.
 6. **Portföydeki görevi:** her hissenin rolü ve neden (koruma, çekirdek, hızlandırıcı, dengeleyici, bilinçli risk).
 7. **En büyük risk** ve **fikrimi ne değiştirir** (tarih ve sayıyla).
