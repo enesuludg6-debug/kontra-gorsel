@@ -131,3 +131,12 @@ Kullanım sınırı ya da hata yüzünden yarım kalan iş, Enes bir şey yazmad
 - **Kayıt:** defter, kart, kanıt, sorular, `plan.json` (`oturum`, `oturum_tarih`, `sonraki`), `05`, `pano.py`, commit + push. Sabah motorunun dosyalarına (makro, sektör defteri) dokunulmaz.
 - **Mesaj:** §7 oturum sonu özeti, aynı biçim (Enes 16.12). Makro ve sektör satırları sabahki görüşten alınır; bu oturumun hisseleri öne yazılır.
 - **Bitiş:** kuyrukta 3 oturumu dolmamış hisse kalmayınca görev Enes'e bildirir ve kendini durdurur (`update_trigger enabled=false`). Bakım döngüsü sabah motorunda sürer.
+
+## 10. Enes'in "hisse oturumu yap" komutu (Enes 16.12: "hisse oturumu yap yazarsam nerede kaldıysan oradan devam edersin")
+- **Tetik:** Enes sohbette "hisse oturumu yap" yazar. Onay sorulmaz, hemen başlanır. Günlük 4 oturumun ÜSTÜNE eklenir; 07:43 ve 15:12 görevleri aynen çalışır, `motor_kilit.py` alınmaz.
+- **Miktar:** sayı yazmazsa 2 hisse; "hisse oturumu yap 4" gibi sayı ya da hisse adı yazarsa o kadar/o hisse. Aynı gün birden çok kez yazabilir.
+- **Seçim:** `git pull`, sonra `gunun_isi.py` "HİSSE SEÇİMİ" (sıra ve kaldığı yer `plan.json`'da). Bugün çalışılmış ya da o an başka oturumda çalışılan hisse atlanır.
+- **Başlarken:** `python3 portfoy/kod/telafi.py ac "HİSSE OTURUMU: A, B (Enes komutu; 10 §9 derinliği; kaldığı yer plan.json)" enes` + commit + push. Bu kayıt hem başka oturumun aynı hisseyi almasını önler hem de kredi biterse telafi nöbetçisinin işi bitirmesini sağlar.
+- **Derinlik:** §9 ile birebir aynı (20 kaynak, 8 X araması, 1 muhakeme kartı); hız için asgari düşürülmez.
+- **Kredi:** Claude kullanım sınırı önceden görülemez. X ve Alpha Vantage sınırı başta ölçülür; X yetmezse Enes'e bir satır yazılır, eksik X araması sonraki oturuma soru olarak kalır. Bir hisse bitmeden sonrakine geçilmez, her hisse bitince commit + push (sınır gelirse biten iş kaybolmaz).
+- **Bitiş:** kayıt §9'daki gibi, `telafi.py kapat <no>`, mesaj §7 özeti.

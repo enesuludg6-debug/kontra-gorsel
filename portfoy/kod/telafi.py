@@ -54,6 +54,9 @@ except Exception as e: print('hisse hattı kontrolü atlandı:', e)
 # 2) Yarım kalan işler (sohbet ya da görev ortasında kesilen)
 for r in oku():
     if r['durum'] == 'acik':
+        yas = (simdi.replace(tzinfo=None) - dt.datetime.strptime(r['acilis'], '%Y-%m-%d %H:%M')).total_seconds() / 3600
+        if r['is'].startswith('HİSSE OTURUMU:') and yas < 2:  # Enes komutu büyük olasılıkla hâlâ çalışıyor (10 §10)
+            print(f"SÜRÜYOR {r['no']}: {r['is']}"); continue
         if int(r['deneme'] or 0) >= 3:
             print(f"YARIM {r['no']} (3 deneme doldu, Enes'e bildir): {r['is']}")
         else:

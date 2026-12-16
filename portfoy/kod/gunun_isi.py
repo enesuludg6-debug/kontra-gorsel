@@ -52,7 +52,14 @@ zorunlu = [m.split(': ')[1].split(' ')[0] for m in mod if m.startswith('Bilanço
 sira = sorted(puan.items(), key=lambda x: -x[1])
 # Seçim (Enes 16.12: günde 4 hisse oturumu = sabah 2 + hisse hattı 2; herkese 3 oturum): önce zorunlu, sonra portföy, yarım kalan, puan
 kuyruk = plan.get('hisse_kuyrugu', []); K = lambda h: plan['durum'].get(h, {})
-aday = [h for h in kuyruk if K(h).get('oturum', 0) < 3 and K(h).get('oturum_tarih') != bug.isoformat()]
+# Şu an başka oturumda çalışılan hisse (yarim_isler.csv'de açık 'HİSSE OTURUMU: A, B' kaydı) seçilmez (10 §10)
+import csv as _csv, os as _os, re as _re
+_y = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'veri', 'yarim_isler.csv')
+mesgul = set()
+for _r in (_csv.DictReader(open(_y)) if _os.path.exists(_y) else []):
+    _m = _re.match(r'HİSSE OTURUMU: ([A-Z, ]+)', _r['is'])
+    if _r['durum'] == 'acik' and _m: mesgul |= {x.strip() for x in _m[1].split(',')}
+aday = [h for h in kuyruk if K(h).get('oturum', 0) < 3 and K(h).get('oturum_tarih') != bug.isoformat() and h not in mesgul]
 zor = lambda h: h in zorunlu or str(K(h).get('tez_sagligi', '')).startswith(('sarsıldı', 'bozuldu'))
 aday.sort(key=lambda h: (not zor(h), h not in agirlik, K(h).get('oturum', 0) == 0, -puan.get(h, 0), kuyruk.index(h)))
 kalan = sum(3 - min(K(h).get('oturum', 0), 3) for h in kuyruk)
