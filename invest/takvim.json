@@ -27,9 +27,9 @@
   },
   "gece": {
    "kural": "gunluk 00:00",
-   "sonraki": "2026-12-16T00:00",
+   "sonraki": "2026-12-17T00:00",
    "ne": "gece özeti DONGU'ya + Enes'e 2 satır; yarının bilanço işleri takvimde mi; tail -20 DONGU yeter, büyük dosya okunmaz + `python3 invest/profil_tahmin.py` son satırı (tahmini profil ziyareti/gün; Enes 13.12) özete.",
-   "son": "2026-12-15T13:06"
+   "son": "2026-12-16T10:02"
   },
   "ne_demistik": {
    "kural": "haftalik 5 19:00",
@@ -250,9 +250,9 @@
   },
   "gunluk_karne": {
    "kural": "gunluk 09:45",
-   "sonraki": "2026-12-16T09:45",
+   "sonraki": "2026-12-17T09:45",
    "ne": "GÜNLÜK KARNE (Enes 09.12 12:59): `python3 invest/ogren.py topla 2` (tazele) sonra `python3 invest/gunluk_karne.py karne`; Enes'e TEK SendUserMessage: en iyi 3 / en kötü 3 (oran + bir cümle neden: tür, saat, görsel, açılış) + bugün neyi değiştiriyorum (1 satır). Tweet yok. DONGU tek satır.",
-   "son": "2026-12-15T13:06"
+   "son": "2026-12-16T10:02"
   },
   "ses_olcum": {
    "kural": "haftalik 0 10:15",

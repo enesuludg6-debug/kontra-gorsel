@@ -449,3 +449,4 @@
 - 23:50 (15.12) AUTO (SONDAKIKA): g/20261215_2350_orcl_nvda.jpg (logo) - Semafor (DeItaone/wallstengine); Oracle çağrı; DEVAM; zamanlı 23:50 Buffer 6b21a4f162f2d14a9b00b221. Son 3 duzen: logo, alinti, logo.
 - 15.12 23:40 V4 gece özeti: 2 tweet ($RKLB FCC alıntı 23:36, $ORCL/$NVDA finansman iddiası 23:50). Takvim seri_karanlik/tide/dusus_kontrol pencere dışı bitti. Yarın: 16:30 perakende satışları, JBL/LEN bilançosu; LAES 4,29/3,23 takibi açık.
 - 15.12 23:37 V4 2 tweet: RKLB Iridium FCC (alıntı 23:36), ORCL/NVDA 15,7 mr finansman iddiası (23:50). Atlanan: karanlık havuz/tide/düşüş kontrol (deney, 22:00 sonrası). Gece özeti DONGU'da.
+- 10:03 (16.12) AUTO (GUNAYDIN): yok (yok) - günaydın görselsiz Buffer 6b22379485f64a73a3a56f25. Son 3 duzen: alinti, logo, yok.

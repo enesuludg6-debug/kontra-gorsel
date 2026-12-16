@@ -528,3 +528,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 15.12 | 22:08 | VIRAL | [kendi] BofA 2027 çip listesi; COHR al yükseltme (viral_bul 1.0) | logo | 6b219010f3e0f254b8fc9214 |
 | 15.12 | 23:36 | SONDAKIKA | RKLB Iridium FCC onayı (alıntı) | alinti | 6b21a4e962f2d14a9b00b19b |
 | 15.12 | 23:50 | SONDAKIKA | ORCL 15;7 mr tedarikçi finansmanı arkasında NVDA iddiası | logo | 6b21a4f162f2d14a9b00b221 |
+| 16.12 | 10:03 | GUNAYDIN | Günaydın | yok | 6b22379485f64a73a3a56f25 |

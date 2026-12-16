@@ -852,3 +852,7 @@ arastirma claude ~1425 kredi
 2026-12-16T05:10:39.274681+00:00 portfoy_gunluk_motor ~30 kredi
 2026-12-16T05:10:40.244547+00:00 portfoy_gunluk_motor ~45 kredi
 2026-12-16T05:11:52.219327+00:00 portfoy_gunluk_motor ~150 kredi
+2026-12-16T07:02:24.444627+00:00 tarama 9 tweet ~180 kredi mf20 1.5s
+2026-12-16T07:02:24.444627+00:00 BAKIYE 1627823
+2026-12-16T10:02:32.286713+03:00 ogren_topla 20 ~300 kredi
+2026-12-16T10:02:33.281106+03:00 ogren_topla 20 ~300 kredi
