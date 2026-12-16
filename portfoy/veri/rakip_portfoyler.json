@@ -1,19 +1,178 @@
 {
  "not": "Enes 16.12: tek amaç, getiride bu portföyler arasında İLK 2. Rakip portföyler HAVUZ DEĞİLDİR; yalnız kıyas içindir (havuz değişmedi). Ağırlıklar Enes'in gönderdiği ekran görüntülerinden (portfoy/rakip/). Her yeni görüntüde yeni bir 'anlik' eklenir, eskisi silinmez. 'fiyat_yok' olan hisse fiyat gelene kadar sabit sayılır ve raporda işaretlenir.",
  "baz_tarih": "2026-12-15",
- "yahoo": {"000660": "000660.KS", "MUR1": "6981.T", "TPRO": "TPRO.MI", "8996": "8996.TW", "4979": "4979.TWO", "HPSA": "HPS-A.TO"},
- "kur": {"000660.KS": "KRW=X", "6981.T": "JPY=X", "8996.TW": "TWD=X", "4979.TWO": "TWD=X", "HPS-A.TO": "CAD=X", "TPRO.MI": "EURUSD=X"},
- "fiyat_yok": ["DATA"],
+ "yahoo": {
+  "000660": "000660.KS",
+  "MUR1": "6981.T",
+  "TPRO": "TPRO.MI",
+  "8996": "8996.TW",
+  "4979": "4979.TWO",
+  "HPSA": "HPS-A.TO"
+ },
+ "kur": {
+  "000660.KS": "KRW=X",
+  "6981.T": "JPY=X",
+  "8996.TW": "TWD=X",
+  "4979.TWO": "TWD=X",
+  "HPS-A.TO": "CAD=X",
+  "TPRO.MI": "EURUSD=X"
+ },
+ "fiyat_yok": [
+  "DATA"
+ ],
  "portfoyler": {
-  "BIZ": {"ad": "Enes (bizim)", "anliklar": [{"tarih": "2026-12-15", "kaynak": "veri/gercek_agirliklar.csv 15.12 23:51", "nakit_dahil": true,
-    "agirlik": {"AMZN": 12.17, "AVGO": 10.86, "COHR": 7.98, "CIEN": 5.90, "VRT": 6.75, "DELL": 6.59, "RKLB": 6.98, "SITM": 4.82, "ALAB": 3.52, "NVT": 3.42, "NAKIT": 31.00}}]},
-  "A": {"ad": "Portföyüm 2026 (IBKR, 25 hisse; YTD +%11,47)", "anliklar": [{"tarih": "2026-12-15", "kaynak": "rakip/20261215_A_portfoyum2026.png",
-    "agirlik": {"BE": 16.97, "000660": 9.84, "DELL": 7.96, "CRDO": 7.40, "SITM": 6.60, "MU": 5.10, "SNDK": 5.02, "COHR": 4.79, "CIEN": 4.67, "VICR": 4.59, "FPS": 4.46, "RKLB": 3.32, "SIMO": 2.72, "ASML": 2.42, "AMKR": 2.10, "VRT": 1.93, "MUR1": 1.86, "TPRO": 1.75, "SMTC": 1.64, "PENG": 1.35, "NVT": 1.25, "CLS": 0.78, "8996": 0.63, "HPSA": 0.46, "4979": 0.19, "NAKIT": 0.21}}]},
-  "B": {"ad": "Family Portfolio (17 hisse, 2,02 mn $)", "anliklar": [{"tarih": "2026-12-15", "kaynak": "rakip/20261215_B_family.jpg (bakiye $ ile)",
-    "agirlik": {"AXON": 211648, "RKLB": 193868, "PLTR": 169062, "SITM": 153153, "DOCN": 148300, "VRT": 134496, "META": 131544, "NBIS": 128355, "AMZN": 125435, "MELI": 118573, "DATA": 92040, "SPCX": 89550, "CBRS": 87176, "NET": 77321, "CRWD": 57938, "TEM": 54910, "ALAB": 46950}}]},
-  "C": {"ad": "12 hisse, nakit %0 (28 Eylül'den beri −%19,12)", "anliklar": [{"tarih": "2026-12-15", "kaynak": "rakip/20261215_C_12hisse.jpg",
-    "agirlik": {"ANT": 21.7, "MU": 21.5, "COHR": 16.3, "META": 7.3, "SPCX": 7.1, "AVGO": 5.9, "BE": 5.1, "GOOGL": 4.9, "SNDK": 3.9, "AMD": 3.8, "INTC": 1.6, "CBRS": 0.9}}]},
-  "D": {"ad": "Isı haritası (15 hisse; ağırlık kutu alanından TAHMİNİ ±2 puan)", "anliklar": [{"tarih": "2026-12-15", "kaynak": "rakip/20261215_D_isi_haritasi.jpg (piksel alanı)",
-    "agirlik": {"AVGO": 57750, "META": 49025, "RKLB": 40320, "AXON": 34375, "AMZN": 25300, "CRDO": 12390, "SPCX": 11160, "CBRS": 9345, "ALAB": 9200, "CRWD": 8505, "NET": 8100, "FPS": 7400, "MU": 4995, "BE": 4200, "ASTS": 3680}}]}
+  "BIZ": {
+   "ad": "Enes (bizim)",
+   "anliklar": [
+    {
+     "tarih": "2026-12-15",
+     "kaynak": "veri/gercek_agirliklar.csv 15.12 23:51",
+     "nakit_dahil": true,
+     "agirlik": {
+      "AMZN": 12.17,
+      "AVGO": 10.86,
+      "COHR": 7.98,
+      "CIEN": 5.9,
+      "VRT": 6.75,
+      "DELL": 6.59,
+      "RKLB": 6.98,
+      "SITM": 4.82,
+      "ALAB": 3.52,
+      "NVT": 3.42,
+      "NAKIT": 31.0
+     }
+    },
+    {
+     "tarih": "2026-12-16",
+     "kaynak": "rakip/20261216_BIZ_portfoy_raporu.png + gercek_agirliklar.csv 17.12 00:03",
+     "nakit_dahil": true,
+     "agirlik": {
+      "AVGO": 19.85,
+      "CBRS": 10.35,
+      "DOCN": 10.1,
+      "CIEN": 10.02,
+      "SITM": 10.02,
+      "COHR": 10.01,
+      "VRT": 9.99,
+      "BE": 9.92,
+      "RKLB": 9.74
+     }
+    }
+   ]
+  },
+  "A": {
+   "ad": "Portföyüm 2026 (IBKR, 25 hisse; YTD +%11,47)",
+   "anliklar": [
+    {
+     "tarih": "2026-12-15",
+     "kaynak": "rakip/20261215_A_portfoyum2026.png",
+     "agirlik": {
+      "BE": 16.97,
+      "000660": 9.84,
+      "DELL": 7.96,
+      "CRDO": 7.4,
+      "SITM": 6.6,
+      "MU": 5.1,
+      "SNDK": 5.02,
+      "COHR": 4.79,
+      "CIEN": 4.67,
+      "VICR": 4.59,
+      "FPS": 4.46,
+      "RKLB": 3.32,
+      "SIMO": 2.72,
+      "ASML": 2.42,
+      "AMKR": 2.1,
+      "VRT": 1.93,
+      "MUR1": 1.86,
+      "TPRO": 1.75,
+      "SMTC": 1.64,
+      "PENG": 1.35,
+      "NVT": 1.25,
+      "CLS": 0.78,
+      "8996": 0.63,
+      "HPSA": 0.46,
+      "4979": 0.19,
+      "NAKIT": 0.21
+     }
+    }
+   ]
+  },
+  "B": {
+   "ad": "Family Portfolio (17 hisse, 2,02 mn $)",
+   "anliklar": [
+    {
+     "tarih": "2026-12-15",
+     "kaynak": "rakip/20261215_B_family.jpg (bakiye $ ile)",
+     "agirlik": {
+      "AXON": 211648,
+      "RKLB": 193868,
+      "PLTR": 169062,
+      "SITM": 153153,
+      "DOCN": 148300,
+      "VRT": 134496,
+      "META": 131544,
+      "NBIS": 128355,
+      "AMZN": 125435,
+      "MELI": 118573,
+      "DATA": 92040,
+      "SPCX": 89550,
+      "CBRS": 87176,
+      "NET": 77321,
+      "CRWD": 57938,
+      "TEM": 54910,
+      "ALAB": 46950
+     }
+    }
+   ]
+  },
+  "C": {
+   "ad": "12 hisse, nakit %0 (28 Eylül'den beri −%19,12)",
+   "anliklar": [
+    {
+     "tarih": "2026-12-15",
+     "kaynak": "rakip/20261215_C_12hisse.jpg",
+     "agirlik": {
+      "ANT": 21.7,
+      "MU": 21.5,
+      "COHR": 16.3,
+      "META": 7.3,
+      "SPCX": 7.1,
+      "AVGO": 5.9,
+      "BE": 5.1,
+      "GOOGL": 4.9,
+      "SNDK": 3.9,
+      "AMD": 3.8,
+      "INTC": 1.6,
+      "CBRS": 0.9
+     }
+    }
+   ]
+  },
+  "D": {
+   "ad": "Isı haritası (15 hisse; ağırlık kutu alanından TAHMİNİ ±2 puan)",
+   "anliklar": [
+    {
+     "tarih": "2026-12-15",
+     "kaynak": "rakip/20261215_D_isi_haritasi.jpg (piksel alanı)",
+     "agirlik": {
+      "AVGO": 57750,
+      "META": 49025,
+      "RKLB": 40320,
+      "AXON": 34375,
+      "AMZN": 25300,
+      "CRDO": 12390,
+      "SPCX": 11160,
+      "CBRS": 9345,
+      "ALAB": 9200,
+      "CRWD": 8505,
+      "NET": 8100,
+      "FPS": 7400,
+      "MU": 4995,
+      "BE": 4200,
+      "ASTS": 3680
+     }
+    }
+   ]
+  }
  }
 }

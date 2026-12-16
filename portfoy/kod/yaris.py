@@ -80,7 +80,13 @@ if kom == "durum":
     print(f"YARIŞ · baz {J['baz_tarih']} kapanış → {son_t} (al-tut, USD)")
     sat = []
     for p in POR:
-        bas = max(J["baz_tarih"], son(p)["tarih"]); g, iz = getiri(POR[p], bas, son_t)
+        # anlıklar zincirlenir: her ağırlık kendi tarihinden bir sonraki anlığa kadar işler (yeni portföy gelince eski getiri kaybolmaz)
+        an = J["portfoyler"][p]["anliklar"]; g, iz = 1.0, []
+        for k_, x in enumerate(an):
+            b0 = max(J["baz_tarih"], x["tarih"]); b1 = an[k_ + 1]["tarih"] if k_ + 1 < len(an) else son_t
+            if b1 <= b0: continue
+            gg, ii = getiri(norm(x["agirlik"]), b0, b1); g *= 1 + gg; iz += ii
+        g -= 1
         sat.append((g, p, iz))
     for i, (g, p, iz) in enumerate(sorted(sat, reverse=True), 1):
         print(f"{i}. {p:4s} {g*100:+6.2f}%  {J['portfoyler'][p]['ad']}" + (f"  [sabit sayılan: {','.join(iz)}]" if iz else ""))
