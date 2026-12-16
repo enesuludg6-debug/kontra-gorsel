@@ -12,3 +12,4 @@ tarih,gosterge,deger,degisim_1h,yuzdelik_1y,kaynak,teyit
 2026-12-11,Brent vadeli (Şubat),84.77,haftalık ~-7 (WTI),-,Kavi 12.12 + whyitmoved 14.12,iki kaynak
 2026-12-14,VIX,24.61,+1.36 puan (11.12: 23.25),-,Anadolu Ajansı 15.12 (+%5.85),BigGo Finance 24.23 (+%4.22) diyor; ikisi de 30 altı
 2026-12-14,SPY ATM IV vade yapısı,4g %27.4 · 32g %20.86 · 95g %20.82 · 368g %21.32,-,-,UW get_implied_volatility_term_structure,tek kaynak; 1a-3a farkı +0.04 puan (pratikte düz; 1. gün); ön uç veri/FOMC haftası primi
+2026-12-15,VIX,25.39,+0.78 puan (14.12: 24.61),-,AP/The Fly aktarımı 15.12,30 altı; alarm yok

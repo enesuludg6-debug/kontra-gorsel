@@ -126,3 +126,10 @@ Kural: Bu dosyaya **yalnızca ekleme** yapılır, eski satırlar silinmez ya da 
 - 15.12 ~19:30 · X ÜFE taraması Enes onayıyla yapıldı (olay görevinden sonra): GS 0,21 / BofA 0,25 izlemesi eklendi; tez değişikliği yok.
 - 15.12 ~21:40 · Enes paylaşımı (@michaelsikand, Skydive → CBRS/ORCL): kart 20261215_sektor_skydive_talep; tez değişikliği yok, #30 eklendi.
 - 15.12 23:55 · Enes ekran görüntüsü (23:51): 10 hisse 1.571,38 $, nakit %31 (önceki kayıtla aynı, yeni işlem yok). YTD %70,77, gün +%0,27 (SPY -%0,91, QQQ -%0,32). Gerçek ağırlıklar gercek_agirliklar.csv'ye; hisse içi sapma en fazla COHR +1,57, CIEN −1,46 puan (alarm eşiği 3). Görsel gorsel/portfoy_rapor_2026-12-15.png.
+- 16.12 ~09:00 · GÜNLÜK MOTOR (oturum 4): makro + güç/soğutma 4/5 + AVGO 1/3 + AMZN 1/3 + 10 hisse haber kontrolü + ORCL 10-Q + bellek döngüsü + 2027 yazısı.
+  - AVGO, eski %75, kanıt (garanti 1,5 → ~50 mr $, alacak +%179, marj rehberi ~%71; zayıf, −3), yeni %72.
+  - AMZN, eski %70, kanıt (364 gün vade, birikmiş gelirin ~%43'ü iki müşteride, nakit rahatlaması gecikmeli; zayıf, −3), yeni %67.
+  - Platformlar düşüşte dengeleyici, eski %70, kanıt (aynı AMZN mekanizması, tezin kendi cümlesine dokunuyor; zayıf, −3), yeni %67.
+  - Değişmeyenler: Fed 67, kredi 52, senaryolar 46/19/31/4, güç/soğutma 59, VRT 62, NVT 65, COHR 55, CIEN 75, DELL 54, SITM 60, ALAB 64, RKLB 50 (FCC onayı beklenen adım; bant Iridium dahil).
+  - Tahmin #22 YANLIŞ (ORCL 108,32 $; Brier 0,303); #31-35 eklendi. Ağırlık önerisi yok. Enes'in bekleyen iki AVGO paylaşımı işlendi.
+  - Düzeltme: 15.12'de "15,7 mr $ satıcı kredisi" diye yazılan tutar, 30.11 itibarıyla çekilmemiş kredi hattıdır.

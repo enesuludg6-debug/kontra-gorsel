@@ -1,11 +1,11 @@
 # DURUM · yorum ve büyük resim (v2: rakamlar PANO.md ve veri/tezler.csv'den; tez bölümü otomatik)
 
-Son güncelleme: 15.12.2026 ~08:15 TSİ (günlük motor, oturum 3; sonraki derin 27.12 18:17). Her kontrolün sonunda güncellenir (yalnız bu sayfa kısa tutulur; ayrıntı diğer dosyalarda).
+Son güncelleme: 16.12.2026 ~09:00 TSİ (günlük motor, oturum 4; sonraki derin 27.12). Her kontrolün sonunda güncellenir (yalnız bu sayfa kısa tutulur; ayrıntı diğer dosyalarda).
 
 ## Portföy (hedef)
 AMZN 18 · AVGO 15 · COHR 10 · CIEN 10 · VRT 10 · DELL 10 · RKLB 10 · SITM 7 · ALAB 5 · NVT 5
 Beta 2,72 · yükseliş/β 0,96 · düşüş/β 0,74 · ayı −%41 · %40+ düşüş olasılığı %32 · uygunluk 33,5/50
-Son gerçek ağırlık kaydı: 15.12 00:52 (Enes ekran görüntüsü; 14.12 kapanışı, YTD %70,50, gün -%0,36; nakit %31; hisse içi sapma en fazla COHR +1,70 / CIEN −1,27 puan, alarm yok) · Son işlem kaydı: 11.12 18:10, 10 alım
+Son gerçek ağırlık kaydı: 15.12 23:51 (Enes ekran görüntüsü; YTD %70,77, gün +%0,27; nakit %31; hisse içi sapma en fazla COHR +1,57 / CIEN −1,46 puan, alarm yok) · Son işlem kaydı: 11.12 18:10, 10 alım
 Sermaye (11.12 18:06, Enes): toplam ₺113.686 (₺18.424 TL + $1.860,30; kur ~51,21). Enes kararı: %60 (~$1.332) şimdi hedef ağırlıklarla, %40 nakit (₺18.424 + ~$528) bekler. Ayrıntı veri/alim_plani.csv. İşlem başı komisyon 1,5 $ (her öneride hesaba katılır). Gerçekleşen alımlar Enes'in ekran görüntüsüyle islem_gunlugu.csv ve gercek_agirliklar.csv'ye.
 Eski kademeli plan (AVGO/CIEN/DELL %40, diğerleri %20 şimdi) Enes'in %60/%40 kararıyla değişti; kalan %40'ın kullanımı 27.01-10.02 bilançolarından sonra değerlendirilir.
 
@@ -13,14 +13,15 @@ Eski kademeli plan (AVGO/CIEN/DELL %40, diğerleri %20 şimdi) Enes'in %60/%40 k
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
 Makro: Fed 1-2 artışla durur 67 · Kredi stresi neocloud + ORCL ile sınırlı (HY <%4) 52 (izlemede)
-Sektör: Optik darboğaz 2027 boyunca sürer 75 · Bağlantı çiplerinde kısıt ve fiyatlama gücü 67 · Güç ve soğutma darboğazı sürer 59 (izlemede) · AI hesaplamada kendi nakdiyle büyüyen kazanır 75 · Sunucu: AI siparişleri gelire döner 54 (izlemede) · Platformlar düşüşte dengeleyici 70
-Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 · VRT 62 (izlemede) · DELL 54 (sarsıldı (işlendi)) · SITM 60 · ALAB 64 (izlemede) · NVT 65 · RKLB 50 (izlemede · eşikte (K-002))
+Sektör: Optik darboğaz 2027 boyunca sürer 75 · Bağlantı çiplerinde kısıt ve fiyatlama gücü 67 · Güç ve soğutma darboğazı sürer 59 (izlemede) · AI hesaplamada kendi nakdiyle büyüyen kazanır 75 · Sunucu: AI siparişleri gelire döner 54 (izlemede) · Platformlar düşüşte dengeleyici 67 (izlemede)
+Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (izlemede · finansman riski) · CIEN 75 · VRT 62 (izlemede) · DELL 54 (sarsıldı (işlendi)) · SITM 60 · ALAB 64 (izlemede) · NVT 65 · RKLB 50 (izlemede · eşikte (K-002))
 
 ## Açık riskler
 Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nakit yakımı · RKLB eşikte · tahmin verisi 44 hafta
 
 ## Bekleyen kararlar / açık işler
-- 16.12 MOTORU (50 §6-6, Enes 15.12): ORCL'nin cevapsız soruları araştırılacak: (1) RPO ve gelirde OpenAI payı, (2) 15,7 mr $ satıcı kredisini veren taraf, (3) çıkarılan sözleşmelerin tutarı. Kaynak: 10-Q, önceki dökümler, OpenAI/tedarikçi beyanları.
+- 16.12 MOTOR BİTTİ: makro 4, güç/soğutma 4/5, AVGO 1/3, AMZN 1/3; ORCL'nin cevapsız soruları (arastirma/x/20261216_orcl_10q.md), VRT emtialaşma, bellek döngüsü ve 2027 yazısı işlendi. AVGO 75 → 72, AMZN 70 → 67, platform 70 → 67.
+- 17.12 MOTORU: DELL 1/3 (zorunlu: sarsıldı; Nscale payı DELL-5), AVGO 2/3, güç/soğutma 5/5, JBL rakip bilançosu; AVGO 10-K çıktı mı (garanti dipnotu); RKLB–Iridium kapandı mı; perakende ve PMI sonuçları; TeraWulf fiyatlaması. 18.12: MU bilançosu (tahmin #34), AMZN 2/3, BoJ.
 - 15.12 MOTOR: COHR 3/3 ve RKLB 3/3 bitti (tek eksik: X'te sınanmış 3 ayı görüşü; X anahtarı bu oturumda yoktu), sektör güç/soğutma 3/5, makro 3. AVGO 1. oturumu 16.12'ye öne alındı (garanti ~50 mr $, müşterilerin çipi içeri alması, marj). 15.12 ~08:50: X anahtarı geldi, tarama tamamlandı; Ö-30, Ö-31 ve kredi tanımı uygulandı; RKLB 47 → 50. Kurulum tam (FRED, Hazine, X açık). Enes'ten beklenen: COHR/RKLB 'haklıydım' kriterleri (tez kartlarında öneri). COHR pahalı eşiği 304 → 267 önerisi derin modülde (27.12) karara bağlanır.
 - X ÖN TARAMALARI: olay ve rakip görevleri önce arastirma/x/ klasöründeki günün dosyasını okur (ORCL: arastirma/x/20261215_orcl.md; ÜFE: arastirma/x/20261215_ufe.md ~16:55'te gelir).
 - ORCL 2Ç FY27 İŞLENDİ (15.12 telafi; 10:35 görevi kullanım sınırına takılmıştı, döküm baştan sona okundu). Tez olasılıkları aynı, ağırlık önerisi yok. Pay çıkarma:
@@ -58,6 +59,8 @@ Portföyün %72'si (RKLB ile ~%82) hiper ölçekli capex'ine bağlı · COHR nak
 14.12 ORCL (rakip) · 15.12 ÜFE · 16.12 JBL (rakip) · 17.12 MU (rakip) · 23.12 PCE · 13.01 TÜFE · 26-27.01 FOMC · 27.01 META, CLS · 03.02 COHR, SITM · 04.02 AMZN · 05.02 NVT · 09.02 ALAB · 10.02 VRT · 17.02 13F · 25.02 DELL · 01.03 CRDO · 03.03 AVGO · 08.03 çeyreklik inceleme
 
 ## Büyük resim hükmü (son)
+16.12 motor: Talep tarafında bozulma yok; değişen, talebin kimin parasıyla sürdüğü. Nvidia'nın Amazon'a uzun vade tanıdığı, Oracle'a da kredi hattı açtığı bildiriliyor; Broadcom müşterisinin kirasına kefil oluyor. Bu destek 2027'nin ilk yarısında siparişi ayakta tutar, ama müşteri zorlanırsa sipariş ile alacağı aynı anda riske sokar. Bu yüzden portföyün en güvenli iki halkası sayılan AVGO ve AMZN'nin olasılıkları üçer puan indi. İkisi de güçlü; "kendi nakdiyle büyüyor" ve "düşüşte korur" cümleleri eskisi kadar kesin değil. Genel kredi primi henüz sakin, ama uyarı eşiğine yakın. Ağırlık değişikliği önerisi yok.
+
 15.12 ÜFE olay görevi: Enerji düştü, çekirdek beklentiyi aştı, ama Ekim aşağı revize edildi; iki ay birlikte okununca yeni bir hızlanma görünmüyor. Ocak artışı zaten büyük ölçüde fiyatta. YZ donanımının fiyatı sert yükseliyor: talebin gücünü gösteriyor, ama aynı zamanda enflasyonu ve müşterinin capex faturasını büyütüyor. Tezler ve ağırlıklar aynı; hakem 23.12 PCE.
 
 15.12 sabah: 15.12 günlük motor: Yatırım sürüyor, ama faturayı ödeyen değişiyor. ORCL capex rehberini korudu; bunun karşılığında yükün bir kısmı müşterinin getirdiği donanıma ve satıcı kredisine geçti. AVGO'nun kalıntı değer garantisi de aynı yöne işaret ediyor. Yani kredi riski kaybolmuyor, borçlu halkadan portföydeki tedarikçilere doğru kayabilir; en yakın sınav AVGO'nun 10-K'sı. Fed yolunda yeni bilgi yok, ÜFE bugün 16:30'da. COHR ve RKLB'de iş tarafı sağlam, ama bugünkü fiyat ikisinde de yeni alım için yeterli karşılık vermiyor. Sonradan RKLB 47 → 50 (Viasat siparişi); diğer tezler aynı.

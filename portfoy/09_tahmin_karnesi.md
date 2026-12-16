@@ -29,7 +29,7 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 | 19 | 14.12.2026 | VRT Q4 2026 brüt marjı yıllık bazda artar | %65 | 10.02.2027 | | Muhakeme 20261214_sektor_fiyatlama_gucu |
 | 20 | 14.12.2026 | RKLB 31.12.2027'ye kadar yeni ATM açmaz ve Iridium hariç hisse sayısı 12 ayda %10'u aşmaz | %65 | 31.12.2027 | | Muhakeme 20261214_rklb_seyrelme_soz_karnesi |
 | 21 | 14.12.2026 | COHR Q2 FY27 (Aralık) sözleşme yükümlülüğü ≥600 mn $ ve işletme nakdi ≥0 | %30 | 03.02.2027 | | Nakit kartı 14.12 eki (müşteri nakdi capex'i finanse ediyor mu) |
-| 22 | 14.12.2026 | ORCL 15.12 kapanışı 11.12 kapanışının (97,18 $) altında (bilanço tepkisi aşağı) | %55 | 15.12.2026 | | Enes'in bilanço bahsi sorusu; ima edilen hareket ±%12,6 (UW, 18.12 vade); gerekçe: finansman halkası cezalandırılıyor, capex/FCF baskısı; karşısı: aşırı karamsar konumlanma, art arda 4 beklenti aşımı |
+| 22 | 14.12.2026 | ORCL 15.12 kapanışı 11.12 kapanışının (97,18 $) altında (bilanço tepkisi aşağı) | %55 | 15.12.2026 | YANLIŞ (15.12 kapanış 108,32 $; 11.12'ye göre +%11,5) | Enes'in bilanço bahsi sorusu; ima edilen hareket ±%12,6 (UW, 18.12 vade); gerekçe: finansman halkası cezalandırılıyor, capex/FCF baskısı; karşısı: aşırı karamsar konumlanma, art arda 4 beklenti aşımı |
 | 23 | 15.12.2026 | 31.01.2027'de HY OAS <%4,0 ve ORCL 5y CDS <400 bp | %55 | 31.01.2027 | | Muhakeme 20261215_makro_kredi_yer_degistiriyor |
 | 24 | 15.12.2026 | VRT Q4 2026 satışı ≥4,4 mr $ ve stok <3,29 mr $ | %45 | 10.02.2027 | | Muhakeme 20261215_sektor_vrt_stok; hazırlık okuması %60, iki şart birlikte %45 |
 | 25 | 15.12.2026 | 27.01.2027 FOMC'de 25 bp artış | %78 | 27.01.2027 | | Üç sayı: biz 78 · piyasa 80 (FedWatch) · kurum 6/8 evet |
@@ -40,3 +40,10 @@ Her ölçülebilir tahmin buraya yazılır; kontrol tarihi gelince sonuç işlen
 
 - 15.12.2026: #26 sonuçlandı, YANLIŞ. Brier (0,57 − 0)² = 0,325; piyasa olasılığı yoktu, kurum medyanı (0,2) da yanıldı. Tabloda olmayan yan tahmin: manşet ≤0,0 (%78) doğru.
 | 30 | 15.12.2026 | OpenAI yıllıklandırılmış geliri 31.03.2027'ye kadar ≥60 mr $ (güvenilir basın) | %30 | 31.03.2027 | | Muhakeme 20261215_sektor_skydive_talep |
+| 31 | 16.12.2026 | VRT 4Ç26 düzeltilmiş brüt marj ≥%36,5 ve ertelenmiş gelir >4.120 mn $ | %70 | 10.02.2027 | | Muhakeme 20261216_sektor_vrt_emtialasma |
+| 32 | 16.12.2026 | AVGO 03.03 raporunda FY27 YZ geliri hedefi ≥125 mr $ ve üçüncü bir kalıntı değer garantisi yok | %75 | 03.03.2027 | | Muhakeme 20261216_avgo_garanti_marj |
+| 33 | 16.12.2026 | AMZN 4Ç26 nakit capex <65 mr $ ve AWS büyümesi ≥%35 | %65 | 04.02.2027 | | Muhakeme 20261216_amzn_dengeleyici; nakit capex rehberi ~45-48 ima ediyor |
+| 34 | 16.12.2026 | MU mali 2Ç27 gelir rehberi orta noktası, açıklanan mali 1Ç gelirinin üstünde | %80 | 17.12.2026 | | Muhakeme 20261216_bellek_nand_dram |
+| 35 | 16.12.2026 | MU mali 2027 HBK'sı 16.12.2026 konsensüsünün (175,04 $) altında gerçekleşir | %60 | 30.09.2027 | | Aynı kart; dayanak beş döngülük 0-5 ay örüntüsü (n=5) |
+
+- 16.12.2026: #22 sonuçlandı, YANLIŞ. Brier (0,55 − 0)² = 0,303. Ders: finansman korkusu zaten fiyattaydı; bilanço tepkisinde konumlanma (aşırı karamsarlık) ağırlığı düşük tutulmuştu.

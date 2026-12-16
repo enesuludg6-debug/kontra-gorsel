@@ -26,3 +26,9 @@ tarih,hesap,konu,iddia,yon,vade,sonuc,dogru_mu,not
 2026-12-10,DSAkdag,SPY,"Şubat'a kadar alım tarafı; yıl sonu–Şubat hafif ralli, kötümserlik sonra fiyatlanır",+,2027-02-26,,,SPY 11.12 kapanışından 26.02'ye
 2026-12-06,DSAkdag,NVDA,10-Q gecikmesinde geriye dönük muhasebe sorunu olasılığı en çok %10,-,2026-12-09,"10-Q 09.12 verildi, yeniden düzenleme yok",evet,olasılık iddiası; tek sonuç
 2026-11-22,DSAkdag,SPY,2027 içinde büyük düşüş ('big short' ana planı),-,2027-12-31,,,ölçüt: SPY 2027'de zirveden ≥%20 düşüş
+2026-12-16,CryptoMikli,Anthropic,"Anthropic AWS/Google faturasını ödemedi, Amazon ve Google borç ödemelerini yapmayacak, ANT sıfıra gidecek",aşağı,2027-01-31,,,KANIT YOK; Anthropic IPO'sunda ~259 mr $ pro forma likidite (Jefferies) ve Amazon'un 2Ç/3Ç bilançosunda ödenmemiş alacak açıklaması yok; iddia olarak kaldı
+2026-12-16,MMMTwealth,FY28 EPS,FY28 EPS 30 $ makul; 425 $ = 14x F/K; 600 $ boğa senaryosu,yukarı,2028,,,X 14.12; kendi modeli
+2026-12-16,RyanColeCap,Garanti ve alacak,"50 mr $ garanti FY26 FCF'yi (45,3) aşıyor; alacak 7,1→19,9; müşteri sayısı 3-4",aşağı,2027,,,X 10-11.12; rakamlar birincil kaynakla teyit edildi (kendi hesap)
+2026-12-16,OptionKing666,VRT/chiller,Bernstein notu: Vertiv ek chiller kapasitesi eklemiyor varsayımı,-,3 ay,,,"X, tam metin okundu; Bernstein notu 29.11"
+2026-12-16,MilkRoadStocks,VRT hedef,"Evercore 325>275, BMO 331>279, Jefferies 265>210, JPM 240>233",-,3 ay,,,"X özet, kurum notu doğrulanamadı"
+2026-12-16,carrioresearch,soğutma,"Karman 320 mn $ yükseltti (Google, Microsoft yatırımcı)",0,12 ay,,,hiper ölçekleyici destekli alternatif soğutma; kendi tasarım kanıtı değil

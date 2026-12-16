@@ -96,3 +96,35 @@ tarih,kaynak,alan,konu,iddia,yon,vade,sonuc,not
 2026-12-15,AST SpaceMobile,hisse,ASTS,2027 ortasına kadar yörüngede ~45 BlueBird,yukari,2027-06-30,,"önceki söz 45-60, 2026 sonu: tutmadı"
 2026-12-15,SpaceX,hisse,SPCX Starship,H1 2027'de haftalık uçuş,yukari,2027-06-30,,sec-api Q3 analizi
 2026-12-15,Claude,hisse,RKLB,"15.12.2027'de fiyat 56,92 $'ın üstünde: %50; 23,5 $ altı: %15",notr,2027-12-15,,oturum 3 senaryoları
+2026-12-16,Andy Jassy (Amazon CEO),hisse,AWS büyümesi,AWS 2027 ve 2028'de her yıl %40'ın üstünde büyüyebilir; 5-10 yılda 1 trilyon $ gelir,yukarı,2028-12-31,,"3Ç 39,3% (6. hızlanma); Stifel 2027 +%42; ölçülebilir; rehber değil inanç"
+2026-12-16,Andy Jassy (Amazon CEO),hisse,2026-27 capex,2026 nakit capex ~220 mr $; 2027 'meaningfully more',aşağı (FCF),2027-12-31,,4Ç ima ~45-48 mr $ (kendi hesap)
+2026-12-16,Brian Olsavsky (Amazon CFO),hisse,4Ç rehber,"4Ç net satış 240-247 mr $, faaliyet kârı 28,5-33,5 mr $",yukarı,2026-12-31,,Leo maliyetlerinin 1Ç27'ye kadar giderleştirilmesi dahil
+2026-12-16,Andy Jassy (Amazon CEO),hisse,Finansman,'We can fund this plan' (rakamsız; 2Ç'de 'nothing to share today'),nötr,2027-12-31,,iki çeyrek üst üste geçiştirme; borç 9 ayda +115 mr $
+2026-12-16,Financial Times (15.12),haber,NVDA vade,"Nvidia Amazon'a 364 gün, Meta'ya 90 gün vade verdi (on milyarlarca $)",aşağı (FCF kalitesi),2027-12-31,,"Amazon/NVDA yorum yok; NVDA DSO ve alacak rakamları kaynaklar arasında tutarsız (45→60 / 51→64; 63,1 / 81 mr $) → doğrulanamadı"
+2026-12-16,Jefferies / Goldman Sachs (ANT notları 14.12),kurum,Anthropic ödeme gücü,"Pro forma likidite 259 mr $, 2029'a kadar FCF yakımı ~106 mr $ (Jefferies); −125 mr $ kümülatif FCF vs 232 mr $ nakit (Goldman)",yukarı (AWS taahhüdü),2029-12-31,,Birincil not okunamadı; X özetleri; AWS birikmiş gelir bağlayıcılığını destekler
+2026-12-16,"Ross Sandler (Barclays, 3Ç görüşme)",kurum,Bedrock marjı,"Bedrock iş yükü çoğunlukla Trainium'da; neocloud'lara göre ~3.500 bp marj avantajı (Jassy, uzun kiralama/sahip olma)",yukarı,2027-12-31,,Jassy'nin neocloud marj farkı kendi beyanı; bağımsız teyit yok
+2026-12-16,BofA Securities (Vivek Arya),hisse,AVGO hedef,"Hedef 425 $ (460'tan), Al; sektör capex 2028 +%10-15; AVGO >%20 büyüme ve ~25 $ EPS; brüt marj ~%71'e iner, işletme marjı muhtemelen zirvede",aşağı (hedef) / yukarı (Al),12 ay,,UW 10.12 teyitli; varsayımlar Finimize aktarımı (BofA metni okunamadı)
+2026-12-16,Hock Tan (Broadcom),hisse,FY27 AI geliri,"FY27 AI yarı iletken geliri 125 mr $ (115'ten); 1Ç 26 mr $ → kalan 3 çeyrekte ort. ~33 mr $ (çeyreklik +%12,4 büyüme) gerekir",yukarı,2027-10-31,,Rehber; sözleşmeli taban açıklanmadı
+2026-12-16,Amie Thuener (Broadcom CFO),hisse,Kalıntı değer garantisi,"Maruziyet 1,5 mr $ (01.11.2026) → ~50 mr $ (FY27 sonu); tetiklenme 'de minimis'",aşağı (risk),2027-10-31,,Tek kaynak görüşme dökümü; dosya üst sınırları 29 + ~43 mr $
+2026-12-16,Beneish M (kendi hesabımız),hisse,Kazanç kalitesi,"AVGO FY26 M = −1,28 (> −1,78); DSRI 1,67 ve SGI 1,67; büyüme kaynaklı yanlış alarm olabilir; sözleşme varlığı dahil −1,44",aşağı (kalite),2027-03,,kod/avgo_kalite.py
+2026-12-16,Hock Tan (Broadcom),hisse,2028 saha varsayımı,2028'de ~40 sahanın ~%60'ı devreye girer; 2027 sahaları 'kilitli'; 230 mr $ rakamı tekrarlanmadı,nötr,2028-10-31,,Görüşme dökümü
+2026-12-16,Morningstar (William Kerwin) / TrendForce,hisse,Google TPU payı,Broadcom'un beklenen çoğunluk payı Google'da daha eşit bölüşüme gidebilir (MediaTek 2027 pay hedefi %15-20),aşağı,2027-2028,,TrendForce 20.08 aktarımı
+2026-12-16,Seaport (Jay Goldberg) / Rothschild (Robert Leitao),sektör,Satıcı finansmanı,Broadcom Nvidia'nın bilanço kullanımını izliyor; 'iki şirkette yoğun bahis',aşağı (risk),2027,,Reuters/TNW 01.10 aktarımı
+2026-12-15,John Williams (NY Fed),makro,Fed yolu,2027'de bir miktar daha sıkılaşma uygun; enflasyon 2027'de ~%2.5 2028'de ~%2.25 hedefe 2029,yukarı (faiz),2027,,CNBC/AOL 15.12; sayı belirtmedi
+2026-12-15,Goldman Sachs (strateji Schneider),makro,S&P EPS,S&P 500 EPS artışı 2026 ~%30 → 2027 %18 → 2028 %11,aşağı (büyüme yavaşlar),2027-2028,,InfoQuanta 07.12; aynı kurumun 12.11 notunda 2027 %11 (çelişki)
+2026-12-15,BofA (Browning),makro,S&P hedefi,S&P 500 2027 sonu 7.800; EPS artışı %14 (2026 %35),orta,2027,,MT Newswires 15.12
+2026-12-15,Morgan Stanley,makro,S&P hedefi,S&P 500 2027 sonu 8.700 (+%15 Kasım ortasından),yukarı,2027,,MT 15.12
+2026-12-14,Morgan Stanley (iktisatçılar),makro,Fed yolu,Ocak + Mart + Nisan artışı (eğri düzleşmesi ana risk),yukarı (faiz),2027-04,,Morningstar 14.12
+2026-12-15,Goldman Sachs (X aktarımı),makro,Resesyon,12 ay içinde ABD resesyon olasılığı %20; Fed ekonomiyi bozabilir,aşağı (büyüme),12 ay,,X @BullTheoryio 15.12 teyitsiz; 08.12 Mericle yayını ayrı
+2026-12-11,TD Cowen (Vitanza),makro,Bitcoin,2027 sonu Bitcoin 104.038 $ (önce 159.159),yukarı,2027-12,,approx.org 14.12
+2026-12-04,Standard Chartered (Kendrick),makro,Bitcoin,2026 sonu 60.000; 2027 sonu ~100.000; 2028 150.000,yukarı,2027-12,,themoneybehind 13.12
+2026-12-14,Bloomberg aktarımı (Putin),jeopolitik,Ukrayna,Putin Haziran 2027'ye kadar Donbas'ın kalanını almayı bekliyor ve ondan sonra müzakere edecek,—,2027-06,,Corriere (Bloomberg) 16.12; doğrulanamaz
+2026-12-15,Trump/Zelenski,jeopolitik,Ukrayna ateşkes,Noel ve Yılbaşı için kısmi ateşkesin siyasi parametreleri uzlaştı; askerî ayrıntı günler içinde,—,2026-12-31,,Zelenski aktarımı AOL 15.12
+2026-12-15,USTR Greer,jeopolitik,ABD-Çin ateşkesi,10.01.2027'de biten ateşkes kısa süreli uzatılabilir,—,2027-01-10,,Jerusalem Post/Reuters 15.12
+2026-12-14,Marvell (Murphy),sektör,Lumentum,Birleşik şirketin FY2031 EPS'i 35 $+ (bağımsız 30 $+); ~11 mr $ gelir sinerjisi; kapanış 2027 sonuna doğru,yukarı,FY2031,,Benzinga 14.12; BofA 'fazla agresif'
+2026-12-15,Wells Fargo (X aktarımı),sektör,Anthropic harcaması,Anthropic hesaplama harcaması 2026 38 mr $ → 2027 119 mr $ → 2028 201 mr $; 5 yılda >1.6 tn $,yukarı,2027,,X @MilkRoadAI 15.12 teyitsiz
+2026-12-15,Wells Fargo (Mayo),sektör,Bankalar,Banka hisselerinin düşüşü korku kaynaklı; işletme ortamı sağlam,belirsiz,1-3 ay,,Eastmoney 16.12
+2026-12-14,Pendal (Forrest),makro,YZ kredi,YZ veri merkezi kredisi %10-13 → %15-18; peşinat %40-50,aşağı (finansman),Q1 2027,,PubT 14.12
+2026-12-15,Bank of Canada (Macklem),makro,Finansal istikrar,YZ finansmanı düzeltmeyi tek teknoloji hisselerinin ötesine taşıyabilir; bankaların bankacılık dışı kuruma kredisi 3 yılda +%60,aşağı,2027,,BNN/Cailian 15.12
+2026-12-16,Bloomberg anketi,makro,Perakende satış,Kasım manşet 0.0; ex-oto −0.1; kontrol +0.4,nötr,2026-12-16 16:30 TSİ,,MT Newswires 15.12 (DB kontrol +0.5)
+2026-12-16,Baird,sektor,VRT,Nötr hedef 200 (320'den); alıcı grevi,-,3 ay,,Stocktwits 23.11

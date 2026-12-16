@@ -77,3 +77,26 @@ COHR,2026-11-04,"PhotonLink geliri Mart çeyreğinde >100 mn $; 2027 sonunda çe
 COHR,2026-11-04,"Scale-across çeyreklik geliri 2027 sonuna kadar ~2 katı (Barclays: yıllık hız >2 mr $)",2027-12-31,bekliyor,"Eylül çeyreğinde ~1 mr $ yıllık hız; kategori=buyume"
 COHR,2026-12-09,"InP darboğazı 12-18 ay daha sürer (arz kısıtı fiyatı destekler)",2028-06-30,bekliyor,"Barclays konferansı (09.12, X dökümleri @saso_capital, stock3); kategori=kapasite"
 COHR,2026-12-09,"Son 4 çeyrekte müşterilerden toplanan nakit capex'i aştı",2026-09-30,kısmen,"Capex 4Ç 1.775 mn $; sözleşme yükümlülüğü artışı ~250 mn $ (%14); yalnız NVIDIA'nın 2 mr $ hisse alımı sayılırsa doğru (%127); 10-Q'da başka müşteri avansı yok; kategori=bilanco"
+AVGO,2026-12-09,"1Ç FY27 AI yarı iletken geliri ~26 mr $ (+%209); konsolide gelir ~38,7 mr $",2027-01-31,bekliyor,Rehber; son 4 çeyrekte AI rehberi her seferinde aşıldı (+%3 civarı); kategori=rehber
+AVGO,2026-12-09,"1Ç FY27 konsolide brüt marj ~%71, faaliyet marjı ~%66",2027-01-31,bekliyor,"Rehber; opex ima ~1,9 mr $ (4Ç 2,17); kategori=rehber"
+AVGO,2026-12-09,FY27 AI geliri 125 mr $ (115'ten yükseltildi); dört XPU dört müşteriye yüksek hacimde,2027-10-31,bekliyor,Rehber (bağlayıcı sözleşme değil); kategori=rehber
+AVGO,2026-12-09,"FY28 momentum 'verdiğimiz rehberle uyumlu' (230 mr $ AI, 30 $ EPS rakamı tekrarlanmadı; Buchalter'a 'cevaplamıyorum')",2028-10-31,bekliyor,Sözün kendisi rakamsız; kategori=rehber_belirsiz
+AVGO,2026-12-09,Kalıntı değer garantisi maruziyeti FY27 sonunda ~50 mr $; tetiklenme 'de minimis',2027-10-31,bekliyor,CFO; kategori=bilanco
+AVGO,2026-12-09,Anthropic'in IPO'su ile iki müşteri 'koltuk değneklerinden bağımsız' olacak,2028-10-31,bekliyor,Hock (Arya yanıtı); kategori=bilanco_sozu
+AVGO,2026-12-09,2028'de ~40 veri merkezi sahasının ~%60'ı devreye girer (rehber bu varsayımla),2028-10-31,bekliyor,Hock (Moore yanıtı); kategori=kapasite
+AVGO,2026-12-09,"Tomahawk 7 (200T) 2027 sonunda çıkar; scale-up gelirleri 2Y FY27, 'kesin 2028'",2027-12-31,bekliyor,Hock (Sur yanıtı); kategori=urun_takvimi
+AVGO,2026-12-09,"Temettü 0,72 $/çeyrek FY27 boyunca; 20 mr $ geri alım yetkisi 2027 sonuna kadar (~34 mr $ iade)",2027-12-31,bekliyor,"CFO; geri alım yetkisi tavan, taahhüt değil (FY26 2. yarısında geri alım yok, 4Ç'deki 1,8 mr $ vergi stopajı hisseleri); kategori=sermaye"
+AVGO,2026-09-02,"4Ç FY26 AI yarı iletken geliri ~21,7 mr $, gelir 34,8 mr $, brüt marj ~%73",2026-11-01,tuttu,"Gerçekleşen 22,3 / 35,4 / %72,6 non-GAAP; kategori=rehber"
+AVGO,2026-06-04,"3Ç FY26 AI geliri ~16 mr $, gelir 29,4 mr $",2026-08-02,tuttu,"Gerçekleşen 16,7 / 29,6; kategori=rehber"
+AVGO,2026-03-04,"2Ç FY26 AI geliri ~10,7 mr $",2026-05-03,tuttu,"Gerçekleşen 10,8; kategori=rehber"
+AVGO,2026-06-04,FY26 AI geliri ~56 mr $,2026-11-01,tuttu,"Gerçekleşen ~58,2 mr $ (çeyrek toplamı); kategori=rehber"
+AVGO,2026-06-04,FY27 AI >100 mr $,2027-10-31,tuttu,"Eylül'de 115, Aralık'ta 125'e yükseltildi (yükseltme = söz aşıldı); kategori=rehber"
+AVGO,2026-09-02,Meta MTIA üretim sevkiyatı 4Ç FY26'da başlar,2026-11-01,bekliyor,4Ç dökümünde ve bültende teyit yok (Finsee 09.12: 'yeni rakam verilmedi'); doğrulanamadı; kategori=takvim
+AMZN,2026-10-29,2026 nakit capex ~220 mr $,2026-12-31,bekliyor,"3Ç dökümü; 2Ç'de ~200'den ~220'ye bellek maliyetiyle yükseltilmişti; 9 ay brüt 175,7; kategori=capex_rehber; 4Ç ima ~45-48 mr $"
+AMZN,2026-10-29,2027 capex 'meaningfully more' (rakamsız),2027-12-31,bekliyor,kategori=capex_rehber; 04.02.2027'de sayı beklenir
+AMZN,2026-10-29,AWS 2027 ve 2028'de her yıl %40'ın üstünde büyüyebilir,2028-12-31,bekliyor,"kategori=buyume_rehber; rehber değil 'inanç' ifadesi; 3Ç %39,3; Stifel 2027 +%42"
+AMZN,2026-10-29,"Q4 net satış 240-247 mr $ ve faaliyet kârı 28,5-33,5 mr $",2026-12-31,bekliyor,kategori=ceyrek_rehber; sonuç 04.02.2027
+AMZN,2026-10-29,"Q4'te reklam gelirinin yıllık büyümesi 'high teens' (%17-19 civarı) seviyesine dönecek",2026-12-31,bekliyor,kategori=ceyrek_rehber; 3Ç +%12 (Prime Day ve NBA zamanlaması)
+AMZN,2026-10-29,Leo ticari hizmeti 2026'da başlar; maliyet aktifleştirme 1Ç27'den (önceki tahminden geç),2026-12-31,bekliyor,kategori=takvim; Leo 'initial service this year'; aktifleştirme tarihi önceki çeyreklere göre ertelendi (CFO 'later than I've been predicting')
+AMZN,2026-10-29,Trainium AWS dışına 2027 sonlarında satılacak,2027-12-31,bekliyor,kategori=takvim; 2Ç'de 'real chance' (tarihsiz) → 3Ç'de 'late 2027' (kesinleşti)
+AMZN,2026-07-30,"2Ç görüşme: AWS marjı oynak, güç kapasitesi 2027 sonunda 2025'e göre 2 kat",2027-12-31,bekliyor,kategori=takvim; 2Ç dökümü (fool.com aktarımı)

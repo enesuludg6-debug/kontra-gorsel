@@ -3,21 +3,21 @@ Senaryo baz (yatırım sürüyor; S&P ~8.060),senaryo,46,—,2026-12-14,13.12: k
 Senaryo boğa (~9.450),senaryo,19,—,2026-12-14,,
 Senaryo ayı (~5.700),senaryo,31,—,2026-12-14,,HY >%4; capex kesintisi
 Senaryo kuyruk (Fed 3+ artış ve HY >%5 ya da fiziki Brent >120 $),senaryo,4,—,2026-12-14,,
-Fed 1-2 artışla durur,makro,67,destekleniyor,2026-12-15,"Kasım ÜFE çekirdek 0,4 (beklenti 0,2) ama Ekim 0,3 → 0,0; çekirdek mal 0,44 <0,5, sıcak şartı dolmadı; CE ve Pantheon PCE izlemesi 0,26 (dengede, 0)",23.12 PCE · 13.01 TÜFE · 27.01 FOMC
-Kredi stresi neocloud + ORCL ile sınırlı (HY <%4),makro,52,izlemede,2026-12-15,"ORCL FCF −24,4 mr $ (−) · CDS ve CRWV iyileşti (+) → 0; risk tedarikçi bilançosuna kayıyor (kart 15.12) · tanım Enes onayıyla netleşti",ORCL 14.12 · haftalık HY/CCC
+Fed 1-2 artışla durur,makro,67,destekleniyor,2026-12-16,Williams 15.12: 2027'de bir miktar daha sıkılaşma (mevcut yolla uyumlu); FedWatch Ocak %83-85 → 0,23.12 PCE · 13.01 TÜFE · 27.01 FOMC
+Kredi stresi neocloud + ORCL ile sınırlı (HY <%4),makro,52,izlemede,2026-12-16,"HY 3,85 (5 günde +20 bp, eşiğe 15 bp) (−) · ORCL'nin 15,7 mr $ tedarikçi hattı 30.11'de çekilmemiş, CRWV'ye %7,4'ten 4,3 mr $ (+) → 0",haftalık HY/CCC · AVGO 10-K · NVDA Şubat sonu
 Optik darboğaz 2027 boyunca sürer,sektor,75,destekleniyor,2026-12-11,"CIEN birikmiş sipariş 10,9 mr $",COHR/CIEN bilançoları
 Bağlantı çiplerinde kısıt ve fiyatlama gücü,sektor,67,destekleniyor,2026-12-12,CRDO marj rehberi (zayıf −3),ALAB 09.02 · CRDO 01.03
-Güç ve soğutma darboğazı sürer,sektor,59,izlemede,2026-12-15,"VRT stoku +%129, Delta değer düşüklüğü (−) · ETN marj düşüşünün bir kısmı muhasebe (+) → 0",VRT 10.02 rehberi · GEV 27.01
-AI hesaplamada kendi nakdiyle büyüyen kazanır,sektor,75,destekleniyor,2026-12-11,"AVGO yıllık FCF 45,3 mr $; FY27 AI hedefi 125 mr $",AVGO 03.03
+Güç ve soğutma darboğazı sürer,sektor,59,izlemede,2026-12-16,"Oturum 4: VRT düşüşünün ana nedeni emtialaşma değil tema/finansman (%70); stok artışının ~%64'ü avansla karşılandı (+), alacak +632 mn $ (−) → 0",VRT 10.02 rehberi · GEV 27.01
+AI hesaplamada kendi nakdiyle büyüyen kazanır,sektor,75,destekleniyor,2026-12-16,AVGO garanti/alacak kanıtı yalnız AVGO hissesinde sayıldı → 0,AVGO 03.03
 Sunucu: AI siparişleri gelire döner,sektor,54,izlemede,2026-12-12,Neocloud finansman gecikmesi (zayıf −3),DELL 25.02
-Platformlar düşüşte dengeleyici,sektor,70,destekleniyor,2026-12-11,"6 Ekim'den beri sepet −%12,6",AMZN 04.02 capex
-AMZN,hisse,70,destekleniyor,2026-12-15,"AWS +%39, birikmiş gelir 578 mr $",04.02 (AMZN-1/2)
-AVGO,hisse,75,destekleniyor,2026-12-15,"Kalıntı değer garantisi 1,5 → ~50 mr $; BofA 460 → 425 (AVGO oturumunda işlenecek)",03.03 (AVGO-1/2/3)
-COHR,hisse,55,izlemede · finansman riski,2026-12-15,"Oturum 3/3: risk/getiri 1,31x; Ciena CFO: optik bileşende denge 2028 öncesi yok (+, InP'ye çıkarım), ROIC %5,8 (−) → 0",03.02 (COHR-1..7)
-CIEN,hisse,75,destekleniyor,2026-12-15,"Birikmiş sipariş 10,9 mr $",~05.03 (CIEN-1)
-VRT,hisse,62,izlemede,2026-12-15,"Stok +%129 / satış +%61 (zayıf, 0)",10.02 (VRT-1/2/3)
-DELL,hisse,54,sarsıldı (işlendi),2026-12-15,Nvidia mülkiyet modeli + neocloud,25.02 (DELL-1..4)
-SITM,hisse,60,destekleniyor,2026-12-15,Veri merkezi geliri +%202,03.02 (SITM-1)
-ALAB,hisse,64,izlemede,2026-12-15,"Marvell UALink yorumu, CRDO marj",09.02 (ALAB-1)
-NVT,hisse,65,destekleniyor,2026-12-15,"Satış +%44, organik sipariş düşük çift hane",05.02 (NVT-1)
-RKLB,hisse,50,izlemede · eşikte (K-002),2026-12-15,"591 mn $ Viasat siparişi (birikmişin ~%17'si), +1 mr $ opsiyon; teslim takvimi yok, Equatys finansmanı tamam değil (zayıf +3)",25.02 (RKLB-1..4)
+Platformlar düşüşte dengeleyici,sektor,67,izlemede,2026-12-16,"AMZN: kredi stresinde dengeleyici rol %55, diğer düşüşlerde %70; capex kesintisinin nakit rahatlaması ~4 çeyrek gecikir (zayıf −3)",AMZN 04.02 capex
+AMZN,hisse,67,izlemede · finansman riski,2026-12-16,"FCF −42,4 mr $, 364 gün tedarikçi vadesi, birikmiş gelirin ~%43'ü iki müşteride; AWS +%39 sürüyor (zayıf −3)",04.02 (AMZN-1/2/4/5)
+AVGO,hisse,72,izlemede,2026-12-16,"Kalıntı değer garantisi 1,5 → ~50 mr $, alacak +%179, brüt marj rehberi ~%71; 125 mr $ hedefi duruyor (zayıf −3)",10-K (Aralık sonu) · 03.03 (AVGO-1..8)
+COHR,hisse,55,izlemede · finansman riski,2026-12-16,"Piper 330 $ al başlangıcı (analist notu, 0); önceki: risk/getiri 1,31x",03.02 (COHR-1..7)
+CIEN,hisse,75,destekleniyor,2026-12-16,Yeni haber bulunamadı,~05.03 (CIEN-1)
+VRT,hisse,62,izlemede,2026-12-16,"Emtialaşma kuşkusu: ana neden değil (%70); marj %38,1 yatay, ertelenmiş gelir 4.120 mn $ → 0",10.02 (VRT-1/2/3/4)
+DELL,hisse,54,sarsıldı (işlendi),2026-12-16,"Nscale: 2,54 mr $ kira (biliniyor) · Jefferies'e atfen mali 2028 gelirinin %12'si riskte (ikincil, doğrulanamadı) (−) · IREN ve CRWV finansmanı kapandı (+) → 0",25.02 (DELL-1..5)
+SITM,hisse,60,destekleniyor,2026-12-16,Yeni şirket haberi yok,03.02 (SITM-1)
+ALAB,hisse,64,izlemede,2026-12-16,"Piper 220 $ al başlangıcı (analist notu, 0)",09.02 (ALAB-1)
+NVT,hisse,65,destekleniyor,2026-12-16,"Wells Fargo ve Goldman al (analist notu, 0)",05.02 (NVT-1)
+RKLB,hisse,50,izlemede · eşikte (K-002),2026-12-16,"Iridium için FCC onayı (15.12), kapanış ~17.12: risk kalktı ama beklenen adım ve bant Iridium dahil → 0",17.12 kapanış · 25.02 (RKLB-1..4)

@@ -5,3 +5,5 @@ tarih,kart,katman,hata_turu,aciklama,etki,duzeltme
 2026-12-15,20261215_cohr_cao_inp,hisse,kapsam genişletme,Ciena CFO genel optik bileşen sözü InP kanıtı sayıldı; LightCounting Nisan 2026 tarihi yazılmadı,InP hükmü 75→70,denetimde düzeltildi
 2026-12-15,RKLB oturum 3,hisse,eksik haber taraması,14.12 Viasat 591 mn $ siparişi kaçırıldı; sabah mesajında yalnız 102. fırlatma yazıldı,RKLB +3 geç işlendi,aynı gün X taramasıyla düzeltildi
 2026-12-15,09 #26,makro,aşırı güven (dar dağılım),"çekirdek ÜFE ≥0,4 olasılığına %13 verildi, 0,4 geldi","tez etkisi yok; Brier 0,325",aylık ÜFE çekirdeğinde kuyruk payı artırılır
+2026-12-16,09 #22,hisse,konumlanmayı hafife alma,"ORCL bilanço tepkisi aşağı (%55) beklendi; 11.12 → 15.12 +%11,5","tez etkisi yok; Brier 0,303",karamsar konumlanma + beklenti aşımı serisi varken yön tahmini %50 sayılır
+2026-12-16,ORCL satıcı kredisi notu (15.12),makro,çekilmemiş hat kullanılmış gibi yazıldı,"15,7 mr $ hat 30.11 itibarıyla çekilmemiş (10-Q)",olasılığa etki 0,hat ile çekilen tutar ayrı yazılır

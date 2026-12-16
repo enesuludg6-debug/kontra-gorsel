@@ -300,3 +300,11 @@ Gözlem: 40 §13-2 "olasılık ağırlıklı yukarı / ayı kaybı" diyor. COHR 
 ### Ö-31 · VERİM · hepsi · Günün ortak olayı bir kez okunur (15.12, ONAYLANDI: Enes 15.12 'en mantıklı ne geliyorsa uygula')
 Gözlem: ORCL bilançosunu dört ajan ve ana oturum ayrı ayrı okudu.
 Öneri: ajanlar başlamadan ana oturum günün ortak olayını (büyük bilanço, veri) birincil kaynaktan tek sayfa nota döker; ajanlar yalnız kendi konusuna etkisini yazar. Asgari kaynak sayıları değişmez. Fayda: gün başına tahminen 4 tekrar okuma azalır. Risk: nottaki hata herkese yayılır; not birincil belgeden yazılır.
+
+### Ö-32 · KALİTE · makro+hisse · Finansman tutarı dört alanla yazılır (16.12, BEKLİYOR)
+Gözlem: Oracle'ın 15,7 mr $ satıcı kredisi 15.12'de kullanılmış para gibi yazıldı; 10-Q'ya göre 30.11'de çekilen tutar sıfır. Aynı gün AVGO'da "50 mr $ garanti" ile azami kayıp karışabiliyordu.
+Öneri: her kredi, garanti ve taahhüt dört alanla yazılır: üst sınır · kullanılan/çekilen · azami kayıp · kaynak (10-Q mu, görüşme mi). Bilinmeyen alana "açıklanmadı" yazılır. Fayda: finansman riski ne şişer ne gizlenir. Risk: yok denecek kadar az.
+
+### Ö-33 · VERİM · hepsi · Bigdata belgeleri ana araçla açılır (16.12, BEKLİYOR)
+Gözlem: sayfa okuyan ajana verilen app.bigdata.com bağlantıları açılmadı ve ~5 dakika bekletti.
+Öneri: bu bağlantılar yalnız bigdata_fetch_document ile okunur, sayfa ajanına verilmez. Fayda: boş ajan çağrısı ve bekleme biter. Asgariler değişmez.

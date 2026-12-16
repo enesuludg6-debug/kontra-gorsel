@@ -1,10 +1,10 @@
-# PANO (OTOMATİK · 15.12.2026 16:23 · kod/pano.py; elle düzenlenmez)
+# PANO (OTOMATİK · 16.12.2026 08:21 · kod/pano.py; elle düzenlenmez)
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
 Makro: Fed 1-2 artışla durur 67 · Kredi stresi neocloud + ORCL ile sınırlı (HY <%4) 52 (izlemede)
-Sektör: Optik darboğaz 2027 boyunca sürer 75 · Bağlantı çiplerinde kısıt ve fiyatlama gücü 67 · Güç ve soğutma darboğazı sürer 59 (izlemede) · AI hesaplamada kendi nakdiyle büyüyen kazanır 75 · Sunucu: AI siparişleri gelire döner 54 (izlemede) · Platformlar düşüşte dengeleyici 70
-Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 · VRT 62 (izlemede) · DELL 54 (sarsıldı (işlendi)) · SITM 60 · ALAB 64 (izlemede) · NVT 65 · RKLB 50 (izlemede · eşikte (K-002))
+Sektör: Optik darboğaz 2027 boyunca sürer 75 · Bağlantı çiplerinde kısıt ve fiyatlama gücü 67 · Güç ve soğutma darboğazı sürer 59 (izlemede) · AI hesaplamada kendi nakdiyle büyüyen kazanır 75 · Sunucu: AI siparişleri gelire döner 54 (izlemede) · Platformlar düşüşte dengeleyici 67 (izlemede)
+Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (izlemede · finansman riski) · CIEN 75 · VRT 62 (izlemede) · DELL 54 (sarsıldı (işlendi)) · SITM 60 · ALAB 64 (izlemede) · NVT 65 · RKLB 50 (izlemede · eşikte (K-002))
 
 ## Bekleyen kararlar
 | id | konu | tarih | durum |
@@ -13,7 +13,7 @@ Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 ·
 | BK-2 | RKLB ağırlığı (tez 50, eşikte; 15.12 öncesi 47) | 2027-02-26 | bekliyor |
 | BK-3 | COHR ağırlığı (tez 55, finansman riski) | 2027-02-04 | bekliyor |
 
-## Açık bilanço soruları: 40 (P1: 29) · ayrıntı veri/bilanco_sorulari.csv
+## Açık bilanço soruları: 69 (P1: 41) · ayrıntı veri/bilanco_sorulari.csv
 
 ## Tahvil panosu
 | gösterge | son | 5g | eşik | aşıldı |
@@ -36,19 +36,28 @@ Hisse: AMZN 70 · AVGO 75 · COHR 55 (izlemede · finansman riski) · CIEN 75 ·
 | MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
 | reel10y | 2.79 (2026-12-11) | -11 bp | - | - |
 | CRWV_getiri | 16.41 (2026-12-14) | - | 20.0 | hayır |
+| 2y | 4.72 (2026-12-14) | -6 bp | - | - |
+| 10y | 4.86 (2026-12-14) | -6 bp | 5.0 | hayır |
+| 2y10y | 14.0 (2026-12-14) | +0.0 bp | - | - |
+| 2y5y | -2.0 (2026-12-14) | - | - | - |
+| HY_OAS | 3.85 (2026-12-14) | +20 bp | 4.0 | hayır |
+| CCC_OAS | 1374.0 (2026-12-14) | +5.0 bp | 1500 | hayır |
+| MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
+| reel10y | 2.78 (2026-12-14) | -3 bp | - | - |
+| CRWV_getiri | 16.41 (2026-12-14) | - | 20.0 | hayır |
 
 ## Fiyat bandı
 ```
 hisse tarih fiyat | baz_getiri ayi_getiri | pahaliya% ucuza% | durum
-AMZN 2026-12-14 253.28 | +18.0% -15.5% | +9.8% -21.4% | bant içi
-AVGO 2026-12-14 348.12 | +47.0% -3.7% | +36.7% -10.4% | bant içi
-COHR 2026-12-14 252.12 | +29.6% -22.4% | +20.6% -27.8% | bant içi
-CIEN 2026-12-14 249.96 | +26.0% -24.3% | +17.2% -29.6% | bant içi
-VRT 2026-12-14 170.58 | +51.2% -1.1% | +40.7% -8.0% | bant içi
-DELL 2026-12-14 298.61 | +22.4% -18.3% | +13.9% -24.0% | bant içi
-SITM 2026-12-14 141.07 | +28.8% -23.0% | +19.8% -28.4% | bant içi
-ALAB 2026-12-14 184.34 | +37.0% -21.3% | +27.5% -26.8% | bant içi
-NVT 2026-12-14 109.32 | +41.6% -3.6% | +31.7% -10.4% | bant içi
-RKLB 2026-12-14 56.92 | +6.1% -58.8% | -1.3% -61.7% | PAHALANDI
+AMZN 2026-12-15 250.87 | +19.1% -14.7% | +10.8% -20.7% | bant içi
+AVGO 2026-12-15 349.95 | +46.2% -4.2% | +36.0% -10.8% | bant içi
+COHR 2026-12-15 251.19 | +30.1% -22.1% | +21.0% -27.5% | bant içi
+CIEN 2026-12-15 245.79 | +28.1% -23.0% | +19.2% -28.4% | bant içi
+VRT 2026-12-15 168.22 | +53.4% +0.3% | +42.7% -6.7% | bant içi
+DELL 2026-12-15 298.30 | +22.5% -18.2% | +14.0% -23.9% | bant içi
+SITM 2026-12-15 139.23 | +30.5% -22.0% | +21.4% -27.5% | bant içi
+ALAB 2026-12-15 187.80 | +34.5% -22.7% | +25.1% -28.1% | bant içi
+NVT 2026-12-15 109.31 | +41.6% -3.6% | +31.7% -10.3% | bant içi
+RKLB 2026-12-15 57.02 | +6.0% -58.9% | -1.4% -61.8% | PAHALANDI
 RKLB: bant F/S tabanlı (15.12); baz çarpan 22x yargıdır, 18x-26x arası pahalı eşik 47-65 $
 ```

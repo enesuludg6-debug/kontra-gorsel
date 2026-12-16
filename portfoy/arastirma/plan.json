@@ -1,7 +1,7 @@
 {
  "not": "12_gunluk_arastirma.md §4. Sıralama ilk oturumda makro uyum puanıyla yeniden kurulur.",
- "son_oturum": "2026-12-15",
- "oturum_sayisi": 3,
+ "son_oturum": "2026-12-16",
+ "oturum_sayisi": 4,
  "makro_uyum": {
   "tarih": "2026-12-13",
   "olcut": "faiz duyarlılığı, capex bağımlılığı, finansman ihtiyacı, fiyatlama gücü, değerleme, kalabalık; makro: Fed Ocak+Mart artış sonra bekleme, kredi nakit akışına göre ayrışıyor, 2027 hiper ölçekli capex 1,1-1,4 tn $",
@@ -61,12 +61,12 @@
  "durum": {
   "Elektrik, enerji, soğutma": {
    "tur": "sektor",
-   "oturum": 3,
-   "sonraki": "4: finansal kıyas (VRT avans/stok bileşimi, ETN amortisman hariç F/K, GEV 2027 EPS)",
+   "oturum": 4,
+   "sonraki": "5: hüküm (Ç-6 eşikleri, ağırlık görüşü, hisse sıralaması; VRT 10-K bileşimi, Dell'Oro 3Ç26)",
    "defter": "arastirma/sektor/elektrik_enerji_sogutma.md",
-   "kaynak_toplam": 89,
-   "x_arama_toplam": 24,
-   "kurum_toplam": 26,
+   "kaynak_toplam": 114,
+   "x_arama_toplam": 32,
+   "kurum_toplam": 34,
    "olgun": false,
    "gorus_guven": 59
   },
@@ -81,7 +81,7 @@
    "olgun": false,
    "tez_sagligi": "izlemede",
    "son_tam_analiz": "2026-12-15",
-   "son_kontrol": "2026-12-15",
+   "son_kontrol": "2026-12-16",
    "bekleyen": "yok",
    "beklenti_evresi": "2 (kabul)",
    "pist_ay": "10,5 (Q1 FY27 hızı) / 19,9 (4Ç ort.)"
@@ -97,25 +97,74 @@
    "olgun": false,
    "tez_sagligi": "izlemede",
    "son_tam_analiz": "2026-12-15",
-   "son_kontrol": "2026-12-15",
+   "son_kontrol": "2026-12-16",
    "bekleyen": "yok",
    "beklenti_evresi": "2 (kabul)",
    "pist_ay": "173 (Iridium öncesi) / 46 baz, 21 stres (sonrası)",
    "neutron_soz_karnesi": "0/9"
   },
   "makro": {
-   "oturum": 3,
-   "kaynak": 130,
-   "x_arama": 27,
-   "kurum": 14
+   "oturum": 4,
+   "kaynak": 205,
+   "x_arama": 34,
+   "kurum": 26
   },
   "AVGO": {
    "enes_paylasimi": "14.12 yorum: hiper ölçekli/lab'ların çipi içeri alması (pay/marj riski) → AVGO 1. oturumda muhakeme kartı · 14.12 BofA notu: düşük marjlı özel çip, satıcı finansmanı, FY28 harcama riski; FY27 AI hedefi 115→125 mr $ (9.12 bilanço) dosyalara işlenecek; iki müşteride kalıntı değer garantisi iddiası 10-K'dan doğrulanacak",
    "oncelik": "AVGO bilanço sonrası ilk oturum: 'AI gelir hedefi 125 mr $ / marj seyreltmesi / garantiler' çelişki kartı",
+   "oturum": 1,
+   "tez_sagligi": "izlemede",
+   "son_kontrol": "2026-12-16",
+   "sonraki": "2/3: görüşmeler ve dış görüşler (2Ç, 3Ç dökümleri; 10-K çıkınca garanti dipnotu)",
+   "tur": "hisse",
+   "defter": "arastirma/hisse/AVGO.md",
+   "kaynak_toplam": 36,
+   "x_arama_toplam": 10,
+   "kurum_toplam": 12,
+   "olgun": false,
+   "beklenti_evresi": "2 (kabul)"
+  },
+  "AMZN": {
+   "tur": "hisse",
+   "oturum": 1,
+   "sonraki": "2/3: 10-Q metni (vade tablosu, %10+ müşteri), konferans dökümleri, konumlanma",
+   "defter": "arastirma/hisse/AMZN.md",
+   "kaynak_toplam": 38,
+   "x_arama_toplam": 15,
+   "kurum_toplam": 20,
+   "olgun": false,
+   "tez_sagligi": "izlemede",
+   "son_kontrol": "2026-12-16",
+   "bekleyen": "yok",
+   "beklenti_evresi": "2 (kabul)",
+   "pist_ay": "9,8 (3Ç hızı) / 18 (hatlarla) / 29 (12 ay)"
+  },
+  "DELL": {
+   "tur": "hisse",
    "oturum": 0,
-   "tez_sagligi": "sağlam",
-   "son_kontrol": "2026-12-15",
-   "sonraki": "1/3 (16.12, öne alındı): kalıntı değer garantisi ~50 mr $, marj ~%71 rehberi, müşterilerin çipi içeri alması"
+   "tez_sagligi": "sarsıldı",
+   "son_kontrol": "2026-12-16",
+   "sonraki": "1/3 (17.12, zorunlu öncelik: sarsıldı): Nscale payı ve DFS alacağı, Nvidia mülkiyet modeli, marj; görüşme soru-cevabı"
+  },
+  "VRT": {
+   "oturum": 0,
+   "son_kontrol": "2026-12-16"
+  },
+  "NVT": {
+   "oturum": 0,
+   "son_kontrol": "2026-12-16"
+  },
+  "CIEN": {
+   "oturum": 0,
+   "son_kontrol": "2026-12-16"
+  },
+  "SITM": {
+   "oturum": 0,
+   "son_kontrol": "2026-12-16"
+  },
+  "ALAB": {
+   "oturum": 0,
+   "son_kontrol": "2026-12-16"
   }
  },
  "izinli_liste": "11.12.2026, 36 hisse (34'ü kullanılabilir): veri/izinli_hisseler.json",
@@ -185,5 +234,7 @@
   "bilanco_hazirligi_basla": "20.01 (ilk havuz bilançosu COHR/SITM 03.02; sektör hazırlığı da 20.01)"
  },
  "sistem": "v2 (14.12.2026; sistem/10_MOTOR.md)",
- "son_derin": "2026-12-12"
+ "son_derin": "2026-12-12",
+ "secim_17_12": "DELL 1/3 (zorunlu, 10 §3-2) + AVGO 2/3 (yarım, 10 §3-1) + elektrik 5/5; JBL rakip bilançosu. AMZN 2/3 18.12 (MU bilançosu ile aynı gün).",
+ "secim_16_12": "AMZN 3,35 ve AVGO 3,32 en yüksek puan; sektör yarım (4/5). Soru odaklı ek: bellek döngüsü, VRT emtialaşma, ORCL cevapsız sorular."
 }
