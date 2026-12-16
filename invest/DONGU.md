@@ -450,3 +450,4 @@
 - 15.12 23:40 V4 gece özeti: 2 tweet ($RKLB FCC alıntı 23:36, $ORCL/$NVDA finansman iddiası 23:50). Takvim seri_karanlik/tide/dusus_kontrol pencere dışı bitti. Yarın: 16:30 perakende satışları, JBL/LEN bilançosu; LAES 4,29/3,23 takibi açık.
 - 15.12 23:37 V4 2 tweet: RKLB Iridium FCC (alıntı 23:36), ORCL/NVDA 15,7 mr finansman iddiası (23:50). Atlanan: karanlık havuz/tide/düşüş kontrol (deney, 22:00 sonrası). Gece özeti DONGU'da.
 - 10:03 (16.12) AUTO (GUNAYDIN): yok (yok) - günaydın görselsiz Buffer 6b22379485f64a73a3a56f25. Son 3 duzen: alinti, logo, yok.
+- 10:04 (16.12) AUTO (SONDAKIKA): g/20261216_1015_nvda.jpg (logo) - wallstengine/Xinhua 16.12; UW NVDA Buffer 6b2237e5ade794bd06ae352f. Son 3 duzen: logo, yok, logo.
