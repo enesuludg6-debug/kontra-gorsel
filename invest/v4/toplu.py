@@ -38,6 +38,9 @@ def tara():
     for x in R:
         print(f"{x['id']} {x['hesap']} {x['yas_s']}s {','.join(x['tik'])} | {x['metin'][:330].strip()}".replace("\n", " "))
     g = simdi.strftime("%d.%m")
+    n = alinti_say(g)
+    print(f"\nBUGÜN ALINTI: {n} (günde en az 1, en fazla {ALINTI_GUNLUK}). " + ("İlk taslağı ALINTI yap (retweet = aday id)." if n == 0 else
+          "Alıntı hakkı doldu, retweet boş." if n >= ALINTI_GUNLUK else "Alıntı isteğe bağlı."))
     print("\n== BUGÜN ATILAN (tekrar etme) ==")
     for l in [l for l in dongu()[-150:] if (l.startswith(f"- {g}") or f"({g})" in l) and "Buffer" in l]:
         print("  " + l[:170])
