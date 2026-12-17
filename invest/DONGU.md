@@ -497,3 +497,4 @@
 - 14:46 (17.12) AUTO (SONDAKIKA): g/v5_AMZN.jpg (logo) - V5 nabız; zamanlı Buffer 6b23caff8fde0c19420b370b. Son 3 duzen: logo, logo, logo.
 - 17.12 14:44 V4 V5 nabız: 1 tweet zamanlandı
 - 16:10 (17.12) AUTO (SONDAKIKA): g/v5_IREN.jpg (logo) - V5 nabız; zamanlı Buffer 6b23dea201454e4db358968c. Son 3 duzen: logo, logo, logo.
+- 16:40 (17.12) AUTO (SONDAKIKA): g/v5_MRNA.jpg (logo) - V5 nabız; zamanlı Buffer 6b23dea3299c912464e4a5d2. Son 3 duzen: logo, logo, logo.
