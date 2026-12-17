@@ -226,3 +226,5 @@ name: "enes-tweet-turu"
 description: "Enes Uludağ'ın X hesabı için otomatik paylaşım turu, Enes'in istediği tweet veya 13F tweeti hazırlanıp Buffer'dan atılırken kullanılır: kontrol listesi, kaynak, yazım, kart ve kayıt kuralları."
 ---
 
+
+- KURAL 218 LUXALGO/VELA BAĞLANTISI (Enes 17.12 23:5x): Enes'in LuxAlgo Vela hesabı (grafik + Quant + MCP) Claude'a bağlanmalı. Hangi Claude hesabında/sohbetinde çalışılırsa çalışılsın, mcp__Luxalgo_MCP__ araçları yoksa ya da 'sign in again' derse Enes'e ENES'TEN BAĞLAMASINI İSTE (tek satır): Claude uygulaması -> Ayarlar -> Bağlayıcılar -> özel bağlayıcı 'https://claude.mcp.luxalgo.com/mcp' (Claude Code: 'claude mcp add --transport http luxalgo https://mcp.luxalgo.com/mcp'), LuxAlgo hesabıyla bir kez OAuth girişi; sonra luxalgo_account ile doğrula, Vela açıksa vela_read_chart. Claude giriş ekranını kendisi açamaz, hesaba kendi başına giriş yapmaz. Bağlanınca teknik analizde LuxAlgo seviyeleri/göstergeleri SMC çıktısıyla birleştirilir. Bu kural her yeni hesap ve devirde bir kez hatırlatılır.
