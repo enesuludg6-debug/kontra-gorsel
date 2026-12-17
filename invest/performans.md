@@ -555,3 +555,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 17.12 | 13:09 | VERI | Dell ($DELL) 11 Aralık'ta %8;85 düşüp 300;80 dolara indi; Br | logo | 6b23b44c048c522fefc3f1ad |
 | 17.12 | 13:39 | SONDAKIKA | $SNDK gibi NAND üreten $SKHY'ın Başkanı Kwak Noh-jung; belle | alinti | 6b23b44d048c522fefc3f1ae |
 | 17.12 | 14:40 | SONDAKIKA | Piyasa öncesinde $LRCX %5;0; $SNDK %5;0 ve $AMAT %4;2 yüksel | logo | 6b23c995d0d4789600f85fb2 |
+| 17.12 | 15:10 | SONDAKIKA | Nvidia ($NVDA); Ticaret Bakanı Lutnick'in bugün Senato Banka | logo | 6b23c995a74c78c07884ebc1 |
