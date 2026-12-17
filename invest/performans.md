@@ -566,3 +566,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 17.12 | 20:40 | SONDAKIKA | Cipher ($CIFR) bugün yaklaşık %18 yükseldi; çünkü Teksas'tak | logo | 6b241de0917ccef3f2e58a46 |
 | 17.12 | 21:10 | VERI | Cisco ($CSCO) yönetimi; 25 ürün ailesinin desteğinin bittiği | logo | 6b241de1e535da71b75770a7 |
 | 17.12 | 22:10 | SONDAKIKA | Oracle ($ORCL) için OpenAI'ın New Mexico'da kurduğu 165 mily | logo | 6b2432f8b5fafaab5ff66438 |
+| 17.12 | 22:40 | SONDAKIKA | FCC; "hafif lisanslama" düzenlemesini 3-0 oyla onayladı. Ope | logo | 6b2432f9b5fafaab5ff66634 |
