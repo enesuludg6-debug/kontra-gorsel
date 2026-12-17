@@ -1433,3 +1433,9 @@
 2026-12-17T10:05:42+00:00	hesap_kontrol.py	/twitter/user/last_tweets	20	300
 2026-12-17T07:52:19+00:00	xara.py	/twitter/tweet/advanced_search	19	285
 2026-12-17T07:56:21+00:00	xara.py	/twitter/tweet/advanced_search	20	300
+2026-12-17T11:35:54+00:00	tara.py	/twitter/tweet/advanced_search	9	135
+2026-12-17T11:35:56+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-17T11:35:56+00:00	tara.py	/twitter/tweet/advanced_search	1	15
+2026-12-17T11:35:57+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-17T11:35:58+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-17T11:36:00+00:00	hesap_kontrol.py	/twitter/user/last_tweets	20	300
