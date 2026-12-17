@@ -1,4 +1,4 @@
-# PANO (OTOMATİK · 16.12.2026 20:32 · kod/pano.py; elle düzenlenmez)
+# PANO (OTOMATİK · 17.12.2026 07:44 · kod/pano.py; elle düzenlenmez)
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
@@ -49,15 +49,15 @@ Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (i
 ## Fiyat bandı
 ```
 hisse tarih fiyat | baz_getiri ayi_getiri | pahaliya% ucuza% | durum
-AMZN 2026-12-15 250.87 | +19.1% -14.7% | +10.8% -20.7% | bant içi
-AVGO 2026-12-15 349.95 | +46.2% -4.2% | +36.0% -10.8% | bant içi
-COHR 2026-12-15 251.19 | +30.1% -22.1% | +21.0% -27.5% | bant içi
-CIEN 2026-12-15 245.79 | +28.1% -23.0% | +19.2% -28.4% | bant içi
-VRT 2026-12-15 168.22 | +53.4% +0.3% | +42.7% -6.7% | bant içi
-DELL 2026-12-15 298.30 | +22.5% -18.2% | +14.0% -23.9% | bant içi
-SITM 2026-12-15 139.23 | +30.5% -22.0% | +21.4% -27.5% | bant içi
-ALAB 2026-12-15 187.80 | +34.5% -22.7% | +25.1% -28.1% | bant içi
-NVT 2026-12-15 109.31 | +41.6% -3.6% | +31.7% -10.3% | bant içi
-RKLB 2026-12-15 57.02 | +6.0% -58.9% | -1.4% -61.8% | PAHALANDI
+AMZN 2026-12-16 250.29 | +19.4% -14.5% | +11.1% -20.5% | bant içi
+AVGO 2026-12-16 360.68 | +41.9% -7.0% | +32.0% -13.5% | bant içi
+COHR 2026-12-16 258.98 | +26.2% -24.5% | +17.4% -29.7% | bant içi
+CIEN 2026-12-16 279.42 | +12.7% -32.3% | +4.9% -37.0% | PAHALANDI
+VRT 2026-12-16 181.13 | +42.4% -6.8% | +32.5% -13.3% | bant içi
+DELL 2026-12-16 322.70 | +13.3% -24.4% | +5.4% -29.7% | bant içi
+SITM 2026-12-16 155.24 | +17.0% -30.1% | +8.9% -34.9% | bant içi
+ALAB 2026-12-16 207.41 | +21.8% -30.0% | +13.3% -34.9% | bant içi
+NVT 2026-12-16 115.46 | +34.1% -8.8% | +24.7% -15.1% | bant içi
+RKLB 2026-12-16 53.79 | +12.3% -56.4% | +4.5% -59.5% | PAHALANDI
 RKLB: bant F/S tabanlı (15.12); baz çarpan 22x yargıdır, 18x-26x arası pahalı eşik 47-65 $
 ```

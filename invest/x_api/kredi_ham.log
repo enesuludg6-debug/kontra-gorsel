@@ -1363,3 +1363,10 @@
 2026-12-16T17:36:17+00:00	tara.py	/twitter/tweet/advanced_search	0	15
 2026-12-16T17:36:18+00:00	tara.py	/twitter/tweet/advanced_search	8	120
 2026-12-16T17:36:19+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-17T04:44:02+00:00	xapi.py	/twitter/user/info	0	15
+2026-12-17T04:46:11+00:00	xara.py	/twitter/tweet/advanced_search	4	60
+2026-12-17T04:46:12+00:00	xara.py	/twitter/tweet/advanced_search	0	15
+2026-12-17T04:46:14+00:00	xara.py	/twitter/tweet/advanced_search	20	300
+2026-12-17T04:46:16+00:00	xara.py	/twitter/tweet/advanced_search	20	300
+2026-12-17T04:46:17+00:00	xara.py	/twitter/tweet/advanced_search	20	300
+2026-12-17T04:46:18+00:00	xara.py	/twitter/tweet/advanced_search	16	240

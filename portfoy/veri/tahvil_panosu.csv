@@ -26,3 +26,12 @@ pano_tarihi,gosterge,son_tarih,son,onceki_tarih,onceki,degisim_5g,birim,esik,esi
 2026-12-16,MOVE,2026-10-15,104.36,-,-,-,puan,130,hayır,Yahoo ^MOVE önbellek 15.10 (ESKİ; Aralık değeri erişilemedi)
 2026-12-16,reel10y,2026-12-14,2.78,2026-12-09,2.81,-3 bp,%,-,-,FRED csv
 2026-12-16,CRWV_getiri,2026-12-14,16.41,-,-,-,%,20.0,hayır,Bigdata.com tahvil tablosu 14.12 (%9.75 2031 144A US21873SAG30 78.41 sent; Reg S 16.24)
+2026-12-17,2y,2026-12-15,4.67,2026-12-10,4.78,-11 bp,%,-,-,FRED csv
+2026-12-17,10y,2026-12-15,4.84,2026-12-10,4.93,-9 bp,%,5.0,hayır,FRED csv
+2026-12-17,2y10y,2026-12-15,17.0,2026-12-10,15.0,+2.0 bp,bp,-,-,türetildi
+2026-12-17,2y5y,2026-12-14,-2.0,-,-,-,bp,-,-,türetildi
+2026-12-17,HY_OAS,2026-12-15,3.91,2026-12-10,3.76,+15 bp,%,4.0,hayır,FRED csv
+2026-12-17,CCC_OAS,2026-12-15,1370.0,2026-12-10,1381.0,-11.0 bp,bp,1500,hayır,FRED csv
+2026-12-17,MOVE,2026-10-15,104.36,-,-,-,puan,130,hayır,Yahoo ^MOVE önbellek 15.10 (ESKİ; Aralık değeri erişilemedi)
+2026-12-17,reel10y,2026-12-15,2.77,2026-12-10,2.8,-3 bp,%,-,-,FRED csv
+2026-12-17,CRWV_getiri,2026-12-14,16.41,-,-,-,%,20.0,hayır,Bigdata.com tahvil tablosu 14.12 (%9.75 2031 144A US21873SAG30 78.41 sent; Reg S 16.24)
