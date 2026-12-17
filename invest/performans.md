@@ -549,3 +549,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 16.12 | 21:10 | SONDAKIKA | Anthropic ($ANT); Nvidia ($NVDA) çipi almak için 17 milyar d | logo | 6b22cc691ef302c1842eed8e |
 | 17.12 | 10:10 | VERI | 200 milyar dolarlık yapay zeka çipi depolarda kullanılmayı b | alinti | 6b238a60f2e4ce8c6e68f900 |
 | 17.12 | 10:40 | VERI | $MU 17 Aralık'ta ABD kapanışından sonra bilanço açıklıyor: b | logo | 6b238a614de1011d29045320 |
+| 17.12 | 11:39 | VERI | $MU için DRAM gelir tahmini bu çeyrek 45;3 milyar dolar; son | logo | 6b239f2d92ff9b69bfb1ea2f |

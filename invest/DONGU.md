@@ -483,3 +483,4 @@
 - 10:10 (17.12) AUTO (VERI): yok (alinti) - V5 nabız; zamanlı Buffer 6b238a60f2e4ce8c6e68f900. Son 3 duzen: logo, logo, alinti.
 - 10:40 (17.12) AUTO (VERI): g/v5_MU.jpg (logo) - V5 nabız; zamanlı Buffer 6b238a614de1011d29045320. Son 3 duzen: logo, alinti, logo.
 - 17.12 10:08 V4 V5 nabız: 2 tweet zamanlandı
+- 11:39 (17.12) AUTO (VERI): g/v5_MU.jpg (logo) - V5 nabız; zamanlı Buffer 6b239f2d92ff9b69bfb1ea2f. Son 3 duzen: alinti, logo, logo.
