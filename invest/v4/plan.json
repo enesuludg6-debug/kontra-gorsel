@@ -1,44 +1,65 @@
 {
- "gun": "2026-12-16",
+ "gun": "2026-12-17",
  "isler": [
   {
    "no": 1,
-   "konu": "Bellek hisselerinin çok düşük F/K'sı tek başına ucuzluk göstergesi değil",
-   "tik": "SNDK",
-   "aci": "Döngüsel hissede F/K en düşük göründüğünde kâr zirveye yakın olabilir; asıl soru 2027 kâr beklentisinin tutup tutmayacağı. Karşı görüş: SanDisk 2028 üretiminin büyük kısmını sözleşmeye bağladı, bu düşüşü yumuşatabilir",
-   "rakam": "SNDK 15 Aralık kapanışı 82,25 dolar / mali 2027 kâr beklentisi 28,40 dolar = 2,9 F/K; 128Gb MLC NAND sözleşme fiyatı Kasım'da %8 düştü, 23 ayda ilk düşüş; mali 2028 üretiminin yaklaşık üçte ikisi uzun vadeli sözleşmede",
-   "kaynak": "UW kapanış, Alpha Vantage konsensüs, DRAMeXchange aktarımı, SanDisk CFO 2 Aralık",
-   "kaynak_tarih": "2026-12-15",
+   "konu": "Micron bilançosu bu akşam: bar nerede",
+   "tik": "MU",
+   "aci": "Okurların sorusu: bilanço piyasayı taşır mı. Konsensüs şirketin kendi rehberinin üst yarısında, fısıltı beklentisi daha da yukarıda ve hisse bilanço öncesi sert çıktı. Anlamı: rakamı tutturmak yetmez, rehber ve marj beklentiyi aşmalı. Karşı görüş: geçen çeyrek de EPS rehberi yaklaşık 2,40 dolar aşıldı, yani şirket çıtayı düşük koyup geçme alışkanlığında.",
+   "rakam": "Konsensüs düzeltilmiş EPS 38,28 dolar, gelir 62,04 milyar dolar (Earnings Whispers, 11.12). Şirket rehberi: gelir 61,5 milyar dolar artı eksi 1,5 milyar, EPS 38,15 artı eksi 1,00 (Reuters, 1.10). Fısıltı EPS 39,86 dolar. Geçen çeyrek EPS rehberin yaklaşık 2,40 dolar üstünde geldi. MU 16.12 kapanış 801,79 dolar: günlük +%7,9, 8.12 kapanışından (665,15) +%20,5 (Yahoo). Bilanço 17.12 ABD kapanışından sonra.",
+   "kaynak": "Earnings Whispers/Finviz 11.12; Reuters/Finviz 1.10; Yahoo Finance 16.12 kapanış",
+   "kaynak_tarih": "2026-12-11",
    "tur": "VERI",
-   "kut": "ee298cad",
-   "durum": "kullanildi",
-   "buffer": "6b22b72172ac5a2e507efcbf"
+   "kut": "c0640f7c",
+   "durum": "bekliyor"
   },
   {
    "no": 2,
-   "konu": "Amazon mu Google mı: iki şirketin güçlü yanı farklı",
-   "tik": "GOOGL",
-   "aci": "Google daha ucuz ve serbest nakdi artıda; Amazon son düşüşte çok daha dayanıklı. İkisinde de belirleyici olan 2027 yatırım harcaması. Al/sat tavsiyesi verme",
-   "rakam": "2027 kâr beklentisine göre F/K GOOGL 17,6, AMZN 23,5 (15 Aralık kapanışı); son 12 ay serbest nakit GOOGL +19,7 milyar dolar, AMZN -42,4 milyar dolar; 6 Ekim'den 15 Aralık'a GOOGL -%24, AMZN -%2",
-   "kaynak": "Alphabet 3Ç dökümü, Amazon 3Ç bülteni, Alpha Vantage, UW",
-   "kaynak_tarih": "2026-12-15",
+   "konu": "DRAM gelirinin çeyreklik artışı %14'ten %8,6'ya yavaşlıyor",
+   "tik": "MU",
+   "aci": "Tahminlere göre DRAM gelirinde artış sürüyor ama hızı kesiliyor. Piyasanın asıl sorusu yavaşlamanın boyutu; şirketin kendi beklentisi bu eğrinin üstüne çıkarsa döngü uzuyor demektir. Karşı iddia: tahminler Mart'tan beri sürekli artırıldı, yavaşlama zaten fiyata girmiş olabilir.",
+   "rakam": "DRAM gelir tahmini bu çeyrek 45,3 milyar dolar (çeyreklik +%14), sonraki çeyrek 49,2 milyar dolar (çeyreklik +%8,6). Kaynak S&P Global Market Intelligence.",
+   "kaynak": "S&P Global Market Intelligence, 8.12",
+   "kaynak_tarih": "2026-12-08",
    "tur": "VERI",
-   "kut": "e5c21d5a",
-   "durum": "kullanildi",
-   "buffer": "6b22b7228014a41d8daac260"
+   "kut": "",
+   "durum": "bekliyor"
   },
   {
    "no": 3,
-   "konu": "Vertiv Mayıs zirvesinden beri yarıdan fazla düştü ama marjı bozulmadı",
-   "tik": "VRT",
-   "aci": "Piyasa rekabetin marjı yiyeceğinden korkuyor; rakamlarda henüz görünmüyor. İlk sınav Şubat'taki bilançoda brüt marj. Karşı görüş: marjdaki artış hızı yavaşladı",
-   "rakam": "Hisse 14 Mayıs'tan 14 Aralık'a -%55; üçüncü çeyrek brüt marjı %38,1, yıl önce %37,8; müşterilerden peşin alınan ödemeyi gösteren ertelenmiş gelir yıl başından beri 1,8 milyardan 4,1 milyar dolara çıktı",
-   "kaynak": "Vertiv 3Ç 2026 8-K, UW",
+   "konu": "Aynı gün DELL sert düştü, AVGO sert yükseldi",
+   "tik": "DELL,AVGO,NVDA",
+   "aci": "Nvidia'nın Vera Rubin sistemlerini bölgesel bulutlara kendi mülkiyetinde vermesi, sunucu montajcısı DELL'in rolünü daraltıyor; kendi çipini ve ağını yapan AVGO ise güçleniyor. Anlamı: yapay zeka talebi aynı, kazananı değer zincirindeki konum belirliyor. Karşı görüş: hangi bulutların bölgesel sayılacağı belli değil, büyük ABD teknoloji şirketleri kapsam dışı, yani etkinin boyutu bilinmiyor.",
+   "rakam": "11.12 kapanışta DELL %8,85 düşüşle 300,80 dolar (10.12: 329,99), AVGO %8,72 artışla 350,80 dolar (10.12: 322,66). 16.12 kapanışta DELL 322,70 (11.12'den +%7,3, 10.12 kapanışın hâlâ %2,2 altında), AVGO 360,68 (11.12'den +%2,8). DELL'in yapay zeka birikmiş siparişi 132,3 milyar dolar.",
+   "kaynak": "Yahoo Finance kapanışlar; Stocks Down Under 11.12; TIKR 11.12",
+   "kaynak_tarih": "2026-12-11",
+   "tur": "VERI",
+   "kut": "8507560f",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 4,
+   "konu": "Oracle bilançosunda ilk tepki %3, ertesi gün %9,9",
+   "tik": "ORCL",
+   "aci": "Oracle gelir ve EPS beklentisini geçti, rehberi yukarı aldı ama birikmiş sipariş geriledi; gece işlemde yalnız %3 yükselen hisse ertesi gün %9,9 arttı. Anlamı: piyasa önce siparişteki düşüşe takıldı, gün içinde rehberi ve bulut büyümesini fiyatladı. Karşı görüş: birikmiş sipariş ve serbest nakit akışı beklentinin altında kaldı, borçla büyüyen model hâlâ test edilecek.",
+   "rakam": "Gelir 22,1 milyar dolar (+%38; beklenti 21,32 milyar), düzeltilmiş EPS 2,04 dolar (beklenti 1,89). Birikmiş sipariş 664 milyar dolardan 638 milyar dolara geriledi. Bulut gelirinde sonraki çeyrek rehberi %75-81 artış. Hisse 14.12 kapanış 98,60, 15.12 kapanış 108,32 (+%9,9), 16.12 kapanış 112,42; bilanço öncesine göre +%14,0. Opsiyon piyasası yaklaşık %15 hareket fiyatlamıştı.",
+   "kaynak": "TheStreet 14.12; StockAnalysis 14.12; SiliconANGLE 14.12; Yahoo Finance kapanışlar",
    "kaynak_tarih": "2026-12-14",
    "tur": "VERI",
-   "kut": "948e8c8a",
-   "durum": "kullanildi",
-   "buffer": "6b22cc691ef302c1842eebb1"
+   "kut": "",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 5,
+   "konu": "Bir günde %9 yükselen hisseye geç mi kalınır",
+   "tik": "AVGO,ORCL",
+   "aci": "Okur sorusu. Son bir haftanın iki örneği: AVGO 11.12'de, ORCL 15.12'de bir günde yaklaşık %9 yükseldi ve sonraki günlerde de yükselmeye devam etti. Anlamı: hareketin sebebi rehber ya da sipariş gibi kalıcı bir veriyse ilk gün bitişi anlamına gelmiyor. Karşı görüş: iki örnek istatistik değil, kazananlar akılda kalır; sebebi tek seferlik olan yükselişler geri verilir.",
+   "rakam": "AVGO 10.12 kapanış 322,66, 11.12 kapanış 350,80 (+%8,72), 16.12 kapanış 360,68 (11.12'den +%2,8). ORCL 14.12 kapanış 98,60, 15.12 kapanış 108,32 (+%9,9), 16.12 kapanış 112,42 (+%3,8).",
+   "kaynak": "Yahoo Finance günlük kapanışlar, 16.12",
+   "kaynak_tarih": "2026-12-16",
+   "tur": "VERI",
+   "kut": "43fc5794",
+   "durum": "bekliyor"
   }
  ]
 }
