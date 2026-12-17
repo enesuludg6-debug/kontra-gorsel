@@ -3,7 +3,7 @@
 Kullanım: portfoy_gorsel.py <çıktı.png> "<tarih>" "<YTD>" "<günlük>" CBRS=14.55 RKLB=13.92 ..."""
 import sys, os, subprocess, tempfile
 F = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "font"))
-AD = dict(CBRS="Cerebras", RKLB="Rocket Lab", VRT="Vertiv", DOCN="DigitalOcean", BE="Bloom Energy", COHR="Coherent", SITM="SiTime", NBIS="Nebius")
+AD = dict(CBRS="Cerebras", RKLB="Rocket Lab", VRT="Vertiv", DOCN="DigitalOcean", BE="Bloom Energy", COHR="Coherent", SITM="SiTime", NBIS="Nebius", AVGO="Broadcom", CIEN="Ciena", CSCO="Cisco")
 out, tarih, ytd, gun = sys.argv[1:5]
 P = [(a.split("=")[0], float(a.split("=")[1])) for a in sys.argv[5:]]
 assert abs(sum(v for _, v in P) - 100) < 0.05, sum(v for _, v in P)
