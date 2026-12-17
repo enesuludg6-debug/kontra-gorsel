@@ -559,3 +559,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 17.12 | 14:46 | SONDAKIKA | Amazon ($AMZN) CEO'su Andy Jassy; AWS'nin yıllık gelirinin 1 | logo | 6b23caff8fde0c19420b370b |
 | 17.12 | 16:10 | SONDAKIKA | IREN ($IREN) ilk yönetilen yapay zekâ bulut kümesini British | logo | 6b23dea201454e4db358968c |
 | 17.12 | 16:40 | SONDAKIKA | Moderna ($MRNA) ve Merck ($MRK) kişiye özel kanser aşısını K | logo | 6b23dea3299c912464e4a5d2 |
+| 17.12 | 17:40 | SONDAKIKA | Micron ($MU); Wolfspeed ($WOLF) ile 600 milyon dolarlık stra | alinti | 6b23f3a9df6b24cbe647a8b2 |
