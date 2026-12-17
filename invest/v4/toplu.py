@@ -38,11 +38,11 @@ def tara():
     print(f"== ADAYLAR ({len(R)}, son {saat} saat) ==")
     for x in R:
         print(f"{x['id']} {x['hesap']} {x['yas_s']}s {','.join(x['tik'])} | {x['metin'][:330].strip()}".replace("\n", " "))
-    E = sorted([x for x in R if x.get("etk_oran") and x["yas_s"] >= 0.3], key=lambda x: -x["etk_oran"])[:8]
-    print("\n== TAKİPÇİYE GÖRE EN ÇOK ETKİLEŞİM (V5 madde 16; etk_oran = 1000 takipçi başına etkileşim) ==")
+    E = sorted([x for x in R if x.get("etk_oran") and x["yas_s"] >= 0.3], key=lambda x: -x.get("ortak", 0))[:8]
+    print("\n== ORTAK SIRA (V5 madde 16): ortak = kaynakta 1000 takipçi başına etkileşim x bizim sayfada konunun çarpanı ==")
     print("(boşsa takipçi verisi gelmedi: puana göre devam et, sayı uydurma)" if not E else "")
     for x in E:
-        print(f"{x['id']} {x['hesap']} takipçi {x['takipci']} etk {x['etk']} oran {x['etk_oran']} {','.join(x['tik'])} | {x['metin'][:120].strip()}".replace("\n", " "))
+        print(f"{x['id']} {x['hesap']} ortak {x.get('ortak')} (kaynak oran {x['etk_oran']}, bizde x{x.get('agirlik')}) {','.join(x['tik'])} | {x['metin'][:120].strip()}".replace("\n", " "))
     g = simdi.strftime("%d.%m")
     n = alinti_say(g)
     print(f"\nBUGÜN ALINTI: {n} (günde en az 1, en fazla {ALINTI_GUNLUK}). " + ("İlk taslağı ALINTI yap (retweet = aday id)." if n == 0 else

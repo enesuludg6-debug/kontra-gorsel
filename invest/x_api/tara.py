@@ -82,6 +82,8 @@ try:
             w = _kw['tur'].get(_k[0] if _k else 'diğer', 1)
         r['agirlik'] = w; r['puan'] = round(r['puan'] + max(-1.5, min(2.0, (w - 1) * 2)), 2)
 except Exception as _e: print('konu_agirlik okunamadı', _e)
+# ORTAK PUAN (Enes 17.12 madde 16): kaynak hesapta takipçiye göre etkileşim x bizim sayfada o konunun tuttuğu çarpan (konu_agirlik, en çok 4)
+for r in R: r['ortak'] = round(r.get('etk_oran', 0) * min(max(r.get('agirlik', 1), 0.3), 4), 2)
 R.sort(key=lambda r: -r['puan'])
 json.dump(R, open(f'{D}/tarama_son.json', 'w'), ensure_ascii=False)
 open(f'{D}/kredi_log.txt', 'a').write(f"{now.isoformat()} tarama {len(R)} tweet ~{kredi} kredi{' HIZLI' if os.environ.get('HIZLI') == '1' else ' mf20'} {saat}s\n")
