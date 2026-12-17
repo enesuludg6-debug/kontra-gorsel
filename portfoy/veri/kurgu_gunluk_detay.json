@@ -1,7 +1,7 @@
 {
  "1.5": {
   "META": {
-   "agirlik": 35.0,
+   "agirlik": 34.0,
    "rol": [
     "çekirdek"
    ],
@@ -10,22 +10,21 @@
     "güven yüksek 8.6",
     "göreceli güç yüksek 8.5",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 8.6",
-    "en iyi sektörlerden (Büyük platformlar, 2.)",
+    "makroya uyuyor 8.3",
     "ayıda dayanıklı -23%",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": []
   },
   "PLTR": {
-   "agirlik": 18.0,
+   "agirlik": 18.5,
    "rol": [
     "çekirdek"
    ],
    "avantaj": [
     "göreceli güç yüksek 10.0",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.0",
+    "makroya uyuyor 6.9",
     "en iyi sektörlerden (Yazılım ve siber güvenlik, 3.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
@@ -42,7 +41,7 @@
     "2 rakipte (B/D)",
     "güven yüksek 10.0",
     "makroya uyuyor 10.0",
-    "ayıda dayanıklı -23%",
+    "ayıda dayanıklı -21%",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": [
@@ -50,16 +49,17 @@
    ]
   },
   "AVGO": {
-   "agirlik": 13.0,
+   "agirlik": 13.5,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "2 rakipte (C/D)",
     "güven yüksek 7.2",
-    "göreceli güç yüksek 7.6",
+    "göreceli güç yüksek 7.5",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.2",
+    "makroya uyuyor 6.9",
+    "en iyi sektörlerden (AI hesaplama ve özel çip, 2.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": []
@@ -71,7 +71,6 @@
    ],
    "avantaj": [
     "2 rakipte (B/D)",
-    "en iyi sektörlerden (Büyük platformlar, 2.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": [
@@ -85,8 +84,7 @@
    ],
    "avantaj": [
     "makroya uyuyor 7.8",
-    "en iyi sektörlerden (Büyük platformlar, 2.)",
-    "ayıda dayanıklı -24%"
+    "ayıda dayanıklı -23%"
    ],
    "dezavantaj": [
     "göreceli güç zayıf 3.1",
@@ -101,7 +99,7 @@
    "avantaj": [
     "2 rakipte (B/D)",
     "göreceli güç yüksek 9.7",
-    "makroya uyuyor 8.9",
+    "makroya uyuyor 8.2",
     "en iyi sektörlerden (Yazılım ve siber güvenlik, 3.)"
    ],
    "dezavantaj": [
@@ -118,7 +116,7 @@
    "avantaj": [
     "2 rakipte (B/D)",
     "göreceli güç yüksek 9.1",
-    "makroya uyuyor 8.3",
+    "makroya uyuyor 8.4",
     "en iyi sektörlerden (Yazılım ve siber güvenlik, 3.)"
    ],
    "dezavantaj": [
@@ -130,7 +128,7 @@
  },
  "2.0": {
   "META": {
-   "agirlik": 26.0,
+   "agirlik": 24.5,
    "rol": [
     "çekirdek"
    ],
@@ -139,8 +137,7 @@
     "güven yüksek 8.6",
     "göreceli güç yüksek 8.5",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 8.6",
-    "en iyi sektörlerden (Büyük platformlar, 2.)",
+    "makroya uyuyor 8.3",
     "ayıda dayanıklı -23%",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
@@ -154,7 +151,7 @@
    "avantaj": [
     "göreceli güç yüksek 10.0",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.0",
+    "makroya uyuyor 6.9",
     "en iyi sektörlerden (Yazılım ve siber güvenlik, 3.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
@@ -170,15 +167,16 @@
    "avantaj": [
     "2 rakipte (C/D)",
     "güven yüksek 7.2",
-    "göreceli güç yüksek 7.6",
+    "göreceli güç yüksek 7.5",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.2",
+    "makroya uyuyor 6.9",
+    "en iyi sektörlerden (AI hesaplama ve özel çip, 2.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": []
   },
   "AXON": {
-   "agirlik": 10.0,
+   "agirlik": 10.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -186,7 +184,7 @@
     "2 rakipte (B/D)",
     "güven yüksek 10.0",
     "makroya uyuyor 10.0",
-    "ayıda dayanıklı -23%",
+    "ayıda dayanıklı -21%",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": [
@@ -208,6 +206,23 @@
     "finansman/nakit yakımı riski"
    ]
   },
+  "MU": {
+   "agirlik": 5.0,
+   "rol": [
+    "ana pozisyon",
+    "betayı yukarı taşıyor"
+   ],
+   "avantaj": [
+    "2 rakipte (A/C)",
+    "güven yüksek 9.3",
+    "güven ve güç birlikte yüksek (bonus)"
+   ],
+   "dezavantaj": [
+    "makroya uymuyor 3.5",
+    "sektörü zayıf (Bellek ve depolama, 13./13)",
+    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
+   ]
+  },
   "BE": {
    "agirlik": 4.5,
    "rol": [
@@ -219,25 +234,8 @@
     "güven yüksek 8.3"
    ],
    "dezavantaj": [
-    "makroya uymuyor 2.5",
-    "ayıda sert düşer -60%",
-    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
-   ]
-  },
-  "MU": {
-   "agirlik": 4.0,
-   "rol": [
-    "ana pozisyon",
-    "betayı yukarı taşıyor"
-   ],
-   "avantaj": [
-    "2 rakipte (A/C)",
-    "güven yüksek 9.3",
-    "güven ve güç birlikte yüksek (bonus)"
-   ],
-   "dezavantaj": [
-    "makroya uymuyor 3.0",
-    "sektörü zayıf (Bellek ve depolama, 13./13)",
+    "makroya uymuyor 2.7",
+    "ayıda sert düşer -59%",
     "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
@@ -248,7 +246,7 @@
    ],
    "avantaj": [
     "3 rakipte (B/C/D)",
-    "göreceli güç yüksek 8.7"
+    "göreceli güç yüksek 8.8"
    ],
    "dezavantaj": [
     "ölçüm güveni düşük (makro ilişkisi zayıf ölçülmüş)",
@@ -277,7 +275,7 @@
    "avantaj": [
     "2 rakipte (B/D)",
     "göreceli güç yüksek 9.7",
-    "makroya uyuyor 8.9",
+    "makroya uyuyor 8.2",
     "en iyi sektörlerden (Yazılım ve siber güvenlik, 3.)"
    ],
    "dezavantaj": [
@@ -293,7 +291,6 @@
    ],
    "avantaj": [
     "2 rakipte (B/D)",
-    "en iyi sektörlerden (Büyük platformlar, 2.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": [
@@ -313,8 +310,7 @@
     "güven yüksek 8.6",
     "göreceli güç yüksek 8.5",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 8.6",
-    "en iyi sektörlerden (Büyük platformlar, 2.)",
+    "makroya uyuyor 8.3",
     "ayıda dayanıklı -23%",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
@@ -328,7 +324,7 @@
    "avantaj": [
     "göreceli güç yüksek 10.0",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.0",
+    "makroya uyuyor 6.9",
     "en iyi sektörlerden (Yazılım ve siber güvenlik, 3.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
@@ -344,15 +340,16 @@
    "avantaj": [
     "2 rakipte (C/D)",
     "güven yüksek 7.2",
-    "göreceli güç yüksek 7.6",
+    "göreceli güç yüksek 7.5",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.2",
+    "makroya uyuyor 6.9",
+    "en iyi sektörlerden (AI hesaplama ve özel çip, 2.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": []
   },
   "BE": {
-   "agirlik": 12.5,
+   "agirlik": 12.0,
    "rol": [
     "ana pozisyon",
     "betayı yukarı taşıyor"
@@ -362,8 +359,8 @@
     "güven yüksek 8.3"
    ],
    "dezavantaj": [
-    "makroya uymuyor 2.5",
-    "ayıda sert düşer -60%",
+    "makroya uymuyor 2.7",
+    "ayıda sert düşer -59%",
     "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
@@ -383,7 +380,7 @@
    ]
   },
   "MU": {
-   "agirlik": 8.5,
+   "agirlik": 9.5,
    "rol": [
     "ana pozisyon",
     "betayı yukarı taşıyor"
@@ -394,13 +391,13 @@
     "güven ve güç birlikte yüksek (bonus)"
    ],
    "dezavantaj": [
-    "makroya uymuyor 3.0",
+    "makroya uymuyor 3.5",
     "sektörü zayıf (Bellek ve depolama, 13./13)",
     "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
   "SITM": {
-   "agirlik": 7.0,
+   "agirlik": 6.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -422,7 +419,7 @@
     "2 rakipte (B/D)",
     "güven yüksek 10.0",
     "makroya uyuyor 10.0",
-    "ayıda dayanıklı -23%",
+    "ayıda dayanıklı -21%",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": [
@@ -439,7 +436,7 @@
    "dezavantaj": [
     "göreceli güç zayıf 0.0",
     "makroya uymuyor 3.9",
-    "sektörü zayıf (Neocloud, 11./13)"
+    "sektörü zayıf (Neocloud, 12./13)"
    ]
   }
  },
@@ -455,13 +452,13 @@
     "güven yüksek 8.3"
    ],
    "dezavantaj": [
-    "makroya uymuyor 2.5",
-    "ayıda sert düşer -60%",
+    "makroya uymuyor 2.7",
+    "ayıda sert düşer -59%",
     "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
   "COHR": {
-   "agirlik": 14.0,
+   "agirlik": 13.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -474,25 +471,8 @@
     "finansman/nakit yakımı riski"
    ]
   },
-  "PLTR": {
-   "agirlik": 12.0,
-   "rol": [
-    "ana pozisyon",
-    "betayı düşürüp dengeliyor"
-   ],
-   "avantaj": [
-    "göreceli güç yüksek 10.0",
-    "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.0",
-    "en iyi sektörlerden (Yazılım ve siber güvenlik, 3.)",
-    "sıralaması sağlam (ağırlıklar değişse de üstte)"
-   ],
-   "dezavantaj": [
-    "yalnız 1 rakipte (B), güven 7'de tavanlı"
-   ]
-  },
   "MU": {
-   "agirlik": 11.5,
+   "agirlik": 12.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -502,44 +482,27 @@
     "güven ve güç birlikte yüksek (bonus)"
    ],
    "dezavantaj": [
-    "makroya uymuyor 3.0",
+    "makroya uymuyor 3.5",
     "sektörü zayıf (Bellek ve depolama, 13./13)",
     "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
-  "META": {
-   "agirlik": 10.0,
+  "PLTR": {
+   "agirlik": 11.5,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
    ],
    "avantaj": [
-    "3 rakipte (B/C/D)",
-    "güven yüksek 8.6",
-    "göreceli güç yüksek 8.5",
+    "göreceli güç yüksek 10.0",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 8.6",
-    "en iyi sektörlerden (Büyük platformlar, 2.)",
-    "ayıda dayanıklı -23%",
+    "makroya uyuyor 6.9",
+    "en iyi sektörlerden (Yazılım ve siber güvenlik, 3.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
-   "dezavantaj": []
-  },
-  "AVGO": {
-   "agirlik": 10.0,
-   "rol": [
-    "ana pozisyon",
-    "betayı düşürüp dengeliyor"
-   ],
-   "avantaj": [
-    "2 rakipte (C/D)",
-    "güven yüksek 7.2",
-    "göreceli güç yüksek 7.6",
-    "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.2",
-    "sıralaması sağlam (ağırlıklar değişse de üstte)"
-   ],
-   "dezavantaj": []
+   "dezavantaj": [
+    "yalnız 1 rakipte (B), güven 7'de tavanlı"
+   ]
   },
   "SITM": {
    "agirlik": 9.5,
@@ -554,8 +517,42 @@
     "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
+  "AVGO": {
+   "agirlik": 9.5,
+   "rol": [
+    "ana pozisyon",
+    "betayı düşürüp dengeliyor"
+   ],
+   "avantaj": [
+    "2 rakipte (C/D)",
+    "güven yüksek 7.2",
+    "göreceli güç yüksek 7.5",
+    "güven ve güç birlikte yüksek (bonus)",
+    "makroya uyuyor 6.9",
+    "en iyi sektörlerden (AI hesaplama ve özel çip, 2.)",
+    "sıralaması sağlam (ağırlıklar değişse de üstte)"
+   ],
+   "dezavantaj": []
+  },
+  "META": {
+   "agirlik": 9.0,
+   "rol": [
+    "ana pozisyon",
+    "betayı düşürüp dengeliyor"
+   ],
+   "avantaj": [
+    "3 rakipte (B/C/D)",
+    "güven yüksek 8.6",
+    "göreceli güç yüksek 8.5",
+    "güven ve güç birlikte yüksek (bonus)",
+    "makroya uyuyor 8.3",
+    "ayıda dayanıklı -23%",
+    "sıralaması sağlam (ağırlıklar değişse de üstte)"
+   ],
+   "dezavantaj": []
+  },
   "NBIS": {
-   "agirlik": 8.0,
+   "agirlik": 7.0,
    "rol": [
     "ana pozisyon",
     "betayı yukarı taşıyor"
@@ -564,17 +561,28 @@
    "dezavantaj": [
     "göreceli güç zayıf 0.0",
     "makroya uymuyor 3.9",
-    "sektörü zayıf (Neocloud, 11./13)"
+    "sektörü zayıf (Neocloud, 12./13)"
    ]
   },
-  "RKLB": {
-   "agirlik": 3.5,
+  "VRT": {
+   "agirlik": 3.0,
    "rol": [
     "tamamlayıcı"
    ],
    "avantaj": [],
    "dezavantaj": [
-    "göreceli güç zayıf 2.3",
+    "göreceli güç zayıf 2.8",
+    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
+   ]
+  },
+  "RKLB": {
+   "agirlik": 3.0,
+   "rol": [
+    "tamamlayıcı"
+   ],
+   "avantaj": [],
+   "dezavantaj": [
+    "göreceli güç zayıf 2.5",
     "kalabalık işlem: çok rakipte ama makro-sektör harmanı zayıf",
     "finansman/nakit yakımı riski"
    ]
@@ -589,7 +597,7 @@
     "2 rakipte (B/D)",
     "güven yüksek 10.0",
     "makroya uyuyor 10.0",
-    "ayıda dayanıklı -23%",
+    "ayıda dayanıklı -21%",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": [
@@ -599,7 +607,7 @@
  },
  "3.5": {
   "BE": {
-   "agirlik": 23.0,
+   "agirlik": 23.5,
    "rol": [
     "çekirdek"
    ],
@@ -608,13 +616,13 @@
     "güven yüksek 8.3"
    ],
    "dezavantaj": [
-    "makroya uymuyor 2.5",
-    "ayıda sert düşer -60%",
+    "makroya uymuyor 2.7",
+    "ayıda sert düşer -59%",
     "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
   "COHR": {
-   "agirlik": 16.0,
+   "agirlik": 15.5,
    "rol": [
     "çekirdek"
    ],
@@ -628,7 +636,7 @@
    ]
   },
   "MU": {
-   "agirlik": 13.0,
+   "agirlik": 14.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -638,13 +646,13 @@
     "güven ve güç birlikte yüksek (bonus)"
    ],
    "dezavantaj": [
-    "makroya uymuyor 3.0",
+    "makroya uymuyor 3.5",
     "sektörü zayıf (Bellek ve depolama, 13./13)",
     "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
   "NBIS": {
-   "agirlik": 12.5,
+   "agirlik": 11.0,
    "rol": [
     "ana pozisyon"
    ],
@@ -652,7 +660,7 @@
    "dezavantaj": [
     "göreceli güç zayıf 0.0",
     "makroya uymuyor 3.9",
-    "sektörü zayıf (Neocloud, 11./13)"
+    "sektörü zayıf (Neocloud, 12./13)"
    ]
   },
   "SITM": {
@@ -669,7 +677,7 @@
    ]
   },
   "PLTR": {
-   "agirlik": 6.5,
+   "agirlik": 5.0,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
@@ -677,7 +685,7 @@
    "avantaj": [
     "göreceli güç yüksek 10.0",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.0",
+    "makroya uyuyor 6.9",
     "en iyi sektörlerden (Yazılım ve siber güvenlik, 3.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
@@ -686,19 +694,19 @@
    ]
   },
   "RKLB": {
-   "agirlik": 5.0,
+   "agirlik": 4.0,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [],
    "dezavantaj": [
-    "göreceli güç zayıf 2.3",
+    "göreceli güç zayıf 2.5",
     "kalabalık işlem: çok rakipte ama makro-sektör harmanı zayıf",
     "finansman/nakit yakımı riski"
    ]
   },
   "AVGO": {
-   "agirlik": 4.5,
+   "agirlik": 4.0,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
@@ -706,24 +714,34 @@
    "avantaj": [
     "2 rakipte (C/D)",
     "güven yüksek 7.2",
-    "göreceli güç yüksek 7.6",
+    "göreceli güç yüksek 7.5",
     "güven ve güç birlikte yüksek (bonus)",
-    "makroya uyuyor 7.2",
+    "makroya uyuyor 6.9",
+    "en iyi sektörlerden (AI hesaplama ve özel çip, 2.)",
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": []
   },
-  "DOCN": {
+  "VRT": {
    "agirlik": 3.0,
    "rol": [
     "tamamlayıcı"
    ],
    "avantaj": [],
    "dezavantaj": [
-    "yalnız 1 rakipte (B), güven 7'de tavanlı",
-    "göreceli güç zayıf 1.1",
-    "makroya uymuyor 3.7",
-    "sektörü zayıf (Neocloud, 11./13)",
+    "göreceli güç zayıf 2.8",
+    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
+   ]
+  },
+  "CRDO": {
+   "agirlik": 3.0,
+   "rol": [
+    "tamamlayıcı"
+   ],
+   "avantaj": [],
+   "dezavantaj": [
+    "göreceli güç zayıf 0.0",
+    "ayıda sert düşer -60%",
     "rakipler tutuyor, fiyat doğrulamıyor"
    ]
   },
@@ -733,11 +751,12 @@
     "tamamlayıcı"
    ],
    "avantaj": [
-    "2 rakipte (B/D)"
+    "2 rakipte (B/D)",
+    "en iyi sektörlerden (AI hesaplama ve özel çip, 2.)"
    ],
    "dezavantaj": [
-    "makroya uymuyor 3.9",
-    "ayıda sert düşer -58%",
+    "makroya uymuyor 4.0",
+    "ayıda sert düşer -57%",
     "ölçüm güveni düşük (makro ilişkisi zayıf ölçülmüş)"
    ]
   },

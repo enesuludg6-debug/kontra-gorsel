@@ -1,8 +1,8 @@
-# PANO (OTOMATİK · 17.12.2026 07:44 · kod/pano.py; elle düzenlenmez)
+# PANO (OTOMATİK · 17.12.2026 09:28 · kod/pano.py; elle düzenlenmez)
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
-Makro: Fed 1-2 artışla durur 67 · Kredi stresi neocloud + ORCL ile sınırlı (HY <%4) 52 (izlemede)
+Makro: Fed 1-2 artışla durur 67 · Kredi stresi neocloud + ORCL ile sınırlı (HY <%4) 49 (izlemede)
 Sektör: Optik darboğaz 2027 boyunca sürer 75 · Bağlantı çiplerinde kısıt ve fiyatlama gücü 67 · Güç ve soğutma darboğazı sürer 59 (izlemede) · AI hesaplamada kendi nakdiyle büyüyen kazanır 75 · Sunucu: AI siparişleri gelire döner 54 (izlemede) · Platformlar düşüşte dengeleyici 67 (izlemede)
 Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (izlemede · finansman riski) · CIEN 72 (izlemede) · VRT 62 (izlemede) · DELL 51 (izlemede) · SITM 60 · ALAB 61 (izlemede) · NVT 65 · RKLB 50 (izlemede · eşikte (K-002))
 
@@ -13,7 +13,7 @@ Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (i
 | BK-2 | RKLB ağırlığı (tez 50, eşikte; 15.12 öncesi 47) | 2027-02-26 | bekliyor |
 | BK-3 | COHR ağırlığı (tez 55, finansman riski) | 2027-02-04 | bekliyor |
 
-## Açık bilanço soruları: 102 (P1: 60) · ayrıntı veri/bilanco_sorulari.csv
+## Açık bilanço soruları: 106 (P1: 62) · ayrıntı veri/bilanco_sorulari.csv
 
 ## Tahvil panosu
 | gösterge | son | 5g | eşik | aşıldı |
@@ -44,6 +44,15 @@ Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (i
 | CCC_OAS | 1374.0 (2026-12-14) | +5.0 bp | 1500 | hayır |
 | MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
 | reel10y | 2.78 (2026-12-14) | -3 bp | - | - |
+| CRWV_getiri | 16.41 (2026-12-14) | - | 20.0 | hayır |
+| 2y | 4.67 (2026-12-15) | -11 bp | - | - |
+| 10y | 4.84 (2026-12-15) | -9 bp | 5.0 | hayır |
+| 2y10y | 17.0 (2026-12-15) | +2.0 bp | - | - |
+| 2y5y | -2.0 (2026-12-14) | - | - | - |
+| HY_OAS | 3.91 (2026-12-15) | +15 bp | 4.0 | hayır |
+| CCC_OAS | 1370.0 (2026-12-15) | -11.0 bp | 1500 | hayır |
+| MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
+| reel10y | 2.77 (2026-12-15) | -3 bp | - | - |
 | CRWV_getiri | 16.41 (2026-12-14) | - | 20.0 | hayır |
 
 ## Fiyat bandı

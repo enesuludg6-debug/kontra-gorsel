@@ -76,14 +76,15 @@
  "durum": {
   "Elektrik, enerji, soğutma": {
    "tur": "sektor",
-   "oturum": 4,
-   "sonraki": "5: hüküm (Ç-6 eşikleri, ağırlık görüşü, hisse sıralaması; VRT 10-K bileşimi, Dell'Oro 3Ç26)",
+   "oturum": 5,
+   "sonraki": "bakım (30 §5): 10.02 VRT bilançosu Ç-7 sınaması; PUCT 17.12 kararı; JBL dökümü güç/soğutma payı",
    "defter": "arastirma/sektor/elektrik_enerji_sogutma.md",
-   "kaynak_toplam": 114,
-   "x_arama_toplam": 32,
-   "kurum_toplam": 34,
-   "olgun": false,
-   "gorus_guven": 59
+   "kaynak_toplam": 131,
+   "x_arama_toplam": 42,
+   "kurum_toplam": 42,
+   "olgun": true,
+   "gorus_guven": 61,
+   "oturum_tarih": "2026-12-17"
   },
   "COHR": {
    "tur": "hisse",

@@ -12,7 +12,7 @@ Eski kademeli plan (AVGO/CIEN/DELL %40, diğerleri %20 şimdi) Enes'in %60/%40 k
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
-Makro: Fed 1-2 artışla durur 67 · Kredi stresi neocloud + ORCL ile sınırlı (HY <%4) 52 (izlemede)
+Makro: Fed 1-2 artışla durur 67 · Kredi stresi neocloud + ORCL ile sınırlı (HY <%4) 49 (izlemede)
 Sektör: Optik darboğaz 2027 boyunca sürer 75 · Bağlantı çiplerinde kısıt ve fiyatlama gücü 67 · Güç ve soğutma darboğazı sürer 59 (izlemede) · AI hesaplamada kendi nakdiyle büyüyen kazanır 75 · Sunucu: AI siparişleri gelire döner 54 (izlemede) · Platformlar düşüşte dengeleyici 67 (izlemede)
 Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (izlemede · finansman riski) · CIEN 72 (izlemede) · VRT 62 (izlemede) · DELL 51 (izlemede) · SITM 60 · ALAB 61 (izlemede) · NVT 65 · RKLB 50 (izlemede · eşikte (K-002))
 
