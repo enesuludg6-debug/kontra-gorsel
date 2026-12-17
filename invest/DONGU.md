@@ -511,3 +511,4 @@
 - 22:10 (17.12) AUTO (SONDAKIKA): g/v5_BE.jpg (logo) - V5 nabız; zamanlı Buffer 6b2432f8b5fafaab5ff66438. Son 3 duzen: logo, logo, logo.
 - 22:40 (17.12) AUTO (SONDAKIKA): g/v5_ASTS.jpg (logo) - V5 nabız; zamanlı Buffer 6b2432f9b5fafaab5ff66634. Son 3 duzen: logo, logo, logo.
 - 17.12 22:07 V4 V5 nabız: 2 tweet zamanlandı
+- 23:39 (17.12) AUTO (SONDAKIKA): g/v5_NBIS.jpg (logo) - V5 nabız; zamanlı Buffer 6b2447f127adaf6de52af1e4. Son 3 duzen: logo, logo, logo.
