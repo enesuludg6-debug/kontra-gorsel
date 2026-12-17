@@ -1,0 +1,292 @@
+{
+ "tarih": "2026-12-17",
+ "makro": {
+  "sp_hedef_medyan": 8300.0,
+  "sp_getiri_12ay": 0.19,
+  "n_sp": 10,
+  "buyume_abd_medyan": 2.3,
+  "n_buyume": 7,
+  "us10y_medyan": 4.75,
+  "us10y_degisim_bp": -15,
+  "n_10y": 4,
+  "fed_gorusleri": [
+   "cut Ara 2027",
+   "2 artış",
+   "sınırlı artış",
+   "4.50-4.75",
+   "1Y27 zirve sonra gevşeme",
+   "Ocak sonrası durma, 2Y şahin",
+   "artış yolu",
+   "4.50",
+   "4.75-5.00",
+   "4.4"
+  ]
+ },
+ "tema": {
+  "AI": 11,
+  "darboğaz": 2,
+  "hiper ölçekli": 2,
+  "kullanıcı": 3,
+  "kalite": 3,
+  "finansman": 1,
+  "savunma": 2,
+  "şebeke": 1,
+  "sağlık": 4,
+  "seçici": 1,
+  "tahvil": 1,
+  "çeşitlendir": 1
+ },
+ "sektorler": [
+  {
+   "sektor": "Elektrik, enerji, soğutma",
+   "artir": 8,
+   "azalt": 0,
+   "net": 8,
+   "kurumlar": [
+    "Barclays",
+    "Deutsche Bank",
+    "Fidelity",
+    "Goldman Sachs",
+    "J.P. Morgan",
+    "Schwab",
+    "UBS",
+    "Wells Fargo"
+   ],
+   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
+  },
+  {
+   "sektor": "Savunma ve kamu güvenliği",
+   "artir": 8,
+   "azalt": 0,
+   "net": 8,
+   "kurumlar": [
+    "Barclays",
+    "BofA/Merrill",
+    "Deutsche Bank",
+    "Fidelity",
+    "J.P. Morgan",
+    "Schwab",
+    "UBS",
+    "Vanguard"
+   ],
+   "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "Sağlıkta AI",
+   "artir": 6,
+   "azalt": 0,
+   "net": 6,
+   "kurumlar": [
+    "Barclays",
+    "BlackRock",
+    "J.P. Morgan",
+    "PIMCO",
+    "Schwab",
+    "UBS"
+   ],
+   "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "Büyük platformlar",
+   "artir": 6,
+   "azalt": 0,
+   "net": 6,
+   "kurumlar": [
+    "BlackRock",
+    "BofA/Merrill",
+    "Fidelity",
+    "Goldman Sachs",
+    "Morgan Stanley",
+    "UBS"
+   ],
+   "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "AI hesaplama ve özel çip",
+   "artir": 7,
+   "azalt": 2,
+   "net": 5,
+   "kurumlar": [
+    "Barclays",
+    "BofA/Merrill",
+    "Citi",
+    "Deutsche Bank",
+    "Fidelity",
+    "Morgan Stanley",
+    "UBS"
+   ],
+   "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "Yazılım ve siber güvenlik",
+   "artir": 5,
+   "azalt": 0,
+   "net": 5,
+   "kurumlar": [
+    "BlackRock",
+    "BofA/Merrill",
+    "Morgan Stanley",
+    "Stifel",
+    "UBS"
+   ],
+   "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "Optik ağ",
+   "artir": 4,
+   "azalt": 0,
+   "net": 4,
+   "kurumlar": [
+    "Deutsche Bank",
+    "Fidelity",
+    "Goldman Sachs",
+    "Wells Fargo"
+   ],
+   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
+  },
+  {
+   "sektor": "Yarı iletken ekipman ve paketleme",
+   "artir": 1,
+   "azalt": 0,
+   "net": 1,
+   "kurumlar": [
+    "UBS"
+   ],
+   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
+  },
+  {
+   "sektor": "Bağlantı çipleri",
+   "artir": 2,
+   "azalt": 1,
+   "net": 1,
+   "kurumlar": [
+    "Citi",
+    "Wells Fargo"
+   ],
+   "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "Uzay",
+   "artir": 0,
+   "azalt": 0,
+   "net": 0,
+   "kurumlar": [],
+   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
+  },
+  {
+   "sektor": "Sunucu ve üretim hizmeti",
+   "artir": 1,
+   "azalt": 1,
+   "net": 0,
+   "kurumlar": [
+    "Goldman Sachs"
+   ],
+   "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "Bellek ve depolama",
+   "artir": 1,
+   "azalt": 2,
+   "net": -1,
+   "kurumlar": [
+    "Citi"
+   ],
+   "makro_uyum": "uyumsuz: kredi primine duyarlı"
+  },
+  {
+   "sektor": "Neocloud",
+   "artir": 0,
+   "azalt": 4,
+   "net": -4,
+   "kurumlar": [],
+   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
+  }
+ ],
+ "hisseler": [
+  {
+   "hisse": "AXON",
+   "kurum_uyumu": 7.05,
+   "sektor": "Savunma ve kamu güvenliği"
+  },
+  {
+   "hisse": "META",
+   "kurum_uyumu": 6.93,
+   "sektor": "Büyük platformlar"
+  },
+  {
+   "hisse": "AVGO",
+   "kurum_uyumu": 6.78,
+   "sektor": "AI hesaplama ve özel çip"
+  },
+  {
+   "hisse": "AMZN",
+   "kurum_uyumu": 6.58,
+   "sektor": "Büyük platformlar"
+  },
+  {
+   "hisse": "BE",
+   "kurum_uyumu": 6.54,
+   "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "NET",
+   "kurum_uyumu": 6.34,
+   "sektor": "Yazılım ve siber güvenlik"
+  },
+  {
+   "hisse": "CRWD",
+   "kurum_uyumu": 6.32,
+   "sektor": "Yazılım ve siber güvenlik"
+  },
+  {
+   "hisse": "NVT",
+   "kurum_uyumu": 6.3,
+   "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "VRT",
+   "kurum_uyumu": 6.28,
+   "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "COHR",
+   "kurum_uyumu": 6.24,
+   "sektor": "Optik ağ"
+  },
+  {
+   "hisse": "TEM",
+   "kurum_uyumu": 6.17,
+   "sektor": "Sağlıkta AI"
+  },
+  {
+   "hisse": "MELI",
+   "kurum_uyumu": 6.16,
+   "sektor": "Büyük platformlar"
+  },
+  {
+   "hisse": "PLTR",
+   "kurum_uyumu": 5.99,
+   "sektor": "Yazılım ve siber güvenlik"
+  },
+  {
+   "hisse": "FPS",
+   "kurum_uyumu": 5.99,
+   "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "CBRS",
+   "kurum_uyumu": 5.85,
+   "sektor": "AI hesaplama ve özel çip"
+  },
+  {
+   "hisse": "VICR",
+   "kurum_uyumu": 5.7,
+   "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "CIEN",
+   "kurum_uyumu": 5.68,
+   "sektor": "Optik ağ"
+  }
+ ]
+}

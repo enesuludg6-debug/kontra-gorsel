@@ -25,7 +25,7 @@ adaylar = [("gercek", None)] + [(b, os.path.join(S, f"k_{b}.json")) for b in lad
 for b, w in lad.items(): json.dump(w, open(os.path.join(S, f"k_{b}.json"), "w"))
 for ad, yol in adaylar:
     SON[ad] = {m: oku(yol, f) for m, f in MOD}
-print("İLK-2 OLASILIĞI · dört okuma (bizim makro · piyasa uzlaşısı · yön yok · son 1 yıl sürerse)")
+print("İLK-2 OLASILIĞI · dört okuma (kurum senaryoları · kurum S&P medyanı · yön yok · son 1 yıl sürerse)")
 sat = []
 for ad in [x for x, _ in adaylar]:
     v = [SON[ad][m][0] for m, _ in MOD]
@@ -33,7 +33,7 @@ for ad in [x for x, _ in adaylar]:
     mn, ort, fark = min(v), sum(v) / len(v), max(v) - min(v)
     SON[ad]["ozet"] = {"en_kotu": mn, "ortalama": round(ort, 1), "fark": fark, "gorus_bagli": fark >= 15}
     etiket = "Gerçek portföy" if ad == "gercek" else f"Beta {ad}"
-    print(f"  {etiket:15s} bizim %{v[0]:<3d} uzlaşı %{v[1]:<3d} yön yok %{v[2]:<3d} geçmiş %{v[3]:<3d} · en kötü %{mn} · ort %{ort:.0f}{' · GÖRÜŞE BAĞLI' if fark >= 15 else ''}")
+    print(f"  {etiket:15s} senaryo %{v[0]:<3d} uzlaşı %{v[1]:<3d} yön yok %{v[2]:<3d} geçmiş %{v[3]:<3d} · en kötü %{mn} · ort %{ort:.0f}{' · GÖRÜŞE BAĞLI' if fark >= 15 else ''}")
     if ad != "gercek": sat.append((mn, ort, ad))
 if sat:
     eniyi = max(z[0] for z in sat)

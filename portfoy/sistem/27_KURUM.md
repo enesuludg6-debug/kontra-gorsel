@@ -44,3 +44,12 @@
 - **KR23 Birim farkı:** aynı kurumun araştırma ve varlık yönetimi birimleri çelişebilir (ör. J.P. Morgan 7.700 vs JPM AM "still up"); ikisi ayrı kurum gibi sayılır, ama sürü kuralında tek kurum sayılır.
 - **KR24 Zaman ufku:** yıllık hedef 12 ay, sektör notları 6-12 ay, haftalık yorum 1-3 ay ufkunda okunur; bizim yarış ufkumuz (3 ay) için en yakın ufuktaki görüş daha ağır basar.
 - **KR25 Karşı görüş zorunlu:** her gün kurum özetinde en temkinli ve en iyimser kurumun gerekçesi yan yana yazılır; bizim görüşümüz hangisine yakın, neden.
+
+
+## 7. Uzlaşı çerçevesi ana yöntemdir (Enes 17.12 11:23)
+- **UZ1 Hisse puanındaki harman:** 0,45 ağırlıklı harman artık KURUM UZLAŞISI: 0,5 × sektörün uzlaşı puanı (5 + 0,625 × (artır − azalt), 0-10) + 0,5 × hissenin kurum uyumu (`kurum.py`). Bizim makro-sektör harmanı yalnız bilgi sütunu. Formülün geri kalanı aynı: 0,35 rakip güveni + 0,45 kurum uzlaşısı + 0,20 göreceli güç + ortak güç bonusu (70 §16). KR15'teki "8 hafta ölç" şartı Enes'in açık talimatıyla kaldırıldı; ölçüm yine yapılır (karne), ama bileşen bugünden puandadır.
+- **UZ2 Senaryo matrisi kurumlardan:** `veri/senaryo_matrisi.csv` olasılık yayımlayan kurumların (şimdilik UBS ve Fidelity) senaryolarının ortalamasıdır; baz senaryonun S&P, 10y ve petrol varsayımları kurum medyanlarıdır. Yeni bir kurum olasılıklı senaryo yayımlarsa ortalamaya eklenir. 65 D-Ç8'deki günlük 5 puan sınırı bu matris için geçerli değildir: matris kurumlar değiştikçe aynı gün güncellenir.
+- **UZ3 Günlük akış (`uzlasi_kur.py`):** (1) uzlaşı makro: S&P, büyüme, 10y medyanları ve Fed görüşleri, ortak temalar; (2) uzlaşı sektörleri: artır − azalt sırası; her sektörün uzlaşı makrosuyla uyumu sektör duyarlılıklarından kontrol edilir, uyumsuzsa "(makroyla uyumsuz: neden)" yazılır ve sektör listede kalır; (3) uzlaşı hisseleri: net ≥2 sektörlerin içinde kurum uyumu sırası.
+- **UZ4 Mesaj:** makro bölümü "kurumlar ne diyor" ile açılır (medyanlar, kaç kurum, en temkinli ve en iyimser); sektör bölümü uzlaşı sırası ve parantezli uyumsuzluklar; hisse bölümü uzlaşı hisseleri. Bizim kurumlardan farklı düşündüğümüz yer en çok 2 satır, "bizim notumuz" başlığıyla.
+- **UZ5 Uzlaşının zayıf olduğu yer:** bir sektörde artır ve azalt sayısı birbirine yakınsa (fark ≤1 ve toplam ≥3) "kurumlar bölünmüş" etiketi; bu sektörde hisse seçimi yalnız doğrudan hisse kanıtıyla (not/hedef) yapılır.
+- **UZ6 Uzlaşının kalitesi:** her gün kaç kurumun güncel (son 30 gün) görüşüyle çalışıldığı yazılır; 10 kurumdan azsa uzlaşı "zayıf" sayılır ve mesajda belirtilir.

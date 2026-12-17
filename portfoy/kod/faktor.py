@@ -248,6 +248,15 @@ for h, v in RSH.items():
 _ust = [h for h, v in RSH.items() if v and ETK.get(h) == "havuz" and v[1]]
 _hv2 = [h for h, v in RSH.items() if v and ETK.get(h) == "havuz"]
 print(f"\nGÖRECELİ GÜÇ GENEL (B13): havuzun %{100*len(_ust)/max(len(_hv2),1):.0f}'i 40 haftalık ortalamasının üstünde · en güçlü sektörler: " + ", ".join(f"{s_} {MOMP[s_]:.1f}" for s_ in sorted(MOMP, key=lambda z: -MOMP[z])[:4]) + " · en zayıf: " + ", ".join(f"{s_} {MOMP[s_]:.1f}" for s_ in sorted(MOMP, key=lambda z: MOMP[z])[:3]))
+# UZ1 kurum uzlaşısı girdileri (uzlasi_kur.py, kurum.py)
+UZS, UZH, UZN = {}, {}, {}
+try:
+    _c = json.load(open(V("uzlasi_cerceve.json")))
+    for c in _c["sektorler"]:
+        UZS[c["sektor"]] = max(0.0, min(10.0, 5 + 0.625 * c["net"]))
+        if str(c["makro_uyum"]).startswith("uyumsuz"): UZN[c["sektor"]] = "kurumların kendi makrosuyla " + c["makro_uyum"]
+    for r in csv.DictReader(open(V("kurum_secim.csv"))): UZH[r["hisse"]] = float(r["kurum_uyumu"])
+except FileNotFoundError: pass
 SON = []
 for h, x, n, notlar in SAT:
     if not x: SON.append((None, h, x, n, notlar, None, None)); continue
@@ -265,7 +274,10 @@ for h, x, n, notlar in SAT:
         notlar = notlar + [f"tek rakipte: güven {eg:.1f} → 7,0 tavan"]; eg = 7.0
     if d_ and d_[2] >= 2 and (rs <= 3 or kalabalik):  # B20 genişlik avantajı fiyat ya da makro doğrulamıyorsa geri alınır
         eg = EG1.get(h, eg); notlar = notlar + ["genişlik avantajı geri alındı: " + ("KALABALIK İŞLEM (≥3 rakip, harman <5)" if kalabalik else f"fiyat doğrulamıyor (güç {rs:.1f})")]
-    # B10 (Enes 17.12 00:54): güven puanı en önemli gösterge → 0,35 rakip güveni + 0,45 makro-sektör harmanı + 0,20 hisse göreceli gücü
+    # B10 (Enes 17.12 00:54): güven puanı en önemli gösterge → 0,35 rakip güveni + 0,45 harman + 0,20 hisse göreceli gücü
+    # UZ1 (Enes 17.12 11:23: "bizim ne düşündüğümüz önemli değil; kurumların ortak noktası"): harman artık KURUM UZLAŞISI =
+    # 0,5 × sektörün kurum uzlaşı puanı + 0,5 × hissenin kurum uyumu (kurum.py). Bizim makro-sektör harmanı yalnız bilgi sütunu.
+    if UZS and h in UZH: harman = 0.5 * UZS.get(sec, 5.0) + 0.5 * UZH[h]; notlar = notlar + [f"kurum uzlaşısı: sektör {UZS.get(sec, 5.0):.1f}, hisse {UZH[h]:.1f}" + (f" ({UZN[sec]})" if UZN.get(sec) else "")]
     top = 0.45 * harman + 0.35 * eg + 0.20 * rs
     # B11 ortak güç bonusu: güven de göreceli güç de yüksekse ek puan (en çok +1,0); güven yüksek ama güç çok zayıfsa bonus yok ve uyarı
     bon = 0.0 if kalabalik else 0.04 * max(eg - 5, 0) * max(rs - 5, 0)
@@ -289,7 +301,7 @@ for wg in (0.25, 0.35, 0.45):
         for z in sira: _say[z[1]] = _say.get(z[1], 0) + 1
 SAGLAM = {h_: _say.get(h_, 0) / max(_N, 1) for _, h_, _ in _sv}
 SON = [(t_, h_, x_, n_, (no_ + [("SAĞLAM: ağırlıklar oynatılınca ilk 10'da %{:.0f}" if SAGLAM[h_] >= 0.8 else "KIRILGAN: ağırlıklar oynatılınca ilk 10'da yalnız %{:.0f}").format(100 * SAGLAM[h_])] if h_ in SAGLAM and SAGLAM[h_] > 0 else no_), pa_, ek_) for t_, h_, x_, n_, no_, pa_, ek_ in SON]
-print("\nHİSSE PUANI (0-10; B10) = 0,35 rakip güveni + 0,45 makro-sektör harmanı + 0,20 göreceli güç + ortak güç bonusu (B11)")
+print("\nHİSSE PUANI (0-10; B10 + UZ1) = 0,35 rakip güveni + 0,45 KURUM UZLAŞISI (sektör + hisse) + 0,20 göreceli güç + ortak güç bonusu (B11)")
 for top, h, x, n, notlar, parca, ek in sorted(SON, key=lambda z: -(z[0] if z[0] is not None else -9)):
     if top is None: print(f"  {h:11s} [{ETK.get(h,'')}] veri yok/yetersiz ({n} hafta)"); continue
     print(f"  {h:11s} {top:4.1f} (harman {ek[0]:.1f} · rakip güveni {parca[3]:.1f} · göreceli güç {ek[1]:.1f} · bonus {ek[2]:+.2f} · hisse {parca[0]:.1f} · sektör {parca[1]:.1f}) · güven {x['guv']}{' · KISA VERİ' if n < 52 else ''} · 12 ay {x['e']*100:+.1f}% · ayı {x['sen']['ayi']*100:+.0f}% · [{ETK.get(h,'')[:22]}]" + ("\n      ↳ " + "; ".join(notlar) if notlar else ""))

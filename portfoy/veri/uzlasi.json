@@ -1,6 +1,6 @@
 {
- "spy_12ay": 0.17,
+ "spy_12ay": 0.19,
  "tarih": "2026-12-17",
- "kaynak": "Reuters/Bloomberg 2027 sonu S&P 500 hedefleri: aralık 7.700 (JPM) - 9.000 (DB, Yardeni), medyan ~8.500; 16.12 kapanışı 6.974'e göre ~+%22; temettü dahil değil. Muhafazakâr okuma: hedef ufku 12,5 ay ve strateji ekiplerinin iyimserlik payı için ~5 puan indirim → +%17",
+ "kaynak": "kurum_gorus.csv medyanı (10 kurum)",
  "guncelle": "aylık ya da medyan hedef ≥300 puan değişince"
 }
