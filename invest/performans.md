@@ -547,3 +547,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 16.12 | 19:42 | SONDAKIKA | $ANT ve $ARM; 1 yıldır birlikte geliştirdikleri standardı la | logo | 6b22becfa1a061ab95c213a9 |
 | 16.12 | 20:40 | VERI | $VRT 14 Mayıs'tan 14 Aralık'a kadar %55 düştü; ama üçüncü çe | logo | 6b22cc691ef302c1842eebb1 |
 | 16.12 | 21:10 | SONDAKIKA | Anthropic ($ANT); Nvidia ($NVDA) çipi almak için 17 milyar d | logo | 6b22cc691ef302c1842eed8e |
+| 17.12 | 10:10 | VERI | 200 milyar dolarlık yapay zeka çipi depolarda kullanılmayı b | alinti | 6b238a60f2e4ce8c6e68f900 |
