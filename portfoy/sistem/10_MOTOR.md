@@ -34,7 +34,7 @@ Her gün, bu sırayla. Bir adım bitmeden sonrakinin puanı yayımlanmaz (P1).
 4. **Sektörler:** performans puanına göre ilk 5 ve son 3, değişenler ve tek satır neden.
 5. **Günün hisseleri:** ilk 10 (puan, güven), portföy hisselerinin sırası, listeye girenler/çıkanlar ve en zayıf 5. Her biri tek satır "çünkü".
 5-b. **Derinlik kontrolleri** (65): mesajdan önce D-Ç9 önyargı taraması; kırılgan/sağlam etiketleri, aşırı uzama ve çelişki matrisi (D-P1) sonuçları merdiven açıklamalarına yansır; puanı bir günde 0,5'ten fazla oynayan hissenin nedeni yazılır (D-P4).
-6. **Beta merdiveni** (70 §12 K10, §18 B23): 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler. Her basamakta önce özet satırı (hisseler ve ağırlıklar, uyum, ayı kaybı, ilk-2 olasılığı), sonra HER hisse için rolü, avantajları (+) ve dezavantajları (−) (`kurgu.py --cok` çıktısı, veri/kurgu_gunluk_detay.json). Merdiven bölümü satır sınırına sayılmaz.
+6. **Beta merdiveni** (70 §12 K10, §18 B23): 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler. Her basamakta önce özet satırı (hisseler ve ağırlıklar, uyum, ayı kaybı, DÖRT OKUMALI ilk-2 olasılığı `kod/merdiven.py`, 70 §19; sağlam seçim ve hangi yöne bahis olduğu), sonra HER hisse için rolü, avantajları (+) ve dezavantajları (−) (`kurgu.py --cok` çıktısı, veri/kurgu_gunluk_detay.json). Merdiven bölümü satır sınırına sayılmaz.
 7. **Fikrimi ne değiştirir:** en yakın tetikleyici ve tarihi.
 8. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 

@@ -94,6 +94,7 @@ if kom == "durum":
     sys.exit()
 
 # --- bootstrap ---
+TAKMA = {"SKHYNIX": "000660", "MURATA": "MUR1", "TECHNOPROBE": "TPRO", "KAORI": "8996", "LUXNET": "4979"}
 H = arg("--gun", 63); N = arg("--n", 4000); rng = np.random.default_rng(16)
 tar = sorted({dt for d in P.values() for dt in d})[-253:]
 cols = sorted(P); M = np.full((len(tar), len(cols)), np.nan)
@@ -104,13 +105,29 @@ for j in range(len(cols)):  # ileri doldur
     for i in range(1, len(tar)):
         if np.isnan(M[i, j]): M[i, j] = M[i - 1, j]
 R = M[1:] / M[:-1] - 1; R = np.nan_to_num(R)
-if "--drift0" in a or "--beklenti" in a: R = R - R.mean(axis=0)  # geçmiş yılın yönünü (momentum) çıkar
+if "--drift0" in a or "--beklenti" in a or "--uzlasi" in a:  # B29: geçmiş yön bileşik (log) ölçüde çıkarılır; beklenti medyan büyüme olarak eklenir. Aritmetik sıfır yüksek oynaklığı medyanda cezalandırırdı (17.12 düzeltmesi)
+    _L = np.log1p(np.clip(R, -0.99, None)); R = np.expm1(_L - _L.mean(axis=0))  # geçmiş yılın yönünü (momentum) çıkar
 BEK = {}
 if "--beklenti" in a:  # 16.12 22:28'den beri: bizim MAKRO görüşümüz (faktor.py: senaryo matrisi x ölçülmüş duyarlılık); 75 §3-2
+    _sm0 = list(csv.DictReader(open(os.path.join(K, "veri/senaryo_matrisi.csv")))); _biz0 = sum(float(r["olasilik"]) / 100 * float(r["spy_pct"]) / 100 for r in _sm0)
     for r in csv.DictReader(open(os.path.join(K, "veri/makro_uyum_hisse.csv"))):
-        h = r["hisse"]
+        h = TAKMA.get(r["hisse"], r["hisse"])
         if h in cols and r["beklenen_12ay"]: e = float(r["beklenen_12ay"]); BEK[h] = e; R[:, cols.index(h)] += (1 + e) ** (1 / 252) - 1
+    for h in cols:  # B28: beklentisi olmayan rakip hissesi (yabancı, yeni halka arz) piyasa betası 1 sayılır: bizim senaryoların S&P getirisi
+        if h not in BEK: R[:, cols.index(h)] += (1 + _biz0) ** (1 / 252) - 1
     print("Beklenti (12 ay, makro görüşümüzden; faktor.py): " + " · ".join(f"{h} {v*100:+.0f}%" for h, v in sorted(BEK.items(), key=lambda z: -z[1])))
+if "--uzlasi" in a:  # B27 (Enes 17.12 09:43): piyasa uzlaşısı okuması = bizim hisse beklentisi + b_spy × (uzlaşı S&P getirisi − bizim senaryoların ima ettiği S&P getirisi)
+    _uz = json.load(open(os.path.join(K, "veri/uzlasi.json")))["spy_12ay"]
+    _sm = list(csv.DictReader(open(os.path.join(K, "veri/senaryo_matrisi.csv"))))
+    _biz = sum(float(r["olasilik"]) / 100 * float(r["spy_pct"]) / 100 for r in _sm)
+    _var = set()
+    for r in csv.DictReader(open(os.path.join(K, "veri/makro_uyum_hisse.csv"))):
+        h = TAKMA.get(r["hisse"], r["hisse"])
+        if h in cols and r["beklenen_12ay"]:
+            e = float(r["beklenen_12ay"]) + float(r.get("b_spy") or 1.0) * (_uz - _biz); R[:, cols.index(h)] += (1 + max(e, -0.95)) ** (1 / 252) - 1; _var.add(h)
+    for h in cols:
+        if h not in _var: R[:, cols.index(h)] += (1 + _uz) ** (1 / 252) - 1  # B28: beklentisi olmayan hisse piyasa betası 1
+    print(f"Uzlaşı okuması: S&P 12 ay bizim senaryolar {_biz*100:+.1f}% → uzlaşı {_uz*100:+.0f}%")
 idx = rng.integers(0, len(R), size=(N, H)); kum = np.prod(1 + R[idx], axis=1) - 1  # N x hisse
 ci = {t: j for j, t in enumerate(cols)}
 def sim(w): return sum(v * kum[:, ci[t]] for t, v in w.items() if t in ci)

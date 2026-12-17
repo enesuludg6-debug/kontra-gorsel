@@ -1,0 +1,171 @@
+{
+ "gercek": {
+  "bizim": [
+   38,
+   16,
+   3.8
+  ],
+  "uzlasi": [
+   39,
+   17,
+   9.7
+  ],
+  "yonsuz": [
+   39,
+   17,
+   4.0
+  ],
+  "gecmis": [
+   26,
+   7,
+   6.9
+  ],
+  "ozet": {
+   "en_kotu": 26,
+   "ortalama": 35.5,
+   "fark": 13,
+   "gorus_bagli": false
+  }
+ },
+ "1.5": {
+  "bizim": [
+   43,
+   32,
+   2.6
+  ],
+  "uzlasi": [
+   44,
+   33,
+   9.0
+  ],
+  "yonsuz": [
+   41,
+   30,
+   1.6
+  ],
+  "gecmis": [
+   31,
+   21,
+   1.3
+  ],
+  "ozet": {
+   "en_kotu": 31,
+   "ortalama": 39.8,
+   "fark": 13,
+   "gorus_bagli": false
+  }
+ },
+ "2.0": {
+  "bizim": [
+   37,
+   22,
+   3.2
+  ],
+  "uzlasi": [
+   40,
+   24,
+   9.7
+  ],
+  "yonsuz": [
+   35,
+   20,
+   2.4
+  ],
+  "gecmis": [
+   29,
+   16,
+   5.2
+  ],
+  "ozet": {
+   "en_kotu": 29,
+   "ortalama": 35.2,
+   "fark": 11,
+   "gorus_bagli": false
+  }
+ },
+ "2.5": {
+  "bizim": [
+   31,
+   10,
+   3.9
+  ],
+  "uzlasi": [
+   34,
+   12,
+   10.2
+  ],
+  "yonsuz": [
+   29,
+   9,
+   3.4
+  ],
+  "gecmis": [
+   30,
+   10,
+   10.2
+  ],
+  "ozet": {
+   "en_kotu": 29,
+   "ortalama": 31.0,
+   "fark": 5,
+   "gorus_bagli": false
+  }
+ },
+ "3.0": {
+  "bizim": [
+   37,
+   13,
+   3.9
+  ],
+  "uzlasi": [
+   38,
+   14,
+   10.0
+  ],
+  "yonsuz": [
+   36,
+   12,
+   3.7
+  ],
+  "gecmis": [
+   43,
+   12,
+   13.1
+  ],
+  "ozet": {
+   "en_kotu": 36,
+   "ortalama": 38.5,
+   "fark": 7,
+   "gorus_bagli": false
+  }
+ },
+ "3.5": {
+  "bizim": [
+   43,
+   25,
+   3.8
+  ],
+  "uzlasi": [
+   44,
+   26,
+   9.7
+  ],
+  "yonsuz": [
+   43,
+   25,
+   4.0
+  ],
+  "gecmis": [
+   51,
+   26,
+   14.9
+  ],
+  "ozet": {
+   "en_kotu": 43,
+   "ortalama": 45.2,
+   "fark": 8,
+   "gorus_bagli": false
+  }
+ },
+ "sec": "3.5"
+}
