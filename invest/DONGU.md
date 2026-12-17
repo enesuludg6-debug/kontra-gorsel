@@ -507,3 +507,4 @@
 - 17.12 19:07 V4 V5 nabız: 2 tweet zamanlandı
 - 20:40 (17.12) AUTO (SONDAKIKA): g/v5_CIFR.jpg (logo) - V5 nabız; zamanlı Buffer 6b241de0917ccef3f2e58a46. Son 3 duzen: logo, logo, logo.
 - 21:10 (17.12) AUTO (VERI): g/v5_CSCO.jpg (logo) - V5 nabız; zamanlı Buffer 6b241de1e535da71b75770a7. Son 3 duzen: logo, logo, logo.
+- 17.12 20:37 V4 V5 nabız: 2 tweet zamanlandı
