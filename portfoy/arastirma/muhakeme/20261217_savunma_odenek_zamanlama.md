@@ -1,0 +1,11 @@
+# Sektör kartı · Savunma: ödenek gecikmesi 2027 ilk yarı siparişini kaydırır mı? (17.12.2026 · savunma oturum 1)
+- **Soru:** FY27 savunma ödeneği 19.03.2027'ye kadar tam yıl olarak yasalaşır mı? Yasalaşmazsa büyük yüklenicilerin 1Ç27 siparişi (book-to-bill) 1,0'ın altına iner mi?
+- **A · talep bağışık (%30 gecikme zararı):** altı büyük yüklenicide ~925 mr $ birikmiş sipariş (2,3-3,9 yıllık gelir); LMT 292 mr $; LHX füze birimi book-to-bill 11,8x; kurum uzlaşısında sektör net +8 (8 artır, 0 azalt); mühimmat çok yıllık alımı Senato metninde korunmuş (47,2 mr $).
+- **B · zamanlama zararı (%70 gecikme olur ama sınırlı):** CR 19.03.2027'ye dek; savunmada tam yıl ödenek yok, CR yeni başlangıç ve üretim artışını kısıtlar; House NDAA kuralı iki kez düştü; reconciliation (350 mr $) fiilen çöktü; Golden Dome ve drone kalemleri talebin çok altında; KTOS 1Ç'yi en zayıf çeyrek görüyor.
+- **Ayrışma türü:** zaman ufku. Talep konusunda iki taraf da hemfikir; fark, gecikmenin 2027 ilk yarı nakit ve siparişine yansıması.
+- **Temel oran (D-Ç1):** 2010'dan beri savunma ödenekleri çoğunlukla CR ile başladı, büyük yükleniciler bu yıllarda gelir rehberini nadiren düşürdü; gecikme genelde sipariş zamanlamasını kaydırdı, iptal getirmedi. Bu yüzden zararın kalıcı olma olasılığı düşük.
+- **Karşı tez (D-Ç2):** bu kez fark, talebin büyük kısmının (Golden Dome, drone, reconciliation) yeni program olması. CR tam da yeni başlangıçları durdurur; birikmiş sipariş eski programlardan.
+- **Ön-mortem (D-Ç3):** "bağışık" yanlışsa nedeni: 1Ç27 sipariş düşüşü + 2027 rehberlerinde yeni program gelirlerinin sağa kayması (Ocak sonu bilançoları).
+- **Ayırt edici kanıt ve tarih:** 03.01.2027 Kongre sonu (NDAA), Ocak sonu 4Ç bilançoları ve 2027 rehberleri, 19.03.2027 CR bitişi, KTOS 1Ç geliri.
+- **Hüküm:** sektör talebi güçlü, 2027 ilk yarısında zamanlama riski var; savunmanın kurum uzlaşısındaki birinciliği bozulmuyor, ama yeni program (drone, Golden Dome) teması eski programlardan (mühimmat) daha kırılgan. Ölçülen makro uyumu 10,0 ama R² 0,18: hareketin çoğu makro dışı, uyum puanı düşük güvenle okunmalı.
+- **Puana etki:** yok. Sektör görüş puanı ilk oturum; çifte sayım riski (kurum uzlaşısı ile bütçe talebi aynı kök).

@@ -197,6 +197,20 @@
    "oturum_tarih": "2026-12-16",
    "tez_sagligi": "izlemede",
    "sonraki": "2/3: Müşteri A kim, Marvell'in müşterisi (Amazon/AMD), Piper/Canaccord gerekçeleri, Barclays/Citi/MS, tedarik zinciri izi (Amazon/AMD dosyaları), FY2024 10-K risk farkı, 2Ç26 net kâr > faaliyet kârı nedeni, XBRL 2Ç25 alacağını bültenden düzelt ve Beneish'i yeniden hesapla"
+  },
+  "Savunma ve kamu güvenliği": {
+   "tur": "sektor",
+   "oturum": 1,
+   "sonraki": "2/5 arz, rekabet, darboğaz: NDAA 03.01 öncesi oylama; CR savunma maddeleri birincil; DoD sözleşme duyuruları ve DSCA FY26; PAC-3/THAAD/katı yakıt motoru kapasitesi birincil teyit; sabit fiyatlı sözleşme zararları (10-Q); AXON yerel/federal talep; sepet F/K (kapanışlar eksik)",
+   "defter": "arastirma/sektor/savunma_kamu_guvenligi.md",
+   "kaynak_toplam": 28,
+   "x_arama_toplam": 6,
+   "kurum_toplam": 11,
+   "olgun": false,
+   "gorus_guven": 58,
+   "evre": "orta",
+   "oturum_tarih": "2026-12-17",
+   "secim_gerekcesi": "30 §8 S10 (görüş puanı olmayan sektör öne) + kurum uzlaşısında net +8 ile ilk sıra; sabah elektrik çalışıldı"
   }
  },
  "izinli_liste": "11.12.2026, 36 hisse (34'ü kullanılabilir): veri/izinli_hisseler.json",
