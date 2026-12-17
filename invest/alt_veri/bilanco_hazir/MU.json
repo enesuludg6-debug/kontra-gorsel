@@ -1,0 +1,12 @@
+{
+ "gel": "62,04 milyar $",
+ "eps": "38,28 $",
+ "reh": "<?>",
+ "kalem": "DRAM geliri (tahmin 45,3 milyar $, S&P Global MI), brüt marj",
+ "im": "±%9,8 (73,93 $)",
+ "sira": 1,
+ "kaynak": "Earnings Whispers 11.12, UW upcoming_earnings, S&P Global MI; şirket rehberi (1.çeyrek) gelir 61,5 ±1,5 mr$, EPS 38,15 ±1,00 (Reuters 1.10); fısıltı EPS 39,86; MU 16.12 kapanış 801,79",
+ "ticker": "MU",
+ "sonuc_sablon": "$MU 1. ÇEYREK BİLANÇOSU\n• Gelir <X> vs Bkl. 62,04 milyar $\n• Hisse başı kâr <X> vs Bkl. 38,28 $\n• DRAM geliri <X> vs Bkl. 45,3 milyar $\n• Brüt marj <X>\n\n2. Çeyrek Rehberi\n• Gelir <X> vs Bkl. <?>\n• Hisse başı kâr <X> vs Bkl. <?>\n\n<1-2 kısa cümle>",
+ "gorus_sablon": "Bence <bilançoyu beğendim/beğenmedim> çünkü <rehber vs fısıltı, DRAM geliri, brüt marj>; <izleyeceğim kalem/seviye>. Hisse seans sonrası %<..>, opsiyonlar ±%9,8 fiyatlamıştı."
+}
