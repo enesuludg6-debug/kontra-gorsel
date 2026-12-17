@@ -561,3 +561,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 17.12 | 16:40 | SONDAKIKA | Moderna ($MRNA) ve Merck ($MRK) kişiye özel kanser aşısını K | logo | 6b23dea3299c912464e4a5d2 |
 | 17.12 | 17:40 | SONDAKIKA | Micron ($MU); Wolfspeed ($WOLF) ile 600 milyon dolarlık stra | alinti | 6b23f3a9df6b24cbe647a8b2 |
 | 17.12 | 18:10 | SONDAKIKA | $NBIS eylülde GPU'lar için canlı anlık fiyat uygulamasını du | logo | 6b23f3a9d61e4070028e29b1 |
+| 17.12 | 19:10 | SONDAKIKA | Nvidia ($NVDA) bugün yaklaşık %9 yükselip piyasa değerine ya | logo | 6b2408afb3471151f16b19e3 |
