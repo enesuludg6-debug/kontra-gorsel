@@ -36,6 +36,7 @@ Her bilgi tek bir yerde tutulur; diğer yerler oradan okur ya da programla üret
 - Tahminler: `09`
 - Durum ekranı `PANO.md` her gün `kod/pano.py` ile üretilir.
 
+- Kurum takibi (makro, sektör, hisse görüşleri ve tahmini seçimleri): `sistem/27_KURUM.md`, veri `veri/kurum_*.csv`, kod `kod/kurum.py`.
 - Derinlik, araştırma ve muhakeme kuralları: `sistem/65_DERINLIK.md` (her bileşen için; her oturum yalnız ilgili bölümü okur).
 
 Elle yazılan özet (`DURUM.md`) yalnız yorum ve büyük resim hükmü taşır; rakam taşımaz, rakamları PANO'dan alır.

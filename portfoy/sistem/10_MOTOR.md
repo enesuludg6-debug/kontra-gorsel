@@ -35,6 +35,7 @@ Her gün, bu sırayla. Bir adım bitmeden sonrakinin puanı yayımlanmaz (P1).
 5. **Günün hisseleri:** ilk 10 (puan, güven), portföy hisselerinin sırası, listeye girenler/çıkanlar ve en zayıf 5. Her biri tek satır "çünkü".
 5-b. **Derinlik kontrolleri** (65): mesajdan önce D-Ç9 önyargı taraması; kırılgan/sağlam etiketleri, aşırı uzama ve çelişki matrisi (D-P1) sonuçları merdiven açıklamalarına yansır; puanı bir günde 0,5'ten fazla oynayan hissenin nedeni yazılır (D-P4).
 6. **Beta merdiveni** (70 §12 K10, §18 B23): 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler. Her basamakta önce özet satırı (hisseler ve ağırlıklar, uyum, ayı kaybı, DÖRT OKUMALI ilk-2 olasılığı `kod/merdiven.py`, 70 §19; sağlam seçim ve hangi yöne bahis olduğu), sonra HER hisse için rolü, avantajları (+) ve dezavantajları (−) (`kurgu.py --cok` çıktısı, veri/kurgu_gunluk_detay.json). Merdiven bölümü satır sınırına sayılmaz.
+6-b. **Kurumlar** (27): bugün değişen kurum görüşleri (yalnız değişen), tutarsızlık bulunan kurum, ayrışan hisse hareketleri, kurum uyumu ilk 5 ve dört grup (KR16), en temkinli ve en iyimser kurumun gerekçesi yan yana (KR25). En çok 8 satır.
 7. **Fikrimi ne değiştirir:** en yakın tetikleyici ve tarihi.
 8. Sonu: "Bu bir analiz, yatırım tavsiyesi değildir."
 
@@ -60,6 +61,7 @@ Her gün, bu sırayla. Bir adım bitmeden sonrakinin puanı yayımlanmaz (P1).
 |---|---|---|
 | **Makro** | Her gün, sıkı (Enes 14.12) | 20 |
 | **Araştırma işleri** (Enes 16.12 22:28) | Her gün: sabah 1 sektör oturumu; sektör hattında (15:12, §9) 1 sektör oturumu + makro uyum (`faktor.py`). Hisse oturumu YOK | 30 |
+| **Kurum takibi** (Enes 17.12 10:47) | Her gün: `kurum.py --sira` 5 kurum + ara hedef/not değişikliği taraması + havuz ve rakip hisselerindeki kurum hareketleri (KR10); ayın ilk iş günü belge güncellemesi | 27 |
 | **Haber ve yeni bulgular** (Enes 17.12) | Her gün: makro, 13 sektör, havuz ve rakip şirketleri (yalnız sektör sinyali) | 25 |
 | **Bilanço hazırlığı** | Havuz bilançosundan 10 iş günü önce, 2 iş günü öncesine kadar | 50 §1 |
 | **Bilanço günü / sonrası** | Havuz hissesinin açıklamasından sonraki ilk iki oturum | 50 §3 |
@@ -91,6 +93,7 @@ Günlük kapasite (Enes 16.12 22:28): makro (sıkı) + 2 sektör oturumu (sabah 
 1. Adım 0 (§1).
 2. Makro modülü (20). Her gün en az 1 makro muhakeme kartı.
 3. Haber ve yeni bulgular (25): en az 8 haber kartı; rejim değişikliği sınıfı mesajın başına.
+3-b. Kurum takibi (27): makro ajanına `kurum.py --sira` çıktısındaki 5 kurum ve ara değişiklik taraması verilir (KR4-KR5); ajan `veri/kurum_gorus.csv`, `kurum_hisse.csv`, `kurum_degisim.csv`'yi günceller. Ana oturum her kontrol edilen kurum için makro↔sektör tutarlılığını (KR8) ve her kurum hisse hareketinin kurumun görüşüne uyup uymadığını (KR10) yazar, sonra `python3 portfoy/kod/kurum.py`.
 4. Takvim modülleri: bilanço, rakip, veri, haftalık, derin, çeyreklik (50, 80).
 5. Araştırma işleri (§3; 30, 40). Her çalışılan konu için en önemli 1-3 çelişki muhakeme kartından geçer (60).
 6. Sentez (60 §5): kanıt defteri, çifte sayım, belirleyici değişken, tez olasılıkları (`veri/tezler.csv`).
