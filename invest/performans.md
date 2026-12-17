@@ -553,3 +553,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 17.12 | 12:09 | VERI | $ORCL gelir ve EPS beklentisini geçti; rehberi yukarı aldı a | logo | 6b239f2e92ff9b69bfb1ea30 |
 | 17.12 | 12:48 | SONDAKIKA | Elon Musk; $SPCX'ın Broadcom ($AVGO) ile kendi yapay zekâ çi | logo | 6b23af3f087dd1880710b56a |
 | 17.12 | 13:09 | VERI | Dell ($DELL) 11 Aralık'ta %8;85 düşüp 300;80 dolara indi; Br | logo | 6b23b44c048c522fefc3f1ad |
+| 17.12 | 13:39 | SONDAKIKA | $SNDK gibi NAND üreten $SKHY'ın Başkanı Kwak Noh-jung; belle | alinti | 6b23b44d048c522fefc3f1ae |
