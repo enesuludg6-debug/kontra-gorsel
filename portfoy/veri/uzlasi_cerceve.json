@@ -38,23 +38,6 @@
  },
  "sektorler": [
   {
-   "sektor": "Elektrik, enerji, soğutma",
-   "artir": 8,
-   "azalt": 0,
-   "net": 8,
-   "kurumlar": [
-    "Barclays",
-    "Deutsche Bank",
-    "Fidelity",
-    "Goldman Sachs",
-    "J.P. Morgan",
-    "Schwab",
-    "UBS",
-    "Wells Fargo"
-   ],
-   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
-  },
-  {
    "sektor": "Savunma ve kamu güvenliği",
    "artir": 8,
    "azalt": 0,
@@ -70,6 +53,23 @@
     "Vanguard"
    ],
    "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "Elektrik, enerji, soğutma",
+   "artir": 8,
+   "azalt": 0,
+   "net": 8,
+   "kurumlar": [
+    "Barclays",
+    "Deutsche Bank",
+    "Fidelity",
+    "Goldman Sachs",
+    "J.P. Morgan",
+    "Schwab",
+    "UBS",
+    "Wells Fargo"
+   ],
+   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
   },
   {
    "sektor": "Sağlıkta AI",
@@ -102,6 +102,20 @@
    "makro_uyum": "uyumlu"
   },
   {
+   "sektor": "Yazılım ve siber güvenlik",
+   "artir": 5,
+   "azalt": 0,
+   "net": 5,
+   "kurumlar": [
+    "BlackRock",
+    "BofA/Merrill",
+    "Morgan Stanley",
+    "Stifel",
+    "UBS"
+   ],
+   "makro_uyum": "uyumlu"
+  },
+  {
    "sektor": "AI hesaplama ve özel çip",
    "artir": 7,
    "azalt": 2,
@@ -113,20 +127,6 @@
     "Deutsche Bank",
     "Fidelity",
     "Morgan Stanley",
-    "UBS"
-   ],
-   "makro_uyum": "uyumlu"
-  },
-  {
-   "sektor": "Yazılım ve siber güvenlik",
-   "artir": 5,
-   "azalt": 0,
-   "net": 5,
-   "kurumlar": [
-    "BlackRock",
-    "BofA/Merrill",
-    "Morgan Stanley",
-    "Stifel",
     "UBS"
    ],
    "makro_uyum": "uyumlu"
@@ -145,16 +145,6 @@
    "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
   },
   {
-   "sektor": "Yarı iletken ekipman ve paketleme",
-   "artir": 1,
-   "azalt": 0,
-   "net": 1,
-   "kurumlar": [
-    "UBS"
-   ],
-   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
-  },
-  {
    "sektor": "Bağlantı çipleri",
    "artir": 2,
    "azalt": 1,
@@ -164,6 +154,16 @@
     "Wells Fargo"
    ],
    "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "Yarı iletken ekipman ve paketleme",
+   "artir": 1,
+   "azalt": 0,
+   "net": 1,
+   "kurumlar": [
+    "UBS"
+   ],
+   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
   },
   {
    "sektor": "Uzay",
@@ -204,54 +204,64 @@
  ],
  "hisseler": [
   {
+   "hisse": "META",
+   "kurum_uyumu": 7.11,
+   "sektor": "Büyük platformlar"
+  },
+  {
    "hisse": "AXON",
-   "kurum_uyumu": 7.05,
+   "kurum_uyumu": 6.87,
    "sektor": "Savunma ve kamu güvenliği"
   },
   {
-   "hisse": "META",
-   "kurum_uyumu": 6.93,
-   "sektor": "Büyük platformlar"
-  },
-  {
-   "hisse": "AVGO",
-   "kurum_uyumu": 6.78,
-   "sektor": "AI hesaplama ve özel çip"
-  },
-  {
    "hisse": "AMZN",
-   "kurum_uyumu": 6.58,
+   "kurum_uyumu": 6.84,
    "sektor": "Büyük platformlar"
-  },
-  {
-   "hisse": "BE",
-   "kurum_uyumu": 6.54,
-   "sektor": "Elektrik, enerji, soğutma"
-  },
-  {
-   "hisse": "NET",
-   "kurum_uyumu": 6.34,
-   "sektor": "Yazılım ve siber güvenlik"
-  },
-  {
-   "hisse": "CRWD",
-   "kurum_uyumu": 6.32,
-   "sektor": "Yazılım ve siber güvenlik"
   },
   {
    "hisse": "NVT",
-   "kurum_uyumu": 6.3,
+   "kurum_uyumu": 6.55,
    "sektor": "Elektrik, enerji, soğutma"
   },
   {
-   "hisse": "VRT",
-   "kurum_uyumu": 6.28,
+   "hisse": "BE",
+   "kurum_uyumu": 6.55,
    "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "AVGO",
+   "kurum_uyumu": 6.55,
+   "sektor": "AI hesaplama ve özel çip"
   },
   {
    "hisse": "COHR",
-   "kurum_uyumu": 6.24,
+   "kurum_uyumu": 6.45,
    "sektor": "Optik ağ"
+  },
+  {
+   "hisse": "FPS",
+   "kurum_uyumu": 6.4,
+   "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "CRWD",
+   "kurum_uyumu": 6.38,
+   "sektor": "Yazılım ve siber güvenlik"
+  },
+  {
+   "hisse": "VRT",
+   "kurum_uyumu": 6.32,
+   "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "PLTR",
+   "kurum_uyumu": 6.24,
+   "sektor": "Yazılım ve siber güvenlik"
+  },
+  {
+   "hisse": "NET",
+   "kurum_uyumu": 6.2,
+   "sektor": "Yazılım ve siber güvenlik"
   },
   {
    "hisse": "TEM",
@@ -260,22 +270,12 @@
   },
   {
    "hisse": "MELI",
-   "kurum_uyumu": 6.16,
+   "kurum_uyumu": 5.89,
    "sektor": "Büyük platformlar"
   },
   {
-   "hisse": "PLTR",
-   "kurum_uyumu": 5.99,
-   "sektor": "Yazılım ve siber güvenlik"
-  },
-  {
-   "hisse": "FPS",
-   "kurum_uyumu": 5.99,
-   "sektor": "Elektrik, enerji, soğutma"
-  },
-  {
    "hisse": "CBRS",
-   "kurum_uyumu": 5.85,
+   "kurum_uyumu": 5.71,
    "sektor": "AI hesaplama ve özel çip"
   },
   {
@@ -285,7 +285,7 @@
   },
   {
    "hisse": "CIEN",
-   "kurum_uyumu": 5.68,
+   "kurum_uyumu": 5.63,
    "sektor": "Optik ağ"
   }
  ]

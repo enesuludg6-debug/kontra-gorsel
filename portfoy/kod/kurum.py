@@ -19,8 +19,26 @@ def f(x, d=0.0):
 def yuzde(d):  # havuz içi yüzdelik 0-10
     v = sorted(d.values()); return {k: 10 * sum(1 for z in v if z <= x) / len(v) for k, x in d.items()}
 sinir = (date.today() - timedelta(days=90)).isoformat()
+_C = list(csv.reader(open(V("closes.csv")))); FIY = {t: float(_C[-1][i]) for i, t in enumerate(_C[0]) if i and i < len(_C[-1]) and _C[-1][i]}
 KH = [r for r in csv.DictReader(open(V("kurum_hisse.csv"))) if r["tarih"] >= sinir and r["tur"] != "cikarim"]
 cikti, OZ = [], {h: {"ilk5": [], "kac": [], "puan": []} for h in H}
+# KR10: her kurum hareketinin kurumun kendi sektör ve makro görüşüne uyumu (boş alanlar doldurulur)
+GK = {}
+for g in G: GK.setdefault(g["kurum"], []).append(g)
+_tum = list(csv.DictReader(open(V("kurum_hisse.csv")))); _deg = 0
+for r in _tum:
+    if r["makro_uyum"] and r["sektor_uyum"]: continue
+    gs = GK.get(r["kurum"], []); sek = H.get(r["hisse"], {}).get("sektor", "")
+    art = any(sek in g["sektor_artir"] for g in gs); az = any(sek in g["sektor_azalt"] for g in gs)
+    y = r["yon"]
+    r["sektor_uyum"] = ("evet" if (art and y == "+") or (az and y == "-") else "hayir" if (art and y == "-" and "sell" in r["not_sonra"].lower()) or (az and y == "+") else "kismen" if (art or az) else "kurum sektöre görüş vermedi")
+    sp = [f(g["sp_hedef"]) for g in gs if f(g["sp_hedef"])]; iyim = (sum(sp) / len(sp) / SPOT - 1 > UZ) if sp else None
+    r["makro_uyum"] = ("veri yok" if iyim is None else "evet" if (iyim and y == "+") or ((not iyim) and y == "-") else "kismen" if y == "0" else "hayir")
+    _deg += 1
+if _deg:
+    with open(V("kurum_hisse.csv"), "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(_tum[0]), lineterminator="\n"); w.writeheader(); w.writerows(_tum)
+    print(f"KR10: {_deg} hareketin uyumu işaretlendi")
 # KR11-1 tema kanıtı: kurumun tema sözcükleri → havuz hisseleri (+1,5) ya da kaçınılanlar (−1,5); harita 27_KURUM §4, Enes onayıyla genişler
 TEMA = {"hiper ölçekli": ["META", "AMZN"], "darboğaz": ["COHR", "VRT", "NVT", "SITM", "CIEN"], "kullanıcı": ["PLTR", "NET", "CRWD", "TEM", "META"],
         "şebeke": ["VRT", "NVT", "BE"], "siber": ["CRWD", "NET"], "savunma": ["AXON"], "sağlık": ["TEM"], "altyapı": ["VRT", "NVT", "COHR"],
@@ -39,11 +57,15 @@ for g in G:
         metin = (g["tema"] + " " + g["senaryo_notu"]).lower()
         sk += sum(1.5 for k, v in TEMA.items() if k in metin and h in v) - sum(1.5 for k, v in KACIN.items() if (k in metin or k in g["sektor_azalt"].lower()) and h in v)
         sk = max(0.0, min(10.0, sk))
-        hk = [r for r in KH if r["kurum"] == g["kurum"] and r["hisse"] == h]
+        hk = sorted([r for r in KH if r["kurum"] == g["kurum"] and r["hisse"] == h], key=lambda r: r["tarih"])
         if hk:
+            # KR11-3 hisse kanıtı: son not seviyesi (+1/0/−1) + son hedefin bugünkü fiyata göre getirisi + 90 günlük değişim yönü (KR18: değişim önemli)
+            son = hk[-1]; nt = (son["not_sonra"] or "").lower()
+            sev = 1 if any(k in nt for k in ("buy", "overweight", "outperform", "positive")) else -1 if any(k in nt for k in ("sell", "underweight", "underperform", "reduce")) else 0
+            hed = next((f(r["hedef_sonra"]) for r in reversed(hk) if f(r["hedef_sonra"])), None)
+            yuk = (hed / FIY[h] - 1) if hed and FIY.get(h) else 0.0
             y = sum(1 if r["yon"] == "+" else -1 if r["yon"] == "-" else 0 for r in hk)
-            yuk = [f(r["hedef_sonra"]) / f(r["fiyat_o_gun"]) - 1 for r in hk if f(r["hedef_sonra"]) and f(r["fiyat_o_gun"])]
-            hs = max(0.0, min(10.0, 5 + 1.5 * y + (10 * sum(yuk) / len(yuk) if yuk else 0)))
+            hs = max(0.0, min(10.0, 5 + 1.5 * sev + 6 * max(min(yuk, 0.6), -0.4) + 0.75 * max(min(y, 2), -2)))
             p = 0.35 * hs + 0.45 * sk + 0.20 * MK[h]
         else: p = 0.70 * sk + 0.30 * MK[h]
         if not g.get("tutarlilik", "tutarlı").startswith("tutarlı"): p = 5 + 0.5 * (p - 5)  # KR9

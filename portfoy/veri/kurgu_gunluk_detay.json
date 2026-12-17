@@ -1,7 +1,7 @@
 {
  "1.5": {
   "META": {
-   "agirlik": 34.0,
+   "agirlik": 34.5,
    "rol": [
     "çekirdek"
    ],
@@ -17,7 +17,7 @@
    "dezavantaj": []
   },
   "PLTR": {
-   "agirlik": 19.0,
+   "agirlik": 19.5,
    "rol": [
     "çekirdek"
    ],
@@ -49,7 +49,7 @@
    ]
   },
   "AVGO": {
-   "agirlik": 13.0,
+   "agirlik": 12.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -77,7 +77,7 @@
    ]
   },
   "MELI": {
-   "agirlik": 4.5,
+   "agirlik": 4.0,
    "rol": [
     "ana pozisyon"
    ],
@@ -126,7 +126,7 @@
  },
  "2.0": {
   "META": {
-   "agirlik": 26.0,
+   "agirlik": 27.0,
    "rol": [
     "çekirdek"
    ],
@@ -157,23 +157,8 @@
     "yalnız 1 rakipte (B), güven 7'de tavanlı"
    ]
   },
-  "AVGO": {
-   "agirlik": 14.5,
-   "rol": [
-    "ana pozisyon"
-   ],
-   "avantaj": [
-    "2 rakipte (C/D)",
-    "güven yüksek 7.2",
-    "göreceli güç yüksek 7.5",
-    "güven ve güç birlikte yüksek (bonus)",
-    "en iyi sektörlerden (AI hesaplama ve özel çip, 2.)",
-    "sıralaması sağlam (ağırlıklar değişse de üstte)"
-   ],
-   "dezavantaj": []
-  },
   "AXON": {
-   "agirlik": 14.0,
+   "agirlik": 13.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -187,6 +172,21 @@
    "dezavantaj": [
     "ölçüm güveni düşük (makro ilişkisi zayıf ölçülmüş)"
    ]
+  },
+  "AVGO": {
+   "agirlik": 13.5,
+   "rol": [
+    "ana pozisyon"
+   ],
+   "avantaj": [
+    "2 rakipte (C/D)",
+    "güven yüksek 7.2",
+    "göreceli güç yüksek 7.5",
+    "güven ve güç birlikte yüksek (bonus)",
+    "en iyi sektörlerden (AI hesaplama ve özel çip, 2.)",
+    "sıralaması sağlam (ağırlıklar değişse de üstte)"
+   ],
+   "dezavantaj": []
   },
   "BE": {
    "agirlik": 10.0,
@@ -204,6 +204,24 @@
     "ayıda sert düşer -67%"
    ]
   },
+  "MU": {
+   "agirlik": 4.0,
+   "rol": [
+    "ana pozisyon",
+    "betayı yukarı taşıyor"
+   ],
+   "avantaj": [
+    "2 rakipte (A/C)",
+    "güven yüksek 9.3",
+    "güven ve güç birlikte yüksek (bonus)",
+    "sıralaması sağlam (ağırlıklar değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "makroya uymuyor 1.6",
+    "sektörü zayıf (Bellek ve depolama, 12./13)",
+    "ayıda sert düşer -58%"
+   ]
+  },
   "AMZN": {
    "agirlik": 4.0,
    "rol": [
@@ -215,24 +233,6 @@
    ],
    "dezavantaj": [
     "finansman/nakit yakımı riski"
-   ]
-  },
-  "MU": {
-   "agirlik": 3.5,
-   "rol": [
-    "tamamlayıcı",
-    "betayı yukarı taşıyor"
-   ],
-   "avantaj": [
-    "2 rakipte (A/C)",
-    "güven yüksek 9.3",
-    "güven ve güç birlikte yüksek (bonus)"
-   ],
-   "dezavantaj": [
-    "makroya uymuyor 1.6",
-    "sektörü zayıf (Bellek ve depolama, 12./13)",
-    "ayıda sert düşer -58%",
-    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
   "VRT": {
@@ -316,7 +316,7 @@
    ]
   },
   "PLTR": {
-   "agirlik": 15.5,
+   "agirlik": 16.0,
    "rol": [
     "çekirdek"
    ],
@@ -332,7 +332,7 @@
    ]
   },
   "AVGO": {
-   "agirlik": 12.0,
+   "agirlik": 11.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -347,7 +347,7 @@
    "dezavantaj": []
   },
   "AXON": {
-   "agirlik": 10.0,
+   "agirlik": 9.5,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
@@ -364,7 +364,7 @@
    ]
   },
   "MU": {
-   "agirlik": 8.5,
+   "agirlik": 9.0,
    "rol": [
     "ana pozisyon",
     "betayı yukarı taşıyor"
@@ -372,13 +372,13 @@
    "avantaj": [
     "2 rakipte (A/C)",
     "güven yüksek 9.3",
-    "güven ve güç birlikte yüksek (bonus)"
+    "güven ve güç birlikte yüksek (bonus)",
+    "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": [
     "makroya uymuyor 1.6",
     "sektörü zayıf (Bellek ve depolama, 12./13)",
-    "ayıda sert düşer -58%",
-    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
+    "ayıda sert düşer -58%"
    ]
   },
   "COHR": {
@@ -426,7 +426,7 @@
  },
  "3.0": {
   "BE": {
-   "agirlik": 25.5,
+   "agirlik": 26.0,
    "rol": [
     "çekirdek",
     "betayı yukarı taşıyor"
@@ -442,24 +442,24 @@
    ]
   },
   "MU": {
-   "agirlik": 12.5,
+   "agirlik": 13.5,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "2 rakipte (A/C)",
     "güven yüksek 9.3",
-    "güven ve güç birlikte yüksek (bonus)"
+    "güven ve güç birlikte yüksek (bonus)",
+    "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": [
     "makroya uymuyor 1.6",
     "sektörü zayıf (Bellek ve depolama, 12./13)",
-    "ayıda sert düşer -58%",
-    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
+    "ayıda sert düşer -58%"
    ]
   },
   "COHR": {
-   "agirlik": 11.0,
+   "agirlik": 12.0,
    "rol": [
     "ana pozisyon"
    ],
@@ -473,7 +473,7 @@
    ]
   },
   "PLTR": {
-   "agirlik": 10.0,
+   "agirlik": 10.5,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
@@ -521,8 +521,20 @@
     "sıralaması kırılgan (ağırlık varsayımına bağlı)"
    ]
   },
+  "VRT": {
+   "agirlik": 6.5,
+   "rol": [
+    "ana pozisyon"
+   ],
+   "avantaj": [],
+   "dezavantaj": [
+    "göreceli güç zayıf 2.8",
+    "makroya uymuyor 3.8",
+    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
+   ]
+  },
   "AVGO": {
-   "agirlik": 7.0,
+   "agirlik": 6.5,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
@@ -536,18 +548,6 @@
     "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": []
-  },
-  "VRT": {
-   "agirlik": 6.0,
-   "rol": [
-    "ana pozisyon"
-   ],
-   "avantaj": [],
-   "dezavantaj": [
-    "göreceli güç zayıf 2.8",
-    "makroya uymuyor 3.8",
-    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
-   ]
   },
   "AXON": {
    "agirlik": 4.0,
@@ -564,19 +564,6 @@
    ],
    "dezavantaj": [
     "ölçüm güveni düşük (makro ilişkisi zayıf ölçülmüş)"
-   ]
-  },
-  "VICR": {
-   "agirlik": 3.0,
-   "rol": [
-    "tamamlayıcı"
-   ],
-   "avantaj": [],
-   "dezavantaj": [
-    "güven düşük 2.8",
-    "göreceli güç zayıf 0.1",
-    "makroya uymuyor 2.3",
-    "ayıda sert düşer -59%"
    ]
   },
   "CBRS": {
@@ -596,7 +583,7 @@
  },
  "3.5": {
   "BE": {
-   "agirlik": 32.5,
+   "agirlik": 32.0,
    "rol": [
     "çekirdek"
    ],
@@ -611,20 +598,20 @@
    ]
   },
   "MU": {
-   "agirlik": 14.5,
+   "agirlik": 15.0,
    "rol": [
-    "ana pozisyon"
+    "çekirdek"
    ],
    "avantaj": [
     "2 rakipte (A/C)",
     "güven yüksek 9.3",
-    "güven ve güç birlikte yüksek (bonus)"
+    "güven ve güç birlikte yüksek (bonus)",
+    "sıralaması sağlam (ağırlıklar değişse de üstte)"
    ],
    "dezavantaj": [
     "makroya uymuyor 1.6",
     "sektörü zayıf (Bellek ve depolama, 12./13)",
-    "ayıda sert düşer -58%",
-    "sıralaması kırılgan (ağırlık varsayımına bağlı)"
+    "ayıda sert düşer -58%"
    ]
   },
   "COHR": {
