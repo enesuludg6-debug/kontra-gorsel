@@ -92,3 +92,16 @@ Her gösterge için yıllık değişim, 3 aylık eğilim ve rehberle uyum yazıl
 - **Görevler:** "Portföy: motor" (yeni oturumlu sabit görev, 07:43), takvimdeki olay görevleri ve tekrarlayan "Portföy: telafi nöbetçisi" (10 §8; tekrarlayan olduğu için devir.py taşımaz, yeni hesapta elle kurulur). Ayrıntı `gorevler.md`.
 
 Eksikler Enes'e tek mesajda sorulur; giderilene kadar günlük mesajda hatırlatılır.
+
+
+## 3-c. X taraması verimi (Enes 17.12 10:50: "X taramasını daha verimli hale getirmemiz gerek")
+Ölçüm (14-17.12): portföy tarafı günde 6.600-25.000 kredi; kredi dönen tweet başına ~15 ve bir aramada 15-20 tweet dönüyor ama 8'i okunuyor; yanıt çağrıları bir günde 2.000 krediye çıktı; etiketsiz aramalar ("ara") ölçülemiyordu; tweet tarafının sabah taraması (148 tweet, ~2.250 kredi) portföyde kullanılmadan aynı konular yeniden aranıyordu.
+- **X1 Önce önbellek:** `xara.py` aramadan önce tweet tarafının taramasına (`invest/x_api/tarama_son.json`) ve kendi önbelleğimize (`veri/x_onbellek.jsonl`) bakar; pencere içinde ≥5 eşleşme varsa API'ye gitmez. Önbellekten gelen arama asgari sayıya girer (kaynak aynı kalite: aynı tweetler, aynı tam metin). Aynı gün aynı sorgu ikinci kez API'ye gitmez.
+- **X2 Uyarlamalı eşik:** min_faves 'auto': önce 80 (az ve güçlü sonuç = az kredi), <4 sonuçta bir kez 25. Elle min_faves yalnız dar konu için.
+- **X3 Pencere:** makro/haber etiketi 24 saat (pazartesi 72), sektör 72 saat. Gereksiz uzun pencere = gereksiz dönen tweet.
+- **X4 Kaliteli hesap grupları:** `veri/x_hesaplar.json` (analist, yarı iletken, piyasa, türev). `--hesap <grup> "<konu>"` bir aramada grubun tamamını tarar; 6 zorunlu aramadan en az biri hesap grubuyla yapılır (yüksek sinyal, az gürültü).
+- **X5 Tam metin ve yanıt:** `--tweet` önbellekte tam metni olanlar için kredi harcamaz; `--yanit` en çok 10 yanıt yazdırır ve yalnız tartışmalı/çelişkili paylaşımda çağrılır (günde en çok 3).
+- **X6 Etiket zorunlu:** her arama etiketle (mak, haber, sek_<sektör>, kurum, olay); etiketsiz arama ölçülemez.
+- **X7 Verim karnesi:** deftere kaynak olarak giren tweetler `--kullan <id,id>` ile işaretlenir; `--rapor` günlük kredi, API/önbellek oranı, dönen/kullanılan tweet sayısını verir. Haftalık modülde (80 §2) kullanım oranı <%15 olan sorgu kalıpları ve hesaplar listeden çıkarılır, verimliler sabitlenir.
+- **X8 Bütçe kesici:** sabah motoru ~12.000, sektör hattı ~7.000 kredi; %80'de uyarı, bütçe dolunca API yalnız `--taze` ve deftere yazılan gerekçeyle. Asgari arama sayıları önbellek ve hesap grupları sayesinde bütçe içinde kalır; kalmıyorsa düşük puanlı iş ertesi güne (10 §5).
+- **X9 Kesilen çıktı:** kredi ve önbellek kaydı çıktıdan ÖNCE yazılır (`| head` ile kesilen çıktıda harcama kaybolmaz).
