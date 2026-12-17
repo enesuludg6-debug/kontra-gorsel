@@ -556,3 +556,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 17.12 | 13:39 | SONDAKIKA | $SNDK gibi NAND üreten $SKHY'ın Başkanı Kwak Noh-jung; belle | alinti | 6b23b44d048c522fefc3f1ae |
 | 17.12 | 14:40 | SONDAKIKA | Piyasa öncesinde $LRCX %5;0; $SNDK %5;0 ve $AMAT %4;2 yüksel | logo | 6b23c995d0d4789600f85fb2 |
 | 17.12 | 15:10 | SONDAKIKA | Nvidia ($NVDA); Ticaret Bakanı Lutnick'in bugün Senato Banka | logo | 6b23c995a74c78c07884ebc1 |
+| 17.12 | 14:46 | SONDAKIKA | Amazon ($AMZN) CEO'su Andy Jassy; AWS'nin yıllık gelirinin 1 | logo | 6b23caff8fde0c19420b370b |
