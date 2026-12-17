@@ -6,6 +6,7 @@ Kullanım:
   python3 xara.py --yanit <id> [n]  yanıtlar (en çok n, varsayılan 10)
   python3 xara.py --kullan <id,id>  bu tweetler deftere kaynak olarak girdi (verim ölçümü)
   python3 xara.py --rapor           bugünkü kredi, sorgu verimi ve bütçe
+  python3 xara.py --jukan          @jukan05'in son kontrolden bu yana bütün paylaşımları (her X taramasında zorunlu, 90 §3-c X10)
   --taze                            önbelleği atla (yalnız gerekçeyle)
 Kurallar (asgari arama SAYILARI değişmez, her arama daha ucuz ve daha isabetli olur):
   1. Önce önbellek: tweet tarafının taraması (invest/x_api/tarama_son.json) ve kendi önbelleğimiz (veri/x_onbellek.jsonl)
@@ -99,6 +100,15 @@ if a[0] == '--yanit':
     tw.sort(key=lambda t: -(t.get('likeCount') or 0)); log(15 * max(len(tw), 1), 'yanit')
     for t in tw[:n]: print(f"- @{(t.get('author') or {}).get('userName')} {t.get('likeCount')}♥: {re.sub(r'\s+', ' ', t.get('text', ''))[:300]}")
     sys.exit()
+if a[0] == '--jukan':  # X10 (Enes 17.12 10:56): jukan05 her X taramasında; yalnız son kontrolden bu yana yenileri (ucuz)
+    SON = f'{K}/veri/x_jukan_son.txt'
+    try: son = datetime.fromisoformat(open(SON).read().strip())
+    except Exception: son = simdi - timedelta(hours=72)
+    son = max(son, simdi - timedelta(hours=72))
+    d = xapi.get('/twitter/tweet/advanced_search', query=f"from:jukan05 since_time:{int(son.timestamp())} -filter:retweets", queryType='Latest')
+    tw = d.get('tweets') or []; onb_yaz(tw, 'from:jukan05'); k = 15 * max(len(tw), 1); log(k, 'jukan'); verim('from:jukan05', 'jukan', len(tw), k, 'api')
+    open(SON, 'w').write(simdi.isoformat())
+    print(f"### @jukan05 · {son.strftime('%d.%m %H:%M')} UTC'den beri {len(tw)} paylaşım · {k} kredi"); yaz(sorted(tw, key=lambda t: t.get('createdAt', '')), 50); sys.exit()
 if a[0] == '--hesap':
     H = json.load(open(f'{K}/veri/x_hesaplar.json')); grup = H[a[1]]
     q = f"({' OR '.join('from:' + h for h in grup)}) {a[2]}" if a[2].strip() else f"({' OR '.join('from:' + h for h in grup)})"
