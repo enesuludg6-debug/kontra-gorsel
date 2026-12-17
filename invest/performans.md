@@ -563,3 +563,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 17.12 | 18:10 | SONDAKIKA | $NBIS eylülde GPU'lar için canlı anlık fiyat uygulamasını du | logo | 6b23f3a9d61e4070028e29b1 |
 | 17.12 | 19:10 | SONDAKIKA | Nvidia ($NVDA) bugün yaklaşık %9 yükselip piyasa değerine ya | logo | 6b2408afb3471151f16b19e3 |
 | 17.12 | 19:40 | VERI | Morgan Stanley'e göre 2027 sonunda Google ($GOOGL) hesaplama | logo | 6b2408b0587a3358294b82b3 |
+| 17.12 | 20:40 | SONDAKIKA | Cipher ($CIFR) bugün yaklaşık %18 yükseldi; çünkü Teksas'tak | logo | 6b241de0917ccef3f2e58a46 |
