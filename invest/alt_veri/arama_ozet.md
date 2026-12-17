@@ -1745,3 +1745,16 @@ DURUM-KONTROL $NVDA Çin çip ihracat lisansı: BEKLİYOR 16.12 wallstengine/Xin
 - 780/760/710 $ 15.01 putları 18,9+15,1+12,6 = 46,5 mn $ alış tarafı | 15.12 UW flow alerts | UW
 - 720/735/750/780 $ callarda 13,9+11,1+10,1+7,6 = 42,7 mn $ satış tarafı | aynı | UW
 - bilanço 17.12 kapanış sonrası; gün geneli ayı primi 823 mn $, boğa 715 mn $ | UW
+
+## 18.12 00:30 X-GORUS $MU
+- tarama: toplu.py tara 18.12 00:30 (son 2 saat adayları, MU bilanço gönderileri).
+- iyimser: @StockSavvyShay (negatif brüt kârdan 3 yılda çeyrekte 55 Mr $ brüt kâr), @KobeissiLetter (gelir 63,6 Mr $, +%360 yıllık, beklentinin üstünde), @pequityresearch (Micron: arz-talep 2027 ve 2028'de sıkı, DRAM 2026'dan daha sıkı), @wallstengine (4 birimin hepsinde brüt marj %83+; geri alım yetkisi 36 Mr $, Citi ~15 Mr $ beklemişti).
+- kötümser: @Mr_Derivatives (bilanço öncesi hisse son 4 haftada %50+ yükselmişti, 'needs to blow it out the water'; mesai sonrası ~%5 düşüş), @wallstengine (Micron: tüketici pazarındaki zayıflık talep görünümünü olumsuz etkiledi; ihracat lisansı, veri merkezi düzenlemeleri ve finansmanı izliyor; ilk yarıda ~24 Mr $ capex, ikinci yarı daha yüksek; çeyrekte 11,7 Mr $ harcandı).
+- konsensüs (wallstengine): gelir 62,12, HBK 38,34, marj %86,1; rehber gelir 67,64, HBK 42,33, marj %86,6.
+- görüş taslağı: hisse düşüşü rakamdan değil bilanço öncesi %50+ yükseliş ve yüksek capex rehberinden; karşı: sıkı arz, beklenti üstü rehber, 36 Mr $ geri alım.
+- karşı-tez: arz 2027-2028'de sıkı kalacak (DRAM 2026'dan daha sıkı), gelir ve rehber konsensüsün üstünde, 36 Mr $ geri alım Citi'nin ~15 Mr $ beklentisinin iki katından fazla | cevabım: bunlar çoğu bilanço öncesi fiyatlandı (hisse bir ayda %50+ yükseldi), yeni bilgi yatırım yükü: ilk yarı ~24 Mr $ capex, ikinci yarı daha yüksek; çeyrekte 11,7 Mr $ harcandı.
+
+## 18.12 00:50 X-GORUS $MU
+- iyimser: @StockSavvyShay (negatif brüt kârdan çeyrekte 55 Mr $ brüt kâra), @KobeissiLetter (gelir 63,6 Mr $, +%360 yıllık), @wallstengine (rehber HBK 43,50 vs 42,33; marj ~%87 vs 86,6; geri alım +36 Mr $, Citi ~15 Mr $ beklemişti).
+- kötümser: @wallstengine (gelir rehberi 68,0 Mr $ vs 67,64 beklenti, sarı işaret; tüketici zayıflığı talep görünümünü olumsuz etkiledi), @Mr_Derivatives (hisse bilançoya son 4 haftada %50+ yükselmişti).
+- karşı-tez: EPS rehberi 43,50 beklentinin yaklaşık %2,8 üstünde, marj rehberi beklentinin üstünde, geri alım beklentinin iki katından fazla | cevabım: gelir rehberi yalnız %0,5 üstünde (68 vs 67,64) ve hisse bilançoya bir ayda yaklaşık %35 yükselerek girdi (BigGo); gelir rehberi hisse başı kârın dayanağı.
