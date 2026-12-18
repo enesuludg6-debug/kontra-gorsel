@@ -574,3 +574,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 18.12 | 11:40 | VIRAL | $COHR $MRVL $STM: Trendforce projeksiyonuna göre sürekli (CW | alinti | 6b24f0cb081fd37b14b33a7f |
 | 18.12 | 12:10 | VERI | $ORCL $CBRS: OpenAI'ın yıllık gelir hızı Kasım sonunda yakla | logo | 6b24f0cb93eccca857c32f3f |
 | 18.12 | 14:40 | VERI | 18 Aralık Cuma günü yılın son çeyreklik vadesi geldi ve hiss | logo | 6b251af718f908a548cdcfea |
+| 18.12 | 15:10 | SONDAKIKA | $DRI ve $WGO bugün ABD saatiyle 07:00'de; $CCL ise 09:15'te  | alinti | 6b251af8897aab219c55f708 |

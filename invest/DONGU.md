@@ -521,3 +521,4 @@
 - 12:10 (18.12) AUTO (VERI): g/v5_ORCL.jpg (logo) - V5 nabız; zamanlı Buffer 6b24f0cb93eccca857c32f3f. Son 3 duzen: logo, alinti, logo.
 - 18.12 11:37 V4 V5 nabız: 2 tweet zamanlandı
 - 14:40 (18.12) AUTO (VERI): g/v5_CBOE.jpg (logo) - V5 nabız; zamanlı Buffer 6b251af718f908a548cdcfea. Son 3 duzen: alinti, logo, logo.
+- 15:10 (18.12) AUTO (SONDAKIKA): yok (alinti) - V5 nabız; zamanlı Buffer 6b251af8897aab219c55f708. Son 3 duzen: logo, logo, alinti.
