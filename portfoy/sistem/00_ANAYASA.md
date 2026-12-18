@@ -7,7 +7,7 @@ Bu sayfa değişmeyen ilkelerdir. Diğer bütün dosyalar (10-90) bu ilkelerin u
 - Makro görüş = kurumların ortak makro görüşü (27 §7 UZ1). Kendi senaryo yargımız yalnız "kurumlardan farklı düşündüğümüz yer" notu olarak tutulur, kararlara girmez.
 - Sektör görüşü = kurumların en çok birleştiği sektörler; sektör uzlaşı makrosuyla uyumsuzsa parantez içinde belirtilir, liste değişmez.
 - Hisse = bu sektörlerin içinde kurumların en çok sevdiği hisseler (not, hedef fiyat, yazı; yoksa sektör ve tema çıkarımı).
-- Yarış hedefi (§1), rakip güveni (70 §13-17) ve göreceli güç (70 §16) aynen geçerli; yalnız "bizim makro-sektör harmanı" yerini kurum uzlaşısına bıraktı.
+- Yarış hedefi (§1) aynen geçerli. Enes 18.12 09:09 (70 §20 K1): rakip güveni ve göreceli güç puandan çıkarıldı; hisse puanı yalnız kurum uzlaşısı (uzlaşı makrosu → uzlaşı sektörleri → kurumların havuzdan en sevdiği hisseler).
 
 ## 1. Amaç (Enes 16.12 21:02: "tek amacımız bu")
 **Bizim portföyün getirisi, Enes'in gönderdiği rakip portföyler arasında İLK 2'de olsun.** Ölçü, program ve karar kuralları `75_YARIS.md`'de.

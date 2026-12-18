@@ -195,3 +195,10 @@ Amaç zinciri: makro → sektör performansı → günün hisse listesi → beta
 - **B28 Kapsam:** beklentisi olmayan rakip hissesi (yabancı borsa, yeni halka arz, özel şirket) piyasa betası 1 sayılır ve o okumanın S&P getirisini alır; 0 sayılmaz (rakibi yapay olarak zayıflatırdı).
 - **B29 Yön ve oynaklık:** geçmiş yön bileşik (log) ölçüde çıkarılır, beklenti medyan büyüme olarak eklenir. Böylece yüksek oynaklık tek başına sıralamayı bozmaz.
 - **B30 Mesajda dürüstlük:** merdiven mesajı her basamakta dört okumayı ve "bu basamak hangi piyasa yönüne bahis" cümlesini yazar (ör. "1,5: piyasa düşerse öne geçer, yükselirse geride kalır"). Uzlaşı ile senaryolarımızın ima ettiği S&P getirisi arasındaki fark her gün tek satırla verilir (65 D-M2).
+
+## 20. K1 · Yalnız kurumlar (Enes 18.12 09:09: "güven olayını kaldır; sadece kurumlara odaklanmıştık: makrosuna, sektörüne bakacaktık, sonra kurumların bunların arasından en sevdiği hisseleri anlamaya çalışacaktık; bunu havuzdaki hisselerden yapacaktık")
+- Hisse puanı = YALNIZ kurum uzlaşısı: 0,5 × sektörün kurum uzlaşı puanı (5 + 0,625 × net) + 0,5 × hissenin kurum uyumu (`kurum_secim.csv`: notlar, hedefler, yazılar, tema çıkarımı). Kurumların kendi makrosuyla uyumsuz sektör parantezle işaretlenir.
+- Rakip güveni (§13-17) ve göreceli güç (§16) puana GİRMEZ; B10, B11, B12, B16-B22 askıda. İkisi yalnız bilgi notu olarak yazılabilir.
+- Evren yalnız Enes'in havuzu; havuz dışı/ABD dışı ayrı satırda, öneriye girmez.
+- Beta merdivenindeki her hissenin rolü/artısı/eksisi yalnız kurum gerekçesiyle yazılır (kurumların sevdiği sektör, kaç kurumun favorisi, kaçınan kurum, son 90 gün not/hedef hareketi, uyumsuz parantez); ayı kaybı yalnız bilgi.
+- Duyarlılık testi (sağlam/kırılgan): sektör/hisse payı 0,3-0,7 oynatılınca ilk 10'da kalma oranı.

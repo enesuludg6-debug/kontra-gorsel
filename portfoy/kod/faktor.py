@@ -278,14 +278,18 @@ for h, x, n, notlar in SAT:
     # UZ1 (Enes 17.12 11:23: "bizim ne düşündüğümüz önemli değil; kurumların ortak noktası"): harman artık KURUM UZLAŞISI =
     # 0,5 × sektörün kurum uzlaşı puanı + 0,5 × hissenin kurum uyumu (kurum.py). Bizim makro-sektör harmanı yalnız bilgi sütunu.
     if UZS and h in UZH: harman = 0.5 * UZS.get(sec, 5.0) + 0.5 * UZH[h]; notlar = notlar + [f"kurum uzlaşısı: sektör {UZS.get(sec, 5.0):.1f}, hisse {UZH[h]:.1f}" + (f" ({UZN[sec]})" if UZN.get(sec) else "")]
-    top = 0.45 * harman + 0.35 * eg + 0.20 * rs
+    # K1 (Enes 18.12 09:09: "güven olayını kaldır, sadece kurumlara odaklanmıştık"): hisse puanı YALNIZ kurum uzlaşısı.
+    # Rakip güveni ve göreceli güç puana girmez, yalnız bilgi notu olarak yazılır; bonus yok.
+    top = harman
+    if not (UZS and h in UZH): top = 0.5 * UZS.get(sec, 5.0) + 0.5 * 5.0 if UZS else harman; notlar = notlar + ["kurum hisse kanıtı yok: hisse kısmı nötr 5"]
     # B11 ortak güç bonusu: güven de göreceli güç de yüksekse ek puan (en çok +1,0); güven yüksek ama güç çok zayıfsa bonus yok ve uyarı
     bon = 0.0 if kalabalik else 0.04 * max(eg - 5, 0) * max(rs - 5, 0)
     if eg >= 7 and rs >= 7: notlar = notlar + [f"GÜVEN+GÜÇ: rakip güveni {eg:.1f}, göreceli güç {rs:.1f} → bonus +{bon:.2f}"]
     if eg >= 7 and rs <= 3: notlar = notlar + [f"güven yüksek ama göreceli güç zayıf ({rs:.1f}): rakipler tutuyor, fiyat doğrulamıyor"]
     if eg == 0 and rs <= 3: bon -= 0.5; notlar = notlar + ["kimse tutmuyor ve göreceli güç zayıf: −0,5"]
     if UZ.get(h): bon *= 0.5; notlar = notlar + ["aşırı uzama: 4 haftada SPY'yi %40'tan fazla geçti, bonus yarıya indi (D-R3)"]
-    top = min(top + bon, 10)
+    bon = 0.0  # K1: bonus kaldırıldı
+    top = min(top, 10)
     if False: top = 0.8 * top + 0.2 * EG.get(h, 0.0)  # eski B1: 0,4 hisse makro + 0,4 sektör performansı + 0,2 rakip güveni (B2 ölçekli); E1-E6 (Enes 17.12): gönderdiği portföylerdeki ağırlıklar = Enes'in güven seviyesi
     if sec in SMU and abs(hm - SMU[sec]) > 3: notlar = notlar + [f"sektörüyle çelişki (hisse {hm:.1f} / sektör {SMU[sec]:.1f}) → sektör oturumunda kart"]
     SON.append((top, h, x, n, notlar, (hm, smu, sg, eg), (round(harman, 2), round(rs, 2), round(bon, 2))))
@@ -293,15 +297,13 @@ for h, x, n, notlar in SAT:
 _sv = [(t_, h_, ek_) for t_, h_, x_, n_, no_, pa_, ek_ in SON if t_ is not None and ETK.get(h_) == "havuz" and h_ not in ("HPSA", "DATA")]
 _eg = {h_: pa_[3] for t_, h_, x_, n_, no_, pa_, ek_ in SON if t_ is not None}
 _say, _N = {}, 0
-for wg in (0.25, 0.35, 0.45):
-    for wr in (0.10, 0.20, 0.30):
-        wh = 1 - wg - wr
-        if wh < 0.25: continue
-        _N += 1; sira = sorted(_sv, key=lambda z: -(wh * z[2][0] + wg * _eg[z[1]] + wr * z[2][1] + z[2][2]))[:10]
+for ws in (0.3, 0.4, 0.5, 0.6, 0.7):  # K1: duyarlılık = kurum uzlaşısında sektör/hisse payı oynatılınca
+    for _ in (0,):
+        _N += 1; sira = sorted(_sv, key=lambda z: -(ws * UZS.get(sec_of.get(z[1]), 5.0) + (1 - ws) * UZH.get(z[1], 5.0)))[:10]
         for z in sira: _say[z[1]] = _say.get(z[1], 0) + 1
 SAGLAM = {h_: _say.get(h_, 0) / max(_N, 1) for _, h_, _ in _sv}
 SON = [(t_, h_, x_, n_, (no_ + [("SAĞLAM: ağırlıklar oynatılınca ilk 10'da %{:.0f}" if SAGLAM[h_] >= 0.8 else "KIRILGAN: ağırlıklar oynatılınca ilk 10'da yalnız %{:.0f}").format(100 * SAGLAM[h_])] if h_ in SAGLAM and SAGLAM[h_] > 0 else no_), pa_, ek_) for t_, h_, x_, n_, no_, pa_, ek_ in SON]
-print("\nHİSSE PUANI (0-10; B10 + UZ1) = 0,35 rakip güveni + 0,45 KURUM UZLAŞISI (sektör + hisse) + 0,20 göreceli güç + ortak güç bonusu (B11)")
+print("\nHİSSE PUANI (0-10; K1 Enes 18.12) = YALNIZ KURUM UZLAŞISI: 0,5 × sektörün kurum uzlaşı puanı + 0,5 × hissenin kurum uyumu (not, hedef, yazı). Rakip güveni ve göreceli güç yalnız bilgi.")
 for top, h, x, n, notlar, parca, ek in sorted(SON, key=lambda z: -(z[0] if z[0] is not None else -9)):
     if top is None: print(f"  {h:11s} [{ETK.get(h,'')}] veri yok/yetersiz ({n} hafta)"); continue
     print(f"  {h:11s} {top:4.1f} (harman {ek[0]:.1f} · rakip güveni {parca[3]:.1f} · göreceli güç {ek[1]:.1f} · bonus {ek[2]:+.2f} · hisse {parca[0]:.1f} · sektör {parca[1]:.1f}) · güven {x['guv']}{' · KISA VERİ' if n < 52 else ''} · 12 ay {x['e']*100:+.1f}% · ayı {x['sen']['ayi']*100:+.0f}% · [{ETK.get(h,'')[:22]}]" + ("\n      ↳ " + "; ".join(notlar) if notlar else ""))

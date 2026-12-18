@@ -31,7 +31,7 @@ k = arg("--k", 8.0)  # B12: puan aralığı genişlediği için 4→8 (17.12; da
 def _f(t, c):
     try: return float(U[t].get(c) or 0)
     except ValueError: return 0.0
-GG = np.array([1.0 if _f(t, "enes_guveni") >= 7 and _f(t, "goreceli_guc") >= 7 else 0.0 for t in T])
+GG = np.zeros(len(T))  # K1 (Enes 18.12): rakip güveni/göreceli güç kaldırıldı; yoğunlaşma cezası herkese eşit
 KI = k * (1 - 0.4 * GG)
 NMIN, NMAX, WMIN = 8, 12, 0.03  # B9 (Enes 17.12 00:49): her portföy en az 8, en çok 12 pozisyon; her pozisyon ≥%3
 def coz(hb, tol, dus_kisit=True):
@@ -60,6 +60,15 @@ import re as _re
 _sg = [r for r in csv.DictReader(open(V("uyum_gecmis.csv"))) if r["tur"] == "sektor"]
 _sson = max(r["tarih"] for r in _sg) if _sg else ""
 SRK = {r["ad"]: int(r["sira"]) for r in _sg if r["tarih"] == _sson}; NS = max(SRK.values()) if SRK else 0
+import datetime as _dt
+KS = {r["hisse"]: r for r in csv.DictReader(open(V("kurum_secim.csv")))}
+try: UZC = {c["sektor"]: c for c in json.load(open(V("uzlasi_cerceve.json")))["sektorler"]}
+except Exception: UZC = {}
+KH = {}
+_es = (_dt.date.today() - _dt.timedelta(days=90)).isoformat()
+for r in csv.DictReader(open(V("kurum_hisse.csv"))):
+    if r.get("tarih", "") >= _es:
+        n, p_ = KH.get(r["hisse"], (0, 0)); KH[r["hisse"]] = (n + 1, p_ + (1 if r.get("yon") == "+" else 0))
 def aciklama(t, v, hb):
     u = U[t]; i = T.index(t); g = _f(t, "enes_guveni"); rs = _f(t, "goreceli_guc"); hm = _f(t, "hisse_makro"); ay = _f(t, "ayi"); bon = _f(t, "bonus")
     no = u.get("notlar", ""); m = _re.search(r"(\d) rakipte \(([A-Z/]+)", no); nr, kim = (int(m.group(1)), m.group(2)) if m else (0, "")
@@ -70,29 +79,26 @@ def aciklama(t, v, hb):
     else: rol.append("ana pozisyon")
     if B[i] >= hb + 0.8: rol.append("betayı yukarı taşıyor")
     elif B[i] <= hb - 0.8: rol.append("betayı düşürüp dengeliyor")
-    if nr == 0 and float(u["uyum_0_10"]) >= 5.5: rol.append("farklılaştırıcı (rakiplerde yok)")
     art, eks = [], []
-    if nr >= 2 and "genişlik avantajı geri alındı" not in no: art.append(f"{nr} rakipte ({kim})")
-    if g >= 7 and "tek rakipte" not in no: art.append(f"güven yüksek {g:.1f}")
-    if "tek rakipte" in no: eks.append(f"yalnız 1 rakipte ({kim}), güven 7'de tavanlı")
-    elif nr == 0: eks.append("hiçbir rakipte yok")
-    elif g <= 4: eks.append(f"güven düşük {g:.1f}" + (f" ({nr} rakipte ama küçük pozisyon)" if nr >= 2 else ""))
-    if rs >= 7: art.append(f"göreceli güç yüksek {rs:.1f}")
-    elif rs <= 4: eks.append(f"göreceli güç zayıf {rs:.1f}")
-    if bon >= 0.2: art.append("güven ve güç birlikte yüksek (bonus)")
-    if hm >= 6.5: art.append(f"makroya uyuyor {hm:.1f}")
-    elif hm <= 4: eks.append(f"makroya uymuyor {hm:.1f}")
-    if sr and sr <= 3: art.append(f"en iyi sektörlerden ({sk}, {sr}.)")
-    elif sr and sr >= NS - 2: eks.append(f"sektörü zayıf ({sk}, {sr}./{NS})")
-    if ay >= -0.25: art.append(f"ayıda dayanıklı {ay*100:+.0f}%")
-    elif ay <= -0.55: eks.append(f"ayıda sert düşer {ay*100:+.0f}%")
-    if u["guven"] == "düşük": eks.append("ölçüm güveni düşük (makro ilişkisi zayıf ölçülmüş)")
-    if "KALABALIK" in no: eks.append("kalabalık işlem: çok rakipte ama makro-sektör harmanı zayıf")
-    if "fiyat doğrulamıyor" in no: eks.append("rakipler tutuyor, fiyat doğrulamıyor")
+    # K1 (Enes 18.12): artı/eksi yalnız kurumlar: uzlaşı makrosu, uzlaşı sektörü, kurumların hisse seçimi
+    ks = KS.get(t, {}); uz = UZC.get(sk)
+    if uz is not None:
+        if uz["net"] >= 4: art.append(f"kurumların sevdiği sektör ({sk}, net +{uz['net']})")
+        elif uz["net"] <= 0: eks.append(f"kurumlar sektöre temkinli ({sk}, net {uz['net']:+d})")
+        if str(uz.get("makro_uyum", "")).startswith("uyumsuz"): eks.append("(sektör kurumların kendi makrosuyla uyumsuz: " + uz["makro_uyum"].replace("uyumsuz: ", "") + ")")
+    if ks:
+        i5, kc = int(ks.get("ilk5_sayi") or 0), int(ks.get("kacinma_sayi") or 0)
+        if i5 >= 3: art.append(f"{i5} kurumun tahmini favori listesinde")
+        elif i5 == 0: eks.append("hiçbir kurumun favori listesinde değil")
+        if kc >= 3: eks.append(f"{kc} kurumun kaçındığı temada")
+        if "uzlaşı çekirdeği" in ks.get("grup", ""): art.append("kurum uzlaşı çekirdeği")
+    else: eks.append("kurum hisse kanıtı yok (sektörden çıkarım)")
+    kh = KH.get(t)
+    if kh: art.append(f"son 90 günde {kh[0]} kurum notu/hedefi, {kh[1]} olumlu") if kh[1] >= max(1, kh[0] / 2) else eks.append(f"son 90 günde {kh[0]} kurum hareketi, yalnız {kh[1]} olumlu")
+    if ay <= -0.55: eks.append(f"ayıda sert düşer {ay*100:+.0f}% (bilgi)")
     if "finansman riski" in no: eks.append("finansman/nakit yakımı riski")
-    if "SAĞLAM:" in no: art.append("sıralaması sağlam (ağırlıklar değişse de üstte)")
-    if "KIRILGAN:" in no: eks.append("sıralaması kırılgan (ağırlık varsayımına bağlı)")
-    if "aşırı uzama" in no: eks.append("son 4 haftada aşırı yükseldi (geri çekilme riski)")
+    if "SAĞLAM:" in no: art.append("sıralaması sağlam (sektör/hisse payı değişse de üstte)")
+    if "KIRILGAN:" in no: eks.append("sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)")
     return rol, art, eks
 if "--cok" in a:  # 70 §12 K10 (Enes 17.12): her gün 1,5 / 2 / 2,5 / 3 / 3,5 betalı en iyi portföyler
     out = {}; DET = {}

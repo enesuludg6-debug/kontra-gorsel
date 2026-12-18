@@ -29,142 +29,142 @@
  },
  "1.5": {
   "bizim": [
-   43,
-   33,
-   5.7
+   41,
+   29,
+   5.4
   ],
   "uzlasi": [
-   44,
-   34,
-   9.5
+   41,
+   29,
+   8.9
   ],
   "yonsuz": [
-   41,
-   31,
-   1.7
-  ],
-  "gecmis": [
-   32,
-   21,
+   40,
+   28,
    2.0
   ],
+  "gecmis": [
+   31,
+   20,
+   3.5
+  ],
   "ozet": {
-   "en_kotu": 32,
-   "ortalama": 40.0,
-   "fark": 12,
+   "en_kotu": 31,
+   "ortalama": 38.2,
+   "fark": 10,
    "gorus_bagli": false
   }
  },
  "2.0": {
   "bizim": [
-   38,
-   21,
-   6.6
+   37,
+   17,
+   6.3
   ],
   "uzlasi": [
-   39,
-   22,
-   10.5
+   37,
+   17,
+   9.7
   ],
   "yonsuz": [
-   35,
-   19,
-   2.7
+   36,
+   16,
+   3.0
   ],
   "gecmis": [
-   31,
-   16,
-   7.6
+   28,
+   13,
+   6.6
   ],
   "ozet": {
-   "en_kotu": 31,
-   "ortalama": 35.8,
-   "fark": 8,
+   "en_kotu": 28,
+   "ortalama": 34.5,
+   "fark": 9,
    "gorus_bagli": false
   }
  },
  "2.5": {
   "bizim": [
-   31,
-   9,
-   6.1
+   32,
+   10,
+   5.5
   ],
   "uzlasi": [
    32,
-   9,
-   9.8
+   10,
+   8.8
   ],
   "yonsuz": [
-   28,
-   7,
+   32,
+   10,
    2.5
   ],
   "gecmis": [
-   35,
-   10,
-   11.8
+   20,
+   4,
+   6.3
   ],
   "ozet": {
-   "en_kotu": 28,
-   "ortalama": 31.5,
-   "fark": 7,
+   "en_kotu": 20,
+   "ortalama": 29.0,
+   "fark": 12,
    "gorus_bagli": false
   }
  },
  "3.0": {
   "bizim": [
    38,
-   14,
-   5.8
+   18,
+   5.3
   ],
   "uzlasi": [
-   39,
-   14,
-   9.2
+   38,
+   18,
+   8.6
   ],
   "yonsuz": [
-   38,
-   13,
-   2.7
+   39,
+   18,
+   2.5
   ],
   "gecmis": [
-   58,
-   23,
-   17.0
+   31,
+   9,
+   8.3
   ],
   "ozet": {
-   "en_kotu": 38,
-   "ortalama": 43.2,
-   "fark": 20,
-   "gorus_bagli": true
+   "en_kotu": 31,
+   "ortalama": 36.5,
+   "fark": 8,
+   "gorus_bagli": false
   }
  },
  "3.5": {
   "bizim": [
-   44,
-   26,
-   5.7
+   43,
+   30,
+   5.8
   ],
   "uzlasi": [
-   44,
-   27,
-   8.9
+   43,
+   30,
+   9.3
   ],
   "yonsuz": [
    44,
-   26,
+   29,
    3.0
   ],
   "gecmis": [
-   63,
-   41,
-   20.0
+   39,
+   20,
+   9.7
   ],
   "ozet": {
-   "en_kotu": 44,
-   "ortalama": 48.8,
-   "fark": 19,
-   "gorus_bagli": true
+   "en_kotu": 39,
+   "ortalama": 42.2,
+   "fark": 5,
+   "gorus_bagli": false
   }
  },
  "sec": "3.5"
