@@ -3,55 +3,39 @@
  "isler": [
   {
    "no": 1,
-   "konu": "$NVDA zirveye dönebilir mi, bir günlük sıçrama mesafeyi kapatmıyor",
-   "tik": "NVDA",
-   "aci": "Okur sorusu. Hisse 17.12'de tek günde yaklaşık %11,8 sıçradı ama zirve kapanışının hâlâ %42,4 altında. Zirveye dönmek için kapanıştan yaklaşık %73,7 yükselmesi gerekiyor. Anlamı: sert toparlanma dip aralığının dışına çıkmak demek, zirve mesafesi ise ayrı bir konu. Karşı görüş: iki gün önceki dipten toparlanma çok hızlı, böyle sıçramalar genelde yön değişiminin ilk adımı da olabiliyor.",
-   "rakam": "Zirve kapanış 239,24 dolar (6.10.2026). 15.12 kapanış 119,22; 16.12 kapanış 123,28; 17.12 kapanış 137,77 (günlük +%11,8; 15.12'den +%15,6). Zirveden %42,4 aşağıda; zirveye dönüş için +%73,7 gerekiyor. Kaynak Yahoo Finance günlük kapanışlar.",
-   "kaynak": "Yahoo Finance kapanışlar 17.12; Cryptobriefing (zirve kapanış 239,24)",
+   "konu": "ABD Ordusu Patriot PAC-3 için yedi yıllık 58,62 milyar dolar tavanlı sözleşme verdi, ama fon henüz bağlanmadı",
+   "tik": "LMT",
+   "aci": "Savunma teknolojisi. Lockheed'in PAC-3 füze kapasitesi yılda yaklaşık 600'den 2.000'e çıkıyor, THAAD 96'dan 400'e. Anlamı: talep güçlü ve çok yıllık. Karşı görüş: sözleşme bir tavan, kesinleşmedi ve fon bağlanmadı; bütçe Mart'a kadar geçici bütçeyle gidiyor, yeni programlar kısıtlı.",
+   "rakam": "58,62 milyar dolar tavan; 7 yıl; PAC-3 yılda ~600'den 2.000'e; THAAD 96'dan 400'e; geçici bütçe 19.03.2027'ye kadar",
+   "kaynak": "army.mil sözleşme duyurusu, Breaking Defense, Lockheed Martin açıklaması",
    "kaynak_tarih": "2026-12-17",
    "tur": "VERI",
-   "kut": "c465498e",
-   "durum": "kullanildi",
-   "buffer": "6b24db8f87fe2d6a4473a884"
+   "kut": "",
+   "durum": "bekliyor"
   },
   {
    "no": 2,
-   "konu": "Ciena'da tek seferlik stok gideri yüzünden %11,6 düşen hisse bir haftada %27,6 toparladı",
-   "tik": "CIEN",
-   "aci": "10.12 bilançosunda hisse, 128 milyon dolarlık nakit dışı stok gideri yüzünden düşen brüt marj ve tahminin altında kalan EPS ile sert düştü. Bir hafta sonra bilanço öncesi kapanışın üzerinde. Anlamı: piyasa çeyreğin marjına değil birikmiş siparişe ve 2027 hedefine baktı. Karşı görüş: 2027 hedefi brüt marjın yıl ortalamasında %46'ya çıkmasını gerektiriyor, çeyrek rakamı bu hedefin %4,5 puan altında kaldı.",
-   "rakam": "10.12 kapanış 233,57 (günlük -%11,6; önceki kapanış 264,25). 17.12 kapanış 297,93: 10.12 kapanışından +%27,6, bilanço öncesi kapanıştan +%12,7. Düzeltilmiş EPS 1,89 dolar (beklenti yaklaşık 2,05). 128 milyon dolarlık stok gideri brüt marjdan 3,4 puan götürdü; düzeltilmiş brüt marj %41,5, 2027 rehberi %46 artı eksi 1 puan. Birikmiş sipariş 10,9 milyar dolar; 2027 gelir hedefi yaklaşık 8,6 milyar dolar.",
-   "kaynak": "Ciena bilanço bildirisi 10.12; StockAnalysis 10.12; Kalkine 10.12; Yahoo Finance kapanışlar",
-   "kaynak_tarih": "2026-12-10",
+   "konu": "ABD 10 yıllık faizi %4,99 ile %5 eşiğinin hemen altında; teknolojide 17 F/K makul mü",
+   "tik": "QQQ",
+   "aci": "Okur sorusu (teknoloji hisselerinde 17 F/K yüksek faizde makul mü). 17 F/K'nın kâr getirisi yaklaşık %5,9, 10 yıllık tahvil %4,99 veriyor; aradaki fark yaklaşık 0,9 puan. Anlamı: fark daraldıkça hisse tutmanın ek getirisi azalıyor, büyüme sürmezse çarpan baskılanır. Karşı görüş: kâr büyümesi sürerse bugünün F/K'sı yarının daha düşük F/K'sıdır.",
+   "rakam": "10 yıllık %4,99 (17.12 kapanış); 2 yıllık %4,81; 17 F/K = %5,9 kâr getirisi; fark ~0,9 puan",
+   "kaynak": "ABD Hazinesi günlük getiri eğrisi",
+   "kaynak_tarih": "2026-12-17",
    "tur": "VERI",
    "kut": "",
-   "durum": "kullanildi",
-   "buffer": "6b24db9093eccca857bc02a4"
+   "durum": "bekliyor"
   },
   {
    "no": 3,
-   "konu": "Bugün yılın son çeyreklik vadesi, yön bilgisi taşımıyor",
-   "tik": "SPY,QQQ",
-   "aci": "18.12 Cuma: hisse, endeks opsiyonları ve vadeli işlemler aynı gün doluyor, S&P 500'ün çeyreklik rebalansı da 21.12 Pazartesi açılıştan önce yürürlüğe giriyor. Anlamı: bugünkü hacim ve ani hareketler haber değil, pozisyon kapatma ve fon alım satımı kaynaklı olabilir. Karşı görüş: vade günü hareketlerinin yönünü önceden bilmek zor, bu yüzden bugünkü bir fiyat hareketine tek başına anlam yüklememek gerekiyor.",
-   "rakam": "Vade ve rebalans tarihleri: 18.12.2026 (Aralık ayının üçüncü Cuması, yılın son çeyreklik vadesi); S&P 500 değişiklikleri 21.12.2026 Pazartesi açılıştan önce yürürlüğe giriyor. Kaynak: NYSE/OCC takvimi ve TradeStation.",
-   "kaynak": "NYSE 2026 takvimi; TradeStation 2026 quad witching tarihleri; ifyouspent 10.12",
-   "kaynak_tarih": "2026-12-10",
-   "tur": "VERI",
+   "konu": "İngiltere Merkez Bankası faizi %4'te sabit tuttu ama dokuz üyeden dördü artırım istedi",
+   "tik": "EWU",
+   "aci": "Makro. Karar 5-4 ile geldi, dört üye 25 baz puan artırım istedi. Anlamı: Avrupa'da da sıkılaştırma tartışması canlı; ABD'de Ocak artışı fiyatlanırken küresel faiz yönü yukarı. Karşı görüş: çoğunluk beklemeyi seçti, yani büyüme kaygısı da güçlü.",
+   "rakam": "faiz %4,00; oylama 5-4; 4 üye 25 baz puan artırım istedi",
+   "kaynak": "Bank of England para politikası özeti",
+   "kaynak_tarih": "2026-12-17",
+   "tur": "SONDAKIKA",
    "kut": "",
-   "durum": "kullanildi",
-   "buffer": "6b251af718f908a548cdcfea"
-  },
-  {
-   "no": 4,
-   "konu": "OpenAI'ın gelir hızı iki aydır yatay, bağlı sözleşmeler ne olacak",
-   "tik": "ORCL,CBRS",
-   "aci": "OpenAI'ın yıllık gelir hızı Eylül sonundan Kasım sonuna aynı seviyede kaldı. Anlamı: talep sürüyor ama büyüme hızı duraklarken OpenAI'a bağlı büyük kapasite sözleşmeleri olan altyapı hisseleri için asıl soru gelir hızının taahhütlere yetişmesi. Karşı görüş: ChatGPT reklam geliri yeni bir kalem olarak yıllık 3 milyar dolara ulaştı ve Cerebras gibi tedarikçilerin sözleşmeleri 2028'e uzanıyor, yani kısa vadeli yataylık sözleşmeleri bozmuyor.",
-   "rakam": "OpenAI yıllık gelir hızı Kasım sonunda yaklaşık 50 milyar dolar, Eylül sonuna göre yatay, şirket içi son çeyrek hedefinin yaklaşık %20 altında (WSJ, 4.12). ChatGPT reklam geliri yıllık 3 milyar dolar. Cerebras'ın OpenAI sözleşmesi 20 milyar dolar (Cerebras, Q1 bildirimi).",
-   "kaynak": "WSJ aktarımı Blockspace 4.12; Cerebras Q1 2026 bildirimi (Stocktwits aktarımı)",
-   "kaynak_tarih": "2026-12-04",
-   "tur": "VERI",
-   "kut": "fb2c738a",
-   "durum": "kullanildi",
-   "buffer": "6b24f0cb93eccca857c32f3f"
+   "durum": "bekliyor"
   }
  ]
 }
