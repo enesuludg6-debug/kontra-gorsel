@@ -1655,3 +1655,5 @@
 2026-12-18T19:06:30+00:00	ogren.py	/twitter/user/last_tweets	20	300
 2026-12-18T19:06:32+00:00	ogren.py	/twitter/user/last_tweets	20	300
 2026-12-18T19:06:34+00:00	hesap_kontrol.py	/twitter/user/last_tweets	20	300
+2026-12-18T20:35:49+00:00	tara.py	/twitter/tweet/advanced_search	3	45
+2026-12-18T20:36:07+00:00	hesap_kontrol.py	/twitter/user/last_tweets	20	300
