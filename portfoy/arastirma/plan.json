@@ -120,7 +120,7 @@
    "neutron_soz_karnesi": "0/9"
   },
   "makro": {
-   "oturum": 4,
+   "oturum": 6,
    "kaynak": 205,
    "x_arama": 34,
    "kurum": 26
@@ -200,16 +200,16 @@
   },
   "Savunma ve kamu güvenliği": {
    "tur": "sektor",
-   "oturum": 1,
-   "sonraki": "2/5 arz, rekabet, darboğaz: NDAA 03.01 öncesi oylama; CR savunma maddeleri birincil; DoD sözleşme duyuruları ve DSCA FY26; PAC-3/THAAD/katı yakıt motoru kapasitesi birincil teyit; sabit fiyatlı sözleşme zararları (10-Q); AXON yerel/federal talep; sepet F/K (kapanışlar eksik)",
+   "oturum": 2,
+   "sonraki": "3/5 kurum ve X görüşleri: Jefferies/Citi/MS tam notları, X boğa/ayı; UCA kesinleşme koşulları; defense.gov Kasım-Aralık toplamı; Senato NDAA planı; CR2 Sec.102; fonlu/fonsuz birikmiş; AXON çağrı metni; PrSM/GMLRS kapasitesi",
    "defter": "arastirma/sektor/savunma_kamu_guvenligi.md",
-   "kaynak_toplam": 28,
-   "x_arama_toplam": 6,
-   "kurum_toplam": 11,
+   "kaynak_toplam": 80,
+   "x_arama_toplam": 13,
+   "kurum_toplam": 17,
    "olgun": false,
-   "gorus_guven": 58,
+   "gorus_guven": 60,
    "evre": "orta",
-   "oturum_tarih": "2026-12-17",
+   "oturum_tarih": "2026-12-18",
    "secim_gerekcesi": "30 §8 S10 (görüş puanı olmayan sektör öne) + kurum uzlaşısında net +8 ile ilk sıra; sabah elektrik çalışıldı"
   }
  },

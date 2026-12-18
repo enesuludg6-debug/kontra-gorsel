@@ -1,6 +1,6 @@
 # DURUM · yorum ve büyük resim (v2: rakamlar PANO.md ve veri/tezler.csv'den; tez bölümü otomatik)
 
-Son güncelleme: 17.12.2026 ~08:30 TSİ (günlük motor, makro oturum 5 + elektrik/enerji oturum 5; sonraki derin 27.12). Her kontrolün sonunda güncellenir (yalnız bu sayfa kısa tutulur; ayrıntı diğer dosyalarda).
+Son güncelleme: 18.12.2026 ~08:30 TSİ (günlük motor, makro oturum 5 + elektrik/enerji oturum 5; sonraki derin 27.12). Her kontrolün sonunda güncellenir (yalnız bu sayfa kısa tutulur; ayrıntı diğer dosyalarda).
 
 ## Portföy (hedef)
 AMZN 18 · AVGO 15 · COHR 10 · CIEN 10 · VRT 10 · DELL 10 · RKLB 10 · SITM 7 · ALAB 5 · NVT 5

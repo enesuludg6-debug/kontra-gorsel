@@ -1056,3 +1056,26 @@ arastirma claude ~1425 kredi
 2026-12-17T21:51:19.314081+00:00 BAKIYE 1539134
 2026-12-17T22:20:56.769939+00:00 tarama 57 tweet ~900 kredi mf20 2.0s
 2026-12-17T22:20:56.769939+00:00 BAKIYE 1537859
+2026-12-18T04:44:48.078917+00:00 portfoy_gunluk_jukan ~90 kredi
+2026-12-18T04:44:52.266249+00:00 portfoy_gunluk_savunma2 ~30 kredi
+2026-12-18T04:44:53.605204+00:00 portfoy_gunluk_savunma2 ~300 kredi
+2026-12-18T04:44:55.168645+00:00 portfoy_gunluk_savunma2 ~255 kredi
+2026-12-18T04:44:57.345609+00:00 portfoy_gunluk_savunma2 ~120 kredi
+2026-12-18T04:44:59.733192+00:00 portfoy_gunluk_jukan ~15 kredi
+2026-12-18T04:44:58.949119+00:00 portfoy_gunluk_savunma2 ~30 kredi
+2026-12-18T04:45:01.331217+00:00 portfoy_gunluk_savunma2 ~30 kredi
+2026-12-18T04:45:13.245105+00:00 portfoy_gunluk_savunma2 ~300 kredi
+2026-12-18T04:45:14.498562+00:00 portfoy_gunluk_savunma2 ~285 kredi
+2026-12-18T04:45:16.480037+00:00 portfoy_gunluk_ara ~15 kredi
+2026-12-18T04:47:04.795943+00:00 portfoy_gunluk_makro_kredi ~285 kredi
+2026-12-18T04:47:04.796829+00:00 portfoy_gunluk_makro_jeo ~300 kredi
+2026-12-18T04:47:04.796568+00:00 portfoy_gunluk_makro_karsit ~285 kredi
+2026-12-18T04:47:04.796798+00:00 portfoy_gunluk_makro_fed ~285 kredi
+2026-12-18T04:47:04.797269+00:00 portfoy_gunluk_makro_capex ~300 kredi
+2026-12-18T04:47:04.796321+00:00 portfoy_gunluk_makro_enf ~270 kredi
+2026-12-18T04:47:12.432408+00:00 portfoy_gunluk_tweet ~15 kredi
+2026-12-18T05:39:44.207242+00:00 portfoy_gunluk_makro_cb ~300 kredi
+2026-12-18T05:40:09.312246+00:00 portfoy_gunluk_ara ~120 kredi
+2026-12-18T05:40:24.511067+00:00 portfoy_gunluk_ara ~60 kredi
+2026-12-18T05:40:25.628978+00:00 portfoy_gunluk_ara ~15 kredi
+2026-12-18T05:43:22.879192+00:00 portfoy_gunluk_tweet ~15 kredi

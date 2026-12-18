@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-17",
+ "tarih": "2026-12-18",
  "makro": {
   "sp_hedef_medyan": 8300.0,
   "sp_getiri_12ay": 0.19,
@@ -102,20 +102,6 @@
    "makro_uyum": "uyumlu"
   },
   {
-   "sektor": "Yazılım ve siber güvenlik",
-   "artir": 5,
-   "azalt": 0,
-   "net": 5,
-   "kurumlar": [
-    "BlackRock",
-    "BofA/Merrill",
-    "Morgan Stanley",
-    "Stifel",
-    "UBS"
-   ],
-   "makro_uyum": "uyumlu"
-  },
-  {
    "sektor": "AI hesaplama ve özel çip",
    "artir": 7,
    "azalt": 2,
@@ -127,6 +113,20 @@
     "Deutsche Bank",
     "Fidelity",
     "Morgan Stanley",
+    "UBS"
+   ],
+   "makro_uyum": "uyumlu"
+  },
+  {
+   "sektor": "Yazılım ve siber güvenlik",
+   "artir": 5,
+   "azalt": 0,
+   "net": 5,
+   "kurumlar": [
+    "BlackRock",
+    "BofA/Merrill",
+    "Morgan Stanley",
+    "Stifel",
     "UBS"
    ],
    "makro_uyum": "uyumlu"
@@ -145,6 +145,16 @@
    "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
   },
   {
+   "sektor": "Yarı iletken ekipman ve paketleme",
+   "artir": 1,
+   "azalt": 0,
+   "net": 1,
+   "kurumlar": [
+    "UBS"
+   ],
+   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
+  },
+  {
    "sektor": "Bağlantı çipleri",
    "artir": 2,
    "azalt": 1,
@@ -154,16 +164,6 @@
     "Wells Fargo"
    ],
    "makro_uyum": "uyumlu"
-  },
-  {
-   "sektor": "Yarı iletken ekipman ve paketleme",
-   "artir": 1,
-   "azalt": 0,
-   "net": 1,
-   "kurumlar": [
-    "UBS"
-   ],
-   "makro_uyum": "uyumlu (beklenen getiri medyan altı ama mekanizma çelişkisi yok)"
   },
   {
    "sektor": "Uzay",
@@ -204,63 +204,48 @@
  ],
  "hisseler": [
   {
-   "hisse": "META",
-   "kurum_uyumu": 7.11,
-   "sektor": "Büyük platformlar"
-  },
-  {
    "hisse": "AXON",
-   "kurum_uyumu": 6.87,
+   "kurum_uyumu": 7.02,
    "sektor": "Savunma ve kamu güvenliği"
   },
   {
    "hisse": "AMZN",
-   "kurum_uyumu": 6.84,
+   "kurum_uyumu": 6.98,
    "sektor": "Büyük platformlar"
   },
   {
-   "hisse": "NVT",
-   "kurum_uyumu": 6.55,
-   "sektor": "Elektrik, enerji, soğutma"
-  },
-  {
-   "hisse": "BE",
-   "kurum_uyumu": 6.55,
-   "sektor": "Elektrik, enerji, soğutma"
+   "hisse": "META",
+   "kurum_uyumu": 6.97,
+   "sektor": "Büyük platformlar"
   },
   {
    "hisse": "AVGO",
-   "kurum_uyumu": 6.55,
+   "kurum_uyumu": 6.89,
    "sektor": "AI hesaplama ve özel çip"
   },
   {
    "hisse": "COHR",
-   "kurum_uyumu": 6.45,
+   "kurum_uyumu": 6.68,
    "sektor": "Optik ağ"
   },
   {
-   "hisse": "FPS",
-   "kurum_uyumu": 6.4,
+   "hisse": "NVT",
+   "kurum_uyumu": 6.44,
    "sektor": "Elektrik, enerji, soğutma"
   },
   {
    "hisse": "CRWD",
-   "kurum_uyumu": 6.38,
+   "kurum_uyumu": 6.37,
    "sektor": "Yazılım ve siber güvenlik"
   },
   {
-   "hisse": "VRT",
-   "kurum_uyumu": 6.32,
+   "hisse": "BE",
+   "kurum_uyumu": 6.23,
    "sektor": "Elektrik, enerji, soğutma"
   },
   {
-   "hisse": "PLTR",
-   "kurum_uyumu": 6.24,
-   "sektor": "Yazılım ve siber güvenlik"
-  },
-  {
    "hisse": "NET",
-   "kurum_uyumu": 6.2,
+   "kurum_uyumu": 6.19,
    "sektor": "Yazılım ve siber güvenlik"
   },
   {
@@ -269,24 +254,39 @@
    "sektor": "Sağlıkta AI"
   },
   {
-   "hisse": "MELI",
-   "kurum_uyumu": 5.89,
-   "sektor": "Büyük platformlar"
+   "hisse": "CIEN",
+   "kurum_uyumu": 6.1,
+   "sektor": "Optik ağ"
   },
   {
-   "hisse": "CBRS",
-   "kurum_uyumu": 5.71,
-   "sektor": "AI hesaplama ve özel çip"
-  },
-  {
-   "hisse": "VICR",
-   "kurum_uyumu": 5.7,
+   "hisse": "VRT",
+   "kurum_uyumu": 6.08,
    "sektor": "Elektrik, enerji, soğutma"
   },
   {
-   "hisse": "CIEN",
-   "kurum_uyumu": 5.63,
-   "sektor": "Optik ağ"
+   "hisse": "MELI",
+   "kurum_uyumu": 6.03,
+   "sektor": "Büyük platformlar"
+  },
+  {
+   "hisse": "VICR",
+   "kurum_uyumu": 5.85,
+   "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "PLTR",
+   "kurum_uyumu": 5.85,
+   "sektor": "Yazılım ve siber güvenlik"
+  },
+  {
+   "hisse": "FPS",
+   "kurum_uyumu": 5.81,
+   "sektor": "Elektrik, enerji, soğutma"
+  },
+  {
+   "hisse": "CBRS",
+   "kurum_uyumu": 5.68,
+   "sektor": "AI hesaplama ve özel çip"
   }
  ]
 }

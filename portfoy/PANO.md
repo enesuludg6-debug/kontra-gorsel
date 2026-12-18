@@ -1,4 +1,4 @@
-# PANO (OTOMATİK · 17.12.2026 15:22 · kod/pano.py; elle düzenlenmez)
+# PANO (OTOMATİK · 18.12.2026 08:54 · kod/pano.py; elle düzenlenmez)
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
@@ -13,7 +13,7 @@ Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (i
 | BK-2 | RKLB ağırlığı (tez 50, eşikte; 15.12 öncesi 47) | 2027-02-26 | bekliyor |
 | BK-3 | COHR ağırlığı (tez 55, finansman riski) | 2027-02-04 | bekliyor |
 
-## Açık bilanço soruları: 111 (P1: 66) · ayrıntı veri/bilanco_sorulari.csv
+## Açık bilanço soruları: 118 (P1: 70) · ayrıntı veri/bilanco_sorulari.csv
 
 ## Tahvil panosu
 | gösterge | son | 5g | eşik | aşıldı |
@@ -54,14 +54,23 @@ Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (i
 | MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
 | reel10y | 2.77 (2026-12-15) | -3 bp | - | - |
 | CRWV_getiri | 16.41 (2026-12-14) | - | 20.0 | hayır |
+| 2y | 4.71 (2026-12-16) | -3 bp | - | - |
+| 10y | 4.9 (2026-12-16) | +2 bp | 5.0 | hayır |
+| 2y10y | 19.0 (2026-12-16) | +5.0 bp | - | - |
+| 2y5y | -2.0 (2026-12-14) | - | - | - |
+| HY_OAS | 3.89 (2026-12-16) | +9 bp | 4.0 | hayır |
+| CCC_OAS | 1370.0 (2026-12-16) | -10.0 bp | 1500 | hayır |
+| MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
+| reel10y | 2.81 (2026-12-16) | +2 bp | - | - |
+| CRWV_getiri | 16.41 (2026-12-14) | - | 20.0 | hayır |
 
 ## Fiyat bandı
 ```
 hisse tarih fiyat | baz_getiri ayi_getiri | pahaliya% ucuza% | durum
-AMZN 2026-12-16 250.29 | +19.4% -14.5% | +11.1% -20.5% | bant içi
-AVGO 2026-12-16 360.68 | +41.9% -7.0% | +32.0% -13.5% | bant içi
-COHR 2026-12-16 258.98 | +26.2% -24.5% | +17.4% -29.7% | bant içi
-CIEN 2026-12-16 279.42 | +12.7% -32.3% | +4.9% -37.0% | PAHALANDI
+AMZN 2026-12-17 259.43 | +15.2% -17.5% | +7.2% -23.3% | bant içi
+AVGO 2026-12-17 389.05 | +31.5% -13.8% | +22.3% -19.8% | bant içi
+COHR 2026-12-17 287.37 | +13.7% -31.9% | +5.8% -36.7% | bant içi
+CIEN 2026-12-17 297.93 | +5.7% -36.5% | -1.7% -40.9% | PAHALANDI
 VRT 2026-12-16 181.13 | +42.4% -6.8% | +32.5% -13.3% | bant içi
 DELL 2026-12-16 322.70 | +13.3% -24.4% | +5.4% -29.7% | bant içi
 SITM 2026-12-16 155.24 | +17.0% -30.1% | +8.9% -34.9% | bant içi

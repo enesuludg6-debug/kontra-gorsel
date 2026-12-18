@@ -7,3 +7,25 @@ tarih,etiket,sorgu,donen,kredi,kaynak,kullanilan
 2026-12-17,arz,defense munitions production capacity backlog pricing,21,315,api,
 2026-12-17,talep,FY2027 defense budget NDAA appropriations continuing resolution,18,270,api,2132958955790066090;2133530145025638600
 2026-12-17,rakip,Lockheed Northrop RTX General Dynamics backlog book-to-bill,18,270,api,2132939477148639504;2133526389131202989
+2026-12-18,jukan,from:jukan05,6,90,api,
+2026-12-18,savunma2,"NDAA OR ""continuing resolution"" defense Pentagon munitions",0,30,api,
+2026-12-18,savunma2,PAC-3 OR THAAD OR GMLRS OR PrSM production rate,20,300,api,2132892388494328258;2133526389131202989;2133603173172433269
+2026-12-18,savunma2,"Anduril OR Palantir OR ""Shield AI"" OR Saronic defense contract",14,255,api,
+2026-12-18,savunma2,"""rare earth"" OR magnet OR ""solid rocket motor"" defense supply chain",6,120,api,
+2026-12-18,jukan,from:jukan05,0,15,api,
+2026-12-18,savunma2,"defense stocks bullish Lockheed OR Northrop OR RTX OR ""General Dynamics"" OR Kratos",0,30,api,
+2026-12-18,savunma2,"defense stocks bearish OR overvalued OR ""budget cut"" Lockheed OR Boeing OR RTX OR Palantir",0,30,api,
+2026-12-18,savunma2,defense budget NDAA,12,0,onbellek,
+2026-12-18,savunma2,defense stocks Lockheed Northrop RTX rally,20,300,api,
+2026-12-18,savunma2,defense stocks selloff OR overvalued OR downgrade,19,285,api,
+2026-12-18,ara,(from:StockSavvyShay OR from:aleabitoreddit OR from:Venu_7_ OR from:DSAkdag) defense OR Lockheed OR Northrop OR RTX OR Palantir OR Kratos,1,15,api,2133777518586921295
+2026-12-18,makro_kredi,credit spreads high yield data center debt private credit,19,285,api,2133612692019851524
+2026-12-18,makro_jeo,Lutnick export controls chips testimony China H200,20,300,api,2133593056335347942;2133708537586917711
+2026-12-18,makro_karsit,bubble overvalued memory cycle peak bear case Micron glut,19,285,api,2133705852531995055
+2026-12-18,makro_fed,Fed January rate hike odds Kalshi FedWatch,19,285,api,
+2026-12-18,makro_capex,capex hyperscaler guidance 2027 AI spending Micron,20,300,api,2133426967974473910
+2026-12-18,makro_enf,inflation PCE core jobs payrolls forecast December,18,270,api,
+2026-12-18,makro_cb,ECB BoE rate decision hike vote Lagarde Bailey,20,300,api,2133563728029471140
+2026-12-18,ara,(from:StockSavvyShay OR from:aleabitoreddit OR from:Venu_7_ OR from:DSAkdag) Micron price target raised Overweight Buy,8,120,api,
+2026-12-18,ara,(from:StockSavvyShay OR from:aleabitoreddit OR from:Venu_7_ OR from:DSAkdag) price target raised lowered upgrade downgrade AVGO META AMZN PLTR AXON COHR VRT,4,60,api,
+2026-12-18,ara,(from:StockSavvyShay OR from:aleabitoreddit OR from:Venu_7_ OR from:DSAkdag) price target upgrade downgrade BE CRWD NET NVT SITM ALAB CIEN DELL RKLB,0,15,api,

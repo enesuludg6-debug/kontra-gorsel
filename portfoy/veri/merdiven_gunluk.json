@@ -3,168 +3,168 @@
   "bizim": [
    39,
    17,
-   6.9
+   5.9
   ],
   "uzlasi": [
    40,
    17,
-   10.4
+   9.5
   ],
   "yonsuz": [
    39,
    17,
-   4.0
+   3.0
   ],
   "gecmis": [
-   26,
-   7,
-   6.9
+   24,
+   6,
+   7.0
   ],
   "ozet": {
-   "en_kotu": 26,
-   "ortalama": 36.0,
-   "fark": 14,
-   "gorus_bagli": false
+   "en_kotu": 24,
+   "ortalama": 35.5,
+   "fark": 16,
+   "gorus_bagli": true
   }
  },
  "1.5": {
   "bizim": [
    43,
-   32,
-   5.6
+   33,
+   5.7
   ],
   "uzlasi": [
    44,
-   33,
+   34,
    9.5
   ],
   "yonsuz": [
    41,
-   30,
-   1.6
+   31,
+   1.7
   ],
   "gecmis": [
-   31,
+   32,
    21,
-   1.5
+   2.0
   ],
   "ozet": {
-   "en_kotu": 31,
-   "ortalama": 39.8,
-   "fark": 13,
+   "en_kotu": 32,
+   "ortalama": 40.0,
+   "fark": 12,
    "gorus_bagli": false
   }
  },
  "2.0": {
   "bizim": [
-   41,
-   24,
-   6.8
+   38,
+   21,
+   6.6
   ],
   "uzlasi": [
-   42,
-   25,
-   10.7
+   39,
+   22,
+   10.5
   ],
   "yonsuz": [
-   37,
-   21,
-   2.8
+   35,
+   19,
+   2.7
   ],
   "gecmis": [
-   32,
-   17,
-   6.1
+   31,
+   16,
+   7.6
   ],
   "ozet": {
-   "en_kotu": 32,
-   "ortalama": 38.0,
-   "fark": 10,
+   "en_kotu": 31,
+   "ortalama": 35.8,
+   "fark": 8,
    "gorus_bagli": false
   }
  },
  "2.5": {
   "bizim": [
-   33,
-   12,
-   7.0
+   31,
+   9,
+   6.1
   ],
   "uzlasi": [
-   34,
-   13,
-   10.8
+   32,
+   9,
+   9.8
   ],
   "yonsuz": [
-   30,
-   11,
-   3.3
+   28,
+   7,
+   2.5
   ],
   "gecmis": [
-   33,
-   11,
-   10.2
+   35,
+   10,
+   11.8
   ],
   "ozet": {
-   "en_kotu": 30,
-   "ortalama": 32.5,
-   "fark": 4,
+   "en_kotu": 28,
+   "ortalama": 31.5,
+   "fark": 7,
    "gorus_bagli": false
   }
  },
  "3.0": {
   "bizim": [
-   37,
-   16,
-   6.8
+   38,
+   14,
+   5.8
   ],
   "uzlasi": [
-   38,
-   17,
-   10.4
+   39,
+   14,
+   9.2
   ],
   "yonsuz": [
-   36,
-   15,
-   3.5
+   38,
+   13,
+   2.7
   ],
   "gecmis": [
-   46,
-   19,
-   14.1
+   58,
+   23,
+   17.0
   ],
   "ozet": {
-   "en_kotu": 36,
-   "ortalama": 39.2,
-   "fark": 10,
-   "gorus_bagli": false
+   "en_kotu": 38,
+   "ortalama": 43.2,
+   "fark": 20,
+   "gorus_bagli": true
   }
  },
  "3.5": {
   "bizim": [
-   43,
-   27,
-   7.1
+   44,
+   26,
+   5.7
   ],
   "uzlasi": [
-   43,
+   44,
    27,
-   10.6
+   8.9
   ],
   "yonsuz": [
-   43,
-   27,
-   4.2
+   44,
+   26,
+   3.0
   ],
   "gecmis": [
-   55,
-   33,
-   17.3
+   63,
+   41,
+   20.0
   ],
   "ozet": {
-   "en_kotu": 43,
-   "ortalama": 46.0,
-   "fark": 12,
-   "gorus_bagli": false
+   "en_kotu": 44,
+   "ortalama": 48.8,
+   "fark": 19,
+   "gorus_bagli": true
   }
  },
  "sec": "3.5"
