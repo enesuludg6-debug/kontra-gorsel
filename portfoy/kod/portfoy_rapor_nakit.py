@@ -13,7 +13,8 @@ F = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..
 B = dict(AMZN=("Amazon", "Platform"), AVGO=("Broadcom", "AI hesaplama"), COHR=("Coherent", "Optik"), CIEN=("Ciena", "Optik"),
          VRT=("Vertiv", "Enerji ve soğutma"), NVT=("nVent", "Enerji ve soğutma"), DELL=("Dell", "Sunucu"), RKLB=("Rocket Lab", "Uzay"),
          SITM=("SiTime", "Bağlantı"), ALAB=("Astera Labs", "Bağlantı"), CBRS=("Cerebras", "YZ çipi"), BE=("Bloom Energy", "Enerji ve soğutma"),
-         DOCN=("DigitalOcean", "YZ bulutu"), NBIS=("Nebius", "YZ bulutu"))
+         DOCN=("DigitalOcean", "YZ bulutu"), NBIS=("Nebius", "YZ bulutu"),
+         CSCO=("Cisco", "Ağ altyapısı"), RBLX=("Roblox", "Oyun platformu"))
 d = json.load(open(sys.argv[1])); out = sys.argv[2]
 P = d["pozisyonlar"]; nakit = d["nakit_usd"] + d["nakit_tl_usd"]; top = sum(v for _, v in P) + nakit
 W = [(t, v / top * 100) for t, v in P]; nw = nakit / top * 100
