@@ -32,10 +32,11 @@ R = ["#DDE3EA", "#C3CCD7", "#B2BFD0", "#A0B0C4", "#8F9FB4", "#7F91A9", "#70829C"
 sat = "".join(f'<tr><td class=t>{t}<td class=a>{B[t][0]}<td class=m>{B[t][1]}<td class=w>{tr(v)}' for t, v in sorted(W, key=lambda x: -x[1]))
 if nw > 0.005: sat += f'<tr class=nk><td class=t>Nakit<td class=a>Dolar ve TL<td class=m>Bekleyen<td class=w>{tr(nw)}'  # Enes 11.12 18:15: görselde para tutarı YOK, yalnız yüzde
 band = "".join(f'<i style="flex:{v};background:{c}"></i>' for (_, v), c in zip(T, R))
-lej = "".join(f'<div><b><i style="background:{c}"></i>{tr(v, 1)}</b><span>{k}</span></div>' for (k, v), c in zip(T, R))
+lej = "".join(f'<div><b>{"" if d.get("sade") else f"<i style=\"background:{c}\"></i>"}{tr(v, 1)}</b><span>{k}</span></div>' for (k, v), c in zip(T, R))
 b = d["buyuk"]
 perf_goster = d.get("performans", True)  # False: performans bloğu gizlenir, yalnız ağırlıklar (Enes 19.12)
-hide = "" if perf_goster else ".perf{display:none!important}"
+sade = d.get("sade", False)  # True: başlık, performans ve alt şerit yok; yalnız hisse tablosu ve dağılım (Enes 19.12)
+hide = ("" if perf_goster and not sade else ".perf{display:none!important}") + (".top,.alt{display:none!important}" if sade else "")
 rh, fs, ft, fw = (53, 24, 28, 27) if (len(P) <= 10 or not perf_goster) else (34, 21, 24, 24)
 if not perf_goster and len(P) > 10: rh = 50  # 11+ pozisyonda satır yüksekliği küçülür, kart 1350 px'e sığsın
 h = f"""<meta charset=utf-8><style>
