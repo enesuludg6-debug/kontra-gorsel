@@ -570,3 +570,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 17.12 | 23:39 | SONDAKIKA | Nvidia ($NVDA); Vera Rubin 200 çipleri için bulut sağlayıcıl | logo | 6b2447f127adaf6de52af1e4 |
 | 17.12 | 00:09 | SONDAKIKA | Micron ($MU) bilanço açıklamasına girerken son 4 haftada %50 | logo | 6b2447f2d7349bdc42905507 |
 | 18.12 | 10:09 | VERI | $NVDA 17 Aralık'ta tek günde yaklaşık %11;8 yükselip 137;77  | logo | 6b24db8f87fe2d6a4473a884 |
+| 18.12 | 10:39 | VERI | $CIEN 10 Aralık bilançosunda 128 milyon dolarlık tek seferli | logo | 6b24db9093eccca857bc02a4 |
