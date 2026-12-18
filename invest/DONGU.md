@@ -516,3 +516,4 @@
 - 17.12 23:37 V4 V5 nabız: 2 tweet zamanlandı
 - 10:09 (18.12) AUTO (VERI): g/v5_NVDA.jpg (logo) - V5 nabız; zamanlı Buffer 6b24db8f87fe2d6a4473a884. Son 3 duzen: logo, logo, logo.
 - 10:39 (18.12) AUTO (VERI): g/v5_CIEN.jpg (logo) - V5 nabız; zamanlı Buffer 6b24db9093eccca857bc02a4. Son 3 duzen: logo, logo, logo.
+- 18.12 10:07 V4 V5 nabız: 2 tweet zamanlandı
