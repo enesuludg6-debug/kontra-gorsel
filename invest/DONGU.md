@@ -523,4 +523,9 @@
 - 14:40 (18.12) AUTO (VERI): g/v5_CBOE.jpg (logo) - V5 nabız; zamanlı Buffer 6b251af718f908a548cdcfea. Son 3 duzen: alinti, logo, logo.
 - 15:10 (18.12) AUTO (SONDAKIKA): yok (alinti) - V5 nabız; zamanlı Buffer 6b251af8897aab219c55f708. Son 3 duzen: logo, logo, alinti.
 - 18.12 14:37 V4 V5 nabız: 2 tweet zamanlandı
+<<<<<<< HEAD
 - 18.12 21:30 Enes '2 saattir tweet yok': 15:10'dan sonra 4 nabız boş geçti (günlük plan 14:40'ta bitti, Cuma akşamı X taramasında yalnız 3 aday). Akşam planı 3 konuyla takviye edildi; günlük ikinci plan turu 15:24'e kuruldu.
+=======
+- 21:51 (18.12) AUTO (SONDAKIKA): g/v5_NVDA.jpg (logo) - V5 nabız; zamanlı Buffer 6b25801d44cf8408dadbf6c7. Son 3 duzen: logo, alinti, logo.
+>>>>>>> d6757a6 (21:51 SONDAKIKA $NVDA yönetim kurulu Kongre'ye; Jensen Huang'ı CEO olarak ge)
+- 22:21 (18.12) AUTO (VERI): g/v5_NVDA.jpg (logo) - V5 nabız; zamanlı Buffer 6b25801e6fd6c774bcc18e66. Son 3 duzen: alinti, logo, logo.

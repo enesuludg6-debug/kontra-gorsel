@@ -575,3 +575,5 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 18.12 | 12:10 | VERI | $ORCL $CBRS: OpenAI'ın yıllık gelir hızı Kasım sonunda yakla | logo | 6b24f0cb93eccca857c32f3f |
 | 18.12 | 14:40 | VERI | 18 Aralık Cuma günü yılın son çeyreklik vadesi geldi ve hiss | logo | 6b251af718f908a548cdcfea |
 | 18.12 | 15:10 | SONDAKIKA | $DRI ve $WGO bugün ABD saatiyle 07:00'de; $CCL ise 09:15'te  | alinti | 6b251af8897aab219c55f708 |
+| 18.12 | 21:51 | SONDAKIKA | $NVDA yönetim kurulu Kongre'ye; Jensen Huang'ı CEO olarak ge | logo | 6b25801d44cf8408dadbf6c7 |
+| 18.12 | 22:21 | VERI | $NVDA çiplerini 5 yıl kiralayarak; doğrudan satmaya göre yak | logo | 6b25801e6fd6c774bcc18e66 |

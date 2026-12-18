@@ -1083,7 +1083,14 @@ arastirma claude ~1425 kredi
 2026-12-18T07:05:52.120350+00:00 BAKIYE 1532606
 2026-12-18T08:35:58.964699+00:00 tarama 3 tweet ~90 kredi mf20 2.0s
 2026-12-18T08:35:58.964699+00:00 BAKIYE 1530101
+<<<<<<< HEAD
 2026-12-18T12:13:33.809446+00:00 portfoy_gunluk_jukan ~45 kredi
 2026-12-18T12:14:02.161727+00:00 portfoy_gunluk_kurum_elektrik6 ~225 kredi
 2026-12-18T12:14:08.302912+00:00 portfoy_gunluk_kurum_elektrik6 ~240 kredi
 2026-12-18T12:14:14.138638+00:00 portfoy_gunluk_ara ~15 kredi
+=======
+2026-12-18T18:47:34.701774+00:00 tarama 44 tweet ~705 kredi mf20 2.0s
+2026-12-18T18:47:34.701774+00:00 BAKIYE 1526456
+2026-12-18T18:47:54.763404+00:00 tarama 43 tweet ~690 kredi mf20 2.0s
+2026-12-18T18:47:54.763404+00:00 BAKIYE 1526186
+>>>>>>> d6757a6 (21:51 SONDAKIKA $NVDA yönetim kurulu Kongre'ye; Jensen Huang'ı CEO olarak ge)

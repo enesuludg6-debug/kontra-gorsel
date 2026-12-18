@@ -1619,8 +1619,24 @@
 2026-12-18T17:36:24+00:00	tara.py	/twitter/tweet/advanced_search	20	300
 2026-12-18T17:36:26+00:00	tara.py	/twitter/tweet/advanced_search	1	15
 2026-12-18T17:36:28+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+<<<<<<< HEAD
 2026-12-18T12:13:34+00:00	xara.py	/twitter/tweet/advanced_search	3	45
 2026-12-18T12:14:08+00:00	xara.py	/twitter/tweet/advanced_search	15	225
 2026-12-18T12:14:09+00:00	xara.py	/twitter/tweet/advanced_search	16	240
 2026-12-18T12:14:19+00:00	xara.py	/twitter/tweet/advanced_search	0	15
 2026-12-18T18:23:26+00:00	hesap_kontrol.py	/twitter/user/last_tweets	20	300
+=======
+2026-12-18T18:47:24+00:00	tara.py	/twitter/tweet/advanced_search	17	255
+2026-12-18T18:47:26+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-18T18:47:31+00:00	tara.py	/twitter/tweet/advanced_search	17	255
+2026-12-18T18:47:31+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-18T18:47:33+00:00	tara.py	/twitter/tweet/advanced_search	10	150
+2026-12-18T18:47:34+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-18T18:47:36+00:00	hesap_kontrol.py	/twitter/user/last_tweets	20	300
+2026-12-18T18:47:42+00:00	tara.py	/twitter/tweet/advanced_search	17	255
+2026-12-18T18:47:43+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-18T18:47:51+00:00	tara.py	/twitter/tweet/advanced_search	16	240
+2026-12-18T18:47:51+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-18T18:47:53+00:00	tara.py	/twitter/tweet/advanced_search	10	150
+2026-12-18T18:47:54+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+>>>>>>> d6757a6 (21:51 SONDAKIKA $NVDA yönetim kurulu Kongre'ye; Jensen Huang'ı CEO olarak ge)
