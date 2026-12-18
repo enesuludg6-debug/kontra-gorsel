@@ -532,3 +532,4 @@
 - 18.12 21:49 V4 V5 nabız: 2 tweet zamanlandı
 - 22:09 (18.12) AUTO (VIRAL): yok (alinti) - V5 nabız; zamanlı Buffer 6b2584642b182f5020bfe781. Son 3 duzen: logo, logo, alinti.
 - 22:39 (18.12) AUTO (SONDAKIKA): g/v5_ASTS.jpg (logo) - V5 nabız; zamanlı Buffer 6b2584642b182f5020bfe782. Son 3 duzen: logo, alinti, logo.
+- 18.12 22:07 V4 V5 nabız: 2 tweet zamanlandı
