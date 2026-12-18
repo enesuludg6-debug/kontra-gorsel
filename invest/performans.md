@@ -572,3 +572,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 18.12 | 10:09 | VERI | $NVDA 17 Aralık'ta tek günde yaklaşık %11;8 yükselip 137;77  | logo | 6b24db8f87fe2d6a4473a884 |
 | 18.12 | 10:39 | VERI | $CIEN 10 Aralık bilançosunda 128 milyon dolarlık tek seferli | logo | 6b24db9093eccca857bc02a4 |
 | 18.12 | 11:40 | VIRAL | $COHR $MRVL $STM: Trendforce projeksiyonuna göre sürekli (CW | alinti | 6b24f0cb081fd37b14b33a7f |
+| 18.12 | 12:10 | VERI | $ORCL $CBRS: OpenAI'ın yıllık gelir hızı Kasım sonunda yakla | logo | 6b24f0cb93eccca857c32f3f |
