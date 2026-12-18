@@ -1640,3 +1640,18 @@
 2026-12-18T18:47:53+00:00	tara.py	/twitter/tweet/advanced_search	10	150
 2026-12-18T18:47:54+00:00	tara.py	/twitter/tweet/advanced_search	0	15
 >>>>>>> d6757a6 (21:51 SONDAKIKA $NVDA yönetim kurulu Kongre'ye; Jensen Huang'ı CEO olarak ge)
+2026-12-18T19:06:10+00:00	tara.py	/twitter/tweet/advanced_search	14	210
+2026-12-18T19:06:12+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-18T19:06:15+00:00	tara.py	/twitter/tweet/advanced_search	13	195
+2026-12-18T19:06:16+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-18T19:06:18+00:00	tara.py	/twitter/tweet/advanced_search	8	120
+2026-12-18T19:06:19+00:00	tara.py	/twitter/tweet/advanced_search	0	15
+2026-12-18T19:06:22+00:00	ekler.py	/twitter/tweet/advanced_search	10	150
+2026-12-18T19:06:24+00:00	ekler.py	/twitter/tweet/advanced_search	20	300
+2026-12-18T19:06:26+00:00	ekler.py	/twitter/tweet/advanced_search	4	60
+2026-12-18T19:06:28+00:00	ekler.py	/twitter/user/last_tweets	20	300
+2026-12-18T19:06:28+00:00	ekler.py	/twitter/user/info	0	15
+2026-12-18T19:06:29+00:00	ogren.py	/twitter/user/last_tweets	20	300
+2026-12-18T19:06:30+00:00	ogren.py	/twitter/user/last_tweets	20	300
+2026-12-18T19:06:32+00:00	ogren.py	/twitter/user/last_tweets	20	300
+2026-12-18T19:06:34+00:00	hesap_kontrol.py	/twitter/user/last_tweets	20	300

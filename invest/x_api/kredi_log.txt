@@ -1094,3 +1094,11 @@ arastirma claude ~1425 kredi
 2026-12-18T18:47:54.763404+00:00 tarama 43 tweet ~690 kredi mf20 2.0s
 2026-12-18T18:47:54.763404+00:00 BAKIYE 1526186
 >>>>>>> d6757a6 (21:51 SONDAKIKA $NVDA yönetim kurulu Kongre'ye; Jensen Huang'ı CEO olarak ge)
+2026-12-18T19:06:19.342563+00:00 tarama 35 tweet ~570 kredi mf20 2.0s
+2026-12-18T19:06:19.342563+00:00 BAKIYE 1524761
+2026-12-18T19:06:26.475256+00:00 tr 34 ~510 kredi
+2026-12-18T19:06:28.190824+00:00 performans 20 ~300 kredi
+2026-12-18T19:06:28.615451+00:00 takipci 1 ~18 kredi
+2026-12-18T22:06:29.169057+03:00 ogren_topla 20 ~300 kredi
+2026-12-18T22:06:30.385193+03:00 ogren_topla 20 ~300 kredi
+2026-12-18T22:06:32.424010+03:00 ogren_topla 20 ~300 kredi

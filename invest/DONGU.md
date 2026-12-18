@@ -530,3 +530,4 @@
 >>>>>>> d6757a6 (21:51 SONDAKIKA $NVDA yönetim kurulu Kongre'ye; Jensen Huang'ı CEO olarak ge)
 - 22:21 (18.12) AUTO (VERI): g/v5_NVDA.jpg (logo) - V5 nabız; zamanlı Buffer 6b25801e6fd6c774bcc18e66. Son 3 duzen: alinti, logo, logo.
 - 18.12 21:49 V4 V5 nabız: 2 tweet zamanlandı
+- 22:09 (18.12) AUTO (VIRAL): yok (alinti) - V5 nabız; zamanlı Buffer 6b2584642b182f5020bfe781. Son 3 duzen: logo, logo, alinti.
