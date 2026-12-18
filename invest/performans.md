@@ -569,3 +569,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 17.12 | 22:40 | SONDAKIKA | FCC; "hafif lisanslama" düzenlemesini 3-0 oyla onayladı. Ope | logo | 6b2432f9b5fafaab5ff66634 |
 | 17.12 | 23:39 | SONDAKIKA | Nvidia ($NVDA); Vera Rubin 200 çipleri için bulut sağlayıcıl | logo | 6b2447f127adaf6de52af1e4 |
 | 17.12 | 00:09 | SONDAKIKA | Micron ($MU) bilanço açıklamasına girerken son 4 haftada %50 | logo | 6b2447f2d7349bdc42905507 |
+| 18.12 | 10:09 | VERI | $NVDA 17 Aralık'ta tek günde yaklaşık %11;8 yükselip 137;77  | logo | 6b24db8f87fe2d6a4473a884 |
