@@ -117,8 +117,71 @@ tarih,kurum,hisse,tur,yon,not_once,not_sonra,hedef_once,hedef_sonra,fiyat_o_gun,
 2026-12-10,Citi,AVGO,yazi,0,Buy,Buy,515,515,,"Buy ve 515 hedef yinelendi, 2027 en iyi çip seçimi; UYARI: dosyada Citi AVGO 27.10 Buy→Neutral kayıtlı (marketbeat), Stocktwits 10.12 Buy diyor; çelişki doğrulanamadı",kismen,kismen,https://stocktwits.com/news/equity/markets/broadcom-could-benefit-from-google-asking-for-more-not-less-citi-says-naming-avgo-stock-its-top-2027-chip-pick/cN5NT5DR9xf
 2026-12-13,J.P. Morgan,MU,yazi,+,Overweight,Overweight,,,756.75,Bellek sektörü Overweight; 2 yılda >%40; hedef bildirilmedi,hayir,hayir,https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-in-focus-memory-stocks-could-rally-40-even-as-chip-prices-cool-jp-morgan-reportedly-says-bof-a-sees-2-trillion-market/cN5vK9zR9C9
 2026-12-13,BofA/Merrill,MU,yazi,+,,,,,756.75,"Bellek 2030 pazar tahmini 2,0 tn $; fiyat direnci sürüyor; not ve hedef bu kaynakta yok (14.12 hedef 1550→950 dosyada)",hayir,kurum sektöre görüş vermedi,https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-in-focus-memory-stocks-could-rally-40-even-as-chip-prices-cool-jp-morgan-reportedly-says-bof-a-sees-2-trillion-market/cN5vK9zR9C9
-2026-10-30,Morgan Stanley,LMT,not,+,Equal-weight,Overweight,690,835,,F-35 için en az 850 uçaklık 10 yıllık çerçeve; F-35 LMT gelirinin ~%30'u,,,news.bgov.com Lockheed F-35 deal drives new Morgan Stanley bull
-2026-10-14,Bernstein,LMT,hedef,-,Market Perform,Market Perform,629,564,,FY27 bütçe Kongre'de tıkalı; savunma 3Ç kurulumu zor; seçim öncesi yardımcı katalizör yok,,,stocktwits.com (The Fly) LMT PT cut Bernstein
-2026-05-26,Jefferies,NOC,hedef,-,Hold,Hold,660,620,557.47,B-21 2027'de ~başabaş (~100 bp seyrelme); silah payı sınırlı: büyüme emsalin ~1 puan gerisinde,,,stockopedia.com Jefferies lowers Northrop PT
-2026-05-18,Citi,LMT,hedef,-,Neutral,Neutral,675,571,518.41,"CR riski, sabit fiyatlı program riski, önce havacılık sonra savunma sıralaması",,,247wallst.com Citi LMT PT 571
-2026-06-03,Bernstein,LHX,yazi,+,Outperform,Outperform,,405,,"Sektörde ilk tercih (uzay, füze/füze savunma, otonom, karşı-drone); LMT 614, NOC 660, RTX 208, GD 398, HII 387 Market Perform",,,marketscreener.com US Defense valuations back to normal
+2026-10-30,Morgan Stanley,LMT,not,+,Equal-weight,Overweight,690,835,,F-35 için en az 850 uçaklık 10 yıllık çerçeve; F-35 LMT gelirinin ~%30'u,evet,evet,news.bgov.com Lockheed F-35 deal drives new Morgan Stanley bull
+2026-10-14,Bernstein,LMT,hedef,-,Market Perform,Market Perform,629,564,,FY27 bütçe Kongre'de tıkalı; savunma 3Ç kurulumu zor; seçim öncesi yardımcı katalizör yok,veri yok,kurum sektöre görüş vermedi,stocktwits.com (The Fly) LMT PT cut Bernstein
+2026-05-26,Jefferies,NOC,hedef,-,Hold,Hold,660,620,557.47,B-21 2027'de ~başabaş (~100 bp seyrelme); silah payı sınırlı: büyüme emsalin ~1 puan gerisinde,veri yok,kurum sektöre görüş vermedi,stockopedia.com Jefferies lowers Northrop PT
+2026-05-18,Citi,LMT,hedef,-,Neutral,Neutral,675,571,518.41,"CR riski, sabit fiyatlı program riski, önce havacılık sonra savunma sıralaması",hayir,evet,247wallst.com Citi LMT PT 571
+2026-06-03,Bernstein,LHX,yazi,+,Outperform,Outperform,,405,,"Sektörde ilk tercih (uzay, füze/füze savunma, otonom, karşı-drone); LMT 614, NOC 660, RTX 208, GD 398, HII 387 Market Perform",veri yok,kurum sektöre görüş vermedi,marketscreener.com US Defense valuations back to normal
+2026-12-15,Citi,VRT,hedef,-,Buy,Buy,362,275,181.13,Hedef 22x 2028 EPS (5y ort. ~27x): getiri çarpandan değil kazanç artışından; ana risk neocloud finansmanı (Nvidia uyarısı) ve 2Ç'de proje takvimi kayması,hayir,kurum sektöre görüş vermedi,https://www.tikr.com/blog/60-upside-for-vertiv-citi-thinks-so-and-heres-how
+2026-12-15,Goldman Sachs,VRT,hedef,-,Buy,Buy,313,236,181.13,gerekçe kaynakta yok,hayir,kismen,https://www.tipranks.com/stocks/vrt/forecast
+2026-12-09,UBS,VRT,hedef,0,Buy,Buy,,370,181.13,"Buy teyit, hedef 370; gerekçe kaynakta yok",kismen,kismen,https://www.tipranks.com/stocks/vrt/forecast
+2026-12-04,Jefferies,VRT,hedef,-,Hold,Hold,265,210,181.13,"Hold korundu, hedef kesildi; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/vrt/forecast
+2026-12-03,BMO,VRT,hedef,-,Buy,Buy,331,279,181.13,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/vrt/forecast
+2026-12-01,Bernstein,VRT,hedef,0,Buy,Buy,,376,181.13,"Buy teyit, hedef 376; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/vrt/forecast
+2026-11-24,Evercore ISI,VRT,hedef,-,Buy,Buy,325,275,181.13,Hedef 22x 2028 EPS: toparlanma çarpandan değil kazançtan; seçim sonrası DC inşaat yavaşlama kaygısı ve siparişi her çeyrek vermemesi risk,veri yok,kurum sektöre görüş vermedi,https://www.tikr.com/blog/vertiv-lost-11-in-a-month-evercore-cut-its-target-but-still-sees-58-upside
+2026-11-23,Baird,VRT,not,-,Buy,Hold,320,200,181.13,"Bilanço sağlam ama AI veri merkezi duyarlılığı düzelene kadar ""alıcı grevi"" beklentisi; çok endişe fiyatlanmış ama katalizör yok",veri yok,kurum sektöre görüş vermedi,https://stocktwits.com/news-articles/markets/equity/vrt-shares-in-focus-as-baird-says-wall-of-worry-is-too-high-despite-strong-fundamentals-what-the-analyst-sees/cNbYCnWR9Sw
+2026-11-19,BofA/Merrill,VRT,not,0,Buy,Buy,,,181.13,"Buy teyit, hedef yok; gerekçe kaynakta yok (Tikr 25.11: BofA VRT'yi US 1 List'ten çıkarmış, birincil teyit yok)",kismen,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/vrt/forecast
+2026-10-29,KeyBanc,VRT,hedef,0,Buy,Buy,,325,181.13,"Buy, hedef 325; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/vrt/forecast
+2026-10-29,Mizuho,VRT,hedef,+,Buy,Buy,280,300,181.13,Bilanço sonrası hedef artırıldı; gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/vrt/forecast
+2026-12-03,Roth MKM,BE,hedef,0,Hold,Hold,,230,192.02,"Hold teyit, hedef 230; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/be/forecast
+2026-12-02,Bernstein,BE,hedef,0,Hold,Hold,,306,192.02,"Hold teyit, hedef 306; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/be/forecast
+2026-12-01,Jefferies,BE,hedef,-,Hold,Hold,242,227,192.02,"Hold korundu, hedef kesildi; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/be/forecast
+2026-11-30,UBS,BE,hedef,0,Buy,Buy,,350,192.02,"Buy teyit, hedef 350; gerekçe kaynakta yok",kismen,kismen,https://www.tipranks.com/stocks/be/forecast
+2026-11-30,Citi,BE,hedef,0,Hold,Hold,,284,192.02,"Hold teyit, hedef 284; gerekçe kaynakta yok",kismen,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/be/forecast
+2026-11-30,J.P. Morgan,BE,hedef,0,Buy,Buy,,292,192.02,"Buy teyit, hedef 292; gerekçe kaynakta yok",kismen,kismen,https://www.tipranks.com/stocks/be/forecast
+2026-11-24,Morgan Stanley,BE,yazi,+,Buy,Buy,,335,192.02,"Satış fazla gitti: seçim sonrası fuel cell değer önerisi güçlü, eylülden beri >2,8 GW yeni fırsat, fiyat 2030 için ~3 GW (MS 6 GW) fiyatlıyor; risk: fatura edilmemiş gelir nakitten hızlı artıyor (FCF -181 mn $)",evet,kurum sektöre görüş vermedi,https://www.tikr.com/blog/morgan-stanleys-335-target-says-bloom-energys-selloff-went-too-far
+2026-11-20,BMO,BE,not,+,Hold,Buy,260,230,192.02,"Not yükseltildi (TipRanks), hedef 260 -> 230; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/be/forecast
+2026-11-09,RBC,BE,hedef,0,Buy,Buy,,335,192.02,"Buy teyit, hedef 335; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/be/forecast
+2026-10-26,Evercore ISI,BE,hedef,0,Buy,Buy,,350,192.02,"Buy teyit, hedef 350; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/be/forecast
+2026-12-15,Citi,NVT,hedef,-,Buy,Buy,200,182,115.46,gerekçe kaynakta yok,hayir,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/nvt/forecast
+2026-12-14,Clear Street,NVT,hedef,-,Buy,Buy,260,225,115.46,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/nvt/forecast
+2026-12-03,BMO,NVT,hedef,-,Buy,Buy,183,152,115.46,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/nvt/forecast
+2026-12-01,Bernstein,NVT,hedef,0,Buy,Buy,,233,115.46,"Buy teyit, hedef 233; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/nvt/forecast
+2026-11-23,Baird,NVT,hedef,-,Buy,Buy,200,125,115.46,Hedef sert kesildi; aynı gün VRT'de alıcı grevi gerekçesi (sektör duyarlılığı); NVT'ye özel not kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/nvt/forecast
+2026-11-02,KeyBanc,NVT,hedef,0,Buy,Buy,,185,115.46,"Buy teyit, hedef 185; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/nvt/forecast
+2026-11-01,RBC,NVT,hedef,0,Buy,Buy,,208,115.46,"Buy teyit, hedef 208; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/nvt/forecast
+2026-12-14,Goldman Sachs,FPS,hedef,-,Buy,Buy,44,34,22.1,gerekçe kaynakta yok,hayir,kismen,https://www.tipranks.com/stocks/fps/forecast
+2026-12-14,Clear Street,FPS,hedef,-,Buy,Buy,58,52,22.1,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/fps/forecast
+2026-12-07,J.P. Morgan,FPS,hedef,-,Buy,Buy,35,32,22.1,gerekçe kaynakta yok,evet,kismen,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-12-03,BofA/Merrill,FPS,hedef,0,Buy,Buy,,55,22.1,"Buy teyit, hedef 55; gerekçe kaynakta yok",kismen,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/fps/forecast
+2026-11-23,Baird,FPS,hedef,-,Buy,Buy,38,27,22.1,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-11-20,Morgan Stanley,FPS,hedef,-,Hold,Hold,45,40,22.1,gerekçe kaynakta yok,hayir,kurum sektöre görüş vermedi,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-11-18,Roth MKM,FPS,hedef,0,Buy,Buy,,42,22.1,"Buy, hedef 42; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/fps/forecast
+2026-11-18,Jefferies,FPS,hedef,-,Buy,Buy,36,34,22.1,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/fps/forecast
+2026-11-17,Wells Fargo,FPS,hedef,-,Hold,Hold,44,25,22.1,"Hold korundu, hedef 44 -> 25 (yaklaşık -%43); gerekçe kaynakta yok",hayir,kismen,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-11-13,TD Cowen,FPS,hedef,-,Buy,Buy,76,55,22.1,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-11-13,KeyBanc,FPS,hedef,-,Buy,Buy,60,46,22.1,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-11-13,Bernstein,FPS,hedef,-,Buy,Buy,48,33,22.1,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-11-13,Oppenheimer,FPS,hedef,-,Buy,Buy,60,40,22.1,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-11-11,J.P. Morgan,FPS,hedef,-,Buy,Buy,49,35,22.1,gerekçe kaynakta yok,evet,kismen,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-10-02,Bernstein,FPS,not,+,,Buy,,48,22.1,"Outperform ile kapsam başlattı, hedef 48; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.benzinga.com/quote/fps/analyst-ratings
+2026-12-01,Needham,VICR,hedef,-,Buy,Buy,350,250,146.65,Hedef çarpan düşüşü yüzünden kesildi; hiper ölçekli ile yeni VPD lisansı (Google varsayımı) 2027-28 royalty gelirini modelden yüksek yapabilir,veri yok,kurum sektöre görüş vermedi,https://stocktwits.com/news-articles/markets/equity/vicor-s-hyperscaler-deal-could-drive-higher-than-expected-licensee-royalty-revenue-says-needham/cNP6hQbR9oM
+2026-10-21,Roth MKM,VICR,hedef,-,Buy,Buy,375,360,146.65,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/VICR/forecast
+2026-10-05,Craig-Hallum,VICR,hedef,0,Buy,Buy,,450,146.65,"Buy teyit, hedef 450; gerekçe kaynakta yok",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/VICR/forecast
+2026-10-01,Needham,VICR,hedef,+,Buy,Buy,320,350,146.65,gerekçe kaynakta yok,veri yok,kurum sektöre görüş vermedi,https://stockanalysis.com/stocks/vicr/forecast/
+2026-12-15,Wells Fargo,ETN,not,-,Buy,Hold,485,365,331.68,Düşürüldü; gerekçe kaynakta yok,hayir,evet,https://www.tipranks.com/stocks/etn/forecast
+2026-12-15,Citi,ETN,hedef,-,Buy,Buy,498,457,331.68,gerekçe kaynakta yok,hayir,evet,https://www.tipranks.com/stocks/etn/forecast
+2026-12-07,J.P. Morgan,ETN,hedef,-,Hold,Hold,395,382,331.68,gerekçe kaynakta yok,evet,evet,https://www.tipranks.com/stocks/etn/forecast
+2026-12-10,BofA/Merrill,ETN,hedef,0,Buy,Buy,,490,331.68,"Buy teyit, hedef 490; gerekçe kaynakta yok",kismen,kismen,https://www.tipranks.com/stocks/etn/forecast
+2026-12-09,UBS,ETN,hedef,0,Buy,Buy,,480,331.68,"Buy teyit, hedef 480; gerekçe kaynakta yok",kismen,kismen,https://www.tipranks.com/stocks/etn/forecast
+2026-12-17,Morgan Stanley,GEV,hedef,-,Buy,Buy,1350,1250,767.07,gerekçe kaynakta yok,hayir,evet,https://www.tipranks.com/stocks/gev/forecast
+2026-12-15,Citi,GEV,not,+,Hold,Buy,1000,988,767.07,"Yükseltildi (TipRanks), hedef 1000 -> 988; gerekçe kaynakta yok",evet,evet,https://www.tipranks.com/stocks/gev/forecast
+2026-12-07,J.P. Morgan,GEV,not,-,Buy,Hold,1000,950,767.07,Düşürüldü; sipariş zirvesi okuması (oturum 1 notu); gerekçe kaynakta yok,evet,evet,https://www.tipranks.com/stocks/gev/forecast
+2026-12-04,Redburn,GEV,not,-,Buy,Hold,1200,590,767.07,"Kapasite 20 -> 30 GW artıyor, talep kesinliği azalıyor (oturum 3 notu)",veri yok,kurum sektöre görüş vermedi,https://www.tipranks.com/stocks/gev/forecast
+2026-12-16,BofA/Merrill,GEV,hedef,0,Buy,Buy,,1310,767.07,"Buy teyit, hedef 1310; gerekçe kaynakta yok",kismen,kismen,https://www.tipranks.com/stocks/gev/forecast
+2026-12-15,Citi,PWR,hedef,-,Buy,Buy,882,851,652.51,gerekçe kaynakta yok,hayir,evet,https://www.tipranks.com/stocks/pwr/forecast
+2026-11-18,Morgan Stanley,PWR,not,0,,Hold,,636,652.51,"Hold ile kapsam başlattı, hedef 636; gerekçe kaynakta yok",kismen,kismen,https://www.tipranks.com/stocks/pwr/forecast
+2026-12-16,Morgan Stanley,LHX,hedef,-,Buy,Buy,402,307,,"2027 savunma görünümü: sektöre yapıcı ama hisse seçimi 2027'de daha önemli; hedef kesildi, not korundu",hayir,evet,https://x.com/SpaceInvestor_/status/2133240232233377936
+2026-12-16,Morgan Stanley,LMT,hedef,-,Overweight,Overweight,835,696,,"2027 savunma görünümü: sektöre yapıcı ama hisse seçimi 2027'de daha önemli; hedef kesildi, not korundu",hayir,evet,https://x.com/SpaceInvestor_/status/2133240232233377936
+2026-12-16,Morgan Stanley,NOC,hedef,-,Overweight,Overweight,765,627,,"2027 savunma görünümü: sektöre yapıcı ama hisse seçimi 2027'de daha önemli; hedef kesildi, not korundu",hayir,evet,https://x.com/SpaceInvestor_/status/2133240232233377936
+2026-12-16,Morgan Stanley,GD,not,-,Overweight,Underweight,480,400,,2027 savunma görünümü: sektöre yapıcı ama hisse seçimi 2027'de daha önemli; GD çift kademe indirildi,hayir,evet,https://x.com/SpaceInvestor_/status/2133240232233377936

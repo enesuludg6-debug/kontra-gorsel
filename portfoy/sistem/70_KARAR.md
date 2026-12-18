@@ -202,3 +202,4 @@ Amaç zinciri: makro → sektör performansı → günün hisse listesi → beta
 - Evren yalnız Enes'in havuzu; havuz dışı/ABD dışı ayrı satırda, öneriye girmez.
 - Beta merdivenindeki her hissenin rolü/artısı/eksisi yalnız kurum gerekçesiyle yazılır (kurumların sevdiği sektör, kaç kurumun favorisi, kaçınan kurum, son 90 gün not/hedef hareketi, uyumsuz parantez); ayı kaybı yalnız bilgi.
 - Duyarlılık testi (sağlam/kırılgan): sektör/hisse payı 0,3-0,7 oynatılınca ilk 10'da kalma oranı.
+- K2 (18.12): uzlaşı kurumlarından (kurum_gorus.csv) hiçbiri son 180 günde hisse için not/hedef yazmadıysa hisse kısmı en çok 5 (nötr); tema çıkarımı tek başına kurum favorisi saymaz (ilk örnek VICR).

@@ -256,6 +256,12 @@ try:
         UZS[c["sektor"]] = max(0.0, min(10.0, 5 + 0.625 * c["net"]))
         if str(c["makro_uyum"]).startswith("uyumsuz"): UZN[c["sektor"]] = "kurumların kendi makrosuyla " + c["makro_uyum"]
     for r in csv.DictReader(open(V("kurum_secim.csv"))): UZH[r["hisse"]] = float(r["kurum_uyumu"])
+    # K2 (18.12): uzlaşı kurumlarından (kurum_gorus.csv) hiçbiri son 180 günde hisse için not/hedef yazmadıysa hisse kısmı en çok 5 (nötr): yalnız tema çıkarımıyla kurum favorisi sayılmaz
+    _KG = {r["kurum"] for r in csv.DictReader(open(V("kurum_gorus.csv")))}
+    import datetime as _dtm; _sin = (_dtm.date.today() - _dtm.timedelta(days=180)).isoformat()
+    KAPSAM = {r["hisse"] for r in csv.DictReader(open(V("kurum_hisse.csv"))) if r["kurum"] in _KG and r["tarih"] >= _sin and r.get("tur") != "cikarim"}
+    for _h in list(UZH):
+        if _h not in KAPSAM and UZH[_h] > 5: UZH[_h] = 5.0
 except FileNotFoundError: pass
 SON = []
 for h, x, n, notlar in SAT:
@@ -277,7 +283,7 @@ for h, x, n, notlar in SAT:
     # B10 (Enes 17.12 00:54): güven puanı en önemli gösterge → 0,35 rakip güveni + 0,45 harman + 0,20 hisse göreceli gücü
     # UZ1 (Enes 17.12 11:23: "bizim ne düşündüğümüz önemli değil; kurumların ortak noktası"): harman artık KURUM UZLAŞISI =
     # 0,5 × sektörün kurum uzlaşı puanı + 0,5 × hissenin kurum uyumu (kurum.py). Bizim makro-sektör harmanı yalnız bilgi sütunu.
-    if UZS and h in UZH: harman = 0.5 * UZS.get(sec, 5.0) + 0.5 * UZH[h]; notlar = notlar + [f"kurum uzlaşısı: sektör {UZS.get(sec, 5.0):.1f}, hisse {UZH[h]:.1f}" + (f" ({UZN[sec]})" if UZN.get(sec) else "")]
+    if UZS and h in UZH: harman = 0.5 * UZS.get(sec, 5.0) + 0.5 * UZH[h]; notlar = notlar + ([] if h in KAPSAM else ["uzlaşı kurumlarından kapsayan yok: hisse kısmı 5 tavan (K2)"]) + [f"kurum uzlaşısı: sektör {UZS.get(sec, 5.0):.1f}, hisse {UZH[h]:.1f}" + (f" ({UZN[sec]})" if UZN.get(sec) else "")]
     # K1 (Enes 18.12 09:09: "güven olayını kaldır, sadece kurumlara odaklanmıştık"): hisse puanı YALNIZ kurum uzlaşısı.
     # Rakip güveni ve göreceli güç puana girmez, yalnız bilgi notu olarak yazılır; bonus yok.
     top = harman

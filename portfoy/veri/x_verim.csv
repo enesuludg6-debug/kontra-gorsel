@@ -17,7 +17,7 @@ tarih,etiket,sorgu,donen,kredi,kaynak,kullanilan
 2026-12-18,savunma2,"defense stocks bearish OR overvalued OR ""budget cut"" Lockheed OR Boeing OR RTX OR Palantir",0,30,api,
 2026-12-18,savunma2,defense budget NDAA,12,0,onbellek,
 2026-12-18,savunma2,defense stocks Lockheed Northrop RTX rally,20,300,api,
-2026-12-18,savunma2,defense stocks selloff OR overvalued OR downgrade,19,285,api,
+2026-12-18,savunma2,defense stocks selloff OR overvalued OR downgrade,19,285,api,2133240232233377936
 2026-12-18,ara,(from:StockSavvyShay OR from:aleabitoreddit OR from:Venu_7_ OR from:DSAkdag) defense OR Lockheed OR Northrop OR RTX OR Palantir OR Kratos,1,15,api,2133777518586921295
 2026-12-18,makro_kredi,credit spreads high yield data center debt private credit,19,285,api,2133612692019851524
 2026-12-18,makro_jeo,Lutnick export controls chips testimony China H200,20,300,api,2133593056335347942;2133708537586917711
@@ -29,3 +29,12 @@ tarih,etiket,sorgu,donen,kredi,kaynak,kullanilan
 2026-12-18,ara,(from:StockSavvyShay OR from:aleabitoreddit OR from:Venu_7_ OR from:DSAkdag) Micron price target raised Overweight Buy,8,120,api,
 2026-12-18,ara,(from:StockSavvyShay OR from:aleabitoreddit OR from:Venu_7_ OR from:DSAkdag) price target raised lowered upgrade downgrade AVGO META AMZN PLTR AXON COHR VRT,4,60,api,
 2026-12-18,ara,(from:StockSavvyShay OR from:aleabitoreddit OR from:Venu_7_ OR from:DSAkdag) price target upgrade downgrade BE CRWD NET NVT SITM ALAB CIEN DELL RKLB,0,15,api,
+2026-12-18,jukan,from:jukan05,3,45,api,
+2026-12-18,kurum_elektrik6,VICR price target,9,0,onbellek,
+2026-12-18,kurum_elektrik6,FPS upgrade Forgent,15,225,api,
+2026-12-18,kurum_elektrik6,Vertiv VRT analyst top pick 2027,16,240,api,2132947563183800558;2133142460389806352
+2026-12-18,kurum_elektrik6,nVent NVT price target,12,0,onbellek,
+2026-12-18,ara,(from:StockSavvyShay OR from:aleabitoreddit OR from:Venu_7_ OR from:DSAkdag) Vertiv nVent Bloom Energy price target,0,15,api,
+2026-12-18,kurum_elektrik6,Bloom Energy BE price target raised,8,0,onbellek,
+2026-12-18,kurum_elektrik6,Forgent Power FPS price target,5,0,onbellek,
+2026-12-18,kurum_elektrik6,Eaton GE Vernova top pick 2027 data center power,15,0,onbellek,
