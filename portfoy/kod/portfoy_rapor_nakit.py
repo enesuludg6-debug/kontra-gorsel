@@ -14,7 +14,10 @@ B = dict(AMZN=("Amazon", "Platform"), AVGO=("Broadcom", "AI hesaplama"), COHR=("
          VRT=("Vertiv", "Enerji ve soğutma"), NVT=("nVent", "Enerji ve soğutma"), DELL=("Dell", "Sunucu"), RKLB=("Rocket Lab", "Uzay"),
          SITM=("SiTime", "Bağlantı"), ALAB=("Astera Labs", "Bağlantı"), CBRS=("Cerebras", "YZ çipi"), BE=("Bloom Energy", "Enerji ve soğutma"),
          DOCN=("DigitalOcean", "YZ bulutu"), NBIS=("Nebius", "YZ bulutu"),
-         CSCO=("Cisco", "Ağ altyapısı"), RBLX=("Roblox", "Oyun platformu"))
+         CSCO=("Cisco", "Ağ altyapısı"), RBLX=("Roblox", "Oyun platformu"),
+         META=("Meta Platforms", "Sosyal medya & YZ"), GEV=("GE Vernova", "Enerji ve altyapı", "Enerji ve soğutma"), AXON=("Axon Enterprise", "Savunma"),
+         CAT=("Caterpillar", "Ağır sanayi"), BWXT=("BWX Technologies", "Nükleer enerji"), MELI=("MercadoLibre", "E-ticaret"),
+         RTX=("RTX Corporation", "Savunma ve havacılık", "Savunma"), TEM=("Tempus AI", "YZ sağlık"))  # 3. eleman: dağılım grubu (yoksa tema)
 d = json.load(open(sys.argv[1])); out = sys.argv[2]
 P = d["pozisyonlar"]; nakit = d["nakit_usd"] + d["nakit_tl_usd"]; top = sum(v for _, v in P) + nakit
 W = [(t, v / top * 100) for t, v in P]; nw = nakit / top * 100
@@ -23,14 +26,15 @@ im = lambda v, n=2: "—" if v is None else ("-" if round(v, n) < 0 else "+") + 
 cl = lambda v: "" if v is None else ("n" if v < 0 else "p")
 para = lambda v: f"{v:,.0f}".replace(",", ".")
 T = {}
-for t, v in W: T[B[t][1]] = T.get(B[t][1], 0) + v
+for t, v in W: T[B[t][-1]] = T.get(B[t][-1], 0) + v
 T = sorted(T.items(), key=lambda x: -x[1]) + ([("Nakit", nw)] if nw > 0.005 else [])
-R = ["#DDE3EA", "#C3CCD7", "#A9B6C6", "#8F9FB4", "#7C8DA3", "#667890", "#566981", "#2A3646"]
+R = ["#DDE3EA", "#C3CCD7", "#B2BFD0", "#A0B0C4", "#8F9FB4", "#7F91A9", "#70829C", "#617491", "#566981", "#4A5C74", "#3D4E64", "#2A3646"]
 sat = "".join(f'<tr><td class=t>{t}<td class=a>{B[t][0]}<td class=m>{B[t][1]}<td class=w>{tr(v)}' for t, v in sorted(W, key=lambda x: -x[1]))
 if nw > 0.005: sat += f'<tr class=nk><td class=t>Nakit<td class=a>Dolar ve TL<td class=m>Bekleyen<td class=w>{tr(nw)}'  # Enes 11.12 18:15: görselde para tutarı YOK, yalnız yüzde
 band = "".join(f'<i style="flex:{v};background:{c}"></i>' for (_, v), c in zip(T, R))
 lej = "".join(f'<div><b><i style="background:{c}"></i>{tr(v, 1)}</b><span>{k}</span></div>' for (k, v), c in zip(T, R))
 b = d["buyuk"]
+rh, fs, ft, fw = (53, 24, 28, 27) if len(P) <= 10 else (34, 21, 24, 24)  # 11+ pozisyonda satır yüksekliği küçülür, kart 1350 px'e sığsın
 h = f"""<meta charset=utf-8><style>
 @font-face{{font-family:S;src:url(file://{F}/InstrumentSerif-Regular.ttf)}}@font-face{{font-family:M;src:url(file://{F}/JetBrainsMono.ttf);font-weight:100 800}}
 *{{box-sizing:border-box;margin:0}}body{{width:1080px;height:1350px;background:#0A1018;color:#EEF1F4;font-family:M;padding:62px 68px 50px;display:flex;flex-direction:column;font-variant-numeric:tabular-nums}}
@@ -38,8 +42,8 @@ h = f"""<meta charset=utf-8><style>
 .perf{{display:grid;grid-template-columns:1.25fr 1fr;padding:28px 0 26px;border-bottom:1px solid #263342}}
 .l{{font-size:22px;color:#9AA7B6}}.y{{font:400 150px/.95 S;letter-spacing:-4px;margin-top:8px}}
 table{{border-collapse:collapse;width:100%}}.k{{align-self:end}}.k td,.k th{{font-size:23px;font-weight:400;text-align:right;padding:10px 0}}.k th{{color:#9AA7B6}}.k tr>*:first-child{{text-align:left}}.k tr+tr>*{{border-top:1px solid #1B2633}}.k .b td{{font-weight:700}}
-.h{{margin:18px 0 26px;border-bottom:1px solid #263342}}.h th{{font-size:20px;font-weight:400;color:#9AA7B6;text-align:left;padding-bottom:10px}}.h td{{border-top:1px solid #1B2633;height:53px;font-size:24px}}
-.h .t{{font-weight:700;font-size:28px;width:170px}}.h .a{{width:280px}}.h .m{{color:#9AA7B6;font-size:21px}}.h .w,.h th.r{{text-align:right}}.h .w{{width:150px;font-weight:700;font-size:27px}}
+.h{{margin:18px 0 26px;border-bottom:1px solid #263342}}.h th{{font-size:20px;font-weight:400;color:#9AA7B6;text-align:left;padding-bottom:10px}}.h td{{border-top:1px solid #1B2633;height:{rh}px;font-size:{fs}px}}
+.h .t{{font-weight:700;font-size:{ft}px;width:170px}}.h .a{{width:280px}}.h .m{{color:#9AA7B6;font-size:21px}}.h .w,.h th.r{{text-align:right}}.h .w{{width:150px;font-weight:700;font-size:{fw}px}}
 .h tr.nk td{{border-top:2px solid #3A4A60}}.h tr.nk .t,.h tr.nk .w{{color:#C9D2DC}}.p{{color:#6CCB9F}}.n{{color:#EE7C72}}
 .band{{display:flex;gap:4px;height:20px;flex-shrink:0;margin-top:12px}}.lej{{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;margin-top:14px}}
 .lej b{{display:flex;align-items:center;gap:8px;font-size:23px}}.lej b i{{width:12px;height:12px;display:inline-block}}.lej span{{display:block;font-size:18px;color:#9AA7B6;margin-top:3px;padding-left:20px}}
