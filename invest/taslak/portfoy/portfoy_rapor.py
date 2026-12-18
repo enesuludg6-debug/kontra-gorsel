@@ -5,7 +5,7 @@ import sys, os, subprocess, tempfile, json, urllib.request, datetime as D
 F = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "font"))
 B = dict(CBRS=("Cerebras", "YZ çipi"), RKLB=("Rocket Lab", "Uzay"), VRT=("Vertiv", "Enerji ve soğutma"), DOCN=("DigitalOcean", "YZ bulutu"),
          BE=("Bloom Energy", "Enerji ve soğutma"), COHR=("Coherent", "Optik"), SITM=("SiTime", "Bağlantı"), NBIS=("Nebius", "YZ bulutu"),
-         AVGO=("Broadcom", "AI hesaplama"), CIEN=("Ciena", "Optik"), CSCO=("Cisco", "Ağ altyapısı"))
+         AVGO=("Broadcom", "AI hesaplama"), CIEN=("Ciena", "Optik"), CSCO=("Cisco", "Ağ altyapısı"), RBLX=("Roblox", "Oyun platformu"))
 out, tarih, gun = sys.argv[1], sys.argv[2], D.date.fromisoformat(sys.argv[3]); ytd, gg = float(sys.argv[4]), float(sys.argv[5])
 P = [(a.split("=")[0], float(a.split("=")[1])) for a in sys.argv[6:]]; assert abs(sum(v for _, v in P) - 100) < .05
 def veri(t):
