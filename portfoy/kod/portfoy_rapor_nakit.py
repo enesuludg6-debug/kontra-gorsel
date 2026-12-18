@@ -34,10 +34,13 @@ if nw > 0.005: sat += f'<tr class=nk><td class=t>Nakit<td class=a>Dolar ve TL<td
 band = "".join(f'<i style="flex:{v};background:{c}"></i>' for (_, v), c in zip(T, R))
 lej = "".join(f'<div><b><i style="background:{c}"></i>{tr(v, 1)}</b><span>{k}</span></div>' for (k, v), c in zip(T, R))
 b = d["buyuk"]
-rh, fs, ft, fw = (53, 24, 28, 27) if len(P) <= 10 else (34, 21, 24, 24)  # 11+ pozisyonda satır yüksekliği küçülür, kart 1350 px'e sığsın
+perf_goster = d.get("performans", True)  # False: performans bloğu gizlenir, yalnız ağırlıklar (Enes 19.12)
+hide = "" if perf_goster else ".perf{display:none!important}"
+rh, fs, ft, fw = (53, 24, 28, 27) if (len(P) <= 10 or not perf_goster) else (34, 21, 24, 24)
+if not perf_goster and len(P) > 10: rh = 50  # 11+ pozisyonda satır yüksekliği küçülür, kart 1350 px'e sığsın
 h = f"""<meta charset=utf-8><style>
 @font-face{{font-family:S;src:url(file://{F}/InstrumentSerif-Regular.ttf)}}@font-face{{font-family:M;src:url(file://{F}/JetBrainsMono.ttf);font-weight:100 800}}
-*{{box-sizing:border-box;margin:0}}body{{width:1080px;height:1350px;background:#0A1018;color:#EEF1F4;font-family:M;padding:62px 68px 50px;display:flex;flex-direction:column;font-variant-numeric:tabular-nums}}
+*{{box-sizing:border-box;margin:0}}{hide}body{{width:1080px;height:1350px;background:#0A1018;color:#EEF1F4;font-family:M;padding:62px 68px 50px;display:flex;flex-direction:column;font-variant-numeric:tabular-nums}}
 .top{{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid #EEF1F4;padding-bottom:20px}}.top h1{{font:400 58px/1 S;letter-spacing:-.5px}}.top span{{font-size:23px;color:#9AA7B6}}
 .perf{{display:grid;grid-template-columns:1.25fr 1fr;padding:28px 0 26px;border-bottom:1px solid #263342}}
 .l{{font-size:22px;color:#9AA7B6}}.y{{font:400 150px/.95 S;letter-spacing:-4px;margin-top:8px}}
