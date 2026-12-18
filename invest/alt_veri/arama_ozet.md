@@ -1758,3 +1758,12 @@ DURUM-KONTROL $NVDA Çin çip ihracat lisansı: BEKLİYOR 16.12 wallstengine/Xin
 - iyimser: @StockSavvyShay (negatif brüt kârdan çeyrekte 55 Mr $ brüt kâra), @KobeissiLetter (gelir 63,6 Mr $, +%360 yıllık), @wallstengine (rehber HBK 43,50 vs 42,33; marj ~%87 vs 86,6; geri alım +36 Mr $, Citi ~15 Mr $ beklemişti).
 - kötümser: @wallstengine (gelir rehberi 68,0 Mr $ vs 67,64 beklenti, sarı işaret; tüketici zayıflığı talep görünümünü olumsuz etkiledi), @Mr_Derivatives (hisse bilançoya son 4 haftada %50+ yükselmişti).
 - karşı-tez: EPS rehberi 43,50 beklentinin yaklaşık %2,8 üstünde, marj rehberi beklentinin üstünde, geri alım beklentinin iki katından fazla | cevabım: gelir rehberi yalnız %0,5 üstünde (68 vs 67,64) ve hisse bilançoya bir ayda yaklaşık %35 yükselerek girdi (BigGo); gelir rehberi hisse başı kârın dayanağı.
+
+## 18.12 01:05 KAYNAK $MU Citi DRAM fiyat tahmini (Investing.com 17.12 04:33 + Crypto Briefing 17.12 05:31, @Enes gönderisi)
+- Citi 2027 DRAM sözleşme ASP QoQ: Ç1 +3% (önceki +5%), Ç2 -3% (önceki +1%), Ç3 +3% (önceki +7%), Ç4 +7% (önceki +11%). NAND: Ç1 -8%, Ç2 -4%, Ç3 -2%, Ç4 +3%.
+- 64GB DDR5 RDIMM spot: 1Y27'de ~1.700 $ (önceki 22 Kasım notundan daha düşük), 2Y27'de ~2.500 $; 1.700->2.500 = +%47 (kendi hesap).
+- Gerekçe (Investing.com): ABD'nin Çin'e GPU ihracat kısıtları ve Çinli şirketlerin yurtdışında kiraladığı veri merkezlerinden zayıf talep. 2Y27 toparlanma: MATCH Act ile Çin bellek üretimi kısıtı ihtimali ve AI çıkarım talebi.
+- KAPSAM 3: DRAM | sözleşme ASP tahmini (Citi) | 2027 Ç2 çeyreklik | Investing.com 17.12
+- KAPSAM 1: DRAM | sözleşme ASP önceki tahmin (Citi) | 2027 Ç2 çeyreklik | Investing.com 17.12
+- KAPSAM 47: 64GB DDR5 RDIMM | spot fiyat tahmini (Citi) | 1Y27 -> 2Y27 | Investing.com 17.12 (kendi hesap)
+- Micron çağrısı (17.12 hazır konuşma): arz-talep 2027-2028 sıkı, DRAM 2026'dan daha sıkı.
