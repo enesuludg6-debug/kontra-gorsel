@@ -189,3 +189,14 @@ Kaynak: Buffer list_posts, via=network, metrikli. Aşağıdakiler 08-18.12 ölç
 - Emoji yalnız şakada ve en çok bir tane (😅, 🙏🏻); analiz tweetinde hiç yok. Ton: sakin, kendinden emin, bazen kendiyle dalga geçer ("Reklamımıda yapayım.😅").
 - Yazım: kısa cümle, nokta sonrası bazen boşluk unutulur (günlük tweetlerde); nabıza bu eksikliği KOPYALAMA, düzgün yaz.
 - Görüş sıklığı: haber tweetlerinin yaklaşık üçte birinde "Bence/Bana göre" var; her tweette zorunlu değil.
+
+## TUTAN SİSTEM TWEETİ: NAND/DRAM çarpan analizi (Enes 19.12 "bu tweetimiz de çok tutmuştu")
+Metin: "Bellek hisselerinde piyasa, NAND döngüsünün DRAM'den önce biteceğini fiyatlamaya başladı. / $SNDK ... mali 2027 kâr beklentisinin 3,0 katından işlem görüyor. $MU 4,2 katından. NAND'ciye %28 daha düşük çarpan biçiliyor. İki şirketin mali yılı farklı aylarda bitiyor ama aradaki iki ay bu farkı açıklamaya yetmez. / Analistler son 30 günde $SNDK kâr tahminini 18 kez yükseltti, 2 kez düşürdü. $MU'da 1 yükseltme, 2 düşürme. Tahmini yükselen hisseye piyasa daha az ödüyor, yani bu kârın kalıcı olacağına inanmıyor. / Sebebini fiyat verisinde görüyorum. 128Gb MLC NAND sözleşme fiyatı Kasım'da 23 ay sonra ilk kez %8 düştü ... $JPM 2028 için NAND %23, standart DRAM %10 düşüş, HBM %15 artış bekliyor. / Bence piyasa haklı. DRAM'in HBM tamponu var, NAND'in yok. ... 17 Aralık'taki $MU bilançosu bu farkın ne kadar açılacağını gösterecek."
+Neden tuttu (yapı, KOPYALAMA, kurulumu al):
+1. İlk cümle ticker'sız TEZ: "piyasa X'i fiyatlamaya başladı". Okur ne olduğunu ve neden önemli olduğunu ilk satırda alır.
+2. Tez, kıyaslanabilir iki rakamla kanıtlanır (3,0 kat vs 4,2 kat, %28 fark). Kıyas yan yana tek paragrafta.
+3. Akla gelen itiraz tweetin içinde cevaplanır ("mali yıl farklı ama iki ay açıklamaya yetmez").
+4. İkinci bağımsız işaret: analist revizyon sayısı (18/2 ve 1/2), ardından "yani" ile çıkarım ("kalıcı olacağına inanmıyor").
+5. Sebep: tarihli fiyat verisi ("Kasım'da 23 ay sonra ilk kez %8") + kurum tahmini (üç ayrı kalem).
+6. "Bence piyasa haklı." kısa hüküm, hemen arkasından tek mekanizma (HBM tamponu var/yok), neyin koruduğu, ve TARİHLİ sıradaki test ("17 Aralık bilançosu").
+7. Gündelik söz: "NAND'ciye çarpan biçiliyor". Beş kısa paragraf, 35-45 kelimelik paragraf yok, her paragraf tek iş yapar.
