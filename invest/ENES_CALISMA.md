@@ -179,6 +179,9 @@ X taraması (20.12 güncel): Enes'in "Apify MCP" özel bağlayıcısı bağlı, 
 OTOMATİK FİKİR TURU ("fikir bul" denince, Enes'ten hiçbir şey istemeden, sırayla):
 1. xquik denemesi: 5 sorgu tek çalıştırmada (searchTerms), queryType Top, maxItemsPerTarget 20, maxItems 100. 90 sn içinde tweet gelmezse (durum "Xquik is busy") çalıştırmayı durdur (abort), sonraki adıma geç; Enes'e uzun açıklama yapma, tek satır "X verisi bu tur gelmedi" yaz.
 1b. X TARAMASI ANA YOL (20.12 bulundu, ücretsiz, otomatik): WebSearch mode extended + allowed_domains ["x.com"]. Gerçek X gönderilerini tam metin, hesap adı ve "Page age" ile getirir (büyük hesaplar öne çıkar; beğeni sayısı yok). Sorgu 1-5 kelime, konu başına ayrı arama (ör. "stocks Micron Nvidia chips", "AI capex hyperscaler", "BREAKING stocks", "borsa hisse"). Page age > 3 gün olanları ele. Konu başına 5 arama = bir tarama.
+1c. X GÜNDEM SAYFALARI (ücretsiz): WebSearch extended + allowed_domains ["x.com/i/trending"]. X'in kendi gündem özetleri: başlık, özet, destekçi/eleştirmen görüşü, "Related Trending Stories ... N posts" (gönderi sayısı = etkileşim ölçüsü). Sorgu: "trending stocks", "AI chips", "Fed".
+1d. TAZE X (Google tarih filtresi): Apify rag-web-browser GET /search query="site:x.com <konu> after:<dünün tarihi>" maxResults 3-5. 20.12 denendi, son saatlerin X gönderisini getirdi (Barron's). Apify kredisi harcar (küçük), turda en çok 3 çağrı.
+   Denendi, işe yaramadı: Telegram kanal önizleme (t.me/s/..., WalterBloomberg kanalı sahte çıktı).
 2. WebSearch mode extended: "x.com post <gündem hissesi/konu> <tarih>" ile X gönderilerini ve haberleri yakala (19-20.12 denendi, X gönderisi + günün haberleri geliyor; etkileşim sayısı yok).
 3. §12 sinyal kaynakları: StockTwits (Apify), ApeWisdom, Yahoo Trending, Reddit (≥2 WebSearch), Substack.
 4. trends24.in (Apify web-fetch) yalnız büyük gündem kontrolü; hafta sonu spor ağırlıklı, borsa için zayıf.
