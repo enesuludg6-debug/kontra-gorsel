@@ -1,13 +1,13 @@
 {
  "1.5": {
   "AMZN": {
-   "agirlik": 16.5,
+   "agirlik": 16.0,
    "rol": [
     "çekirdek"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Büyük platformlar, net +6)",
-    "7 kurumun tahmini favori listesinde",
+    "6 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
@@ -31,7 +31,7 @@
    "dezavantaj": []
   },
   "MELI": {
-   "agirlik": 14.5,
+   "agirlik": 14.0,
    "rol": [
     "ana pozisyon"
    ],
@@ -45,13 +45,13 @@
    ]
   },
   "AXON": {
-   "agirlik": 13.0,
+   "agirlik": 12.5,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Savunma ve kamu güvenliği, net +8)",
-    "7 kurumun tahmini favori listesinde",
+    "6 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
@@ -60,7 +60,7 @@
    ]
   },
   "NVT": {
-   "agirlik": 9.5,
+   "agirlik": 10.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -88,23 +88,8 @@
     "son 90 günde 1 kurum hareketi, yalnız 0 olumlu"
    ]
   },
-  "AVGO": {
-   "agirlik": 7.5,
-   "rol": [
-    "ana pozisyon"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (AI hesaplama ve özel çip, net +5)",
-    "8 kurumun tahmini favori listesinde",
-    "kurum uzlaşı çekirdeği",
-    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
-   ],
-   "dezavantaj": [
-    "son 90 günde 6 kurum hareketi, yalnız 1 olumlu"
-   ]
-  },
   "CRWD": {
-   "agirlik": 7.0,
+   "agirlik": 7.5,
    "rol": [
     "ana pozisyon"
    ],
@@ -119,25 +104,44 @@
    ]
   },
   "PLTR": {
-   "agirlik": 5.0,
+   "agirlik": 6.0,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Yazılım ve siber güvenlik, net +5)",
+    "4 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "son 90 günde 4 kurum notu/hedefi, 4 olumlu"
    ],
-   "dezavantaj": []
+   "dezavantaj": [
+    "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
+   ]
+  },
+  "AVGO": {
+   "agirlik": 6.0,
+   "rol": [
+    "ana pozisyon"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (AI hesaplama ve özel çip, net +5)",
+    "6 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "son 90 günde 6 kurum hareketi, yalnız 1 olumlu"
+   ]
   },
   "VRT": {
-   "agirlik": 3.0,
+   "agirlik": 3.5,
    "rol": [
     "tamamlayıcı",
     "betayı yukarı taşıyor"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
+    "3 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
@@ -147,23 +151,8 @@
   }
  },
  "2.0": {
-  "AXON": {
-   "agirlik": 13.5,
-   "rol": [
-    "ana pozisyon"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Savunma ve kamu güvenliği, net +8)",
-    "7 kurumun tahmini favori listesinde",
-    "kurum uzlaşı çekirdeği",
-    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
-   ],
-   "dezavantaj": [
-    "son 90 günde 1 kurum hareketi, yalnız 0 olumlu"
-   ]
-  },
   "NVT": {
-   "agirlik": 11.5,
+   "agirlik": 12.0,
    "rol": [
     "ana pozisyon"
    ],
@@ -177,8 +166,23 @@
     "son 90 günde 15 kurum hareketi, yalnız 4 olumlu"
    ]
   },
+  "VRT": {
+   "agirlik": 11.0,
+   "rol": [
+    "ana pozisyon"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
+    "3 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "son 90 günde 17 kurum hareketi, yalnız 4 olumlu"
+   ]
+  },
   "META": {
-   "agirlik": 10.0,
+   "agirlik": 11.0,
    "rol": [
     "ana pozisyon"
    ],
@@ -191,14 +195,29 @@
    ],
    "dezavantaj": []
   },
+  "AXON": {
+   "agirlik": 11.0,
+   "rol": [
+    "ana pozisyon"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Savunma ve kamu güvenliği, net +8)",
+    "6 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "son 90 günde 1 kurum hareketi, yalnız 0 olumlu"
+   ]
+  },
   "AMZN": {
-   "agirlik": 10.0,
+   "agirlik": 10.5,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Büyük platformlar, net +6)",
-    "7 kurumun tahmini favori listesinde",
+    "6 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
@@ -207,7 +226,7 @@
     "finansman/nakit yakımı riski"
    ]
   },
-  "VRT": {
+  "BE": {
    "agirlik": 9.5,
    "rol": [
     "ana pozisyon",
@@ -215,22 +234,7 @@
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
-    "kurum uzlaşı çekirdeği",
-    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
-   ],
-   "dezavantaj": [
-    "son 90 günde 17 kurum hareketi, yalnız 4 olumlu"
-   ]
-  },
-  "BE": {
-   "agirlik": 9.0,
-   "rol": [
-    "ana pozisyon",
-    "betayı yukarı taşıyor"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
-    "4 kurumun tahmini favori listesinde",
+    "5 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "son 90 günde 18 kurum notu/hedefi, 9 olumlu",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
@@ -255,13 +259,13 @@
    ]
   },
   "AVGO": {
-   "agirlik": 7.5,
+   "agirlik": 6.5,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (AI hesaplama ve özel çip, net +5)",
-    "8 kurumun tahmini favori listesinde",
+    "6 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
@@ -269,39 +273,8 @@
     "son 90 günde 6 kurum hareketi, yalnız 1 olumlu"
    ]
   },
-  "VICR": {
-   "agirlik": 6.0,
-   "rol": [
-    "ana pozisyon",
-    "betayı yukarı taşıyor"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
-    "kurum uzlaşı çekirdeği"
-   ],
-   "dezavantaj": [
-    "son 90 günde 4 kurum hareketi, yalnız 1 olumlu",
-    "ayıda sert düşer -60% (bilgi)",
-    "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
-   ]
-  },
-  "CRWD": {
-   "agirlik": 6.0,
-   "rol": [
-    "ana pozisyon"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Yazılım ve siber güvenlik, net +5)",
-    "4 kurumun tahmini favori listesinde",
-    "kurum uzlaşı çekirdeği",
-    "son 90 günde 2 kurum notu/hedefi, 2 olumlu"
-   ],
-   "dezavantaj": [
-    "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
-   ]
-  },
   "NET": {
-   "agirlik": 5.5,
+   "agirlik": 6.0,
    "rol": [
     "ana pozisyon"
    ],
@@ -315,34 +288,83 @@
    ]
   },
   "PLTR": {
-   "agirlik": 4.0,
+   "agirlik": 5.5,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Yazılım ve siber güvenlik, net +5)",
+    "4 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "son 90 günde 4 kurum notu/hedefi, 4 olumlu"
    ],
-   "dezavantaj": []
-  }
- },
- "2.5": {
-  "BE": {
-   "agirlik": 12.5,
+   "dezavantaj": [
+    "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
+   ]
+  },
+  "FPS": {
+   "agirlik": 5.5,
    "rol": [
     "ana pozisyon",
     "betayı yukarı taşıyor"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
+    "kurum uzlaşı çekirdeği",
+    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "son 90 günde 18 kurum hareketi, yalnız 1 olumlu",
+    "ayıda sert düşer -60% (bilgi)"
+   ]
+  },
+  "CRWD": {
+   "agirlik": 4.0,
+   "rol": [
+    "ana pozisyon"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Yazılım ve siber güvenlik, net +5)",
     "4 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "son 90 günde 2 kurum notu/hedefi, 2 olumlu"
+   ],
+   "dezavantaj": [
+    "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
+   ]
+  }
+ },
+ "2.5": {
+  "BE": {
+   "agirlik": 13.5,
+   "rol": [
+    "ana pozisyon",
+    "betayı yukarı taşıyor"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
+    "5 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "son 90 günde 18 kurum notu/hedefi, 9 olumlu",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
    "dezavantaj": [
     "ayıda sert düşer -67% (bilgi)"
+   ]
+  },
+  "VRT": {
+   "agirlik": 11.5,
+   "rol": [
+    "ana pozisyon"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
+    "3 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "son 90 günde 17 kurum hareketi, yalnız 4 olumlu"
    ]
   },
   "NVT": {
@@ -361,14 +383,14 @@
    ]
   },
   "AXON": {
-   "agirlik": 11.0,
+   "agirlik": 10.5,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Savunma ve kamu güvenliği, net +8)",
-    "7 kurumun tahmini favori listesinde",
+    "6 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
@@ -376,22 +398,8 @@
     "son 90 günde 1 kurum hareketi, yalnız 0 olumlu"
    ]
   },
-  "VRT": {
-   "agirlik": 10.5,
-   "rol": [
-    "ana pozisyon"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
-    "kurum uzlaşı çekirdeği",
-    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
-   ],
-   "dezavantaj": [
-    "son 90 günde 17 kurum hareketi, yalnız 4 olumlu"
-   ]
-  },
   "FPS": {
-   "agirlik": 9.0,
+   "agirlik": 9.5,
    "rol": [
     "ana pozisyon",
     "betayı yukarı taşıyor"
@@ -403,7 +411,7 @@
    ],
    "dezavantaj": [
     "son 90 günde 18 kurum hareketi, yalnız 1 olumlu",
-    "ayıda sert düşer -61% (bilgi)"
+    "ayıda sert düşer -60% (bilgi)"
    ]
   },
   "VICR": {
@@ -423,7 +431,7 @@
    ]
   },
   "META": {
-   "agirlik": 8.0,
+   "agirlik": 8.5,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
@@ -438,14 +446,14 @@
    "dezavantaj": []
   },
   "AMZN": {
-   "agirlik": 8.0,
+   "agirlik": 7.5,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Büyük platformlar, net +6)",
-    "7 kurumun tahmini favori listesinde",
+    "6 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
@@ -455,13 +463,13 @@
    ]
   },
   "AVGO": {
-   "agirlik": 6.5,
+   "agirlik": 5.5,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (AI hesaplama ve özel çip, net +5)",
-    "8 kurumun tahmini favori listesinde",
+    "6 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
@@ -469,25 +477,23 @@
     "son 90 günde 6 kurum hareketi, yalnız 1 olumlu"
    ]
   },
-  "COHR": {
-   "agirlik": 5.5,
+  "PLTR": {
+   "agirlik": 4.5,
    "rol": [
-    "ana pozisyon",
-    "betayı yukarı taşıyor"
+    "ana pozisyon"
    ],
    "avantaj": [
-    "kurumların sevdiği sektör (Optik ağ, net +4)",
-    "6 kurumun tahmini favori listesinde",
+    "kurumların sevdiği sektör (Yazılım ve siber güvenlik, net +5)",
+    "4 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
-    "son 90 günde 4 kurum notu/hedefi, 3 olumlu"
+    "son 90 günde 4 kurum notu/hedefi, 4 olumlu"
    ],
    "dezavantaj": [
-    "finansman/nakit yakımı riski",
     "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
    ]
   },
   "MELI": {
-   "agirlik": 5.0,
+   "agirlik": 4.5,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
@@ -501,32 +507,33 @@
     "son 90 günde 4 kurum hareketi, yalnız 1 olumlu"
    ]
   },
-  "NET": {
-   "agirlik": 4.0,
+  "COHR": {
+   "agirlik": 4.5,
    "rol": [
     "ana pozisyon",
-    "betayı düşürüp dengeliyor"
+    "betayı yukarı taşıyor"
    ],
    "avantaj": [
-    "kurumların sevdiği sektör (Yazılım ve siber güvenlik, net +5)",
-    "3 kurumun tahmini favori listesinde",
-    "kurum uzlaşı çekirdeği"
+    "kurumların sevdiği sektör (Optik ağ, net +4)",
+    "4 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "son 90 günde 4 kurum notu/hedefi, 3 olumlu"
    ],
    "dezavantaj": [
-    "son 90 günde 1 kurum hareketi, yalnız 0 olumlu"
+    "finansman/nakit yakımı riski"
    ]
   }
  },
  "3.0": {
   "BE": {
-   "agirlik": 18.0,
+   "agirlik": 20.0,
    "rol": [
     "çekirdek",
     "betayı yukarı taşıyor"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
-    "4 kurumun tahmini favori listesinde",
+    "5 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "son 90 günde 18 kurum notu/hedefi, 9 olumlu",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
@@ -535,8 +542,23 @@
     "ayıda sert düşer -67% (bilgi)"
    ]
   },
+  "VRT": {
+   "agirlik": 13.0,
+   "rol": [
+    "ana pozisyon"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
+    "3 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "son 90 günde 17 kurum hareketi, yalnız 4 olumlu"
+   ]
+  },
   "VICR": {
-   "agirlik": 12.5,
+   "agirlik": 13.0,
    "rol": [
     "ana pozisyon"
    ],
@@ -548,20 +570,6 @@
     "son 90 günde 4 kurum hareketi, yalnız 1 olumlu",
     "ayıda sert düşer -60% (bilgi)",
     "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
-   ]
-  },
-  "VRT": {
-   "agirlik": 11.5,
-   "rol": [
-    "ana pozisyon"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
-    "kurum uzlaşı çekirdeği",
-    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
-   ],
-   "dezavantaj": [
-    "son 90 günde 17 kurum hareketi, yalnız 4 olumlu"
    ]
   },
   "FPS": {
@@ -576,7 +584,7 @@
    ],
    "dezavantaj": [
     "son 90 günde 18 kurum hareketi, yalnız 1 olumlu",
-    "ayıda sert düşer -61% (bilgi)"
+    "ayıda sert düşer -60% (bilgi)"
    ]
   },
   "NVT": {
@@ -596,51 +604,18 @@
    ]
   },
   "COHR": {
-   "agirlik": 9.0,
+   "agirlik": 8.5,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Optik ağ, net +4)",
-    "6 kurumun tahmini favori listesinde",
+    "4 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "son 90 günde 4 kurum notu/hedefi, 3 olumlu"
    ],
    "dezavantaj": [
-    "finansman/nakit yakımı riski",
-    "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
-   ]
-  },
-  "AXON": {
-   "agirlik": 5.5,
-   "rol": [
-    "ana pozisyon",
-    "betayı düşürüp dengeliyor"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Savunma ve kamu güvenliği, net +8)",
-    "7 kurumun tahmini favori listesinde",
-    "kurum uzlaşı çekirdeği",
-    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
-   ],
-   "dezavantaj": [
-    "son 90 günde 1 kurum hareketi, yalnız 0 olumlu"
-   ]
-  },
-  "AVGO": {
-   "agirlik": 5.0,
-   "rol": [
-    "ana pozisyon",
-    "betayı düşürüp dengeliyor"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (AI hesaplama ve özel çip, net +5)",
-    "8 kurumun tahmini favori listesinde",
-    "kurum uzlaşı çekirdeği",
-    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
-   ],
-   "dezavantaj": [
-    "son 90 günde 6 kurum hareketi, yalnız 1 olumlu"
+    "finansman/nakit yakımı riski"
    ]
   },
   "META": {
@@ -658,35 +633,49 @@
    ],
    "dezavantaj": []
   },
-  "CIEN": {
+  "AXON": {
    "agirlik": 4.5,
+   "rol": [
+    "ana pozisyon",
+    "betayı düşürüp dengeliyor"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Savunma ve kamu güvenliği, net +8)",
+    "6 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "son 90 günde 1 kurum hareketi, yalnız 0 olumlu"
+   ]
+  },
+  "CIEN": {
+   "agirlik": 4.0,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Optik ağ, net +4)",
-    "3 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği"
    ],
    "dezavantaj": [
     "son 90 günde 2 kurum hareketi, yalnız 0 olumlu"
    ]
   },
-  "AMZN": {
+  "AVGO": {
    "agirlik": 4.0,
    "rol": [
     "ana pozisyon",
     "betayı düşürüp dengeliyor"
    ],
    "avantaj": [
-    "kurumların sevdiği sektör (Büyük platformlar, net +6)",
-    "7 kurumun tahmini favori listesinde",
+    "kurumların sevdiği sektör (AI hesaplama ve özel çip, net +5)",
+    "6 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
    "dezavantaj": [
-    "son 90 günde 7 kurum hareketi, yalnız 3 olumlu",
-    "finansman/nakit yakımı riski"
+    "son 90 günde 6 kurum hareketi, yalnız 1 olumlu"
    ]
   },
   "CBRS": {
@@ -701,25 +690,57 @@
    ],
    "dezavantaj": [
     "son 90 günde 2 kurum hareketi, yalnız 0 olumlu",
-    "ayıda sert düşer -72% (bilgi)"
+    "ayıda sert düşer -73% (bilgi)"
+   ]
+  },
+  "AMZN": {
+   "agirlik": 3.0,
+   "rol": [
+    "tamamlayıcı",
+    "betayı düşürüp dengeliyor"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Büyük platformlar, net +6)",
+    "6 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "son 90 günde 7 kurum hareketi, yalnız 3 olumlu",
+    "finansman/nakit yakımı riski"
    ]
   }
  },
  "3.5": {
   "BE": {
-   "agirlik": 23.0,
+   "agirlik": 24.0,
    "rol": [
     "çekirdek"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
-    "4 kurumun tahmini favori listesinde",
+    "5 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "son 90 günde 18 kurum notu/hedefi, 9 olumlu",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
    "dezavantaj": [
     "ayıda sert düşer -67% (bilgi)"
+   ]
+  },
+  "VICR": {
+   "agirlik": 15.0,
+   "rol": [
+    "çekirdek"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
+    "kurum uzlaşı çekirdeği"
+   ],
+   "dezavantaj": [
+    "son 90 günde 4 kurum hareketi, yalnız 1 olumlu",
+    "ayıda sert düşer -60% (bilgi)",
+    "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
    ]
   },
   "FPS": {
@@ -734,22 +755,7 @@
    ],
    "dezavantaj": [
     "son 90 günde 18 kurum hareketi, yalnız 1 olumlu",
-    "ayıda sert düşer -61% (bilgi)"
-   ]
-  },
-  "VICR": {
-   "agirlik": 14.5,
-   "rol": [
-    "ana pozisyon"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
-    "kurum uzlaşı çekirdeği"
-   ],
-   "dezavantaj": [
-    "son 90 günde 4 kurum hareketi, yalnız 1 olumlu",
-    "ayıda sert düşer -60% (bilgi)",
-    "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
+    "ayıda sert düşer -60% (bilgi)"
    ]
   },
   "VRT": {
@@ -759,6 +765,7 @@
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
+    "3 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
    ],
@@ -767,39 +774,22 @@
    ]
   },
   "COHR": {
-   "agirlik": 10.5,
+   "agirlik": 9.5,
    "rol": [
     "ana pozisyon"
    ],
    "avantaj": [
     "kurumların sevdiği sektör (Optik ağ, net +4)",
-    "6 kurumun tahmini favori listesinde",
+    "4 kurumun tahmini favori listesinde",
     "kurum uzlaşı çekirdeği",
     "son 90 günde 4 kurum notu/hedefi, 3 olumlu"
    ],
    "dezavantaj": [
-    "finansman/nakit yakımı riski",
-    "sıralaması kırılgan (sektör/hisse payı varsayımına bağlı)"
-   ]
-  },
-  "NVT": {
-   "agirlik": 6.5,
-   "rol": [
-    "ana pozisyon",
-    "betayı düşürüp dengeliyor"
-   ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
-    "5 kurumun tahmini favori listesinde",
-    "kurum uzlaşı çekirdeği",
-    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
-   ],
-   "dezavantaj": [
-    "son 90 günde 15 kurum hareketi, yalnız 4 olumlu"
+    "finansman/nakit yakımı riski"
    ]
   },
   "ALAB": {
-   "agirlik": 5.5,
+   "agirlik": 7.0,
    "rol": [
     "ana pozisyon"
    ],
@@ -822,21 +812,34 @@
    ],
    "dezavantaj": [
     "son 90 günde 2 kurum hareketi, yalnız 0 olumlu",
-    "ayıda sert düşer -72% (bilgi)"
+    "ayıda sert düşer -73% (bilgi)"
    ]
   },
-  "CIEN": {
+  "NVT": {
+   "agirlik": 4.5,
+   "rol": [
+    "ana pozisyon",
+    "betayı düşürüp dengeliyor"
+   ],
+   "avantaj": [
+    "kurumların sevdiği sektör (Elektrik, enerji, soğutma, net +8)",
+    "5 kurumun tahmini favori listesinde",
+    "kurum uzlaşı çekirdeği",
+    "sıralaması sağlam (sektör/hisse payı değişse de üstte)"
+   ],
+   "dezavantaj": [
+    "son 90 günde 15 kurum hareketi, yalnız 4 olumlu"
+   ]
+  },
+  "CRDO": {
    "agirlik": 3.5,
    "rol": [
     "tamamlayıcı"
    ],
-   "avantaj": [
-    "kurumların sevdiği sektör (Optik ağ, net +4)",
-    "3 kurumun tahmini favori listesinde",
-    "kurum uzlaşı çekirdeği"
-   ],
+   "avantaj": [],
    "dezavantaj": [
-    "son 90 günde 2 kurum hareketi, yalnız 0 olumlu"
+    "son 90 günde 3 kurum hareketi, yalnız 0 olumlu",
+    "ayıda sert düşer -68% (bilgi)"
    ]
   },
   "PENG": {
@@ -849,21 +852,22 @@
    ],
    "dezavantaj": [
     "kurumlar sektöre temkinli (Sunucu ve üretim hizmeti, net +0)",
-    "hiçbir kurumun favori listesinde değil",
     "3 kurumun kaçındığı temada",
     "ayıda sert düşer -74% (bilgi)",
     "finansman/nakit yakımı riski"
    ]
   },
-  "CRDO": {
+  "CIEN": {
    "agirlik": 3.0,
    "rol": [
     "tamamlayıcı"
    ],
-   "avantaj": [],
+   "avantaj": [
+    "kurumların sevdiği sektör (Optik ağ, net +4)",
+    "kurum uzlaşı çekirdeği"
+   ],
    "dezavantaj": [
-    "son 90 günde 3 kurum hareketi, yalnız 0 olumlu",
-    "ayıda sert düşer -68% (bilgi)"
+    "son 90 günde 2 kurum hareketi, yalnız 0 olumlu"
    ]
   }
  }

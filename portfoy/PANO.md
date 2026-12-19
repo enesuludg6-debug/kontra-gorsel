@@ -1,4 +1,4 @@
-# PANO (OTOMATİK · 18.12.2026 21:29 · kod/pano.py; elle düzenlenmez)
+# PANO (OTOMATİK · 19.12.2026 13:09 · kod/pano.py; elle düzenlenmez)
 
 ## Tez olasılıkları (OTOMATİK: kod/pano.py ← veri/tezler.csv; elle düzenlenmez · eşik: ≥80 artır · 50-80 tut · <50 azalt · <30 çık)
 Senaryolar: Baz %46 · Boğa %19 · Ayı %31 · Kuyruk %4
@@ -63,19 +63,28 @@ Hisse: AMZN 67 (izlemede · finansman riski) · AVGO 72 (izlemede) · COHR 55 (i
 | MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
 | reel10y | 2.81 (2026-12-16) | +2 bp | - | - |
 | CRWV_getiri | 16.41 (2026-12-14) | - | 20.0 | hayır |
+| 2y | 4.72 (2026-12-14) | - | - | - |
+| 10y | 4.86 (2026-12-14) | - | 5.0 | hayır |
+| 2y10y | 14.0 (2026-12-14) | - | - | - |
+| 2y5y | -2.0 (2026-12-14) | - | - | - |
+| HY_OAS | 3.76 (2026-12-10) | +21 bp | 4.0 | hayır |
+| CCC_OAS | 1381.0 (2026-12-10) | +23.0 bp | 1500 | hayır |
+| MOVE | 104.36 (2026-10-15) | - | 130 | hayır |
+| reel10y | 2.8 (2026-12-10) | -10 bp | - | - |
+| CRWV_getiri | 16.41 (2026-12-14) | - | 20.0 | hayır |
 
 ## Fiyat bandı
 ```
 hisse tarih fiyat | baz_getiri ayi_getiri | pahaliya% ucuza% | durum
-AMZN 2026-12-17 259.43 | +15.2% -17.5% | +7.2% -23.3% | bant içi
-AVGO 2026-12-17 389.05 | +31.5% -13.8% | +22.3% -19.8% | bant içi
-COHR 2026-12-17 287.37 | +13.7% -31.9% | +5.8% -36.7% | bant içi
-CIEN 2026-12-17 297.93 | +5.7% -36.5% | -1.7% -40.9% | PAHALANDI
-VRT 2026-12-16 181.13 | +42.4% -6.8% | +32.5% -13.3% | bant içi
-DELL 2026-12-16 322.70 | +13.3% -24.4% | +5.4% -29.7% | bant içi
-SITM 2026-12-16 155.24 | +17.0% -30.1% | +8.9% -34.9% | bant içi
-ALAB 2026-12-16 207.41 | +21.8% -30.0% | +13.3% -34.9% | bant içi
-NVT 2026-12-16 115.46 | +34.1% -8.8% | +24.7% -15.1% | bant içi
-RKLB 2026-12-16 53.79 | +12.3% -56.4% | +4.5% -59.5% | PAHALANDI
+AMZN 2026-12-18 264.38 | +13.0% -19.1% | +5.2% -24.7% | PAHALANDI
+AVGO 2026-12-18 391.05 | +30.9% -14.2% | +21.7% -20.2% | bant içi
+COHR 2026-12-18 293.34 | +11.4% -33.3% | +3.6% -38.0% | PAHALANDI
+CIEN 2026-12-18 293.31 | +7.4% -35.5% | -0.1% -40.0% | PAHALANDI
+VRT 2026-12-18 191.81 | +34.5% -12.0% | +25.1% -18.1% | bant içi
+DELL 2026-12-18 354.25 | +3.2% -31.1% | -4.0% -35.9% | PAHALANDI
+SITM 2026-12-18 175.14 | +3.7% -38.0% | -3.5% -42.3% | PAHALANDI
+ALAB 2026-12-18 240.62 | +5.0% -39.7% | -2.3% -43.9% | PAHALANDI
+NVT 2026-12-18 120.67 | +28.3% -12.7% | +19.3% -18.8% | bant içi
+RKLB 2026-12-18 59.93 | +0.8% -60.9% | -6.2% -63.6% | PAHALANDI
 RKLB: bant F/S tabanlı (15.12); baz çarpan 22x yargıdır, 18x-26x arası pahalı eşik 47-65 $
 ```

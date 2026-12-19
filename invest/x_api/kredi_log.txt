@@ -1083,17 +1083,14 @@ arastirma claude ~1425 kredi
 2026-12-18T07:05:52.120350+00:00 BAKIYE 1532606
 2026-12-18T08:35:58.964699+00:00 tarama 3 tweet ~90 kredi mf20 2.0s
 2026-12-18T08:35:58.964699+00:00 BAKIYE 1530101
-<<<<<<< HEAD
 2026-12-18T12:13:33.809446+00:00 portfoy_gunluk_jukan ~45 kredi
 2026-12-18T12:14:02.161727+00:00 portfoy_gunluk_kurum_elektrik6 ~225 kredi
 2026-12-18T12:14:08.302912+00:00 portfoy_gunluk_kurum_elektrik6 ~240 kredi
 2026-12-18T12:14:14.138638+00:00 portfoy_gunluk_ara ~15 kredi
-=======
 2026-12-18T18:47:34.701774+00:00 tarama 44 tweet ~705 kredi mf20 2.0s
 2026-12-18T18:47:34.701774+00:00 BAKIYE 1526456
 2026-12-18T18:47:54.763404+00:00 tarama 43 tweet ~690 kredi mf20 2.0s
 2026-12-18T18:47:54.763404+00:00 BAKIYE 1526186
->>>>>>> d6757a6 (21:51 SONDAKIKA $NVDA yönetim kurulu Kongre'ye; Jensen Huang'ı CEO olarak ge)
 2026-12-18T19:06:19.342563+00:00 tarama 35 tweet ~570 kredi mf20 2.0s
 2026-12-18T19:06:19.342563+00:00 BAKIYE 1524761
 2026-12-18T19:06:26.475256+00:00 tr 34 ~510 kredi
@@ -1104,3 +1101,11 @@ arastirma claude ~1425 kredi
 2026-12-18T22:06:32.424010+03:00 ogren_topla 20 ~300 kredi
 2026-12-19T07:06:22.627887+00:00 tarama 81 tweet ~1260 kredi mf20 12.0s
 2026-12-19T07:06:22.627887+00:00 BAKIYE 1520108
+2026-12-19T04:44:48.278207+00:00 portfoy_gunluk_jukan ~90 kredi
+2026-12-19T04:44:55.348181+00:00 portfoy_gunluk_sav3_talep ~285 kredi
+2026-12-19T04:44:56.759634+00:00 portfoy_gunluk_sav3_rakip ~360 kredi
+2026-12-19T04:44:59.349393+00:00 portfoy_gunluk_sav3_tedarik ~270 kredi
+2026-12-19T04:45:00.799064+00:00 portfoy_gunluk_sav3_ayi ~240 kredi
+2026-12-19T04:45:03.875926+00:00 portfoy_gunluk_ara ~60 kredi
+2026-12-19T04:48:10.827539+00:00 portfoy_gunluk_jukan ~15 kredi
+2026-12-19T04:49:01.211161+00:00 portfoy_gunluk_ara ~90 kredi
