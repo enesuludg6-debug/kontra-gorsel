@@ -128,3 +128,14 @@ VİRAL PUAN (toplam 14; 10 altı verilmez; 10. bölümdeki 5 ölçüte ek):
 6. Trend: ticker Yahoo ya da StockTwits trendinde mi (+2), hacim ortalamanın 2 katı mı (+1).
 7. Topluluk hissesi (11. bölüm listesi) ya da mega şirket (+2).
 Tutanlarda ortak 5 özellik (performans verisi): ilk satırda rakam ya da çelişki; okurun kendi parasına çevrilebilen hazır hesap; tanınmış isim (şirket, analist); tek konu; tarih ya da sıradaki test.
+
+## 13. Substack (Enes 19.12)
+Ücretsiz yol: her yayının RSS'i -> https://<yayın>.substack.com/feed (özel alan adlılarda <alan>/feed). Apify web-fetch ile çalışıyor (19.12'de 456X feed'i tam metinle geldi; tek istekte son ~20 yazı). Tek yazı için WebFetch de çalışıyor. Giriş gerekmez; ücretli yazılarda yalnız önizleme gelir.
+Kullanım: fikir turunda 1 Apify çağrısı = 456X feed (günlük bülten, en verimli). Haftada bir diğerleri.
+Liste (önce 456X denendi ve çalışıyor; diğerleri aynı yolla, ilk kullanımda doğrula):
+- 456xresearch.substack.com (yarı iletken + yapay zekâ günlük bülten, sabah ve akşam)
+- newsletter.semianalysis.com (yarı iletken, veri merkezi; ücretsiz kısım)
+- taekim.substack.com (Tae Kim: Nvidia, yapay zekâ, çip)
+- fabricatedknowledge.com (yarı iletken yatırımı)
+- Vik's Newsletter, Claus Aasholm (Semiconductor Business Intelligence), Tech Fund, App Economy Insights (bilanço görselleri), Import AI (yapay zekâ araştırma)
+Substack içeriği de 1. kurala tabi: bülten rakamı birincil kaynakla teyit edilir.
