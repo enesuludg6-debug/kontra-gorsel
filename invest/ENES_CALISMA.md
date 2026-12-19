@@ -181,6 +181,8 @@ OTOMATİK FİKİR TURU ("fikir bul" denince, Enes'ten hiçbir şey istemeden, s�
 2. WebSearch mode extended: "x.com post <gündem hissesi/konu> <tarih>" ile X gönderilerini ve haberleri yakala (19-20.12 denendi, X gönderisi + günün haberleri geliyor; etkileşim sayısı yok).
 3. §12 sinyal kaynakları: StockTwits (Apify), ApeWisdom, Yahoo Trending, Reddit (≥2 WebSearch), Substack.
 4. trends24.in (Apify web-fetch) yalnız büyük gündem kontrolü; hafta sonu spor ağırlıklı, borsa için zayıf.
+5. Ek kaynaklar (20.12 denendi, çalışıyor): Finviz haber akışı finviz.com/news.ashx (Apify web-fetch, taze, saatli; borsa gündemi için ana yedek) | Hacker News news.ycombinator.com (WebFetch, ücretsiz; yapay zekâ/teknoloji gündemi).
+   Denendi, ÇALIŞMIYOR: Bluesky API (502), TradingView fikirleri (engelli), Google News RSS (robots), ThreadReader (finans dışı), xcancel/X aynaları (güvenlik engeli, denenmez).
 Sonuç: 5 fikir, viral puanlı, kaynaklı. Zamanlanmış görev KURULMAZ; otomatik = tek "fikir bul" ile tüm tur.
 Sorgu seti: (1) topluluk hisseleri (2) o günün trend/ApeWisdom hissesi (3) yapay zekâ ve çip gündemi (4) BREAKING/JUST IN son dakika (5) Türkçe borsa gündemi lang:tr. Her sorguda min_faves + within_time:24h + -filter:replies.
 Harcama takip.md "apify_ay:" satırına yazılır; %80'e gelince tarama günde 5'e iner.
