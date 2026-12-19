@@ -33,7 +33,12 @@ def tara():
     saat = "12" if simdi.hour == 10 else "2"
     r = sh(["python3", "x_api/tara.py", saat], env=dict(os.environ, ZORLA="1"))
     R = oku(os.path.join(D, "x_api", "tarama_son.json"), [])
-    if r.returncode or not R: print("TARAMA HATA:", (r.stdout + r.stderr)[-400:])
+    if r.returncode or not R:
+        # 19.12: X veri servisi (twitterapi.io) kalıcı kapandı (HTTP 410); eski önbellekle tweet atılmaz.
+        json.dump([], open(os.path.join(D, "alt_veri", "ortak_son.json"), "w"))
+        print("TARAMA HATA:", (r.stdout + r.stderr)[-200:])
+        print("DUR: X verisi alınamadı (servis kapalı olabilir, HTTP 410). Eski önbellekten tweet ATMA; bu nabızı bitir ve Enes'e tek satır bildir.")
+        return
     R = [x for x in R if not x["metin"].startswith("[ATILDI]")]
     # Enes 19.12 KURAL 221: yalnız takipçiye göre çok etkileşim alan konular atılır (+ portföyden gelen ileti). Genel aday listesi kaldırıldı.
     E = sorted([x for x in R if x.get("etk_oran") and x["yas_s"] >= 0.2], key=lambda x: -x.get("ortak", 0))[:15]
