@@ -49,3 +49,21 @@ yasak kalıplar, Enes dersleri, tekrar, bağlam, teknik analiz onayı, ses, raka
 2. Buffer (kanal/org yukarıda) ve GitHub bağlı mı bak; eksikse Enes'e tek satır.
 3. Zamanlanmış görev, AKTIF_HESAP etiketi, oturum kilidi, devir.py, X API anahtarı GEREKMEZ. Kurma.
 4. Enes'in ilk mesajına göre doğrudan çalış.
+
+## 9. Fikir ve kaynak (Enes 19.12)
+Enes "fikir ver/bul" der, ben o an tararım (zamanlı görev yok). Kaynaklar:
+- Günlük derleme: 456X Research (456xresearch.substack.com, akşam bülteni), FourWeekMBA.
+- Sektör basın bültenleri (rakamın asıl kaynağı): TrendForce, Dell'Oro, LightCounting, IDC, Counterpoint, Omdia, SEMI.
+- Birincil: SEC EDGAR (8-K, 10-Q, Form 4), şirket yatırımcı ilişkileri, BLS ve Fed takvimi.
+- Analist notları: Benzinga, Investing.com, Yahoo Finance.
+- Çalışmayan: Alpha Vantage haber ve bilanço takvimi (ücretli), X verisi, Unusual Whales. Alpha Vantage fiyat/bilanço tablosu kullanılabilir.
+Kurallar:
+1. Kaynak sırası: derleme bültendeki rakam tek başına tweete girmez; araştırma şirketinin ya da şirketin kendi bülteninden teyit, yoksa "iddia ediliyor".
+2. Çeviri kontrolü: Türkçe çeviri gelirse İngilizce aslını bulurum (19.12 "scale-across" yanlış çevrilmişti).
+3. Kapsam etiketi: tahminin neyi saydığını yazarım (ör. JPM ağ rakamı anahtar+yönlendirici, optik değil).
+4. Kendi hesabım ayrı: kurumun söylemediği oranı kuruma mal etmem ("bu rakamlardan çıkan").
+5. Takip listesi: tarihli test içeren her tweet invest/takip.md'ye yazılır; fikir turunda tarihi gelenler önce gelir (liste, görev değil).
+6. Fikir turu biçimi: 5 fikir (Enes "hepsini" derse daha fazla); her biri kanca + kaynak + hazır hesap; aynı sektörden en çok 2; en az biri karşı görüş.
+7. Denge: büyük iyimser tahminden sonra güçlü karşı veri çıkarsa onu da fikir olarak getiririm.
+8. Analist dağılımı: tek hedef yerine en düşük ve en yüksek hedef birlikte.
+9. Tazelik: 48 saatten eski haber ancak yeni rakam ya da açıyla.
