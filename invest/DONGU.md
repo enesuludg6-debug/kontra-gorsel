@@ -551,3 +551,4 @@
 - 19.12 14:37 V4 V5 nabız: 2 tweet zamanlandı
 - 14:58 (19.12) AUTO (SONDAKIKA): yok (alinti) - V5 nabız; zamanlı Buffer 6b266f244d1fecd24aa910da. Son 3 duzen: logo, logo, alinti.
 - 19.12 14:48 V4 V5 nabız: 1 tweet zamanlandı
+- 15:27 (19.12) AUTO (VIRAL): g/v5_GOOGL.jpg (logo) - V5 nabız; zamanlı Buffer 6b2676f3b69b913abbc59500. Son 3 duzen: logo, alinti, logo.

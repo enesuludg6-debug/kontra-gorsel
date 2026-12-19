@@ -589,3 +589,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 19.12 | 15:16 | VERI | $APP'te 2026'nın ilk dokuz ayında kurulum sayısı yüzde 7 aza | logo | 6b266c65a35e6e409dbeae7c |
 | 19.12 | 15:48 | SONDAKIKA | $RKLB; Iridium satın alımının tamamlandığını duyurdu ve hiss | logo | 6b266c6526775268ff49eefc |
 | 19.12 | 14:58 | SONDAKIKA | ABD Senatosu NASA Yetkilendirme Yasası'nı (H.R. 7273) oybirl | alinti | 6b266f244d1fecd24aa910da |
+| 19.12 | 15:27 | VIRAL | Anthropic ($ANT) büyümesi ve Claude gerçekten etkileyici. Am | logo | 6b2676f3b69b913abbc59500 |
