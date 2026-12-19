@@ -88,3 +88,25 @@ Her fikre 0-2 puan, toplam 10; 7 altı listeye girmez:
 5. Takip/tarih: tarihli bir test ya da takip listesindeki bir konunun devamı mı.
 Format bankası (her turda en az 2 farklı format): son dakika + hazır hesap | eğitici fark tweeti (haberden kancayla) | bilanço önizlemesi (açıklamadan 1 gün önce, beklenti + belirleyici kalem) | analist/uzman iddiası (kimin dediği ilk cümlede, "iddia ediliyor") | karşı görüş | takvim/tarihli test.
 Haftalık ritim: Pazar akşamı gelecek haftanın bilanço ve veri takviminden önizleme fikirleri; bilanço sezonunda her büyük isim için önizleme + sonuç.
+
+## 11. Tutan içerik türleri ve nereden bulunur (Enes 19.12; performans_veri.csv ilk 40 tweet)
+Enes'in kişisel tepki/duruş tweetleri (en çok beğeni: 32, 31, 30) Enes'e aittir, sistem taklit etmez. Sistemin tutan türleri ve kaynakları:
+| Tür | Örnek (görüntülenme) | Nereden bulunur |
+|---|---|---|
+| Eğitici fark | DRAM ve NAND ayrımı (4.008) | Günün haberindeki teknik terim: TrendForce, bilanço sunumu, analist notu. "X ile Y farkı ne" diye sorulabilen her kavram |
+| Tanınmış uzman/analist iddiası | Kuo TPU kesintisi (3.167), KB Securities bellek stoku (1.732) | Ming-Chi Kuo (Medium/haberler), Kore aracı kurumları (KB, Kiwoom; Kore basını), Bernstein/JPM/MS notları (Benzinga, Investing, 456X). Kim dediği ilk cümlede, "iddia ediliyor" |
+| Bilanço önizleme | CRDO (2.238), MRVL (1.956), NVDA (1.258) | Earnings Whispers takvimi + Newsquawk beklenti + şirketin son rehberi; açıklamadan 1 gün önce |
+| Teknik/grafik yapı | RKLB (2.753), NDX ayı çizgisi (2.621), NDX 200 gün (1.853) | Yalnız Enes'in ekran görüntüsü ve onayıyla (kural 153) |
+| Tablo/karşılaştırma | Zirveden uzaklık (1.330), çok düşenler dönüyor (1.727), ısı haritası (1.262) | Alpha Vantage TIME_SERIES_DAILY (ücretsiz, günde 25 istek; 19.12'de çalışıyor) ile izleme listesi hesaplanır |
+| Topluluk hisseleri | NBIS, RKLB, MU, AVGO, MRVL, CRDO, IREN, CRWV, COHR, LITE | İzleme listesi: bu hisselerin her haberi, bilançosu, analist notu fikir adayıdır |
+| Endeks/olay ters köşesi | "Endeksten çıkarmasınlar diye yükseliyor" (1.468, Enes) | Nasdaq/S&P endeks değişiklik duyuruları, kilit açılımları (lock-up), halka arz takvimi |
+| Opsiyon akışı | MRVL akış (3.167) | KAPALI: Unusual Whales bitti, Alpha Vantage opsiyon uçları ücretli. Yerine yalnız haberlerde geçen büyük işlemler |
+Genel (habersiz günlerde de çalışan) içerik bankası:
+1. Haftalık tablo: izleme listesinin zirveden uzaklığı, haftalık en çok yükselen/düşen (Pazar ya da Cuma kapanışı).
+2. Eğitici seri: her hafta 1-2 kavram (RPO, HBM, scale-up, ileri F/K, sözleşme vs spot fiyat, geri alım), o haftanın haberine bağlı.
+3. Tarihsel kıyas: "Noel haftası/Ocak etkisi/seçim yılı" gibi takvim istatistikleri (kaynaklı).
+4. Analist dağılımı: bir hissede en düşük-en yüksek hedef ve son değişiklikler.
+5. İçeriden işlem: Alpha Vantage INSIDER_TRANSACTIONS (ücretsiz) + SEC Form 4; yönetici satış/alımı rakamla.
+6. Değerleme kıyası: iki rakip şirketin ileri F/K, büyüme, marj (şirket raporlarından).
+7. Takvim: haftanın bilanço ve veri takvimi, her biri için "neye bakılacak" tek satır.
+Alpha Vantage ücretsiz kotası günde 25 istek, saniyede 1: tablo günlerinde önce bu, sonra diğer istekler.
