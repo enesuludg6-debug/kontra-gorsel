@@ -1767,3 +1767,4 @@ DURUM-KONTROL $NVDA Çin çip ihracat lisansı: BEKLİYOR 16.12 wallstengine/Xin
 - KAPSAM 1: DRAM | sözleşme ASP önceki tahmin (Citi) | 2027 Ç2 çeyreklik | Investing.com 17.12
 - KAPSAM 47: 64GB DDR5 RDIMM | spot fiyat tahmini (Citi) | 1Y27 -> 2Y27 | Investing.com 17.12 (kendi hesap)
 - Micron çağrısı (17.12 hazır konuşma): arz-talep 2027-2028 sıkı, DRAM 2026'dan daha sıkı.
+- 19.12 Kanada siber: 15.12 Dijital Kesinti Kontrol Listesi (72 saat, nakit; Yahoo News Canada/CP, Global News); Macklem 15.12 Vancouver "keep some of our beautiful banknotes on hand" (Bloomberg); 30.11 OCIO: yapay zekâ destekli sızma, NEXCOL ihlali, Anand 01.12: en az 125.000 dosya çalındı (Reuters via FourWeekMBA, kureansiklopedi); CDIC dolandırıcılık/hırsızlık kapsamaz (cdic.ca, FCAC); CAFC banka çalışanı taklidi kaybı H1 2026 28,6 milyon, 2025 tamamı 37,4 milyon (Insurance Business, 11.12)
