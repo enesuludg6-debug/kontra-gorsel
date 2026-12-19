@@ -153,3 +153,19 @@ Her tweet teslimi şu 5 parçayla gelir (Buffer yok, Enes atar):
 Ek taktikler: viral İngilizce tweet -> alıntı tweet + Türkçe doğrulanmış özet (hız); büyük hesapların viral tweetine tek rakam kartlı yanıt; eğitici "kavram" serisi aynı kart tasarımıyla düzenli; en çok tutan tweet profile sabitlenir.
 Ölçüm: Enes haftada bir X analytics ekran görüntüsü atar -> performans_veri.csv'ye işlenir, 10/12. bölüm puanları güncellenir.
 Yapılmaz: etkileşim grupları, satın alınmış beğeni/takipçi, bot yanıtı, tweet sonunda soru (Enes kuralı).
+
+## 15. Konu bulma ve işleme kalitesi (Enes 19.12: "konu bulma ve işleme kalitesi")
+KONU SEÇİMİ (puanlamadan önce 3 eleme sorusu; biri hayırsa konu düşer):
+1. Neden şimdi? Son 48 saatte yeni rakam ya da olay var mı.
+2. Okur ne kazanır? Tek cümlede "bunu okuyan X'i öğrenir/hesaplar" yazılabiliyor mu.
+3. Bizim açımız ne? Haberi tekrar etmek değil; kıyas, hesap, çelişki ya da karşı veri ekliyor muyuz.
+Konu profili (veri): yapay zekâ altyapısı, bellek, topluluk hisseleri, eğitici fark, ters köşe tutuyor; 13F, genel makro, düz haber özeti tutmuyor.
+İŞLEME (19.12 öz eleştiri: tez gömülüyor, rakam çok, hüküm yumuşak, tarihli test eksik). Şablon = tutan NAND/DRAM tweeti:
+- 1. satır TEZ (sonuç ya da çelişki), arka plan değil. Ticker dizisiyle ya da "X'e göre" ile başlama.
+- Tezi kanıtlayan EN ÇOK 2 ana rakam + 1 hazır hesap. Diğer rakamlar karta ya da ilk yanıta.
+- Akla gelen itirazı tweetin içinde cevapla.
+- Bence: tek mekanizma + net hüküm. "Ayrı konu", "zaman gösterecek" gibi kaçamak kapanış yok.
+- Sonda TARİHLİ sıradaki test (bilanço, veri, karar tarihi) varsa yaz; takip.md'ye ekle.
+- Her tweet için 3 farklı ilk satır yaz, en güçlüsünü seç; Enes'e 1 yedek ilk satır da ver.
+KALİTE KONTROLÜ (teslimden önce, hepsi evet olmalı): tek fikir mi | ilk satır tek başına durdurur mu | hazır hesap var mı | hüküm net mi | rakam sayısı makul mü | tarihli test var mı (yoksa neden yok).
+Bağımsız kör okur: .claude/agents/kapi-denetci + invest/ikili.py (her çağrı ~55 bin token). Yalnız Enes açıkça isterse ya da büyük/riskli tweetlerde Enes onayıyla.
