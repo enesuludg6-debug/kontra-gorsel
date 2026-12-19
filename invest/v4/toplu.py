@@ -37,7 +37,7 @@ def tara():
         # 19.12: X veri servisi (twitterapi.io) kalıcı kapandı (HTTP 410); eski önbellekle tweet atılmaz.
         json.dump([], open(os.path.join(D, "alt_veri", "ortak_son.json"), "w"))
         print("TARAMA HATA:", (r.stdout + r.stderr)[-200:])
-        print("DUR: X verisi alınamadı (servis kapalı olabilir, HTTP 410). Eski önbellekten tweet ATMA; bu nabızı bitir ve Enes'e tek satır bildir.")
+        print("DUR: X verisi alınamadı (servis kapalı ya da meşgul olabilir, HTTP 410/429). Eski önbellekten tweet ATMA; bu nabızı bitir ve Enes'e tek satır bildir.")
         return
     R = [x for x in R if not x["metin"].startswith("[ATILDI]")]
     # Enes 19.12 KURAL 221: yalnız takipçiye göre çok etkileşim alan konular atılır (+ portföyden gelen ileti). Genel aday listesi kaldırıldı.

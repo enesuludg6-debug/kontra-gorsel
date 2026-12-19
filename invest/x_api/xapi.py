@@ -32,7 +32,7 @@ def get(path, **p):
     if path == '/twitter/tweet/advanced_search':
         p = dict(p); p['q'] = p.pop('query', None); p['product'] = p.pop('queryType', 'Latest')
     u = BASE + path + '?' + urllib.parse.urlencode({k: v for k, v in p.items() if v is not None})
-    for i in range(3):
+    for i in range(8):
         try:
             r = urllib.request.Request(u, headers=({'Authorization': 'Bearer ' + KEY} if KEY else {}))
             d = json.load(urllib.request.urlopen(r, timeout=30))
@@ -42,8 +42,12 @@ def get(path, **p):
             _kaydet(path, d)
             return d
         except Exception as e:
-            if i == 2 or getattr(e, 'code', 0) in (401, 402, 410): raise
-            time.sleep(2)
+            if getattr(e, 'code', 0) in (401, 402, 410) or i == 7: raise
+            if getattr(e, 'code', 0) == 429:   # GetXAPI: {"retry_after": sn}; kibarca bekle
+                try: w = int(json.loads(e.read()).get('retry_after', 2))
+                except Exception: w = 2
+                time.sleep(min(max(w, 1), 20) + 1)
+            else: time.sleep(2)
 def takip(user='eufinans'):
     out, cur = [], None
     while True:
