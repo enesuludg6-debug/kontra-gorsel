@@ -1,8 +1,9 @@
-"""twitterapi.io istemcisi. Anahtar ~/.gizli/twitterapi_key (depoya GIRMEZ)."""
+"""X veri istemcisi. 19.12.2026: twitterapi.io kalıcı kapandı (HTTP 410) -> GetXAPI (api.getxapi.com, Bearer). Anahtar ~/.gizli/twitterapi_key (dosya adı eski, içi artık GetXAPI anahtarı; depoya GIRMEZ).
+GetXAPI uyarlaması: advanced_search query->q, queryType->product, has_more->has_next_page; user/last_tweets = from:<kullanıcı> araması. Diğer uçlar (followings, user/info) doğrulanmadı."""
 import json, os, sys, time, urllib.request, urllib.parse
 _kf = os.path.expanduser('~/.gizli/twitterapi_key')
 KEY = open(_kf).read().strip() if os.path.exists(_kf) else os.environ.get('TWITTERAPI_KEY', '')  # yoksa anahtarsız: bulut ağ sırrı ekler
-BASE = 'https://api.twitterapi.io'
+BASE = 'https://api.getxapi.com'
 def _kaydet(path, d):
     """MERKEZİ KREDİ KAYDI (Enes 09.12 12:59): her çağrı x_api/kredi_ham.log'a script + uç + dönen öğe sayısı + tahmini kredi.
     Tahmin: twitterapi.io öğe başı ~15 kredi, çağrı başı en az 15 (bakiye çağrısı ücretsiz sayılır)."""
@@ -23,15 +24,25 @@ def _kaydet(path, d):
     except Exception:
         pass
 def get(path, **p):
+    son = None
+    if path == '/twitter/user/last_tweets':   # GetXAPI'de ayrı uç doğrulanmadı: aynı arama ucu
+        son = 'son'
+        q = 'from:' + p.pop('userName') + (' -filter:replies' if p.pop('includeReplies', None) == 'false' else '')
+        p = {'query': q, 'queryType': 'Latest'}; path = '/twitter/tweet/advanced_search'
+    if path == '/twitter/tweet/advanced_search':
+        p = dict(p); p['q'] = p.pop('query', None); p['product'] = p.pop('queryType', 'Latest')
     u = BASE + path + '?' + urllib.parse.urlencode({k: v for k, v in p.items() if v is not None})
     for i in range(3):
         try:
-            r = urllib.request.Request(u, headers=({'x-api-key': KEY} if KEY else {}))
+            r = urllib.request.Request(u, headers=({'Authorization': 'Bearer ' + KEY} if KEY else {}))
             d = json.load(urllib.request.urlopen(r, timeout=30))
+            if isinstance(d, dict):
+                if 'has_more' in d and 'has_next_page' not in d: d['has_next_page'] = d['has_more']
+                if son: d = {'data': {'tweets': d.get('tweets') or []}, 'tweets': d.get('tweets') or []}
             _kaydet(path, d)
             return d
         except Exception as e:
-            if i == 2: raise
+            if i == 2 or getattr(e, 'code', 0) in (401, 402, 410): raise
             time.sleep(2)
 def takip(user='eufinans'):
     out, cur = [], None
@@ -85,7 +96,9 @@ def gercek_hiz(saat=48):
     gun = (son[0] - ilk[0]).total_seconds() / 86400
     return int((ilk[1] - son[1]) / gun) if gun > 0.2 and ilk[1] > son[1] else None
 def bakiye():
-    d = get('/oapi/my/info'); return (d.get('recharge_credits') or 0) + (d.get('total_bonus_credits') or 0)
+    try:
+        d = get('/oapi/my/info'); return (d.get('recharge_credits') or 0) + (d.get('total_bonus_credits') or 0)
+    except Exception: return 0   # GetXAPI'de bakiye ucu doğrulanmadı
 def butce_ok(ek=0):
     """Günlük tavan ve kalan gün kontrolü. False dönerse ek tarama (TA genişletme vb.) yapılmaz."""
     b = bugun_kredi(); return b + ek <= gunluk_butce()
