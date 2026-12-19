@@ -58,6 +58,15 @@ Enes "fikir ver/bul" der, ben o an tararım (zamanlı görev yok). Kaynaklar:
 - Birincil: SEC EDGAR (8-K, 10-Q, Form 4), şirket yatırımcı ilişkileri, BLS ve Fed takvimi.
 - Analist notları: Benzinga, Investing.com, Yahoo Finance.
 - Çalışmayan: Alpha Vantage haber ve bilanço takvimi (ücretli), X verisi, Unusual Whales. Alpha Vantage fiyat/bilanço tablosu kullanılabilir.
+- GENİŞ KAYNAK LİSTESİ (Enes 19.12 "kaynakları çoğaltalım"; hepsi bu ortamda WebSearch ile geliyor):
+  * Bilanço ve şirket: şirket yatırımcı ilişkileri PDF'leri (ör. Micron prepared remarks, q4cdn), SEC 8-K eki (sec.gov/Archives), stockanalysis.com/news (bilanço özeti + tablo), Earnings Whispers (sonuç kartı, haftalık takvim), Newsquawk (beklenti vs gerçekleşen), StockStory ("why up/down"), tikr blog.
+  * Analist: Briefing.com yükseltme/düşürme takvimi, Benzinga analyst ratings, 247wallst günlük analist listesi, MarketScreener, Investing.com.
+  * Yarı iletken ve bellek: TrendForce Press Center + TrendForce News (ayrı ekip), DigiTimes Asia (başlıklar açık, içerik ücretli), Counterpoint (HBM ve akıllı telefon payları), Dell'Oro, LightCounting, SemiAnalysis (kısmen açık), Tom's Hardware.
+  * Kore ve Tayvan (bellek ve paketlemede ilk haber çoğu zaman buradan çıkar): Korea Herald (mbiz.heraldcorp.com), Money Today (mt.co.kr/en), Digital Today, Financial News (en.fnnews.com), Asia Economy (view.asiae.co.kr), udn.com, technews.tw (Çince TrendForce özetleri).
+  * Makro: Atlanta Fed GDPNow (çalışıyor), BLS, Fed takvimi, thriveinmarkets haftalık takvim, Calculated Risk, RBC/Yardeni haftalık önizleme.
+  * Derleme: 456X Research (akşam bülteni), FourWeekMBA (rakam + kaynak satırı), Finimize.
+  * Düşük güven (yalnız ipucu, rakam için başka kaynak şart): cryptobriefing, coinpaper, implicator, valueaddvc, biztoc.
+- Fikir turu arama şablonları (her turda hepsi): "<sektör> news today" | "analyst upgrade downgrade <gün>" | "earnings results <gün> guidance" | "TrendForce/Counterpoint <ay>" | "<şirket> Korea/Taiwan report" | "economic calendar week of <tarih>" | takip.md'deki her satır.
 Kurallar:
 1. Kaynak sırası: derleme bültendeki rakam tek başına tweete girmez; araştırma şirketinin ya da şirketin kendi bülteninden teyit, yoksa "iddia ediliyor".
 2. Çeviri kontrolü: Türkçe çeviri gelirse İngilizce aslını bulurum (19.12 "scale-across" yanlış çevrilmişti).
