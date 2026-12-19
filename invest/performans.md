@@ -590,3 +590,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 19.12 | 15:48 | SONDAKIKA | $RKLB; Iridium satın alımının tamamlandığını duyurdu ve hiss | logo | 6b266c6526775268ff49eefc |
 | 19.12 | 14:58 | SONDAKIKA | ABD Senatosu NASA Yetkilendirme Yasası'nı (H.R. 7273) oybirl | alinti | 6b266f244d1fecd24aa910da |
 | 19.12 | 15:27 | VIRAL | Anthropic ($ANT) büyümesi ve Claude gerçekten etkileyici. Am | logo | 6b2676f3b69b913abbc59500 |
+| 19.12 | 19:35 | VERI | $JPM'e göre yapay zekâ ağ ekipmanı pazarı (anahtar; yönlendi | logo | 6b26ac83c7a6e541bdd3745a |
