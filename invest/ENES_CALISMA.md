@@ -142,3 +142,14 @@ Liste (önce 456X denendi ve çalışıyor; diğerleri aynı yolla, ilk kullanı
 - fabricatedknowledge.com (yarı iletken yatırımı)
 - Vik's Newsletter, Claus Aasholm (Semiconductor Business Intelligence), Tech Fund, App Economy Insights (bilanço görselleri), Import AI (yapay zekâ araştırma)
 Substack içeriği de 1. kurala tabi: bülten rakamı birincil kaynakla teyit edilir.
+
+## 14. Yayın taktikleri (Enes 19.12: "attığım tüm gönderiler çok etkileşim alsın")
+Her tweet teslimi şu 5 parçayla gelir (Buffer yok, Enes atar):
+1. Tweet metni (kapıdan geçmiş) + kart görseli.
+2. Kanca kontrolü: ilk satır rakam ya da çelişki mi; değilse yeniden yaz.
+3. Önerilen saat (TSİ): 12-15 ya da 21-24 (eski veri, güven düşük; yeni ölçümle güncellenecek). 18-21 kaçınılır. Son dakika haberi saat beklemez.
+4. İlk yanıt metni: kaynak satırı (link ana tweette değil, Enes'in kendi ilk yanıtında; X linkleri baskılıyor).
+5. İlk saat notu: Enes ilk 30-60 dakika yorumlara cevap verir (yanıtlar en güçlü sinyal).
+Ek taktikler: viral İngilizce tweet -> alıntı tweet + Türkçe doğrulanmış özet (hız); büyük hesapların viral tweetine tek rakam kartlı yanıt; eğitici "kavram" serisi aynı kart tasarımıyla düzenli; en çok tutan tweet profile sabitlenir.
+Ölçüm: Enes haftada bir X analytics ekran görüntüsü atar -> performans_veri.csv'ye işlenir, 10/12. bölüm puanları güncellenir.
+Yapılmaz: etkileşim grupları, satın alınmış beğeni/takipçi, bot yanıtı, tweet sonunda soru (Enes kuralı).
