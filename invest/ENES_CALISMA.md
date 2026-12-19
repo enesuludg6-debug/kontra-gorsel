@@ -51,7 +51,7 @@ yasak kalıplar, Enes dersleri, tekrar, bağlam, teknik analiz onayı, ses, raka
 4. Enes'in ilk mesajına göre doğrudan çalış.
 
 ## 9. Fikir ve kaynak (Enes 19.12)
-Teslim: her tweet = kapıdan geçmiş metin + kodla yapılmış görsel (veri kartı/grafik; logo tek başına yetmez). Görselde kaynak yazılmaz (kural 157), sağ altta @eufinans.
+Teslim: her tweet = kapıdan geçmiş metin + kodla yapılmış görsel (veri kartı/grafik; logo tek başına yetmez). Görselde kaynak yazılmaz (kural 157), sağ altta @eufinans. Stil (Enes 19.12): sade ve profesyonel; büyük başlık + tek satır alt başlık + tek grafik, madde listesi ve kalabalık yazı yok, en çok 3 renk (siyah, gri, kırmızı vurgu). Örnek: g/20261219_dram_donus.jpg.
 Enes "fikir ver/bul" der, ben o an tararım (zamanlı görev yok). Kaynaklar:
 - Günlük derleme: 456X Research (456xresearch.substack.com, akşam bülteni), FourWeekMBA.
 - Sektör basın bültenleri (rakamın asıl kaynağı): TrendForce, Dell'Oro, LightCounting, IDC, Counterpoint, Omdia, SEMI.
