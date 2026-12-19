@@ -116,7 +116,8 @@ Fikir turu sırası (Enes 19.12: "bu 2 yolu her zaman kullan"; her turda ZORUNLU
 (1a) StockTwits Trending: Apify web-fetch -> https://stocktwits.com/sentiment/trending (markdown). Trend listesindeki hisseleri yaz; kaldıraçlı ETF varsa dayanak hisseyi say.
 (1b) Reddit aramayla: WebSearch ile en az 2 sorgu -> "site:reddit.com wallstreetbets <bu hafta/ay yıl>" ve "site:reddit.com stocks <trenddeki ya da topluluk hissesi>"; ek olarak "Reddit wallstreetbets <hisse> <ay yıl>" (Reddit'i haberleştiren makaleler).
 (1c) Substack (Enes 19.12 "buna da sürekli bakacaksın"; ZORUNLU): her turda 456X feed'i (Apify web-fetch https://456xresearch.substack.com/feed) + 13. bölüm listesinden sırayla 1 yayın daha (sıra: SemiAnalysis, Tae Kim, Fabricated Knowledge, App Economy Insights, Vik, Claus Aasholm, Tech Fund, Import AI; son bakılanı takip.md altına "substack_sira:" satırına yaz).
-(1d) Yahoo Trending (Apify, isteğe bağlı).
+(1d) ApeWisdom (Enes 19.12 "kur"; ZORUNLU, ücretsiz API, Apify web-fetch ile 2 çağrı): https://apewisdom.io/api/v1.0/filter/all-stocks/page/1 ve .../filter/wallstreetbets/page/1 -> _save_result_to_file -> python3 invest/apewisdom.py <dosya> 20. Bahsedilme 24 saatte 2 katına çıkan (*SIÇRAMA*) ve topluluk hissesi (*TOPLULUK*) işaretlilere bak. Not: sayaç gün içinde birikir; sabah ve hafta sonu "24 saat önce"ye göre düşük görünür, sıra değişimine bak.
+(1e) Yahoo Trending (Apify, isteğe bağlı).
 (2) (1a)/(1b)'de çıkan konuyu haber ve birincil kaynakla doğrula; Reddit/StockTwits içeriği tek başına rakam kaynağı olmaz, yalnız sinyaldir.
 (3) Puanla: hem StockTwits trendinde hem Reddit'te konuşulan konu +3 (6. ölçüte ek), yalnız birinde +2.
 (4) En yüksek 4-5'i ver; her fikrin yanında hangi sinyalden geldiğini yaz (ST / Reddit / Yahoo).
@@ -124,7 +125,7 @@ Sinyal kaynakları (Apify web-fetch ile çalışıyor, istek başı ücretli; tu
 - Yahoo Finance Trending: finance.yahoo.com/markets/stocks/trending/ (tablo: fiyat, %değişim, hacim/ortalama hacim, piyasa değeri, 52 hafta değişim). Hacim ortalamanın 2 katından fazlaysa konu sıcak.
 - StockTwits Trending: stocktwits.com/sentiment/trending (perakende yatırımcının o an konuştuğu hisseler; kaldıraçlı ETF trend oluyorsa dayanak hisse sıcak).
 - Yahoo 52 hafta kaybedenler/kazananlar, Top Gainers/Losers (ters köşe adayları).
-- Reddit: ücretsiz doğrudan yol yok (resmi API Kasım 2025ten beri onaylı başvuruyla, açık .json uçları Mayıs 2026dan beri 403, Apify giriş duvarına takılıyor, bulut tarayıcıda reddit.com ortamın engelli site listesinde: 19.12 Enes onayıyla denendi, açılmadı; tekrar deneme). Yerine: WebSearch "site:reddit.com <hisse>" ve Reddit gönderilerini haberleştiren makaleler (Yahoo/AOL "Reddit picked up"); perakende nabzı için StockTwits Trending yeterli. X: veri servisi kapalı. Son saatlerin Reddit etkileşimi gerekirse tek yol Enes'in ekran görüntüsü (r/wallstreetbets Top/Hot).
+- Reddit: doğrudan yol yok ama ApeWisdom (12. bölüm 1d) Reddit bahsedilme sıralamasını ücretsiz veriyor; ayrıca (resmi API Kasım 2025ten beri onaylı başvuruyla, açık .json uçları Mayıs 2026dan beri 403, Apify giriş duvarına takılıyor, bulut tarayıcıda reddit.com ortamın engelli site listesinde: 19.12 Enes onayıyla denendi, açılmadı; tekrar deneme). Yerine: WebSearch "site:reddit.com <hisse>" ve Reddit gönderilerini haberleştiren makaleler (Yahoo/AOL "Reddit picked up"); perakende nabzı için StockTwits Trending yeterli. X: veri servisi kapalı. Son saatlerin Reddit etkileşimi gerekirse tek yol Enes'in ekran görüntüsü (r/wallstreetbets Top/Hot).
 VİRAL PUAN (toplam 14; 10 altı verilmez; 10. bölümdeki 5 ölçüte ek):
 6. Trend: ticker Yahoo ya da StockTwits trendinde mi (+2), hacim ortalamanın 2 katı mı (+1).
 7. Topluluk hissesi (11. bölüm listesi) ya da mega şirket (+2).
