@@ -43,3 +43,14 @@ table{{border-collapse:collapse;width:100%}}.k{{align-self:end}}.k td,.k th{{fon
 <div class=alt><span>{len(P)} pozisyon, ilk 3 hisse {tr(sum(sorted((v for _, v in P), reverse=True)[:3]))}</span><span>@eufinans</span></div>"""
 with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as f: f.write(h)
 subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--hide-scrollbars", "--force-device-scale-factor=2", "--window-size=1080,1350", f"--screenshot={os.path.abspath(out)}", "file://" + f.name], check=True, capture_output=True)
+
+# PORTFÖY TARAFINA İLET (Enes 19.12 13:11: "her günün sonunda görsel yaptırıyorum, attıkça o da sana iletsin, hali hazırdaki portföyü"):
+# görsel her üretildiğinde gerçek ağırlıklar portfoy/veri/gercek_agirliklar.csv'ye yeni tarihli blok olarak yazılır ve ileti kutusuna not düşülür.
+try:
+    _R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+    subprocess.run(["python3", os.path.join(_R, "portfoy", "kod", "biz_guncelle.py"), gun.isoformat(), "portfoy_rapor.py (Enes'in günlük görseli)"] + [f"{t}={v}" for t, v in P], check=False)
+    subprocess.run(["python3", os.path.join(_R, "invest", "portfoye_ilet.py"), "ilet", "--tik", ",".join(t for t, _ in P),
+                    "--bilgi", f"PORTFÖY GÜNCEL ({gun.isoformat()} kapanışı, Enes'in görseli): " + ", ".join(f"{t} %{v:.2f}" for t, v in P) + f"; YTD %{ytd:.2f}, gün %{gg:.2f}",
+                    "--kaynak", "invest/taslak/portfoy/portfoy_rapor.py (Enes'in günlük portföy görseli)"], check=False)
+except Exception as _e:
+    print("portföy tarafına iletilemedi:", _e)

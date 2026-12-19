@@ -1,84 +1,84 @@
 {
  "gercek": {
   "bizim": [
-   39,
-   17,
-   6.3
+   31,
+   9,
+   4.5
   ],
   "uzlasi": [
-   40,
-   18,
-   9.9
+   29,
+   8,
+   7.2
   ],
   "yonsuz": [
-   39,
-   17,
-   3.2
+   33,
+   10,
+   2.2
   ],
   "gecmis": [
    26,
-   7,
-   8.5
+   6,
+   9.4
   ],
   "ozet": {
    "en_kotu": 26,
-   "ortalama": 36.0,
-   "fark": 14,
+   "ortalama": 29.8,
+   "fark": 7,
    "gorus_bagli": false
   }
  },
  "1.5": {
   "bizim": [
-   40,
-   28,
+   41,
+   29,
    5.4
   ],
   "uzlasi": [
    41,
-   28,
-   8.9
+   29,
+   9.0
   ],
   "yonsuz": [
    40,
-   27,
+   28,
    2.0
   ],
   "gecmis": [
    30,
    20,
-   4.9
+   4.8
   ],
   "ozet": {
    "en_kotu": 30,
-   "ortalama": 37.8,
+   "ortalama": 38.0,
    "fark": 11,
    "gorus_bagli": false
   }
  },
  "2.0": {
   "bizim": [
-   35,
+   36,
    15,
-   5.8
+   5.7
   ],
   "uzlasi": [
    36,
    15,
-   9.3
+   9.2
   ],
   "yonsuz": [
    35,
-   14,
+   15,
    2.4
   ],
   "gecmis": [
    26,
    11,
-   7.2
+   7.1
   ],
   "ozet": {
    "en_kotu": 26,
-   "ortalama": 33.0,
+   "ortalama": 33.2,
    "fark": 10,
    "gorus_bagli": false
   }
@@ -87,17 +87,17 @@
   "bizim": [
    32,
    11,
-   5.7
+   5.8
   ],
   "uzlasi": [
    32,
    11,
-   9.1
+   9.2
   ],
   "yonsuz": [
    31,
    10,
-   2.6
+   2.7
   ],
   "gecmis": [
    20,
@@ -114,28 +114,28 @@
  "3.0": {
   "bizim": [
    39,
-   19,
+   18,
    5.7
   ],
   "uzlasi": [
    39,
-   19,
+   18,
    9.1
   ],
   "yonsuz": [
    39,
-   19,
-   2.9
+   18,
+   2.7
   ],
   "gecmis": [
-   31,
-   10,
-   9.8
+   30,
+   8,
+   9.5
   ],
   "ozet": {
-   "en_kotu": 31,
-   "ortalama": 37.0,
-   "fark": 8,
+   "en_kotu": 30,
+   "ortalama": 36.8,
+   "fark": 9,
    "gorus_bagli": false
   }
  },
@@ -152,7 +152,7 @@
   ],
   "yonsuz": [
    44,
-   31,
+   30,
    3.6
   ],
   "gecmis": [

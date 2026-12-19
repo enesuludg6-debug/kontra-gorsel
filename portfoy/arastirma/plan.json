@@ -200,16 +200,16 @@
   },
   "Savunma ve kamu güvenliği": {
    "tur": "sektor",
-   "oturum": 2,
-   "sonraki": "3/5 kurum ve X görüşleri: Jefferies/Citi/MS tam notları, X boğa/ayı; UCA kesinleşme koşulları; defense.gov Kasım-Aralık toplamı; Senato NDAA planı; CR2 Sec.102; fonlu/fonsuz birikmiş; AXON çağrı metni; PrSM/GMLRS kapasitesi",
+   "oturum": 3,
+   "sonraki": "4/5 değerleme ve senaryolar: MS notu tam metin, Citi LMT çelişkisi, LMT/RTX fonlu birikmiş, AXON çağrı metni ve ikinci kaynak EPS, UCA süresi, Senato eşiği, CR2 enacted metin, sepet finansal kıyası",
    "defter": "arastirma/sektor/savunma_kamu_guvenligi.md",
-   "kaynak_toplam": 80,
-   "x_arama_toplam": 13,
-   "kurum_toplam": 17,
+   "kaynak_toplam": 110,
+   "x_arama_toplam": 20,
+   "kurum_toplam": 27,
    "olgun": false,
    "gorus_guven": 60,
    "evre": "orta",
-   "oturum_tarih": "2026-12-18",
+   "oturum_tarih": "2026-12-19",
    "secim_gerekcesi": "30 §8 S10 (görüş puanı olmayan sektör öne) + kurum uzlaşısında net +8 ile ilk sıra; sabah elektrik çalışıldı"
   }
  },

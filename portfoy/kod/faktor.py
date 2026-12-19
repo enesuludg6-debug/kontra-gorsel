@@ -22,8 +22,14 @@ def yahoo(sym):
 def fred(sid):
     try:
         with urllib.request.urlopen(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}", timeout=60) as r: t = r.read().decode()
-    except Exception: return {}
-    return {x["observation_date"]: float(x[sid]) for x in csv.DictReader(io.StringIO(t)) if x[sid] not in ("", ".")}
+    except Exception:
+        # FRED kapalıysa (19.12: 403) son başarılı indirmenin önbelleği; yoksa boş
+        try: return {k: float(v) for k, v in json.load(open(V(f"fred_{sid}.json"))).items()}
+        except Exception: return {}
+    d = {x["observation_date"]: float(x[sid]) for x in csv.DictReader(io.StringIO(t)) if x[sid] not in ("", ".")}
+    try: json.dump(d, open(V(f"fred_{sid}.json"), "w"))
+    except Exception: pass
+    return d
 
 SEC = json.load(open(V("sectors.json"))); HAV = [h for h in json.load(open(V("izinli_hisseler.json")))["hisseler"] if isinstance(h, str)]
 # Havuz dışı ama Enes'in gönderdiği portföylerde olanlar (kıyas/sektör sinyali; 75 §2, komut §6). Etiket: ek_rakip_abd / ek_abd_disi
@@ -35,6 +41,13 @@ ETK["HPSA"] = "havuz, Kanada (komut §6: ABD'de likit karşılık yok)"; ETK["DA
 YS.update(EK); HAV = HAV + [h for h in EK if h not in HAV]
 F = {"SPY": yahoo("SPY"), "SMH": yahoo("SMH"), "TNX": yahoo("^TNX"), "UUP": yahoo("UUP"), "USO": yahoo("USO")}
 hy = fred("BAMLH0A0HYM2")
+if not hy:
+    # FRED ulaşılamıyor ve önbellek yok: kredi primi vekili = HYG/IEF göreli getirisinden türetilmiş prim düzeyi (süre ~3,5 → 1% göreli düşüş ≈ +29 bp); yüzde puan cinsinden
+    _h, _i = yahoo("HYG"), yahoo("IEF"); _ort = sorted(set(_h) & set(_i)); _sev = 3.5; hy = {}
+    if _ort:
+        _b = _h[_ort[0]] / _i[_ort[0]]
+        for _d in _ort: hy[_d] = 3.5 - (_h[_d] / _i[_d] / _b - 1) / _sev * 100
+        print("UYARI: FRED HY OAS alınamadı; HYG/IEF vekili kullanıldı")
 haf = sorted(F["SPY"])
 def deger(seri, d):  # haftanın tarihine en yakın önceki değer
     k = [x for x in seri if x <= d]; return seri[max(k)] if k else None
