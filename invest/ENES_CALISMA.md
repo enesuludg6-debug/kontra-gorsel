@@ -175,10 +175,14 @@ Bütçe: Apify ücretsiz plan, ayda 5 dolar (her ay yenilenir, kart yok; biterse
 Apify'ı X'e saklamak için diğer kaynaklar WebFetch'e taşındı (ücretsiz ama önbellekli, birkaç saat eski olabilir; 19.12'de denendi):
 - Substack feed'leri ve ApeWisdom API -> WebFetch (eskiliği sorun değil).
 - StockTwits Trending -> Apify (WebFetch kopyası bayat çıktı), turda 1 çağrı.
-X taraması (Apify'a X tarayıcısı eklenince; Enes mcp.apify.com'dan ekler, önerilen kaitoeasyapi/twitter-scraper ~0,10 $/1.000):
-- Aylık tavan ~35.000 tweet (~3,5-4 $), günlük ~1.100.
-- Tarama = 5 filtreli sorgu x 20 tweet (en çok 100-120 tweet). Her sorguda min_faves (300-1000) + within_time (3h-12h) + -filter:replies: X tarafında filtrelendiği için dönenler zaten en çok etkileşim alanlar.
-- Sorgu seti: (1) topluluk hisseleri (2) o günün trend/ApeWisdom hissesi (3) yapay zekâ ve çip gündemi (4) BREAKING/JUST IN son dakika (5) Türkçe borsa gündemi lang:tr.
-- Ay içinde harcama takip.md'ye "apify_ay:" satırıyla yazılır; %80'e gelince tarama günde 5'e iner.
+X taraması (20.12 güncel): Enes'in "Apify MCP" özel bağlayıcısı bağlı, içinde xquik/x-tweet-scraper var (0,15 $/1.000; yoğunken ücret almaz). kaitoeasyapi/twitter-scraper KAPANDI (410). Enes'e bağlayıcı/kurulum konusu BİR DAHA AÇILMAZ (Enes 20.12: "açma bidaha").
+OTOMATİK FİKİR TURU ("fikir bul" denince, Enes'ten hiçbir şey istemeden, sırayla):
+1. xquik denemesi: 5 sorgu tek çalıştırmada (searchTerms), queryType Top, maxItemsPerTarget 20, maxItems 100. 90 sn içinde tweet gelmezse (durum "Xquik is busy") çalıştırmayı durdur (abort), sonraki adıma geç; Enes'e uzun açıklama yapma, tek satır "X verisi bu tur gelmedi" yaz.
+2. WebSearch mode extended: "x.com post <gündem hissesi/konu> <tarih>" ile X gönderilerini ve haberleri yakala (19-20.12 denendi, X gönderisi + günün haberleri geliyor; etkileşim sayısı yok).
+3. §12 sinyal kaynakları: StockTwits (Apify), ApeWisdom, Yahoo Trending, Reddit (≥2 WebSearch), Substack.
+4. trends24.in (Apify web-fetch) yalnız büyük gündem kontrolü; hafta sonu spor ağırlıklı, borsa için zayıf.
+Sonuç: 5 fikir, viral puanlı, kaynaklı. Zamanlanmış görev KURULMAZ; otomatik = tek "fikir bul" ile tüm tur.
+Sorgu seti: (1) topluluk hisseleri (2) o günün trend/ApeWisdom hissesi (3) yapay zekâ ve çip gündemi (4) BREAKING/JUST IN son dakika (5) Türkçe borsa gündemi lang:tr. Her sorguda min_faves + within_time:24h + -filter:replies.
+Harcama takip.md "apify_ay:" satırına yazılır; %80'e gelince tarama günde 5'e iner.
 Ücretsiz el yolu (sınırsız): Enes X arama filtreleri + Grok ile bulur, ekran görüntüsü atar.
 Yapılmaz: birden çok ücretsiz Apify hesabı, Enes'in X hesabıyla otomatik gezinme.
