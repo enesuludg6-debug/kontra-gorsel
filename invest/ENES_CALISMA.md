@@ -68,3 +68,14 @@ Kurallar:
 7. Denge: büyük iyimser tahminden sonra güçlü karşı veri çıkarsa onu da fikir olarak getiririm.
 8. Analist dağılımı: tek hedef yerine en düşük ve en yüksek hedef birlikte.
 9. Tazelik: 48 saatten eski haber ancak yeni rakam ya da açıyla.
+
+## 10. Fikir puanı (Enes 19.12 "fikir bulmayı geliştirmeliyiz"; veri: performans_veri.csv 15.11-02.12, 550 ölçülü tweet)
+Ölçüm: medyan görüntülenme 396. En iyi türler: SONDAKIKA (medyan 776), EGITICI (532; tek en iyi sistem tweeti "DRAM ve NAND ayrımı" 4.008). Tanınmış analist iddiası (Kuo TPU 3.167) ve bilanço önizlemesi (CRDO 2.238) de üst sırada. Günde 78 tweet atılan gün tweet başı görüntülenme artmadı: az ve güçlü.
+Her fikre 0-2 puan, toplam 10; 7 altı listeye girmez:
+1. Haber kancası: son 48 saatte yeni bir rakam ya da olay var mı.
+2. Hazır hesap: rakamdan okurun anlayacağı tek oran/kat çıkıyor mu (18 milyar -> 300 milyar gibi).
+3. Ters köşe: rakam ile piyasa tepkisi ya da anlatı çelişiyor mu (rekor bilanço + düşen hisse).
+4. Eğitici açı: "X ile Y farkı ne" diye anlatılabilir mi (DRAM/NAND, scale-up/scale-out, RPO nedir).
+5. Takip/tarih: tarihli bir test ya da takip listesindeki bir konunun devamı mı.
+Format bankası (her turda en az 2 farklı format): son dakika + hazır hesap | eğitici fark tweeti (haberden kancayla) | bilanço önizlemesi (açıklamadan 1 gün önce, beklenti + belirleyici kalem) | analist/uzman iddiası (kimin dediği ilk cümlede, "iddia ediliyor") | karşı görüş | takvim/tarihli test.
+Haftalık ritim: Pazar akşamı gelecek haftanın bilanço ve veri takviminden önizleme fikirleri; bilanço sezonunda her büyük isim için önizleme + sonuç.
