@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # GÜNCEL DEVİR NOTU: başka Claude hesabına geçiş (16.12.2026 19:15 TSİ)
 
 Bu dosya tek geçerli devir notudur. HESAP_DEVRI.md, DEVIR*.md ve eski zincir/tur düzeni yalnız tarihçedir; uygulanmaz.

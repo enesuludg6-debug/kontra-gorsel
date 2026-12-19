@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # HESAP YÖNETİCİSİ — TEK KAYNAK (KURAL 124, Enes 29.11 10:41)
 Enes: "Artık hesabı ben değil sen yöneteceksin. Tweet sayısını, saatlerini, şeklini, her şeyini o güne göre sen ayarlayacaksın. SINIRSIZ YETKİ. Sayfamın konseptini değiştirme, ayıp bir şey asla yapma. Sürekli öğren, en çok görüntülenme alma ihtimali yüksek tweetleri at. Tweet sayısı günden güne değişebilir (bir gün 2, bir gün 80). Alıntılamalar yapabilirsin. Buffer'dan at. Her gün farklı sohbete, 3-4 günde bir farklı hesaba geçtiğimi düşünerek ayarla; işleyiş asla aksamasın."
 

@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 > KURAL 185 (03.12 13:05): omurga CEKIRDEK.md + TANIM.md; ölçü panosu `python3 invest/olcum.py ozet`.
 
 

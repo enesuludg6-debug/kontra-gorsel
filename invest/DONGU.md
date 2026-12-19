@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # EnesInvestUS paylaşım günlüğü
 - 00:10 NABIZ (06.12 00:05): kilit G DEVAM, sonraki nabız 01:05 (trig_01PCFZ7hNNdmQQtKN5rhZji9). Takvim gece: özet Enes'e 2 satır (alıntı 2/2). Tarama: twitterapi.io HTTP 503, atlandı (bir sonraki nabızda tekrar). Pazar bilanço işi yok.
 - 01:10 NABIZ: kilit G DEVAM, takvim boş, tarama yine twitterapi.io HTTP 503 (2. kez) -> boş kapanış. Sonraki nabız 10:05 (trig_01VQHhdx4KJoCwXgyvoXhgnj).

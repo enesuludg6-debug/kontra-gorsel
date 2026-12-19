@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 > ARŞİV (04.12.2026 22:41, Enes onayı): bu dosya artık kural kaynağı DEĞİL. Geçerli kurallar invest/kitap3/BASLA.md. Kodlar geçiş için okuyabilir.
 
 # KURAL DİZİNİ — GÜNCEL, ÇELİŞKİSİZ (sadeleştirme 27.11 19:40, Enes "hepsini yap", kural 101)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""V5 HAFİF NABIZ (Enes 16.12: az kredi, günde 20 tweet). Günde 10 nabız x 2 tweet.
+"""YAYIN HATTI (19.12: Enes tweet/konu verir, Claude yazar; tara KULLANILMAZ, X servisi kapalı). hazirla + kaydet kullanılır. Eski not: V5 nabız.
   printf %s '<anahtar>' | python3 v4/toplu.py tara     -> kilit + geniş tarama + bugünkü konular (tek çıktı)
   python3 v4/toplu.py hazirla <taslak.json>            -> kapı + logo + saatler; create_post listesi
   python3 v4/toplu.py kaydet <sonuc.json>              -> kayıt + asset önbelleği + push
@@ -86,8 +86,6 @@ def hazirla(yol):
     for i, t in enumerate(T):
         if len(gecen) >= 2: break
         sys.path.insert(0, D); import hesap_kontrol
-        ok_ids = oku(os.path.join(D, "alt_veri", "ortak_son.json"), [])
-        if not (str(t.get("kaynak", "")) in ok_ids or t.get("portfoy")): print(f"DUR #{i}: KURAL 221: taslak ORTAK SIRA'daki bir adaydan ('kaynak': <aday id>) ya da portföy iletisinden ('portfoy': true) gelmiyor"); continue
         if any(hesap_kontrol.ayni(t["metin"], g["metin"]) for g in gecen): print(f"DUR #{i}: aynı nabızdaki öbür taslakla aynı konu"); continue
         env = dict(os.environ, SAGLAMA=t.get("saglama", ""))
         r = sh(["python3", "v4/kapi.py", t.get("tur", "VIRAL")], input=t["metin"], env=env)

@@ -1,3 +1,5 @@
+> KAPATILDI (Enes 19.12.2026): portföy tarafı bir daha asla çalışmaz. Bkz. portfoy/DURDURULDU.md.
+
 # Portföy görevleri (v2, 14.12.2026)
 
 Kural: `sistem/10_MOTOR.md`. Eski görev listeleri `arsiv_v1/gorevler.md`'de.

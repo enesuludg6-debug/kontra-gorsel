@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # YEDEK HESAP HAZIRLIĞI (Enes 04.12 21:26)
 
 Amaç: yeni Claude hesabını devralmaya HAZIR hale getirmek. Bu hesap şimdilik ÇALIŞMAZ: tweet atmaz, görev (send_later/trigger) kurmaz, AKTIF_HESAP.md'yi değiştirmez, DONGU'ya iş satırı yazmaz. Ana iş F hesabında sürer. Devralma ayrıca "devral" denince YONETICI.md §5 KURAL 146 "Yeni hesap" yoluyla yapılır.

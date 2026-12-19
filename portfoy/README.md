@@ -1,3 +1,5 @@
+> KAPATILDI (Enes 19.12.2026): portföy tarafı bir daha asla çalışmaz. Bkz. portfoy/DURDURULDU.md.
+
 # portfoy/ · Enes'in 2027 portföyü: makro, sektör, hisse ve karar kaydı
 
 Bu klasör `invest/` ve KONTRA kurallarından **ayrıdır**. Oradaki hiçbir dosyaya dokunulmaz; buradaki çalışma da oradaki kuralları değiştirmez. Amaç: hangi Claude hesabından açılırsa açılsın, portföy konuşmasının kaldığı yerden devam etmesi.

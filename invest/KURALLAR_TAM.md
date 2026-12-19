@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # KURALLAR_TAM — DURUM.md'den 23.11.2026 20:50'de taşınan BÜTÜN kural blokları (kelimesi kelimesine, hiçbiri silinmedi)
 
 Turlar bu dosyayı baştan OKUMAZ; özet KURAL_DIZINI.md. Ayrıntı gerekince ilgili kural grep ile açılır. Çelişkide numarası büyük (yeni) kural geçerli.

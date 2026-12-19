@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # X HESAP YÖNETİMİ ARAŞTIRMASI (29.11.2026)
 Kaynaklar: xai-org/x-algorithm (Ocak 2026 Grok tabanlı Phoenix; varsayılan ağırlıklar 13.08.2026'dan beri repoda), postinstantly.com/guides/x-algorithm (Kasım 2026 ağırlık tablosu), buffer.com/resources/twitter-timeline-algorithm (2026), opentweet.io, xpert.so, terezatizkova.com.
 

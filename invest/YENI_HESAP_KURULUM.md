@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # YENİ CLAUDE HESABI / YENİ SOHBET KURULUM KONTROLÜ (Enes 04.12 15:22, kural 202)
 Her yeni sohbette ve özellikle SIFIRDAN açılan Claude hesabında, AKTIF_HESAP.md'den hemen sonra İLK İŞ bu listeyi kontrol et.
 Eksik olanları TEK MESAJDA, adım adım ve telefondan yapılabilir şekilde Enes'e yaz. Bağlı olanı tekrar sorma. Bağlantı gelince test et, sonra işe başla.

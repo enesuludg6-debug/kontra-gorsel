@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 > ARŞİV (Enes 15.12.2026 V4): tweet tarafının TEK kural dosyası artık invest/v4/KURALLAR.md. Bu dosya yalnız geçmiş başvuru içindir; nabız/hızlı tarama/takvim işleri bunu OKUMAZ.
 
 # NABIZ — her saat çalışan tek görevin adımları (KITAP2 Bölüm 0.3 ve 9)

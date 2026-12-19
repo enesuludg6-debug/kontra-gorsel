@@ -34,13 +34,6 @@ for betik, ad, isaret in [("ses_kontrol.py", "SES", "SES HATA"), ("rakam_kontrol
     if (isaret and isaret in out) or (not isaret and kod != 0):
         yumusak.append(f"{ad}: " + " | ".join(l.strip() for l in out.splitlines() if l.strip())[-300:])
 
-# HESAP ÇAKIŞMASI (Enes 16.12, $UNH): Enes'in elle attığı ya da hesapta yayında olan aynı konulu tweet varsa DUR
-try:
-    kod, out = calis("hesap_kontrol.py")
-    if kod == 1 and "ÇAKIŞMA DUR" in out: sert.append("HESAP: " + out[-400:])
-    elif kod or "UYARI" in out: yumusak.append("HESAP: " + out[-300:])
-except Exception as e: yumusak.append(f"HESAP: çakışma kontrolü çalışmadı ({str(e)[:80]})")
-
 # GÖRÜŞ SAĞLAMASI (Enes 15.12): görüş doğru mu, yanlış sonuç var mı
 try:
     _sg = subprocess.run(["python3", os.path.join(D, "v4", "saglama.py")], input=metin, capture_output=True, text=True, cwd=D, env=env, timeout=30).stdout

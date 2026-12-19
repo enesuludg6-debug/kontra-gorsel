@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # ENESINVESTUS OTOMATİK PAYLAŞIM — DEVİR NOTU v1 (15.11.2026)
 
 > **16.11.2026 13:40: EN GÜNCEL VE TAM NOT invest/DEVIR_TAM.md. ÖNCE ONU OKU (çelişkide o geçerli).**

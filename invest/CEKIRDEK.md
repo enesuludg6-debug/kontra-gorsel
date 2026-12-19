@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # ÇEKİRDEK — SİSTEMİN YENİ OMURGASI (KURAL 185, Enes 03.12 13:05 "sistemi baştan kurabiliriz, en iyisini yapmak istiyorum")
 Kaynak: "10-100x daha iddialı ol" makalesi. Ana fikir: üretim ucuzladı; darboğaz DOĞRULAMA, KARAR ve ÖLDÜRME.
 Hiçbir eski kural silinmedi (KURAL_DIZINI, arşiv, skills aynen duruyor). Bu dosya onların ÜSTÜNDE durur: çelişkide burası ve Enes'in en son sözü kazanır.

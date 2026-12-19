@@ -17,6 +17,7 @@ PORTFÖY TARAFI:
   python3 invest/portfoye_ilet.py oku      -> okunmamışları yazar ve okundu işaretler (portfoy/gelen/.okundu)
   python3 invest/portfoye_ilet.py durum    -> okunmamış sayısı"""
 import json, os, re, sys, time, hashlib, datetime as dt
+sys.exit(0)   # PORTFÖY KAPATILDI (Enes 19.12.2026): hiçbir şey yazmaz, hiçbir şey iletmez
 
 D = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(D)

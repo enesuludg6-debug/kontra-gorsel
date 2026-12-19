@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # X NABZI — ücretsiz, hesapsız X takibi (kural 106, Enes 28.11 11:08 "ücretsiz halini yap")
 Yöntem: WebSearch aracı `allowed_domains: ["x.com", "twitter.com"]` ile. Arama motorunun dizinindeki herkese açık tweetleri (metin, yazar, tarih, çoğu zaman görüntülenme ve yanıtlar) getirir. X'e GİRİLMEZ, x.com WebFetch EDİLMEZ, hesap/çerez/otomasyon YOK -> Enes'in X hesabına sıfır risk (X kuralları tarama/otomasyonu yasaklar; bu yol X'e bağlanmaz, arama motorunu kullanır). 28.11 testi: Nvidia/Huang araması NYT, Reuters, White House, Balaji, Peter Schiff tweetlerini görüntülenme sayılarıyla getirdi.
 Sınır: her tweeti değil, arama motorunun dizinlediklerini görür; en yeni dakikalar eksik olabilir; gizli hesap/DM yok.

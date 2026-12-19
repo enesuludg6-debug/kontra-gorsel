@@ -1,3 +1,5 @@
+> ARŞİV (Enes 19.12.2026): bu dosya artık kural kaynağı DEĞİL. Tek geçerli dosya invest/ENES_CALISMA.md. Okuma, uygulama.
+
 # EnesInvestUS — V4 TEK KURAL DOSYASI (Enes 15.12.2026: "sistem çok uzadı, kredi yetmiyor, tweet tarafında ajan yok")
 Tweet tarafında okunacak TEK dosya budur. kitap3/, BASLA.md, KITAP*.md, SADE.md ve eski skill metinleri ARŞİVDİR, okunmaz.
 Takvim işinin açıklaması eski bir dosyaya ("kitap3/...", skill) atıf yapıyorsa o dosyanın YALNIZ ilgili bölümünü aç (grep ile), tamamını okuma.
