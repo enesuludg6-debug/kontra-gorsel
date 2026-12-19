@@ -50,7 +50,7 @@ for t in out:
     _tk = (t.get('author') or {}).get('followers') or 0   # Enes 17.12 madde 16: takipçiye göre etkileşim
     _et = (t.get('likeCount') or 0) + 2 * (t.get('retweetCount') or 0) + (t.get('quoteCount') or 0) + (t.get('replyCount') or 0)
     R.append({'id': t['id'], 'hesap': a, 'yas_s': round(yas, 1), 'gor': v, 'begeni': t.get('likeCount'), 'hiz': round(hiz, 2),
-              'takipci': _tk, 'etk': _et, 'etk_oran': round(_et / _tk * 1000, 2) if _tk >= 1000 else 0,
+              'takipci': _tk, 'etk': _et, 'etk_oran': round(_et / _tk * 1000, 2) if _tk >= 500 else 0,
               'tik': sorted(set(tik)), 'rakam': rakam, 'medya': bool((t.get('extendedEntities') or {}).get('media')),
               'metin': t.get('text', '')[:400]})
 # çoklu sinyal

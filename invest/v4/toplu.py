@@ -34,28 +34,28 @@ def tara():
     r = sh(["python3", "x_api/tara.py", saat], env=dict(os.environ, ZORLA="1"))
     R = oku(os.path.join(D, "x_api", "tarama_son.json"), [])
     if r.returncode or not R: print("TARAMA HATA:", (r.stdout + r.stderr)[-400:])
-    R = [x for x in R if not x["metin"].startswith("[ATILDI]")][:30]
-    print(f"== ADAYLAR ({len(R)}, son {saat} saat) ==")
-    for x in R:
-        print(f"{x['id']} {x['hesap']} {x['yas_s']}s {','.join(x['tik'])} | {x['metin'][:330].strip()}".replace("\n", " "))
-    E = sorted([x for x in R if x.get("etk_oran") and x["yas_s"] >= 0.3], key=lambda x: -x.get("ortak", 0))[:8]
-    print("\n== ORTAK SIRA (V5 madde 16): ortak = kaynakta 1000 takipçi başına etkileşim x bizim sayfada konunun çarpanı ==")
-    print("(boşsa takipçi verisi gelmedi: puana göre devam et, sayı uydurma)" if not E else "")
+    R = [x for x in R if not x["metin"].startswith("[ATILDI]")]
+    # Enes 19.12 KURAL 221: yalnız takipçiye göre çok etkileşim alan konular atılır (+ portföyden gelen ileti). Genel aday listesi kaldırıldı.
+    E = sorted([x for x in R if x.get("etk_oran") and x["yas_s"] >= 0.2], key=lambda x: -x.get("ortak", 0))[:15]
+    json.dump([x["id"] for x in E], open(os.path.join(D, "alt_veri", "ortak_son.json"), "w"))
+    print(f"== ORTAK SIRA (kural 221, TEK KAYNAK): ortak = kaynakta 1000 takipçi başına etkileşim x bizim sayfada konunun çarpanı; ilk {len(E)} ==")
+    print("(boşsa takipçi verisi gelmedi: tweet ATMA, sayı uydurma)" if not E else "")
     for x in E:
-        print(f"{x['id']} {x['hesap']} ortak {x.get('ortak')} (kaynak oran {x['etk_oran']}, bizde x{x.get('agirlik')}) {','.join(x['tik'])} | {x['metin'][:120].strip()}".replace("\n", " "))
+        print(f"{x['id']} {x['hesap']} {x['yas_s']}s ortak {x.get('ortak')} (kaynak oran {x['etk_oran']}, bizde x{x.get('agirlik')}) {','.join(x['tik'])} | {x['metin'][:330].strip()}".replace("\n", " "))
+    pg = os.path.join(os.path.dirname(D), "portfoy", "gelen", "portfoy_tarafi.jsonl")
+    if os.path.exists(pg):
+        L = [l for l in open(pg, encoding="utf-8").read().splitlines() if l.strip() and '"atildi": true' not in l][-5:]
+        if L:
+            print("\n== PORTFÖYDEN GELEN İLETİ (atılabilir; taslakta \"portfoy\": true, kaynak yerine) ==")
+            for l in L: print("  " + l[:400])
     g = simdi.strftime("%d.%m")
     n = alinti_say(g)
     print(f"\nBUGÜN ALINTI: {n} (günde en az 1, en fazla {ALINTI_GUNLUK}). " + ("İlk taslağı ALINTI yap (retweet = aday id)." if n == 0 else
           "Alıntı hakkı doldu, retweet boş." if n >= ALINTI_GUNLUK else "Alıntı isteğe bağlı."))
-    if simdi.date() >= dt.date(2026, 12, 17) and simdi.date() <= dt.date(2026, 12, 23):
-        var = os.path.exists(DENEY) and any(f'"gun": "{g}"' in l for l in open(DENEY, encoding="utf-8"))
-        print("KAYDET DENEMESİ: bugünkü yapıldı, \"kaydet\" verme." if var else
-              "KAYDET DENEMESİ: bugün henüz yok. İLK taslak kaydedilecek biçimde olsun (V5.md madde 7), \"kaydet\": true.")
     print("\n== BUGÜN ATILAN (tekrar etme) ==")
     for l in [l for l in dongu()[-150:] if (l.startswith(f"- {g}") or f"({g})" in l) and "Buffer" in l]:
         print("  " + l[:170])
 
-    print("\n" + sh(["python3", "v4/plan.py", "goster"]).stdout.rstrip())
     print("\n== @eufinans HESABINDA YAYINDA, son 24 saat (ENES = elle attığı; bu konulara taslak YAZMA) ==")
     print(sh(["python3", "hesap_kontrol.py", "liste"]).stdout.rstrip())
 
@@ -81,6 +81,8 @@ def hazirla(yol):
     for i, t in enumerate(T):
         if len(gecen) >= 2: break
         sys.path.insert(0, D); import hesap_kontrol
+        ok_ids = oku(os.path.join(D, "alt_veri", "ortak_son.json"), [])
+        if not (str(t.get("kaynak", "")) in ok_ids or t.get("portfoy")): print(f"DUR #{i}: KURAL 221: taslak ORTAK SIRA'daki bir adaydan ('kaynak': <aday id>) ya da portföy iletisinden ('portfoy': true) gelmiyor"); continue
         if any(hesap_kontrol.ayni(t["metin"], g["metin"]) for g in gecen): print(f"DUR #{i}: aynı nabızdaki öbür taslakla aynı konu"); continue
         env = dict(os.environ, SAGLAMA=t.get("saglama", ""))
         r = sh(["python3", "v4/kapi.py", t.get("tur", "VIRAL")], input=t["metin"], env=env)
