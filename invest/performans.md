@@ -587,3 +587,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 19.12 | 12:10 | SONDAKIKA | $NBIS; yeni veri merkezi onaylamayı durduran bir ilçede 50 M | logo | 6b264250d0c4ec9f2a495a8f |
 | 19.12 | 13:10 | SONDAKIKA | $NVDA 140 doların üzerine çıkarak Salı günkü dipten %20 yüks | logo | 6b265797b69b913abbba436b |
 | 19.12 | 15:16 | VERI | $APP'te 2026'nın ilk dokuz ayında kurulum sayısı yüzde 7 aza | logo | 6b266c65a35e6e409dbeae7c |
+| 19.12 | 15:48 | SONDAKIKA | $RKLB; Iridium satın alımının tamamlandığını duyurdu ve hiss | logo | 6b266c6526775268ff49eefc |
