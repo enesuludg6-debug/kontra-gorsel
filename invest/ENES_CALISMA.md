@@ -117,7 +117,7 @@ Sinyal kaynakları (Apify web-fetch ile çalışıyor, istek başı ücretli; tu
 - Yahoo Finance Trending: finance.yahoo.com/markets/stocks/trending/ (tablo: fiyat, %değişim, hacim/ortalama hacim, piyasa değeri, 52 hafta değişim). Hacim ortalamanın 2 katından fazlaysa konu sıcak.
 - StockTwits Trending: stocktwits.com/sentiment/trending (perakende yatırımcının o an konuştuğu hisseler; kaldıraçlı ETF trend oluyorsa dayanak hisse sıcak).
 - Yahoo 52 hafta kaybedenler/kazananlar, Top Gainers/Losers (ters köşe adayları).
-- Çalışmayan: Reddit (502), X (veri servisi kapalı).
+- Reddit: ücretsiz doğrudan yol yok (resmi API Kasım 2025ten beri onaylı başvuruyla, açık .json uçları Mayıs 2026dan beri 403, Apify giriş duvarına takılıyor). Yerine: WebSearch "site:reddit.com <hisse>" ve Reddit gönderilerini haberleştiren makaleler (Yahoo/AOL "Reddit picked up"); perakende nabzı için StockTwits Trending yeterli. X: veri servisi kapalı.
 VİRAL PUAN (toplam 14; 10 altı verilmez; 10. bölümdeki 5 ölçüte ek):
 6. Trend: ticker Yahoo ya da StockTwits trendinde mi (+2), hacim ortalamanın 2 katı mı (+1).
 7. Topluluk hissesi (11. bölüm listesi) ya da mega şirket (+2).
