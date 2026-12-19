@@ -66,8 +66,14 @@ def alinti_say(gun):
     return sum(1 for l in dongu() if f"({gun})" in l and "(alinti)" in l and "Buffer" in l)
 
 def saatler(n):
-    bas = simdi + dt.timedelta(minutes=3)
-    return [bas + dt.timedelta(minutes=30) * i for i in range(n)]
+    """Enes 19.12: hep :10 olmasın; ilk tweet 3-40 dk sonra, sonrakiler 15-55 dk arayla, saniye de rastgele."""
+    import random
+    t = simdi + dt.timedelta(minutes=random.randint(3, 40), seconds=random.randint(0, 59))
+    out = [t]
+    for _ in range(n - 1):
+        t = t + dt.timedelta(minutes=random.randint(15, 55), seconds=random.randint(0, 59))
+        out.append(t)
+    return out
 
 def hazirla(yol):
     T = json.load(open(yol, encoding="utf-8")); cache = oku(CACHE, {}); gecen = []
@@ -92,7 +98,7 @@ def hazirla(yol):
             else:
                 yeni["nabiz"] = 1; yeni[gun] = yeni.get(gun, 0) + 1
         tik = (t.get("tik") or "").lstrip("$").upper(); x = {"metin": t["metin"], "tur": t.get("tur", "VIRAL"), "tik": tik,
-             "dueAt": s.strftime("%Y-%m-%dT%H:%M:00+03:00"), "retweet": t.get("retweet", ""), "asset": "", "dosya": "yok", "kaydet": bool(t.get("kaydet")), "plan": t.get("plan", "")}
+             "dueAt": s.strftime("%Y-%m-%dT%H:%M:%S+03:00"), "retweet": t.get("retweet", ""), "asset": "", "dosya": "yok", "kaydet": bool(t.get("kaydet")), "plan": t.get("plan", "")}
         if not x["retweet"] and tik:
             x["asset"] = cache.get(tik, "")
             x["dosya"] = f"g/v5_{tik}.jpg"
