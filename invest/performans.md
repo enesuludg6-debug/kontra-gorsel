@@ -582,3 +582,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 18.12 | 23:39 | SONDAKIKA | $MU; bellek tarihinin en iyi çeyreği olarak anlatılan bir bi | logo | 6b25996ebbeddcdd50495074 |
 | 18.12 | 00:09 | SONDAKIKA | $RKLB; 266 milyon dolarlık Uzay Kuvvetleri sözleşmesi kapsam | logo | 6b25996fbbeddcdd50495076 |
 | 19.12 | 10:10 | SONDAKIKA | $NBIS; yeni data center onaylamayı durdurmuş bir ilçede 50 M | alinti | 6b262d30b69b913abbab5287 |
+| 19.12 | 10:40 | SONDAKIKA | $ASTS; 16 Aralık'ta 17 FCC yetkilisiyle görüşüp yeni nesil u | logo | 6b262d3126775268ff33400a |
