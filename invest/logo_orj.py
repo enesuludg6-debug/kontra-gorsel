@@ -67,6 +67,7 @@ def _gh_ara(t):
                             '.items[:12][] | .repository.full_name+"|"+.path'], capture_output=True, text=True, timeout=30).stdout.split()
     except Exception: return None, None
     for satir in r:
+        if "|" not in satir: continue
         repo, yol = satir.split("|", 1)
         if "dark" in yol.lower() or "white" in yol.lower(): continue
         for dal in ("main", "master"):

@@ -583,3 +583,4 @@ Bulgular: ortalama görüntülenme ~480, tweet türleri arasında fark küçük;
 | 18.12 | 00:09 | SONDAKIKA | $RKLB; 266 milyon dolarlık Uzay Kuvvetleri sözleşmesi kapsam | logo | 6b25996fbbeddcdd50495076 |
 | 19.12 | 10:10 | SONDAKIKA | $NBIS; yeni data center onaylamayı durdurmuş bir ilçede 50 M | alinti | 6b262d30b69b913abbab5287 |
 | 19.12 | 10:40 | SONDAKIKA | $ASTS; 16 Aralık'ta 17 FCC yetkilisiyle görüşüp yeni nesil u | logo | 6b262d3126775268ff33400a |
+| 19.12 | 11:40 | VERI | $NVDA'nın 10-Q'sunda azami garanti yükü 118 milyar dolar ve  | logo | 6b26424f4d1fecd24a98805e |
