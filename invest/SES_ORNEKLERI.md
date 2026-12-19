@@ -173,3 +173,19 @@ $CRDO bu gece kapanıştan sonra bilanço açıklıyor.
 Beklenti gelirde 532 milyon dolar, hisse başı kârda 1,29 dolar. Bu, geçen yılın neredeyse iki katı bir gelir demek.
 
 Son bilançoda beklentiyi geçmesine rağmen hisse sert düştü. Bu yüzden bence rakamdan çok bir sonraki çeyrek rehberi belirleyici olacak. Opsiyonlar ±%12 hareket biçiyor.
+
+
+## 19.12.2026 GÜNCELLEME: Enes'in Buffer'dan elle attığı SON 50 tweet (08-18.12, via=network; X API 410 verdiği için hesap doğrudan okunamadı)
+Kaynak: Buffer list_posts, via=network, metrikli. Aşağıdakiler 08-18.12 ölçümü; önceki 68 tweetlik ses ölçümü (yukarısı) geçerli kalır, buradakiler üstüne eklenir. Metni KOPYALAMA.
+- İKİ BOY VAR. (1) HABER/ANALİZ: ilk cümle şirket ya da $TICKER + olgu + rakam; boş satır; 1-2 kısa cümle; gerekirse "Yani ..." ile okura sonuç; en sona tek "Bence/Bana göre ..." (en çok 3 paragraf, 30-60 kelime). (2) TEPKİ: 3-10 kelime, günlük konuşma ("Bi sakin ya.", "Aynen çok iyi bilanço.", "Döndük demek için bu lazım.", "Likiditeyi süpürdü bu güzel."). Tepki tweetleri Enes'e özgüdür, sistem bunları taklit etmez.
+- EN ÇOK BEĞENİLEN (36 beğeni, 2.747 görüntülenme, 14.12): hazır hesap. "ClickHouse 25 milyar dolar değerlemeyle 500 milyon dolar aldı; Nebius'un %25'lik payı 6 milyar dolara çıktı, bu NBIS piyasa değerinin neredeyse dörtte biri. Yani bugünkü fiyattan Nebius alırsanız ..." Biçim: rakam -> oran/karşılaştırma -> "Yani" ile okurun kendi parasına çevrilmiş sonuç.
+- İKİNCİ EN ÇOK: kişisel teşekkür/sadakat tweeti (21 beğeni). Sistem bunu yazmaz.
+- Analist/yönetici sözünü tırnak içinde, kimin dediğini ilk cümlede söyleyerek verir (Wells Fargo $MU'yu Equal Weight'e indirdi, hedef $1.400'den $860'a, "..." alıntı).
+- Şirket adı + ticker birlikte yazar: "UnitedHealth ($UNH)", "Dell (DELL)", "Apple $AAPL ve Micron $MU". Para birimini $ ile yazar: "$1.400'den $860'a".
+- Okurla "siz" konuşur ve karşı itirazı kendisi söyler: "Bu sizi tatmin etmeyebilir." Hesabı ve karşı görüşü yan yana koyar: rakamı verir, sonra "Bana göre bu kadar küçük fark o yükselişi tek başına ... " gibi tek cümlelik hüküm.
+- Beklenti kıyası: "Rehber 68 milyar dolar, beklenti 67,64 milyar. Fark yaklaşık %0,5." (olgu, beklenti, fark yüzdesi üç kısa cümle).
+- Liste gerektiğinde madde işareti "•" ile yan yana yazar (Nasdaq-100 değişimi); nabızda liste yok.
+- Resmi/rapor dili yok: "takip edilmesi gereken bir gelişme", "Bu bir şeyi gösteriyor" gibi düz cümleler. Mecaz, vecize, "asıl mesele" yok.
+- Emoji yalnız şakada ve en çok bir tane (😅, 🙏🏻); analiz tweetinde hiç yok. Ton: sakin, kendinden emin, bazen kendiyle dalga geçer ("Reklamımıda yapayım.😅").
+- Yazım: kısa cümle, nokta sonrası bazen boşluk unutulur (günlük tweetlerde); nabıza bu eksikliği KOPYALAMA, düzgün yaz.
+- Görüş sıklığı: haber tweetlerinin yaklaşık üçte birinde "Bence/Bana göre" var; her tweette zorunlu değil.
