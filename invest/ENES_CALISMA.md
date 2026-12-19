@@ -4,10 +4,10 @@ Yeni sohbet ya da yeni Claude hesabında YALNIZ bunu oku (CLAUDE.md buraya yönl
 ## 1. Nasıl çalışıyoruz
 - Enes bana tweet (link, ekran görüntüsü, metin) ya da konu verir; ben KONUYLA ALAKALI tweeti Enes'in sesiyle yazarım.
 - Kendiliğimden tweet atmam. Otomatik tarama, günlük plan, sabit nabız, zamanlı/tekrarlayan görev, günlük tweet sayısı hedefi YOK. (X veri servisi twitterapi.io 19.12'de kalıcı kapandı; tarama yok.)
-- Enes "at" / "zamanla" derse yayına alırım; taslağı ona gösterip beklemek yerine, istediği tweeti yazıp zamanlarım ve yazdığım metni gösteririm.
+- BUFFER YOK (Enes 19.12 20:09): Enes "at" dediğinde tweeti ben yayınlamam. Kapıdan geçen metni ve görseli (SendUserFile, kart6 stilinde 1080x1080 JPG, g/ klasörüne kaydedilir) Enes'e gönderirim, Enes kendisi atar. Buffer create_post/edit_post kullanılmaz.
 - Soru sormam: eksik bilgi varsa makul varsayımı yaparım ve söylerim. Tek istisna geri alınamaz/riskli adım (ör. Enes'in kendi işlemi, teknik analiz).
 
-## 2. Yayın adımları (Buffer)
+## 2. Yayın adımları (ARŞİV: 19.12'den beri Buffer yok; yalnız kapı adımı geçerli)
 1. Taslağı JSON'a yaz: `[{"metin":"..","tur":"VIRAL|SONDAKIKA|VERI","tik":"MU","retweet":"<alıntılanacak tweet id ya da boş>","saglama":""}]`
 2. `python3 invest/v4/toplu.py hazirla <dosya>` → kapı + logo + rastgele saat; çıktı: HAZIR listesi (dueAt, asset).
 3. Buffer create_post: kanal 6af99a1aece6dfde5fd109c7, org 6af5719777bce44fa736607b; schedulingType automatic, mode customScheduled, dueAt listedeki, text taslakla birebir aynı. Alıntıysa metadata.twitter.retweet.id; değilse assets [{image:{id,metadata:{altText:"<TICKER> logo"}}}] (listede "yükle=URL" varsa önce upload_asset).
@@ -51,6 +51,7 @@ yasak kalıplar, Enes dersleri, tekrar, bağlam, teknik analiz onayı, ses, raka
 4. Enes'in ilk mesajına göre doğrudan çalış.
 
 ## 9. Fikir ve kaynak (Enes 19.12)
+Teslim: her tweet = kapıdan geçmiş metin + kodla yapılmış görsel (veri kartı/grafik; logo tek başına yetmez). Görselde kaynak yazılmaz (kural 157), sağ altta @eufinans.
 Enes "fikir ver/bul" der, ben o an tararım (zamanlı görev yok). Kaynaklar:
 - Günlük derleme: 456X Research (456xresearch.substack.com, akşam bülteni), FourWeekMBA.
 - Sektör basın bültenleri (rakamın asıl kaynağı): TrendForce, Dell'Oro, LightCounting, IDC, Counterpoint, Omdia, SEMI.
