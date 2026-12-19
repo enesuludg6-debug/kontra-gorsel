@@ -115,7 +115,8 @@ Alpha Vantage ücretsiz kotası günde 25 istek, saniyede 1: tablo günlerinde �
 Fikir turu sırası (Enes 19.12: "bu 2 yolu her zaman kullan"; her turda ZORUNLU, atlanmaz):
 (1a) StockTwits Trending: Apify web-fetch -> https://stocktwits.com/sentiment/trending (markdown). Trend listesindeki hisseleri yaz; kaldıraçlı ETF varsa dayanak hisseyi say.
 (1b) Reddit aramayla: WebSearch ile en az 2 sorgu -> "site:reddit.com wallstreetbets <bu hafta/ay yıl>" ve "site:reddit.com stocks <trenddeki ya da topluluk hissesi>"; ek olarak "Reddit wallstreetbets <hisse> <ay yıl>" (Reddit'i haberleştiren makaleler).
-(1c) Yahoo Trending (Apify, isteğe bağlı 3. çağrı).
+(1c) Substack (Enes 19.12 "buna da sürekli bakacaksın"; ZORUNLU): her turda 456X feed'i (Apify web-fetch https://456xresearch.substack.com/feed) + 13. bölüm listesinden sırayla 1 yayın daha (sıra: SemiAnalysis, Tae Kim, Fabricated Knowledge, App Economy Insights, Vik, Claus Aasholm, Tech Fund, Import AI; son bakılanı takip.md altına "substack_sira:" satırına yaz).
+(1d) Yahoo Trending (Apify, isteğe bağlı).
 (2) (1a)/(1b)'de çıkan konuyu haber ve birincil kaynakla doğrula; Reddit/StockTwits içeriği tek başına rakam kaynağı olmaz, yalnız sinyaldir.
 (3) Puanla: hem StockTwits trendinde hem Reddit'te konuşulan konu +3 (6. ölçüte ek), yalnız birinde +2.
 (4) En yüksek 4-5'i ver; her fikrin yanında hangi sinyalden geldiğini yaz (ST / Reddit / Yahoo).
@@ -131,7 +132,7 @@ Tutanlarda ortak 5 özellik (performans verisi): ilk satırda rakam ya da çeli�
 
 ## 13. Substack (Enes 19.12)
 Ücretsiz yol: her yayının RSS'i -> https://<yayın>.substack.com/feed (özel alan adlılarda <alan>/feed). Apify web-fetch ile çalışıyor (19.12'de 456X feed'i tam metinle geldi; tek istekte son ~20 yazı). Tek yazı için WebFetch de çalışıyor. Giriş gerekmez; ücretli yazılarda yalnız önizleme gelir.
-Kullanım: fikir turunda 1 Apify çağrısı = 456X feed (günlük bülten, en verimli). Haftada bir diğerleri.
+Kullanım: her fikir turunda 456X + sıradaki 1 yayın (12. bölüm 1c).
 Liste (önce 456X denendi ve çalışıyor; diğerleri aynı yolla, ilk kullanımda doğrula):
 - 456xresearch.substack.com (yarı iletken + yapay zekâ günlük bülten, sabah ve akşam)
 - newsletter.semianalysis.com (yarı iletken, veri merkezi; ücretsiz kısım)
