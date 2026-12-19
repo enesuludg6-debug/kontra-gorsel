@@ -110,3 +110,15 @@ Genel (habersiz günlerde de çalışan) içerik bankası:
 6. Değerleme kıyası: iki rakip şirketin ileri F/K, büyüme, marj (şirket raporlarından).
 7. Takvim: haftanın bilanço ve veri takvimi, her biri için "neye bakılacak" tek satır.
 Alpha Vantage ücretsiz kotası günde 25 istek, saniyede 1: tablo günlerinde önce bu, sonra diğer istekler.
+
+## 12. Viral puan ve viral sinyal kaynakları (Enes 19.12 "en çok tutabilecek fikirler")
+Fikir turu sırası: (1) önce sinyal kaynaklarına bak, (2) sinyal veren konuyu haber ve birincil kaynakla doğrula, (3) puanla, (4) en yüksek 4-5'i ver.
+Sinyal kaynakları (Apify web-fetch ile çalışıyor, istek başı ücretli; tur başına en çok 3 çağrı):
+- Yahoo Finance Trending: finance.yahoo.com/markets/stocks/trending/ (tablo: fiyat, %değişim, hacim/ortalama hacim, piyasa değeri, 52 hafta değişim). Hacim ortalamanın 2 katından fazlaysa konu sıcak.
+- StockTwits Trending: stocktwits.com/sentiment/trending (perakende yatırımcının o an konuştuğu hisseler; kaldıraçlı ETF trend oluyorsa dayanak hisse sıcak).
+- Yahoo 52 hafta kaybedenler/kazananlar, Top Gainers/Losers (ters köşe adayları).
+- Çalışmayan: Reddit (502), X (veri servisi kapalı).
+VİRAL PUAN (toplam 14; 10 altı verilmez; 10. bölümdeki 5 ölçüte ek):
+6. Trend: ticker Yahoo ya da StockTwits trendinde mi (+2), hacim ortalamanın 2 katı mı (+1).
+7. Topluluk hissesi (11. bölüm listesi) ya da mega şirket (+2).
+Tutanlarda ortak 5 özellik (performans verisi): ilk satırda rakam ya da çelişki; okurun kendi parasına çevrilebilen hazır hesap; tanınmış isim (şirket, analist); tek konu; tarih ya da sıradaki test.
