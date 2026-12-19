@@ -112,7 +112,13 @@ Genel (habersiz günlerde de çalışan) içerik bankası:
 Alpha Vantage ücretsiz kotası günde 25 istek, saniyede 1: tablo günlerinde önce bu, sonra diğer istekler.
 
 ## 12. Viral puan ve viral sinyal kaynakları (Enes 19.12 "en çok tutabilecek fikirler")
-Fikir turu sırası: (1) önce sinyal kaynaklarına bak, (2) sinyal veren konuyu haber ve birincil kaynakla doğrula, (3) puanla, (4) en yüksek 4-5'i ver.
+Fikir turu sırası (Enes 19.12: "bu 2 yolu her zaman kullan"; her turda ZORUNLU, atlanmaz):
+(1a) StockTwits Trending: Apify web-fetch -> https://stocktwits.com/sentiment/trending (markdown). Trend listesindeki hisseleri yaz; kaldıraçlı ETF varsa dayanak hisseyi say.
+(1b) Reddit aramayla: WebSearch ile en az 2 sorgu -> "site:reddit.com wallstreetbets <bu hafta/ay yıl>" ve "site:reddit.com stocks <trenddeki ya da topluluk hissesi>"; ek olarak "Reddit wallstreetbets <hisse> <ay yıl>" (Reddit'i haberleştiren makaleler).
+(1c) Yahoo Trending (Apify, isteğe bağlı 3. çağrı).
+(2) (1a)/(1b)'de çıkan konuyu haber ve birincil kaynakla doğrula; Reddit/StockTwits içeriği tek başına rakam kaynağı olmaz, yalnız sinyaldir.
+(3) Puanla: hem StockTwits trendinde hem Reddit'te konuşulan konu +3 (6. ölçüte ek), yalnız birinde +2.
+(4) En yüksek 4-5'i ver; her fikrin yanında hangi sinyalden geldiğini yaz (ST / Reddit / Yahoo).
 Sinyal kaynakları (Apify web-fetch ile çalışıyor, istek başı ücretli; tur başına en çok 3 çağrı):
 - Yahoo Finance Trending: finance.yahoo.com/markets/stocks/trending/ (tablo: fiyat, %değişim, hacim/ortalama hacim, piyasa değeri, 52 hafta değişim). Hacim ortalamanın 2 katından fazlaysa konu sıcak.
 - StockTwits Trending: stocktwits.com/sentiment/trending (perakende yatırımcının o an konuştuğu hisseler; kaldıraçlı ETF trend oluyorsa dayanak hisse sıcak).
