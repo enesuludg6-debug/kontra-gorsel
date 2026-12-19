@@ -169,3 +169,16 @@ Konu profili (veri): yapay zekâ altyapısı, bellek, topluluk hisseleri, eğiti
 - Her tweet için 3 farklı ilk satır yaz, en güçlüsünü seç; Enes'e 1 yedek ilk satır da ver.
 KALİTE KONTROLÜ (teslimden önce, hepsi evet olmalı): tek fikir mi | ilk satır tek başına durdurur mu | hazır hesap var mı | hüküm net mi | rakam sayısı makul mü | tarihli test var mı (yoksa neden yok).
 Bağımsız kör okur: .claude/agents/kapi-denetci + invest/ikili.py (her çağrı ~55 bin token). Yalnız Enes açıkça isterse ya da büyük/riskli tweetlerde Enes onayıyla.
+
+## 16. Ücretsiz X taraması ve Apify bütçesi (Enes 19.12: "para ödemeyeceğim")
+Bütçe: Apify ücretsiz plan, ayda 5 dolar (her ay yenilenir, kart yok; biterse ay sonuna kadar durur, ek ücret çıkmaz). Ücretli plana GEÇİLMEZ.
+Apify'ı X'e saklamak için diğer kaynaklar WebFetch'e taşındı (ücretsiz ama önbellekli, birkaç saat eski olabilir; 19.12'de denendi):
+- Substack feed'leri ve ApeWisdom API -> WebFetch (eskiliği sorun değil).
+- StockTwits Trending -> Apify (WebFetch kopyası bayat çıktı), turda 1 çağrı.
+X taraması (Apify'a X tarayıcısı eklenince; Enes mcp.apify.com'dan ekler, önerilen kaitoeasyapi/twitter-scraper ~0,10 $/1.000):
+- Aylık tavan ~35.000 tweet (~3,5-4 $), günlük ~1.100.
+- Tarama = 5 filtreli sorgu x 20 tweet (en çok 100-120 tweet). Her sorguda min_faves (300-1000) + within_time (3h-12h) + -filter:replies: X tarafında filtrelendiği için dönenler zaten en çok etkileşim alanlar.
+- Sorgu seti: (1) topluluk hisseleri (2) o günün trend/ApeWisdom hissesi (3) yapay zekâ ve çip gündemi (4) BREAKING/JUST IN son dakika (5) Türkçe borsa gündemi lang:tr.
+- Ay içinde harcama takip.md'ye "apify_ay:" satırıyla yazılır; %80'e gelince tarama günde 5'e iner.
+Ücretsiz el yolu (sınırsız): Enes X arama filtreleri + Grok ile bulur, ekran görüntüsü atar.
+Yapılmaz: birden çok ücretsiz Apify hesabı, Enes'in X hesabıyla otomatik gezinme.

@@ -6,3 +6,4 @@
 | 2028 | DRAM dönüşü (Omdia -%12, TrendForce baz senaryo) | 19.12 DRAM tweeti (Enes elle) | Micron 'talep 2028'de de arzı aşıyor' mu, Omdia mı haklı; ara test: Micron Q2 FY27 bilançosu (Mart 2027) marj %87 üstüne çıkıyor mu |
 
 substack_sira: 456X + SemiAnalysis + Tae Kim (19.12 21:32; TK son yazı 17.12 Nvidia röportajı) | sıradaki: Fabricated Knowledge
+apify_ay: 2026-12 (19.12'den itibaren; X tarayıcısı henüz yok)
