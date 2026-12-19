@@ -5,4 +5,4 @@
 | sürekli | JPM AI ağ tahmini 45->270 mlr$ | 19.12 tweet 2134321134036246672 | veri merkezi harcaması 3 katına gidiyor mu; Ethernet scale-up payı |
 | 2028 | DRAM dönüşü (Omdia -%12, TrendForce baz senaryo) | 19.12 DRAM tweeti (Enes elle) | Micron 'talep 2028'de de arzı aşıyor' mu, Omdia mı haklı; ara test: Micron Q2 FY27 bilançosu (Mart 2027) marj %87 üstüne çıkıyor mu |
 
-substack_sira: 456X (19.12) | sıradaki: SemiAnalysis
+substack_sira: 456X + SemiAnalysis (19.12 21:25; SA son yazı 10.12, yeni yok) | sıradaki: Tae Kim
